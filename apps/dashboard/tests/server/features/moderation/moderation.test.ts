@@ -58,7 +58,6 @@ import { registerModerationRoutes } from "../../../../src/server/features/modera
 async function buildApp() {
   const app = Fastify();
   await app.register(fastifyCookie, { secret: "test-secret" });
-  app.decorateRequest("t", (key: string) => key);
   registerModerationRoutes(app);
   await app.ready();
   return app;

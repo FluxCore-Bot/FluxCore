@@ -7,11 +7,23 @@
     "noGuildPermission": "Bu sunucu için izniniz yok",
     "botNotInGuild": "Bot bu sunucuda değil",
     "insufficientPermissions": "Yetersiz izinler",
-    "permissionsNotResolved": "İzinler çözümlenmedi"
+    "permissionsNotResolved": "İzinler çözümlenmedi",
+    "notYourself": "Kendi erişiminizi değiştiremezsiniz.",
+    "ownerFixed": "Sunucu sahibinin her zaman tam erişimi vardır.",
+    "ownerOnly": "Bunu yalnızca sunucu sahibi yapabilir."
   },
   "validation": {
     "invalidFormat": "{{field}} için geçersiz biçim",
-    "emptyMessage": "Önce bir şey yazın. Boş mesaj gönderilemez."
+    "emptyMessage": "Önce bir şey yazın. Boş mesaj gönderilemez.",
+    "invalidRequest": "Bu işlem olmadı. Sayfayı yenileyip tekrar deneyin.",
+    "tooLong": "Bu çok uzun. En fazla {{max}} karakter kullanın.",
+    "ruleName": "Kurala 1 ile 50 karakter arasında bir ad verin. * _ ~ ` | < > @ # gibi simgeler kullanmayın.",
+    "webhookUrl": "https:// ile başlayan bir webhook adresi girin.",
+    "regex": "Bu desen geçerli bir düzenli ifade (regex) değil.",
+    "regexUnsafe": "Bu desenin çalışması çok uzun sürebilir. Daha basit hale getirin.",
+    "cron": "Bu zamanlama geçerli değil. Cron ifadesini kontrol edin.",
+    "color": "#A3A6FF gibi bir renk girin.",
+    "channel": "Bu kanal burada kullanılamaz. Başka bir kanal seçin."
   },
   "resources": {
     "notFound": "Bulunamadı",
@@ -19,10 +31,13 @@
     "limitReached": "Sunucu başına en fazla {{max}} {{resource}}",
     "createFailed": "{{resource}} oluşturulamadı",
     "updateFailed": "{{resource}} güncellenemedi",
-    "deleteFailed": "{{resource}} silinemedi"
+    "deleteFailed": "{{resource}} silinemedi",
+    "nameTaken": "Bu ad zaten kullanılıyor. Başka bir ad seçin.",
+    "duplicate": "Bu zaten eklenmiş."
   },
   "server": {
-    "rateLimited": "Çok fazla istek. Lütfen daha sonra tekrar deneyin."
+    "rateLimited": "Çok fazla istek. Lütfen daha sonra tekrar deneyin.",
+    "internal": "Bizden kaynaklanan bir sorun oluştu. Birazdan tekrar deneyin."
   },
   "bot": {
     "unreachable": "Bot yanıt vermedi. Discord'u kontrol edip tekrar deneyin.",
@@ -33,5 +48,15 @@
     "nothingToSend": "Henüz gönderilecek bir şey yok.",
     "notAllowedNow": "Bu zaten yapıldı veya şu anda mümkün değil.",
     "failed": "Discord bunu tamamlayamadı. Tekrar deneyin."
+  },
+  "limits": {
+    "reached": "Sınıra ulaştınız: {{max}}. Önce artık ihtiyacınız olmayan bir öğeyi silin."
+  },
+  "giveaways": {
+    "noEntrants": "Başka katılan olmadığı için çekilişte seçilecek kimse kalmadı."
+  },
+  "welcome": {
+    "notEnabled": "Önce hoş geldin mesajını açın.",
+    "noChannel": "Önce hoş geldin mesajı için bir kanal seçin."
   }
 }

@@ -7,11 +7,23 @@
     "noGuildPermission": "没有此服务器的权限",
     "botNotInGuild": "机器人不在此服务器中",
     "insufficientPermissions": "权限不足",
-    "permissionsNotResolved": "无法解析权限"
+    "permissionsNotResolved": "无法解析权限",
+    "notYourself": "您无法更改自己的访问权限。",
+    "ownerFixed": "服务器所有者始终拥有全部访问权限。",
+    "ownerOnly": "只有服务器所有者才能执行此操作。"
   },
   "validation": {
     "invalidFormat": "{{field}} 格式无效",
-    "emptyMessage": "请先输入内容。无法发送空消息。"
+    "emptyMessage": "请先输入内容。无法发送空消息。",
+    "invalidRequest": "操作未成功。请刷新页面，然后重试。",
+    "tooLong": "内容过长。请控制在 {{max}} 个字符以内。",
+    "ruleName": "规则名称须为 1 到 50 个字符，且不能包含 * _ ~ ` | < > @ # 等符号。",
+    "webhookUrl": "请输入以 https:// 开头的 Webhook 地址。",
+    "regex": "这不是有效的正则表达式。",
+    "regexUnsafe": "此表达式的运行时间可能过长。请将其简化。",
+    "cron": "此计划无效。请检查 Cron 表达式。",
+    "color": "请输入颜色，例如 #A3A6FF。",
+    "channel": "此处无法使用该频道。请选择其他频道。"
   },
   "resources": {
     "notFound": "未找到",
@@ -19,10 +31,13 @@
     "limitReached": "每个服务器最多 {{max}} 个 {{resource}}",
     "createFailed": "创建 {{resource}} 失败",
     "updateFailed": "更新 {{resource}} 失败",
-    "deleteFailed": "删除 {{resource}} 失败"
+    "deleteFailed": "删除 {{resource}} 失败",
+    "nameTaken": "此名称已被使用。请换一个名称。",
+    "duplicate": "此项已添加过。"
   },
   "server": {
-    "rateLimited": "请求过多，请稍后再试。"
+    "rateLimited": "请求过多，请稍后再试。",
+    "internal": "我们这边出了点问题。请稍后重试。"
   },
   "bot": {
     "unreachable": "机器人没有响应。请检查 Discord，然后重试。",
@@ -33,5 +48,15 @@
     "nothingToSend": "还没有可发送的内容。",
     "notAllowedNow": "此操作已完成，或目前无法执行。",
     "failed": "Discord 无法完成此操作。请重试。"
+  },
+  "limits": {
+    "reached": "已达到 {{max}} 个的上限。请先删除不再需要的项目。"
+  },
+  "giveaways": {
+    "noEntrants": "没有其他人参与，因此无法再抽取中奖者。"
+  },
+  "welcome": {
+    "notEnabled": "请先开启欢迎消息。",
+    "noChannel": "请先为欢迎消息选择频道。"
   }
 }

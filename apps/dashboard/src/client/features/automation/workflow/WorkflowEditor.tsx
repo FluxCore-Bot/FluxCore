@@ -90,7 +90,7 @@ type SelectedNode =
   | { type: "step"; stepId: string };
 
 function WorkflowEditorInner({ rule, draft, readOnly = false, onClose }: WorkflowEditorProps) {
-  const { t } = useTranslation(["rules", "common"]);
+  const { t } = useTranslation(["rules", "common", "errors"]);
   const { guildId } = useParams({ from: "/guild/$guildId" });
   const { data: constants } = useConstants();
   const createRule = useCreateRule(guildId);
@@ -455,7 +455,7 @@ function WorkflowEditorInner({ rule, draft, readOnly = false, onClose }: Workflo
 
     const result = RuleFormSchema.safeParse(formData);
     if (!result.success) {
-      setError(result.error.errors[0].message);
+      setError(t("errors:validation.invalidRequest"));
       return;
     }
 

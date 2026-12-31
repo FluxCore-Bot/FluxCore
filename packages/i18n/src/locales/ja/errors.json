@@ -7,11 +7,23 @@
     "noGuildPermission": "このサーバーへの権限がありません",
     "botNotInGuild": "Botはこのサーバーに参加していません",
     "insufficientPermissions": "権限が不足しています",
-    "permissionsNotResolved": "権限を解決できませんでした"
+    "permissionsNotResolved": "権限を解決できませんでした",
+    "notYourself": "自分のアクセス権は変更できません。",
+    "ownerFixed": "サーバーの所有者には常にすべてのアクセス権があります。",
+    "ownerOnly": "この操作はサーバーの所有者だけが行えます。"
   },
   "validation": {
     "invalidFormat": "{{field}}の形式が無効です",
-    "emptyMessage": "先に内容を入力してください。空のメッセージは送信できません。"
+    "emptyMessage": "先に内容を入力してください。空のメッセージは送信できません。",
+    "invalidRequest": "処理できませんでした。ページを再読み込みしてから、もう一度お試しください。",
+    "tooLong": "長すぎます。{{max}}文字以内で入力してください。",
+    "ruleName": "ルール名は1～50文字で入力してください。* _ ~ ` | < > @ # などの記号は使えません。",
+    "webhookUrl": "https:// で始まるウェブフックのURLを入力してください。",
+    "regex": "このパターンは正規表現として正しくありません。",
+    "regexUnsafe": "このパターンは処理に時間がかかりすぎる可能性があります。もっと簡潔にしてください。",
+    "cron": "このスケジュールは無効です。Cron式を確認してください。",
+    "color": "#A3A6FF のような形式で色を入力してください。",
+    "channel": "このチャンネルはここでは使用できません。別のチャンネルを選択してください。"
   },
   "resources": {
     "notFound": "見つかりません",
@@ -19,10 +31,13 @@
     "limitReached": "サーバーあたり{{resource}}の上限は{{max}}です",
     "createFailed": "{{resource}}の作成に失敗しました",
     "updateFailed": "{{resource}}の更新に失敗しました",
-    "deleteFailed": "{{resource}}の削除に失敗しました"
+    "deleteFailed": "{{resource}}の削除に失敗しました",
+    "nameTaken": "この名前はすでに使われています。別の名前を選んでください。",
+    "duplicate": "これはすでに追加されています。"
   },
   "server": {
-    "rateLimited": "リクエストが多すぎます。しばらくしてからもう一度お試しください。"
+    "rateLimited": "リクエストが多すぎます。しばらくしてからもう一度お試しください。",
+    "internal": "こちら側で問題が発生しました。しばらくしてからもう一度お試しください。"
   },
   "bot": {
     "unreachable": "ボットが応答しませんでした。Discordを確認してから、もう一度お試しください。",
@@ -33,5 +48,15 @@
     "nothingToSend": "送信する内容がまだありません。",
     "notAllowedNow": "すでに完了しているか、現在は実行できません。",
     "failed": "Discordが処理を完了できませんでした。もう一度お試しください。"
+  },
+  "limits": {
+    "reached": "上限の{{max}}件に達しました。先に不要なものを削除してください。"
+  },
+  "giveaways": {
+    "noEntrants": "ほかに参加者がいないため、再抽選できません。"
+  },
+  "welcome": {
+    "notEnabled": "先にようこそメッセージをオンにしてください。",
+    "noChannel": "先にようこそメッセージのチャンネルを選択してください。"
   }
 }

@@ -7,11 +7,23 @@
     "noGuildPermission": "Nav atļaujas šim serverim",
     "botNotInGuild": "Bots nav šajā serverī",
     "insufficientPermissions": "Nepietiekamas atļaujas",
-    "permissionsNotResolved": "Atļaujas nav atrisinātas"
+    "permissionsNotResolved": "Atļaujas nav atrisinātas",
+    "notYourself": "Savu piekļuvi mainīt nevar.",
+    "ownerFixed": "Servera īpašniekam vienmēr ir pilna piekļuve.",
+    "ownerOnly": "To var izdarīt tikai servera īpašnieks."
   },
   "validation": {
     "invalidFormat": "Nederīgs formāts laukam {{field}}",
-    "emptyMessage": "Vispirms kaut ko uzrakstiet. Tukšu ziņu nevar nosūtīt."
+    "emptyMessage": "Vispirms kaut ko uzrakstiet. Tukšu ziņu nevar nosūtīt.",
+    "invalidRequest": "Neizdevās. Pārlādējiet lapu un mēģiniet vēlreiz.",
+    "tooLong": "Teksts ir pārāk garš. Lielākais rakstzīmju skaits: {{max}}.",
+    "ruleName": "Ievadiet noteikuma nosaukumu ar 1 līdz 50 rakstzīmēm, bez tādiem simboliem kā * _ ~ ` | < > @ #.",
+    "webhookUrl": "Ievadiet webhook adresi, kas sākas ar https://.",
+    "regex": "Šis paraugs nav derīga regulārā izteiksme.",
+    "regexUnsafe": "Šī parauga pārbaude var aizņemt pārāk ilgu laiku. Vienkāršojiet to.",
+    "cron": "Grafiks nav derīgs. Pārbaudiet cron izteiksmi.",
+    "color": "Ievadiet krāsu, piemēram, #A3A6FF.",
+    "channel": "Šo kanālu šeit nevar izmantot. Izvēlieties citu."
   },
   "resources": {
     "notFound": "Nav atrasts",
@@ -19,10 +31,13 @@
     "limitReached": "Maksimāli {{max}} {{resource}} vienam serverim",
     "createFailed": "Neizdevās izveidot {{resource}}",
     "updateFailed": "Neizdevās atjaunot {{resource}}",
-    "deleteFailed": "Neizdevās dzēst {{resource}}"
+    "deleteFailed": "Neizdevās dzēst {{resource}}",
+    "nameTaken": "Šis nosaukums jau tiek izmantots. Izvēlieties citu.",
+    "duplicate": "Tas jau ir pievienots."
   },
   "server": {
-    "rateLimited": "Par daudz pieprasījumu. Lūdzu, mēģiniet vēlāk."
+    "rateLimited": "Par daudz pieprasījumu. Lūdzu, mēģiniet vēlāk.",
+    "internal": "Mūsu pusē radās kļūda. Pēc brīža mēģiniet vēlreiz."
   },
   "bot": {
     "unreachable": "Bots neatbildēja. Pārbaudiet Discord un mēģiniet vēlreiz.",
@@ -33,5 +48,15 @@
     "nothingToSend": "Vēl nav ko sūtīt.",
     "notAllowedNow": "Tas jau ir izdarīts vai pašlaik nav iespējams.",
     "failed": "Discord nevarēja to pabeigt. Mēģiniet vēlreiz."
+  },
+  "limits": {
+    "reached": "Ir sasniegts ierobežojums: {{max}}. Vispirms izdzēsiet kaut ko, kas vairs nav vajadzīgs."
+  },
+  "giveaways": {
+    "noEntrants": "Neviens cits nepiedalījās, tāpēc nav no kā izlozēt."
+  },
+  "welcome": {
+    "notEnabled": "Vispirms ieslēdziet sveicināšanas ziņojumu.",
+    "noChannel": "Vispirms izvēlieties kanālu sveicināšanas ziņojumam."
   }
 }

@@ -116,7 +116,6 @@ import { registerTicketRoutes } from "../../../../src/server/features/tickets/ro
 
 async function buildApp() {
   const app = Fastify();
-  app.decorateRequest("t", (key: string) => key);
   await app.register(fastifyCookie, { secret: "test-secret" });
   registerTicketRoutes(app);
   await app.ready();

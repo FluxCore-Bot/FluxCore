@@ -7,11 +7,23 @@
     "noGuildPermission": "Huna ruhusa kwa seva hii",
     "botNotInGuild": "Bot haiko kwenye seva hii",
     "insufficientPermissions": "Ruhusa hazitoshi",
-    "permissionsNotResolved": "Ruhusa hazijatatuliwa"
+    "permissionsNotResolved": "Ruhusa hazijatatuliwa",
+    "notYourself": "Huwezi kubadilisha ufikiaji wako mwenyewe.",
+    "ownerFixed": "Mmiliki wa seva ana ufikiaji kamili wakati wote.",
+    "ownerOnly": "Mmiliki wa seva pekee ndiye anayeweza kufanya hivi."
   },
   "validation": {
     "invalidFormat": "Muundo batili wa {{field}}",
-    "emptyMessage": "Andika kitu kwanza. Ujumbe mtupu hauwezi kutumwa."
+    "emptyMessage": "Andika kitu kwanza. Ujumbe mtupu hauwezi kutumwa.",
+    "invalidRequest": "Imeshindikana. Pakia ukurasa upya, kisha ujaribu tena.",
+    "tooLong": "Maandishi haya ni marefu mno. Tumia herufi zisizozidi {{max}}.",
+    "ruleName": "Ipe sheria jina lenye herufi 1 hadi 50, bila alama kama * _ ~ ` | < > @ #.",
+    "webhookUrl": "Weka anwani ya webhook inayoanza na https://.",
+    "regex": "Muundo huu si Regex sahihi.",
+    "regexUnsafe": "Muundo huu unaweza kuchukua muda mrefu mno kutekelezwa. Urahisishe.",
+    "cron": "Ratiba hii si sahihi. Angalia usemi wa Cron.",
+    "color": "Weka rangi kama #A3A6FF.",
+    "channel": "Chaneli hii haiwezi kutumika hapa. Chagua nyingine."
   },
   "resources": {
     "notFound": "Haipatikani",
@@ -19,10 +31,13 @@
     "limitReached": "Kiwango cha juu cha {{max}} {{resource}} kwa kila seva",
     "createFailed": "Imeshindwa kuunda {{resource}}",
     "updateFailed": "Imeshindwa kusasisha {{resource}}",
-    "deleteFailed": "Imeshindwa kufuta {{resource}}"
+    "deleteFailed": "Imeshindwa kufuta {{resource}}",
+    "nameTaken": "Jina hili tayari linatumika. Chagua lingine.",
+    "duplicate": "Hii tayari imeongezwa."
   },
   "server": {
-    "rateLimited": "Maombi mengi sana. Tafadhali jaribu tena baadaye."
+    "rateLimited": "Maombi mengi sana. Tafadhali jaribu tena baadaye.",
+    "internal": "Hitilafu imetokea kwa upande wetu. Jaribu tena baada ya muda mfupi."
   },
   "bot": {
     "unreachable": "Boti haikujibu. Angalia Discord, kisha ujaribu tena.",
@@ -33,5 +48,15 @@
     "nothingToSend": "Bado hakuna cha kutuma.",
     "notAllowedNow": "Hii tayari imefanywa, au haiwezekani kwa sasa.",
     "failed": "Discord haikuweza kukamilisha hili. Jaribu tena."
+  },
+  "limits": {
+    "reached": "Umefikia kikomo cha {{max}}. Kwanza futa kimoja ambacho hukihitaji tena."
+  },
+  "giveaways": {
+    "noEntrants": "Hakuna mtu mwingine aliyeshiriki, kwa hivyo hakuna aliyebaki wa kuchaguliwa."
+  },
+  "welcome": {
+    "notEnabled": "Washa ujumbe wa karibu kwanza.",
+    "noChannel": "Chagua chaneli ya ujumbe wa karibu kwanza."
   }
 }

@@ -11,6 +11,7 @@ import { forceRefreshSessionGuilds } from "../../shared/session.js";
 import { rateLimits } from "../../shared/rateLimit.js";
 import { logger } from "@fluxcore/utils";
 import { withDocs } from "../../shared/openapi-schemas.js";
+import { problem } from "../../shared/problem.js";
 
 // Discord channel type constants
 const GuildText = 0;
@@ -124,7 +125,7 @@ export function registerDiscordRoutes(app: FastifyInstance): void {
           `Failed to fetch channels for guild ${guildId}`,
           err instanceof Error ? err : new Error(String(err)),
         );
-        reply.status(500).send({ error: "Failed to fetch channels" });
+        reply.status(500).send(problem("errors:bot.failed", "Failed to fetch channels"));
       }
     },
   );
@@ -173,7 +174,7 @@ export function registerDiscordRoutes(app: FastifyInstance): void {
           `Failed to fetch roles for guild ${guildId}`,
           err instanceof Error ? err : new Error(String(err)),
         );
-        reply.status(500).send({ error: "Failed to fetch roles" });
+        reply.status(500).send(problem("errors:bot.failed", "Failed to fetch roles"));
       }
     },
   );
@@ -259,7 +260,7 @@ export function registerDiscordRoutes(app: FastifyInstance): void {
           `Failed to refresh data for guild ${guildId}`,
           err instanceof Error ? err : new Error(String(err)),
         );
-        reply.status(500).send({ error: "Failed to refresh data" });
+        reply.status(500).send(problem("errors:bot.failed", "Failed to refresh data"));
       }
     },
   );

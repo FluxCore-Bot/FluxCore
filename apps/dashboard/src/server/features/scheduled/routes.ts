@@ -3,6 +3,7 @@ import { performBotTask } from "../../shared/botTasks.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
 import { requireAuth, requireGuildAccess, requirePermission } from "../../shared/middleware.js";
 import { rateLimits } from "../../shared/rateLimit.js";
+import { gone, invalidRequest, problem } from "../../shared/problem.js";
 import {
   getScheduledMessages,
   getScheduledMessageById,
@@ -10,6 +11,7 @@ import {
   updateScheduledMessage,
   deleteScheduledMessage,
 } from "@fluxcore/systems/scheduled-messages/persistence";
+import { MAX_SCHEDULED_MESSAGES_PER_GUILD } from "@fluxcore/systems/scheduled-messages/constants";
 import { isEmptyMessage } from "@fluxcore/systems/messageBody";
 import { validateCronExpression, getNextCronRun } from "@fluxcore/systems/scheduled-messages/cron";
 
@@ -89,17 +91,14 @@ export function registerScheduledMessageRoutes(app: FastifyInstance): void {
       };
 
       if (isEmptyMessage(body.message)) {
-        reply.code(400).send({
-          error: request.t("errors:validation.emptyMessage"),
-          errorKey: "errors:validation.emptyMessage",
-        });
+        reply.code(400).send(problem("errors:validation.emptyMessage", "The message is empty"));
         return;
       }
 
       // Validate cron expression
       const cronError = validateCronExpression(body.cronExpr);
       if (cronError) {
-        reply.code(400).send({ error: `Invalid cron expression: ${cronError}` });
+        reply.code(400).send(problem("errors:validation.cron", `Invalid cron expression: ${cronError}`));
         return;
       }
 
@@ -119,9 +118,9 @@ export function registerScheduledMessageRoutes(app: FastifyInstance): void {
         reply.code(201).send(msg);
       } catch (error) {
         if (error instanceof Error && error.message.includes("Maximum")) {
-          reply.code(400).send({ error: error.message });
+          reply.code(400).send(problem("errors:limits.reached", error.message, { max: MAX_SCHEDULED_MESSAGES_PER_GUILD }));
         } else if (error instanceof Error && error.message.includes("Unique")) {
-          reply.code(400).send({ error: "A scheduled message with this name already exists" });
+          reply.code(400).send(problem("errors:resources.nameTaken", "A scheduled message with this name already exists"));
         } else {
           throw error;
         }
@@ -164,7 +163,7 @@ export function registerScheduledMessageRoutes(app: FastifyInstance): void {
       const { guildId, id } = request.params as { guildId: string; id: string };
       const msgId = parseIntParam(id);
       if (msgId === null) {
-        reply.code(400).send({ error: "Invalid message ID" });
+        reply.code(400).send(invalidRequest("Invalid message ID"));
         return;
       }
 
@@ -178,10 +177,7 @@ export function registerScheduledMessageRoutes(app: FastifyInstance): void {
       };
 
       if (body.message && isEmptyMessage(body.message)) {
-        reply.code(400).send({
-          error: request.t("errors:validation.emptyMessage"),
-          errorKey: "errors:validation.emptyMessage",
-        });
+        reply.code(400).send(problem("errors:validation.emptyMessage", "The message is empty"));
         return;
       }
 
@@ -189,14 +185,14 @@ export function registerScheduledMessageRoutes(app: FastifyInstance): void {
       if (body.cronExpr) {
         const cronError = validateCronExpression(body.cronExpr);
         if (cronError) {
-          reply.code(400).send({ error: `Invalid cron expression: ${cronError}` });
+          reply.code(400).send(problem("errors:validation.cron", `Invalid cron expression: ${cronError}`));
           return;
         }
       }
 
       const result = await updateScheduledMessage(msgId, guildId, body);
       if (!result) {
-        reply.code(404).send({ error: "Scheduled message not found" });
+        reply.code(404).send(gone("Scheduled message not found"));
         return;
       }
       reply.send(result);
@@ -214,13 +210,13 @@ export function registerScheduledMessageRoutes(app: FastifyInstance): void {
       const { guildId, id } = request.params as { guildId: string; id: string };
       const msgId = parseIntParam(id);
       if (msgId === null) {
-        reply.code(400).send({ error: "Invalid message ID" });
+        reply.code(400).send(invalidRequest("Invalid message ID"));
         return;
       }
 
       const deleted = await deleteScheduledMessage(msgId, guildId);
       if (!deleted) {
-        reply.code(404).send({ error: "Scheduled message not found" });
+        reply.code(404).send(gone("Scheduled message not found"));
         return;
       }
       reply.send({ success: true });
@@ -253,17 +249,17 @@ export function registerScheduledMessageRoutes(app: FastifyInstance): void {
       const { guildId, id } = request.params as { guildId: string; id: string };
       const msgId = parseIntParam(id);
       if (msgId === null) {
-        reply.code(400).send({ error: "Invalid message ID" });
+        reply.code(400).send(invalidRequest("Invalid message ID"));
         return;
       }
 
       const msg = await getScheduledMessageById(msgId, guildId);
       if (!msg) {
-        reply.code(404).send({ error: "Scheduled message not found" });
+        reply.code(404).send(gone("Scheduled message not found"));
         return;
       }
 
-      const done = await performBotTask(request, reply, { type: "scheduled.test", guildId, id: msgId });
+      const done = await performBotTask(reply, { type: "scheduled.test", guildId, id: msgId });
       if (done) reply.send({ success: true, ...done });
     },
   );
@@ -291,13 +287,13 @@ export function registerScheduledMessageRoutes(app: FastifyInstance): void {
     async (request, reply) => {
       const query = request.query as { cronExpr?: string; timezone?: string };
       if (!query.cronExpr) {
-        reply.code(400).send({ error: "cronExpr query parameter is required" });
+        reply.code(400).send(invalidRequest("cronExpr query parameter is required"));
         return;
       }
 
       const cronError = validateCronExpression(query.cronExpr);
       if (cronError) {
-        reply.code(400).send({ error: `Invalid cron expression: ${cronError}` });
+        reply.code(400).send(problem("errors:validation.cron", `Invalid cron expression: ${cronError}`));
         return;
       }
 
@@ -310,7 +306,7 @@ export function registerScheduledMessageRoutes(app: FastifyInstance): void {
         if (Date.now() - start > budgetMs) {
           reply
             .code(400)
-            .send({ error: "Cron expression too slow to evaluate (budget exceeded)" });
+            .send(problem("errors:validation.cron", "Cron expression too slow to evaluate (budget exceeded)"));
           return;
         }
         const nextRuns: string[] = [nextRun.toISOString()];
@@ -319,7 +315,7 @@ export function registerScheduledMessageRoutes(app: FastifyInstance): void {
           if (Date.now() - start > budgetMs) {
             reply
               .code(400)
-              .send({ error: "Cron expression too slow to evaluate (budget exceeded)" });
+              .send(problem("errors:validation.cron", "Cron expression too slow to evaluate (budget exceeded)"));
             return;
           }
           const next = getNextCronRun(query.cronExpr, timezone, lastRun);
@@ -328,7 +324,7 @@ export function registerScheduledMessageRoutes(app: FastifyInstance): void {
         }
         reply.send({ nextRuns });
       } catch {
-        reply.code(400).send({ error: "Failed to evaluate cron expression" });
+        reply.code(400).send(problem("errors:validation.cron", "Failed to evaluate cron expression"));
       }
     },
   );

@@ -7,11 +7,23 @@
     "noGuildPermission": "Sin permisos para este servidor",
     "botNotInGuild": "El bot no está en este servidor",
     "insufficientPermissions": "Permisos insuficientes",
-    "permissionsNotResolved": "Permisos no resueltos"
+    "permissionsNotResolved": "Permisos no resueltos",
+    "notYourself": "No puedes cambiar tu propio acceso.",
+    "ownerFixed": "El propietario del servidor siempre tiene acceso completo.",
+    "ownerOnly": "Solo el propietario del servidor puede hacer esto."
   },
   "validation": {
     "invalidFormat": "Formato no válido para {{field}}",
-    "emptyMessage": "Escribe algo primero. No se puede enviar un mensaje vacío."
+    "emptyMessage": "Escribe algo primero. No se puede enviar un mensaje vacío.",
+    "invalidRequest": "No ha funcionado. Recarga la página e inténtalo de nuevo.",
+    "tooLong": "El texto es demasiado largo. Usa {{max}} caracteres como máximo.",
+    "ruleName": "Ponle a la regla un nombre de 1 a 50 caracteres, sin símbolos como * _ ~ ` | < > @ #.",
+    "webhookUrl": "Introduce una dirección de webhook que empiece por https://.",
+    "regex": "Este patrón no es una expresión regular válida.",
+    "regexUnsafe": "Este patrón podría tardar demasiado en ejecutarse. Simplifícalo.",
+    "cron": "Esta programación no es válida. Revisa la expresión cron.",
+    "color": "Introduce un color como #A3A6FF.",
+    "channel": "Este canal no se puede usar aquí. Elige otro."
   },
   "resources": {
     "notFound": "No encontrado",
@@ -19,10 +31,13 @@
     "limitReached": "Máximo de {{max}} {{resource}} por servidor",
     "createFailed": "Error al crear {{resource}}",
     "updateFailed": "Error al actualizar {{resource}}",
-    "deleteFailed": "Error al eliminar {{resource}}"
+    "deleteFailed": "Error al eliminar {{resource}}",
+    "nameTaken": "Este nombre ya está en uso. Elige otro.",
+    "duplicate": "Esto ya se ha añadido."
   },
   "server": {
-    "rateLimited": "Demasiadas solicitudes. Por favor, inténtelo más tarde."
+    "rateLimited": "Demasiadas solicitudes. Por favor, inténtelo más tarde.",
+    "internal": "Algo ha fallado por nuestra parte. Inténtalo de nuevo en un momento."
   },
   "bot": {
     "unreachable": "El bot no respondió. Comprueba Discord e inténtalo de nuevo.",
@@ -33,5 +48,15 @@
     "nothingToSend": "Todavía no hay nada que enviar.",
     "notAllowedNow": "Esto ya se hizo o no es posible ahora mismo.",
     "failed": "Discord no pudo completarlo. Inténtalo de nuevo."
+  },
+  "limits": {
+    "reached": "Has alcanzado el límite de {{max}}. Elimina primero algo que ya no necesites."
+  },
+  "giveaways": {
+    "noEntrants": "No participó nadie más, así que no queda nadie a quien elegir."
+  },
+  "welcome": {
+    "notEnabled": "Activa primero el mensaje de bienvenida.",
+    "noChannel": "Elige primero un canal para el mensaje de bienvenida."
   }
 }

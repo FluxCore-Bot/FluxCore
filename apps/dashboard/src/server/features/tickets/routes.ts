@@ -1,7 +1,8 @@
 import type { FastifyInstance } from "fastify";
-import { botFailureMessage, performBotTask } from "../../shared/botTasks.js";
+import { botFailure, performBotTask } from "../../shared/botTasks.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
 import { requireAuth, requireGuildAccess, requirePermission } from "../../shared/middleware.js";
+import { gone, invalidRequest, problem } from "../../shared/problem.js";
 import {
   getTicketSettings,
   upsertTicketSettings,
@@ -75,13 +76,13 @@ export function registerTicketRoutes(app: FastifyInstance): void {
       const { guildId, ticketId } = request.params as { guildId: string; ticketId: string };
       const id = parseIntParam(ticketId);
       if (id === null) {
-        reply.code(400).send({ error: "Invalid ticket ID" });
+        reply.code(400).send(invalidRequest("Invalid ticket ID"));
         return;
       }
 
       const ticket = await getTicketById(id);
       if (!ticket || ticket.guildId !== guildId) {
-        reply.code(404).send({ error: "Ticket not found" });
+        reply.code(404).send(gone("Ticket not found"));
         return;
       }
 
@@ -100,22 +101,22 @@ export function registerTicketRoutes(app: FastifyInstance): void {
       const { guildId, ticketId } = request.params as { guildId: string; ticketId: string };
       const id = parseIntParam(ticketId);
       if (id === null) {
-        reply.code(400).send({ error: "Invalid ticket ID" });
+        reply.code(400).send(invalidRequest("Invalid ticket ID"));
         return;
       }
 
       const ticket = await getTicketById(id);
       if (!ticket || ticket.guildId !== guildId) {
-        reply.code(404).send({ error: "Ticket not found" });
+        reply.code(404).send(gone("Ticket not found"));
         return;
       }
 
       if (ticket.status === "closed") {
-        reply.code(409).send(botFailureMessage(request, "notAllowedNow"));
+        reply.code(409).send(botFailure("notAllowedNow"));
         return;
       }
 
-      const done = await performBotTask(request, reply, {
+      const done = await performBotTask(reply, {
         type: "ticket.close",
         guildId,
         id,
@@ -214,7 +215,7 @@ export function registerTicketRoutes(app: FastifyInstance): void {
         });
         reply.code(201).send(panel);
       } catch {
-        reply.code(400).send({ error: "Failed to create panel" });
+        reply.code(400).send(problem("errors:server.internal", "Failed to create panel"));
       }
     },
   );
@@ -271,13 +272,13 @@ export function registerTicketRoutes(app: FastifyInstance): void {
       const { guildId, panelId } = request.params as { guildId: string; panelId: string };
       const id = parseIntParam(panelId);
       if (id === null) {
-        reply.code(400).send({ error: "Invalid panel ID" });
+        reply.code(400).send(invalidRequest("Invalid panel ID"));
         return;
       }
 
       const existing = await getTicketPanel(id);
       if (!existing || existing.guildId !== guildId) {
-        reply.code(404).send({ error: "Panel not found" });
+        reply.code(404).send(gone("Panel not found"));
         return;
       }
 
@@ -304,7 +305,7 @@ export function registerTicketRoutes(app: FastifyInstance): void {
       const { guildId, panelId } = request.params as { guildId: string; panelId: string };
       const id = parseIntParam(panelId);
       if (id === null) {
-        reply.code(400).send({ error: "Invalid panel ID" });
+        reply.code(400).send(invalidRequest("Invalid panel ID"));
         return;
       }
 
@@ -324,17 +325,17 @@ export function registerTicketRoutes(app: FastifyInstance): void {
       const { guildId, panelId } = request.params as { guildId: string; panelId: string };
       const id = parseIntParam(panelId);
       if (id === null) {
-        reply.code(400).send({ error: "Invalid panel ID" });
+        reply.code(400).send(invalidRequest("Invalid panel ID"));
         return;
       }
 
       const panel = await getTicketPanel(id);
       if (!panel || panel.guildId !== guildId) {
-        reply.code(404).send({ error: "Panel not found" });
+        reply.code(404).send(gone("Panel not found"));
         return;
       }
 
-      const done = await performBotTask(request, reply, { type: "ticketPanel.publish", guildId, id });
+      const done = await performBotTask(reply, { type: "ticketPanel.publish", guildId, id });
       if (done) reply.send({ success: true, ...done });
     },
   );

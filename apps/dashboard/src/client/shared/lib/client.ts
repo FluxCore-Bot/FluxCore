@@ -1,8 +1,10 @@
+import i18next from "i18next";
+
 export class ApiError extends Error {
   constructor(
     public status: number,
     message: string,
-    /** i18n key for the message, so the client can translate in the user's own language. */
+    /** Which problem it is; the message is its text in the user's language. */
     public errorKey?: string,
     /** Seconds to wait before retrying, from the Retry-After header. */
     public retryAfter?: number,
@@ -77,18 +79,23 @@ export async function apiFetch<T>(
     throw new ApiError(401, "Not authenticated");
   }
 
-  const data = await res.json();
+  if (!res.ok) throw await toApiError(res);
+  return (await res.json()) as T;
+}
 
-  if (!res.ok) {
-    const body: { error?: string; errorKey?: string } = data;
-    const retryAfter = Number(res.headers.get("retry-after"));
-    throw new ApiError(
-      res.status,
-      body.error || "Request failed",
-      body.errorKey,
-      Number.isFinite(retryAfter) && retryAfter > 0 ? retryAfter : undefined,
-    );
-  }
-
-  return data as T;
+/** What went wrong, in the language chosen in the dashboard. */
+export async function toApiError(res: Response): Promise<ApiError> {
+  // A proxy in front of the dashboard answers in HTML, not JSON.
+  const body: { error?: string; errorKey?: string; errorParams?: Record<string, string | number> } = await res
+    .json()
+    .catch(() => ({}));
+  const key = body.errorKey ?? (body.error ? undefined : "errors:server.internal");
+  const message = key && i18next.exists(key) ? i18next.t(key, body.errorParams) : body.error;
+  const retryAfter = Number(res.headers.get("retry-after"));
+  return new ApiError(
+    res.status,
+    message ?? "Request failed",
+    body.errorKey,
+    Number.isFinite(retryAfter) && retryAfter > 0 ? retryAfter : undefined,
+  );
 }

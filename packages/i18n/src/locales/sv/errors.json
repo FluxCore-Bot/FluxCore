@@ -7,11 +7,23 @@
     "noGuildPermission": "Ingen behörighet för denna server",
     "botNotInGuild": "Boten är inte på denna server",
     "insufficientPermissions": "Otillräckliga behörigheter",
-    "permissionsNotResolved": "Behörigheter kunde inte lösas"
+    "permissionsNotResolved": "Behörigheter kunde inte lösas",
+    "notYourself": "Du kan inte ändra din egen åtkomst.",
+    "ownerFixed": "Serverägaren har alltid full åtkomst.",
+    "ownerOnly": "Bara serverägaren kan göra detta."
   },
   "validation": {
     "invalidFormat": "Ogiltigt format för {{field}}",
-    "emptyMessage": "Skriv något först. Ett tomt meddelande kan inte skickas."
+    "emptyMessage": "Skriv något först. Ett tomt meddelande kan inte skickas.",
+    "invalidRequest": "Det gick inte. Ladda om sidan och försök sedan igen.",
+    "tooLong": "Texten är för lång. Använd högst {{max}} tecken.",
+    "ruleName": "Ge regeln ett namn på 1 till 50 tecken, utan symboler som * _ ~ ` | < > @ #.",
+    "webhookUrl": "Ange en webhook-adress som börjar med https://.",
+    "regex": "Det här mönstret är inte ett giltigt reguljärt uttryck.",
+    "regexUnsafe": "Det här mönstret kan ta för lång tid att köra. Gör det enklare.",
+    "cron": "Det här schemat är inte giltigt. Kontrollera cron-uttrycket.",
+    "color": "Ange en färg, till exempel #A3A6FF.",
+    "channel": "Den här kanalen kan inte användas här. Välj en annan."
   },
   "resources": {
     "notFound": "Hittades inte",
@@ -19,10 +31,13 @@
     "limitReached": "Maximalt {{max}} {{resource}} per server",
     "createFailed": "Misslyckades med att skapa {{resource}}",
     "updateFailed": "Misslyckades med att uppdatera {{resource}}",
-    "deleteFailed": "Misslyckades med att ta bort {{resource}}"
+    "deleteFailed": "Misslyckades med att ta bort {{resource}}",
+    "nameTaken": "Namnet används redan. Välj ett annat.",
+    "duplicate": "Detta har redan lagts till."
   },
   "server": {
-    "rateLimited": "För många förfrågningar. Försök igen senare."
+    "rateLimited": "För många förfrågningar. Försök igen senare.",
+    "internal": "Något gick fel hos oss. Försök igen om en liten stund."
   },
   "bot": {
     "unreachable": "Boten svarade inte. Kontrollera Discord och försök sedan igen.",
@@ -33,5 +48,15 @@
     "nothingToSend": "Det finns inget att skicka än.",
     "notAllowedNow": "Detta är redan gjort eller går inte just nu.",
     "failed": "Discord kunde inte slutföra detta. Försök igen."
+  },
+  "limits": {
+    "reached": "Du har nått gränsen på {{max}}. Ta först bort något du inte längre behöver."
+  },
+  "giveaways": {
+    "noEntrants": "Ingen annan deltog, så det finns ingen kvar att lotta fram."
+  },
+  "welcome": {
+    "notEnabled": "Aktivera välkomstmeddelandet först.",
+    "noChannel": "Välj först en kanal för välkomstmeddelandet."
   }
 }

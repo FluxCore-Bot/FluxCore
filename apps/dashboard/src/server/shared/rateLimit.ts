@@ -1,16 +1,8 @@
 import { createHash } from "node:crypto";
 import type { FastifyRequest } from "fastify";
-import { getTranslation, detectLanguage } from "@fluxcore/i18n/server";
+import { problem } from "./problem.js";
 
-/**
- * The i18n key for the 429 message. Already present in all 48 locales.
- */
 export const RATE_LIMITED_ERROR_KEY = "errors:server.rateLimited";
-
-/**
- * English text of RATE_LIMITED_ERROR_KEY, used when i18n cannot answer.
- */
-const RATE_LIMITED_FALLBACK = "Too many requests. Please try again later.";
 
 /**
  * Only the field this module reads. Declaring it locally rather than importing
@@ -49,35 +41,11 @@ export function rateLimitKey(request: FastifyRequest): string {
   return `ip:${request.ip}`;
 }
 
-/**
- * Build the 429 body.
- *
- * Resolves its own translator instead of using `request.t`: i18n attaches `t`
- * in a `preHandler` while this runs at `onRequest`, so `request.t` is undefined
- * here and calling it would throw — turning a 429 into a 500. Translation
- * failures degrade to English rather than propagating, so the limiter can never
- * be the thing that breaks a request.
- */
-export function rateLimitErrorResponse(
-  request: FastifyRequest,
-  context: RateLimitContext,
-): object {
-  let message = RATE_LIMITED_FALLBACK;
-  try {
-    const t = getTranslation(detectLanguage(request.headers["accept-language"]));
-    const translated = t(RATE_LIMITED_ERROR_KEY);
-    // i18next echoes the key back when the namespace is not loaded.
-    if (translated && translated !== RATE_LIMITED_ERROR_KEY) {
-      message = translated;
-    }
-  } catch {
-    // i18n not initialized yet (early startup, tests) — keep the fallback.
-  }
-
+/** Build the 429 body. */
+export function rateLimitErrorResponse(_request: FastifyRequest, context: RateLimitContext): object {
   return {
     statusCode: 429,
-    error: message,
-    errorKey: RATE_LIMITED_ERROR_KEY,
+    ...problem(RATE_LIMITED_ERROR_KEY, "Too many requests"),
     // Human-readable ("1 minute"), unlike the numeric-seconds Retry-After
     // header — named apart from it so the two are never conflated.
     retryAfterHuman: context.after,

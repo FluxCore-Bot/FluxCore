@@ -124,7 +124,7 @@ it("writes Serbian in Cyrillic throughout", () => {
   const latin = [...load("sr")].filter(
     ([key, text]) =>
       key !== "tempvoice:fields.templatePlaceholder" &&
-      /[a-z]{2}/i.test(text.replace(/\{[^}]*\}|https?:\S*|@everyone|\/[a-z]+/g, "").replace(names, "")),
+      /[a-z]{2}/i.test(text.replace(/\{[^}]*\}|https?:\S*|@everyone|\/[a-z]+|#[0-9A-F]{6}/g, "").replace(names, "")),
   );
   expect(latin).toEqual([]);
 });

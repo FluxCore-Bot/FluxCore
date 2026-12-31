@@ -31,6 +31,7 @@ import {
 } from "@fluxcore/systems/actions/constants";
 import type { ActionEventType, ActionType, RuleStep } from "@fluxcore/systems/actions/types";
 import { channelExistsInGuild } from "../../shared/discordApi.js";
+import { gone, invalidRequest, problem, type Problem } from "../../shared/problem.js";
 import { logger } from "@fluxcore/utils";
 
 const validEventTypes = new Set(Object.keys(EVENT_TYPES));
@@ -72,11 +73,11 @@ function getNestedValue(obj: Record<string, unknown>, path: string): unknown {
  * Undo-delete and Duplicate paths without revalidating, and the API is reachable
  * by any script.
  *
- * Returns an error string, or null when the action is valid.
+ * Returns what is wrong, or null when the action is valid.
  */
-function validateActionConfig(action: { type: string; [key: string]: unknown }): string | null {
+function validateActionConfig(action: { type: string; [key: string]: unknown }): Problem | null {
   if (!validActionTypes.has(action.type)) {
-    return `Invalid action type: ${action.type}`;
+    return invalidRequest(`Invalid action type: ${action.type}`);
   }
 
   for (const field of ACTION_TYPE_FIELDS[action.type as ActionType] ?? []) {
@@ -87,7 +88,7 @@ function validateActionConfig(action: { type: string; [key: string]: unknown }):
       value === null ||
       (typeof value === "string" && value.trim() === "")
     ) {
-      return `${action.type}: ${field.label} is required`;
+      return problem("rules:ruleList.misconfiguredHint", `${action.type}: ${field.label} is required`);
     }
   }
 
@@ -96,10 +97,10 @@ function validateActionConfig(action: { type: string; [key: string]: unknown }):
     try {
       const url = new URL(webhook!.url!);
       if (url.protocol !== "https:") {
-        return "Webhook URL must use HTTPS";
+        return problem("errors:validation.webhookUrl", "Webhook URL must use HTTPS");
       }
     } catch {
-      return "Invalid webhook URL";
+      return problem("errors:validation.webhookUrl", "Invalid webhook URL");
     }
   }
 
@@ -117,17 +118,17 @@ const SNOWFLAKE = /^\d{17,20}$/;
  * can never match anything, so the rule silently never fires, and unknown keys
  * accumulate in the database forever.
  */
-function validateConditions(conditions: RuleRequestBody["conditions"]): string | null {
+function validateConditions(conditions: RuleRequestBody["conditions"]): Problem | null {
   if (conditions === undefined) return null;
   if (typeof conditions !== "object" || conditions === null || Array.isArray(conditions)) {
-    return "Conditions must be an object";
+    return invalidRequest("Conditions must be an object");
   }
   for (const [key, value] of Object.entries(conditions)) {
     if (!CONDITION_KEYS.has(key)) {
-      return `Unknown condition: ${key}`;
+      return invalidRequest(`Unknown condition: ${key}`);
     }
     if (!Array.isArray(value) || value.some((v) => typeof v !== "string" || !SNOWFLAKE.test(v))) {
-      return `${key} must be a list of Discord IDs (17-20 digits)`;
+      return invalidRequest(`${key} must be a list of Discord IDs (17-20 digits)`);
     }
   }
   return null;
@@ -135,22 +136,22 @@ function validateConditions(conditions: RuleRequestBody["conditions"]): string |
 
 /**
  * Validates rule request body fields shared between create and update.
- * Returns an error string if validation fails, or null if valid.
+ * Returns what is wrong, or null if valid.
  */
 function validateRuleBody(
   body: RuleRequestBody,
   options: { requireName: boolean; requireActions: boolean },
-): string | null {
+): Problem | null {
   if (options.requireName) {
     if (!body.name || typeof body.name !== "string") {
-      return "Name is required (max 50 chars)";
+      return problem("errors:validation.ruleName", "Name is required (max 50 chars)");
     }
     if (!isSafeRuleName(body.name)) {
-      return "Name must be 1-50 characters and cannot contain markdown, mention syntax, or invisible characters";
+      return problem("errors:validation.ruleName", "Name must be 1-50 characters and cannot contain markdown, mention syntax, or invisible characters");
     }
   } else if (body.name !== undefined) {
     if (typeof body.name !== "string" || !isSafeRuleName(body.name)) {
-      return "Name must be 1-50 characters and cannot contain markdown, mention syntax, or invisible characters";
+      return problem("errors:validation.ruleName", "Name must be 1-50 characters and cannot contain markdown, mention syntax, or invisible characters");
     }
   }
 
@@ -159,20 +160,20 @@ function validateRuleBody(
 
   if (options.requireActions) {
     if (!body.eventType || !validEventTypes.has(body.eventType)) {
-      return "Invalid event type";
+      return problem("rules:validation.noEventType", "Invalid event type");
     }
     if (!Array.isArray(body.actions) || body.actions.length === 0) {
-      return "At least one action is required";
+      return problem("rules:form.atLeastOneAction", "At least one action is required");
     }
   } else {
     if (body.eventType && !validEventTypes.has(body.eventType)) {
-      return "Invalid event type";
+      return problem("rules:validation.noEventType", "Invalid event type");
     }
   }
 
   if (body.actions) {
     if (body.actions.length > MAX_ACTIONS_PER_RULE) {
-      return `Max ${MAX_ACTIONS_PER_RULE} actions per rule`;
+      return problem("errors:limits.reached", `Max ${MAX_ACTIONS_PER_RULE} actions per rule`, { max: MAX_ACTIONS_PER_RULE });
     }
     for (const action of body.actions) {
       const actionError = validateActionConfig(action);
@@ -182,11 +183,11 @@ function validateRuleBody(
 
   if (body.steps?.length) {
     if (body.steps.length > 10) {
-      return "Max 10 steps per rule";
+      return problem("errors:limits.reached", "Max 10 steps per rule", { max: 10 });
     }
     const conditionCount = body.steps.filter((s) => s.type === "condition").length;
     if (conditionCount > 3) {
-      return "Max 3 condition steps per rule";
+      return problem("errors:limits.reached", "Max 3 condition steps per rule", { max: 3 });
     }
     // The bot runs the step graph in preference to the flat action list
     // (executor.ts), so validating only `actions` would leave the path that
@@ -195,7 +196,7 @@ function validateRuleBody(
       if (step.type !== "action") continue;
       const action = step.action as { type: string; [key: string]: unknown } | undefined;
       if (!action || typeof action.type !== "string") {
-        return `Step ${step.id} is missing an action`;
+        return problem("rules:ruleList.misconfiguredHint", `Step ${step.id} is missing an action`);
       }
       const actionError = validateActionConfig(action);
       if (actionError) return actionError;
@@ -328,14 +329,14 @@ export function registerActionRoutes(app: FastifyInstance): void {
 
       const error = validateRuleBody(body, { requireName: true, requireActions: true });
       if (error) {
-        reply.code(400).send({ error });
+        reply.code(400).send(error);
         return;
       }
 
       const settings = await fetchGuildSettings(guildId);
       const count = await countRules(guildId);
       if (count >= settings.maxRules) {
-        reply.code(400).send({ error: `Rule limit reached (${settings.maxRules})` });
+        reply.code(400).send(problem("errors:limits.reached", `Rule limit reached (${settings.maxRules})`, { max: settings.maxRules }));
         return;
       }
 
@@ -362,7 +363,7 @@ export function registerActionRoutes(app: FastifyInstance): void {
         // with a generic client message that told the user nothing they could
         // act on.
         if (typeof err === "object" && err !== null && "code" in err && err.code === "P2002") {
-          reply.code(409).send({ error: "A rule with that name already exists" });
+          reply.code(409).send(problem("errors:resources.nameTaken", "A rule with that name already exists"));
           return;
         }
         throw err;
@@ -397,7 +398,7 @@ export function registerActionRoutes(app: FastifyInstance): void {
 
       const error = validateRuleBody(body, { requireName: false, requireActions: false });
       if (error) {
-        reply.code(400).send({ error });
+        reply.code(400).send(error);
         return;
       }
 
@@ -425,14 +426,14 @@ export function registerActionRoutes(app: FastifyInstance): void {
       } catch (err) {
         const code = (err as { code?: string }).code;
         if (code === "P2025") {
-          reply.code(404).send({ error: "Rule not found" });
+          reply.code(404).send(gone("Rule not found"));
           return;
         }
         logger.error(
           `Failed to update action rule ${ruleId} in guild ${guildId}`,
           err instanceof Error ? err : new Error(String(err)),
         );
-        reply.code(500).send({ error: "Failed to update rule" });
+        reply.code(500).send(problem("errors:server.internal", "Failed to update rule"));
       }
     },
   );
@@ -506,17 +507,17 @@ export function registerActionRoutes(app: FastifyInstance): void {
         body.ruleIds.length === 0 ||
         !body.action
       ) {
-        reply.code(400).send({ error: "ruleIds and action are required" });
+        reply.code(400).send(invalidRequest("ruleIds and action are required"));
         return;
       }
 
       if (body.ruleIds.length > MAX_BULK_RULE_IDS) {
-        reply.code(400).send({ error: `Max ${MAX_BULK_RULE_IDS} rules per bulk operation` });
+        reply.code(400).send(problem("errors:limits.reached", `Max ${MAX_BULK_RULE_IDS} rules per bulk operation`, { max: MAX_BULK_RULE_IDS }));
         return;
       }
 
       if (!["enable", "disable", "delete"].includes(body.action)) {
-        reply.code(400).send({ error: "Invalid action" });
+        reply.code(400).send(invalidRequest("Invalid action"));
         return;
       }
 
@@ -624,13 +625,13 @@ export function registerActionRoutes(app: FastifyInstance): void {
 
       const maxRules = body.maxRules ?? current.maxRules;
       if (typeof maxRules !== "number" || maxRules < 1 || maxRules > 100) {
-        reply.code(400).send({ error: "maxRules must be 1-100" });
+        reply.code(400).send(invalidRequest("maxRules must be 1-100"));
         return;
       }
 
       if (body.logChannelId) {
         if (!(await channelExistsInGuild(guildId, body.logChannelId))) {
-          reply.code(400).send({ error: "Invalid log channel" });
+          reply.code(400).send(problem("errors:validation.channel", "Invalid log channel"));
           return;
         }
       }

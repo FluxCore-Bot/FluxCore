@@ -37,7 +37,7 @@ log of the changes made to them.
   additionally need **Manage Roles**; the Audit Log tab needs **View Audit
   Log**.
 - **You cannot grant a permission you do not hold.** An admin who is not the
-  server owner is stopped with *Cannot grant permissions you don't have* when
+  server owner is stopped with *You can't grant a permission you don't have yourself.* when
   a role they create or edit contains a permission missing from their own
   set. The server owner is exempt.
 
@@ -109,8 +109,7 @@ access to every module regardless of the roles that exist.
   side. Give the role a **Name** (up to 32 characters) and a **Color** and press
   **Create**: it has no permissions yet and is selected for you to fill in. A
   name already used by another role in the server is rejected. A server is
-  capped at 25 dashboard roles; past that, creation fails with *Role limit
-  reached (max 25)*.
+  capped at 25 dashboard roles; past that, creation fails with *You have reached the limit of 25. Delete one you no longer need first.*.
 - **Quick Add from Preset** (in the same panel) — creates a role with a fixed
   name, colour and permission set in one click. **Moderator** holds every
   Moderation permission plus View Logs, Manage Config for logging, View and

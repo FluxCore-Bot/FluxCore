@@ -2,6 +2,7 @@ import type { FastifyInstance } from "fastify";
 import { performBotTask } from "../../shared/botTasks.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
 import { requireAuth, requireGuildAccess, requirePermission } from "../../shared/middleware.js";
+import { gone, invalidRequest } from "../../shared/problem.js";
 import {
   getSuggestionSettings,
   upsertSuggestionSettings,
@@ -105,11 +106,11 @@ export function registerSuggestionRoutes(app: FastifyInstance): void {
 
       const suggestionId = parseInt(id, 10);
       if (!Number.isFinite(suggestionId) || suggestionId < 1) {
-        reply.code(400).send({ error: "Invalid suggestion ID" });
+        reply.code(400).send(invalidRequest("Invalid suggestion ID"));
         return;
       }
 
-      const done = await performBotTask(request, reply, {
+      const done = await performBotTask(reply, {
         type: "suggestion.setStatus",
         guildId,
         id: suggestionId,
@@ -138,13 +139,13 @@ export function registerSuggestionRoutes(app: FastifyInstance): void {
       const { guildId, id } = request.params as { guildId: string; id: string };
       const suggestionId = parseInt(id, 10);
       if (!Number.isFinite(suggestionId) || suggestionId < 1) {
-        reply.code(400).send({ error: "Invalid suggestion ID" });
+        reply.code(400).send(invalidRequest("Invalid suggestion ID"));
         return;
       }
 
       const deleted = await deleteSuggestion(suggestionId, guildId);
       if (!deleted) {
-        reply.code(404).send({ error: "Suggestion not found" });
+        reply.code(404).send(gone("Suggestion not found"));
         return;
       }
 

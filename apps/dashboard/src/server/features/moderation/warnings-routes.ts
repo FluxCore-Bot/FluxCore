@@ -16,9 +16,9 @@ import {
   removePunishment,
 } from "@fluxcore/systems/warnings/config";
 import { MAX_REASON_LENGTH, VALID_ESCALATION_ACTIONS } from "@fluxcore/systems/warnings/constants";
-import { botFailureMessage } from "../../shared/botTasks.js";
 import { createDashboardAuditLog } from "../../shared/permissions.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
+import { gone, invalidRequest, problem } from "../../shared/problem.js";
 
 function parseIntParam(value: string): number | null {
   const n = parseInt(value, 10);
@@ -107,12 +107,12 @@ export function registerWarningRoutes(app: FastifyInstance): void {
       const { guildId, warningId } = request.params as { guildId: string; warningId: string };
       const id = parseIntParam(warningId);
       if (id === null) {
-        reply.code(400).send({ error: "Invalid warning ID" });
+        reply.code(400).send(invalidRequest("Invalid warning ID"));
         return;
       }
       const warning = await getWarningById(id, guildId);
       if (!warning) {
-        reply.code(404).send(botFailureMessage(request, "notFound"));
+        reply.code(404).send(gone("Warning not found"));
         return;
       }
       await deleteWarning(id, guildId);
@@ -223,7 +223,7 @@ export function registerWarningRoutes(app: FastifyInstance): void {
         const punishment = await addPunishment(guildId, body.threshold, body.action, body.duration);
         reply.code(201).send(punishment);
       } catch {
-        reply.code(400).send({ error: "A punishment at this threshold already exists" });
+        reply.code(400).send(problem("errors:resources.duplicate", "A punishment at this threshold already exists"));
       }
     },
   );
@@ -245,7 +245,7 @@ export function registerWarningRoutes(app: FastifyInstance): void {
       const { guildId, id } = request.params as { guildId: string; id: string };
       const punishmentId = parseIntParam(id);
       if (punishmentId === null) {
-        reply.code(400).send({ error: "Invalid punishment ID" });
+        reply.code(400).send(invalidRequest("Invalid punishment ID"));
         return;
       }
       await removePunishment(punishmentId, guildId);

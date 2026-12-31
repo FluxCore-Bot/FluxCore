@@ -7,11 +7,23 @@
     "noGuildPermission": "Nicio permisiune pentru acest server",
     "botNotInGuild": "Botul nu se află pe acest server",
     "insufficientPermissions": "Permisiuni insuficiente",
-    "permissionsNotResolved": "Permisiunile nu au fost rezolvate"
+    "permissionsNotResolved": "Permisiunile nu au fost rezolvate",
+    "notYourself": "Nu îți poți modifica propriul acces.",
+    "ownerFixed": "Proprietarul serverului are întotdeauna acces complet.",
+    "ownerOnly": "Doar proprietarul serverului poate face asta."
   },
   "validation": {
     "invalidFormat": "Format invalid pentru {{field}}",
-    "emptyMessage": "Scrie mai întâi ceva. Un mesaj gol nu poate fi trimis."
+    "emptyMessage": "Scrie mai întâi ceva. Un mesaj gol nu poate fi trimis.",
+    "invalidRequest": "Nu a funcționat. Reîncarcă pagina, apoi încearcă din nou.",
+    "tooLong": "Textul este prea lung. Numărul maxim de caractere este {{max}}.",
+    "ruleName": "Dă-i regulii un nume de 1 până la 50 de caractere, fără simboluri precum * _ ~ ` | < > @ #.",
+    "webhookUrl": "Introdu o adresă de webhook care începe cu https://.",
+    "regex": "Acest tipar nu este o expresie regulată validă.",
+    "regexUnsafe": "Rularea acestui tipar ar putea dura prea mult. Simplifică-l.",
+    "cron": "Această programare nu este validă. Verifică expresia cron.",
+    "color": "Introdu o culoare, de exemplu #A3A6FF.",
+    "channel": "Acest canal nu poate fi folosit aici. Alege altul."
   },
   "resources": {
     "notFound": "Nu a fost găsit",
@@ -19,10 +31,13 @@
     "limitReached": "Maximum de {{max}} {{resource}} per server",
     "createFailed": "Crearea {{resource}} a eșuat",
     "updateFailed": "Actualizarea {{resource}} a eșuat",
-    "deleteFailed": "Ștergerea {{resource}} a eșuat"
+    "deleteFailed": "Ștergerea {{resource}} a eșuat",
+    "nameTaken": "Acest nume este deja folosit. Alege altul.",
+    "duplicate": "Acest element a fost deja adăugat."
   },
   "server": {
-    "rateLimited": "Prea multe solicitări. Te rugăm să încerci din nou mai târziu."
+    "rateLimited": "Prea multe solicitări. Te rugăm să încerci din nou mai târziu.",
+    "internal": "Ceva nu a mers bine la noi. Încearcă din nou peste câteva momente."
   },
   "bot": {
     "unreachable": "Botul nu a răspuns. Verifică Discord, apoi încearcă din nou.",
@@ -33,5 +48,15 @@
     "nothingToSend": "Încă nu este nimic de trimis.",
     "notAllowedNow": "S-a făcut deja sau nu este posibil acum.",
     "failed": "Discord nu a putut finaliza acțiunea. Încearcă din nou."
+  },
+  "limits": {
+    "reached": "Ai atins limita de {{max}}. Șterge mai întâi ceva de care nu mai ai nevoie."
+  },
+  "giveaways": {
+    "noEntrants": "Nu a mai participat nimeni altcineva, așa că nu a mai rămas nimeni de extras."
+  },
+  "welcome": {
+    "notEnabled": "Activează mai întâi mesajul de bun venit.",
+    "noChannel": "Alege mai întâi un canal pentru mesajul de bun venit."
   }
 }

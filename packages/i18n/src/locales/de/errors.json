@@ -7,11 +7,23 @@
     "noGuildPermission": "Keine Berechtigung für diesen Server",
     "botNotInGuild": "Bot ist nicht auf diesem Server",
     "insufficientPermissions": "Unzureichende Berechtigungen",
-    "permissionsNotResolved": "Berechtigungen nicht aufgelöst"
+    "permissionsNotResolved": "Berechtigungen nicht aufgelöst",
+    "notYourself": "Sie können Ihren eigenen Zugriff nicht ändern.",
+    "ownerFixed": "Der Serverbesitzer hat immer vollen Zugriff.",
+    "ownerOnly": "Das kann nur der Serverbesitzer tun."
   },
   "validation": {
     "invalidFormat": "Ungültiges Format für {{field}}",
-    "emptyMessage": "Schreiben Sie zuerst etwas. Eine leere Nachricht kann nicht gesendet werden."
+    "emptyMessage": "Schreiben Sie zuerst etwas. Eine leere Nachricht kann nicht gesendet werden.",
+    "invalidRequest": "Das hat nicht geklappt. Laden Sie die Seite neu und versuchen Sie es dann erneut.",
+    "tooLong": "Der Text ist zu lang. Verwenden Sie höchstens {{max}} Zeichen.",
+    "ruleName": "Geben Sie der Regel einen Namen mit 1 bis 50 Zeichen, ohne Sonderzeichen wie * _ ~ ` | < > @ #.",
+    "webhookUrl": "Geben Sie eine Webhook-Adresse ein, die mit https:// beginnt.",
+    "regex": "Dieses Muster ist kein gültiger regulärer Ausdruck.",
+    "regexUnsafe": "Die Prüfung dieses Musters könnte zu lange dauern. Vereinfachen Sie es.",
+    "cron": "Dieser Zeitplan ist ungültig. Prüfen Sie den Cron-Ausdruck.",
+    "color": "Geben Sie eine Farbe wie #A3A6FF ein.",
+    "channel": "Dieser Kanal kann hier nicht verwendet werden. Wählen Sie einen anderen."
   },
   "resources": {
     "notFound": "Nicht gefunden",
@@ -19,10 +31,13 @@
     "limitReached": "Maximal {{max}} {{resource}} pro Server",
     "createFailed": "{{resource}} konnte nicht erstellt werden",
     "updateFailed": "{{resource}} konnte nicht aktualisiert werden",
-    "deleteFailed": "{{resource}} konnte nicht gelöscht werden"
+    "deleteFailed": "{{resource}} konnte nicht gelöscht werden",
+    "nameTaken": "Dieser Name wird bereits verwendet. Wählen Sie einen anderen.",
+    "duplicate": "Das wurde bereits hinzugefügt."
   },
   "server": {
-    "rateLimited": "Zu viele Anfragen. Bitte versuchen Sie es später erneut."
+    "rateLimited": "Zu viele Anfragen. Bitte versuchen Sie es später erneut.",
+    "internal": "Bei uns ist etwas schiefgelaufen. Versuchen Sie es gleich noch einmal."
   },
   "bot": {
     "unreachable": "Der Bot hat nicht geantwortet. Prüfen Sie Discord und versuchen Sie es dann erneut.",
@@ -33,5 +48,15 @@
     "nothingToSend": "Es gibt noch nichts zu senden.",
     "notAllowedNow": "Das wurde bereits erledigt oder ist gerade nicht möglich.",
     "failed": "Discord konnte das nicht abschließen. Versuchen Sie es erneut."
+  },
+  "limits": {
+    "reached": "Das Limit von {{max}} ist erreicht. Löschen Sie zuerst etwas, das Sie nicht mehr brauchen."
+  },
+  "giveaways": {
+    "noEntrants": "Sonst hat niemand teilgenommen, daher kann niemand mehr ausgelost werden."
+  },
+  "welcome": {
+    "notEnabled": "Aktivieren Sie zuerst die Willkommensnachricht.",
+    "noChannel": "Wählen Sie zuerst einen Kanal für die Willkommensnachricht."
   }
 }

@@ -3,6 +3,7 @@ import { withDocs } from "../../shared/openapi-schemas.js";
 import safeRegex from "safe-regex";
 import { requireAuth, requireGuildAccess, requirePermission } from "../../shared/middleware.js";
 import { rateLimits } from "../../shared/rateLimit.js";
+import { gone, invalidRequest, problem, type Problem } from "../../shared/problem.js";
 import {
   getCustomCommands,
   getCustomCommandCount,
@@ -15,17 +16,17 @@ import { TRIGGER_TYPES } from "@fluxcore/systems/customCommands/constants";
 
 const MAX_REGEX_LENGTH = 200;
 
-function validateRegexPattern(pattern: string): string | null {
+function validateRegexPattern(pattern: string): Problem | null {
   if (pattern.length > MAX_REGEX_LENGTH) {
-    return `Regex pattern too long (max ${MAX_REGEX_LENGTH} chars)`;
+    return problem("errors:validation.tooLong", `Regex pattern too long (max ${MAX_REGEX_LENGTH} chars)`, { max: MAX_REGEX_LENGTH });
   }
   try {
     new RegExp(pattern, "i");
   } catch {
-    return "Invalid regex pattern";
+    return problem("errors:validation.regex", "Invalid regex pattern");
   }
   if (!safeRegex(pattern)) {
-    return "Unsafe regex pattern (catastrophic backtracking risk)";
+    return problem("errors:validation.regexUnsafe", "Unsafe regex pattern (catastrophic backtracking risk)");
   }
   return null;
 }
@@ -126,9 +127,7 @@ export function registerCustomCommandRoutes(app: FastifyInstance): void {
       // Check guild limit
       const count = await getCustomCommandCount(guildId);
       if (count >= MAX_COMMANDS_PER_GUILD) {
-        reply.code(400).send({
-          error: `Maximum of ${MAX_COMMANDS_PER_GUILD} custom commands per guild`,
-        });
+        reply.code(400).send(problem("errors:limits.reached", `Maximum of ${MAX_COMMANDS_PER_GUILD} custom commands per guild`, { max: MAX_COMMANDS_PER_GUILD }));
         return;
       }
 
@@ -136,7 +135,7 @@ export function registerCustomCommandRoutes(app: FastifyInstance): void {
       if (body.triggerType === "regex") {
         const err = validateRegexPattern(body.name);
         if (err) {
-          reply.code(400).send({ error: err });
+          reply.code(400).send(err);
           return;
         }
       }
@@ -159,7 +158,7 @@ export function registerCustomCommandRoutes(app: FastifyInstance): void {
         });
         reply.code(201).send(command);
       } catch {
-        reply.code(400).send({ error: "A command with this name already exists" });
+        reply.code(400).send(problem("errors:resources.nameTaken", "A command with this name already exists"));
       }
     },
   );
@@ -224,7 +223,7 @@ export function registerCustomCommandRoutes(app: FastifyInstance): void {
       const { guildId, id } = request.params as { guildId: string; id: string };
       const commandId = parseIntParam(id);
       if (commandId === null) {
-        reply.code(400).send({ error: "Invalid command ID" });
+        reply.code(400).send(invalidRequest("Invalid command ID"));
         return;
       }
 
@@ -245,14 +244,14 @@ export function registerCustomCommandRoutes(app: FastifyInstance): void {
       if (body.triggerType === "regex" && body.name) {
         const err = validateRegexPattern(body.name);
         if (err) {
-          reply.code(400).send({ error: err });
+          reply.code(400).send(err);
           return;
         }
       }
 
       const updated = await updateCustomCommand(commandId, guildId, body);
       if (!updated) {
-        reply.code(404).send({ error: "Command not found" });
+        reply.code(404).send(gone("Command not found"));
         return;
       }
 
@@ -271,13 +270,13 @@ export function registerCustomCommandRoutes(app: FastifyInstance): void {
       const { guildId, id } = request.params as { guildId: string; id: string };
       const commandId = parseIntParam(id);
       if (commandId === null) {
-        reply.code(400).send({ error: "Invalid command ID" });
+        reply.code(400).send(invalidRequest("Invalid command ID"));
         return;
       }
 
       const deleted = await deleteCustomCommand(commandId, guildId);
       if (!deleted) {
-        reply.code(404).send({ error: "Command not found" });
+        reply.code(404).send(gone("Command not found"));
         return;
       }
 

@@ -358,6 +358,10 @@
       "types": "./dist/scheduled-messages/cron.d.ts",
       "import": "./dist/scheduled-messages/cron.js"
     },
+    "./scheduled-messages/constants": {
+      "types": "./dist/scheduled-messages/constants.d.ts",
+      "import": "./dist/scheduled-messages/constants.js"
+    },
     "./scheduled-messages/persistence": {
       "types": "./dist/scheduled-messages/persistence.d.ts",
       "import": "./dist/scheduled-messages/persistence.js"

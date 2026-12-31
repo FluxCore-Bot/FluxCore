@@ -7,11 +7,23 @@
     "noGuildPermission": "Walang pahintulot para sa guild na ito",
     "botNotInGuild": "Hindi kasali ang bot sa guild na ito",
     "insufficientPermissions": "Hindi sapat ang mga pahintulot",
-    "permissionsNotResolved": "Hindi na-resolve ang mga pahintulot"
+    "permissionsNotResolved": "Hindi na-resolve ang mga pahintulot",
+    "notYourself": "Hindi mo mababago ang sarili mong access.",
+    "ownerFixed": "Laging may ganap na access ang may-ari ng server.",
+    "ownerOnly": "Ang may-ari lang ng server ang makakagawa nito."
   },
   "validation": {
     "invalidFormat": "Hindi wastong format para sa {{field}}",
-    "emptyMessage": "Magsulat muna. Hindi maipapadala ang walang lamang mensahe."
+    "emptyMessage": "Magsulat muna. Hindi maipapadala ang walang lamang mensahe.",
+    "invalidRequest": "Hindi ito gumana. I-reload ang page, saka subukan muli.",
+    "tooLong": "Masyadong mahaba ito. Gumamit ng hanggang {{max}} character lang.",
+    "ruleName": "Bigyan ang panuntunan ng pangalang may 1 hanggang 50 character, nang walang simbolo gaya ng * _ ~ ` | < > @ #.",
+    "webhookUrl": "Maglagay ng webhook address na nagsisimula sa https://.",
+    "regex": "Hindi wastong regular expression (regex) ang pattern na ito.",
+    "regexUnsafe": "Maaaring masyadong matagal patakbuhin ang pattern na ito. Gawin itong mas simple.",
+    "cron": "Hindi wasto ang iskedyul na ito. Tingnan ang cron expression.",
+    "color": "Maglagay ng kulay gaya ng #A3A6FF.",
+    "channel": "Hindi magagamit dito ang channel na ito. Pumili ng iba."
   },
   "resources": {
     "notFound": "Hindi nahanap",
@@ -19,10 +31,13 @@
     "limitReached": "Maximum na {{max}} {{resource}} bawat guild",
     "createFailed": "Hindi nagawa ang {{resource}}",
     "updateFailed": "Hindi na-update ang {{resource}}",
-    "deleteFailed": "Hindi nabura ang {{resource}}"
+    "deleteFailed": "Hindi nabura ang {{resource}}",
+    "nameTaken": "Ginagamit na ang pangalang ito. Pumili ng iba.",
+    "duplicate": "Naidagdag na ito."
   },
   "server": {
-    "rateLimited": "Napakaraming kahilingan. Pakisubukan muli mamaya."
+    "rateLimited": "Napakaraming kahilingan. Pakisubukan muli mamaya.",
+    "internal": "Nagkaproblema sa panig namin. Subukan muli maya-maya."
   },
   "bot": {
     "unreachable": "Hindi sumagot ang bot. Tingnan ang Discord, saka subukan muli.",
@@ -33,5 +48,15 @@
     "nothingToSend": "Wala pang maipapadala.",
     "notAllowedNow": "Nagawa na ito, o hindi posible sa ngayon.",
     "failed": "Hindi ito natapos ng Discord. Subukan muli."
+  },
+  "limits": {
+    "reached": "Naabot mo na ang limitasyong {{max}}. Magbura muna ng isang hindi mo na kailangan."
+  },
+  "giveaways": {
+    "noEntrants": "Walang ibang sumali, kaya wala nang mabubunot."
+  },
+  "welcome": {
+    "notEnabled": "I-on muna ang mensahe ng pagbati.",
+    "noChannel": "Pumili muna ng channel para sa mensahe ng pagbati."
   }
 }

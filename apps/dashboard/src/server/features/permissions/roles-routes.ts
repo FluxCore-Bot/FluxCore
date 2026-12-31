@@ -17,6 +17,7 @@ import {
   safeParsePermissions,
 } from "../../shared/permissions.js";
 import { deleteDashboardRoleWithAudit } from "../../shared/dashboardRoleDelete.js";
+import { gone, invalidRequest, problem } from "../../shared/problem.js";
 
 const MAX_ROLES_PER_GUILD = 25;
 const MAX_PERMISSIONS_PER_ROLE = 100;
@@ -113,20 +114,20 @@ export function registerDashboardRoleRoutes(app: FastifyInstance): void {
       // Validate role count
       const count = await prisma.dashboardRole.count({ where: { guildId } });
       if (count >= MAX_ROLES_PER_GUILD) {
-        reply.code(400).send({ error: `Role limit reached (max ${MAX_ROLES_PER_GUILD})` });
+        reply.code(400).send(problem("errors:limits.reached", `Role limit reached (max ${MAX_ROLES_PER_GUILD})`, { max: MAX_ROLES_PER_GUILD }));
         return;
       }
 
       // Validate color
       if (body.color && !COLOR_REGEX.test(body.color)) {
-        reply.code(400).send({ error: "Invalid color format (use #RRGGBB)" });
+        reply.code(400).send(problem("errors:validation.color", "Invalid color format (use #RRGGBB)"));
         return;
       }
 
       // Validate permissions
       for (const perm of body.permissions) {
         if (!isValidPermissionKey(perm)) {
-          reply.code(400).send({ error: `Invalid permission key: ${perm}` });
+          reply.code(400).send(invalidRequest(`Invalid permission key: ${perm}`));
           return;
         }
       }
@@ -137,7 +138,7 @@ export function registerDashboardRoleRoutes(app: FastifyInstance): void {
         for (const perm of body.permissions) {
           if (!matchPermission(userPerms, perm)) {
             reply.code(403).send({
-              error: "Cannot grant permissions you don't have",
+              ...problem("permissions:roleEditor.cannotGrantTooltip", "Cannot grant permissions you don't have"),
               permission: perm,
             });
             return;
@@ -189,7 +190,7 @@ export function registerDashboardRoleRoutes(app: FastifyInstance): void {
           updatedAt: role.updatedAt,
         });
       } catch {
-        reply.code(400).send({ error: "A role with this name already exists" });
+        reply.code(400).send(problem("errors:resources.nameTaken", "A role with this name already exists"));
       }
     },
   );
@@ -235,19 +236,19 @@ export function registerDashboardRoleRoutes(app: FastifyInstance): void {
 
       const existing = await prisma.dashboardRole.findUnique({ where: { id: roleId } });
       if (!existing || existing.guildId !== guildId) {
-        reply.code(404).send({ error: "Role not found" });
+        reply.code(404).send(gone("Role not found"));
         return;
       }
 
       if (body.color !== undefined && body.color && !COLOR_REGEX.test(body.color)) {
-        reply.code(400).send({ error: "Invalid color format (use #RRGGBB)" });
+        reply.code(400).send(problem("errors:validation.color", "Invalid color format (use #RRGGBB)"));
         return;
       }
 
       if (body.permissions) {
         for (const perm of body.permissions) {
           if (!isValidPermissionKey(perm)) {
-            reply.code(400).send({ error: `Invalid permission key: ${perm}` });
+            reply.code(400).send(invalidRequest(`Invalid permission key: ${perm}`));
             return;
           }
         }
@@ -258,7 +259,7 @@ export function registerDashboardRoleRoutes(app: FastifyInstance): void {
           for (const perm of body.permissions) {
             if (!matchPermission(userPerms, perm)) {
               reply.code(403).send({
-                error: "Cannot grant permissions you don't have",
+                ...problem("permissions:roleEditor.cannotGrantTooltip", "Cannot grant permissions you don't have"),
                 permission: perm,
               });
               return;
@@ -277,7 +278,7 @@ export function registerDashboardRoleRoutes(app: FastifyInstance): void {
         for (const perm of existingPerms) {
           if (!matchPermission(userPerms, perm)) {
             reply.code(403).send({
-              error: "Cannot make a role default unless you hold all of its permissions",
+              ...problem("permissions:roleEditor.cannotGrantTooltip", "Cannot make a role default unless you hold all of its permissions"),
               permission: perm,
             });
             return;
@@ -322,7 +323,7 @@ export function registerDashboardRoleRoutes(app: FastifyInstance): void {
           updatedAt: role.updatedAt,
         });
       } catch {
-        reply.code(400).send({ error: "A role with this name already exists" });
+        reply.code(400).send(problem("errors:resources.nameTaken", "A role with this name already exists"));
       }
     },
   );
@@ -347,7 +348,7 @@ export function registerDashboardRoleRoutes(app: FastifyInstance): void {
 
       const existing = await prisma.dashboardRole.findUnique({ where: { id: roleId } });
       if (!existing || existing.guildId !== guildId) {
-        reply.code(404).send({ error: "Role not found" });
+        reply.code(404).send(gone("Role not found"));
         return;
       }
 
@@ -388,7 +389,7 @@ export function registerDashboardRoleRoutes(app: FastifyInstance): void {
 
       const role = await prisma.dashboardRole.findUnique({ where: { id: roleId } });
       if (!role || role.guildId !== guildId) {
-        reply.code(404).send({ error: "Role not found" });
+        reply.code(404).send(gone("Role not found"));
         return;
       }
 
@@ -436,7 +437,7 @@ export function registerDashboardRoleRoutes(app: FastifyInstance): void {
 
       const role = await prisma.dashboardRole.findUnique({ where: { id: roleId } });
       if (!role || role.guildId !== guildId) {
-        reply.code(404).send({ error: "Role not found" });
+        reply.code(404).send(gone("Role not found"));
         return;
       }
 
@@ -445,7 +446,7 @@ export function registerDashboardRoleRoutes(app: FastifyInstance): void {
       // could hand themselves an existing Full Admin role.
       if (!request.resolvedPermissions?.isOwner) {
         if (userId === session.userId) {
-          reply.code(403).send({ error: "Cannot assign a role to yourself" });
+          reply.code(403).send(problem("errors:permissions.notYourself", "Cannot assign a role to yourself"));
           return;
         }
 
@@ -454,7 +455,7 @@ export function registerDashboardRoleRoutes(app: FastifyInstance): void {
         for (const perm of rolePerms) {
           if (!matchPermission(callerPerms, perm)) {
             reply.code(403).send({
-              error: "Cannot grant permissions you don't have",
+              ...problem("permissions:roleEditor.cannotGrantTooltip", "Cannot grant permissions you don't have"),
               permission: perm,
             });
             return;
@@ -491,7 +492,7 @@ export function registerDashboardRoleRoutes(app: FastifyInstance): void {
           createdAt: assignment.createdAt,
         });
       } catch {
-        reply.code(400).send({ error: "User already has this role" });
+        reply.code(400).send(problem("errors:resources.duplicate", "User already has this role"));
       }
     },
   );
@@ -523,7 +524,7 @@ export function registerDashboardRoleRoutes(app: FastifyInstance): void {
         include: { role: true },
       });
       if (!assignment) {
-        reply.code(404).send({ error: "Assignment not found" });
+        reply.code(404).send(gone("Assignment not found"));
         return;
       }
 
@@ -587,13 +588,13 @@ export function registerDashboardRoleRoutes(app: FastifyInstance): void {
 
       const preset = ROLE_PRESETS[presetKey];
       if (!preset) {
-        reply.code(400).send({ error: "Unknown preset" });
+        reply.code(400).send(invalidRequest("Unknown preset"));
         return;
       }
 
       const count = await prisma.dashboardRole.count({ where: { guildId } });
       if (count >= MAX_ROLES_PER_GUILD) {
-        reply.code(400).send({ error: `Role limit reached (max ${MAX_ROLES_PER_GUILD})` });
+        reply.code(400).send(problem("errors:limits.reached", `Role limit reached (max ${MAX_ROLES_PER_GUILD})`, { max: MAX_ROLES_PER_GUILD }));
         return;
       }
 
@@ -603,7 +604,7 @@ export function registerDashboardRoleRoutes(app: FastifyInstance): void {
         for (const perm of preset.permissions) {
           if (!matchPermission(userPerms, perm)) {
             reply.code(403).send({
-              error: "Cannot create preset with permissions you don't have",
+              ...problem("permissions:roleEditor.cannotGrantTooltip", "Cannot create preset with permissions you don't have"),
               permission: perm,
             });
             return;
@@ -649,7 +650,7 @@ export function registerDashboardRoleRoutes(app: FastifyInstance): void {
           updatedAt: role.updatedAt,
         });
       } catch {
-        reply.code(400).send({ error: `A role named "${preset.name}" already exists` });
+        reply.code(400).send(problem("errors:resources.nameTaken", `A role named "${preset.name}" already exists`));
       }
     },
   );

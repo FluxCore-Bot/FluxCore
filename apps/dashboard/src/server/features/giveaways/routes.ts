@@ -3,6 +3,7 @@ import { performBotTask } from "../../shared/botTasks.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
 import { requireAuth, requireGuildAccess, requirePermission } from "../../shared/middleware.js";
 import { rateLimits } from "../../shared/rateLimit.js";
+import { gone, invalidRequest, problem } from "../../shared/problem.js";
 import {
   createGiveaway,
   getGiveaway,
@@ -88,9 +89,7 @@ export function registerGiveawayRoutes(app: FastifyInstance): void {
       // Check active giveaway limit
       const activeCount = await getActiveGiveawayCount(guildId);
       if (activeCount >= MAX_ACTIVE_GIVEAWAYS) {
-        reply.code(400).send({
-          error: `Maximum of ${MAX_ACTIVE_GIVEAWAYS} active giveaways reached`,
-        });
+        reply.code(400).send(problem("errors:limits.reached", `Maximum of ${MAX_ACTIVE_GIVEAWAYS} active giveaways reached`, { max: MAX_ACTIVE_GIVEAWAYS }));
         return;
       }
 
@@ -124,22 +123,22 @@ export function registerGiveawayRoutes(app: FastifyInstance): void {
       const { guildId, id } = request.params as { guildId: string; id: string };
       const giveawayId = parseIntParam(id);
       if (giveawayId === null) {
-        reply.code(400).send({ error: "Invalid giveaway ID" });
+        reply.code(400).send(invalidRequest("Invalid giveaway ID"));
         return;
       }
 
       const giveaway = await getGiveaway(giveawayId, guildId);
       if (!giveaway) {
-        reply.code(404).send({ error: "Giveaway not found" });
+        reply.code(404).send(gone("Giveaway not found"));
         return;
       }
 
       if (giveaway.ended) {
-        reply.code(400).send({ error: "Giveaway has already ended" });
+        reply.code(400).send(problem("errors:bot.notAllowedNow", "Giveaway has already ended"));
         return;
       }
 
-      const done = await performBotTask(request, reply, { type: "giveaway.end", guildId, id: giveawayId });
+      const done = await performBotTask(reply, { type: "giveaway.end", guildId, id: giveawayId });
       if (done) reply.send({ ...(await getGiveaway(giveawayId, guildId)), warning: done.warning });
     },
   );
@@ -155,27 +154,27 @@ export function registerGiveawayRoutes(app: FastifyInstance): void {
       const { guildId, id } = request.params as { guildId: string; id: string };
       const giveawayId = parseIntParam(id);
       if (giveawayId === null) {
-        reply.code(400).send({ error: "Invalid giveaway ID" });
+        reply.code(400).send(invalidRequest("Invalid giveaway ID"));
         return;
       }
 
       const giveaway = await getGiveaway(giveawayId, guildId);
       if (!giveaway) {
-        reply.code(404).send({ error: "Giveaway not found" });
+        reply.code(404).send(gone("Giveaway not found"));
         return;
       }
 
       if (!giveaway.ended) {
-        reply.code(400).send({ error: "Giveaway has not ended yet" });
+        reply.code(400).send(problem("errors:bot.notAllowedNow", "Giveaway has not ended yet"));
         return;
       }
 
       if (rerollWinners(giveaway).length === 0) {
-        reply.code(400).send({ error: "No eligible entrants remaining for reroll" });
+        reply.code(400).send(problem("errors:giveaways.noEntrants", "No eligible entrants remaining for reroll"));
         return;
       }
 
-      const done = await performBotTask(request, reply, { type: "giveaway.reroll", guildId, id: giveawayId });
+      const done = await performBotTask(reply, { type: "giveaway.reroll", guildId, id: giveawayId });
       if (done) reply.send({ ...(await getGiveaway(giveawayId, guildId)), warning: done.warning });
     },
   );

@@ -63,8 +63,7 @@ that.
 
 A number from 1 to 100 — the ceiling on how many automation rules this server
 may have. At the ceiling, the rules you already have keep running, but a new
-one is refused: the dashboard reports *Rule limit reached* with the limit in
-brackets, and `/actions create` replies that the server has reached its
+one is refused: the dashboard says *You have reached the limit of N*, and `/actions create` replies that the server has reached its
 maximum and an existing rule must be deleted first. Lowering the number below
 the number of rules you already have deletes nothing; it only stops you adding
 more. A value outside 1–100 is explained under the field and cannot be

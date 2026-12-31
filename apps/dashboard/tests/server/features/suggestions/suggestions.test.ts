@@ -65,7 +65,6 @@ const { registerSuggestionRoutes } = await import("../../../../src/server/featur
 
 async function buildApp() {
   const app = Fastify({ logger: false });
-  app.decorateRequest("t", (key: string) => key);
   await app.register(fastifyCookie);
   registerSuggestionRoutes(app);
   await app.ready();

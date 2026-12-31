@@ -7,11 +7,23 @@
     "noGuildPermission": "Không có quyền cho máy chủ này",
     "botNotInGuild": "Bot không ở trong máy chủ này",
     "insufficientPermissions": "Quyền hạn không đủ",
-    "permissionsNotResolved": "Quyền hạn chưa được xác định"
+    "permissionsNotResolved": "Quyền hạn chưa được xác định",
+    "notYourself": "Bạn không thể thay đổi quyền truy cập của chính mình.",
+    "ownerFixed": "Chủ máy chủ luôn có toàn quyền truy cập.",
+    "ownerOnly": "Chỉ chủ máy chủ mới có thể làm việc này."
   },
   "validation": {
     "invalidFormat": "Định dạng không hợp lệ cho {{field}}",
-    "emptyMessage": "Hãy viết gì đó trước. Không thể gửi tin nhắn trống."
+    "emptyMessage": "Hãy viết gì đó trước. Không thể gửi tin nhắn trống.",
+    "invalidRequest": "Không thực hiện được. Hãy tải lại trang rồi thử lại.",
+    "tooLong": "Nội dung quá dài. Hãy dùng tối đa {{max}} ký tự.",
+    "ruleName": "Hãy đặt tên quy tắc dài từ 1 đến 50 ký tự, không chứa các ký hiệu như * _ ~ ` | < > @ #.",
+    "webhookUrl": "Hãy nhập địa chỉ webhook bắt đầu bằng https://.",
+    "regex": "Mẫu này không phải là biểu thức chính quy (regex) hợp lệ.",
+    "regexUnsafe": "Mẫu này có thể mất quá nhiều thời gian để chạy. Hãy làm cho nó đơn giản hơn.",
+    "cron": "Lịch trình này không hợp lệ. Hãy kiểm tra biểu thức Cron.",
+    "color": "Hãy nhập một màu, ví dụ #A3A6FF.",
+    "channel": "Không thể dùng kênh này ở đây. Hãy chọn kênh khác."
   },
   "resources": {
     "notFound": "Không tìm thấy",
@@ -19,10 +31,13 @@
     "limitReached": "Tối đa {{max}} {{resource}} mỗi máy chủ",
     "createFailed": "Tạo {{resource}} thất bại",
     "updateFailed": "Cập nhật {{resource}} thất bại",
-    "deleteFailed": "Xóa {{resource}} thất bại"
+    "deleteFailed": "Xóa {{resource}} thất bại",
+    "nameTaken": "Tên này đã được sử dụng. Hãy chọn tên khác.",
+    "duplicate": "Mục này đã được thêm trước đó."
   },
   "server": {
-    "rateLimited": "Quá nhiều yêu cầu. Vui lòng thử lại sau."
+    "rateLimited": "Quá nhiều yêu cầu. Vui lòng thử lại sau.",
+    "internal": "Đã xảy ra lỗi ở phía chúng tôi. Hãy thử lại sau giây lát."
   },
   "bot": {
     "unreachable": "Bot không phản hồi. Hãy kiểm tra Discord rồi thử lại.",
@@ -33,5 +48,15 @@
     "nothingToSend": "Chưa có gì để gửi.",
     "notAllowedNow": "Việc này đã được thực hiện hoặc hiện không thể thực hiện.",
     "failed": "Discord không thể hoàn tất việc này. Hãy thử lại."
+  },
+  "limits": {
+    "reached": "Bạn đã đạt giới hạn {{max}}. Trước tiên, hãy xóa bớt một mục không còn cần đến."
+  },
+  "giveaways": {
+    "noEntrants": "Không có ai khác tham gia nên không còn ai để chọn."
+  },
+  "welcome": {
+    "notEnabled": "Trước tiên, hãy bật tin nhắn chào mừng.",
+    "noChannel": "Trước tiên, hãy chọn kênh cho tin nhắn chào mừng."
   }
 }

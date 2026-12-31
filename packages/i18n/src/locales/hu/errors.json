@@ -7,11 +7,23 @@
     "noGuildPermission": "Nincs jogosultságod ehhez a szerverhez",
     "botNotInGuild": "A bot nincs ezen a szerveren",
     "insufficientPermissions": "Nincs elegendő jogosultságod",
-    "permissionsNotResolved": "A jogosultságokat nem sikerült megállapítani"
+    "permissionsNotResolved": "A jogosultságokat nem sikerült megállapítani",
+    "notYourself": "A saját hozzáférésedet nem módosíthatod.",
+    "ownerFixed": "A szerver tulajdonosának mindig teljes hozzáférése van.",
+    "ownerOnly": "Ezt csak a szerver tulajdonosa teheti meg."
   },
   "validation": {
     "invalidFormat": "Érvénytelen formátum: {{field}}",
-    "emptyMessage": "Előbb írj valamit. Üres üzenetet nem lehet elküldeni."
+    "emptyMessage": "Előbb írj valamit. Üres üzenetet nem lehet elküldeni.",
+    "invalidRequest": "Ez nem sikerült. Töltsd újra az oldalt, majd próbáld újra.",
+    "tooLong": "Ez túl hosszú. A karakterek megengedett száma legfeljebb {{max}}.",
+    "ruleName": "Adj a szabálynak 1–50 karakteres nevet, az ilyen jelek nélkül: * _ ~ ` | < > @ #.",
+    "webhookUrl": "Adj meg egy webhookcímet, amely így kezdődik: https://.",
+    "regex": "Ez a minta nem érvényes reguláris kifejezés.",
+    "regexUnsafe": "Ennek a mintának a futtatása túl sokáig tarthat. Egyszerűsítsd.",
+    "cron": "Ez az ütemezés nem érvényes. Ellenőrizd a cron-kifejezést.",
+    "color": "Adj meg egy színt, például: #A3A6FF.",
+    "channel": "Ez a csatorna itt nem használható. Válassz másikat."
   },
   "resources": {
     "notFound": "Nem található",
@@ -19,10 +31,13 @@
     "limitReached": "Elérted a szerverenkénti korlátot ({{resource}}): {{max}}",
     "createFailed": "Nem sikerült létrehozni: {{resource}}",
     "updateFailed": "Nem sikerült frissíteni: {{resource}}",
-    "deleteFailed": "Nem sikerült törölni: {{resource}}"
+    "deleteFailed": "Nem sikerült törölni: {{resource}}",
+    "nameTaken": "Ez a név már foglalt. Válassz másikat.",
+    "duplicate": "Ezt már hozzáadták."
   },
   "server": {
-    "rateLimited": "Túl sok kérés. Próbáld újra később."
+    "rateLimited": "Túl sok kérés. Próbáld újra később.",
+    "internal": "Nálunk hiba történt. Próbáld újra egy kis idő múlva."
   },
   "bot": {
     "unreachable": "A bot nem válaszolt. Nézd meg a Discordot, majd próbáld újra.",
@@ -33,5 +48,15 @@
     "nothingToSend": "Még nincs mit elküldeni.",
     "notAllowedNow": "Ez már megtörtént, vagy most nem lehetséges.",
     "failed": "A Discord nem tudta ezt végrehajtani. Próbáld újra."
+  },
+  "limits": {
+    "reached": "Elérted a korlátot: {{max}}. Előbb törölj valamit, amire már nincs szükséged."
+  },
+  "giveaways": {
+    "noEntrants": "Senki más nem jelentkezett, így nincs kit kisorsolni."
+  },
+  "welcome": {
+    "notEnabled": "Előbb kapcsold be az üdvözlő üzenetet.",
+    "noChannel": "Előbb válassz csatornát az üdvözlő üzenethez."
   }
 }

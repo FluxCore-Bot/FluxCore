@@ -3,6 +3,7 @@ import { getMemberHistory } from "@fluxcore/systems/moderation/history";
 import { requireAuth, requireGuildAccess } from "../../shared/middleware.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
 import { hasPermission } from "../../shared/permissions.js";
+import { problem } from "../../shared/problem.js";
 
 export function registerHistoryRoutes(app: FastifyInstance): void {
   // GET everything on record about one member
@@ -33,10 +34,7 @@ export function registerHistoryRoutes(app: FastifyInstance): void {
         security: can("security.events.view"),
       };
       if (!Object.values(access).includes(true)) {
-        reply.code(403).send({
-          error: request.t("errors:permissions.insufficientPermissions"),
-          errorKey: "errors:permissions.insufficientPermissions",
-        });
+        reply.code(403).send(problem("errors:permissions.insufficientPermissions", "Insufficient permissions"));
         return;
       }
       reply.send(await getMemberHistory(guildId, userId, access));

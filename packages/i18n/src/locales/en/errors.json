@@ -7,11 +7,23 @@
     "noGuildPermission": "No permission for this guild",
     "botNotInGuild": "Bot is not in this guild",
     "insufficientPermissions": "Insufficient permissions",
-    "permissionsNotResolved": "Permissions not resolved"
+    "permissionsNotResolved": "Permissions not resolved",
+    "notYourself": "You can't change your own access.",
+    "ownerFixed": "The server owner always has full access.",
+    "ownerOnly": "Only the server owner can do this."
   },
   "validation": {
     "invalidFormat": "Invalid format for {{field}}",
-    "emptyMessage": "Write something first. An empty message can't be sent."
+    "emptyMessage": "Write something first. An empty message can't be sent.",
+    "invalidRequest": "That didn't work. Reload the page, then try again.",
+    "tooLong": "This is too long. Use {{max}} characters or fewer.",
+    "ruleName": "Give the rule a name of 1 to 50 characters, without symbols such as * _ ~ ` | < > @ #.",
+    "webhookUrl": "Enter a webhook address that starts with https://.",
+    "regex": "This pattern isn't a valid regular expression.",
+    "regexUnsafe": "This pattern could take too long to run. Make it simpler.",
+    "cron": "This schedule isn't valid. Check the cron expression.",
+    "color": "Enter a color such as #A3A6FF.",
+    "channel": "This channel can't be used here. Choose another one."
   },
   "resources": {
     "notFound": "Not found",
@@ -19,10 +31,13 @@
     "limitReached": "Maximum of {{max}} {{resource}} per guild",
     "createFailed": "Failed to create {{resource}}",
     "updateFailed": "Failed to update {{resource}}",
-    "deleteFailed": "Failed to delete {{resource}}"
+    "deleteFailed": "Failed to delete {{resource}}",
+    "nameTaken": "This name is already in use. Choose another one.",
+    "duplicate": "This has already been added."
   },
   "server": {
-    "rateLimited": "Too many requests. Please try again later."
+    "rateLimited": "Too many requests. Please try again later.",
+    "internal": "Something went wrong on our side. Try again in a moment."
   },
   "bot": {
     "unreachable": "The bot didn't answer. Check Discord, then try again.",
@@ -33,5 +48,15 @@
     "nothingToSend": "There's nothing to send yet.",
     "notAllowedNow": "This was already done, or isn't possible right now.",
     "failed": "Discord couldn't complete this. Try again."
+  },
+  "limits": {
+    "reached": "You have reached the limit of {{max}}. Delete one you no longer need first."
+  },
+  "giveaways": {
+    "noEntrants": "Nobody else entered, so there is no one left to draw."
+  },
+  "welcome": {
+    "notEnabled": "Turn on the welcome message first.",
+    "noChannel": "Choose a channel for the welcome message first."
   }
 }

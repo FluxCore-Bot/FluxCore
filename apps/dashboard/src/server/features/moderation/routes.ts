@@ -12,6 +12,7 @@ import {
 import { VALID_MOD_ACTIONS, MAX_REASON_LENGTH, CASES_PER_PAGE } from "@fluxcore/systems/moderation/constants";
 import { createDashboardAuditLog } from "../../shared/permissions.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
+import { gone, invalidRequest, problem } from "../../shared/problem.js";
 
 function parseIntParam(value: string): number | null {
   const n = parseInt(value, 10);
@@ -53,14 +54,14 @@ export function registerModerationRoutes(app: FastifyInstance): void {
       const limit = query.limit ? parseInt(query.limit, 10) : CASES_PER_PAGE;
 
       if (query.action && !VALID_MOD_ACTIONS.includes(query.action as (typeof VALID_MOD_ACTIONS)[number])) {
-        reply.code(400).send({ error: "Invalid action filter" });
+        reply.code(400).send(invalidRequest("Invalid action filter"));
         return;
       }
 
       const from = parseDateParam(query.from);
       const to = parseDateParam(query.to);
       if (from === null || to === null) {
-        reply.code(400).send({ error: "Invalid date filter" });
+        reply.code(400).send(invalidRequest("Invalid date filter"));
         return;
       }
 
@@ -109,13 +110,13 @@ export function registerModerationRoutes(app: FastifyInstance): void {
       const { guildId, caseId } = request.params as { guildId: string; caseId: string };
       const caseIdNum = parseIntParam(caseId);
       if (caseIdNum === null) {
-        reply.code(400).send({ error: "Invalid case ID" });
+        reply.code(400).send(invalidRequest("Invalid case ID"));
         return;
       }
 
       const modCase = await getModCaseById(caseIdNum, guildId);
       if (!modCase) {
-        reply.code(404).send({ error: "Case not found" });
+        reply.code(404).send(gone("Case not found"));
         return;
       }
 
@@ -149,13 +150,13 @@ export function registerModerationRoutes(app: FastifyInstance): void {
 
       const caseIdNum = parseIntParam(caseId);
       if (caseIdNum === null) {
-        reply.code(400).send({ error: "Invalid case ID" });
+        reply.code(400).send(invalidRequest("Invalid case ID"));
         return;
       }
 
       const reason = body.reason.trim();
       if (!reason) {
-        reply.code(400).send({ error: "A reason is required" });
+        reply.code(400).send(problem("moderation:editDialog.required", "A reason is required"));
         return;
       }
 
@@ -164,7 +165,7 @@ export function registerModerationRoutes(app: FastifyInstance): void {
         editorId: request.session!.userId,
       });
       if (!updated) {
-        reply.code(404).send({ error: "Case not found" });
+        reply.code(404).send(gone("Case not found"));
         return;
       }
       reply.send(updated);
@@ -188,20 +189,18 @@ export function registerModerationRoutes(app: FastifyInstance): void {
       const { guildId, caseId } = request.params as { guildId: string; caseId: string };
       const caseIdNum = parseIntParam(caseId);
       if (caseIdNum === null) {
-        reply.code(400).send({ error: "Invalid case ID" });
+        reply.code(400).send(invalidRequest("Invalid case ID"));
         return;
       }
 
       const modCase = await getModCaseById(caseIdNum, guildId);
       const result = await deleteModCase(caseIdNum, guildId);
       if (result === "not_found") {
-        reply.code(404).send({ error: "Case not found" });
+        reply.code(404).send(gone("Case not found"));
         return;
       }
       if (result === "active_tempban") {
-        reply.code(409).send({
-          error: "This tempban is still active. Deleting its case would make the ban permanent.",
-        });
+        reply.code(409).send(problem("moderation:deleteDialog.blockedDesc", "This tempban is still active. Deleting its case would make the ban permanent."));
         return;
       }
 

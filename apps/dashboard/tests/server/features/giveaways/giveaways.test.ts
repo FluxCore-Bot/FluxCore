@@ -98,7 +98,6 @@ import { registerGiveawayRoutes } from "../../../../src/server/features/giveaway
 
 async function buildApp() {
   const app = Fastify();
-  app.decorateRequest("t", (key: string) => key);
   await app.register(fastifyCookie, { secret: "test-secret" });
   registerGiveawayRoutes(app);
   await app.ready();

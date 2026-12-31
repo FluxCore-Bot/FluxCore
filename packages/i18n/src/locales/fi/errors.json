@@ -7,11 +7,23 @@
     "noGuildPermission": "Ei oikeuksia tälle palvelimelle",
     "botNotInGuild": "Botti ei ole tällä palvelimella",
     "insufficientPermissions": "Riittämättömät oikeudet",
-    "permissionsNotResolved": "Oikeuksia ei voitu selvittää"
+    "permissionsNotResolved": "Oikeuksia ei voitu selvittää",
+    "notYourself": "Et voi muuttaa omia käyttöoikeuksiasi.",
+    "ownerFixed": "Palvelimen omistajalla on aina täysi pääsy.",
+    "ownerOnly": "Vain palvelimen omistaja voi tehdä tämän."
   },
   "validation": {
     "invalidFormat": "Virheellinen muoto: {{field}}",
-    "emptyMessage": "Kirjoita ensin jotain. Tyhjää viestiä ei voi lähettää."
+    "emptyMessage": "Kirjoita ensin jotain. Tyhjää viestiä ei voi lähettää.",
+    "invalidRequest": "Tämä ei onnistunut. Lataa sivu uudelleen ja yritä sitten uudestaan.",
+    "tooLong": "Teksti on liian pitkä. Käytä enintään {{max}} merkkiä.",
+    "ruleName": "Anna säännölle 1–50 merkin pituinen nimi ilman symboleja, kuten * _ ~ ` | < > @ #.",
+    "webhookUrl": "Anna webhook-osoite, jonka alussa on https://.",
+    "regex": "Tämä kuvio ei ole kelvollinen säännöllinen lauseke.",
+    "regexUnsafe": "Tämän kuvion suorittaminen voi kestää liian kauan. Yksinkertaista sitä.",
+    "cron": "Tämä ajastus ei kelpaa. Tarkista cron-lauseke.",
+    "color": "Anna väri, esimerkiksi #A3A6FF.",
+    "channel": "Tätä kanavaa ei voi käyttää tässä. Valitse toinen kanava."
   },
   "resources": {
     "notFound": "Ei löytynyt",
@@ -19,10 +31,13 @@
     "limitReached": "Enintään {{max}} {{resource}} per palvelin",
     "createFailed": "Luominen epäonnistui: {{resource}}",
     "updateFailed": "Päivittäminen epäonnistui: {{resource}}",
-    "deleteFailed": "Poistaminen epäonnistui: {{resource}}"
+    "deleteFailed": "Poistaminen epäonnistui: {{resource}}",
+    "nameTaken": "Nimi on jo käytössä. Valitse toinen nimi.",
+    "duplicate": "Tämä on jo lisätty."
   },
   "server": {
-    "rateLimited": "Liian monta pyyntöä. Yritä myöhemmin uudelleen."
+    "rateLimited": "Liian monta pyyntöä. Yritä myöhemmin uudelleen.",
+    "internal": "Jokin meni pieleen meidän päässämme. Yritä hetken kuluttua uudelleen."
   },
   "bot": {
     "unreachable": "Botti ei vastannut. Tarkista Discord ja yritä sitten uudelleen.",
@@ -33,5 +48,15 @@
     "nothingToSend": "Mitään lähetettävää ei vielä ole.",
     "notAllowedNow": "Tämä on jo tehty tai ei ole juuri nyt mahdollista.",
     "failed": "Discord ei voinut suorittaa tätä. Yritä uudelleen."
+  },
+  "limits": {
+    "reached": "Enimmäismäärä ({{max}}) on täynnä. Poista ensin jotain, mitä et enää tarvitse."
+  },
+  "giveaways": {
+    "noEntrants": "Kukaan muu ei osallistunut, joten arvottavia ei ole jäljellä."
+  },
+  "welcome": {
+    "notEnabled": "Ota ensin tervetuloviesti käyttöön.",
+    "noChannel": "Valitse ensin kanava tervetuloviestille."
   }
 }

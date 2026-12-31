@@ -1,39 +1,14 @@
-import type { FastifyInstance, FastifyRequest } from "fastify";
+import type { FastifyInstance } from "fastify";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
-import {
-  initServerI18n,
-  getTranslation,
-  detectLanguage,
-  localesPath,
-} from "@fluxcore/i18n/server";
+import { localesPath } from "@fluxcore/i18n/server";
 import { supportedLanguageCodes } from "@fluxcore/i18n";
-import type { TFunction } from "i18next";
 import { withDocs } from "./openapi-schemas.js";
 import { rateLimits } from "./rateLimit.js";
+import { gone } from "./problem.js";
 
-declare module "fastify" {
-  interface FastifyRequest {
-    t: TFunction;
-    lng: string;
-  }
-}
-
-/**
- * Initialize server-side i18n and register:
- * 1. A preHandler that attaches `t()` and `lng` to every request
- * 2. A public endpoint `GET /api/i18n/:lng/:ns` to serve translation files
- */
-export async function registerI18n(app: FastifyInstance): Promise<void> {
-  await initServerI18n();
-
-  // Attach translation function to every request based on Accept-Language
-  app.addHook("preHandler", async (request: FastifyRequest) => {
-    const acceptLang = request.headers["accept-language"];
-    request.lng = detectLanguage(acceptLang);
-    request.t = getTranslation(request.lng);
-  });
-
+/** Serves the translations to the dashboard, which does all the translating. */
+export function registerI18n(app: FastifyInstance): void {
   // Serve translation files for the client
   app.get<{
     Params: { lng: string; ns: string };
@@ -67,7 +42,7 @@ export async function registerI18n(app: FastifyInstance): Promise<void> {
 
     // Validate language and namespace
     if (!supportedLanguageCodes.includes(lng)) {
-      reply.code(404).send({ error: "Unsupported language" });
+      reply.code(404).send(gone("Unsupported language"));
       return;
     }
 
@@ -78,7 +53,7 @@ export async function registerI18n(app: FastifyInstance): Promise<void> {
       "suggestions", "starboard", "giveaways", "landing",
     ];
     if (!allowedNamespaces.includes(ns)) {
-      reply.code(404).send({ error: "Unknown namespace" });
+      reply.code(404).send(gone("Unknown namespace"));
       return;
     }
 
@@ -108,7 +83,7 @@ export async function registerI18n(app: FastifyInstance): Promise<void> {
           .header("Cache-Control", cacheControl)
           .send(fallback);
       } catch {
-        reply.code(404).send({ error: "Translation not found" });
+        reply.code(404).send(gone("Translation not found"));
       }
     }
   });

@@ -7,11 +7,23 @@
     "noGuildPermission": "Sellel serveril puudub luba",
     "botNotInGuild": "Bot pole sellel serveril",
     "insufficientPermissions": "Ebapiisavad õigused",
-    "permissionsNotResolved": "Õiguseid ei lahendatud"
+    "permissionsNotResolved": "Õiguseid ei lahendatud",
+    "notYourself": "Sa ei saa iseenda juurdepääsu muuta.",
+    "ownerFixed": "Serveri omanikul on alati täielik juurdepääs.",
+    "ownerOnly": "Seda saab teha ainult serveri omanik."
   },
   "validation": {
     "invalidFormat": "Vigane vorming väljal {{field}}",
-    "emptyMessage": "Kirjuta kõigepealt midagi. Tühja sõnumit ei saa saata."
+    "emptyMessage": "Kirjuta kõigepealt midagi. Tühja sõnumit ei saa saata.",
+    "invalidRequest": "See ei õnnestunud. Laadi leht uuesti ja proovi siis veel kord.",
+    "tooLong": "Tekst on liiga pikk. Kasuta kuni {{max}} tähemärki.",
+    "ruleName": "Anna reeglile 1 kuni 50 märgi pikkune nimi ilma sümboliteta nagu * _ ~ ` | < > @ #.",
+    "webhookUrl": "Sisesta webhooki aadress, mille alguses on https://.",
+    "regex": "See muster ei ole kehtiv regulaaravaldis.",
+    "regexUnsafe": "Selle mustri käitamine võib liiga kaua aega võtta. Tee see lihtsamaks.",
+    "cron": "See ajakava ei kehti. Kontrolli cron-avaldist.",
+    "color": "Sisesta värv, näiteks #A3A6FF.",
+    "channel": "Seda kanalit ei saa siin kasutada. Vali mõni teine."
   },
   "resources": {
     "notFound": "Ei leitud",
@@ -19,10 +31,13 @@
     "limitReached": "Maksimaalselt {{max}} {{resource}} serveri kohta",
     "createFailed": "{{resource}} loomine ebaõnnestus",
     "updateFailed": "{{resource}} uuendamine ebaõnnestus",
-    "deleteFailed": "{{resource}} kustutamine ebaõnnestus"
+    "deleteFailed": "{{resource}} kustutamine ebaõnnestus",
+    "nameTaken": "See nimi on juba kasutusel. Vali mõni teine.",
+    "duplicate": "See on juba lisatud."
   },
   "server": {
-    "rateLimited": "Liiga palju päringuid. Palun proovi hiljem uuesti."
+    "rateLimited": "Liiga palju päringuid. Palun proovi hiljem uuesti.",
+    "internal": "Meie poolel läks midagi valesti. Proovi hetke pärast uuesti."
   },
   "bot": {
     "unreachable": "Bot ei vastanud. Vaata Discordi ja proovi siis uuesti.",
@@ -33,5 +48,15 @@
     "nothingToSend": "Pole veel midagi saata.",
     "notAllowedNow": "See on juba tehtud või pole praegu võimalik.",
     "failed": "Discord ei saanud seda lõpule viia. Proovi uuesti."
+  },
+  "limits": {
+    "reached": "Piirarv ({{max}}) on täis. Kustuta kõigepealt midagi, mida sa enam ei vaja."
+  },
+  "giveaways": {
+    "noEntrants": "Keegi teine ei osalenud, seega pole enam kedagi loosida."
+  },
+  "welcome": {
+    "notEnabled": "Lülita kõigepealt tervitussõnum sisse.",
+    "noChannel": "Vali kõigepealt tervitussõnumi jaoks kanal."
   }
 }
