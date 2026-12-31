@@ -10,6 +10,7 @@ import {
 import { supportedLanguageCodes } from "@fluxcore/i18n";
 import type { TFunction } from "i18next";
 import { withDocs } from "./openapi-schemas.js";
+import { rateLimits } from "./rateLimit.js";
 
 declare module "fastify" {
   interface FastifyRequest {
@@ -39,6 +40,7 @@ export async function registerI18n(app: FastifyInstance): Promise<void> {
   }>(
     "/api/i18n/:lng/:ns",
     {
+      config: rateLimits.translations,
       schema: withDocs(
         {
           params: {
