@@ -44,6 +44,9 @@
     "typecheck": {
       "dependsOn": ["^build"]
     },
+    "@fluxcore/database#typecheck": {
+      "dependsOn": ["^build", "build"]
+    },
     "test": {
       "dependsOn": ["^build"]
     },

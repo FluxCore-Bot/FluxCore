@@ -1,0 +1,87 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  # Every commit on main gets its own result; on a pull request only the latest matters.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  # A throwaway database that exists only for the length of a job.
+  DATABASE_URL: postgresql://fluxcore_test:fluxcore_test@localhost:5432/fluxcore_test
+
+jobs:
+  typecheck:
+    name: types & build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: pnpm/action-setup@v5
+        with:
+          version: 10.34.5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm turbo run build typecheck
+
+  tests:
+    name: ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      # One failing suite should not hide the result of the other.
+      fail-fast: false
+      matrix:
+        include:
+          - name: unit tests
+            task: test
+          - name: integration tests
+            task: test:integration
+    services:
+      postgres:
+        image: postgres:18-alpine
+        env:
+          POSTGRES_USER: fluxcore_test
+          POSTGRES_PASSWORD: fluxcore_test
+          POSTGRES_DB: fluxcore_test
+        ports:
+          - 127.0.0.1:5432:5432
+        options: >-
+          --health-cmd "pg_isready -U fluxcore_test"
+          --health-interval 3s
+          --health-timeout 3s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Every package with tests runs them
+        # packages/config had tests that no command ever ran, and four were failing.
+        run: |
+          for dir in apps/*/ packages/*/; do
+            if [ -d "${dir}tests" ] && ! jq -e '.scripts.test' "${dir}package.json" > /dev/null; then
+              echo "::error::${dir} has a tests folder but no \"test\" script."
+              exit 1
+            fi
+          done
+      - uses: pnpm/action-setup@v5
+        with:
+          version: 10.34.5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Create the tables
+        run: pnpm --filter @fluxcore/database exec prisma migrate deploy
+      - run: pnpm turbo run ${{ matrix.task }}
+        env:
+          BOT_SYNC_SECRET: test-secret

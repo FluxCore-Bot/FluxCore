@@ -38,6 +38,12 @@ vi.mock("../../../../src/features/automation/system/registry.js", () => ({
   }),
 }));
 
+const mockReportRuleFailure = vi.fn().mockResolvedValue(undefined);
+vi.mock("../../../../src/features/automation/system/failureReport.js", () => ({
+  // async: a mock marks its own rejected promise as handled, which would hide a missing catch.
+  reportRuleFailure: async (...args: unknown[]) => mockReportRuleFailure(...args),
+}));
+
 const { processEvent } = await import(
   "../../../../src/features/automation/system/executor.js"
 );
@@ -421,6 +427,38 @@ describe("action executor - the log tells the truth", () => {
 
     expect(mockLogExecution).toHaveBeenCalledWith(
       expect.anything(), "unknownAction", false, expect.stringMatching(/unknown action type/i),
+    );
+  });
+});
+
+describe("telling staff about a failed rule", () => {
+  const action = { type: "sendMessage" };
+  const base = { name: "broken", enabled: true, conditions: {} };
+  const ctx = {
+    eventType: "memberJoin" as const,
+    guildId: "guild-123",
+    guildName: "Test Guild",
+    userId: "user-456",
+    timestamp: new Date().toISOString(),
+  };
+
+  beforeEach(() => vi.clearAllMocks());
+
+  it.each([
+    ["a list of actions", { ...base, actions: [action] }],
+    ["steps", { ...base, actions: [], entryStepId: "s0", steps: [{ id: "s0", type: "action", action, next: null }] }],
+  ])("reports it, and survives when the report fails too (%s)", async (_kind, rule) => {
+    mockGetRulesForEvent.mockReturnValueOnce([rule]);
+    mockSendMessageExecutor.mockRejectedValueOnce(new Error("Missing Access"));
+    // Nothing waits for the report, so an error in it must be caught where it starts.
+    mockReportRuleFailure.mockRejectedValueOnce(new Error("no connection"));
+
+    await processEvent({} as never, ctx);
+    // An uncaught rejection fails the whole run, once Node gets round to it.
+    await new Promise((resolve) => setImmediate(resolve));
+
+    expect(mockReportRuleFailure).toHaveBeenCalledExactlyOnceWith(
+      expect.anything(), rule, "sendMessage", "Missing Access",
     );
   });
 });
