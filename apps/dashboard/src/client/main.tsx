@@ -13,6 +13,7 @@ import { DirectionProvider } from "@radix-ui/react-direction";
 import { i18nReady } from "./shared/lib/i18n";
 import { AppDirectionContext, useDirectionState } from "./shared/hooks/useDirection";
 import { parseCaseSearch } from "./features/moderation/lib/caseSearch";
+import { PageError } from "./shared/components/PageError";
 import { PageSkeleton } from "./shared/ui/skeletons";
 // Shell components load eagerly — they are needed for the first paint.
 import { RootLayout } from "./routes/__root";
@@ -264,7 +265,7 @@ const routeTree = rootRoute.addChildren([
   ]),
 ]);
 
-const router = createRouter({ routeTree });
+const router = createRouter({ routeTree, defaultErrorComponent: PageError });
 
 declare module "@tanstack/react-router" {
   interface Register {

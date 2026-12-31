@@ -726,7 +726,8 @@ export function ScheduledMessagesPage() {
             </div>
           </div>
 
-          <DialogFooter>
+          {/* Stays in view while a long form scrolls behind it. */}
+          <DialogFooter className="sticky -bottom-6 -mx-6 -mb-6 gap-2 border-t border-border bg-surface-high px-6 py-4">
             <Button variant="outline" onClick={() => setDialogOpen(false)}>
               {t("actions.cancel")}
             </Button>

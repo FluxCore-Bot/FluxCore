@@ -11,7 +11,9 @@ const TabsList = React.forwardRef<
   <TabsPrimitive.List
     ref={ref}
     className={cn(
-      "inline-flex h-9 items-center justify-center gap-1 rounded-lg bg-surface-container p-1 text-text-muted",
+      // Scrolls inside itself: a long row of tabs used to widen the whole page
+      // on phones, where the last tabs then could not be reached.
+      "inline-flex h-9 max-w-full items-center justify-start gap-1 overflow-x-auto overflow-y-hidden rounded-lg pointer-coarse:h-12 bg-surface-container p-1 text-text-muted",
       className,
     )}
     {...props}
@@ -26,7 +28,7 @@ const TabsTrigger = React.forwardRef<
   <TabsPrimitive.Trigger
     ref={ref}
     className={cn(
-      "inline-flex items-center justify-center whitespace-nowrap rounded-md px-3 py-1 text-sm font-medium transition-all focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 data-[state=active]:bg-surface-high data-[state=active]:text-text",
+      "inline-flex shrink-0 items-center justify-center whitespace-nowrap rounded-md px-3 py-1 pointer-coarse:h-10 text-sm font-medium transition-all focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 data-[state=active]:bg-surface-high data-[state=active]:text-text",
       className,
     )}
     {...props}
