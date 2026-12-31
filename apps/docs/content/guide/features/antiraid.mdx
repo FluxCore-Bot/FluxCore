@@ -173,21 +173,18 @@ to disable.*
 | **Whitelisted Role IDs (comma-separated)** | Despite the label, this is a picker over your server's roles, not a text field. A member who already holds one of these roles at the instant they join is exempt from both the account-age filter and the join-rate count. It does not exempt anyone from anti-nuke: a whitelisted role does not stop a quarantine. |
 | **Log Channel ID** | A picker over your server's text channels, with a *None* option. The bot posts each security event here as it happens: who was affected, what the bot tried to do and why. The Events tab keeps the same list. |
 
-Lifting a lockdown is a Discord command, `/lockdown lift`, which requires
-**Manage Server** (`ManageGuild`). It resets `@everyone`'s Send Messages
-permission to neutral across the same set of channels, skipping any it cannot
-change — and that includes any channel you had deliberately locked before the
-raid, which comes back unlocked. Its reply tells you how many channels it
-unlocked. Two things to know before you rely on it: the command refuses with
-*Not Locked* unless the bot itself is holding a lockdown it started, and that
-memory does not survive a bot restart, so a restart during a lockdown leaves
-the channels locked with the command declining to lift them. The matching
-`/lockdown activate` command, with the same **Manage Server**
-(`ManageGuild`) requirement and an optional **reason**, locks the server by
-hand, replies with the number of channels it locked, and refuses with
-*Already Locked* while a lockdown is running. Both subcommands also need the
-bot itself to hold **Manage Channels**, and both are the only place a lockdown
-channel count is ever shown to you.
+While a lockdown is in force, a red *Lockdown Active* notice at the top of the
+page offers **Disable Lockdown** to anyone with Manage Config. `/lockdown lift`
+in Discord does the same and requires **Manage Server** (`ManageGuild`). Both
+reset `@everyone`'s Send Messages permission to neutral in every text channel,
+skipping any the bot cannot change. That includes channels you had deliberately
+locked before the raid, which come back unlocked. A lockdown can still be
+lifted after the bot restarts.
+
+`/lockdown activate`, with the same **Manage Server** requirement and an
+optional **reason**, locks the server by hand, replies with the number of
+channels it locked, and refuses with *Already Locked* while a lockdown is
+running. The bot needs **Manage Channels** for all of this.
 
 ### Events tab
 
@@ -195,18 +192,12 @@ channel count is ever shown to you.
 
 | Control | Effect |
 | --- | --- |
-| Event rows | Newest first, 20 to a page. Each row carries a type badge — **Join Spike**, **Account Age**, **Nuke Attempt**, or **Lockdown** — the reason where one was recorded, the action taken, a *Users* count, the account age in days for an account-age block, and the date and time. The *Users* count reads **1** on every Join Spike and Account Age row, because each of those rows covers the single member it was raised for; Nuke Attempt and Lockdown rows carry no *Users* count at all. |
+| Event rows | Newest first, 20 to a page. Each row carries a type badge — **Join Spike**, **Account Age**, **Nuke Attempt**, or **Lockdown** — the member it is about or who caused it, the action taken, the account age for an account-age block, the reason where one was recorded, and the date and time. A name opens that member's [history](/guide/features/moderation#member-history). *The bot couldn't do this* means Discord refused the action, so the member was not kicked, banned, timed out or stripped of their roles. |
 | **Previous** / **Next** | Move through the history 20 at a time. They appear only once more than 20 events exist. |
 
 Empty reads *No raid events recorded yet. Events will appear here when raid
 detection triggers.* — which, as noted in the Prerequisites, is also what an
 admin lacking View Events sees.
-
-Two things the timeline does not tell you. A *Nuke Attempt* row never names
-the person who was quarantined, so pair it with your server's audit log to
-find out who it was. And a row proves the detector fired, not that the
-punishment landed: when the bot lacked the authority to kick, ban, or time
-the member out, the event is recorded exactly the same way.
 
 Lockdown rows come from three places and read slightly differently: an
 automatic lockdown from a join spike says *Automatic raid lockdown triggered
@@ -226,8 +217,8 @@ anti-raid.
 
 - **Moderation** — the place a punishment you hand out yourself is recorded.
   Anti-raid actions are kept apart from it: a member kicked, banned, or timed
-  out by a raid detector gets a raid event, not a moderation case, and does
-  not appear in that member's case history.
+  out by a raid detector also gets a moderation case, with the bot as its
+  moderator, so it appears in that member's case history.
 - **Logs** — the member join log, which never records a join that anti-raid
   actioned, and the channel and role deletion logs, which do record the
   deletions behind a nuke attempt.
