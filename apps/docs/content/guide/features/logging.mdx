@@ -31,15 +31,7 @@ category on independently.
   still recorded in the dashboard table. An empty log channel next to a
   filling **Event Logs** table means a delivery problem, not a
   configuration problem.
-- **Changes reach the bot when the bot restarts.** The bot reads a server's
-  logging configuration once — the first time an event in that server needs
-  it — and holds it in memory for as long as it runs. Nothing pushes your
-  dashboard changes to it. Once your server's configuration has been read,
-  a new log channel, or a category switched on or off, applies to what the
-  bot does in Discord only after the bot is restarted. The category cards
-  redraw with the new channel and toggle position as soon as the save
-  succeeds, so a card showing what you picked is not proof that Discord
-  logging has changed yet.
+- **Changes reach the bot within about ten seconds.** No restart is needed.
 - **If the permission system is switched on** for your server — on the
   **Permissions** page in the sidebar, where the Permission System panel
   reads *Active — admins are restricted to their assigned permissions.* —
@@ -134,25 +126,30 @@ every 24 hours while it is running.
 Turning a category on covers these events. The names are the ones shown in
 the Event column and on the card badges.
 
-| Category | Recorded | Listed on the card but never recorded |
-| --- | --- | --- |
-| Message Events | `messageDelete`, `messageUpdate`, `messageBulkDelete` | `messagePin`, `messageUnpin` |
-| Member Events | `memberJoin`, `memberLeave`, `memberBan`, `memberUnban`, `memberNicknameChange`, `memberRoleChange` | `memberKick` |
-| Voice Events | `voiceJoin`, `voiceLeave`, `voiceSwitch` | `voiceMute`, `voiceDeafen` |
-| Channel Events | `channelCreate`, `channelDelete`, `channelUpdate` | — |
-| Role Events | `roleCreate`, `roleDelete`, `roleUpdate` | — |
-| Server Events | `serverUpdate` | `emojiUpdate` |
-| Moderation Events | `modTempbanLiftFailed` | `modWarn`, `modKick`, `modBan`, `modTempban`, `modTimeout`, `modSoftban`, `modNote`, `modPurge` |
+| Category | Recorded |
+| --- | --- |
+| Message Events | `messageDelete`, `messageUpdate`, `messageBulkDelete`, `messagePin`, `messageUnpin` |
+| Member Events | `memberJoin`, `memberLeave`, `memberBan`, `memberUnban`, `memberKick`, `memberNicknameChange`, `memberRoleChange` |
+| Voice Events | `voiceJoin`, `voiceLeave`, `voiceSwitch`, `voiceMute`, `voiceDeafen` |
+| Channel Events | `channelCreate`, `channelDelete`, `channelUpdate` |
+| Role Events | `roleCreate`, `roleDelete`, `roleUpdate` |
+| Server Events | `serverUpdate`, `emojiUpdate` |
+| Moderation Events | `modWarn`, `modKick`, `modBan`, `modTempban`, `modTimeout`, `modSoftban`, `modTempbanLiftFailed` |
 
-The Moderation Events card is the one to watch: it saves a channel and
-switches on like the others, but produces only one kind of entry,
-`modTempbanLiftFailed`, when the bot gives up on lifting an expired tempban
-and the member needs unbanning by hand. That entry is recorded in the event
-log even when the card is off. A member being banned or unbanned
-does reach your logs, as `memberBan` and `memberUnban` under **Member
-Events**, however the ban was carried out. Kicks, timeouts, bans, tempbans,
-softbans, and notes are recorded as numbered moderation cases instead, and
-warnings are kept in their own warning history — see the Moderation page.
+A few of these need explaining:
+
+- **`memberKick`** needs the bot to have Discord's **View Audit Log**
+  permission. Without it a kick is recorded as `memberLeave`, because that is
+  all Discord reports.
+- **`messagePin` and `messageUnpin`** are recorded only for messages the bot
+  has seen since it last started.
+- **`voiceMute` and `voiceDeafen`** cover staff muting or deafening someone,
+  not members doing it to themselves.
+- **Moderation Events** covers actions taken with the bot's commands, and the
+  bot giving up on lifting an expired tempban, which is recorded even when the
+  card is off. Moderator notes are private to staff and are never logged. If
+  this card and the **Mod Log Channel** on the Moderation page point at the
+  same channel, each action is posted there once.
 
 Two exclusions apply without any setting of yours:
 
@@ -190,9 +187,8 @@ in the guild sidebar, and each has a page in this guide —
 [Permissions](/guide/features/permissions). Here is where each meets logging.
 
 - **Moderation** — where kicks, timeouts, bans, tempbans, softbans, and
-  moderator notes are recorded, as numbered cases rather than as log
-  entries. Bans are the overlap: a ban creates a moderation case *and*, if
-  Member Events is on, appears in your member log as `memberBan`.
+  moderator notes are kept as numbered cases. All but the notes also appear in
+  this log when Moderation Events is on.
 - **Automation** — owns the **Activity Logs** tab that the Logs page opens
   on. That tab lists rule executions, not server events: an Execution Rate,
   Total Failures, and Total Entries figure, a box reading **Search logs...**

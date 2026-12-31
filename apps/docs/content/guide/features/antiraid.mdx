@@ -48,17 +48,8 @@ server-wide lockdown, and a history of everything it caught.
   permissions* message. While the permission system is inactive, everyone who
   can open the page at all — the server owner, and every admin holding
   **Administrator** or **Manage Server** — has full access to all five tabs.
-- **A saved change reaches the bot only while the bot has no copy of your
-  settings in memory.** The bot keeps its own copy of these settings in
-  memory, fills that copy the first time it reads a stored configuration for
-  your server, and never refreshes that copy afterwards. It reads only when
-  one of the three things it watches happens — a member joins, a channel is
-  deleted, or a role is deleted — so the bot's memory of your server is empty
-  until the first of those occurs, and empty again after every bot restart
-  until the next one occurs. An edit saved while that memory is empty is
-  picked up on the next join or deletion, with no restart needed. Once the
-  bot has read your settings, every later edit is stored and shown correctly
-  in the dashboard but ignored by the bot until the bot restarts.
+- **A saved change reaches the bot within about ten seconds.** No restart is
+  needed.
 
 ## Turning it on
 
@@ -180,7 +171,7 @@ to disable.*
 | --- | --- |
 | **Auto-Lockdown on Raid** switch | *Automatically lock all channels when a raid is detected.* On, a join spike or a quarantined nuke attempt also denies Send Messages to `@everyone` across the server's message-carrying channels, skipping any whose permissions the bot cannot change. Nothing lifts it automatically — see below. |
 | **Whitelisted Role IDs (comma-separated)** | Despite the label, this is a picker over your server's roles, not a text field. A member who already holds one of these roles at the instant they join is exempt from both the account-age filter and the join-rate count. It does not exempt anyone from anti-nuke: a whitelisted role does not stop a quarantine. |
-| **Log Channel ID** | A picker over your server's text channels, with a *None* option. The choice is stored, and nothing is sent to the channel — no anti-raid message is posted anywhere. The Events tab is where raid activity is readable. |
+| **Log Channel ID** | A picker over your server's text channels, with a *None* option. The bot posts each security event here as it happens: who was affected, what the bot tried to do and why. The Events tab keeps the same list. |
 
 Lifting a lockdown is a Discord command, `/lockdown lift`, which requires
 **Manage Server** (`ManageGuild`). It resets `@everyone`'s Send Messages

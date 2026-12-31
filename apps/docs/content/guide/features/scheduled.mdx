@@ -66,12 +66,10 @@ message under a name already in use fails and nothing is created.
 
 ### What the bot actually posts
 
-The message is posted exactly as you stored it. `{user}`, `{server}`,
-`{membercount}` and the rest of the tokens offered by the variable browser in
-the editor are **not** replaced when the message is posted — they appear in the
-channel as the literal text you typed. The live preview inside the dialog does
-substitute them, so the preview and the post will differ if you use one. Write
-the finished wording out in full instead.
+`{server}`, `{server.id}`, `{server.icon}` and `{membercount}` are replaced
+with your server's details when the message is posted, in the text and in
+every part of an embed. There is no member to mention in a scheduled message,
+so `{user}` and its variants are not offered and stay as typed.
 
 A text message saved with the content box left empty is accepted, and it posts
 nothing. The schedule still moves on: each time the message comes due the bot
@@ -105,7 +103,7 @@ healthy, indefinitely. Give it content, switch it off, or delete it.
 | **Schedule** | The cron expression the message runs on. |
 | **Next Run** | When the message is next due, in your own browser's local time. It reads *Never* while the message is disabled. |
 | **Status** switch | Turns the message on or off in place. Switching it off stops all future posts and clears Next Run; switching it back on sets Next Run to the next time the cron expression comes round after that moment. Occurrences that passed while it was off are not made up. |
-| **Test Send** (play icon) | Reads the stored message back and reports *Test message sent*. Nothing is posted to the channel and the schedule is not touched — this confirms the message is stored and readable, it does not deliver anything. Needs the Test Messages permission. |
+| **Test Send** (play icon) | Posts the stored message in its channel now, without pinging anyone, and leaves the schedule alone. If Discord refuses, or the bot does not answer, an error says why and nothing is reported as done. Needs the Test Messages permission. |
 | **Edit** (pencil icon) | Reopens the message in the dialog. |
 | **Delete** (bin icon) | Asks for confirmation, then removes the message permanently. Posts already made in Discord stay where they are. |
 | **Previous** / **Next** | Move through the table ten rows at a time. They appear only when there is more than one page. |
@@ -132,7 +130,7 @@ moves Next Run past that overdue post, and it is not sent.
 | **Text** / **Embed** tabs | Choose which kind of message is posted. Only the selected tab's content is saved — switching to Embed and saving posts an embed, and the text you typed on the other tab is not sent. |
 | **Message Content** (Text tab) | Up to 2000 characters, with a live counter beneath. This is posted as an ordinary Discord message. |
 | **Title**, **Description**, **Color (hex)**, **Footer**, **Thumbnail URL**, **Image URL** (Embed tab) | The parts of the embed. Each one is left out of the embed when you leave it blank. Color starts at `#a3a6ff`. |
-| Discord preview | A mock-up of how the post will look, under the tabs. It fills `{user}`-style tokens in from your own signed-in account and this server: `{user}` becomes your own username with an `@` in front, `{user.name}` your username, and `{server}` the server's real name. `{membercount}` is the exception — it always shows a fixed `1,234`. The real post fills in nothing, as noted above. |
+| Discord preview | A mock-up of how the post will look, under the tabs. It fills in this server's name, ID and icon. `{membercount}` always shows a fixed `1,234` here; the real post uses the real number. |
 | **Enabled** | *Whether this scheduled message is active.* On by default for a new message. Off stores the message without scheduling it — nothing is posted and Next Run reads *Never* until you turn it on. |
 | **Cancel** | Closes the dialog without saving. Nothing in the dialog is written until you save. |
 

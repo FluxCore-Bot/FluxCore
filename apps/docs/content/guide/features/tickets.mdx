@@ -14,15 +14,6 @@ dashboard lists every
 ticket your server has ever had, stores the panels, and holds the settings
 that decide who can see a ticket and what its channel is called.
 
-**Read this before you plan around panels.** FluxCore never posts a ticket
-panel into Discord. The Panel Builder tab creates and stores a panel, and
-the **Deploy Panel** button reports *Ticket panel deployed*, but no message
-is sent to the channel you picked and the panel's status stays *Default*
-forever. Because the panel message is what carries the button a member
-presses, no member can open a ticket through the dashboard alone today.
-Everything below the point where a ticket exists — claiming, adding people,
-transcripts, closing — is built and works.
-
 ## Prerequisites
 
 - **The bot is in your server.** The dashboard refuses every ticket request
@@ -41,8 +32,8 @@ transcripts, closing — is built and works.
 - **Nothing has to be switched on first.** There is no on/off switch for the
   ticket system. A server that has never opened the Tickets page behaves as
   though staff roles are empty, no transcript channel is set, **Max Tickets
-  per User** is 3, the auto-close box is 0, and the channel-name format is
-  `ticket-{number}`.
+  per User** is 3, tickets never close on their own, and the channel-name
+  format is `ticket-{number}`.
 - **Decide where transcripts go.** Until you pick a transcript channel, a
   closed ticket's transcript is not saved anywhere: the channel is deleted a
   few seconds after closing, and the conversation goes with it.
@@ -105,11 +96,12 @@ the server-wide ones is still refused by both `/ticket-claim` and the
 
 ### Closing, and what the transcript captures
 
-Pressing **Close**, or running `/ticket-close`, does four things in order:
-it fetches the 100 most recent messages in the channel, builds them into an
-HTML transcript file, posts that file to your transcript channel if one is
-set, and marks the ticket closed. The channel itself is deleted about five
-seconds later.
+Pressing **Close**, running `/ticket-close`, or closing the ticket from the
+dashboard does the same five things in order: it fetches the 100 most recent
+messages in the channel, builds them into an HTML transcript file, posts that
+file to your transcript channel if one is set, marks the ticket closed, and
+says so in the channel. The channel itself is deleted about five seconds
+later.
 
 Two consequences worth planning around. A ticket longer than 100 messages
 keeps only its 100 most recent ones — the earlier part is not in the
@@ -210,7 +202,7 @@ twenty rows. Turning to the next page changes both numbers.
 | --- | --- |
 | **Filter**: **All**, **Open**, **Claimed**, **Closed** | Limits the table to one status, and returns to page 1. The choice also changes the Total Tickets card, since that counts what the filter matched. |
 | Table columns | #, User, Subject, Status, Assignee, Created. Members are identified by Discord user ID, not by name, in both User and Assignee. Subject shows the category the ticket was opened under, or `--` when it has none. Rows are newest first. |
-| Close (X) button on a row | Shown on any row that is not already closed. Asks *Close* / *This action cannot be undone.* first. Confirming marks the ticket closed with the reason *Force closed from dashboard* — and does nothing else. Nothing is posted in Discord, no transcript is written, and the ticket's channel is left in place, still visible to whoever had access. Use the Close button in Discord, or `/ticket-close`, when you want the transcript and the channel cleanup. |
+| Close (X) button on a row | Shown on any row that is not already closed. Asks *Close* / *This action cannot be undone.* first. Confirming closes the ticket the same way the button in Discord does: the transcript is saved, the channel says who closed it, and the channel is deleted. If Discord refuses, or the bot does not answer, an error says why and nothing is reported as done. |
 | Document icon on a row | Appears only for a ticket whose transcript was saved to your transcript channel. It opens that transcript's message in Discord in a new tab. |
 | **Back** / **Next** | Move through the list twenty rows at a time. They appear only when there is more than one page. |
 
@@ -219,11 +211,11 @@ twenty rows. Turning to the next page changes both numbers.
 | Control | Effect |
 | --- | --- |
 | Table columns | Name, Channel, Ticket Category, Status. Channel is shown as a raw channel ID. Ticket Category lists the panel's buttons as badges. |
-| Status badge | Reads *Default* until the panel has a message in Discord and *Deploy Panel* after. Nothing in FluxCore sets that message, so in practice it always reads *Default*. |
+| Status badge | Reads *Default* until the panel has been posted in Discord and *Deploy Panel* after. |
 | **Panel Title** | The panel's name, 1 to 50 characters. |
-| **Channel** | Picks the standard text channel the panel is meant for. Stored with the panel. |
+| **Channel** | Picks the standard text channel the panel is posted in. Stored with the panel. |
 | **Create Panel** | Stores the panel. Both fields are required — leaving either empty replies *Failed to create ticket panel* without creating anything. The panel is created with exactly one category, labelled **Open Ticket**; the tab offers no way to add a second category, an emoji, a description, per-category staff roles, or form fields. |
-| Send (paper plane) button | Labelled **Deploy Panel**. It reports *Ticket panel deployed* and posts nothing to Discord. |
+| Send (paper plane) button | Labelled **Deploy Panel**. Posts the panel in its channel, where members can press its button. Pressing it again updates the posted message instead of adding a second one, or posts a new one if the old message was deleted. If Discord refuses, or the bot does not answer, an error says why and nothing is reported as done. |
 | Delete (bin) button | Asks *Confirm deletion* / *This action cannot be undone.*, then removes the panel. Tickets already opened from it are not affected. |
 
 ### Settings tab
@@ -249,7 +241,7 @@ appears, and nothing is saved.
 | **Role** | Despite the bare label, this is the staff-role list, and the box inside it reads *Staff roles*. The roles you pick are granted access to a new ticket channel — view, send, read history, attach files, manage messages — and are the ones allowed to claim. The channel access applies only when the panel category the ticket was opened under carries no staff roles of its own; a category that does carry its own gets those roles on the channel instead, and this list is not applied to that channel at all. Claiming is decided by this list in every case, never by the category's. Leaving this list empty means a ticket opened under a category with no staff roles of its own is visible to its creator and the bot alone, and claiming is open to anyone in the channel. Changing it affects new tickets only; channels already created keep the permissions they were made with. The grey hint under this picker is about transcripts and does not describe it. |
 | **Transcript Channel** | *Channel where ticket transcripts are saved on close.* Pick a standard text channel, or the none option to store transcripts nowhere. When it is set, closing a ticket posts the HTML transcript there and the ticket's row on the Active Tickets tab gains a link to it. When it is not, the transcript is discarded along with the channel. |
 | **Max Tickets per User** | *Maximum number of open tickets a single user can have.* 1 to 25. A member at the limit is refused when they press a panel button. The count includes claimed tickets, not only unclaimed ones. |
-| **Close Confirmation** | The label and its description, *Require confirmation before closing a ticket.*, do not match what the box does: it is a number box, 0 to 720, that stores an auto-close time in hours. Nothing in FluxCore reads that stored value — no ticket is ever closed automatically, at any setting — and nothing about the confirmation step changes either. Leave it at 0. |
+| **Close Confirmation** | The label and its description, *Require confirmation before closing a ticket.*, do not match what the box does: it is a number box, 0 to 720, that sets the auto-close time in hours. A ticket nobody has written in for that long is closed by the bot, transcript included. The bot checks every five minutes. 0, the default, turns this off. |
 | **Name** | The channel-name format for new tickets, 1 to 50 characters, `ticket-{number}` unless you change it. `{number}` becomes the server's running ticket count padded to four digits, so the first ticket is `ticket-0001`; `{username}` becomes the opener's Discord username lowercased with everything but letters and digits stripped out. Only the first occurrence of each is replaced. A format with neither variable gives every ticket the same channel name. |
 | **Save** | Applies the **Role** and **Transcript Channel** pickers, and reports *Ticket settings saved*. It has no effect on the three boxes below them, which have already saved themselves. |
 
