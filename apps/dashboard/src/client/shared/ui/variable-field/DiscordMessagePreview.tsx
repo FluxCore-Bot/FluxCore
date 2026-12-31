@@ -8,6 +8,7 @@ interface DiscordEmbedInput {
   description?: string;
   footer?: string;
   thumbnail?: string;
+  image?: string;
   color?: number;
 }
 interface DiscordMessagePreviewProps {
@@ -26,9 +27,10 @@ export default function DiscordMessagePreview({ variables, real, content, embed 
   const values = React.useMemo(() => buildTokenValues(variables, real), [variables, real]);
   const resolve = React.useCallback((s?: string) => (s ? resolveTemplatePreview(s, values) : ""), [values]);
 
-  const hasEmbed = !!(embed && (embed.title || embed.description || embed.footer || embed.thumbnail));
+  const hasEmbed = !!(embed && (embed.title || embed.description || embed.footer || embed.thumbnail || embed.image));
   const resolvedContent = resolve(content);
   const thumb = resolve(embed?.thumbnail);
+  const image = resolve(embed?.image);
 
   return (
     <div className="rounded-md bg-surface-container p-3 text-sm">
@@ -50,6 +52,7 @@ export default function DiscordMessagePreview({ variables, real, content, embed 
                 {embed?.description && (
                   <div className="whitespace-pre-wrap wrap-break-word text-text-muted">{resolve(embed.description)}</div>
                 )}
+                {/^https?:\/\//.test(image) && <img src={image} alt="" className="mt-2 max-h-48 rounded-sm" />}
                 {embed?.footer && <div className="mt-2 text-[11px] text-text-muted">{resolve(embed.footer)}</div>}
               </div>
               {thumb && /^https?:\/\//.test(thumb) && <img src={thumb} alt="" className="size-16 rounded-sm object-cover" />}

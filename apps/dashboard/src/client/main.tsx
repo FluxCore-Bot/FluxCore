@@ -70,15 +70,17 @@ const WelcomePage = lazyPage(
   () => import("./routes/guild/$guildId/welcome").then((m) => ({ default: m.WelcomePage })),
   <PageSkeleton stats={0} tabCount={4} content="form" />,
 );
-const RolesPage = lazyPage(() =>
-  import("./routes/guild/$guildId/roles").then((m) => ({ default: m.RolesPage })),
+const RolesPage = lazyPage(
+  () => import("./routes/guild/$guildId/roles").then((m) => ({ default: m.RolesPage })),
+  <PageSkeleton stats={0} tabs={false} />,
 );
 const LevelingPage = lazyPage(
   () => import("./routes/guild/$guildId/leveling").then((m) => ({ default: m.LevelingPage })),
   <PageSkeleton stats={0} tabCount={4} content="table" />,
 );
-const ScheduledMessagesPage = lazyPage(() =>
-  import("./routes/guild/$guildId/scheduled").then((m) => ({ default: m.ScheduledMessagesPage })),
+const ScheduledMessagesPage = lazyPage(
+  () => import("./routes/guild/$guildId/scheduled").then((m) => ({ default: m.ScheduledMessagesPage })),
+  <PageSkeleton stats={0} tabs={false} />,
 );
 const SecurityPage = lazyPage(
   () => import("./routes/guild/$guildId/security").then((m) => ({ default: m.SecurityPage })),
@@ -88,8 +90,9 @@ const TicketsPage = lazyPage(
   () => import("./routes/guild/$guildId/tickets").then((m) => ({ default: m.TicketsPage })),
   <PageSkeleton stats={0} tabCount={3} />,
 );
-const GiveawaysPage = lazyPage(() =>
-  import("./routes/guild/$guildId/giveaways").then((m) => ({ default: m.GiveawaysPage })),
+const GiveawaysPage = lazyPage(
+  () => import("./routes/guild/$guildId/giveaways").then((m) => ({ default: m.GiveawaysPage })),
+  <PageSkeleton stats={0} tabCount={2} />,
 );
 const SuggestionsPage = lazyPage(
   () => import("./routes/guild/$guildId/suggestions").then((m) => ({ default: m.SuggestionsPage })),
@@ -99,8 +102,9 @@ const StarboardPage = lazyPage(
   () => import("./routes/guild/$guildId/starboard").then((m) => ({ default: m.StarboardPage })),
   <PageSkeleton stats={0} tabCount={2} content="table" />,
 );
-const CommandsPage = lazyPage(() =>
-  import("./routes/guild/$guildId/commands").then((m) => ({ default: m.CommandsPage })),
+const CommandsPage = lazyPage(
+  () => import("./routes/guild/$guildId/commands").then((m) => ({ default: m.CommandsPage })),
+  <PageSkeleton stats={0} tabCount={2} />,
 );
 const MemberPage = lazyPage(
   () => import("./routes/guild/$guildId/member").then((m) => ({ default: m.MemberPage })),
