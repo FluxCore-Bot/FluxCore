@@ -36,12 +36,10 @@ edit, and delete from the dashboard.
   then reading cases in the dashboard needs the **View Cases** permission,
   editing or deleting them needs **Manage Cases**, and both *reading and*
   changing the two settings at the bottom of the page need **Manage
-  Settings**. Without Manage Settings the settings panel still appears, but
-  it cannot load your server's values and falls back to showing **DM on
-  Punishment** off and **Mod Log Channel** set to *None* — whatever they are
-  really set to. Treat what that panel shows as meaningless until you hold
-  Manage Settings. While the Permission System panel reads *Inactive*, every
-  admin with Manage Server has full access.
+  Settings**. Without Manage Settings, the settings section says you don't
+  have permission to view or change them, and shows no values. While the
+  Permission System panel reads *Inactive*, every admin with Manage Server
+  has full access.
 
 ## Using the moderation commands
 
@@ -156,11 +154,11 @@ Open **Moderation** from the guild sidebar. The page has three parts.
 
 ### Case statistics
 
-Three cards across the top. **Total Cases** counts every case matching your
-current filters, across all pages. **Active Tempbans** and **Last 24h** count
-only the cases on the page you are looking at — tempbans that have not yet
-expired, and cases created in the past day — so both change as you page
-through the table.
+Three cards across the top, each counting your whole server whatever filter
+or page the table is on. **Total Cases** is every recorded case, **Active
+Tempbans** is the tempbans the bot has not lifted yet, and **Last 24h** is the
+cases created in the past day. A card shows a dash when its number could not
+be loaded.
 
 ### Cases
 
@@ -170,7 +168,7 @@ through the table.
 | **All Actions** | Narrows the table to one action — Ban, Tempban, Kick, Timeout, Softban, Warn, or Note — and returns you to page 1. Choosing *All Actions* clears the filter. Picking **Warn** returns an empty table: warnings are stored separately and never become cases. |
 | Table columns | ID, Action, Target, Moderator, Reason, Date, Actions. Target and Moderator are Discord user IDs. A case with no reason reads *No reason*. |
 | Edit reason (pencil) | Opens *Edit Case #N Reason*, where you rewrite the reason in up to 500 characters. Saving changes what `/case` and `/cases` report for that case; nothing else about the case changes, and the member is not messaged. |
-| Delete case (bin) | Asks for confirmation, then removes the case permanently. A deleted case stops appearing in the table and in `/case` and `/cases`. Deleting a tempban's case also cancels its scheduled unban — the case is what the bot watches — so the member stays banned until someone unbans them in Discord. |
+| Delete case (bin) | Shows which case you are about to delete, then removes it permanently once you confirm. A deleted case stops appearing in the table and in `/case` and `/cases`. An active tempban's case cannot be deleted: the case is what the bot watches to lift the ban, so the dialog explains this and shows when the ban expires. You can delete the case once the ban has ended. |
 | **Previous** / **Next** | Move through the cases 10 at a time. They appear only when there is more than one page. |
 
 Six commands write into this table: `/ban`, `/tempban`, `/softban`, `/kick`,

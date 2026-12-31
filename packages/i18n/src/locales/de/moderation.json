@@ -44,18 +44,32 @@
   },
   "editReason": "Grund bearbeiten",
   "deleteCase": "Fall loeschen",
-  "deleteConfirm": "Sind Sie sicher, dass Sie diesen Fall loeschen moechten?",
   "settings": {
     "title": "Einstellungen",
     "dmOnPunishment": "DM bei Bestrafung",
     "dmOnPunishmentDesc": "Benutzern eine DM senden, wenn sie bestraft werden (Ban, Kick, Timeout).",
     "modLogChannel": "Moderationslog-Kanal",
-    "modLogChannelDesc": "Kanal, in dem Moderationsaktionen protokolliert werden."
+    "modLogChannelDesc": "Kanal, in dem Moderationsaktionen protokolliert werden.",
+    "loadFailed": "Einstellungen konnten nicht geladen werden.",
+    "noAccess": "Sie haben keine Berechtigung, diese Einstellungen anzusehen oder zu ändern."
   },
   "toast": {
     "caseDeleted": "Fall gelöscht",
     "caseUpdated": "Fall aktualisiert",
     "deleteFailed": "Fall konnte nicht gelöscht werden",
-    "updateFailed": "Fall konnte nicht aktualisiert werden"
+    "updateFailed": "Fall konnte nicht aktualisiert werden",
+    "settingFailed": "Einstellung konnte nicht aktualisiert werden"
+  },
+  "loadError": {
+    "title": "Fälle konnten nicht geladen werden",
+    "desc": "Das bedeutet nicht, dass es keine Fälle gibt. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
+    "noAccess": "Sie haben keine Berechtigung, Fälle anzusehen."
+  },
+  "deleteDialog": {
+    "title": "Fall #{{id}} löschen?",
+    "irreversible": "Das kann nicht rückgängig gemacht werden.",
+    "blockedTitle": "Fall #{{id}} kann noch nicht gelöscht werden",
+    "blockedDesc": "Dieser Tempban ist noch aktiv. Wenn Sie den Fall löschen, entfällt die automatische Entbannung und der Bann wird dauerhaft. Sie können den Fall löschen, sobald der Bann abgelaufen ist.",
+    "expires": "Läuft ab"
   }
 }

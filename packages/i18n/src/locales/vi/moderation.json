@@ -44,18 +44,32 @@
   },
   "editReason": "Chỉnh sửa lý do",
   "deleteCase": "Xóa trường hợp",
-  "deleteConfirm": "Bạn có chắc muốn xóa trường hợp này không?",
   "settings": {
     "title": "Cài Đặt",
     "dmOnPunishment": "DM Khi Bị Phạt",
     "dmOnPunishmentDesc": "Gửi DM cho người dùng khi họ bị phạt (cấm, đuổi, hết thời gian).",
     "modLogChannel": "Kênh Nhật Ký Kiểm Duyệt",
-    "modLogChannelDesc": "Kênh nơi các hành động kiểm duyệt được ghi lại."
+    "modLogChannelDesc": "Kênh nơi các hành động kiểm duyệt được ghi lại.",
+    "loadFailed": "Không thể tải cài đặt.",
+    "noAccess": "Bạn không có quyền xem hoặc thay đổi các cài đặt này."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Cập nhật cài đặt thất bại"
+  },
+  "loadError": {
+    "title": "Không thể tải các trường hợp",
+    "desc": "Điều này không có nghĩa là không có trường hợp nào. Hãy kiểm tra kết nối và thử lại.",
+    "noAccess": "Bạn không có quyền xem các trường hợp."
+  },
+  "deleteDialog": {
+    "title": "Xóa trường hợp #{{id}}?",
+    "irreversible": "Không thể hoàn tác thao tác này.",
+    "blockedTitle": "Chưa thể xóa trường hợp #{{id}}",
+    "blockedDesc": "Lệnh cấm tạm thời này vẫn còn hiệu lực. Xóa trường hợp sẽ hủy việc tự động bỏ cấm và khiến lệnh cấm trở thành vĩnh viễn. Bạn có thể xóa sau khi lệnh cấm hết hạn.",
+    "expires": "Hết hạn"
   }
 }

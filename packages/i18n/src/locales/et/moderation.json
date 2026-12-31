@@ -44,18 +44,32 @@
   },
   "editReason": "Muuda põhjust",
   "deleteCase": "Kustuta juhtum",
-  "deleteConfirm": "Kas oled kindel, et soovid selle juhtumi kustutada?",
   "settings": {
     "title": "Seaded",
     "dmOnPunishment": "DM karistuse korral",
     "dmOnPunishmentDesc": "Saada kasutajatele DM, kui neid karistatakse (bann, kick, timeout).",
     "modLogChannel": "Modereerimislogi kanal",
-    "modLogChannelDesc": "Kanal, kuhu modereerimistoimingud logitakse."
+    "modLogChannelDesc": "Kanal, kuhu modereerimistoimingud logitakse.",
+    "loadFailed": "Seadeid ei õnnestunud laadida.",
+    "noAccess": "Sul pole õigust neid seadeid vaadata ega muuta."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Seade uuendamine ebaõnnestus"
+  },
+  "loadError": {
+    "title": "Juhtumeid ei õnnestunud laadida",
+    "desc": "See ei tähenda, et juhtumeid pole. Kontrolli ühendust ja proovi uuesti.",
+    "noAccess": "Sul pole õigust juhtumeid vaadata."
+  },
+  "deleteDialog": {
+    "title": "Kas kustutada juhtum #{{id}}?",
+    "irreversible": "Seda ei saa tagasi võtta.",
+    "blockedTitle": "Juhtumit #{{id}} ei saa veel kustutada",
+    "blockedDesc": "See ajutine bann on veel aktiivne. Juhtumi kustutamine tühistaks automaatse banni eemaldamise ja muudaks banni püsivaks. Saad selle kustutada pärast banni aegumist.",
+    "expires": "Aegub"
   }
 }

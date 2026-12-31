@@ -44,18 +44,32 @@
   },
   "editReason": "Hariri sababu",
   "deleteCase": "Futa kesi",
-  "deleteConfirm": "Una uhakika unataka kufuta kesi hii?",
   "settings": {
     "title": "Mipangilio",
     "dmOnPunishment": "DM kwa Adhabu",
     "dmOnPunishmentDesc": "Tuma DM kwa watumiaji wanapoadhibiwa (kuzuia, kufukuza, kusimamishwa kwa muda).",
     "modLogChannel": "Chaneli ya Kumbukumbu za Usimamizi",
-    "modLogChannelDesc": "Chaneli ambapo vitendo vya usimamizi vinarekodiwa."
+    "modLogChannelDesc": "Chaneli ambapo vitendo vya usimamizi vinarekodiwa.",
+    "loadFailed": "Mipangilio haikuweza kupakiwa.",
+    "noAccess": "Huna ruhusa ya kuona au kubadilisha mipangilio hii."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Imeshindwa kusasisha mpangilio"
+  },
+  "loadError": {
+    "title": "Kesi hazikuweza kupakiwa",
+    "desc": "Hii haimaanishi kwamba hakuna kesi. Angalia muunganisho wako na ujaribu tena.",
+    "noAccess": "Huna ruhusa ya kuona kesi."
+  },
+  "deleteDialog": {
+    "title": "Futa kesi #{{id}}?",
+    "irreversible": "Hatua hii haiwezi kutenduliwa.",
+    "blockedTitle": "Kesi #{{id}} haiwezi kufutwa bado",
+    "blockedDesc": "Zuio hili la muda bado linatumika. Kufuta kesi yake kutaghairi uondoaji wa zuio wa kiotomatiki na kufanya zuio liwe la kudumu. Unaweza kuifuta baada ya zuio kuisha.",
+    "expires": "Inaisha"
   }
 }

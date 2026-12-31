@@ -44,18 +44,32 @@
   },
   "editReason": "Editar razon",
   "deleteCase": "Eliminar caso",
-  "deleteConfirm": "Estas seguro de que deseas eliminar este caso?",
   "settings": {
     "title": "Configuracion",
     "dmOnPunishment": "MD al sancionar",
     "dmOnPunishmentDesc": "Enviar un MD a los usuarios cuando son sancionados (ban, expulsion, timeout).",
     "modLogChannel": "Canal de registro de moderacion",
-    "modLogChannelDesc": "Canal donde se registran las acciones de moderacion."
+    "modLogChannelDesc": "Canal donde se registran las acciones de moderacion.",
+    "loadFailed": "No se pudo cargar la configuración.",
+    "noAccess": "No tienes permiso para ver ni cambiar esta configuración."
   },
   "toast": {
     "caseDeleted": "Caso eliminado",
     "caseUpdated": "Caso actualizado",
     "deleteFailed": "No se pudo eliminar el caso",
-    "updateFailed": "No se pudo actualizar el caso"
+    "updateFailed": "No se pudo actualizar el caso",
+    "settingFailed": "Error al actualizar la configuracion"
+  },
+  "loadError": {
+    "title": "No se pudieron cargar los casos",
+    "desc": "Esto no significa que no haya casos. Comprueba tu conexión e inténtalo de nuevo.",
+    "noAccess": "No tienes permiso para ver los casos."
+  },
+  "deleteDialog": {
+    "title": "¿Eliminar el caso #{{id}}?",
+    "irreversible": "Esta acción no se puede deshacer.",
+    "blockedTitle": "El caso #{{id}} aún no se puede eliminar",
+    "blockedDesc": "Este tempban sigue activo. Si eliminas su caso, se cancelará el desbaneo automático y el baneo será permanente. Podrás eliminarlo cuando el baneo caduque.",
+    "expires": "Caduca"
   }
 }

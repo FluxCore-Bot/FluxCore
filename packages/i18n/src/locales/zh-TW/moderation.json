@@ -44,18 +44,32 @@
   },
   "editReason": "編輯原因",
   "deleteCase": "刪除案例",
-  "deleteConfirm": "確定要刪除此案例嗎？",
   "settings": {
     "title": "設定",
     "dmOnPunishment": "處罰時傳送私訊",
     "dmOnPunishmentDesc": "處罰（封鎖、踢出、禁言）時向使用者傳送私訊。",
     "modLogChannel": "管理日誌頻道",
-    "modLogChannelDesc": "記錄管理操作的頻道。"
+    "modLogChannelDesc": "記錄管理操作的頻道。",
+    "loadFailed": "無法載入設定。",
+    "noAccess": "您沒有檢視或變更這些設定的權限。"
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "更新設定失敗"
+  },
+  "loadError": {
+    "title": "無法載入案例",
+    "desc": "這並不表示沒有案例。請檢查網路連線後重試。",
+    "noAccess": "您沒有檢視案例的權限。"
+  },
+  "deleteDialog": {
+    "title": "刪除案例 #{{id}}？",
+    "irreversible": "此操作無法復原。",
+    "blockedTitle": "案例 #{{id}} 暫時無法刪除",
+    "blockedDesc": "此臨時封鎖仍在生效。刪除該案例會取消自動解除封鎖，使封鎖變為永久。封鎖到期後即可刪除。",
+    "expires": "到期時間"
   }
 }

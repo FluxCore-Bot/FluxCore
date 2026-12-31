@@ -44,18 +44,32 @@
   },
   "editReason": "ویرایش دلیل",
   "deleteCase": "حذف پرونده",
-  "deleteConfirm": "آیا مطمئن هستید که می‌خواهید این پرونده را حذف کنید؟",
   "settings": {
     "title": "تنظیمات",
     "dmOnPunishment": "پیام خصوصی هنگام تنبیه",
     "dmOnPunishmentDesc": "ارسال پیام خصوصی به کاربران هنگام تنبیه شدن (مسدودیت، اخراج، بی‌صدا).",
     "modLogChannel": "کانال گزارش مدیریت",
-    "modLogChannelDesc": "کانالی که عملیات‌های مدیریتی در آن ثبت می‌شوند."
+    "modLogChannelDesc": "کانالی که عملیات‌های مدیریتی در آن ثبت می‌شوند.",
+    "loadFailed": "بارگذاری تنظیمات ممکن نشد.",
+    "noAccess": "شما اجازهٔ مشاهده یا تغییر این تنظیمات را ندارید."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "به‌روزرسانی تنظیم ناموفق بود"
+  },
+  "loadError": {
+    "title": "بارگذاری پرونده‌ها ممکن نشد",
+    "desc": "این به معنی نبودن پرونده نیست. اتصال خود را بررسی کنید و دوباره تلاش کنید.",
+    "noAccess": "شما اجازهٔ مشاهدهٔ پرونده‌ها را ندارید."
+  },
+  "deleteDialog": {
+    "title": "پروندهٔ #{{id}} حذف شود؟",
+    "irreversible": "این کار قابل بازگشت نیست.",
+    "blockedTitle": "پروندهٔ #{{id}} هنوز قابل حذف نیست",
+    "blockedDesc": "این مسدودیت موقت هنوز فعال است. حذف پروندهٔ آن، رفع خودکار مسدودیت را لغو و مسدودیت را دائمی می‌کند. پس از پایان مسدودیت می‌توانید آن را حذف کنید.",
+    "expires": "پایان"
   }
 }

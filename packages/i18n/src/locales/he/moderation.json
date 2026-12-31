@@ -44,18 +44,32 @@
   },
   "editReason": "עריכת סיבה",
   "deleteCase": "מחיקת תיק",
-  "deleteConfirm": "האם אתה בטוח שברצונך למחוק תיק זה?",
   "settings": {
     "title": "הגדרות",
     "dmOnPunishment": "הודעה פרטית בעונש",
     "dmOnPunishmentDesc": "שלח הודעה פרטית למשתמשים כאשר הם נענשים (חסימה, הסרה, השתקה).",
     "modLogChannel": "ערוץ יומן ניהול",
-    "modLogChannelDesc": "הערוץ שבו נרשמות פעולות ניהול."
+    "modLogChannelDesc": "הערוץ שבו נרשמות פעולות ניהול.",
+    "loadFailed": "לא ניתן לטעון את ההגדרות.",
+    "noAccess": "אין לך הרשאה לצפות בהגדרות אלה או לשנות אותן."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "עדכון ההגדרה נכשל"
+  },
+  "loadError": {
+    "title": "לא ניתן לטעון את התיקים",
+    "desc": "זה לא אומר שאין תיקים. יש לבדוק את החיבור ולנסות שוב.",
+    "noAccess": "אין לך הרשאה לצפות בתיקים."
+  },
+  "deleteDialog": {
+    "title": "למחוק את תיק #{{id}}?",
+    "irreversible": "לא ניתן לבטל פעולה זו.",
+    "blockedTitle": "עדיין לא ניתן למחוק את תיק #{{id}}",
+    "blockedDesc": "החסימה הזמנית הזו עדיין פעילה. מחיקת התיק תבטל את הסרת החסימה האוטומטית ותהפוך את החסימה לקבועה. ניתן יהיה למחוק אותו לאחר שהחסימה תפוג.",
+    "expires": "תפוגה"
   }
 }

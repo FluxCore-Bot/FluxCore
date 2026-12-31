@@ -44,18 +44,32 @@
   },
   "editReason": "Redaguoti priezasti",
   "deleteCase": "Istrinti atvej",
-  "deleteConfirm": "Ar tikrai norite istrinti si atvej?",
   "settings": {
     "title": "Nustatymai",
     "dmOnPunishment": "Pranesimas apie bausme",
     "dmOnPunishmentDesc": "Siusti privatia zinute naudotojams, kai jie yra nubaudziami (draudimas, ismetimas, nutildymas).",
     "modLogChannel": "Moderavimo zurnalas",
-    "modLogChannelDesc": "Kanalas, kuriame registruojami moderavimo veiksmai."
+    "modLogChannelDesc": "Kanalas, kuriame registruojami moderavimo veiksmai.",
+    "loadFailed": "Nepavyko įkelti nustatymų.",
+    "noAccess": "Neturite leidimo peržiūrėti ar keisti šių nustatymų."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Nepavyko atnaujinti nustatymo"
+  },
+  "loadError": {
+    "title": "Nepavyko įkelti atvejų",
+    "desc": "Tai nereiškia, kad atvejų nėra. Patikrinkite ryšį ir bandykite dar kartą.",
+    "noAccess": "Neturite leidimo peržiūrėti atvejų."
+  },
+  "deleteDialog": {
+    "title": "Ištrinti atvejį #{{id}}?",
+    "irreversible": "Šio veiksmo negalima atšaukti.",
+    "blockedTitle": "Atvejo #{{id}} dar negalima ištrinti",
+    "blockedDesc": "Šis laikinas draudimas vis dar aktyvus. Ištrynus atvejį būtų atšauktas automatinis draudimo panaikinimas ir draudimas taptų nuolatinis. Galėsite jį ištrinti, kai draudimas baigsis.",
+    "expires": "Baigiasi"
   }
 }

@@ -3,15 +3,15 @@ import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
 import { Search } from "lucide-react";
-import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
+import { CASES_PER_PAGE } from "@fluxcore/systems/moderation/constants";
 import { PageHeader } from "../../../shared/components/PageHeader";
 import { StatsCard } from "../../../shared/components/StatsCard";
-import { PageSkeleton } from "../../../shared/ui/skeletons";
+import { TableSkeleton } from "../../../shared/ui/skeletons";
 import { Icon } from "../../../shared/components/Icon";
+import { Alert } from "../../../shared/ui/alert";
 import { Button } from "../../../shared/ui/button";
 import { Input } from "../../../shared/ui/input";
 import { Textarea } from "../../../shared/ui/textarea";
-import { Switch } from "../../../shared/ui/switch";
 import {
   Select,
   SelectContent,
@@ -36,12 +36,12 @@ import {
 } from "../../../shared/ui/dialog";
 import {
   useModCases,
+  useModCaseStats,
   useDeleteModCase,
   useUpdateModCase,
-  useModSettings,
-  useUpdateModSettings,
 } from "../../../features/moderation/hooks/useModeration";
-import { useChannels } from "../../../shared/hooks/useChannels";
+import { DeleteCaseDialog } from "../../../features/moderation/components/DeleteCaseDialog";
+import { ModerationSettings } from "../../../features/moderation/components/ModerationSettings";
 import { ApiError } from "../../../shared/lib/client";
 import type { ModCase } from "../../../shared/lib/schemas";
 import { Shield, Clock, Activity } from "lucide-react";
@@ -66,41 +66,45 @@ export function ModerationPage() {
   const [userFilter, setUserFilter] = useState("");
   const [editingCase, setEditingCase] = useState<ModCase | null>(null);
   const [editReason, setEditReason] = useState("");
-  const [deleteConfirmId, setDeleteConfirmId] = useState<number | null>(null);
+  const [deletingCase, setDeletingCase] = useState<ModCase | null>(null);
 
-  const { data: casesData, isLoading: casesLoading } = useModCases(guildId, {
+  const {
+    data: casesData,
+    error: casesError,
+    isFetching: casesFetching,
+    refetch: refetchCases,
+  } = useModCases(guildId, {
     page,
+    limit: CASES_PER_PAGE,
     action: actionFilter || undefined,
     userId: userFilter || undefined,
   });
-  const { data: settings, isLoading: settingsLoading } = useModSettings(guildId);
-  const { data: channels } = useChannels(guildId);
+  const { data: stats, isError: statsFailed } = useModCaseStats(guildId);
   const deleteMutation = useDeleteModCase(guildId);
   const updateMutation = useUpdateModCase(guildId);
-  const settingsMutation = useUpdateModSettings(guildId);
-
-  if (casesLoading || settingsLoading) {
-    return <PageSkeleton stats={3} tabCount={3} content="table" />;
-  }
 
   const cases = casesData?.cases ?? [];
-  const total = casesData?.total ?? 0;
-  const totalPages = Math.max(1, Math.ceil(total / 10));
+  const totalPages = Math.max(1, Math.ceil((casesData?.total ?? 0) / CASES_PER_PAGE));
+  const casesForbidden = casesError instanceof ApiError && casesError.status === 403;
 
-  const activeTempbans = cases.filter(
-    (c) => c.action === "tempban" && c.active,
-  ).length;
-
-  const now = new Date();
-  const oneDayAgo = new Date(now.getTime() - 24 * 60 * 60 * 1000);
-  const recent24h = cases.filter(
-    (c) => new Date(c.createdAt) >= oneDayAgo,
-  ).length;
-
-  const textChannels = channels?.filter((c) => c.type === 0) ?? [];
+  // A total we could not load is unknown, never zero.
+  const statValue = (value: number | undefined) => value ?? (statsFailed ? "\u2014" : "...");
 
   const handleDelete = (caseId: number) => {
-    setDeleteConfirmId(caseId);
+    deleteMutation.mutate(caseId, {
+      onSuccess: () => {
+        toast.success(t("toast.caseDeleted", { defaultValue: "Case deleted" }));
+      },
+      onError: (err) => {
+        if (err instanceof ApiError && err.status === 409) {
+          toast.error(t("deleteDialog.blockedTitle", { id: caseId }), {
+            description: t("deleteDialog.blockedDesc"),
+          });
+          return;
+        }
+        toast.error(err instanceof ApiError ? err.message : t("toast.deleteFailed", { defaultValue: "Failed to delete case" }));
+      },
+    });
   };
 
   const handleEditStart = (modCase: ModCase) => {
@@ -134,16 +138,16 @@ export function ModerationPage() {
 
       {/* Stats */}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-        <StatsCard label={t("stats.totalCases")} value={total} icon={Shield} accent="primary" />
+        <StatsCard label={t("stats.totalCases")} value={statValue(stats?.total)} icon={Shield} accent="primary" />
         <StatsCard
           label={t("stats.activeTempbans")}
-          value={activeTempbans}
+          value={statValue(stats?.activeTempbans)}
           icon={Clock}
           accent="warning"
         />
         <StatsCard
           label={t("stats.last24h")}
-          value={recent24h}
+          value={statValue(stats?.last24h)}
           icon={Activity}
           accent="success"
         />
@@ -189,79 +193,106 @@ export function ModerationPage() {
           </Select>
         </div>
 
+        {casesError && (
+          <Alert variant="destructive" className="flex flex-wrap items-center justify-between gap-3 p-4">
+            {casesForbidden ? (
+              <p>{t("loadError.noAccess")}</p>
+            ) : (
+              <>
+                <div>
+                  <p className="font-medium">{t("loadError.title")}</p>
+                  <p className="mt-1 text-text-muted">{t("loadError.desc")}</p>
+                </div>
+                <Button
+                  variant="outline"
+                  size="sm"
+                  onClick={() => void refetchCases()}
+                  disabled={casesFetching}
+                >
+                  {t("common:actions.retry")}
+                </Button>
+              </>
+            )}
+          </Alert>
+        )}
+
+        {!casesData && !casesError && <TableSkeleton rows={CASES_PER_PAGE} columns={7} />}
+
         {/* Table */}
-        <div className="overflow-x-auto rounded-lg border border-border glass-edge">
-          <Table>
-            <TableHeader>
-              <TableRow>
-                <TableHead>{t("table.id")}</TableHead>
-                <TableHead>{t("table.action")}</TableHead>
-                <TableHead>{t("table.target")}</TableHead>
-                <TableHead>{t("table.moderator")}</TableHead>
-                <TableHead>{t("table.reason")}</TableHead>
-                <TableHead>{t("table.date")}</TableHead>
-                <TableHead>{t("table.actions")}</TableHead>
-              </TableRow>
-            </TableHeader>
-            <TableBody>
-              {cases.length === 0 ? (
+        {casesData && (
+          <div className="overflow-x-auto rounded-lg border border-border glass-edge">
+            <Table>
+              <TableHeader>
                 <TableRow>
-                  <TableCell colSpan={7}>
-                    <div className="flex flex-col items-center gap-4 py-12 text-center">
-                      <Icon name="gavel" size={48} className="text-text-muted" />
-                      <div>
-                        <p className="font-medium text-text">{t("table.noCases")}</p>
-                        <p className="mt-1 text-sm text-text-muted">{t("table.noCasesDesc", { defaultValue: "No moderation cases match your filters" })}</p>
-                      </div>
-                    </div>
-                  </TableCell>
+                  <TableHead>{t("table.id")}</TableHead>
+                  <TableHead>{t("table.action")}</TableHead>
+                  <TableHead>{t("table.target")}</TableHead>
+                  <TableHead>{t("table.moderator")}</TableHead>
+                  <TableHead>{t("table.reason")}</TableHead>
+                  <TableHead>{t("table.date")}</TableHead>
+                  <TableHead>{t("table.actions")}</TableHead>
                 </TableRow>
-              ) : (
-                cases.map((modCase) => (
-                  <TableRow key={modCase.id}>
-                    <TableCell className="font-mono text-text-muted">#{modCase.id}</TableCell>
-                    <TableCell>
-                      <span className={`font-medium ${ACTION_COLORS[modCase.action] ?? "text-text"}`}>
-                        {t(`actions.${modCase.action}`, { defaultValue: modCase.action })}
-                      </span>
-                    </TableCell>
-                    <TableCell className="font-mono text-xs">{modCase.targetId}</TableCell>
-                    <TableCell className="font-mono text-xs">{modCase.moderatorId}</TableCell>
-                    <TableCell className="max-w-48 truncate text-text-muted">
-                      {modCase.reason ?? t("table.noReason")}
-                    </TableCell>
-                    <TableCell className="text-text-muted">
-                      {new Date(modCase.createdAt).toLocaleDateString()}
-                    </TableCell>
-                    <TableCell>
-                      <div className="flex gap-2">
-                        <Button
-                          variant="ghost"
-                          size="icon"
-                          onClick={() => handleEditStart(modCase)}
-                          title={t("editReason")}
-                          aria-label={t("editReason")}
-                        >
-                          <Icon name="edit" size={16} />
-                        </Button>
-                        <Button
-                          variant="ghost"
-                          size="icon"
-                          onClick={() => handleDelete(modCase.id)}
-                          className="hover:text-danger"
-                          title={t("deleteCase")}
-                          aria-label={t("deleteCase")}
-                        >
-                          <Icon name="delete" size={16} />
-                        </Button>
+              </TableHeader>
+              <TableBody>
+                {cases.length === 0 ? (
+                  <TableRow>
+                    <TableCell colSpan={7}>
+                      <div className="flex flex-col items-center gap-4 py-12 text-center">
+                        <Icon name="gavel" size={48} className="text-text-muted" />
+                        <div>
+                          <p className="font-medium text-text">{t("table.noCases")}</p>
+                          <p className="mt-1 text-sm text-text-muted">{t("table.noCasesDesc", { defaultValue: "No moderation cases match your filters" })}</p>
+                        </div>
                       </div>
                     </TableCell>
                   </TableRow>
-                ))
-              )}
-            </TableBody>
-          </Table>
-        </div>
+                ) : (
+                  cases.map((modCase) => (
+                    <TableRow key={modCase.id}>
+                      <TableCell className="font-mono text-text-muted">#{modCase.id}</TableCell>
+                      <TableCell>
+                        <span className={`font-medium ${ACTION_COLORS[modCase.action] ?? "text-text"}`}>
+                          {t(`actions.${modCase.action}`, { defaultValue: modCase.action })}
+                        </span>
+                      </TableCell>
+                      <TableCell className="font-mono text-xs">{modCase.targetId}</TableCell>
+                      <TableCell className="font-mono text-xs">{modCase.moderatorId}</TableCell>
+                      <TableCell className="max-w-48 truncate text-text-muted">
+                        {modCase.reason ?? t("table.noReason")}
+                      </TableCell>
+                      <TableCell className="text-text-muted">
+                        {new Date(modCase.createdAt).toLocaleDateString()}
+                      </TableCell>
+                      <TableCell>
+                        <div className="flex gap-2">
+                          <Button
+                            variant="ghost"
+                            size="icon"
+                            onClick={() => handleEditStart(modCase)}
+                            title={t("editReason")}
+                            aria-label={t("editReason")}
+                          >
+                            <Icon name="edit" size={16} />
+                          </Button>
+                          <Button
+                            variant="ghost"
+                            size="icon"
+                            onClick={() => setDeletingCase(modCase)}
+                            className="hover:text-danger"
+                            title={t("deleteCase")}
+                            aria-label={t("deleteCase")}
+                          >
+                            <Icon name="delete" size={16} />
+                          </Button>
+                        </div>
+                      </TableCell>
+                    </TableRow>
+                  ))
+                )}
+              </TableBody>
+            </Table>
+          </div>
+        )}
 
         {/* Pagination */}
         {totalPages > 1 && (
@@ -321,79 +352,16 @@ export function ModerationPage() {
         </DialogContent>
       </Dialog>
 
-      {/* Delete Confirmation */}
-      <ConfirmDialog
-        open={deleteConfirmId !== null}
-        onOpenChange={(open) => { if (!open) setDeleteConfirmId(null); }}
-        title={t("deleteConfirm")}
-        description={t("deleteCase")}
-        confirmLabel={t("common:actions.delete", { defaultValue: "Delete" })}
-        destructive
-        onConfirm={() => {
-          if (deleteConfirmId !== null) {
-            deleteMutation.mutate(deleteConfirmId, {
-              onSuccess: () => {
-                toast.success(t("toast.caseDeleted", { defaultValue: "Case deleted" }));
-              },
-              onError: (err) => {
-                toast.error(err instanceof ApiError ? err.message : t("toast.deleteFailed", { defaultValue: "Failed to delete case" }));
-              },
-            });
-            setDeleteConfirmId(null);
-          }
-        }}
+      <DeleteCaseDialog
+        modCase={deletingCase}
+        onClose={() => setDeletingCase(null)}
+        onConfirm={handleDelete}
       />
 
       {/* Settings */}
       <div className="space-y-4">
         <h2 className="font-label text-lg font-semibold">{t("settings.title")}</h2>
-        <div className="rounded-lg bg-surface-container p-6 glass-edge">
-          <div className="space-y-6">
-            {/* DM on Punishment */}
-            <div className="flex items-center justify-between">
-              <div>
-                <p className="font-medium">{t("settings.dmOnPunishment")}</p>
-                <p className="text-sm text-text-muted">
-                  {t("settings.dmOnPunishmentDesc")}
-                </p>
-              </div>
-              <Switch
-                checked={settings?.dmOnPunishment ?? false}
-                onCheckedChange={(checked) =>
-                  settingsMutation.mutate({ dmOnPunishment: checked })
-                }
-              />
-            </div>
-
-            {/* Mod Log Channel */}
-            <div>
-              <p className="mb-2 font-medium">{t("settings.modLogChannel")}</p>
-              <p className="mb-3 text-sm text-text-muted">
-                {t("settings.modLogChannelDesc")}
-              </p>
-              <Select
-                value={settings?.modLogChannelId ?? "none"}
-                onValueChange={(value) =>
-                  settingsMutation.mutate({
-                    modLogChannelId: value === "none" ? null : value,
-                  })
-                }
-              >
-                <SelectTrigger className="w-full sm:w-64">
-                  <SelectValue placeholder={t("common:labels.none")} />
-                </SelectTrigger>
-                <SelectContent>
-                  <SelectItem value="none">{t("common:labels.none")}</SelectItem>
-                  {textChannels.map((ch) => (
-                    <SelectItem key={ch.id} value={ch.id}>
-                      #{ch.name}
-                    </SelectItem>
-                  ))}
-                </SelectContent>
-              </Select>
-            </div>
-          </div>
-        </div>
+        <ModerationSettings guildId={guildId} />
       </div>
     </div>
   );

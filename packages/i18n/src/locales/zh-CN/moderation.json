@@ -44,18 +44,32 @@
   },
   "editReason": "编辑原因",
   "deleteCase": "删除案例",
-  "deleteConfirm": "确定要删除此案例吗？",
   "settings": {
     "title": "设置",
     "dmOnPunishment": "处罚时发送私信",
     "dmOnPunishmentDesc": "在处罚（封禁、踢出、超时）时向用户发送私信。",
     "modLogChannel": "管理日志频道",
-    "modLogChannelDesc": "记录管理操作的频道。"
+    "modLogChannelDesc": "记录管理操作的频道。",
+    "loadFailed": "无法加载设置。",
+    "noAccess": "您没有查看或更改这些设置的权限。"
   },
   "toast": {
     "caseDeleted": "案件已删除",
     "caseUpdated": "案件已更新",
     "deleteFailed": "删除案件失败",
-    "updateFailed": "更新案件失败"
+    "updateFailed": "更新案件失败",
+    "settingFailed": "更新设置失败"
+  },
+  "loadError": {
+    "title": "无法加载案例",
+    "desc": "这并不表示没有案例。请检查网络连接后重试。",
+    "noAccess": "您没有查看案例的权限。"
+  },
+  "deleteDialog": {
+    "title": "删除案例 #{{id}}？",
+    "irreversible": "此操作无法撤销。",
+    "blockedTitle": "案例 #{{id}} 暂时无法删除",
+    "blockedDesc": "此临时封禁仍在生效。删除该案例会取消自动解封，使封禁变为永久。封禁到期后即可删除。",
+    "expires": "到期时间"
   }
 }

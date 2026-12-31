@@ -44,18 +44,32 @@
   },
   "editReason": "Uredi razlog",
   "deleteCase": "Obrisi slucaj",
-  "deleteConfirm": "Jeste li sigurni da zelite obrisati ovaj slucaj?",
   "settings": {
     "title": "Postavke",
     "dmOnPunishment": "Poruka pri kazni",
     "dmOnPunishmentDesc": "Posaljite korisnicima privatnu poruku kada su kaznjeni (zabrana, izbacivanje, istek vremena).",
     "modLogChannel": "Kanal za moderacijske zapise",
-    "modLogChannelDesc": "Kanal u koji se zapisuju moderacijske radnje."
+    "modLogChannelDesc": "Kanal u koji se zapisuju moderacijske radnje.",
+    "loadFailed": "Postavke se nisu mogle učitati.",
+    "noAccess": "Nemate dopuštenje za pregled ili promjenu ovih postavki."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Azuriranje postavke nije uspjelo"
+  },
+  "loadError": {
+    "title": "Slučajevi se nisu mogli učitati",
+    "desc": "To ne znači da nema slučajeva. Provjerite vezu i pokušajte ponovo.",
+    "noAccess": "Nemate dopuštenje za pregled slučajeva."
+  },
+  "deleteDialog": {
+    "title": "Obrisati slučaj #{{id}}?",
+    "irreversible": "Ovo se ne može poništiti.",
+    "blockedTitle": "Slučaj #{{id}} još se ne može obrisati",
+    "blockedDesc": "Ova privremena zabrana još je aktivna. Brisanjem slučaja otkazalo bi se automatsko ukidanje i zabrana bi postala trajna. Možete ga obrisati kada zabrana istekne.",
+    "expires": "Istječe"
   }
 }

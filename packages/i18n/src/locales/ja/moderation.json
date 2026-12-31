@@ -44,18 +44,32 @@
   },
   "editReason": "理由を編集",
   "deleteCase": "ケースを削除",
-  "deleteConfirm": "このケースを削除してもよろしいですか？",
   "settings": {
     "title": "設定",
     "dmOnPunishment": "処罰時にDM送信",
     "dmOnPunishmentDesc": "処罰 (BAN、キック、タイムアウト) 時にユーザーにDMを送信します。",
     "modLogChannel": "モデレーションログチャンネル",
-    "modLogChannelDesc": "モデレーションアクションが記録されるチャンネル。"
+    "modLogChannelDesc": "モデレーションアクションが記録されるチャンネル。",
+    "loadFailed": "設定を読み込めませんでした。",
+    "noAccess": "この設定を表示または変更する権限がありません。"
   },
   "toast": {
     "caseDeleted": "ケースを削除しました",
     "caseUpdated": "ケースを更新しました",
     "deleteFailed": "ケースの削除に失敗しました",
-    "updateFailed": "ケースの更新に失敗しました"
+    "updateFailed": "ケースの更新に失敗しました",
+    "settingFailed": "設定の更新に失敗しました"
+  },
+  "loadError": {
+    "title": "ケースを読み込めませんでした",
+    "desc": "ケースが存在しないという意味ではありません。接続を確認して、もう一度お試しください。",
+    "noAccess": "ケースを表示する権限がありません。"
+  },
+  "deleteDialog": {
+    "title": "ケース #{{id}} を削除しますか？",
+    "irreversible": "この操作は元に戻せません。",
+    "blockedTitle": "ケース #{{id}} はまだ削除できません",
+    "blockedDesc": "この一時BANはまだ有効です。ケースを削除すると自動解除が取り消され、BANが永久になります。BANの期限が切れた後に削除できます。",
+    "expires": "期限"
   }
 }

@@ -44,18 +44,32 @@
   },
   "editReason": "Wysig rede",
   "deleteCase": "Verwyder saak",
-  "deleteConfirm": "Is jy seker jy wil hierdie saak verwyder?",
   "settings": {
     "title": "Instellings",
     "dmOnPunishment": "DM by Straf",
     "dmOnPunishmentDesc": "Stuur 'n DM aan gebruikers wanneer hulle gestraf word (verban, skop, tyduit).",
     "modLogChannel": "Moderering-logkanaal",
-    "modLogChannelDesc": "Kanaal waar modereringsaksies gelogboek word."
+    "modLogChannelDesc": "Kanaal waar modereringsaksies gelogboek word.",
+    "loadFailed": "Instellings kon nie gelaai word nie.",
+    "noAccess": "Jy het nie toestemming om hierdie instellings te sien of te verander nie."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Kon nie instelling bywerk nie"
+  },
+  "loadError": {
+    "title": "Sake kon nie gelaai word nie",
+    "desc": "Dit beteken nie dat daar geen sake is nie. Gaan jou verbinding na en probeer weer.",
+    "noAccess": "Jy het nie toestemming om sake te sien nie."
+  },
+  "deleteDialog": {
+    "title": "Verwyder saak #{{id}}?",
+    "irreversible": "Dit kan nie ongedaan gemaak word nie.",
+    "blockedTitle": "Saak #{{id}} kan nog nie verwyder word nie",
+    "blockedDesc": "Hierdie tydelike verban is nog aktief. As jy die saak verwyder, word die outomatiese ontban gekanselleer en die verban permanent. Jy kan dit verwyder sodra die verban verval.",
+    "expires": "Verval"
   }
 }

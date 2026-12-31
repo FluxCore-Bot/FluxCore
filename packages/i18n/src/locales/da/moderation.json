@@ -44,18 +44,32 @@
   },
   "editReason": "Rediger årsag",
   "deleteCase": "Slet sag",
-  "deleteConfirm": "Er du sikker på, at du vil slette denne sag?",
   "settings": {
     "title": "Indstillinger",
     "dmOnPunishment": "DM ved straf",
     "dmOnPunishmentDesc": "Send en DM til brugere, når de straffes (udelukkelse, udsmidning, timeout).",
     "modLogChannel": "Modereringslogkanal",
-    "modLogChannelDesc": "Kanal, hvor modereringshandlinger logges."
+    "modLogChannelDesc": "Kanal, hvor modereringshandlinger logges.",
+    "loadFailed": "Indstillingerne kunne ikke indlæses.",
+    "noAccess": "Du har ikke tilladelse til at se eller ændre disse indstillinger."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Kunne ikke opdatere indstilling"
+  },
+  "loadError": {
+    "title": "Sagerne kunne ikke indlæses",
+    "desc": "Det betyder ikke, at der ikke er nogen sager. Tjek din forbindelse, og prøv igen.",
+    "noAccess": "Du har ikke tilladelse til at se sager."
+  },
+  "deleteDialog": {
+    "title": "Slet sag #{{id}}?",
+    "irreversible": "Dette kan ikke fortrydes.",
+    "blockedTitle": "Sag #{{id}} kan ikke slettes endnu",
+    "blockedDesc": "Denne midlertidige udelukkelse er stadig aktiv. Hvis du sletter sagen, annulleres den automatiske ophævelse, og udelukkelsen bliver permanent. Du kan slette den, når udelukkelsen er udløbet.",
+    "expires": "Udløber"
   }
 }

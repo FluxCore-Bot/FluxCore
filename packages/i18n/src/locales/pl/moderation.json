@@ -44,18 +44,32 @@
   },
   "editReason": "Edytuj powód",
   "deleteCase": "Usuń sprawę",
-  "deleteConfirm": "Czy na pewno chcesz usunąć tę sprawę?",
   "settings": {
     "title": "Ustawienia",
     "dmOnPunishment": "PW przy karze",
     "dmOnPunishmentDesc": "Wysyłaj wiadomość prywatną do użytkowników przy ukaraniu (ban, kick, timeout).",
     "modLogChannel": "Kanał logów moderacji",
-    "modLogChannelDesc": "Kanał, w którym rejestrowane są akcje moderacji."
+    "modLogChannelDesc": "Kanał, w którym rejestrowane są akcje moderacji.",
+    "loadFailed": "Nie udało się wczytać ustawień.",
+    "noAccess": "Nie masz uprawnień do przeglądania ani zmiany tych ustawień."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Nie udało się zaktualizować ustawienia"
+  },
+  "loadError": {
+    "title": "Nie udało się wczytać spraw",
+    "desc": "To nie znaczy, że nie ma żadnych spraw. Sprawdź połączenie i spróbuj ponownie.",
+    "noAccess": "Nie masz uprawnień do przeglądania spraw."
+  },
+  "deleteDialog": {
+    "title": "Usunąć sprawę #{{id}}?",
+    "irreversible": "Tej operacji nie można cofnąć.",
+    "blockedTitle": "Sprawy #{{id}} nie można jeszcze usunąć",
+    "blockedDesc": "Ten ban tymczasowy jest nadal aktywny. Usunięcie sprawy anulowałoby automatyczne zdjęcie bana i uczyniło go stałym. Możesz ją usunąć po wygaśnięciu bana.",
+    "expires": "Wygasa"
   }
 }

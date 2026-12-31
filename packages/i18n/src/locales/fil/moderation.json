@@ -44,18 +44,32 @@
   },
   "editReason": "I-edit ang dahilan",
   "deleteCase": "Burahin ang kaso",
-  "deleteConfirm": "Sigurado ka bang gusto mong burahin ang kasong ito?",
   "settings": {
     "title": "Mga Setting",
     "dmOnPunishment": "DM sa Parusa",
     "dmOnPunishmentDesc": "Magpadala ng DM sa mga user kapag sila ay pinarusahan (ban, kick, timeout).",
     "modLogChannel": "Channel ng Mod Log",
-    "modLogChannelDesc": "Channel kung saan nilo-log ang mga aksyon ng moderasyon."
+    "modLogChannelDesc": "Channel kung saan nilo-log ang mga aksyon ng moderasyon.",
+    "loadFailed": "Hindi ma-load ang mga setting.",
+    "noAccess": "Wala kang pahintulot na tingnan o baguhin ang mga setting na ito."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Hindi na-update ang setting"
+  },
+  "loadError": {
+    "title": "Hindi ma-load ang mga kaso",
+    "desc": "Hindi ibig sabihin nito na walang mga kaso. Suriin ang iyong koneksyon at subukan muli.",
+    "noAccess": "Wala kang pahintulot na tingnan ang mga kaso."
+  },
+  "deleteDialog": {
+    "title": "Burahin ang kaso #{{id}}?",
+    "irreversible": "Hindi na ito maibabalik.",
+    "blockedTitle": "Hindi pa mabubura ang kaso #{{id}}",
+    "blockedDesc": "Aktibo pa ang tempban na ito. Kapag binura ang kaso, makakansela ang awtomatikong pag-unban at magiging permanente ang ban. Mabubura mo ito kapag nag-expire na ang ban.",
+    "expires": "Mag-e-expire"
   }
 }

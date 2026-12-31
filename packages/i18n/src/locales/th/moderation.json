@@ -44,18 +44,32 @@
   },
   "editReason": "แก้ไขเหตุผล",
   "deleteCase": "ลบเคส",
-  "deleteConfirm": "แน่ใจหรือว่าต้องการลบเคสนี้?",
   "settings": {
     "title": "ตั้งค่า",
     "dmOnPunishment": "ส่ง DM เมื่อลงโทษ",
     "dmOnPunishmentDesc": "ส่งข้อความส่วนตัวถึงผู้ใช้เมื่อถูกลงโทษ (แบน, เตะ, ไทม์เอาท์)",
     "modLogChannel": "แชนเนลบันทึกการจัดการ",
-    "modLogChannelDesc": "แชนเนลที่บันทึกการดำเนินการจัดการ"
+    "modLogChannelDesc": "แชนเนลที่บันทึกการดำเนินการจัดการ",
+    "loadFailed": "โหลดการตั้งค่าไม่สำเร็จ",
+    "noAccess": "คุณไม่มีสิทธิ์ดูหรือเปลี่ยนการตั้งค่าเหล่านี้"
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "ไม่สามารถอัปเดตการตั้งค่าได้"
+  },
+  "loadError": {
+    "title": "โหลดเคสไม่สำเร็จ",
+    "desc": "นี่ไม่ได้หมายความว่าไม่มีเคส ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง",
+    "noAccess": "คุณไม่มีสิทธิ์ดูเคส"
+  },
+  "deleteDialog": {
+    "title": "ลบเคส #{{id}} หรือไม่?",
+    "irreversible": "การดำเนินการนี้ไม่สามารถย้อนกลับได้",
+    "blockedTitle": "ยังลบเคส #{{id}} ไม่ได้",
+    "blockedDesc": "การแบนชั่วคราวนี้ยังมีผลอยู่ การลบเคสจะยกเลิกการปลดแบนอัตโนมัติและทำให้การแบนกลายเป็นถาวร คุณลบได้หลังจากการแบนหมดอายุ",
+    "expires": "หมดอายุ"
   }
 }
