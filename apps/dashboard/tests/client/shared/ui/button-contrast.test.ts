@@ -42,17 +42,17 @@ function readTokens(): Map<string, string> {
   return tokens;
 }
 
-/** Pulls the `default` variant's class string out of the button's cva config. */
-function readDefaultVariantClasses(): string {
+/** Pulls a variant's class string out of the button's cva config. */
+function readVariantClasses(variant: string): string {
   const src = readFileSync(join(CLIENT_DIR, "shared/ui/button.tsx"), "utf8");
-  const match = /\n\s*default:\s*\n?\s*"([^"]+)"/.exec(src);
-  if (!match) throw new Error("could not locate the button's `default` variant class string");
+  const match = new RegExp(`\\n\\s*${variant}:\\s*\\n?\\s*"([^"]+)"`).exec(src);
+  if (!match) throw new Error(`could not locate the button's ${variant} variant`);
   return match[1]!;
 }
 
 describe("primary button label contrast", () => {
   const tokens = readTokens();
-  const classes = readDefaultVariantClasses();
+  const classes = readVariantClasses("default");
 
   // `bg-gradient-to-br` declares the gradient's *direction*, and its `to-br`
   // fragment matches a naive /\bto-([\w-]+)/ before the real colour stop does.
@@ -78,5 +78,22 @@ describe("primary button label contrast", () => {
     const bg = tokens.get(stop);
     expect(bg, `--color-${stop} is not defined in styles.css`).toBeDefined();
     expect(contrast(tokens.get(foreground!)!, bg!)).toBeGreaterThanOrEqual(4.5);
+  });
+});
+
+describe("destructive button label contrast", () => {
+  it("clears WCAG AA on its fill", () => {
+    const tokens = readTokens();
+    const classes = readVariantClasses("destructive");
+    const label = tokens.get(/\btext-([\w-]+)\b/.exec(classes)?.[1] ?? "");
+    const fill = tokens.get(/\bbg-([\w-]+)\b/.exec(classes)?.[1] ?? "");
+    if (!label || !fill) throw new Error("expected token colours for the label and fill");
+    expect(contrast(label, fill)).toBeGreaterThanOrEqual(4.5);
+  });
+});
+
+describe("colour utilities", () => {
+  it("defines the primary token that components use", () => {
+    expect(readTokens().get("primary")).toBeDefined();
   });
 });

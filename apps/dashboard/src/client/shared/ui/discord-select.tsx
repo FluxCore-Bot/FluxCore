@@ -1,4 +1,5 @@
 import { useMemo, type Ref } from "react";
+import { useTranslation } from "react-i18next";
 import { useChannels } from "../hooks/useChannels";
 import { useRoles } from "../hooks/useRoles";
 import { SearchableSelect, type SearchableSelectOption } from "./searchable-select";
@@ -52,6 +53,7 @@ export function DiscordSelect({
   invalid,
   ref,
 }: DiscordSelectProps) {
+  const { t } = useTranslation();
   const isRole = type === "role";
   const {
     data: channels,
@@ -94,13 +96,16 @@ export function DiscordSelect({
       options={options}
       value={value}
       onValueChange={onValueChange}
-      placeholder={placeholder ?? (isRole ? "Select a role" : "Select a channel")}
+      placeholder={placeholder ?? t(isRole ? "common:form.selectRole" : "common:form.selectChannel")}
       allowNone={allowNone}
       noneLabel={noneLabel}
       disabled={disabled}
       loading={isLoading}
       error={isError}
-      emptyLabel={isRole ? "No roles available" : "No channels available"}
+      errorLabel={t("common:accessibility.error")}
+      noResultsLabel={t("common:empty.noResults")}
+      searchPlaceholder={t("common:actions.search")}
+      emptyLabel={t("common:empty.noData")}
       className={className}
     />
   );

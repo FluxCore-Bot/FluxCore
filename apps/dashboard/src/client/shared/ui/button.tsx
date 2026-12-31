@@ -17,7 +17,7 @@ const buttonVariants = cva(
         default:
           "bg-gradient-to-br from-accent to-primary-container text-accent-hover shadow-[0_4px_20px_rgba(163,166,255,0.3)] hover:brightness-110",
         destructive:
-          "bg-danger text-white shadow-sm hover:brightness-110",
+          "bg-danger text-on-danger shadow-sm hover:brightness-110",
         outline:
           "border border-outline-variant/20 bg-transparent text-text hover:bg-surface-hover",
         secondary:

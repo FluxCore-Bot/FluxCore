@@ -1,6 +1,7 @@
 import { Link, useMatchRoute } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { Icon } from "./Icon";
+import { LanguageSwitcher } from "./LanguageSwitcher";
 import { ScrollArea } from "../ui/scroll-area";
 import { Separator } from "../ui/separator";
 import { Tooltip, TooltipTrigger, TooltipContent } from "../ui/tooltip";
@@ -26,12 +27,11 @@ export function Sidebar({ guildId, isOpen, onClose }: SidebarProps) {
 
   return (
     <aside
-      className={`fixed inset-s-0 top-14 z-50 flex h-[calc(100vh-56px)] w-60 flex-col border-e border-border bg-bg p-4 text-sm tracking-tight transition-transform duration-300 lg:z-auto lg:translate-x-0 rtl:lg:translate-x-0 ${
+      className={`fixed inset-s-0 top-14 z-50 flex h-[calc(100vh-56px)] w-60 flex-col border-e border-border bg-bg p-4 text-sm tracking-tight transition-[translate,visibility] duration-300 lg:visible lg:z-auto lg:translate-x-0 rtl:lg:translate-x-0 ${
         isOpen
           ? "translate-x-0 rtl:translate-x-0"
-          : "-translate-x-full rtl:translate-x-full"
+          : "invisible -translate-x-full rtl:translate-x-full"
       }`}
-      aria-label={t("brand.engine")}
     >
       {/* Close button — mobile only */}
       <Tooltip>
@@ -48,7 +48,7 @@ export function Sidebar({ guildId, isOpen, onClose }: SidebarProps) {
       </Tooltip>
 
       {/* Brand */}
-      <div className="mb-8 flex items-center gap-3 px-2">
+      <div className="mb-4 flex items-center gap-3 px-2">
         <div className="flex h-8 w-8 items-center justify-center rounded bg-accent text-accent-hover">
           <Icon name="bolt" filled />
         </div>
@@ -66,9 +66,10 @@ export function Sidebar({ guildId, isOpen, onClose }: SidebarProps) {
       </div>
 
       {/* Navigation */}
-      <ScrollArea className="flex-1">
-        <nav aria-label={t("nav.overview")} className="px-2">
-          <ul className="space-y-1" role="list">
+      {/* type="auto": a list that continues below the fold must say so. */}
+      <ScrollArea type="auto" className="min-h-0 flex-1">
+        <nav aria-label={t("brand.engine")} className="px-2">
+          <ul className="space-y-0.5" role="list">
             {visibleNavItems.map((item) => {
               const isActive = !!matchRoute({
                 to: item.path,
@@ -82,7 +83,7 @@ export function Sidebar({ guildId, isOpen, onClose }: SidebarProps) {
                       <Link
                         to={item.path}
                         params={{ guildId }}
-                        className={`flex items-center gap-3 rounded-md px-3 py-2 transition-all duration-200 hover:no-underline ${
+                        className={`flex items-center gap-3 rounded-md px-3 py-3 transition-all duration-200 hover:no-underline lg:py-1.5 ${
                           isActive
                             ? "bg-surface-high font-semibold text-accent shadow-[0px_0px_12px_0px_rgba(163,166,255,0.1)]"
                             : "text-text-muted hover:bg-surface-high/50 hover:text-text"
@@ -125,6 +126,16 @@ export function Sidebar({ guildId, isOpen, onClose }: SidebarProps) {
           <Icon name="arrow_back" size={16} className="rtl:rotate-180" />
           {t("sidebar.backToServers")}
         </Link>
+
+        <div className="flex items-center justify-between gap-2 sm:hidden">
+          <LanguageSwitcher />
+          <a
+            href="/auth/logout"
+            className="rounded px-3 py-3 text-xs text-text-muted transition-colors hover:bg-surface-high hover:text-text"
+          >
+            {t("header.logout")}
+          </a>
+        </div>
       </div>
     </aside>
   );

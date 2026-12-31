@@ -25,7 +25,13 @@ export function GuildLayout() {
 
       <Sidebar guildId={guildId} isOpen={isOpen} onClose={close} />
 
-      <main className="w-full min-h-full lg:ms-60">
+      {/* The root layout leaves this page's main landmark to us, so the skip
+          link lands past the sidebar. */}
+      <main
+        id="main-content"
+        tabIndex={-1}
+        className="w-full min-h-full min-w-0 focus:outline-none lg:ms-60"
+      >
         <div className="mx-auto max-w-6xl p-4 sm:p-6 lg:p-8">
           <Outlet />
         </div>
