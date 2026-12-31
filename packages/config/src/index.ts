@@ -43,7 +43,7 @@ function loadConfig(): Config {
     const host = process.env.POSTGRES_HOST || "postgres";
     const db = process.env.POSTGRES_DB || "fluxcore";
     const user = process.env.POSTGRES_USER || "fluxcore";
-    process.env.DATABASE_URL = `postgresql://${user}:${process.env.POSTGRES_PASSWORD}@${host}:5432/${db}`;
+    process.env.DATABASE_URL = `postgresql://${user}:${encodeURIComponent(process.env.POSTGRES_PASSWORD)}@${host}:5432/${db}`;
   }
 
   const token = process.env.DISCORD_TOKEN;

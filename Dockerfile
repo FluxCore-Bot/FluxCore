@@ -72,12 +72,16 @@ COPY --from=bot-builder /app/packages/database/prisma ./packages/database/prisma
 COPY --from=bot-builder /app/packages/database/prisma.config.ts ./packages/database/
 RUN pnpm install --frozen-lockfile --prod && \
     npm install -g prisma@7
+# prisma.config.ts imports from the global install above.
+ENV NODE_PATH=/usr/local/lib/node_modules
 COPY --from=bot-builder /app/packages/config/dist ./packages/config/dist
 COPY --from=bot-builder /app/packages/types/dist ./packages/types/dist
 COPY --from=bot-builder /app/packages/utils/dist ./packages/utils/dist
 COPY --from=bot-builder /app/packages/database/dist ./packages/database/dist
 COPY --from=bot-builder /app/packages/systems/dist ./packages/systems/dist
 COPY --from=bot-builder /app/apps/bot/dist ./apps/bot/dist
+# A new volume takes its owner from the image, so the node user can write to it.
+RUN mkdir -p /data/uploads && chown node:node /data/uploads
 USER node
 CMD ["sh", "-c", "cd packages/database && prisma migrate deploy && cd /app && node apps/bot/dist/index.js"]
 
@@ -103,10 +107,16 @@ COPY --from=dashboard-builder /app/packages/database/prisma ./packages/database/
 COPY --from=dashboard-builder /app/packages/database/prisma.config.ts ./packages/database/
 RUN pnpm install --frozen-lockfile --prod && \
     npm install -g prisma@7
+# prisma.config.ts imports from the global install above.
+ENV NODE_PATH=/usr/local/lib/node_modules
 COPY --from=dashboard-builder /app/packages/config/dist ./packages/config/dist
+COPY --from=dashboard-builder /app/packages/types/dist ./packages/types/dist
+COPY --from=dashboard-builder /app/packages/i18n/dist ./packages/i18n/dist
 COPY --from=dashboard-builder /app/packages/utils/dist ./packages/utils/dist
 COPY --from=dashboard-builder /app/packages/database/dist ./packages/database/dist
 COPY --from=dashboard-builder /app/packages/systems/dist ./packages/systems/dist
 COPY --from=dashboard-builder /app/apps/dashboard/dist ./apps/dashboard/dist
+# A new volume takes its owner from the image, so the node user can write to it.
+RUN mkdir -p /data/uploads && chown node:node /data/uploads
 USER node
 CMD ["sh", "-c", "cd packages/database && prisma migrate deploy && cd /app && node apps/dashboard/dist/server/index.js"]

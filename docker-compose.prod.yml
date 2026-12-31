@@ -10,6 +10,8 @@ services:
       BOT_SYNC_SECRET_FILE: /run/secrets/bot_sync_secret
       POSTGRES_PASSWORD_FILE: /run/secrets/postgres_password
       CLIENT_ID: ${CLIENT_ID:?CLIENT_ID required}
+      # Both services check this at startup. It follows the domain Caddy serves.
+      DASHBOARD_PUBLIC_URL: ${DASHBOARD_PUBLIC_URL:-https://${DASHBOARD_DOMAIN:-localhost}}
       POSTGRES_HOST: postgres
       POSTGRES_DB: fluxcore
       POSTGRES_USER: fluxcore
@@ -23,6 +25,10 @@ services:
         condition: service_healthy
     networks:
       - backend
+      # "backend" has no way out, and the bot has to reach Discord.
+      - egress
+    volumes:
+      - uploads:/data/uploads
     restart: always
     deploy:
       resources:
@@ -47,6 +53,8 @@ services:
       BOT_SYNC_SECRET_FILE: /run/secrets/bot_sync_secret
       POSTGRES_PASSWORD_FILE: /run/secrets/postgres_password
       CLIENT_ID: ${CLIENT_ID:?CLIENT_ID required}
+      # Both services check this at startup. It follows the domain Caddy serves.
+      DASHBOARD_PUBLIC_URL: ${DASHBOARD_PUBLIC_URL:-https://${DASHBOARD_DOMAIN:-localhost}}
       POSTGRES_HOST: postgres
       POSTGRES_DB: fluxcore
       POSTGRES_USER: fluxcore
@@ -62,6 +70,8 @@ services:
     networks:
       - frontend
       - backend
+    volumes:
+      - uploads:/data/uploads
     restart: always
     deploy:
       resources:
@@ -80,7 +90,7 @@ services:
     secrets:
       - postgres_password
     volumes:
-      - pgdata:/var/lib/postgresql/data
+      - pgdata:/var/lib/postgresql
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U fluxcore"]
       interval: 10s
@@ -156,11 +166,14 @@ services:
 
 networks:
   frontend:
+  egress:
   backend:
     internal: true
 
 volumes:
   pgdata:
+  # Welcome images: the dashboard writes them, the bot reads them.
+  uploads:
   caddy_data:
   caddy_config:
   backups:
