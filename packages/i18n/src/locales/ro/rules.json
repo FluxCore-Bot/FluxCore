@@ -14,10 +14,6 @@
     "paneMenuLabel": "Acțiuni pe pânză",
     "edgeMenuLabel": "Acțiuni pe conexiune"
   },
-  "breadcrumb": {
-    "guild": "Server",
-    "automation": "Automatizare"
-  },
   "title": "Reguli de Automatizare",
   "subtitle": "Configurează declanșatoare bazate pe evenimente și răspunsuri automate pentru serverul tău.",
   "createRule": "Creează Regulă",
@@ -45,6 +41,8 @@
   "bulk": {
     "selected": "{{count}} regulă selectată",
     "selected_other": "{{count}} reguli selectate",
+    "selected_one": "{{count}} regulă selectată",
+    "selected_few": "{{count}} reguli selectate",
     "enable": "Activează",
     "disable": "Dezactivează",
     "delete": "Șterge",
@@ -52,8 +50,7 @@
   },
   "empty": {
     "title": "Începe cu Automatizarea",
-    "description": "Alege un șablon pentru a începe rapid sau creează o regulă de la zero.",
-    "createFromScratch": "Creează de la Zero"
+    "description": "Alege un șablon pentru a începe rapid sau creează o regulă de la zero."
   },
   "noResults": {
     "title": "Nu există reguli potrivite",
@@ -72,15 +69,16 @@
     "banLoggerDesc": "Înregistrează evenimentele de ban într-un canal de moderare",
     "autoThread": "Thread Automat",
     "autoThreadDesc": "Creează automat un thread când este trimis un mesaj",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "Mesaj de Bun Venit",
+    "welcomeMessageDefault": "Bun venit pe server, {user}! Ne bucurăm că ești aici.",
+    "autoRoleName": "Rol Automat",
+    "logDeletedName": "Înregistrează Mesajele Șterse",
+    "boostThankYouName": "Mulțumire pentru Boost",
+    "boostThankYouDefault": "Îți mulțumim că ai dat boost serverului {guild}, {user}! Apreciem enorm!",
+    "banLoggerName": "Jurnal de Banuri",
+    "autoThreadName": "Thread Automat",
+    "autoThreadDefault": "Discuție: {user.name}",
+    "browse": "Vezi șabloanele"
   },
   "deleteDialog": {
     "title": "Șterge Regulă",
@@ -91,6 +89,8 @@
     "title": "Șterge Regulile Selectate",
     "description": "Ești sigur că vrei să ștergi {{count}} regulă? Această acțiune nu poate fi anulată.",
     "description_other": "Ești sigur că vrei să ștergi {{count}} reguli? Această acțiune nu poate fi anulată.",
+    "description_one": "Ești sigur că vrei să ștergi {{count}} regulă? Această acțiune nu poate fi anulată.",
+    "description_few": "Ești sigur că vrei să ștergi {{count}} reguli? Această acțiune nu poate fi anulată.",
     "confirm": "Șterge Tot"
   },
   "toast": {
@@ -108,27 +108,17 @@
     "bulkDeleted": "{{count}} reguli șterse",
     "bulkDeleteFailed": "Ștergerea regulilor a eșuat",
     "updated": "Regulă actualizată",
-    "created": "Regulă creată"
+    "created": "Regulă creată",
+    "ruleRestored": "Regulă restaurată"
   },
   "form": {
-    "ruleName": "Numele Regulii",
-    "ruleNamePlaceholder": "Regula mea...",
     "eventType": "Tip Eveniment",
-    "selectEvent": "Selectează eveniment...",
-    "priority": "Prioritate",
     "actions": "Acțiuni",
-    "addAction": "+ Adaugă Acțiune",
     "enabled": "Activat",
-    "editRule": "Editează Regulă",
-    "createRule": "Creează Regulă",
-    "workflowView": "Vedere Flux de Lucru",
-    "draftRestored": "Ciornă restaurată din sesiunea anterioară.",
-    "dismiss": "Închide",
     "atLeastOneAction": "Cel puțin o acțiune trebuie configurată cu un tip.",
     "saving": "Se salvează...",
     "update": "Actualizează Regulă",
-    "create": "Creează Regulă",
-    "cancel": "Anulează"
+    "create": "Creează Regulă"
   },
   "conditions": {
     "title": "Condiții",
@@ -139,17 +129,13 @@
     "addRole": "Adaugă rol...",
     "excludeChannel": "Exclude canal...",
     "excludeRole": "Exclude rol...",
-    "userId": "ID Utilizator...",
     "addConditions": "Adaugă condiții pentru a filtra când se declanșează această regulă",
     "active": "activ",
     "description": "Când este setat, această regulă se declanșează doar dacă evenimentul corespunde tuturor filtrelor de includere și niciunuia din filtrele de excludere.",
     "include": "Includeți (lista albă)",
     "exclude": "Excludeți (lista neagră)",
     "clearAll": "Șterge toate condițiile",
-    "removeItem": "Elimină {{label}}",
     "collapse": "Restrânge condițiile",
-    "userIdInvalid": "Introduceți un ID de utilizator Discord valid (17–20 cifre)",
-    "addUserId": "Adăugați ID-ul utilizatorului",
     "includeChannels": "Doar în aceste canale",
     "includeRoles": "Doar membrii cu aceste roluri",
     "includeUsers": "Doar acești membri",
@@ -157,189 +143,418 @@
     "excludeRoles": "Niciodată membrii cu aceste roluri",
     "excludeUsers": "Niciodată acești membri",
     "unsupportedWarning": "Acest declanșator nu poate evalua aceste filtre ({{filters}}), așa că regula nu se va executa niciodată cât timp sunt setate.",
-    "removeUnsupported": "Eliminați filtrele care nu se pot aplica"
+    "removeUnsupported": "Eliminați filtrele care nu se pot aplica",
+    "addMember": "Adaugă membru...",
+    "memberSearchHint": "Scrie un nume pentru a căuta membri"
+  },
+  "editor": {
+    "backToRules": "Reguli",
+    "ruleNamePlaceholder": "Numele regulii...",
+    "priorityTooltip": "Prioritate (0–100)",
+    "addAction": "Acțiune",
+    "addCondition": "Condiție",
+    "addDelay": "Întârziere",
+    "genericError": "A apărut o eroare",
+    "canvasLabel": "Pânza editorului de flux de lucru. Trage de punctele de conectare ale nodurilor pentru a lega pașii.",
+    "fitToView": "Potrivește în vizualizare",
+    "disconnectHint": "Trage de puncte pentru a conecta. Pentru a deconecta, dă clic pe o linie + Del",
+    "shortcuts": {
+      "close": "Închide",
+      "save": "Salvează",
+      "removeNode": "Elimină nodul",
+      "addAction": "Adaugă acțiune",
+      "fitView": "Potrivește vizualizarea"
+    },
+    "issues_one": "{{count}} problemă",
+    "issues_other": "{{count}} de probleme",
+    "issues_few": "{{count}} probleme",
+    "draftRestored": "Ciornă restaurată dintr-o sesiune anterioară",
+    "discardDraftAction": "Renunță la ciornă",
+    "discardChangesTitle": "Renunțați la modificările nesalvate?",
+    "discardChangesDescription": "Această regulă are modificări nesalvate. Închiderea editorului le va pierde.",
+    "discardChanges": "Renunță la modificări",
+    "issuesErrorHint": "Rezolvă-le înainte de a salva regula. Selectează una pentru a ajunge direct la ea.",
+    "issuesWarningHint": "Acestea nu împiedică salvarea, dar regula s-ar putea să nu funcționeze cum te aștepți.",
+    "saveBlocked_one": "Nu se poate salva: mai întâi trebuie rezolvată {{count}} problemă",
+    "saveBlocked_other": "Nu se poate salva: mai întâi trebuie rezolvate {{count}} de probleme",
+    "saveBlocked_few": "Nu se poate salva: mai întâi trebuie rezolvate {{count}} probleme",
+    "zoomIn": "Mărește",
+    "zoomOut": "Micșorează",
+    "miniMap": "Hartă mică a fluxului de lucru",
+    "nodeHint": "Apasă Enter sau Spațiu pentru a selecta un pas. Apoi tastele săgeți îl mută, Delete îl elimină, iar Escape anulează.",
+    "edgeHint": "Apasă Enter sau Spațiu pentru a selecta o conexiune. Apoi Delete o elimină, iar Escape anulează."
+  },
+  "panel": {
+    "trigger": "Setări declanșator",
+    "condition": "Condiție",
+    "delay": "Întârziere",
+    "actionStep": "Pas de acțiune",
+    "action": "Acțiunea {{index}}",
+    "settings": "Setări",
+    "filters": "Filtre",
+    "vars": "Var.",
+    "variables": "Variabile",
+    "eventType": "Tip eveniment",
+    "selectEvent": "Selectează eveniment...",
+    "searchEvent": "Caută evenimente...",
+    "noEventResults": "Niciun eveniment găsit",
+    "search": "Caută...",
+    "noResults": "Niciun rezultat",
+    "actionType": "Tip acțiune",
+    "selectAction": "Selectează acțiune...",
+    "moveUp": "Mută în sus",
+    "moveDown": "Mută în jos",
+    "removeAction": "Elimină acțiunea",
+    "removeStep": "Elimină pasul",
+    "removeCondition": "Elimină condiția",
+    "removeDelay": "Elimină întârzierea",
+    "stepNotFound": "Pasul nu a fost găsit",
+    "field": "Câmp",
+    "selectField": "Selectează câmp...",
+    "operator": "Operator",
+    "selectOperator": "Selectează operator...",
+    "value": "Valoare",
+    "valuePlaceholder": "Valoarea de comparat...",
+    "commaSeparated": "Valori separate prin virgulă",
+    "yesBranchLabel": "Ramura Da →",
+    "yesBranchDesc": " continuă când condiția este adevărată",
+    "noBranchLabel": "Ramura Nu →",
+    "noBranchDesc": " continuă când condiția este falsă",
+    "delaySeconds": "Întârziere (secunde)",
+    "delayRange": "1–300 de secunde (maximum 5 minute)",
+    "noVariables": "Selectează mai întâi un tip de eveniment pentru a vedea variabilele disponibile.",
+    "variablesHint": "Dă clic pe o variabilă pentru a o copia. Folosește-o în câmpurile de mesaj și de text.",
+    "copied": "Copiat!",
+    "copyVariable": "Copiază {{name}}",
+    "connections": "Conexiuni",
+    "thenTarget": "Dacă este adevărat, mergi la",
+    "elseTarget": "Dacă este fals, mergi la",
+    "nextTarget": "Pasul următor",
+    "endStop": "Final (se oprește aici)",
+    "selectStep": "Selectează un pas",
+    "removeConfirmDescription": "Va fi eliminat din fluxul de lucru. Poți încă anula înainte de salvare."
+  },
+  "conditionFields": {
+    "channelId": "ID canal",
+    "channelName": "Nume canal",
+    "userId": "ID utilizator",
+    "userName": "Nume utilizator",
+    "roleId": "ID rol",
+    "roleName": "Nume rol",
+    "messageContent": "Conținutul mesajului",
+    "memberCount": "Număr de membri"
+  },
+  "conditionOperators": {
+    "equals": "Este egal cu",
+    "notEquals": "Nu este egal cu",
+    "contains": "Conține",
+    "notContains": "Nu conține",
+    "startsWith": "Începe cu",
+    "endsWith": "Se termină cu",
+    "greaterThan": "Mai mare decât",
+    "lessThan": "Mai mic decât",
+    "hasRole": "Are rolul",
+    "notHasRole": "Nu are rolul",
+    "inList": "Este în listă",
+    "notInList": "Nu este în listă"
+  },
+  "operatorShort": {
+    "equals": "=",
+    "notEquals": "≠",
+    "contains": "conține",
+    "notContains": "nu conține",
+    "startsWith": "începe cu",
+    "endsWith": "se termină cu",
+    "greaterThan": ">",
+    "lessThan": "<",
+    "hasRole": "are rolul",
+    "notHasRole": "nu are rolul",
+    "inList": "în",
+    "notInList": "nu în"
+  },
+  "nodes": {
+    "trigger": "Declanșator",
+    "action": "Acțiunea {{index}}",
+    "condition": "Condiție",
+    "delay": "Întârziere",
+    "selectTrigger": "Selectează declanșatorul",
+    "selectAction": "Selectează acțiunea",
+    "ifField": "Dacă {{field}}",
+    "configureCondition": "Configurează condiția",
+    "delayLabel": "Întârziere",
+    "wait": "Așteaptă {{duration}}",
+    "nextStep": "Pasul următor",
+    "yesThen": "Da (atunci)",
+    "noElse": "Nu (altfel)",
+    "unconfigured": "Neconfigurat",
+    "ariaTrigger": "Declanșator: {{label}}",
+    "ariaAction": "Acțiunea {{index}}: {{label}}",
+    "ariaCondition": "Condiție: {{label}}",
+    "ariaDelay": "Întârziere: {{label}}",
+    "branchYes": "Da",
+    "branchNo": "Nu",
+    "hasError": "Are o eroare",
+    "hasWarning": "Are un avertisment",
+    "activeFilters_one": "{{count}} filtru activ",
+    "activeFilters_other": "{{count}} de filtre active",
+    "activeFilters_few": "{{count}} filtre active"
+  },
+  "ruleList": {
+    "never": "Niciodată",
+    "duplicate": "Duplică",
+    "select": "Selectează",
+    "steps": "+{{count}} pași",
+    "selectRule": "Selectează {{name}}",
+    "enableRuleNamed": "Activează {{name}}",
+    "disableRuleNamed": "Dezactivează {{name}}",
+    "misconfiguredBadge": "Incompletă",
+    "misconfiguredHint": "Unei acțiuni îi lipsește o setare obligatorie, așa că regula nu se poate executa. Deschide-o pentru a termina configurarea."
+  },
+  "actionPreview": {
+    "embed": "Embed: {{title}}",
+    "roleId": "ID rol: {{id}}...",
+    "webhookConfigured": "Webhook configurat",
+    "channelConfigured": "Canal configurat"
+  },
+  "validation": {
+    "noEntryStep": "Conectează declanșatorul la un pas — acest flux de lucru nu are punct de pornire",
+    "nameRequired": "Numele regulii este obligatoriu",
+    "noEventType": "Niciun tip de eveniment selectat",
+    "atLeastOneAction": "Trebuie configurată cel puțin o acțiune",
+    "actionLabel": "Acțiunea {{index}}",
+    "actionStepLabel": "Acțiunea \"{{id}}\"",
+    "conditionValueEmpty": "Condiția \"{{id}}\": valoarea este goală",
+    "conditionNoBranches": "Condiția \"{{id}}\": nicio ramură conectată",
+    "delayOutOfRange": "Întârzierea \"{{id}}\": trebuie să fie de 1–300 de secunde",
+    "delayNotConnected": "Întârzierea \"{{id}}\": nu este conectată la un pas următor",
+    "stepUnreachable": "La pasul \"{{id}}\" nu se poate ajunge de la declanșator",
+    "noActionType": "{{label}}: niciun tip de acțiune selectat",
+    "fieldRequired": "{{label}}: câmp obligatoriu necompletat: {{field}}"
   },
   "workflow": {
     "errors": {
       "cyclicConnection": "Nu se poate conecta: ar crea un ciclu"
     },
-    "labels": {
-      "rules": "Reguli",
-      "field": "Câmp",
-      "operator": "Operator",
-      "value": "Valoare"
-    },
     "status": {
       "ready": "Gata",
       "notConfigured": "Neconfigurat"
-    },
-    "shortcuts": {
-      "close": "Închide",
-      "save": "Salvează",
-      "removeNode": "Elimină nod",
-      "addAction": "Adaugă acțiune",
-      "fitView": "Potrivește vizualizarea"
     }
   },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "Potrivește în vizualizare",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
+  "eventTypes": {
+    "memberJoin": {
+      "label": "Membru alăturat",
+      "description": "Când un membru nou se alătură serverului"
     },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
-    "discardChangesTitle": "Renunțați la modificările nesalvate?",
-    "discardChangesDescription": "Această regulă are modificări nesalvate. Închiderea editorului le va pierde.",
-    "discardChanges": "Renunță la modificări",
-    "draftRestored": "Ciornă restaurată dintr-o sesiune anterioară",
-    "discardDraftAction": "Renunță la ciornă",
-    "discardTitle": "Renunțați la modificări?",
-    "discardDescription": "Aveți modificări nesalvate. Ciorna este salvată local, dar veți părăsi editorul.",
-    "discardConfirm": "Renunță și închide"
+    "memberLeave": {
+      "label": "Membru plecat",
+      "description": "Când un membru părăsește serverul"
+    },
+    "memberBanned": {
+      "label": "Membru banat",
+      "description": "Când un membru primește ban"
+    },
+    "memberUnbanned": {
+      "label": "Ban ridicat",
+      "description": "Când unui membru i se ridică banul"
+    },
+    "messageDeleted": {
+      "label": "Mesaj șters",
+      "description": "Când un mesaj este șters"
+    },
+    "roleAdded": {
+      "label": "Rol adăugat",
+      "description": "Când un membru primește un rol"
+    },
+    "roleRemoved": {
+      "label": "Rol eliminat",
+      "description": "Când unui membru i se elimină un rol"
+    },
+    "channelCreated": {
+      "label": "Canal creat",
+      "description": "Când este creat un canal nou"
+    },
+    "channelDeleted": {
+      "label": "Canal șters",
+      "description": "Când un canal este șters"
+    },
+    "voiceJoin": {
+      "label": "Intrare pe canal vocal",
+      "description": "Când un membru intră pe un canal vocal"
+    },
+    "voiceLeave": {
+      "label": "Ieșire de pe canal vocal",
+      "description": "Când un membru iese de pe un canal vocal"
+    },
+    "messageCreated": {
+      "label": "Mesaj trimis",
+      "description": "Când este trimis un mesaj într-un canal"
+    },
+    "reactionAdded": {
+      "label": "Reacție adăugată",
+      "description": "Când se adaugă o reacție la un mesaj"
+    },
+    "reactionRemoved": {
+      "label": "Reacție eliminată",
+      "description": "Când se elimină o reacție de la un mesaj"
+    },
+    "nicknameChanged": {
+      "label": "Poreclă schimbată",
+      "description": "Când se schimbă porecla unui membru"
+    },
+    "memberTimeout": {
+      "label": "Timeout membru",
+      "description": "Când un membru primește timeout"
+    },
+    "threadCreated": {
+      "label": "Thread creat",
+      "description": "Când este creat un thread nou"
+    },
+    "boostStart": {
+      "label": "Boost început",
+      "description": "Când un membru începe să dea boost serverului"
+    },
+    "boostEnd": {
+      "label": "Boost încheiat",
+      "description": "Când un membru nu mai dă boost serverului"
+    }
   },
-  "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
-    "moveUp": "Mută în sus",
-    "moveDown": "Mută în jos",
-    "removeAction": "Elimină acțiunea",
-    "removeStep": "Elimină pasul",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Trimite mesaj",
+      "description": "Trimite un mesaj într-un canal"
+    },
+    "sendEmbed": {
+      "label": "Trimite embed",
+      "description": "Trimite un embed într-un canal"
+    },
+    "sendDM": {
+      "label": "Trimite DM",
+      "description": "Trimite un mesaj direct utilizatorului"
+    },
+    "addRole": {
+      "label": "Adaugă rol",
+      "description": "Adaugă un rol membrului"
+    },
+    "removeRole": {
+      "label": "Elimină rol",
+      "description": "Elimină un rol al membrului"
+    },
+    "logToChannel": {
+      "label": "Înregistrează în canal",
+      "description": "Înregistrează detaliile evenimentului într-un canal"
+    },
+    "sendWebhook": {
+      "label": "Trimite webhook",
+      "description": "Trimite o cerere HTTP către un URL extern"
+    },
+    "setNickname": {
+      "label": "Setează porecla",
+      "description": "Setează porecla membrului"
+    },
+    "createThread": {
+      "label": "Creează thread",
+      "description": "Creează un thread nou în canal"
+    },
+    "addReaction": {
+      "label": "Adaugă reacție",
+      "description": "Adaugă o reacție la mesajul declanșator"
+    }
   },
-  "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Canal"
+    },
+    "sendMessage_message": {
+      "label": "Mesaj",
+      "placeholder": "Folosește {user}, {channel} etc."
+    },
+    "sendEmbed_channelId": {
+      "label": "Canal"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Titlu embed",
+      "placeholder": "Titlul embedului..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Descriere embed",
+      "placeholder": "Descrierea embedului... acceptă {user}, {channel} etc."
+    },
+    "sendEmbed_embed_color": {
+      "label": "Culoare embed"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Subsol embed",
+      "placeholder": "Textul din subsol..."
+    },
+    "sendDM_message": {
+      "label": "Mesaj",
+      "placeholder": "Mesaj DM... acceptă {user}, {guild} etc."
+    },
+    "addRole_roleId": {
+      "label": "Rol"
+    },
+    "removeRole_roleId": {
+      "label": "Rol"
+    },
+    "logToChannel_channelId": {
+      "label": "Canal"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "URL webhook"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "Metodă HTTP"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Anteturi (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Șablon pentru corp",
+      "placeholder": "Corp JSON... acceptă {user}, {channel} etc."
+    },
+    "setNickname_nickname": {
+      "label": "Poreclă",
+      "placeholder": "Porecla nouă... acceptă {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "Canal"
+    },
+    "createThread_threadName": {
+      "label": "Nume thread",
+      "placeholder": "Numele threadului... acceptă {user.name} etc."
+    },
+    "addReaction_emoji": {
+      "label": "Emoji",
+      "placeholder": "Emoji Unicode sau ID de emoji personalizat"
+    }
   },
-  "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
-  },
-  "operatorShort": {
-    "equals": "=",
-    "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
-    "greaterThan": ">",
-    "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
-  },
-  "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
-  },
-  "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
-    "duplicate": "Duplică",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
-  },
-  "actionPreview": {
-    "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
-  },
-  "validation": {
-    "noEntryStep": "Conectează declanșatorul la un pas — acest flux de lucru nu are punct de pornire",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+  "templateVariables": {
+    "user": "Mențiunea utilizatorului (de ex. @Utilizator)",
+    "user_name": "Nume de utilizator",
+    "user_tag": "Tagul utilizatorului (de ex. Utilizator#0001)",
+    "user_id": "ID-ul utilizatorului",
+    "channel": "Mențiunea canalului",
+    "channel_name": "Numele canalului",
+    "channel_id": "ID-ul canalului",
+    "role": "Mențiunea rolului",
+    "role_name": "Numele rolului",
+    "role_id": "ID-ul rolului",
+    "guild": "Numele serverului",
+    "guild_memberCount": "Numărul de membri ai serverului",
+    "timestamp": "Data și ora curente",
+    "message_content": "Conținutul mesajului",
+    "message_id": "ID-ul mesajului",
+    "message_url": "URL-ul mesajului",
+    "emoji": "Emoji (Unicode sau personalizat)",
+    "emoji_name": "Numele emoji-ului",
+    "ban_reason": "Motivul banului",
+    "old_nickname": "Porecla anterioară",
+    "new_nickname": "Porecla nouă",
+    "boost_since": "Data și ora începerii boostului",
+    "timeout_until": "Data și ora expirării timeoutului",
+    "voice_channel": "Mențiunea canalului vocal",
+    "voice_channel_name": "Numele canalului vocal",
+    "thread_name": "Numele threadului",
+    "thread_id": "ID-ul threadului"
   }
 }

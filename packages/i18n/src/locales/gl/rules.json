@@ -14,10 +14,6 @@
     "paneMenuLabel": "Accións do lenzo",
     "edgeMenuLabel": "Accións da conexión"
   },
-  "breadcrumb": {
-    "guild": "Servidor",
-    "automation": "Automatización"
-  },
   "title": "Regras de Automatización",
   "subtitle": "Configura disparadores orientados a eventos e respostas automáticas para o teu servidor.",
   "createRule": "Crear Regra",
@@ -45,6 +41,7 @@
   "bulk": {
     "selected": "{{count}} regra seleccionada",
     "selected_other": "{{count}} regras seleccionadas",
+    "selected_one": "{{count}} regra seleccionada",
     "enable": "Activar",
     "disable": "Desactivar",
     "delete": "Eliminar",
@@ -52,8 +49,7 @@
   },
   "empty": {
     "title": "Comeza coa Automatización",
-    "description": "Escolle un modelo para comezar rapidamente ou crea unha regra desde cero.",
-    "createFromScratch": "Crear desde Cero"
+    "description": "Escolle un modelo para comezar rapidamente ou crea unha regra desde cero."
   },
   "noResults": {
     "title": "Non hai regras coincidentes",
@@ -72,15 +68,16 @@
     "banLoggerDesc": "Rexistrar eventos de ban nun canal de moderación",
     "autoThread": "Fío Automático",
     "autoThreadDesc": "Crear automaticamente un fío cando se envía unha mensaxe",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "Mensaxe de benvida",
+    "welcomeMessageDefault": "Dámosche a benvida ao servidor, {user}! Alégranos terte aquí.",
+    "autoRoleName": "Rol automático",
+    "logDeletedName": "Rexistrar mensaxes eliminadas",
+    "boostThankYouName": "Agradecemento por boost",
+    "boostThankYouDefault": "Grazas por facer boost a {guild}, {user}! Es incrible!",
+    "banLoggerName": "Rexistro de bans",
+    "autoThreadName": "Fío automático",
+    "autoThreadDefault": "Conversa: {user.name}",
+    "browse": "Explorar modelos"
   },
   "deleteDialog": {
     "title": "Eliminar Regra",
@@ -91,6 +88,7 @@
     "title": "Eliminar Regras Seleccionadas",
     "description": "Estás seguro de que queres eliminar {{count}} regra? Esta acción non se pode desfacer.",
     "description_other": "Estás seguro de que queres eliminar {{count}} regras? Esta acción non se pode desfacer.",
+    "description_one": "Estás seguro de que queres eliminar {{count}} regra? Esta acción non se pode desfacer.",
     "confirm": "Eliminar Todas"
   },
   "toast": {
@@ -108,27 +106,17 @@
     "bulkDeleted": "{{count}} regras eliminadas",
     "bulkDeleteFailed": "Non se puideron eliminar as regras",
     "updated": "Regra actualizada",
-    "created": "Regra creada"
+    "created": "Regra creada",
+    "ruleRestored": "Regra restaurada"
   },
   "form": {
-    "ruleName": "Nome da regra",
-    "ruleNamePlaceholder": "A miña regra...",
     "eventType": "Tipo de evento",
-    "selectEvent": "Seleccionar evento...",
-    "priority": "Prioridade",
     "actions": "Accións",
-    "addAction": "+ Engadir acción",
     "enabled": "Activada",
-    "editRule": "Editar regra",
-    "createRule": "Crear regra",
-    "workflowView": "Vista do fluxo de traballo",
-    "draftRestored": "O borrador restaurouse da sesión anterior.",
-    "dismiss": "Descartar",
     "atLeastOneAction": "É preciso configurar polo menos unha acción cun tipo.",
     "saving": "Gardando...",
     "update": "Actualizar regra",
-    "create": "Crear regra",
-    "cancel": "Cancelar"
+    "create": "Crear regra"
   },
   "conditions": {
     "title": "Condicións",
@@ -139,17 +127,13 @@
     "addRole": "Engadir rol...",
     "excludeChannel": "Excluír canal...",
     "excludeRole": "Excluír rol...",
-    "userId": "ID de usuario...",
     "addConditions": "Engade condicións para filtrar cando se activa esta regra",
     "active": "activa",
     "description": "Cando se establece, esta regra só se activa se o evento coincide con todos os filtros de inclusión e ningún dos filtros de exclusión.",
     "include": "Incluír (lista branca)",
     "exclude": "Excluír (lista negra)",
     "clearAll": "Limpar todas as condicións",
-    "removeItem": "Eliminar {{label}}",
     "collapse": "Contraer condicións",
-    "userIdInvalid": "Introduce un ID de usuario de Discord válido (17–20 díxitos)",
-    "addUserId": "Engadir ID de usuario",
     "includeChannels": "Só nestas canles",
     "includeRoles": "Só membros con estes roles",
     "includeUsers": "Só estes membros",
@@ -157,189 +141,415 @@
     "excludeRoles": "Nunca membros con estes roles",
     "excludeUsers": "Nunca estes membros",
     "unsupportedWarning": "Este activador non pode avaliar estes filtros ({{filters}}), polo que a regra nunca se executará mentres estean definidos.",
-    "removeUnsupported": "Eliminar os filtros que non se poden aplicar"
+    "removeUnsupported": "Eliminar os filtros que non se poden aplicar",
+    "addMember": "Engadir membro...",
+    "memberSearchHint": "Escribe un nome para buscar membros"
   },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "Non se pode conectar: crearía un ciclo"
-    },
-    "labels": {
-      "rules": "Regras",
-      "field": "Campo",
-      "operator": "Operador",
-      "value": "Valor"
-    },
-    "status": {
-      "ready": "Listo",
-      "notConfigured": "Non configurado"
-    },
+  "editor": {
+    "backToRules": "Regras",
+    "ruleNamePlaceholder": "Nome da regra...",
+    "priorityTooltip": "Prioridade (0–100)",
+    "addAction": "Acción",
+    "addCondition": "Condición",
+    "addDelay": "Atraso",
+    "genericError": "Produciuse un erro",
+    "canvasLabel": "Lenzo do editor de fluxos de traballo. Arrastra os conectores dos nodos para enlazar pasos.",
+    "fitToView": "Axustar á vista",
+    "disconnectHint": "Arrastra os conectores para enlazar. Fai clic nunha conexión + Del para desconectar",
     "shortcuts": {
       "close": "Pechar",
       "save": "Gardar",
       "removeNode": "Eliminar nodo",
       "addAction": "Engadir acción",
       "fitView": "Axustar vista"
-    }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "Axustar á vista",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
     },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
+    "issues_one": "{{count}} problema",
+    "issues_other": "{{count}} problemas",
+    "draftRestored": "Borrador restaurado dunha sesión anterior",
+    "discardDraftAction": "Descartar borrador",
     "discardChangesTitle": "Descartar os cambios sen gardar?",
     "discardChangesDescription": "Esta regra ten cambios que non se gardaron. Se pechas o editor, perderanse.",
     "discardChanges": "Descartar cambios",
-    "draftRestored": "Borrador restaurado dunha sesión anterior",
-    "discardDraftAction": "Descartar borrador",
-    "discardTitle": "Descartar os cambios?",
-    "discardDescription": "Tes cambios sen gardar. O teu borrador gárdase localmente, pero sairás do editor.",
-    "discardConfirm": "Descartar e pechar"
+    "issuesErrorHint": "Corrixe estes erros para poder gardar a regra. Selecciona un para ir directamente a el.",
+    "issuesWarningHint": "Non impiden gardar, pero pode que a regra non se comporte como esperas.",
+    "saveBlocked_one": "Non se pode gardar: antes hai que corrixir {{count}} problema",
+    "saveBlocked_other": "Non se pode gardar: antes hai que corrixir {{count}} problemas",
+    "zoomIn": "Achegar",
+    "zoomOut": "Afastar",
+    "miniMap": "Minimapa do fluxo de traballo",
+    "nodeHint": "Preme Intro ou Espazo para seleccionar un paso. Despois, as teclas de frecha móveno, Supr elimínao e Escape cancela.",
+    "edgeHint": "Preme Intro ou Espazo para seleccionar unha conexión. Despois, Supr elimínaa e Escape cancela."
   },
   "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
+    "trigger": "Configuración do activador",
+    "condition": "Condición",
+    "delay": "Atraso",
+    "actionStep": "Paso de acción",
+    "action": "Acción {{index}}",
+    "settings": "Configuración",
+    "filters": "Filtros",
     "vars": "Vars",
     "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
+    "eventType": "Tipo de evento",
+    "selectEvent": "Seleccionar evento...",
+    "searchEvent": "Buscar eventos...",
+    "noEventResults": "Non se atoparon eventos",
+    "search": "Buscar...",
+    "noResults": "Sen resultados",
+    "actionType": "Tipo de acción",
+    "selectAction": "Seleccionar acción...",
     "moveUp": "Subir",
     "moveDown": "Baixar",
     "removeAction": "Eliminar a acción",
     "removeStep": "Eliminar o paso",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+    "removeCondition": "Eliminar a condición",
+    "removeDelay": "Eliminar o atraso",
+    "stepNotFound": "Non se atopou o paso",
+    "field": "Campo",
+    "selectField": "Seleccionar campo...",
+    "operator": "Operador",
+    "selectOperator": "Seleccionar operador...",
+    "value": "Valor",
+    "valuePlaceholder": "Valor para comparar...",
+    "commaSeparated": "Valores separados por comas",
+    "yesBranchLabel": "Rama Si →",
+    "yesBranchDesc": " continúa cando a condición é verdadeira",
+    "noBranchLabel": "Rama Non →",
+    "noBranchDesc": " continúa cando a condición é falsa",
+    "delaySeconds": "Atraso (segundos)",
+    "delayRange": "1–300 segundos (5 minutos máx.)",
+    "noVariables": "Selecciona primeiro un tipo de evento para ver as variables dispoñibles.",
+    "variablesHint": "Fai clic nunha variable para copiala. Úsaa en campos de mensaxe e de texto.",
+    "copied": "Copiado!",
+    "copyVariable": "Copiar {{name}}",
+    "connections": "Conexións",
+    "thenTarget": "Se é verdadeira, ir a",
+    "elseTarget": "Se é falsa, ir a",
+    "nextTarget": "Seguinte paso",
+    "endStop": "Fin (parar aquí)",
+    "selectStep": "Selecciona un paso",
+    "removeConfirmDescription": "Eliminarase do fluxo de traballo. Aínda podes cancelar antes de gardar."
   },
   "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+    "channelId": "ID do canal",
+    "channelName": "Nome do canal",
+    "userId": "ID de usuario",
+    "userName": "Nome de usuario",
+    "roleId": "ID do rol",
+    "roleName": "Nome do rol",
+    "messageContent": "Contido da mensaxe",
+    "memberCount": "Número de membros"
   },
   "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
+    "equals": "Igual a",
+    "notEquals": "Distinto de",
+    "contains": "Contén",
+    "notContains": "Non contén",
+    "startsWith": "Comeza por",
+    "endsWith": "Remata en",
+    "greaterThan": "Maior que",
+    "lessThan": "Menor que",
+    "hasRole": "Ten o rol",
+    "notHasRole": "Non ten o rol",
+    "inList": "Na lista",
+    "notInList": "Fóra da lista"
   },
   "operatorShort": {
     "equals": "=",
     "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
+    "contains": "contén",
+    "notContains": "non contén",
+    "startsWith": "comeza por",
+    "endsWith": "remata en",
     "greaterThan": ">",
     "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
+    "hasRole": "ten o rol",
+    "notHasRole": "non ten o rol",
+    "inList": "en",
+    "notInList": "non en"
   },
   "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
+    "trigger": "Activador",
+    "action": "Acción {{index}}",
+    "condition": "Condición",
+    "delay": "Atraso",
+    "selectTrigger": "Seleccionar activador",
+    "selectAction": "Seleccionar acción",
+    "ifField": "Se {{field}}",
+    "configureCondition": "Configurar condición",
+    "delayLabel": "Atraso",
+    "wait": "Agardar {{duration}}",
+    "nextStep": "Seguinte paso",
+    "yesThen": "Si (entón)",
+    "noElse": "Non (se non)",
+    "unconfigured": "Sen configurar",
+    "ariaTrigger": "Activador: {{label}}",
+    "ariaAction": "Acción {{index}}: {{label}}",
+    "ariaCondition": "Condición: {{label}}",
+    "ariaDelay": "Atraso: {{label}}",
+    "branchYes": "Si",
+    "branchNo": "Non",
+    "hasError": "Ten un erro",
+    "hasWarning": "Ten un aviso",
+    "activeFilters_one": "{{count}} filtro activo",
+    "activeFilters_other": "{{count}} filtros activos"
   },
   "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
+    "never": "Nunca",
     "duplicate": "Duplicar",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
+    "select": "Seleccionar",
+    "steps": "+{{count}} pasos",
+    "selectRule": "Seleccionar {{name}}",
+    "enableRuleNamed": "Activar {{name}}",
+    "disableRuleNamed": "Desactivar {{name}}",
+    "misconfiguredBadge": "Incompleta",
+    "misconfiguredHint": "A unha acción fáltalle un axuste obrigatorio, polo que esta regra non se pode executar. Ábrea para rematar de configurala."
   },
   "actionPreview": {
     "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
+    "roleId": "ID do rol: {{id}}...",
+    "webhookConfigured": "Webhook configurado",
+    "channelConfigured": "Canal configurado"
   },
   "validation": {
     "noEntryStep": "Conecta o activador cun paso — este fluxo de traballo non ten punto de inicio",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+    "nameRequired": "O nome da regra é obrigatorio",
+    "noEventType": "Non se seleccionou ningún tipo de evento",
+    "atLeastOneAction": "É preciso configurar polo menos unha acción",
+    "actionLabel": "Acción {{index}}",
+    "actionStepLabel": "Acción «{{id}}»",
+    "conditionValueEmpty": "Condición «{{id}}»: o valor está baleiro",
+    "conditionNoBranches": "Condición «{{id}}»: non hai ramas conectadas",
+    "delayOutOfRange": "Atraso «{{id}}»: debe ser de 1–300 segundos",
+    "delayNotConnected": "Atraso «{{id}}»: non está conectado a un paso seguinte",
+    "stepUnreachable": "Non se pode chegar ao paso «{{id}}» desde o activador",
+    "noActionType": "{{label}}: non se seleccionou ningún tipo de acción",
+    "fieldRequired": "{{label}}: o campo {{field}} é obrigatorio"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "Non se pode conectar: crearía un ciclo"
+    },
+    "status": {
+      "ready": "Listo",
+      "notConfigured": "Non configurado"
+    }
+  },
+  "eventTypes": {
+    "memberJoin": {
+      "label": "Entrada de membro",
+      "description": "Cando un novo membro entra no servidor"
+    },
+    "memberLeave": {
+      "label": "Saída de membro",
+      "description": "Cando un membro sae do servidor"
+    },
+    "memberBanned": {
+      "label": "Membro baneado",
+      "description": "Cando se banea un membro"
+    },
+    "memberUnbanned": {
+      "label": "Ban retirado",
+      "description": "Cando se lle retira o ban a un membro"
+    },
+    "messageDeleted": {
+      "label": "Mensaxe eliminada",
+      "description": "Cando se elimina unha mensaxe"
+    },
+    "roleAdded": {
+      "label": "Rol engadido",
+      "description": "Cando se lle engade un rol a un membro"
+    },
+    "roleRemoved": {
+      "label": "Rol retirado",
+      "description": "Cando se lle retira un rol a un membro"
+    },
+    "channelCreated": {
+      "label": "Canal creado",
+      "description": "Cando se crea un novo canal"
+    },
+    "channelDeleted": {
+      "label": "Canal eliminado",
+      "description": "Cando se elimina un canal"
+    },
+    "voiceJoin": {
+      "label": "Entrada en voz",
+      "description": "Cando un membro entra nun canal de voz"
+    },
+    "voiceLeave": {
+      "label": "Saída de voz",
+      "description": "Cando un membro sae dun canal de voz"
+    },
+    "messageCreated": {
+      "label": "Mensaxe enviada",
+      "description": "Cando se envía unha mensaxe nun canal"
+    },
+    "reactionAdded": {
+      "label": "Reacción engadida",
+      "description": "Cando se engade unha reacción a unha mensaxe"
+    },
+    "reactionRemoved": {
+      "label": "Reacción retirada",
+      "description": "Cando se retira unha reacción dunha mensaxe"
+    },
+    "nicknameChanged": {
+      "label": "Alcume cambiado",
+      "description": "Cando cambia o alcume dun membro"
+    },
+    "memberTimeout": {
+      "label": "Membro silenciado",
+      "description": "Cando se silencia temporalmente un membro"
+    },
+    "threadCreated": {
+      "label": "Fío creado",
+      "description": "Cando se crea un novo fío"
+    },
+    "boostStart": {
+      "label": "Inicio de boost",
+      "description": "Cando un membro comeza a facer boost ao servidor"
+    },
+    "boostEnd": {
+      "label": "Fin de boost",
+      "description": "Cando un membro deixa de facer boost ao servidor"
+    }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Enviar mensaxe",
+      "description": "Enviar unha mensaxe a un canal"
+    },
+    "sendEmbed": {
+      "label": "Enviar embed",
+      "description": "Enviar un embed a un canal"
+    },
+    "sendDM": {
+      "label": "Enviar DM",
+      "description": "Enviar unha mensaxe directa ao usuario"
+    },
+    "addRole": {
+      "label": "Engadir rol",
+      "description": "Engadir un rol ao membro"
+    },
+    "removeRole": {
+      "label": "Retirar rol",
+      "description": "Retirar un rol ao membro"
+    },
+    "logToChannel": {
+      "label": "Rexistrar nun canal",
+      "description": "Rexistrar os detalles do evento nun canal"
+    },
+    "sendWebhook": {
+      "label": "Enviar webhook",
+      "description": "Enviar unha petición HTTP a un URL externo"
+    },
+    "setNickname": {
+      "label": "Establecer alcume",
+      "description": "Establecer o alcume do membro"
+    },
+    "createThread": {
+      "label": "Crear fío",
+      "description": "Crear un novo fío no canal"
+    },
+    "addReaction": {
+      "label": "Engadir reacción",
+      "description": "Engadir unha reacción á mensaxe que activou a regra"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Canal"
+    },
+    "sendMessage_message": {
+      "label": "Mensaxe",
+      "placeholder": "Usa {user}, {channel}, etc."
+    },
+    "sendEmbed_channelId": {
+      "label": "Canal"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Título do embed",
+      "placeholder": "Título do embed..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Descrición do embed",
+      "placeholder": "Descrición do embed... admite {user}, {channel}, etc."
+    },
+    "sendEmbed_embed_color": {
+      "label": "Cor do embed"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Pé do embed",
+      "placeholder": "Texto do pé..."
+    },
+    "sendDM_message": {
+      "label": "Mensaxe",
+      "placeholder": "Mensaxe do DM... admite {user}, {guild}, etc."
+    },
+    "addRole_roleId": {
+      "label": "Rol"
+    },
+    "removeRole_roleId": {
+      "label": "Rol"
+    },
+    "logToChannel_channelId": {
+      "label": "Canal"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "URL do webhook"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "Método HTTP"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Cabeceiras (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Modelo do corpo",
+      "placeholder": "Corpo JSON... admite {user}, {channel}, etc."
+    },
+    "setNickname_nickname": {
+      "label": "Alcume",
+      "placeholder": "Novo alcume... admite {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "Canal"
+    },
+    "createThread_threadName": {
+      "label": "Nome do fío",
+      "placeholder": "Nome do fío... admite {user.name}, etc."
+    },
+    "addReaction_emoji": {
+      "label": "Emoji",
+      "placeholder": "Emoji Unicode ou ID dun emoji personalizado"
+    }
+  },
+  "templateVariables": {
+    "user": "Mención do usuario (p. ex., @Usuario)",
+    "user_name": "Nome de usuario",
+    "user_tag": "Etiqueta do usuario (p. ex., Usuario#0001)",
+    "user_id": "ID de usuario",
+    "channel": "Mención do canal",
+    "channel_name": "Nome do canal",
+    "channel_id": "ID do canal",
+    "role": "Mención do rol",
+    "role_name": "Nome do rol",
+    "role_id": "ID do rol",
+    "guild": "Nome do servidor",
+    "guild_memberCount": "Número de membros do servidor",
+    "timestamp": "Data e hora actuais",
+    "message_content": "Contido da mensaxe",
+    "message_id": "ID da mensaxe",
+    "message_url": "URL da mensaxe",
+    "emoji": "Emoji (Unicode ou personalizado)",
+    "emoji_name": "Nome do emoji",
+    "ban_reason": "Motivo do ban",
+    "old_nickname": "Alcume anterior",
+    "new_nickname": "Novo alcume",
+    "boost_since": "Data e hora de inicio do boost",
+    "timeout_until": "Data e hora en que remata o silencio",
+    "voice_channel": "Mención do canal de voz",
+    "voice_channel_name": "Nome do canal de voz",
+    "thread_name": "Nome do fío",
+    "thread_id": "ID do fío"
   }
 }

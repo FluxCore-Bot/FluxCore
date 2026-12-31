@@ -34,13 +34,14 @@ const SAMPLES: Record<string, string> = {
 };
 
 export function buildAutomationVariables(
-  constants: { eventTypeVariables: Record<string, string[]>; templateVariables: Record<string, string> },
+  constants: { eventTypeVariables: Record<string, string[]> },
   eventType: string,
+  describe: (token: string) => string,
 ): VariableDescriptor[] {
   const tokens = constants.eventTypeVariables[eventType] ?? [];
   return tokens.map((token) => ({
     token,
-    description: constants.templateVariables[token] ?? token,
+    description: describe(token),
     example: SAMPLES[token] ?? token,
     group: GROUPS[token] ?? "misc",
     realKey: REAL_KEYS[token],

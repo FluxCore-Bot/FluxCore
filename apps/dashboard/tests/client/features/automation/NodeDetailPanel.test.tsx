@@ -170,7 +170,7 @@ describe("NodeDetailPanel — changing action type keeps what still applies", ()
     // SearchableSelect's trigger is a plain <button id>, named by the <Label
     // htmlFor> this change added — it had no accessible name at all before.
     await userEvent.click(await screen.findByRole("button", { name: /panel\.actionType/i }));
-    await userEvent.click(await screen.findByText(label));
+    await userEvent.click(await screen.findByText(new RegExp(label)));
   }
 
   // Composing a 400-character welcome message under Send Message, realising it
@@ -181,7 +181,7 @@ describe("NodeDetailPanel — changing action type keeps what still applies", ()
     const onActionChange = vi.fn();
     renderAction(onActionChange);
 
-    await switchTo("Send DM");
+    await switchTo("actionTypes.sendDM.label");
 
     expect(onActionChange).toHaveBeenCalledWith(0, expect.objectContaining({
       type: "sendDM",
@@ -193,7 +193,7 @@ describe("NodeDetailPanel — changing action type keeps what still applies", ()
     const onActionChange = vi.fn();
     renderAction(onActionChange);
 
-    await switchTo("Send DM");
+    await switchTo("actionTypes.sendDM.label");
 
     expect(onActionChange.mock.calls[0][1]).not.toHaveProperty("channelId");
   });
@@ -202,7 +202,7 @@ describe("NodeDetailPanel — changing action type keeps what still applies", ()
     const onActionChange = vi.fn();
     renderAction(onActionChange);
 
-    await switchTo("Add Role");
+    await switchTo("actionTypes.addRole.label");
 
     expect(onActionChange).toHaveBeenCalledWith(0, { type: "addRole" });
   });

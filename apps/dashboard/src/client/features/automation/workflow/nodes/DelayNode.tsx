@@ -1,6 +1,7 @@
 import { memo } from "react";
 import { useTranslation } from "react-i18next";
 import { Handle, Position, type NodeProps } from "@xyflow/react";
+import { formatDuration } from "../../../moderation/lib/caseStatus";
 import { Icon } from "../../../../shared/components/Icon";
 
 export interface DelayNodeData {
@@ -9,15 +10,6 @@ export interface DelayNodeData {
   label: string;
   validationState?: "valid" | "warning" | "error" | null;
   [key: string]: unknown;
-}
-
-function formatDelay(ms: number): string {
-  if (ms < 1000) return `${ms}ms`;
-  const secs = ms / 1000;
-  if (secs < 60) return `${secs}s`;
-  const mins = Math.floor(secs / 60);
-  const remainSecs = Math.round(secs % 60);
-  return remainSecs > 0 ? `${mins}m ${remainSecs}s` : `${mins}m`;
 }
 
 function getBorderClass(
@@ -60,7 +52,7 @@ function ValidationBadge({
 }
 
 function DelayNodeComponent({ data, selected }: NodeProps) {
-  const { t } = useTranslation("rules");
+  const { t, i18n } = useTranslation("rules");
   const { delayMs, label, validationState } = data as DelayNodeData;
 
   return (
@@ -88,7 +80,7 @@ function DelayNodeComponent({ data, selected }: NodeProps) {
         </div>
         <p className="text-sm font-medium text-text">{label}</p>
         <p className="mt-0.5 text-xs text-text-muted">
-          {t("nodes.wait", { duration: formatDelay(delayMs) })}
+          {t("nodes.wait", { duration: formatDuration(delayMs / 1000, i18n.language) })}
         </p>
       </div>
       <Handle

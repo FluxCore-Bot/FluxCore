@@ -14,10 +14,6 @@
     "paneMenuLabel": "إجراءات اللوحة",
     "edgeMenuLabel": "إجراءات الاتصال"
   },
-  "breadcrumb": {
-    "guild": "السيرفر",
-    "automation": "الأتمتة"
-  },
   "title": "قواعد الأتمتة",
   "subtitle": "تكوين المشغلات المبنية على الأحداث والاستجابات التلقائية لسيرفرك.",
   "createRule": "إنشاء قاعدة",
@@ -44,7 +40,12 @@
   },
   "bulk": {
     "selected": "تم تحديد {{count}} قاعدة",
-    "selected_other": "تم تحديد {{count}} قواعد",
+    "selected_other": "تم تحديد {{count}} قاعدة",
+    "selected_zero": "لم يتم تحديد أي قاعدة",
+    "selected_one": "تم تحديد قاعدة واحدة",
+    "selected_two": "تم تحديد قاعدتين",
+    "selected_few": "تم تحديد {{count}} قواعد",
+    "selected_many": "تم تحديد {{count}} قاعدة",
     "enable": "تفعيل",
     "disable": "تعطيل",
     "delete": "حذف",
@@ -52,8 +53,7 @@
   },
   "empty": {
     "title": "ابدأ مع الأتمتة",
-    "description": "اختر قالبًا للبدء بسرعة، أو أنشئ قاعدة من الصفر.",
-    "createFromScratch": "إنشاء من الصفر"
+    "description": "اختر قالبًا للبدء بسرعة، أو أنشئ قاعدة من الصفر."
   },
   "noResults": {
     "title": "لا توجد قواعد مطابقة",
@@ -80,7 +80,8 @@
     "boostThankYouDefault": "شكرًا لدعمك {guild}، {user}! أنت رائع!",
     "banLoggerName": "مُسجِّل الحظر",
     "autoThreadName": "المناقشة التلقائية",
-    "autoThreadDefault": "مناقشة: {user.name}"
+    "autoThreadDefault": "مناقشة: {user.name}",
+    "browse": "تصفح القوالب"
   },
   "deleteDialog": {
     "title": "حذف القاعدة",
@@ -90,7 +91,12 @@
   "bulkDeleteDialog": {
     "title": "حذف القواعد المحددة",
     "description": "هل أنت متأكد أنك تريد حذف {{count}} قاعدة؟ لا يمكن التراجع عن هذا الإجراء.",
-    "description_other": "هل أنت متأكد أنك تريد حذف {{count}} قواعد؟ لا يمكن التراجع عن هذا الإجراء.",
+    "description_other": "هل أنت متأكد أنك تريد حذف {{count}} قاعدة؟ لا يمكن التراجع عن هذا الإجراء.",
+    "description_zero": "لا توجد قواعد محددة لحذفها.",
+    "description_one": "هل أنت متأكد أنك تريد حذف قاعدة واحدة؟ لا يمكن التراجع عن هذا الإجراء.",
+    "description_two": "هل أنت متأكد أنك تريد حذف قاعدتين؟ لا يمكن التراجع عن هذا الإجراء.",
+    "description_few": "هل أنت متأكد أنك تريد حذف {{count}} قواعد؟ لا يمكن التراجع عن هذا الإجراء.",
+    "description_many": "هل أنت متأكد أنك تريد حذف {{count}} قاعدة؟ لا يمكن التراجع عن هذا الإجراء.",
     "confirm": "حذف الكل"
   },
   "toast": {
@@ -108,27 +114,17 @@
     "bulkDeleted": "تم حذف {{count}} قواعد",
     "bulkDeleteFailed": "فشل في حذف القواعد",
     "updated": "تم تحديث القاعدة",
-    "created": "تم إنشاء القاعدة"
+    "created": "تم إنشاء القاعدة",
+    "ruleRestored": "تمت استعادة القاعدة"
   },
   "form": {
-    "ruleName": "اسم القاعدة",
-    "ruleNamePlaceholder": "قاعدتي...",
     "eventType": "نوع الحدث",
-    "selectEvent": "اختر حدثًا...",
-    "priority": "الأولوية",
     "actions": "الإجراءات",
-    "addAction": "+ إضافة إجراء",
     "enabled": "مفعّل",
-    "editRule": "تعديل القاعدة",
-    "createRule": "إنشاء قاعدة",
-    "workflowView": "عرض سير العمل",
-    "draftRestored": "تم استعادة المسودة من الجلسة السابقة.",
-    "dismiss": "تجاهل",
     "atLeastOneAction": "يجب تهيئة إجراء واحد على الأقل بنوع محدد.",
     "saving": "جارٍ الحفظ...",
     "update": "تحديث القاعدة",
-    "create": "إنشاء قاعدة",
-    "cancel": "إلغاء"
+    "create": "إنشاء قاعدة"
   },
   "conditions": {
     "title": "الشروط",
@@ -139,17 +135,13 @@
     "addRole": "إضافة دور...",
     "excludeChannel": "استثناء قناة...",
     "excludeRole": "استثناء دور...",
-    "userId": "معرف المستخدم...",
     "addConditions": "أضف شروطًا لتصفية متى تُشغَّل هذه القاعدة",
     "active": "نشط",
     "description": "عند التعيين، تُشغَّل هذه القاعدة فقط إذا تطابق الحدث مع جميع فلاتر التضمين ولا أيٍّ من فلاتر الاستثناء.",
     "include": "تضمين (قائمة بيضاء)",
     "exclude": "استثناء (قائمة سوداء)",
     "clearAll": "مسح جميع الشروط",
-    "removeItem": "إزالة {{label}}",
     "collapse": "طيّ الشروط",
-    "userIdInvalid": "أدخل معرّف مستخدم Discord صالحًا (17–20 رقمًا)",
-    "addUserId": "إضافة معرّف مستخدم",
     "includeChannels": "في هذه القنوات فقط",
     "includeRoles": "الأعضاء الحاصلون على هذه الأدوار فقط",
     "includeUsers": "هؤلاء الأعضاء فقط",
@@ -157,29 +149,9 @@
     "excludeRoles": "لا الأعضاء الحاصلون على هذه الأدوار أبدًا",
     "excludeUsers": "لا هؤلاء الأعضاء أبدًا",
     "unsupportedWarning": "لا يستطيع هذا المشغّل تقييم هذه المرشّحات ({{filters}})، لذا لن تُنفَّذ القاعدة ما دامت مضبوطة.",
-    "removeUnsupported": "إزالة المرشّحات التي لا يمكن تطبيقها"
-  },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "لا يمكن الاتصال: سيؤدي ذلك إلى إنشاء دورة"
-    },
-    "labels": {
-      "rules": "القواعد",
-      "field": "الحقل",
-      "operator": "المشغّل",
-      "value": "القيمة"
-    },
-    "status": {
-      "ready": "جاهز",
-      "notConfigured": "غير مهيأ"
-    },
-    "shortcuts": {
-      "close": "إغلاق",
-      "save": "حفظ",
-      "removeNode": "إزالة عقدة",
-      "addAction": "إضافة إجراء",
-      "fitView": "ملاءمة العرض"
-    }
+    "removeUnsupported": "إزالة المرشّحات التي لا يمكن تطبيقها",
+    "addMember": "إضافة عضو...",
+    "memberSearchHint": "اكتب اسمًا للبحث عن الأعضاء"
   },
   "editor": {
     "backToRules": "القواعد",
@@ -201,14 +173,28 @@
     },
     "issues_one": "{{count}} مشكلة",
     "issues_other": "{{count}} مشكلة",
+    "issues_zero": "لا توجد مشكلات",
+    "issues_two": "مشكلتان",
+    "issues_few": "{{count}} مشكلات",
+    "issues_many": "{{count}} مشكلة",
+    "draftRestored": "تمت استعادة مسودة من جلسة سابقة",
+    "discardDraftAction": "تجاهل المسودة",
     "discardChangesTitle": "تجاهل التغييرات غير المحفوظة؟",
     "discardChangesDescription": "تحتوي هذه القاعدة على تعديلات لم تُحفظ. إغلاق المحرر سيؤدي إلى فقدانها.",
     "discardChanges": "تجاهل التغييرات",
-    "draftRestored": "تمت استعادة مسودة من جلسة سابقة",
-    "discardDraftAction": "تجاهل المسودة",
-    "discardTitle": "تجاهل التغييرات؟",
-    "discardDescription": "لديك تغييرات غير محفوظة. تُحفظ مسودتك محليًا، لكنك ستغادر المحرر.",
-    "discardConfirm": "تجاهل وإغلاق"
+    "issuesErrorHint": "أصلح هذه المشكلات حتى تتمكن من حفظ القاعدة. اختر مشكلة للانتقال إليها.",
+    "issuesWarningHint": "لن تمنع هذه الملاحظات الحفظ، لكن قد لا تعمل القاعدة كما تتوقع.",
+    "saveBlocked_one": "لا يمكن الحفظ: يجب إصلاح مشكلة واحدة أولًا",
+    "saveBlocked_other": "لا يمكن الحفظ: يجب إصلاح {{count}} مشكلة أولًا",
+    "saveBlocked_zero": "لا يمكن الحفظ: يجب إصلاح المشكلات أولًا",
+    "saveBlocked_two": "لا يمكن الحفظ: يجب إصلاح مشكلتين أولًا",
+    "saveBlocked_few": "لا يمكن الحفظ: يجب إصلاح {{count}} مشكلات أولًا",
+    "saveBlocked_many": "لا يمكن الحفظ: يجب إصلاح {{count}} مشكلة أولًا",
+    "zoomIn": "تكبير",
+    "zoomOut": "تصغير",
+    "miniMap": "خريطة مصغّرة لسير العمل",
+    "nodeHint": "اضغط على Enter أو مفتاح المسافة لتحديد خطوة. بعد ذلك تحرّكها مفاتيح الأسهم، ويزيلها مفتاح Delete، ويلغي مفتاح Escape التحديد.",
+    "edgeHint": "اضغط على Enter أو مفتاح المسافة لتحديد اتصال. بعد ذلك يزيله مفتاح Delete، ويلغي مفتاح Escape التحديد."
   },
   "panel": {
     "trigger": "إعدادات المُشغِّل",
@@ -222,6 +208,10 @@
     "variables": "المتغيرات",
     "eventType": "نوع الحدث",
     "selectEvent": "اختر حدثًا...",
+    "searchEvent": "البحث في الأحداث...",
+    "noEventResults": "لم يتم العثور على أحداث",
+    "search": "بحث...",
+    "noResults": "لا توجد نتائج",
     "actionType": "نوع الإجراء",
     "selectAction": "اختر إجراءً...",
     "moveUp": "تحريك لأعلى",
@@ -238,15 +228,23 @@
     "value": "القيمة",
     "valuePlaceholder": "القيمة المراد مقارنتها...",
     "commaSeparated": "قيم مفصولة بفواصل",
-    "yesBranchLabel": "فرع نعم →",
+    "yesBranchLabel": "فرع نعم ←",
     "yesBranchDesc": " يتابع عندما يكون الشرط صحيحًا",
-    "noBranchLabel": "فرع لا →",
+    "noBranchLabel": "فرع لا ←",
     "noBranchDesc": " يتابع عندما يكون الشرط خاطئًا",
     "delaySeconds": "التأخير (بالثواني)",
     "delayRange": "1–300 ثانية (5 دقائق كحد أقصى)",
     "noVariables": "اختر نوع حدث أولًا لعرض المتغيرات المتاحة.",
     "variablesHint": "انقر على متغير لنسخه. استخدمه في حقول الرسائل والنصوص.",
-    "copied": "تم النسخ!"
+    "copied": "تم النسخ!",
+    "copyVariable": "نسخ {{name}}",
+    "connections": "الاتصالات",
+    "thenTarget": "إذا تحقق الشرط، انتقل إلى",
+    "elseTarget": "إذا لم يتحقق الشرط، انتقل إلى",
+    "nextTarget": "الخطوة التالية",
+    "endStop": "النهاية (التوقف هنا)",
+    "selectStep": "اختر خطوة",
+    "removeConfirmDescription": "ستتم إزالة هذا العنصر من سير العمل. لا يزال بإمكانك الإلغاء قبل الحفظ."
   },
   "conditionFields": {
     "channelId": "معرّف القناة",
@@ -301,25 +299,31 @@
     "yesThen": "نعم (عندئذٍ)",
     "noElse": "لا (وإلا)",
     "unconfigured": "غير مُهيّأ",
-    "triggerChip": "مُشغِّل",
     "ariaTrigger": "المُشغِّل: {{label}}",
     "ariaAction": "إجراء {{index}}: {{label}}",
     "ariaCondition": "الشرط: {{label}}",
-    "ariaDelay": "التأخير: {{label}}"
+    "ariaDelay": "التأخير: {{label}}",
+    "branchYes": "نعم",
+    "branchNo": "لا",
+    "hasError": "يحتوي على خطأ",
+    "hasWarning": "يحتوي على تحذير",
+    "activeFilters_one": "عامل تصفية نشط واحد",
+    "activeFilters_other": "{{count}} عامل تصفية نشط",
+    "activeFilters_zero": "لا توجد عوامل تصفية نشطة",
+    "activeFilters_two": "عاملا تصفية نشطان",
+    "activeFilters_few": "{{count}} عوامل تصفية نشطة",
+    "activeFilters_many": "{{count}} عامل تصفية نشطًا"
   },
   "ruleList": {
     "never": "أبدًا",
-    "neverFired": "لم يُشغَّل أبدًا",
-    "firedAgo": "شُغِّل {{time}}",
-    "workflowBadge": "سير عمل",
-    "workflowTooltip": "يستخدم سير عمل قائمًا على الخطوات مع شروط/تأخيرات",
-    "disableRule": "تعطيل القاعدة",
-    "enableRule": "تفعيل القاعدة",
-    "editRule": "تعديل القاعدة",
     "duplicate": "تكرار",
     "select": "تحديد",
-    "deselect": "إلغاء التحديد",
-    "steps": "+{{count}} خطوة"
+    "steps": "+{{count}} خطوة",
+    "selectRule": "تحديد {{name}}",
+    "enableRuleNamed": "تفعيل {{name}}",
+    "disableRuleNamed": "تعطيل {{name}}",
+    "misconfiguredBadge": "غير مكتملة",
+    "misconfiguredHint": "ينقص أحد الإجراءات إعداد مطلوب، لذا لا يمكن تشغيل هذه القاعدة. افتحها لإكمال إعدادها."
   },
   "actionPreview": {
     "embed": "تضمين: {{title}}",
@@ -341,6 +345,15 @@
     "stepUnreachable": "الخطوة \"{{id}}\" غير قابلة للوصول من المُشغِّل",
     "noActionType": "{{label}}: لم يتم اختيار نوع إجراء",
     "fieldRequired": "{{label}}: {{field}} مطلوب"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "لا يمكن الاتصال: سيؤدي ذلك إلى إنشاء دورة"
+    },
+    "status": {
+      "ready": "جاهز",
+      "notConfigured": "غير مهيأ"
+    }
   },
   "eventTypes": {
     "memberJoin": {
@@ -419,5 +432,144 @@
       "label": "انتهاء الدعم",
       "description": "عند توقف عضو عن دعم الخادم"
     }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "إرسال رسالة",
+      "description": "إرسال رسالة إلى قناة"
+    },
+    "sendEmbed": {
+      "label": "إرسال تضمين",
+      "description": "إرسال تضمين إلى قناة"
+    },
+    "sendDM": {
+      "label": "إرسال رسالة خاصة",
+      "description": "إرسال رسالة خاصة إلى المستخدم"
+    },
+    "addRole": {
+      "label": "إضافة دور",
+      "description": "إضافة دور إلى العضو"
+    },
+    "removeRole": {
+      "label": "إزالة دور",
+      "description": "إزالة دور من العضو"
+    },
+    "logToChannel": {
+      "label": "تسجيل في قناة",
+      "description": "تسجيل تفاصيل الحدث في قناة"
+    },
+    "sendWebhook": {
+      "label": "إرسال Webhook",
+      "description": "إرسال طلب HTTP إلى عنوان URL خارجي"
+    },
+    "setNickname": {
+      "label": "تعيين اسم مستعار",
+      "description": "تعيين الاسم المستعار للعضو"
+    },
+    "createThread": {
+      "label": "إنشاء موضوع",
+      "description": "إنشاء موضوع جديد في القناة"
+    },
+    "addReaction": {
+      "label": "إضافة تفاعل",
+      "description": "إضافة تفاعل إلى الرسالة التي شغّلت القاعدة"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "القناة"
+    },
+    "sendMessage_message": {
+      "label": "الرسالة",
+      "placeholder": "استخدم {user} و{channel} وغيرهما"
+    },
+    "sendEmbed_channelId": {
+      "label": "القناة"
+    },
+    "sendEmbed_embed_title": {
+      "label": "عنوان التضمين",
+      "placeholder": "عنوان التضمين..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "وصف التضمين",
+      "placeholder": "وصف التضمين... يدعم {user} و{channel} وغيرهما"
+    },
+    "sendEmbed_embed_color": {
+      "label": "لون التضمين"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "تذييل التضمين",
+      "placeholder": "نص التذييل..."
+    },
+    "sendDM_message": {
+      "label": "الرسالة",
+      "placeholder": "نص الرسالة الخاصة... يدعم {user} و{guild} وغيرهما"
+    },
+    "addRole_roleId": {
+      "label": "الدور"
+    },
+    "removeRole_roleId": {
+      "label": "الدور"
+    },
+    "logToChannel_channelId": {
+      "label": "القناة"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "عنوان URL للـ Webhook"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "طريقة HTTP"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "الترويسات (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "قالب المحتوى",
+      "placeholder": "محتوى JSON... يدعم {user} و{channel} وغيرهما"
+    },
+    "setNickname_nickname": {
+      "label": "الاسم المستعار",
+      "placeholder": "الاسم المستعار الجديد... يدعم {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "القناة"
+    },
+    "createThread_threadName": {
+      "label": "اسم الموضوع",
+      "placeholder": "اسم الموضوع... يدعم {user.name} وغيره"
+    },
+    "addReaction_emoji": {
+      "label": "الرمز التعبيري",
+      "placeholder": "رمز تعبيري Unicode أو معرّف رمز مخصص"
+    }
+  },
+  "templateVariables": {
+    "user": "إشارة إلى المستخدم (مثل @User)",
+    "user_name": "اسم المستخدم",
+    "user_tag": "وسم المستخدم (مثل User#0001)",
+    "user_id": "معرّف المستخدم",
+    "channel": "إشارة إلى القناة",
+    "channel_name": "اسم القناة",
+    "channel_id": "معرّف القناة",
+    "role": "إشارة إلى الدور",
+    "role_name": "اسم الدور",
+    "role_id": "معرّف الدور",
+    "guild": "اسم السيرفر",
+    "guild_memberCount": "عدد أعضاء السيرفر",
+    "timestamp": "التاريخ والوقت الحاليان",
+    "message_content": "محتوى الرسالة",
+    "message_id": "معرّف الرسالة",
+    "message_url": "رابط الرسالة",
+    "emoji": "الرمز التعبيري (Unicode أو مخصص)",
+    "emoji_name": "اسم الرمز التعبيري",
+    "ban_reason": "سبب الحظر",
+    "old_nickname": "الاسم المستعار السابق",
+    "new_nickname": "الاسم المستعار الجديد",
+    "boost_since": "تاريخ ووقت بدء الدعم",
+    "timeout_until": "تاريخ ووقت انتهاء الإسكات",
+    "voice_channel": "إشارة إلى القناة الصوتية",
+    "voice_channel_name": "اسم القناة الصوتية",
+    "thread_name": "اسم الموضوع",
+    "thread_id": "معرّف الموضوع"
   }
 }

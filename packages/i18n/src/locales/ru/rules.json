@@ -14,10 +14,6 @@
     "paneMenuLabel": "Действия с холстом",
     "edgeMenuLabel": "Действия со связью"
   },
-  "breadcrumb": {
-    "guild": "Сервер",
-    "automation": "Автоматизация"
-  },
   "title": "Правила автоматизации",
   "subtitle": "Настройте триггеры на основе событий и автоматические ответы для вашего сервера.",
   "createRule": "Создать правило",
@@ -45,6 +41,9 @@
   "bulk": {
     "selected": "{{count}} правило выбрано",
     "selected_other": "{{count}} правил выбрано",
+    "selected_one": "{{count}} правило выбрано",
+    "selected_few": "{{count}} правила выбрано",
+    "selected_many": "{{count}} правил выбрано",
     "enable": "Включить",
     "disable": "Отключить",
     "delete": "Удалить",
@@ -52,8 +51,7 @@
   },
   "empty": {
     "title": "Начните с автоматизации",
-    "description": "Выберите шаблон для быстрого старта или создайте правило с нуля.",
-    "createFromScratch": "Создать с нуля"
+    "description": "Выберите шаблон для быстрого старта или создайте правило с нуля."
   },
   "noResults": {
     "title": "Правила не найдены",
@@ -80,7 +78,8 @@
     "boostThankYouDefault": "Спасибо за буст сервера {guild}, {user}! Ты потрясающий(ая)!",
     "banLoggerName": "Логирование банов",
     "autoThreadName": "Автоматическая ветка",
-    "autoThreadDefault": "Обсуждение: {user.name}"
+    "autoThreadDefault": "Обсуждение: {user.name}",
+    "browse": "Посмотреть шаблоны"
   },
   "deleteDialog": {
     "title": "Удалить правило",
@@ -91,6 +90,9 @@
     "title": "Удалить выбранные правила",
     "description": "Вы уверены, что хотите удалить {{count}} правило? Это действие нельзя отменить.",
     "description_other": "Вы уверены, что хотите удалить {{count}} правил? Это действие нельзя отменить.",
+    "description_one": "Вы уверены, что хотите удалить {{count}} правило? Это действие нельзя отменить.",
+    "description_few": "Вы уверены, что хотите удалить {{count}} правила? Это действие нельзя отменить.",
+    "description_many": "Вы уверены, что хотите удалить {{count}} правил? Это действие нельзя отменить.",
     "confirm": "Удалить все"
   },
   "toast": {
@@ -108,27 +110,17 @@
     "bulkDeleted": "{{count}} правил удалено",
     "bulkDeleteFailed": "Не удалось удалить правила",
     "updated": "Правило обновлено",
-    "created": "Правило создано"
+    "created": "Правило создано",
+    "ruleRestored": "Правило восстановлено"
   },
   "form": {
-    "ruleName": "Название правила",
-    "ruleNamePlaceholder": "Моё правило...",
     "eventType": "Тип события",
-    "selectEvent": "Выберите событие...",
-    "priority": "Приоритет",
     "actions": "Действия",
-    "addAction": "+ Добавить действие",
     "enabled": "Включено",
-    "editRule": "Редактировать правило",
-    "createRule": "Создать правило",
-    "workflowView": "Вид рабочего процесса",
-    "draftRestored": "Черновик восстановлен из предыдущей сессии.",
-    "dismiss": "Скрыть",
     "atLeastOneAction": "Необходимо настроить хотя бы одно действие с типом.",
     "saving": "Сохранение...",
     "update": "Обновить правило",
-    "create": "Создать правило",
-    "cancel": "Отмена"
+    "create": "Создать правило"
   },
   "conditions": {
     "title": "Условия",
@@ -139,17 +131,13 @@
     "addRole": "Добавить роль...",
     "excludeChannel": "Исключить канал...",
     "excludeRole": "Исключить роль...",
-    "userId": "ID пользователя...",
     "addConditions": "Добавьте условия для фильтрации срабатывания этого правила",
     "active": "активно",
     "description": "Если задано, это правило срабатывает только если событие соответствует всем фильтрам включения и ни одному из фильтров исключения.",
     "include": "Включить (белый список)",
     "exclude": "Исключить (чёрный список)",
     "clearAll": "Очистить все условия",
-    "removeItem": "Удалить {{label}}",
     "collapse": "Свернуть условия",
-    "userIdInvalid": "Введите действительный идентификатор пользователя Discord (17–20 цифр)",
-    "addUserId": "Добавить идентификатор пользователя",
     "includeChannels": "Только в этих каналах",
     "includeRoles": "Только участники с этими ролями",
     "includeUsers": "Только эти участники",
@@ -157,29 +145,9 @@
     "excludeRoles": "Никогда участники с этими ролями",
     "excludeUsers": "Никогда эти участники",
     "unsupportedWarning": "Этот триггер не может вычислить эти фильтры ({{filters}}), поэтому правило никогда не сработает, пока они заданы.",
-    "removeUnsupported": "Удалить фильтры, которые невозможно применить"
-  },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "Невозможно соединить: создаст цикл"
-    },
-    "labels": {
-      "rules": "Правила",
-      "field": "Поле",
-      "operator": "Оператор",
-      "value": "Значение"
-    },
-    "status": {
-      "ready": "Готово",
-      "notConfigured": "Не настроено"
-    },
-    "shortcuts": {
-      "close": "Закрыть",
-      "save": "Сохранить",
-      "removeNode": "Удалить узел",
-      "addAction": "Добавить действие",
-      "fitView": "Уместить вид"
-    }
+    "removeUnsupported": "Удалить фильтры, которые невозможно применить",
+    "addMember": "Добавить участника...",
+    "memberSearchHint": "Введите имя, чтобы найти участника"
   },
   "editor": {
     "backToRules": "Правила",
@@ -201,14 +169,24 @@
     },
     "issues_one": "{{count}} проблема",
     "issues_other": "{{count}} проблем",
+    "issues_few": "{{count}} проблемы",
+    "issues_many": "{{count}} проблем",
+    "draftRestored": "Черновик восстановлен из предыдущего сеанса",
+    "discardDraftAction": "Отменить черновик",
     "discardChangesTitle": "Отменить несохранённые изменения?",
     "discardChangesDescription": "В этом правиле есть несохранённые изменения. При закрытии редактора они будут потеряны.",
     "discardChanges": "Отменить изменения",
-    "draftRestored": "Черновик восстановлен из предыдущего сеанса",
-    "discardDraftAction": "Отменить черновик",
-    "discardTitle": "Отменить изменения?",
-    "discardDescription": "Есть несохранённые изменения. Черновик сохраняется локально, но вы покинете редактор.",
-    "discardConfirm": "Отменить и закрыть"
+    "issuesErrorHint": "Исправьте эти ошибки, чтобы сохранить правило. Нажмите на ошибку, чтобы перейти к ней.",
+    "issuesWarningHint": "Это не помешает сохранению, но правило может работать не так, как вы ожидаете.",
+    "saveBlocked_one": "Нельзя сохранить: сначала исправьте {{count}} проблему",
+    "saveBlocked_other": "Нельзя сохранить: сначала исправьте {{count}} проблемы",
+    "saveBlocked_few": "Нельзя сохранить: сначала исправьте {{count}} проблемы",
+    "saveBlocked_many": "Нельзя сохранить: сначала исправьте {{count}} проблем",
+    "zoomIn": "Приблизить",
+    "zoomOut": "Отдалить",
+    "miniMap": "Мини-карта рабочего процесса",
+    "nodeHint": "Нажмите Enter или пробел, чтобы выбрать шаг. Затем клавиши со стрелками перемещают его, Delete удаляет, а Escape отменяет выбор.",
+    "edgeHint": "Нажмите Enter или пробел, чтобы выбрать связь. Затем Delete удаляет её, а Escape отменяет выбор."
   },
   "panel": {
     "trigger": "Настройки триггера",
@@ -222,6 +200,10 @@
     "variables": "Переменные",
     "eventType": "Тип события",
     "selectEvent": "Выберите событие...",
+    "searchEvent": "Поиск событий...",
+    "noEventResults": "События не найдены",
+    "search": "Поиск...",
+    "noResults": "Ничего не найдено",
     "actionType": "Тип действия",
     "selectAction": "Выберите действие...",
     "moveUp": "Вверх",
@@ -246,7 +228,15 @@
     "delayRange": "1–300 секунд (макс. 5 минут)",
     "noVariables": "Сначала выберите тип события, чтобы увидеть доступные переменные.",
     "variablesHint": "Нажмите на переменную, чтобы скопировать её. Используйте в полях сообщений и текста.",
-    "copied": "Скопировано!"
+    "copied": "Скопировано!",
+    "copyVariable": "Скопировать {{name}}",
+    "connections": "Связи",
+    "thenTarget": "Если условие истинно, перейти к",
+    "elseTarget": "Если условие ложно, перейти к",
+    "nextTarget": "Следующий шаг",
+    "endStop": "Конец (остановиться здесь)",
+    "selectStep": "Выберите шаг",
+    "removeConfirmDescription": "Этот шаг будет удалён из рабочего процесса. До сохранения изменения ещё можно отменить."
   },
   "conditionFields": {
     "channelId": "ID канала",
@@ -301,28 +291,32 @@
     "yesThen": "Да (тогда)",
     "noElse": "Нет (иначе)",
     "unconfigured": "Не настроено",
-    "triggerChip": "Триггер",
     "ariaTrigger": "Триггер: {{label}}",
     "ariaAction": "Действие {{index}}: {{label}}",
     "ariaCondition": "Условие: {{label}}",
-    "ariaDelay": "Задержка: {{label}}"
+    "ariaDelay": "Задержка: {{label}}",
+    "branchYes": "Да",
+    "branchNo": "Нет",
+    "hasError": "Есть ошибка",
+    "hasWarning": "Есть предупреждение",
+    "activeFilters_one": "{{count}} активный фильтр",
+    "activeFilters_other": "{{count}} активного фильтра",
+    "activeFilters_few": "{{count}} активных фильтра",
+    "activeFilters_many": "{{count}} активных фильтров"
   },
   "ruleList": {
     "never": "Никогда",
-    "neverFired": "Ни разу не сработало",
-    "firedAgo": "Сработало {{time}}",
-    "workflowBadge": "Рабочий процесс",
-    "workflowTooltip": "Использует пошаговый рабочий процесс с условиями/задержками",
-    "disableRule": "Отключить правило",
-    "enableRule": "Включить правило",
-    "editRule": "Изменить правило",
     "duplicate": "Дублировать",
     "select": "Выбрать",
-    "deselect": "Снять выбор",
-    "steps": "+{{count}} шагов"
+    "steps": "+{{count}} шагов",
+    "selectRule": "Выбрать «{{name}}»",
+    "enableRuleNamed": "Включить «{{name}}»",
+    "disableRuleNamed": "Отключить «{{name}}»",
+    "misconfiguredBadge": "Не завершено",
+    "misconfiguredHint": "В одном из действий не заполнен обязательный параметр, поэтому правило не может работать. Откройте его и завершите настройку."
   },
   "actionPreview": {
-    "embed": "Embed: {{title}}",
+    "embed": "Эмбед: {{title}}",
     "roleId": "ID роли: {{id}}...",
     "webhookConfigured": "Вебхук настроен",
     "channelConfigured": "Канал настроен"
@@ -341,5 +335,231 @@
     "stepUnreachable": "Шаг «{{id}}» недостижим от триггера",
     "noActionType": "{{label}}: тип действия не выбран",
     "fieldRequired": "{{label}}: поле {{field}} обязательно"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "Невозможно соединить: создаст цикл"
+    },
+    "status": {
+      "ready": "Готово",
+      "notConfigured": "Не настроено"
+    }
+  },
+  "eventTypes": {
+    "memberJoin": {
+      "label": "Участник присоединился",
+      "description": "Когда на сервер приходит новый участник"
+    },
+    "memberLeave": {
+      "label": "Участник вышел",
+      "description": "Когда участник покидает сервер"
+    },
+    "memberBanned": {
+      "label": "Участник забанен",
+      "description": "Когда участник получает бан"
+    },
+    "memberUnbanned": {
+      "label": "Участник разбанен",
+      "description": "Когда с участника снимают бан"
+    },
+    "messageDeleted": {
+      "label": "Сообщение удалено",
+      "description": "Когда удаляют сообщение"
+    },
+    "roleAdded": {
+      "label": "Роль выдана",
+      "description": "Когда участнику выдают роль"
+    },
+    "roleRemoved": {
+      "label": "Роль снята",
+      "description": "Когда с участника снимают роль"
+    },
+    "channelCreated": {
+      "label": "Канал создан",
+      "description": "Когда создают новый канал"
+    },
+    "channelDeleted": {
+      "label": "Канал удалён",
+      "description": "Когда удаляют канал"
+    },
+    "voiceJoin": {
+      "label": "Вход в голосовой канал",
+      "description": "Когда участник заходит в голосовой канал"
+    },
+    "voiceLeave": {
+      "label": "Выход из голосового канала",
+      "description": "Когда участник выходит из голосового канала"
+    },
+    "messageCreated": {
+      "label": "Сообщение отправлено",
+      "description": "Когда в канал отправляют сообщение"
+    },
+    "reactionAdded": {
+      "label": "Реакция добавлена",
+      "description": "Когда к сообщению добавляют реакцию"
+    },
+    "reactionRemoved": {
+      "label": "Реакция удалена",
+      "description": "Когда с сообщения убирают реакцию"
+    },
+    "nicknameChanged": {
+      "label": "Никнейм изменён",
+      "description": "Когда меняется никнейм участника"
+    },
+    "memberTimeout": {
+      "label": "Тайм-аут участника",
+      "description": "Когда участник получает тайм-аут"
+    },
+    "threadCreated": {
+      "label": "Ветка создана",
+      "description": "Когда создают новую ветку"
+    },
+    "boostStart": {
+      "label": "Начало буста",
+      "description": "Когда участник начинает бустить сервер"
+    },
+    "boostEnd": {
+      "label": "Окончание буста",
+      "description": "Когда участник перестаёт бустить сервер"
+    }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Отправить сообщение",
+      "description": "Отправить сообщение в канал"
+    },
+    "sendEmbed": {
+      "label": "Отправить эмбед",
+      "description": "Отправить эмбед в канал"
+    },
+    "sendDM": {
+      "label": "Отправить ЛС",
+      "description": "Отправить пользователю личное сообщение"
+    },
+    "addRole": {
+      "label": "Выдать роль",
+      "description": "Выдать роль участнику"
+    },
+    "removeRole": {
+      "label": "Снять роль",
+      "description": "Снять роль с участника"
+    },
+    "logToChannel": {
+      "label": "Записать в канал",
+      "description": "Записать сведения о событии в канал"
+    },
+    "sendWebhook": {
+      "label": "Отправить вебхук",
+      "description": "Отправить HTTP-запрос на внешний URL"
+    },
+    "setNickname": {
+      "label": "Задать никнейм",
+      "description": "Задать никнейм участника"
+    },
+    "createThread": {
+      "label": "Создать ветку",
+      "description": "Создать новую ветку в канале"
+    },
+    "addReaction": {
+      "label": "Добавить реакцию",
+      "description": "Добавить реакцию к сообщению, запустившему правило"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Канал"
+    },
+    "sendMessage_message": {
+      "label": "Сообщение",
+      "placeholder": "Используйте {user}, {channel} и т. д."
+    },
+    "sendEmbed_channelId": {
+      "label": "Канал"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Заголовок эмбеда",
+      "placeholder": "Заголовок эмбеда..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Описание эмбеда",
+      "placeholder": "Описание эмбеда... можно использовать {user}, {channel} и т. д."
+    },
+    "sendEmbed_embed_color": {
+      "label": "Цвет эмбеда"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Нижний текст эмбеда",
+      "placeholder": "Нижний текст..."
+    },
+    "sendDM_message": {
+      "label": "Сообщение",
+      "placeholder": "Личное сообщение... можно использовать {user}, {guild} и т. д."
+    },
+    "addRole_roleId": {
+      "label": "Роль"
+    },
+    "removeRole_roleId": {
+      "label": "Роль"
+    },
+    "logToChannel_channelId": {
+      "label": "Канал"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "URL вебхука"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "Метод HTTP"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Заголовки (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Шаблон тела запроса",
+      "placeholder": "Тело запроса в JSON... можно использовать {user}, {channel} и т. д."
+    },
+    "setNickname_nickname": {
+      "label": "Никнейм",
+      "placeholder": "Новый никнейм... можно использовать {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "Канал"
+    },
+    "createThread_threadName": {
+      "label": "Название ветки",
+      "placeholder": "Название ветки... можно использовать {user.name} и т. д."
+    },
+    "addReaction_emoji": {
+      "label": "Эмодзи",
+      "placeholder": "Эмодзи Unicode или ID своего эмодзи"
+    }
+  },
+  "templateVariables": {
+    "user": "Упоминание пользователя (напр. @Пользователь)",
+    "user_name": "Имя пользователя",
+    "user_tag": "Тег пользователя (напр. User#0001)",
+    "user_id": "ID пользователя",
+    "channel": "Упоминание канала",
+    "channel_name": "Название канала",
+    "channel_id": "ID канала",
+    "role": "Упоминание роли",
+    "role_name": "Название роли",
+    "role_id": "ID роли",
+    "guild": "Название сервера",
+    "guild_memberCount": "Число участников сервера",
+    "timestamp": "Текущие дата и время",
+    "message_content": "Содержимое сообщения",
+    "message_id": "ID сообщения",
+    "message_url": "URL сообщения",
+    "emoji": "Эмодзи (Unicode или свой)",
+    "emoji_name": "Название эмодзи",
+    "ban_reason": "Причина бана",
+    "old_nickname": "Прежний никнейм",
+    "new_nickname": "Новый никнейм",
+    "boost_since": "Дата и время начала буста",
+    "timeout_until": "Дата и время окончания тайм-аута",
+    "voice_channel": "Упоминание голосового канала",
+    "voice_channel_name": "Название голосового канала",
+    "thread_name": "Название ветки",
+    "thread_id": "ID ветки"
   }
 }

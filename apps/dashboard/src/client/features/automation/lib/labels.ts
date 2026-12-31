@@ -26,6 +26,10 @@ export interface AutomationLabels {
   eventLabel: (eventType: string) => string;
   eventDescription: (eventType: string) => string;
   actionLabel: (actionType: string) => string;
+  /** What a condition looks at, such as "Channel Name". */
+  conditionField: (field: string) => string;
+  /** What a variable such as "{user.name}" is replaced with. */
+  variableDescription: (token: string) => string;
   actionDescription: (actionType: string) => string;
   fieldLabel: (actionType: string, fieldKey: string, fallback: string) => string;
   fieldPlaceholder: (
@@ -68,6 +72,12 @@ export function makeAutomationLabels(
       withFallback(
         `actionTypes.${actionType}.description`,
         constants?.actionTypes[actionType]?.description ?? "",
+      ),
+    conditionField: (field: string): string => withFallback(`conditionFields.${field}`, field),
+    variableDescription: (token: string): string =>
+      withFallback(
+        `templateVariables.${token.slice(1, -1).replaceAll(".", "_")}`,
+        constants?.templateVariables[token] ?? token,
       ),
     /** Field keys contain dots, which i18next reads as nesting — escape them. */
     fieldLabel: (actionType: string, fieldKey: string, fallback: string): string =>

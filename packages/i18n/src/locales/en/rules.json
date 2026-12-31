@@ -14,10 +14,6 @@
     "paneMenuLabel": "Canvas actions",
     "edgeMenuLabel": "Connection actions"
   },
-  "breadcrumb": {
-    "guild": "Guild",
-    "automation": "Automation"
-  },
   "title": "Automation Rules",
   "subtitle": "Configure event-driven triggers and automated responses for your guild.",
   "createRule": "Create Rule",
@@ -52,8 +48,7 @@
   },
   "empty": {
     "title": "Get Started with Automation",
-    "description": "Choose a template to get started quickly, or create a rule from scratch.",
-    "createFromScratch": "Create from Scratch"
+    "description": "Choose a template to get started quickly, or create a rule from scratch."
   },
   "noResults": {
     "title": "No matching rules",
@@ -113,24 +108,13 @@
     "ruleRestored": "Rule restored"
   },
   "form": {
-    "ruleName": "Rule Name",
-    "ruleNamePlaceholder": "My rule...",
     "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "priority": "Priority",
     "actions": "Actions",
-    "addAction": "+ Add Action",
     "enabled": "Enabled",
-    "editRule": "Edit Rule",
-    "createRule": "Create Rule",
-    "workflowView": "Workflow View",
-    "draftRestored": "Draft restored from previous session.",
-    "dismiss": "Dismiss",
     "atLeastOneAction": "At least one action must be configured with a type.",
     "saving": "Saving...",
     "update": "Update Rule",
-    "create": "Create Rule",
-    "cancel": "Cancel"
+    "create": "Create Rule"
   },
   "conditions": {
     "title": "Conditions",
@@ -141,17 +125,13 @@
     "addRole": "Add role...",
     "excludeChannel": "Exclude channel...",
     "excludeRole": "Exclude role...",
-    "userId": "User ID...",
     "addConditions": "Add conditions to filter when this rule fires",
     "active": "active",
     "description": "When set, this rule only fires if the event matches all include filters and none of the exclude filters.",
     "include": "Include (whitelist)",
     "exclude": "Exclude (blacklist)",
     "clearAll": "Clear all conditions",
-    "removeItem": "Remove {{label}}",
     "collapse": "Collapse conditions",
-    "userIdInvalid": "Enter a valid Discord user ID (17–20 digits)",
-    "addUserId": "Add user ID",
     "includeChannels": "Only in these channels",
     "includeRoles": "Only members with these roles",
     "includeUsers": "Only these members",
@@ -183,9 +163,6 @@
     },
     "issues_one": "{{count}} issue",
     "issues_other": "{{count}} issues",
-    "discardTitle": "Discard changes?",
-    "discardDescription": "You have unsaved changes. Your draft is saved locally, but you'll leave the editor.",
-    "discardConfirm": "Discard & close",
     "draftRestored": "Draft restored from a previous session",
     "discardDraftAction": "Discard draft",
     "discardChangesTitle": "Discard unsaved changes?",
@@ -194,7 +171,12 @@
     "issuesErrorHint": "Fix these before the rule can be saved. Select one to jump to it.",
     "issuesWarningHint": "These will not block saving, but the rule may not behave as you expect.",
     "saveBlocked_one": "Cannot save: {{count}} problem must be fixed first",
-    "saveBlocked_other": "Cannot save: {{count}} problems must be fixed first"
+    "saveBlocked_other": "Cannot save: {{count}} problems must be fixed first",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "miniMap": "Small map of the workflow",
+    "nodeHint": "Press Enter or Space to select a step. The arrow keys then move it, Delete removes it, and Escape cancels.",
+    "edgeHint": "Press Enter or Space to select a connection. Delete then removes it, and Escape cancels."
   },
   "panel": {
     "trigger": "Trigger Settings",
@@ -238,15 +220,12 @@
     "variablesHint": "Click a variable to copy it. Use in message and text fields.",
     "copied": "Copied!",
     "copyVariable": "Copy {{name}}",
-    "detailRegion": "{{label}} settings",
     "connections": "Connections",
     "thenTarget": "If true, go to",
     "elseTarget": "If false, go to",
     "nextTarget": "Next step",
     "endStop": "End (stop here)",
     "selectStep": "Select a step",
-    "valueInvalid": "Enter a value for this condition",
-    "delayInvalid": "Enter a delay between 1 and 300 seconds",
     "removeConfirmDescription": "This will be removed from the workflow. You can still cancel before saving."
   },
   "conditionFields": {
@@ -302,7 +281,6 @@
     "yesThen": "Yes (then)",
     "noElse": "No (else)",
     "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
     "ariaTrigger": "Trigger: {{label}}",
     "ariaAction": "Action {{index}}: {{label}}",
     "ariaCondition": "Condition: {{label}}",
@@ -316,24 +294,12 @@
   },
   "ruleList": {
     "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
     "duplicate": "Duplicate",
     "select": "Select",
-    "deselect": "Deselect",
     "steps": "+{{count}} steps",
-    "moreActions": "More actions for {{name}}",
     "selectRule": "Select {{name}}",
     "enableRuleNamed": "Enable {{name}}",
     "disableRuleNamed": "Disable {{name}}",
-    "openRule": "Edit {{name}}",
-    "disabledBadge": "Disabled",
-    "actionNotConfigured": "Not configured",
     "misconfiguredBadge": "Incomplete",
     "misconfiguredHint": "An action is missing a required setting, so this rule cannot run. Open it to finish setting it up."
   },
@@ -362,22 +328,9 @@
     "errors": {
       "cyclicConnection": "Cannot connect: would create a cycle"
     },
-    "labels": {
-      "rules": "Rules",
-      "field": "Field",
-      "operator": "Operator",
-      "value": "Value"
-    },
     "status": {
       "ready": "Ready",
       "notConfigured": "Not configured"
-    },
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
     }
   },
   "eventTypes": {
@@ -540,15 +493,13 @@
       "label": "Channel"
     },
     "sendWebhook_webhook_url": {
-      "label": "Webhook URL",
-      "placeholder": "https://..."
+      "label": "Webhook URL"
     },
     "sendWebhook_webhook_method": {
       "label": "HTTP Method"
     },
     "sendWebhook_webhook_headers": {
-      "label": "Headers (JSON)",
-      "placeholder": "{\"X-Request-Id\": \"abc\"}"
+      "label": "Headers (JSON)"
     },
     "sendWebhook_webhook_bodyTemplate": {
       "label": "Body Template",
@@ -569,5 +520,34 @@
       "label": "Emoji",
       "placeholder": "Unicode emoji or custom emoji ID"
     }
+  },
+  "templateVariables": {
+    "user": "User mention (e.g. @User)",
+    "user_name": "Username",
+    "user_tag": "User tag (e.g. User#0001)",
+    "user_id": "User ID",
+    "channel": "Channel mention",
+    "channel_name": "Channel name",
+    "channel_id": "Channel ID",
+    "role": "Role mention",
+    "role_name": "Role name",
+    "role_id": "Role ID",
+    "guild": "Server name",
+    "guild_memberCount": "Server member count",
+    "timestamp": "Current timestamp",
+    "message_content": "Message content",
+    "message_id": "Message ID",
+    "message_url": "Message URL",
+    "emoji": "Emoji (unicode or custom)",
+    "emoji_name": "Emoji name",
+    "ban_reason": "Ban reason",
+    "old_nickname": "Previous nickname",
+    "new_nickname": "New nickname",
+    "boost_since": "Boost start timestamp",
+    "timeout_until": "Timeout expiration timestamp",
+    "voice_channel": "Voice channel mention",
+    "voice_channel_name": "Voice channel name",
+    "thread_name": "Thread name",
+    "thread_id": "Thread ID"
   }
 }

@@ -14,10 +14,6 @@
     "paneMenuLabel": "ক্যানভাসের অ্যাকশন",
     "edgeMenuLabel": "সংযোগের অ্যাকশন"
   },
-  "breadcrumb": {
-    "guild": "গিল্ড",
-    "automation": "অটোমেশন"
-  },
   "title": "অটোমেশন নিয়ম",
   "subtitle": "আপনার গিল্ডের জন্য ইভেন্ট-ড্রিভেন ট্রিগার এবং স্বয়ংক্রিয় প্রতিক্রিয়া কনফিগার করুন।",
   "createRule": "নিয়ম তৈরি করুন",
@@ -45,6 +41,7 @@
   "bulk": {
     "selected": "{{count}}টি নিয়ম নির্বাচিত",
     "selected_other": "{{count}}টি নিয়ম নির্বাচিত",
+    "selected_one": "{{count}}টি নিয়ম নির্বাচিত",
     "enable": "সক্রিয় করুন",
     "disable": "নিষ্ক্রিয় করুন",
     "delete": "মুছুন",
@@ -52,8 +49,7 @@
   },
   "empty": {
     "title": "অটোমেশন দিয়ে শুরু করুন",
-    "description": "দ্রুত শুরু করতে একটি টেমপ্লেট বেছে নিন, অথবা শূন্য থেকে একটি নিয়ম তৈরি করুন।",
-    "createFromScratch": "শূন্য থেকে তৈরি করুন"
+    "description": "দ্রুত শুরু করতে একটি টেমপ্লেট বেছে নিন, অথবা শূন্য থেকে একটি নিয়ম তৈরি করুন।"
   },
   "noResults": {
     "title": "কোনো মিলিত নিয়ম নেই",
@@ -72,15 +68,16 @@
     "banLoggerDesc": "ব্যান ইভেন্ট মডারেশন চ্যানেলে লগ করুন",
     "autoThread": "অটো থ্রেড",
     "autoThreadDesc": "বার্তা পাঠানো হলে স্বয়ংক্রিয়ভাবে একটি থ্রেড তৈরি করুন",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "স্বাগতম বার্তা",
+    "welcomeMessageDefault": "সার্ভারে স্বাগতম, {user}! আপনাকে পেয়ে আমরা আনন্দিত।",
+    "autoRoleName": "অটো রোল",
+    "logDeletedName": "মুছে ফেলা বার্তা লগ করুন",
+    "boostThankYouName": "বুস্ট ধন্যবাদ",
+    "boostThankYouDefault": "{guild} বুস্ট করার জন্য ধন্যবাদ, {user}! আপনি অসাধারণ!",
+    "banLoggerName": "ব্যান লগার",
+    "autoThreadName": "অটো থ্রেড",
+    "autoThreadDefault": "আলোচনা: {user.name}",
+    "browse": "টেমপ্লেট দেখুন"
   },
   "deleteDialog": {
     "title": "নিয়ম মুছুন",
@@ -91,6 +88,7 @@
     "title": "নির্বাচিত নিয়ম মুছুন",
     "description": "আপনি কি নিশ্চিত যে আপনি {{count}}টি নিয়ম মুছতে চান? এই কাজটি পূর্বাবস্থায় ফেরানো যাবে না।",
     "description_other": "আপনি কি নিশ্চিত যে আপনি {{count}}টি নিয়ম মুছতে চান? এই কাজটি পূর্বাবস্থায় ফেরানো যাবে না।",
+    "description_one": "আপনি কি নিশ্চিত যে আপনি {{count}}টি নিয়ম মুছতে চান? এই কাজটি পূর্বাবস্থায় ফেরানো যাবে না।",
     "confirm": "সব মুছুন"
   },
   "toast": {
@@ -108,27 +106,17 @@
     "bulkDeleted": "{{count}}টি নিয়ম মুছে ফেলা হয়েছে",
     "bulkDeleteFailed": "নিয়ম মুছতে ব্যর্থ",
     "updated": "নিয়ম আপডেট হয়েছে",
-    "created": "নিয়ম তৈরি হয়েছে"
+    "created": "নিয়ম তৈরি হয়েছে",
+    "ruleRestored": "নিয়ম পুনরুদ্ধার করা হয়েছে"
   },
   "form": {
-    "ruleName": "নিয়মের নাম",
-    "ruleNamePlaceholder": "আমার নিয়ম...",
     "eventType": "ইভেন্ট ধরন",
-    "selectEvent": "ইভেন্ট বেছে নিন...",
-    "priority": "অগ্রাধিকার",
     "actions": "কার্যক্রম",
-    "addAction": "+ কার্যক্রম যোগ করুন",
     "enabled": "সক্রিয়",
-    "editRule": "নিয়ম সম্পাদনা করুন",
-    "createRule": "নিয়ম তৈরি করুন",
-    "workflowView": "ওয়ার্কফ্লো দৃশ্য",
-    "draftRestored": "আগের সেশন থেকে ড্রাফট পুনরুদ্ধার করা হয়েছে।",
-    "dismiss": "বন্ধ করুন",
     "atLeastOneAction": "কমপক্ষে একটি কার্যক্রম ধরন সহ কনফিগার করতে হবে।",
     "saving": "সংরক্ষণ হচ্ছে...",
     "update": "নিয়ম আপডেট করুন",
-    "create": "নিয়ম তৈরি করুন",
-    "cancel": "বাতিল"
+    "create": "নিয়ম তৈরি করুন"
   },
   "conditions": {
     "title": "শর্তাবলী",
@@ -139,17 +127,13 @@
     "addRole": "রোল যোগ করুন...",
     "excludeChannel": "চ্যানেল বাদ দিন...",
     "excludeRole": "রোল বাদ দিন...",
-    "userId": "ব্যবহারকারী ID...",
     "addConditions": "এই নিয়ম কখন ট্রিগার হবে তা ফিল্টার করতে শর্ত যোগ করুন",
     "active": "সক্রিয়",
     "description": "সেট করা হলে, এই নিয়ম শুধুমাত্র তখনই ট্রিগার হবে যখন ইভেন্ট সমস্ত অন্তর্ভুক্তি ফিল্টারের সাথে মিলে এবং কোনো বর্জন ফিল্টারের সাথে না মিলে।",
     "include": "অন্তর্ভুক্ত (হোয়াইটলিস্ট)",
     "exclude": "বর্জন (ব্ল্যাকলিস্ট)",
     "clearAll": "সমস্ত শর্ত সাফ করুন",
-    "removeItem": "{{label}} সরান",
     "collapse": "শর্তগুলি সংকুচিত করুন",
-    "userIdInvalid": "একটি বৈধ Discord ব্যবহারকারী আইডি লিখুন (১৭–২০ সংখ্যা)",
-    "addUserId": "ব্যবহারকারী আইডি যোগ করুন",
     "includeChannels": "শুধু এই চ্যানেলগুলিতে",
     "includeRoles": "শুধু এই ভূমিকাগুলির সদস্যরা",
     "includeUsers": "শুধু এই সদস্যরা",
@@ -157,190 +141,199 @@
     "excludeRoles": "কখনও এই ভূমিকাগুলির সদস্যরা নয়",
     "excludeUsers": "কখনও এই সদস্যরা নয়",
     "unsupportedWarning": "এই ট্রিগারটি এই ফিল্টারগুলি ({{filters}}) মূল্যায়ন করতে পারে না, তাই সেগুলি সেট থাকা অবস্থায় নিয়মটি কখনও চলবে না।",
-    "removeUnsupported": "যে ফিল্টারগুলি প্রযোজ্য নয় সেগুলি সরান"
+    "removeUnsupported": "যে ফিল্টারগুলি প্রযোজ্য নয় সেগুলি সরান",
+    "addMember": "সদস্য যোগ করুন...",
+    "memberSearchHint": "সদস্য খুঁজতে একটি নাম লিখুন"
+  },
+  "editor": {
+    "backToRules": "নিয়ম",
+    "ruleNamePlaceholder": "নিয়মের নাম...",
+    "priorityTooltip": "অগ্রাধিকার (০–১০০)",
+    "addAction": "অ্যাকশন",
+    "addCondition": "শর্ত",
+    "addDelay": "বিলম্ব",
+    "genericError": "একটি ত্রুটি ঘটেছে",
+    "canvasLabel": "ওয়ার্কফ্লো সম্পাদকের ক্যানভাস। ধাপগুলি যুক্ত করতে নোডের হ্যান্ডেল টানুন।",
+    "fitToView": "দৃশ্যে ফিট করুন",
+    "disconnectHint": "যুক্ত করতে হ্যান্ডেল টানুন। সংযোগ বিচ্ছিন্ন করতে লাইনে ক্লিক করুন + Del",
+    "shortcuts": {
+      "close": "বন্ধ করুন",
+      "save": "সংরক্ষণ করুন",
+      "removeNode": "নোড সরান",
+      "addAction": "অ্যাকশন যোগ করুন",
+      "fitView": "দৃশ্যে ফিট করুন"
+    },
+    "issues_one": "{{count}}টি সমস্যা",
+    "issues_other": "{{count}}টি সমস্যা",
+    "draftRestored": "আগের সেশন থেকে খসড়া পুনরুদ্ধার করা হয়েছে",
+    "discardDraftAction": "খসড়া বাতিল করুন",
+    "discardChangesTitle": "অসংরক্ষিত পরিবর্তন বাতিল করবেন?",
+    "discardChangesDescription": "এই নিয়মে এমন পরিবর্তন আছে যা সংরক্ষণ করা হয়নি। সম্পাদক বন্ধ করলে সেগুলি হারিয়ে যাবে।",
+    "discardChanges": "পরিবর্তন বাতিল করুন",
+    "issuesErrorHint": "নিয়মটি সংরক্ষণ করার আগে এগুলি ঠিক করুন। কোনো সমস্যায় সরাসরি যেতে সেটি নির্বাচন করুন।",
+    "issuesWarningHint": "এগুলি সংরক্ষণে বাধা দেবে না, তবে নিয়মটি আপনার প্রত্যাশামতো কাজ নাও করতে পারে।",
+    "saveBlocked_one": "সংরক্ষণ করা যাচ্ছে না: আগে {{count}}টি সমস্যা ঠিক করতে হবে",
+    "saveBlocked_other": "সংরক্ষণ করা যাচ্ছে না: আগে {{count}}টি সমস্যা ঠিক করতে হবে",
+    "zoomIn": "জুম ইন করুন",
+    "zoomOut": "জুম আউট করুন",
+    "miniMap": "ওয়ার্কফ্লোর ছোট মানচিত্র",
+    "nodeHint": "একটি ধাপ নির্বাচন করতে Enter বা Space চাপুন। এরপর তীর কী দিয়ে সেটি সরানো যায়, Delete সেটি মুছে দেয় এবং Escape বাতিল করে।",
+    "edgeHint": "একটি সংযোগ নির্বাচন করতে Enter বা Space চাপুন। এরপর Delete সেটি মুছে দেয় এবং Escape বাতিল করে।"
+  },
+  "panel": {
+    "trigger": "ট্রিগার সেটিংস",
+    "condition": "শর্ত",
+    "delay": "বিলম্ব",
+    "actionStep": "অ্যাকশন ধাপ",
+    "action": "অ্যাকশন {{index}}",
+    "settings": "সেটিংস",
+    "filters": "ফিল্টার",
+    "vars": "ভেরিয়েবল",
+    "variables": "ভেরিয়েবল",
+    "eventType": "ইভেন্টের ধরন",
+    "selectEvent": "ইভেন্ট নির্বাচন করুন...",
+    "searchEvent": "ইভেন্ট খুঁজুন...",
+    "noEventResults": "কোনো ইভেন্ট পাওয়া যায়নি",
+    "search": "খুঁজুন...",
+    "noResults": "কোনো ফলাফল নেই",
+    "actionType": "অ্যাকশনের ধরন",
+    "selectAction": "অ্যাকশন নির্বাচন করুন...",
+    "moveUp": "উপরে সরান",
+    "moveDown": "নিচে সরান",
+    "removeAction": "অ্যাকশন সরান",
+    "removeStep": "ধাপ সরান",
+    "removeCondition": "শর্ত সরান",
+    "removeDelay": "বিলম্ব সরান",
+    "stepNotFound": "ধাপ পাওয়া যায়নি",
+    "field": "ফিল্ড",
+    "selectField": "ফিল্ড নির্বাচন করুন...",
+    "operator": "অপারেটর",
+    "selectOperator": "অপারেটর নির্বাচন করুন...",
+    "value": "মান",
+    "valuePlaceholder": "তুলনার জন্য মান...",
+    "commaSeparated": "কমা দিয়ে আলাদা করা মান",
+    "yesBranchLabel": "হ্যাঁ শাখা →",
+    "yesBranchDesc": " শর্ত সত্য হলে এগিয়ে যায়",
+    "noBranchLabel": "না শাখা →",
+    "noBranchDesc": " শর্ত মিথ্যা হলে এগিয়ে যায়",
+    "delaySeconds": "বিলম্ব (সেকেন্ড)",
+    "delayRange": "১–৩০০ সেকেন্ড (সর্বোচ্চ ৫ মিনিট)",
+    "noVariables": "উপলব্ধ ভেরিয়েবল দেখতে প্রথমে একটি ইভেন্টের ধরন নির্বাচন করুন।",
+    "variablesHint": "কপি করতে কোনো ভেরিয়েবলে ক্লিক করুন। বার্তা ও টেক্সট ফিল্ডে এটি ব্যবহার করুন।",
+    "copied": "কপি হয়েছে!",
+    "copyVariable": "{{name}} কপি করুন",
+    "connections": "সংযোগ",
+    "thenTarget": "সত্য হলে এখানে যান",
+    "elseTarget": "মিথ্যা হলে এখানে যান",
+    "nextTarget": "পরবর্তী ধাপ",
+    "endStop": "শেষ (এখানে থামুন)",
+    "selectStep": "একটি ধাপ নির্বাচন করুন",
+    "removeConfirmDescription": "এটি ওয়ার্কফ্লো থেকে সরানো হবে। সংরক্ষণ করার আগে আপনি এখনও বাতিল করতে পারেন।"
+  },
+  "conditionFields": {
+    "channelId": "চ্যানেল ID",
+    "channelName": "চ্যানেলের নাম",
+    "userId": "ব্যবহারকারী ID",
+    "userName": "ব্যবহারকারীর নাম",
+    "roleId": "রোল ID",
+    "roleName": "রোলের নাম",
+    "messageContent": "বার্তার বিষয়বস্তু",
+    "memberCount": "সদস্য সংখ্যা"
+  },
+  "conditionOperators": {
+    "equals": "সমান",
+    "notEquals": "সমান নয়",
+    "contains": "এতে আছে",
+    "notContains": "এতে নেই",
+    "startsWith": "এটি দিয়ে শুরু",
+    "endsWith": "এটি দিয়ে শেষ",
+    "greaterThan": "এর চেয়ে বেশি",
+    "lessThan": "এর চেয়ে কম",
+    "hasRole": "রোল আছে",
+    "notHasRole": "রোল নেই",
+    "inList": "তালিকায় আছে",
+    "notInList": "তালিকায় নেই"
+  },
+  "operatorShort": {
+    "equals": "=",
+    "notEquals": "≠",
+    "contains": "আছে",
+    "notContains": "নেই",
+    "startsWith": "শুরু",
+    "endsWith": "শেষ",
+    "greaterThan": ">",
+    "lessThan": "<",
+    "hasRole": "রোল আছে",
+    "notHasRole": "রোল নেই",
+    "inList": "এর মধ্যে",
+    "notInList": "এর মধ্যে নয়"
+  },
+  "nodes": {
+    "trigger": "ট্রিগার",
+    "action": "অ্যাকশন {{index}}",
+    "condition": "শর্ত",
+    "delay": "বিলম্ব",
+    "selectTrigger": "ট্রিগার নির্বাচন করুন",
+    "selectAction": "অ্যাকশন নির্বাচন করুন",
+    "ifField": "যদি {{field}}",
+    "configureCondition": "শর্ত কনফিগার করুন",
+    "delayLabel": "বিলম্ব",
+    "wait": "{{duration}} অপেক্ষা করুন",
+    "nextStep": "পরবর্তী ধাপ",
+    "yesThen": "হ্যাঁ (তাহলে)",
+    "noElse": "না (নাহলে)",
+    "unconfigured": "কনফিগার করা হয়নি",
+    "ariaTrigger": "ট্রিগার: {{label}}",
+    "ariaAction": "অ্যাকশন {{index}}: {{label}}",
+    "ariaCondition": "শর্ত: {{label}}",
+    "ariaDelay": "বিলম্ব: {{label}}",
+    "branchYes": "হ্যাঁ",
+    "branchNo": "না",
+    "hasError": "ত্রুটি আছে",
+    "hasWarning": "সতর্কতা আছে",
+    "activeFilters_one": "{{count}}টি সক্রিয় ফিল্টার",
+    "activeFilters_other": "{{count}}টি সক্রিয় ফিল্টার"
+  },
+  "ruleList": {
+    "never": "কখনও না",
+    "duplicate": "অনুলিপি করুন",
+    "select": "নির্বাচন করুন",
+    "steps": "+{{count}}টি ধাপ",
+    "selectRule": "{{name}} নির্বাচন করুন",
+    "enableRuleNamed": "{{name}} সক্রিয় করুন",
+    "disableRuleNamed": "{{name}} নিষ্ক্রিয় করুন",
+    "misconfiguredBadge": "অসম্পূর্ণ",
+    "misconfiguredHint": "একটি অ্যাকশনের প্রয়োজনীয় সেটিং বাকি আছে, তাই এই নিয়মটি চলতে পারছে না। সেটআপ শেষ করতে এটি খুলুন।"
+  },
+  "actionPreview": {
+    "embed": "Embed: {{title}}",
+    "roleId": "রোল ID: {{id}}...",
+    "webhookConfigured": "Webhook কনফিগার করা হয়েছে",
+    "channelConfigured": "চ্যানেল কনফিগার করা হয়েছে"
+  },
+  "validation": {
+    "noEntryStep": "ট্রিগারটিকে একটি ধাপের সঙ্গে যুক্ত করুন — এই ওয়ার্কফ্লোর কোনো শুরুর বিন্দু নেই",
+    "nameRequired": "নিয়মের নাম আবশ্যক",
+    "noEventType": "কোনো ইভেন্টের ধরন নির্বাচন করা হয়নি",
+    "atLeastOneAction": "অন্তত একটি অ্যাকশন কনফিগার করতে হবে",
+    "actionLabel": "অ্যাকশন {{index}}",
+    "actionStepLabel": "অ্যাকশন \"{{id}}\"",
+    "conditionValueEmpty": "শর্ত \"{{id}}\": মান খালি",
+    "conditionNoBranches": "শর্ত \"{{id}}\": কোনো শাখা যুক্ত নেই",
+    "delayOutOfRange": "বিলম্ব \"{{id}}\": ১–৩০০ সেকেন্ড হতে হবে",
+    "delayNotConnected": "বিলম্ব \"{{id}}\": পরবর্তী ধাপের সঙ্গে যুক্ত নয়",
+    "stepUnreachable": "ট্রিগার থেকে \"{{id}}\" ধাপে পৌঁছানো যায় না",
+    "noActionType": "{{label}}: কোনো অ্যাকশনের ধরন নির্বাচন করা হয়নি",
+    "fieldRequired": "{{label}}: {{field}} আবশ্যক"
   },
   "workflow": {
     "errors": {
       "cyclicConnection": "সংযোগ করা যাবে না: একটি চক্র তৈরি করবে"
     },
-    "labels": {
-      "rules": "নিয়ম",
-      "field": "ফিল্ড",
-      "operator": "অপারেটর",
-      "value": "মান"
-    },
     "status": {
       "ready": "প্রস্তুত",
       "notConfigured": "কনফিগার করা হয়নি"
-    },
-    "shortcuts": {
-      "close": "বন্ধ করুন",
-      "save": "সংরক্ষণ",
-      "removeNode": "নোড সরান",
-      "addAction": "কার্যক্রম যোগ করুন",
-      "fitView": "দৃশ্য ফিট করুন"
     }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "দৃশ্যে ফিট করুন",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
-    },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
-    "discardChangesTitle": "অসংরক্ষিত পরিবর্তন বাতিল করবেন?",
-    "discardChangesDescription": "এই নিয়মে এমন পরিবর্তন আছে যা সংরক্ষণ করা হয়নি। সম্পাদক বন্ধ করলে সেগুলি হারিয়ে যাবে।",
-    "discardChanges": "পরিবর্তন বাতিল করুন",
-    "draftRestored": "আগের সেশন থেকে খসড়া পুনরুদ্ধার করা হয়েছে",
-    "discardDraftAction": "খসড়া বাতিল করুন",
-    "discardTitle": "পরিবর্তন বাতিল করবেন?",
-    "discardDescription": "আপনার অসংরক্ষিত পরিবর্তন আছে। খসড়া স্থানীয়ভাবে সংরক্ষিত থাকবে, তবে আপনি সম্পাদক ছেড়ে যাবেন।",
-    "discardConfirm": "বাতিল করে বন্ধ করুন"
-  },
-  "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
-    "moveUp": "উপরে সরান",
-    "moveDown": "নিচে সরান",
-    "removeAction": "অ্যাকশন সরান",
-    "removeStep": "ধাপ সরান",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
-  },
-  "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
-  },
-  "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
-  },
-  "operatorShort": {
-    "equals": "=",
-    "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
-    "greaterThan": ">",
-    "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
-  },
-  "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
-  },
-  "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
-    "duplicate": "অনুলিপি করুন",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
-  },
-  "actionPreview": {
-    "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
-  },
-  "validation": {
-    "noEntryStep": "ট্রিগারটিকে একটি ধাপের সঙ্গে যুক্ত করুন — এই ওয়ার্কফ্লোর কোনো শুরুর বিন্দু নেই",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
   },
   "eventTypes": {
     "memberJoin": {
@@ -419,5 +412,144 @@
       "label": "বুস্ট শেষ",
       "description": "যখন একজন সদস্য সার্ভার বুস্ট করা বন্ধ করে"
     }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "বার্তা পাঠান",
+      "description": "একটি চ্যানেলে বার্তা পাঠান"
+    },
+    "sendEmbed": {
+      "label": "Embed পাঠান",
+      "description": "একটি চ্যানেলে embed পাঠান"
+    },
+    "sendDM": {
+      "label": "DM পাঠান",
+      "description": "ব্যবহারকারীকে সরাসরি বার্তা পাঠান"
+    },
+    "addRole": {
+      "label": "রোল যোগ করুন",
+      "description": "সদস্যকে একটি রোল দিন"
+    },
+    "removeRole": {
+      "label": "রোল সরান",
+      "description": "সদস্যের কাছ থেকে একটি রোল সরান"
+    },
+    "logToChannel": {
+      "label": "চ্যানেলে লগ করুন",
+      "description": "ইভেন্টের বিবরণ একটি চ্যানেলে লগ করুন"
+    },
+    "sendWebhook": {
+      "label": "Webhook পাঠান",
+      "description": "একটি বাহ্যিক URL-এ HTTP অনুরোধ পাঠান"
+    },
+    "setNickname": {
+      "label": "ডাকনাম সেট করুন",
+      "description": "সদস্যের ডাকনাম সেট করুন"
+    },
+    "createThread": {
+      "label": "থ্রেড তৈরি করুন",
+      "description": "চ্যানেলে একটি নতুন থ্রেড তৈরি করুন"
+    },
+    "addReaction": {
+      "label": "প্রতিক্রিয়া যোগ করুন",
+      "description": "যে বার্তা নিয়মটি ট্রিগার করেছে তাতে প্রতিক্রিয়া যোগ করুন"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "চ্যানেল"
+    },
+    "sendMessage_message": {
+      "label": "বার্তা",
+      "placeholder": "{user}, {channel} ইত্যাদি ব্যবহার করুন"
+    },
+    "sendEmbed_channelId": {
+      "label": "চ্যানেল"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Embed শিরোনাম",
+      "placeholder": "Embed শিরোনাম..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Embed বিবরণ",
+      "placeholder": "Embed বিবরণ... {user}, {channel} ইত্যাদি ব্যবহার করা যায়"
+    },
+    "sendEmbed_embed_color": {
+      "label": "Embed রং"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Embed ফুটার",
+      "placeholder": "ফুটার টেক্সট..."
+    },
+    "sendDM_message": {
+      "label": "বার্তা",
+      "placeholder": "DM বার্তা... {user}, {guild} ইত্যাদি ব্যবহার করা যায়"
+    },
+    "addRole_roleId": {
+      "label": "রোল"
+    },
+    "removeRole_roleId": {
+      "label": "রোল"
+    },
+    "logToChannel_channelId": {
+      "label": "চ্যানেল"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "Webhook-এর URL"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "HTTP মেথড"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "হেডার (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "বডি টেমপ্লেট",
+      "placeholder": "JSON বডি... {user}, {channel} ইত্যাদি ব্যবহার করা যায়"
+    },
+    "setNickname_nickname": {
+      "label": "ডাকনাম",
+      "placeholder": "নতুন ডাকনাম... {user.name} ব্যবহার করা যায়"
+    },
+    "createThread_channelId": {
+      "label": "চ্যানেল"
+    },
+    "createThread_threadName": {
+      "label": "থ্রেডের নাম",
+      "placeholder": "থ্রেডের নাম... {user.name} ইত্যাদি ব্যবহার করা যায়"
+    },
+    "addReaction_emoji": {
+      "label": "ইমোজি",
+      "placeholder": "Unicode ইমোজি বা কাস্টম ইমোজির ID"
+    }
+  },
+  "templateVariables": {
+    "user": "ব্যবহারকারীর মেনশন (যেমন @User)",
+    "user_name": "ব্যবহারকারীর নাম",
+    "user_tag": "ব্যবহারকারীর ট্যাগ (যেমন User#0001)",
+    "user_id": "ব্যবহারকারী ID",
+    "channel": "চ্যানেলের মেনশন",
+    "channel_name": "চ্যানেলের নাম",
+    "channel_id": "চ্যানেল ID",
+    "role": "রোলের মেনশন",
+    "role_name": "রোলের নাম",
+    "role_id": "রোল ID",
+    "guild": "সার্ভারের নাম",
+    "guild_memberCount": "সার্ভারের সদস্য সংখ্যা",
+    "timestamp": "বর্তমান তারিখ ও সময়",
+    "message_content": "বার্তার বিষয়বস্তু",
+    "message_id": "বার্তা ID",
+    "message_url": "বার্তার URL",
+    "emoji": "ইমোজি (Unicode বা কাস্টম)",
+    "emoji_name": "ইমোজির নাম",
+    "ban_reason": "নিষিদ্ধ করার কারণ",
+    "old_nickname": "আগের ডাকনাম",
+    "new_nickname": "নতুন ডাকনাম",
+    "boost_since": "বুস্ট শুরুর তারিখ ও সময়",
+    "timeout_until": "টাইমআউট শেষ হওয়ার তারিখ ও সময়",
+    "voice_channel": "ভয়েস চ্যানেলের মেনশন",
+    "voice_channel_name": "ভয়েস চ্যানেলের নাম",
+    "thread_name": "থ্রেডের নাম",
+    "thread_id": "থ্রেড ID"
   }
 }

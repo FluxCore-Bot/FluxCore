@@ -14,10 +14,6 @@
     "paneMenuLabel": "Действия върху платното",
     "edgeMenuLabel": "Действия върху връзката"
   },
-  "breadcrumb": {
-    "guild": "Сървър",
-    "automation": "Автоматизация"
-  },
   "title": "Правила за автоматизация",
   "subtitle": "Конфигурирайте тригери, задвижвани от събития, и автоматизирани отговори за вашия сървър.",
   "createRule": "Създай правило",
@@ -45,6 +41,7 @@
   "bulk": {
     "selected": "{{count}} правило избрано",
     "selected_other": "{{count}} правила избрани",
+    "selected_one": "{{count}} правило избрано",
     "enable": "Активирай",
     "disable": "Деактивирай",
     "delete": "Изтрий",
@@ -52,8 +49,7 @@
   },
   "empty": {
     "title": "Започнете с автоматизацията",
-    "description": "Изберете шаблон за бърз старт или създайте правило от нулата.",
-    "createFromScratch": "Създай от нулата"
+    "description": "Изберете шаблон за бърз старт или създайте правило от нулата."
   },
   "noResults": {
     "title": "Няма съответстващи правила",
@@ -72,15 +68,16 @@
     "banLoggerDesc": "Регистрирайте бан събития в канал за модерация",
     "autoThread": "Авто тема",
     "autoThreadDesc": "Автоматично създавайте тема при изпращане на съобщение",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "Съобщение за добре дошли",
+    "welcomeMessageDefault": "Добре дошли в сървъра, {user}! Радваме се, че сте тук.",
+    "autoRoleName": "Автоматична роля",
+    "logDeletedName": "Регистриране на изтрити съобщения",
+    "boostThankYouName": "Благодарност за буст",
+    "boostThankYouDefault": "Благодарим за буста на {guild}, {user}! Страхотни сте!",
+    "banLoggerName": "Регистриране на банове",
+    "autoThreadName": "Автоматична тема",
+    "autoThreadDefault": "Дискусия: {user.name}",
+    "browse": "Разгледай шаблоните"
   },
   "deleteDialog": {
     "title": "Изтрий правило",
@@ -91,6 +88,7 @@
     "title": "Изтрий избраните правила",
     "description": "Сигурни ли сте, че искате да изтриете {{count}} правило? Това действие не може да бъде отменено.",
     "description_other": "Сигурни ли сте, че искате да изтриете {{count}} правила? Това действие не може да бъде отменено.",
+    "description_one": "Сигурни ли сте, че искате да изтриете {{count}} правило? Това действие не може да бъде отменено.",
     "confirm": "Изтрий всички"
   },
   "toast": {
@@ -108,27 +106,17 @@
     "bulkDeleted": "{{count}} правила изтрити",
     "bulkDeleteFailed": "Неуспешно изтриване на правила",
     "updated": "Правилото е актуализирано",
-    "created": "Правилото е създадено"
+    "created": "Правилото е създадено",
+    "ruleRestored": "Правилото е възстановено"
   },
   "form": {
-    "ruleName": "Име на правилото",
-    "ruleNamePlaceholder": "Моето правило...",
     "eventType": "Тип събитие",
-    "selectEvent": "Избери събитие...",
-    "priority": "Приоритет",
     "actions": "Действия",
-    "addAction": "+ Добави действие",
     "enabled": "Активно",
-    "editRule": "Редактирай правило",
-    "createRule": "Създай правило",
-    "workflowView": "Изглед на работния процес",
-    "draftRestored": "Черновата е възстановена от предишната сесия.",
-    "dismiss": "Затвори",
     "atLeastOneAction": "Трябва да бъде конфигурирано поне едно действие с тип.",
     "saving": "Запазване...",
     "update": "Актуализирай правило",
-    "create": "Създай правило",
-    "cancel": "Отказ"
+    "create": "Създай правило"
   },
   "conditions": {
     "title": "Условия",
@@ -139,17 +127,13 @@
     "addRole": "Добави роля...",
     "excludeChannel": "Изключи канал...",
     "excludeRole": "Изключи роля...",
-    "userId": "ID на потребител...",
     "addConditions": "Добавете условия за филтриране кога се задейства това правило",
     "active": "активни",
     "description": "При зададени условия, това правило се задейства само ако събитието отговаря на всички филтри за включване и нито един от филтрите за изключване.",
     "include": "Включи (бял списък)",
     "exclude": "Изключи (черен списък)",
     "clearAll": "Изчисти всички условия",
-    "removeItem": "Премахване на {{label}}",
     "collapse": "Свиване на условията",
-    "userIdInvalid": "Въведете валиден Discord потребителски идентификатор (17–20 цифри)",
-    "addUserId": "Добавяне на потребителски идентификатор",
     "includeChannels": "Само в тези канали",
     "includeRoles": "Само членове с тези роли",
     "includeUsers": "Само тези членове",
@@ -157,190 +141,199 @@
     "excludeRoles": "Никога членове с тези роли",
     "excludeUsers": "Никога тези членове",
     "unsupportedWarning": "Този тригер не може да оцени тези филтри ({{filters}}), затова правилото никога няма да се задейства, докато са зададени.",
-    "removeUnsupported": "Премахване на филтрите, които не могат да се приложат"
+    "removeUnsupported": "Премахване на филтрите, които не могат да се приложат",
+    "addMember": "Добави член...",
+    "memberSearchHint": "Въведете име, за да потърсите член"
   },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "Не може да се свърже: ще се образува цикъл"
-    },
-    "labels": {
-      "rules": "Правила",
-      "field": "Поле",
-      "operator": "Оператор",
-      "value": "Стойност"
-    },
-    "status": {
-      "ready": "Готово",
-      "notConfigured": "Неконфигурирано"
-    },
+  "editor": {
+    "backToRules": "Правила",
+    "ruleNamePlaceholder": "Име на правилото...",
+    "priorityTooltip": "Приоритет (0–100)",
+    "addAction": "Действие",
+    "addCondition": "Условие",
+    "addDelay": "Забавяне",
+    "genericError": "Възникна грешка",
+    "canvasLabel": "Платно на редактора на работния процес. Плъзнете точките на възлите, за да свържете стъпките.",
+    "fitToView": "Побери в изгледа",
+    "disconnectHint": "Плъзнете точките, за да свържете стъпки. За разкачане изберете връзка + Del",
     "shortcuts": {
       "close": "Затвори",
       "save": "Запази",
       "removeNode": "Премахни възел",
       "addAction": "Добави действие",
       "fitView": "Побери изгледа"
-    }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "Побери в изгледа",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
     },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
+    "issues_one": "{{count}} проблем",
+    "issues_other": "{{count}} проблема",
+    "draftRestored": "Черновата е възстановена от предишна сесия",
+    "discardDraftAction": "Отхвърляне на черновата",
     "discardChangesTitle": "Отхвърляне на незапазените промени?",
     "discardChangesDescription": "Това правило има незапазени промени. Затварянето на редактора ще ги загуби.",
     "discardChanges": "Отхвърляне на промените",
-    "draftRestored": "Черновата е възстановена от предишна сесия",
-    "discardDraftAction": "Отхвърляне на черновата",
-    "discardTitle": "Отхвърляне на промените?",
-    "discardDescription": "Имате незапазени промени. Черновата се запазва локално, но ще напуснете редактора.",
-    "discardConfirm": "Отхвърляне и затваряне"
+    "issuesErrorHint": "Отстранете тези проблеми, за да може правилото да се запази. Изберете проблем, за да отидете на него.",
+    "issuesWarningHint": "Те няма да попречат на запазването, но правилото може да не работи, както очаквате.",
+    "saveBlocked_one": "Не може да се запази: първо отстранете {{count}} проблем",
+    "saveBlocked_other": "Не може да се запази: първо отстранете {{count}} проблема",
+    "zoomIn": "Увеличи",
+    "zoomOut": "Намали",
+    "miniMap": "Миникарта на работния процес",
+    "nodeHint": "Натиснете Enter или интервал, за да изберете стъпка. След това клавишите със стрелки я местят, Delete я премахва, а Escape отменя избора.",
+    "edgeHint": "Натиснете Enter или интервал, за да изберете връзка. След това Delete я премахва, а Escape отменя избора."
   },
   "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
+    "trigger": "Настройки на тригера",
+    "condition": "Условие",
+    "delay": "Забавяне",
+    "actionStep": "Стъпка с действие",
+    "action": "Действие {{index}}",
+    "settings": "Настройки",
+    "filters": "Филтри",
+    "vars": "Пром.",
+    "variables": "Променливи",
+    "eventType": "Тип събитие",
+    "selectEvent": "Изберете събитие...",
+    "searchEvent": "Търсене на събития...",
+    "noEventResults": "Няма намерени събития",
+    "search": "Търсене...",
+    "noResults": "Няма резултати",
+    "actionType": "Тип действие",
+    "selectAction": "Изберете действие...",
     "moveUp": "Премести нагоре",
     "moveDown": "Премести надолу",
     "removeAction": "Премахни действието",
     "removeStep": "Премахни стъпката",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+    "removeCondition": "Премахни условието",
+    "removeDelay": "Премахни забавянето",
+    "stepNotFound": "Стъпката не е намерена",
+    "field": "Поле",
+    "selectField": "Изберете поле...",
+    "operator": "Оператор",
+    "selectOperator": "Изберете оператор...",
+    "value": "Стойност",
+    "valuePlaceholder": "Стойност за сравнение...",
+    "commaSeparated": "Стойности, разделени със запетая",
+    "yesBranchLabel": "Клонът „Да“ →",
+    "yesBranchDesc": " продължава, когато условието е вярно",
+    "noBranchLabel": "Клонът „Не“ →",
+    "noBranchDesc": " продължава, когато условието не е вярно",
+    "delaySeconds": "Забавяне (секунди)",
+    "delayRange": "1–300 секунди (макс. 5 минути)",
+    "noVariables": "Първо изберете тип събитие, за да видите наличните променливи.",
+    "variablesHint": "Щракнете върху променлива, за да я копирате. Използвайте я в съобщения и текстови полета.",
+    "copied": "Копирано!",
+    "copyVariable": "Копирай {{name}}",
+    "connections": "Връзки",
+    "thenTarget": "Ако е вярно, премини към",
+    "elseTarget": "Ако не е вярно, премини към",
+    "nextTarget": "Следваща стъпка",
+    "endStop": "Край (спри дотук)",
+    "selectStep": "Изберете стъпка",
+    "removeConfirmDescription": "Тази стъпка ще бъде премахната от работния процес. Все още можете да се откажете, преди да запазите."
   },
   "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+    "channelId": "ID на канал",
+    "channelName": "Име на канал",
+    "userId": "ID на потребител",
+    "userName": "Потребителско име",
+    "roleId": "ID на роля",
+    "roleName": "Име на роля",
+    "messageContent": "Съдържание на съобщението",
+    "memberCount": "Брой членове"
   },
   "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
+    "equals": "Е равно на",
+    "notEquals": "Не е равно на",
+    "contains": "Съдържа",
+    "notContains": "Не съдържа",
+    "startsWith": "Започва с",
+    "endsWith": "Завършва на",
+    "greaterThan": "По-голямо от",
+    "lessThan": "По-малко от",
+    "hasRole": "Има роля",
+    "notHasRole": "Няма роля",
+    "inList": "Е в списъка",
+    "notInList": "Не е в списъка"
   },
   "operatorShort": {
     "equals": "=",
     "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
+    "contains": "съдържа",
+    "notContains": "не съдържа",
+    "startsWith": "започва с",
+    "endsWith": "завършва на",
     "greaterThan": ">",
     "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
+    "hasRole": "има роля",
+    "notHasRole": "няма роля",
+    "inList": "в",
+    "notInList": "не е в"
   },
   "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
+    "trigger": "Тригер",
+    "action": "Действие {{index}}",
+    "condition": "Условие",
+    "delay": "Забавяне",
+    "selectTrigger": "Избери тригер",
+    "selectAction": "Избери действие",
+    "ifField": "Ако {{field}}",
+    "configureCondition": "Конфигурирай условието",
+    "delayLabel": "Забавяне",
+    "wait": "Изчакай {{duration}}",
+    "nextStep": "Следваща стъпка",
+    "yesThen": "Да (тогава)",
+    "noElse": "Не (иначе)",
+    "unconfigured": "Неконфигурирано",
+    "ariaTrigger": "Тригер: {{label}}",
+    "ariaAction": "Действие {{index}}: {{label}}",
+    "ariaCondition": "Условие: {{label}}",
+    "ariaDelay": "Забавяне: {{label}}",
+    "branchYes": "Да",
+    "branchNo": "Не",
+    "hasError": "Има грешка",
+    "hasWarning": "Има предупреждение",
+    "activeFilters_one": "{{count}} активен филтър",
+    "activeFilters_other": "{{count}} активни филтъра"
   },
   "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
+    "never": "Никога",
     "duplicate": "Дублирай",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
+    "select": "Избери",
+    "steps": "Стъпки: +{{count}}",
+    "selectRule": "Избери „{{name}}“",
+    "enableRuleNamed": "Активирай „{{name}}“",
+    "disableRuleNamed": "Деактивирай „{{name}}“",
+    "misconfiguredBadge": "Незавършено",
+    "misconfiguredHint": "В едно от действията липсва задължителна настройка, затова правилото не може да работи. Отворете го, за да довършите настройването."
   },
   "actionPreview": {
-    "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
+    "embed": "Ембед: {{title}}",
+    "roleId": "ID на роля: {{id}}...",
+    "webhookConfigured": "Уебхукът е конфигуриран",
+    "channelConfigured": "Каналът е конфигуриран"
   },
   "validation": {
     "noEntryStep": "Свържете тригера със стъпка — този работен процес няма начална точка",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+    "nameRequired": "Името на правилото е задължително",
+    "noEventType": "Не е избран тип събитие",
+    "atLeastOneAction": "Трябва да бъде конфигурирано поне едно действие",
+    "actionLabel": "Действие {{index}}",
+    "actionStepLabel": "Действие „{{id}}“",
+    "conditionValueEmpty": "Условие „{{id}}“: стойността е празна",
+    "conditionNoBranches": "Условие „{{id}}“: няма свързани клонове",
+    "delayOutOfRange": "Забавяне „{{id}}“: трябва да е 1–300 секунди",
+    "delayNotConnected": "Забавяне „{{id}}“: не е свързано със следваща стъпка",
+    "stepUnreachable": "Стъпка „{{id}}“ не може да бъде достигната от тригера",
+    "noActionType": "{{label}}: не е избран тип действие",
+    "fieldRequired": "{{label}}: полето „{{field}}“ е задължително"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "Не може да се свърже: ще се образува цикъл"
+    },
+    "status": {
+      "ready": "Готово",
+      "notConfigured": "Неконфигурирано"
+    }
   },
   "eventTypes": {
     "memberJoin": {
@@ -413,11 +406,150 @@
     },
     "boostStart": {
       "label": "Начало на буст",
-      "description": "Когато член започне да бустиба сървъра"
+      "description": "Когато член започне да буства сървъра"
     },
     "boostEnd": {
       "label": "Край на буст",
-      "description": "Когато член спре да бустиба сървъра"
+      "description": "Когато член спре да буства сървъра"
     }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Изпрати съобщение",
+      "description": "Изпраща съобщение в канал"
+    },
+    "sendEmbed": {
+      "label": "Изпрати ембед",
+      "description": "Изпраща ембед в канал"
+    },
+    "sendDM": {
+      "label": "Изпрати DM",
+      "description": "Изпраща лично съобщение до потребителя"
+    },
+    "addRole": {
+      "label": "Добави роля",
+      "description": "Добавя роля на члена"
+    },
+    "removeRole": {
+      "label": "Премахни роля",
+      "description": "Премахва роля от члена"
+    },
+    "logToChannel": {
+      "label": "Запиши в канал",
+      "description": "Записва подробности за събитието в канал"
+    },
+    "sendWebhook": {
+      "label": "Изпрати уебхук",
+      "description": "Изпраща HTTP заявка до външен URL"
+    },
+    "setNickname": {
+      "label": "Задай псевдоним",
+      "description": "Задава псевдонима на члена"
+    },
+    "createThread": {
+      "label": "Създай тема",
+      "description": "Създава нова тема в канала"
+    },
+    "addReaction": {
+      "label": "Добави реакция",
+      "description": "Добавя реакция към съобщението, задействало правилото"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Канал"
+    },
+    "sendMessage_message": {
+      "label": "Съобщение",
+      "placeholder": "Използвайте {user}, {channel} и др."
+    },
+    "sendEmbed_channelId": {
+      "label": "Канал"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Заглавие на ембеда",
+      "placeholder": "Заглавие на ембеда..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Описание на ембеда",
+      "placeholder": "Описание на ембеда... поддържа {user}, {channel} и др."
+    },
+    "sendEmbed_embed_color": {
+      "label": "Цвят на ембеда"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Долен текст на ембеда",
+      "placeholder": "Долен текст..."
+    },
+    "sendDM_message": {
+      "label": "Съобщение",
+      "placeholder": "Лично съобщение... поддържа {user}, {guild} и др."
+    },
+    "addRole_roleId": {
+      "label": "Роля"
+    },
+    "removeRole_roleId": {
+      "label": "Роля"
+    },
+    "logToChannel_channelId": {
+      "label": "Канал"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "URL на уебхука"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "HTTP метод"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Хедъри (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Шаблон за тялото на заявката",
+      "placeholder": "Тяло в JSON... поддържа {user}, {channel} и др."
+    },
+    "setNickname_nickname": {
+      "label": "Псевдоним",
+      "placeholder": "Нов псевдоним... поддържа {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "Канал"
+    },
+    "createThread_threadName": {
+      "label": "Име на темата",
+      "placeholder": "Име на темата... поддържа {user.name} и др."
+    },
+    "addReaction_emoji": {
+      "label": "Емоджи",
+      "placeholder": "Unicode емоджи или ID на персонализирано емоджи"
+    }
+  },
+  "templateVariables": {
+    "user": "Споменаване на потребител (напр. @Потребител)",
+    "user_name": "Потребителско име",
+    "user_tag": "Таг на потребител (напр. User#0001)",
+    "user_id": "ID на потребител",
+    "channel": "Споменаване на канал",
+    "channel_name": "Име на канал",
+    "channel_id": "ID на канал",
+    "role": "Споменаване на роля",
+    "role_name": "Име на роля",
+    "role_id": "ID на роля",
+    "guild": "Име на сървъра",
+    "guild_memberCount": "Брой членове на сървъра",
+    "timestamp": "Текущи дата и час",
+    "message_content": "Съдържание на съобщението",
+    "message_id": "ID на съобщението",
+    "message_url": "URL на съобщението",
+    "emoji": "Емоджи (Unicode или персонализирано)",
+    "emoji_name": "Име на емоджито",
+    "ban_reason": "Причина за бана",
+    "old_nickname": "Предишен псевдоним",
+    "new_nickname": "Нов псевдоним",
+    "boost_since": "Дата и час на началото на буста",
+    "timeout_until": "Дата и час на изтичане на заглушаването",
+    "voice_channel": "Споменаване на гласов канал",
+    "voice_channel_name": "Име на гласов канал",
+    "thread_name": "Име на темата",
+    "thread_id": "ID на темата"
   }
 }

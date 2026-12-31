@@ -14,10 +14,6 @@
     "paneMenuLabel": "Tindakan kanvas",
     "edgeMenuLabel": "Tindakan koneksi"
   },
-  "breadcrumb": {
-    "guild": "Server",
-    "automation": "Otomasi"
-  },
   "title": "Aturan Otomasi",
   "subtitle": "Konfigurasikan pemicu berbasis kejadian dan respons otomatis untuk server Anda.",
   "createRule": "Buat Aturan",
@@ -52,8 +48,7 @@
   },
   "empty": {
     "title": "Mulai dengan Otomasi",
-    "description": "Pilih template untuk memulai dengan cepat, atau buat aturan dari awal.",
-    "createFromScratch": "Buat dari Awal"
+    "description": "Pilih template untuk memulai dengan cepat, atau buat aturan dari awal."
   },
   "noResults": {
     "title": "Tidak ada aturan yang cocok",
@@ -72,15 +67,16 @@
     "banLoggerDesc": "Catat kejadian ban ke saluran moderasi",
     "autoThread": "Thread Otomatis",
     "autoThreadDesc": "Buat thread secara otomatis ketika pesan dikirim",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "Pesan Sambutan",
+    "welcomeMessageDefault": "Selamat datang di server, {user}! Senang kamu bergabung di sini.",
+    "autoRoleName": "Peran Otomatis",
+    "logDeletedName": "Log Pesan yang Dihapus",
+    "boostThankYouName": "Terima Kasih Boost",
+    "boostThankYouDefault": "Terima kasih sudah boost {guild}, {user}! Kamu keren!",
+    "banLoggerName": "Pencatat Ban",
+    "autoThreadName": "Thread Otomatis",
+    "autoThreadDefault": "Diskusi: {user.name}",
+    "browse": "Jelajahi template"
   },
   "deleteDialog": {
     "title": "Hapus Aturan",
@@ -108,27 +104,17 @@
     "bulkDeleted": "{{count}} aturan dihapus",
     "bulkDeleteFailed": "Gagal menghapus aturan",
     "updated": "Aturan diperbarui",
-    "created": "Aturan dibuat"
+    "created": "Aturan dibuat",
+    "ruleRestored": "Aturan dipulihkan"
   },
   "form": {
-    "ruleName": "Nama Aturan",
-    "ruleNamePlaceholder": "Aturan saya...",
     "eventType": "Tipe Kejadian",
-    "selectEvent": "Pilih kejadian...",
-    "priority": "Prioritas",
     "actions": "Tindakan",
-    "addAction": "+ Tambah Tindakan",
     "enabled": "Diaktifkan",
-    "editRule": "Edit Aturan",
-    "createRule": "Buat Aturan",
-    "workflowView": "Tampilan Alur Kerja",
-    "draftRestored": "Draf dipulihkan dari sesi sebelumnya.",
-    "dismiss": "Tutup",
     "atLeastOneAction": "Setidaknya satu tindakan harus dikonfigurasi dengan tipe.",
     "saving": "Menyimpan...",
     "update": "Perbarui Aturan",
-    "create": "Buat Aturan",
-    "cancel": "Batal"
+    "create": "Buat Aturan"
   },
   "conditions": {
     "title": "Kondisi",
@@ -139,17 +125,13 @@
     "addRole": "Tambah peran...",
     "excludeChannel": "Kecualikan saluran...",
     "excludeRole": "Kecualikan peran...",
-    "userId": "ID Pengguna...",
     "addConditions": "Tambah kondisi untuk memfilter kapan aturan ini dijalankan",
     "active": "Aktif",
     "description": "Jika diatur, aturan ini hanya berjalan jika kejadian cocok dengan semua filter sertakan dan tidak ada filter kecualikan.",
     "include": "Sertakan (daftar putih)",
     "exclude": "Kecualikan (daftar hitam)",
     "clearAll": "Hapus semua kondisi",
-    "removeItem": "Hapus {{label}}",
     "collapse": "Ciutkan kondisi",
-    "userIdInvalid": "Masukkan ID pengguna Discord yang valid (17–20 digit)",
-    "addUserId": "Tambahkan ID pengguna",
     "includeChannels": "Hanya di kanal ini",
     "includeRoles": "Hanya anggota dengan peran ini",
     "includeUsers": "Hanya anggota ini",
@@ -157,189 +139,413 @@
     "excludeRoles": "Tidak pernah anggota dengan peran ini",
     "excludeUsers": "Tidak pernah anggota ini",
     "unsupportedWarning": "Pemicu ini tidak dapat mengevaluasi filter ini ({{filters}}), sehingga aturan tidak akan pernah berjalan selama filter tersebut disetel.",
-    "removeUnsupported": "Hapus filter yang tidak dapat diterapkan"
+    "removeUnsupported": "Hapus filter yang tidak dapat diterapkan",
+    "addMember": "Tambah anggota...",
+    "memberSearchHint": "Ketik nama untuk mencari anggota"
   },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "Tidak dapat menghubungkan: akan membuat siklus"
-    },
-    "labels": {
-      "rules": "Aturan",
-      "field": "Bidang",
-      "operator": "Operator",
-      "value": "Nilai"
-    },
-    "status": {
-      "ready": "Siap",
-      "notConfigured": "Belum dikonfigurasi"
-    },
+  "editor": {
+    "backToRules": "Aturan",
+    "ruleNamePlaceholder": "Nama aturan...",
+    "priorityTooltip": "Prioritas (0–100)",
+    "addAction": "Tindakan",
+    "addCondition": "Kondisi",
+    "addDelay": "Jeda",
+    "genericError": "Terjadi kesalahan",
+    "canvasLabel": "Kanvas editor alur kerja. Seret titik penghubung pada node untuk menghubungkan langkah.",
+    "fitToView": "Sesuaikan dengan tampilan",
+    "disconnectHint": "Seret titik penghubung untuk menyambungkan. Klik garis lalu tekan Del untuk memutuskan.",
     "shortcuts": {
       "close": "Tutup",
       "save": "Simpan",
       "removeNode": "Hapus node",
       "addAction": "Tambah tindakan",
       "fitView": "Sesuaikan tampilan"
-    }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "Sesuaikan dengan tampilan",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
     },
     "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
+    "issues_other": "{{count}} masalah",
+    "draftRestored": "Draf dipulihkan dari sesi sebelumnya",
+    "discardDraftAction": "Buang draf",
     "discardChangesTitle": "Buang perubahan yang belum disimpan?",
     "discardChangesDescription": "Aturan ini memiliki perubahan yang belum disimpan. Menutup editor akan menghilangkannya.",
     "discardChanges": "Buang perubahan",
-    "draftRestored": "Draf dipulihkan dari sesi sebelumnya",
-    "discardDraftAction": "Buang draf",
-    "discardTitle": "Buang perubahan?",
-    "discardDescription": "Anda memiliki perubahan yang belum disimpan. Draf tersimpan secara lokal, tetapi Anda akan keluar dari editor.",
-    "discardConfirm": "Buang & tutup"
+    "issuesErrorHint": "Perbaiki ini sebelum aturan dapat disimpan. Pilih salah satu untuk langsung membukanya.",
+    "issuesWarningHint": "Ini tidak menghalangi penyimpanan, tetapi aturan mungkin tidak berjalan sesuai harapan Anda.",
+    "saveBlocked_other": "Tidak dapat menyimpan: {{count}} masalah harus diperbaiki dulu",
+    "zoomIn": "Perbesar",
+    "zoomOut": "Perkecil",
+    "miniMap": "Peta kecil alur kerja",
+    "nodeHint": "Tekan Enter atau Spasi untuk memilih langkah. Setelah itu, tombol panah memindahkannya, Delete menghapusnya, dan Escape membatalkan.",
+    "edgeHint": "Tekan Enter atau Spasi untuk memilih koneksi. Setelah itu, Delete menghapusnya dan Escape membatalkan."
   },
   "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
+    "trigger": "Pengaturan Pemicu",
+    "condition": "Kondisi",
+    "delay": "Jeda",
+    "actionStep": "Langkah Tindakan",
+    "action": "Tindakan {{index}}",
+    "settings": "Pengaturan",
+    "filters": "Filter",
+    "vars": "Var",
+    "variables": "Variabel",
+    "eventType": "Tipe Kejadian",
+    "selectEvent": "Pilih kejadian...",
+    "searchEvent": "Cari kejadian...",
+    "noEventResults": "Kejadian tidak ditemukan",
+    "search": "Cari...",
+    "noResults": "Tidak ada hasil",
+    "actionType": "Tipe Tindakan",
+    "selectAction": "Pilih tindakan...",
     "moveUp": "Pindah ke atas",
     "moveDown": "Pindah ke bawah",
     "removeAction": "Hapus tindakan",
     "removeStep": "Hapus langkah",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
+    "removeCondition": "Hapus Kondisi",
+    "removeDelay": "Hapus Jeda",
+    "stepNotFound": "Langkah tidak ditemukan",
+    "field": "Bidang",
+    "selectField": "Pilih bidang...",
     "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+    "selectOperator": "Pilih operator...",
+    "value": "Nilai",
+    "valuePlaceholder": "Nilai pembanding...",
+    "commaSeparated": "Nilai dipisahkan koma",
+    "yesBranchLabel": "Cabang Ya →",
+    "yesBranchDesc": " dilanjutkan jika kondisi terpenuhi",
+    "noBranchLabel": "Cabang Tidak →",
+    "noBranchDesc": " dilanjutkan jika kondisi tidak terpenuhi",
+    "delaySeconds": "Jeda (detik)",
+    "delayRange": "1–300 detik (maksimal 5 menit)",
+    "noVariables": "Pilih tipe kejadian dulu untuk melihat variabel yang tersedia.",
+    "variablesHint": "Klik variabel untuk menyalinnya. Gunakan di kolom pesan dan teks.",
+    "copied": "Disalin!",
+    "copyVariable": "Salin {{name}}",
+    "connections": "Koneksi",
+    "thenTarget": "Jika benar, lanjut ke",
+    "elseTarget": "Jika salah, lanjut ke",
+    "nextTarget": "Langkah berikutnya",
+    "endStop": "Selesai (berhenti di sini)",
+    "selectStep": "Pilih langkah",
+    "removeConfirmDescription": "Ini akan dihapus dari alur kerja. Anda masih bisa membatalkannya sebelum menyimpan."
   },
   "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+    "channelId": "ID Saluran",
+    "channelName": "Nama Saluran",
+    "userId": "ID Pengguna",
+    "userName": "Nama Pengguna",
+    "roleId": "ID Peran",
+    "roleName": "Nama Peran",
+    "messageContent": "Isi Pesan",
+    "memberCount": "Jumlah Anggota"
   },
   "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
+    "equals": "Sama Dengan",
+    "notEquals": "Tidak Sama Dengan",
+    "contains": "Mengandung",
+    "notContains": "Tidak Mengandung",
+    "startsWith": "Diawali Dengan",
+    "endsWith": "Diakhiri Dengan",
+    "greaterThan": "Lebih Besar Dari",
+    "lessThan": "Lebih Kecil Dari",
+    "hasRole": "Memiliki Peran",
+    "notHasRole": "Tidak Memiliki Peran",
+    "inList": "Ada di Daftar",
+    "notInList": "Tidak Ada di Daftar"
   },
   "operatorShort": {
     "equals": "=",
     "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
+    "contains": "mengandung",
+    "notContains": "tanpa",
+    "startsWith": "diawali",
+    "endsWith": "diakhiri",
     "greaterThan": ">",
     "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
+    "hasRole": "punya peran",
+    "notHasRole": "tanpa peran",
+    "inList": "di",
+    "notInList": "bukan di"
   },
   "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
+    "trigger": "Pemicu",
+    "action": "Tindakan {{index}}",
+    "condition": "Kondisi",
+    "delay": "Jeda",
+    "selectTrigger": "Pilih Pemicu",
+    "selectAction": "Pilih Tindakan",
+    "ifField": "Jika {{field}}",
+    "configureCondition": "Konfigurasi kondisi",
+    "delayLabel": "Jeda",
+    "wait": "Tunggu {{duration}}",
+    "nextStep": "Langkah berikutnya",
+    "yesThen": "Ya (maka)",
+    "noElse": "Tidak (selain itu)",
+    "unconfigured": "Belum dikonfigurasi",
+    "ariaTrigger": "Pemicu: {{label}}",
+    "ariaAction": "Tindakan {{index}}: {{label}}",
+    "ariaCondition": "Kondisi: {{label}}",
+    "ariaDelay": "Jeda: {{label}}",
+    "branchYes": "Ya",
+    "branchNo": "Tidak",
+    "hasError": "Ada kesalahan",
+    "hasWarning": "Ada peringatan",
+    "activeFilters_other": "{{count}} filter aktif"
   },
   "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
+    "never": "Belum pernah",
     "duplicate": "Duplikat",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
+    "select": "Pilih",
+    "steps": "+{{count}} langkah",
+    "selectRule": "Pilih {{name}}",
+    "enableRuleNamed": "Aktifkan {{name}}",
+    "disableRuleNamed": "Nonaktifkan {{name}}",
+    "misconfiguredBadge": "Belum lengkap",
+    "misconfiguredHint": "Ada tindakan yang pengaturan wajibnya belum diisi, jadi aturan ini tidak dapat berjalan. Buka aturan untuk melengkapinya."
   },
   "actionPreview": {
     "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
+    "roleId": "ID Peran: {{id}}...",
+    "webhookConfigured": "Webhook sudah dikonfigurasi",
+    "channelConfigured": "Saluran sudah dikonfigurasi"
   },
   "validation": {
     "noEntryStep": "Hubungkan pemicu ke sebuah langkah — alur kerja ini tidak memiliki titik awal",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+    "nameRequired": "Nama aturan wajib diisi",
+    "noEventType": "Tipe kejadian belum dipilih",
+    "atLeastOneAction": "Setidaknya satu tindakan harus dikonfigurasi",
+    "actionLabel": "Tindakan {{index}}",
+    "actionStepLabel": "Tindakan \"{{id}}\"",
+    "conditionValueEmpty": "Kondisi \"{{id}}\": nilai masih kosong",
+    "conditionNoBranches": "Kondisi \"{{id}}\": belum ada cabang yang terhubung",
+    "delayOutOfRange": "Jeda \"{{id}}\": harus 1–300 detik",
+    "delayNotConnected": "Jeda \"{{id}}\": belum terhubung ke langkah berikutnya",
+    "stepUnreachable": "Langkah \"{{id}}\" tidak dapat dicapai dari pemicu",
+    "noActionType": "{{label}}: tipe tindakan belum dipilih",
+    "fieldRequired": "{{label}}: {{field}} wajib diisi"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "Tidak dapat menghubungkan: akan membuat siklus"
+    },
+    "status": {
+      "ready": "Siap",
+      "notConfigured": "Belum dikonfigurasi"
+    }
+  },
+  "eventTypes": {
+    "memberJoin": {
+      "label": "Anggota Bergabung",
+      "description": "Ketika anggota baru bergabung ke server"
+    },
+    "memberLeave": {
+      "label": "Anggota Keluar",
+      "description": "Ketika anggota keluar dari server"
+    },
+    "memberBanned": {
+      "label": "Anggota Di-ban",
+      "description": "Ketika anggota di-ban"
+    },
+    "memberUnbanned": {
+      "label": "Ban Anggota Dicabut",
+      "description": "Ketika ban anggota dicabut"
+    },
+    "messageDeleted": {
+      "label": "Pesan Dihapus",
+      "description": "Ketika pesan dihapus"
+    },
+    "roleAdded": {
+      "label": "Peran Ditambahkan",
+      "description": "Ketika peran ditambahkan ke anggota"
+    },
+    "roleRemoved": {
+      "label": "Peran Dihapus",
+      "description": "Ketika peran dihapus dari anggota"
+    },
+    "channelCreated": {
+      "label": "Saluran Dibuat",
+      "description": "Ketika saluran baru dibuat"
+    },
+    "channelDeleted": {
+      "label": "Saluran Dihapus",
+      "description": "Ketika saluran dihapus"
+    },
+    "voiceJoin": {
+      "label": "Masuk Saluran Suara",
+      "description": "Ketika anggota masuk ke saluran suara"
+    },
+    "voiceLeave": {
+      "label": "Keluar Saluran Suara",
+      "description": "Ketika anggota keluar dari saluran suara"
+    },
+    "messageCreated": {
+      "label": "Pesan Dikirim",
+      "description": "Ketika pesan dikirim di saluran"
+    },
+    "reactionAdded": {
+      "label": "Reaksi Ditambahkan",
+      "description": "Ketika reaksi ditambahkan ke pesan"
+    },
+    "reactionRemoved": {
+      "label": "Reaksi Dihapus",
+      "description": "Ketika reaksi dihapus dari pesan"
+    },
+    "nicknameChanged": {
+      "label": "Nama Panggilan Diubah",
+      "description": "Ketika nama panggilan anggota diubah"
+    },
+    "memberTimeout": {
+      "label": "Anggota Kena Timeout",
+      "description": "Ketika anggota diberi timeout"
+    },
+    "threadCreated": {
+      "label": "Thread Dibuat",
+      "description": "Ketika thread baru dibuat"
+    },
+    "boostStart": {
+      "label": "Boost Dimulai",
+      "description": "Ketika anggota mulai boost server"
+    },
+    "boostEnd": {
+      "label": "Boost Berakhir",
+      "description": "Ketika anggota berhenti boost server"
+    }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Kirim Pesan",
+      "description": "Kirim pesan ke saluran"
+    },
+    "sendEmbed": {
+      "label": "Kirim Embed",
+      "description": "Kirim embed ke saluran"
+    },
+    "sendDM": {
+      "label": "Kirim DM",
+      "description": "Kirim pesan langsung ke pengguna"
+    },
+    "addRole": {
+      "label": "Tambah Peran",
+      "description": "Tambahkan peran ke anggota"
+    },
+    "removeRole": {
+      "label": "Hapus Peran",
+      "description": "Hapus peran dari anggota"
+    },
+    "logToChannel": {
+      "label": "Catat ke Saluran",
+      "description": "Catat detail kejadian ke saluran"
+    },
+    "sendWebhook": {
+      "label": "Kirim Webhook",
+      "description": "Kirim permintaan HTTP ke URL eksternal"
+    },
+    "setNickname": {
+      "label": "Atur Nama Panggilan",
+      "description": "Atur nama panggilan anggota"
+    },
+    "createThread": {
+      "label": "Buat Thread",
+      "description": "Buat thread baru di saluran"
+    },
+    "addReaction": {
+      "label": "Tambah Reaksi",
+      "description": "Tambahkan reaksi ke pesan yang menjadi pemicu"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Saluran"
+    },
+    "sendMessage_message": {
+      "label": "Pesan",
+      "placeholder": "Gunakan {user}, {channel}, dll."
+    },
+    "sendEmbed_channelId": {
+      "label": "Saluran"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Judul Embed",
+      "placeholder": "Judul embed..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Deskripsi Embed",
+      "placeholder": "Deskripsi embed... mendukung {user}, {channel}, dll."
+    },
+    "sendEmbed_embed_color": {
+      "label": "Warna Embed"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Footer Embed",
+      "placeholder": "Teks footer..."
+    },
+    "sendDM_message": {
+      "label": "Pesan",
+      "placeholder": "Pesan DM... mendukung {user}, {guild}, dll."
+    },
+    "addRole_roleId": {
+      "label": "Peran"
+    },
+    "removeRole_roleId": {
+      "label": "Peran"
+    },
+    "logToChannel_channelId": {
+      "label": "Saluran"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "URL Webhook"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "Metode HTTP"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Header (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Template Body",
+      "placeholder": "Body JSON... mendukung {user}, {channel}, dll."
+    },
+    "setNickname_nickname": {
+      "label": "Nama Panggilan",
+      "placeholder": "Nama panggilan baru... mendukung {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "Saluran"
+    },
+    "createThread_threadName": {
+      "label": "Nama Thread",
+      "placeholder": "Nama thread... mendukung {user.name}, dll."
+    },
+    "addReaction_emoji": {
+      "label": "Emoji",
+      "placeholder": "Emoji Unicode atau ID emoji kustom"
+    }
+  },
+  "templateVariables": {
+    "user": "Mention pengguna (mis. @Pengguna)",
+    "user_name": "Nama pengguna",
+    "user_tag": "Tag pengguna (mis. Pengguna#0001)",
+    "user_id": "ID pengguna",
+    "channel": "Mention saluran",
+    "channel_name": "Nama saluran",
+    "channel_id": "ID saluran",
+    "role": "Mention peran",
+    "role_name": "Nama peran",
+    "role_id": "ID peran",
+    "guild": "Nama server",
+    "guild_memberCount": "Jumlah anggota server",
+    "timestamp": "Waktu saat ini",
+    "message_content": "Isi pesan",
+    "message_id": "ID pesan",
+    "message_url": "URL pesan",
+    "emoji": "Emoji (Unicode atau kustom)",
+    "emoji_name": "Nama emoji",
+    "ban_reason": "Alasan ban",
+    "old_nickname": "Nama panggilan sebelumnya",
+    "new_nickname": "Nama panggilan baru",
+    "boost_since": "Waktu boost dimulai",
+    "timeout_until": "Waktu timeout berakhir",
+    "voice_channel": "Mention saluran suara",
+    "voice_channel_name": "Nama saluran suara",
+    "thread_name": "Nama thread",
+    "thread_id": "ID thread"
   }
 }

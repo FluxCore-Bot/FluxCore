@@ -14,10 +14,6 @@
     "paneMenuLabel": "Mga aksyon sa canvas",
     "edgeMenuLabel": "Mga aksyon sa koneksyon"
   },
-  "breadcrumb": {
-    "guild": "Guild",
-    "automation": "Automation"
-  },
   "title": "Mga Panuntunan ng Automation",
   "subtitle": "I-configure ang mga event-driven na trigger at awtomatikong tugon para sa iyong guild.",
   "createRule": "Gumawa ng Panuntunan",
@@ -45,6 +41,7 @@
   "bulk": {
     "selected": "{{count}} panuntunan ang napili",
     "selected_other": "{{count}} na mga panuntunan ang napili",
+    "selected_one": "{{count}} panuntunan ang napili",
     "enable": "Paganahin",
     "disable": "I-disable",
     "delete": "Burahin",
@@ -52,8 +49,7 @@
   },
   "empty": {
     "title": "Magsimula sa Automation",
-    "description": "Pumili ng template upang mabilis na magsimula, o gumawa ng panuntunan mula sa simula.",
-    "createFromScratch": "Gumawa mula sa Simula"
+    "description": "Pumili ng template upang mabilis na magsimula, o gumawa ng panuntunan mula sa simula."
   },
   "noResults": {
     "title": "Walang mga panuntunan na naaangkop",
@@ -62,35 +58,37 @@
   "templates": {
     "welcomeMessage": "Mensahe ng Pagbati",
     "welcomeMessageDesc": "Batiin ang mga bagong miyembro ng custom na mensahe sa isang channel",
-    "autoRole": "Auto Role",
+    "autoRole": "Awtomatikong Role",
     "autoRoleDesc": "Awtomatikong magtalaga ng role kapag sumali ang isang miyembro",
     "logDeleted": "I-log ang Mga Naburang Mensahe",
     "logDeletedDesc": "Ipadala ang impormasyon ng naburang mensahe sa isang log channel",
     "boostThankYou": "Pasasalamat sa Boost",
     "boostThankYouDesc": "Magpadala ng DM na nagpapasalamat sa mga user na nag-boost ng server",
-    "banLogger": "Ban Logger",
+    "banLogger": "Tala ng mga Ban",
     "banLoggerDesc": "I-log ang mga ban event sa isang moderation channel",
-    "autoThread": "Auto Thread",
+    "autoThread": "Awtomatikong Thread",
     "autoThreadDesc": "Awtomatikong gumawa ng thread kapag may napadaling mensahe",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "Mensahe ng Pagbati",
+    "welcomeMessageDefault": "Maligayang pagdating sa server, {user}! Natutuwa kaming nandito ka.",
+    "autoRoleName": "Awtomatikong Role",
+    "logDeletedName": "I-log ang Mga Naburang Mensahe",
+    "boostThankYouName": "Pasasalamat sa Boost",
+    "boostThankYouDefault": "Salamat sa pag-boost ng {guild}, {user}! Ang galing mo!",
+    "banLoggerName": "Tala ng mga Ban",
+    "autoThreadName": "Awtomatikong Thread",
+    "autoThreadDefault": "Talakayan: {user.name}",
+    "browse": "Tingnan ang mga template"
   },
   "deleteDialog": {
     "title": "Burahin ang Panuntunan",
-    "description": "Sigurado ka bang gusto mong burahin ang \"{{name}}\"? Hindi maaaring baguhin ang aksyong ito.",
+    "description": "Sigurado ka bang gusto mong burahin ang \"{{name}}\"? Hindi na ito mababawi.",
     "confirm": "Burahin"
   },
   "bulkDeleteDialog": {
     "title": "Burahin ang Mga Napiling Panuntunan",
-    "description": "Sigurado ka bang gusto mong burahin ang {{count}} na panuntunan? Hindi maaaring baguhin ang aksyong ito.",
-    "description_other": "Sigurado ka bang gusto mong burahin ang {{count}} na mga panuntunan? Hindi maaaring baguhin ang aksyong ito.",
+    "description": "Sigurado ka bang gusto mong burahin ang {{count}} na panuntunan? Hindi na ito mababawi.",
+    "description_other": "Sigurado ka bang gusto mong burahin ang {{count}} na mga panuntunan? Hindi na ito mababawi.",
+    "description_one": "Sigurado ka bang gusto mong burahin ang {{count}} na panuntunan? Hindi na ito mababawi.",
     "confirm": "Burahin Lahat"
   },
   "toast": {
@@ -108,27 +106,17 @@
     "bulkDeleted": "{{count}} na mga panuntunan ang nabura",
     "bulkDeleteFailed": "Hindi nabura ang mga panuntunan",
     "updated": "Na-update ang panuntunan",
-    "created": "Nagawa ang panuntunan"
+    "created": "Nagawa ang panuntunan",
+    "ruleRestored": "Naibalik ang panuntunan"
   },
   "form": {
-    "ruleName": "Pangalan ng Panuntunan",
-    "ruleNamePlaceholder": "Ang aking panuntunan...",
     "eventType": "Uri ng Event",
-    "selectEvent": "Pumili ng event...",
-    "priority": "Priyoridad",
     "actions": "Mga Aksyon",
-    "addAction": "+ Magdagdag ng Aksyon",
     "enabled": "Pinagana",
-    "editRule": "I-edit ang Panuntunan",
-    "createRule": "Gumawa ng Panuntunan",
-    "workflowView": "Workflow View",
-    "draftRestored": "Na-restore ang draft mula sa nakaraang session.",
-    "dismiss": "Isara",
     "atLeastOneAction": "Kailangan ng kahit isang aksyon na may uri.",
     "saving": "Nag-se-save...",
     "update": "I-update ang Panuntunan",
-    "create": "Gumawa ng Panuntunan",
-    "cancel": "Kanselahin"
+    "create": "Gumawa ng Panuntunan"
   },
   "conditions": {
     "title": "Mga Kondisyon",
@@ -139,17 +127,13 @@
     "addRole": "Magdagdag ng role...",
     "excludeChannel": "I-exclude ang channel...",
     "excludeRole": "I-exclude ang role...",
-    "userId": "User ID...",
     "addConditions": "Magdagdag ng mga kondisyon upang i-filter kung kailan magagana ang panuntunan",
     "active": "Aktibo",
     "description": "Kapag nakatakda, ang panuntunan ay magagana lamang kung ang event ay tumutugma sa lahat ng include filter at walang exclude filter.",
     "include": "Isama (whitelist)",
     "exclude": "I-exclude (blacklist)",
     "clearAll": "I-clear ang lahat ng kondisyon",
-    "removeItem": "Alisin ang {{label}}",
     "collapse": "I-collapse ang mga kundisyon",
-    "userIdInvalid": "Maglagay ng wastong Discord user ID (17–20 digit)",
-    "addUserId": "Magdagdag ng user ID",
     "includeChannels": "Sa mga channel na ito lamang",
     "includeRoles": "Mga miyembro lamang na may ganitong role",
     "includeUsers": "Ang mga miyembrong ito lamang",
@@ -157,190 +141,199 @@
     "excludeRoles": "Hindi kailanman ang mga miyembrong may ganitong role",
     "excludeUsers": "Hindi kailanman ang mga miyembrong ito",
     "unsupportedWarning": "Hindi masusuri ng trigger na ito ang mga filter na ito ({{filters}}), kaya hindi kailanman tatakbo ang panuntunan habang nakatakda ang mga ito.",
-    "removeUnsupported": "Alisin ang mga filter na hindi maaaring ilapat"
+    "removeUnsupported": "Alisin ang mga filter na hindi maaaring ilapat",
+    "addMember": "Magdagdag ng miyembro...",
+    "memberSearchHint": "Mag-type ng pangalan para maghanap ng miyembro"
   },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "Hindi makakonekta: magdudulot ng cycle"
-    },
-    "labels": {
-      "rules": "Mga Panuntunan",
-      "field": "Field",
-      "operator": "Operator",
-      "value": "Halaga"
-    },
-    "status": {
-      "ready": "Handa",
-      "notConfigured": "Hindi pa naka-configure"
-    },
+  "editor": {
+    "backToRules": "Mga Panuntunan",
+    "ruleNamePlaceholder": "Pangalan ng panuntunan...",
+    "priorityTooltip": "Priyoridad (0–100)",
+    "addAction": "Aksyon",
+    "addCondition": "Kondisyon",
+    "addDelay": "Pagkaantala",
+    "genericError": "Nagkaroon ng error",
+    "canvasLabel": "Canvas ng workflow editor. I-drag ang mga tuldok sa node para pagkonektahin ang mga hakbang.",
+    "fitToView": "Iakma sa view",
+    "disconnectHint": "I-drag ang mga tuldok para magkonekta. I-click ang linya at pindutin ang Del para idiskonekta.",
     "shortcuts": {
       "close": "Isara",
       "save": "I-save",
       "removeNode": "Alisin ang node",
       "addAction": "Magdagdag ng aksyon",
       "fitView": "Iakma ang view"
-    }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "Iakma sa view",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
     },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
+    "issues_one": "{{count}} isyu",
+    "issues_other": "{{count}} na isyu",
+    "draftRestored": "Naibalik ang draft mula sa nakaraang session",
+    "discardDraftAction": "Itapon ang draft",
     "discardChangesTitle": "Itapon ang mga hindi na-save na pagbabago?",
     "discardChangesDescription": "May mga pagbabago ang panuntunang ito na hindi pa na-save. Mawawala ang mga ito kapag isinara ang editor.",
     "discardChanges": "Itapon ang mga pagbabago",
-    "draftRestored": "Naibalik ang draft mula sa nakaraang session",
-    "discardDraftAction": "Itapon ang draft",
-    "discardTitle": "Itapon ang mga pagbabago?",
-    "discardDescription": "May mga hindi na-save na pagbabago ka. Naka-save nang lokal ang draft mo, pero aalis ka sa editor.",
-    "discardConfirm": "Itapon at isara"
+    "issuesErrorHint": "Ayusin muna ang mga ito bago ma-save ang panuntunan. Pumili ng isa para mapuntahan ito.",
+    "issuesWarningHint": "Hindi nito hahadlangan ang pag-save, pero baka hindi gumana ang panuntunan gaya ng inaasahan mo.",
+    "saveBlocked_one": "Hindi ma-save: {{count}} problema ang kailangan munang ayusin",
+    "saveBlocked_other": "Hindi ma-save: {{count}} na problema ang kailangan munang ayusin",
+    "zoomIn": "Mag-zoom in",
+    "zoomOut": "Mag-zoom out",
+    "miniMap": "Maliit na mapa ng workflow",
+    "nodeHint": "Pindutin ang Enter o Space para pumili ng hakbang. Pagkatapos, ililipat ito ng mga arrow key, aalisin ito ng Delete, at magkakansela ang Escape.",
+    "edgeHint": "Pindutin ang Enter o Space para pumili ng koneksyon. Pagkatapos, aalisin ito ng Delete, at magkakansela ang Escape."
   },
   "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
+    "trigger": "Mga Setting ng Trigger",
+    "condition": "Kondisyon",
+    "delay": "Pagkaantala",
+    "actionStep": "Hakbang na Aksyon",
+    "action": "Aksyon {{index}}",
+    "settings": "Mga Setting",
+    "filters": "Mga Filter",
+    "vars": "Var",
+    "variables": "Mga Variable",
+    "eventType": "Uri ng Event",
+    "selectEvent": "Pumili ng event...",
+    "searchEvent": "Maghanap ng event...",
+    "noEventResults": "Walang nahanap na event",
+    "search": "Maghanap...",
+    "noResults": "Walang resulta",
+    "actionType": "Uri ng Aksyon",
+    "selectAction": "Pumili ng aksyon...",
     "moveUp": "Ilipat pataas",
     "moveDown": "Ilipat pababa",
     "removeAction": "Alisin ang aksyon",
     "removeStep": "Alisin ang hakbang",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
+    "removeCondition": "Alisin ang Kondisyon",
+    "removeDelay": "Alisin ang Pagkaantala",
+    "stepNotFound": "Hindi nahanap ang hakbang",
     "field": "Field",
-    "selectField": "Select field...",
+    "selectField": "Pumili ng field...",
     "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+    "selectOperator": "Pumili ng operator...",
+    "value": "Halaga",
+    "valuePlaceholder": "Halagang ihahambing...",
+    "commaSeparated": "Mga halagang pinaghihiwalay ng kuwit",
+    "yesBranchLabel": "Sangang Oo →",
+    "yesBranchDesc": " tutuloy dito kapag natugunan ang kondisyon",
+    "noBranchLabel": "Sangang Hindi →",
+    "noBranchDesc": " tutuloy dito kapag hindi natugunan ang kondisyon",
+    "delaySeconds": "Pagkaantala (segundo)",
+    "delayRange": "1–300 segundo (hanggang 5 minuto)",
+    "noVariables": "Pumili muna ng uri ng event para makita ang mga available na variable.",
+    "variablesHint": "I-click ang variable para kopyahin ito. Gamitin sa mga field ng mensahe at text.",
+    "copied": "Nakopya!",
+    "copyVariable": "Kopyahin ang {{name}}",
+    "connections": "Mga Koneksyon",
+    "thenTarget": "Kung totoo, pumunta sa",
+    "elseTarget": "Kung hindi totoo, pumunta sa",
+    "nextTarget": "Susunod na hakbang",
+    "endStop": "Wakas (hihinto rito)",
+    "selectStep": "Pumili ng hakbang",
+    "removeConfirmDescription": "Aalisin ito sa workflow. Puwede mo pa ring kanselahin bago i-save."
   },
   "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+    "channelId": "ID ng Channel",
+    "channelName": "Pangalan ng Channel",
+    "userId": "ID ng User",
+    "userName": "Pangalan ng User",
+    "roleId": "ID ng Role",
+    "roleName": "Pangalan ng Role",
+    "messageContent": "Nilalaman ng Mensahe",
+    "memberCount": "Bilang ng Miyembro"
   },
   "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
+    "equals": "Katumbas ng",
+    "notEquals": "Hindi Katumbas ng",
+    "contains": "Naglalaman ng",
+    "notContains": "Hindi Naglalaman ng",
+    "startsWith": "Nagsisimula sa",
+    "endsWith": "Nagtatapos sa",
+    "greaterThan": "Mas Mataas sa",
+    "lessThan": "Mas Mababa sa",
+    "hasRole": "May Role",
+    "notHasRole": "Walang Role",
+    "inList": "Nasa Listahan",
+    "notInList": "Wala sa Listahan"
   },
   "operatorShort": {
     "equals": "=",
     "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
+    "contains": "may",
+    "notContains": "walang",
+    "startsWith": "simula sa",
+    "endsWith": "tapos sa",
     "greaterThan": ">",
     "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
+    "hasRole": "may role",
+    "notHasRole": "walang role",
+    "inList": "nasa",
+    "notInList": "wala sa"
   },
   "nodes": {
     "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
+    "action": "Aksyon {{index}}",
+    "condition": "Kondisyon",
+    "delay": "Pagkaantala",
+    "selectTrigger": "Pumili ng Trigger",
+    "selectAction": "Pumili ng Aksyon",
+    "ifField": "Kung {{field}}",
+    "configureCondition": "I-configure ang kondisyon",
+    "delayLabel": "Pagkaantala",
+    "wait": "Maghintay ng {{duration}}",
+    "nextStep": "Susunod na hakbang",
+    "yesThen": "Oo (kung gayon)",
+    "noElse": "Hindi (kung hindi)",
+    "unconfigured": "Hindi pa naka-configure",
     "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
+    "ariaAction": "Aksyon {{index}}: {{label}}",
+    "ariaCondition": "Kondisyon: {{label}}",
+    "ariaDelay": "Pagkaantala: {{label}}",
+    "branchYes": "Oo",
+    "branchNo": "Hindi",
+    "hasError": "May error",
+    "hasWarning": "May babala",
+    "activeFilters_one": "{{count}} aktibong filter",
+    "activeFilters_other": "{{count}} na aktibong filter"
   },
   "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
+    "never": "Hindi pa kailanman",
     "duplicate": "I-duplicate",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
+    "select": "Piliin",
+    "steps": "+{{count}} hakbang",
+    "selectRule": "Piliin ang {{name}}",
+    "enableRuleNamed": "Paganahin ang {{name}}",
+    "disableRuleNamed": "I-disable ang {{name}}",
+    "misconfiguredBadge": "Hindi kumpleto",
+    "misconfiguredHint": "May aksyong kulang ng kinakailangang setting, kaya hindi tatakbo ang panuntunang ito. Buksan ito para tapusin ang pag-set up."
   },
   "actionPreview": {
     "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
+    "roleId": "ID ng Role: {{id}}...",
+    "webhookConfigured": "Naka-configure ang webhook",
+    "channelConfigured": "Naka-configure ang channel"
   },
   "validation": {
     "noEntryStep": "Ikonekta ang trigger sa isang hakbang — walang simulang punto ang workflow na ito",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+    "nameRequired": "Kailangan ang pangalan ng panuntunan",
+    "noEventType": "Walang napiling uri ng event",
+    "atLeastOneAction": "Kailangang may kahit isang naka-configure na aksyon",
+    "actionLabel": "Aksyon {{index}}",
+    "actionStepLabel": "Aksyon \"{{id}}\"",
+    "conditionValueEmpty": "Kondisyon \"{{id}}\": walang laman ang halaga",
+    "conditionNoBranches": "Kondisyon \"{{id}}\": walang nakakonektang sanga",
+    "delayOutOfRange": "Pagkaantala \"{{id}}\": dapat 1–300 segundo",
+    "delayNotConnected": "Pagkaantala \"{{id}}\": hindi nakakonekta sa susunod na hakbang",
+    "stepUnreachable": "Hindi naaabot mula sa trigger ang hakbang na \"{{id}}\"",
+    "noActionType": "{{label}}: walang napiling uri ng aksyon",
+    "fieldRequired": "{{label}}: kailangan ang {{field}}"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "Hindi makakonekta: magdudulot ng cycle"
+    },
+    "status": {
+      "ready": "Handa",
+      "notConfigured": "Hindi pa naka-configure"
+    }
   },
   "eventTypes": {
     "memberJoin": {
@@ -419,5 +412,144 @@
       "label": "Natapos ang boost",
       "description": "Kapag itinigil ng miyembro ang pag-boost sa server"
     }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Magpadala ng Mensahe",
+      "description": "Magpadala ng mensahe sa isang channel"
+    },
+    "sendEmbed": {
+      "label": "Magpadala ng Embed",
+      "description": "Magpadala ng embed sa isang channel"
+    },
+    "sendDM": {
+      "label": "Magpadala ng DM",
+      "description": "Magpadala ng direktang mensahe sa user"
+    },
+    "addRole": {
+      "label": "Magdagdag ng Role",
+      "description": "Magdagdag ng role sa miyembro"
+    },
+    "removeRole": {
+      "label": "Mag-alis ng Role",
+      "description": "Mag-alis ng role sa miyembro"
+    },
+    "logToChannel": {
+      "label": "Mag-log sa Channel",
+      "description": "Mag-log ng mga detalye ng event sa isang channel"
+    },
+    "sendWebhook": {
+      "label": "Magpadala ng Webhook",
+      "description": "Magpadala ng HTTP request sa isang external na URL"
+    },
+    "setNickname": {
+      "label": "Magtakda ng Palayaw",
+      "description": "Magtakda ng palayaw ng miyembro"
+    },
+    "createThread": {
+      "label": "Gumawa ng Thread",
+      "description": "Gumawa ng bagong thread sa channel"
+    },
+    "addReaction": {
+      "label": "Magdagdag ng Reaction",
+      "description": "Magdagdag ng reaction sa mensaheng nag-trigger"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Channel"
+    },
+    "sendMessage_message": {
+      "label": "Mensahe",
+      "placeholder": "Gamitin ang {user}, {channel}, atbp."
+    },
+    "sendEmbed_channelId": {
+      "label": "Channel"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Pamagat ng Embed",
+      "placeholder": "Pamagat ng embed..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Paglalarawan ng Embed",
+      "placeholder": "Paglalarawan ng embed... puwede ang {user}, {channel}, atbp."
+    },
+    "sendEmbed_embed_color": {
+      "label": "Kulay ng Embed"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Footer ng Embed",
+      "placeholder": "Text ng footer..."
+    },
+    "sendDM_message": {
+      "label": "Mensahe",
+      "placeholder": "Mensahe sa DM... puwede ang {user}, {guild}, atbp."
+    },
+    "addRole_roleId": {
+      "label": "Role"
+    },
+    "removeRole_roleId": {
+      "label": "Role"
+    },
+    "logToChannel_channelId": {
+      "label": "Channel"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "URL ng Webhook"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "HTTP Method"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Mga Header (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Template ng Body",
+      "placeholder": "JSON body... puwede ang {user}, {channel}, atbp."
+    },
+    "setNickname_nickname": {
+      "label": "Palayaw",
+      "placeholder": "Bagong palayaw... puwede ang {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "Channel"
+    },
+    "createThread_threadName": {
+      "label": "Pangalan ng Thread",
+      "placeholder": "Pangalan ng thread... puwede ang {user.name}, atbp."
+    },
+    "addReaction_emoji": {
+      "label": "Emoji",
+      "placeholder": "Unicode emoji o ID ng custom emoji"
+    }
+  },
+  "templateVariables": {
+    "user": "Mention ng user (hal. @User)",
+    "user_name": "Pangalan ng user",
+    "user_tag": "Tag ng user (hal. User#0001)",
+    "user_id": "ID ng user",
+    "channel": "Mention ng channel",
+    "channel_name": "Pangalan ng channel",
+    "channel_id": "ID ng channel",
+    "role": "Mention ng role",
+    "role_name": "Pangalan ng role",
+    "role_id": "ID ng role",
+    "guild": "Pangalan ng server",
+    "guild_memberCount": "Bilang ng miyembro sa server",
+    "timestamp": "Kasalukuyang petsa at oras",
+    "message_content": "Nilalaman ng mensahe",
+    "message_id": "ID ng mensahe",
+    "message_url": "URL ng mensahe",
+    "emoji": "Emoji (Unicode o custom)",
+    "emoji_name": "Pangalan ng emoji",
+    "ban_reason": "Dahilan ng ban",
+    "old_nickname": "Dating palayaw",
+    "new_nickname": "Bagong palayaw",
+    "boost_since": "Petsa at oras ng simula ng boost",
+    "timeout_until": "Petsa at oras ng pagtatapos ng timeout",
+    "voice_channel": "Mention ng voice channel",
+    "voice_channel_name": "Pangalan ng voice channel",
+    "thread_name": "Pangalan ng thread",
+    "thread_id": "ID ng thread"
   }
 }

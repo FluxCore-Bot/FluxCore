@@ -14,10 +14,6 @@
     "paneMenuLabel": "Doek-aksies",
     "edgeMenuLabel": "Verbindingsaksies"
   },
-  "breadcrumb": {
-    "guild": "Bediener",
-    "automation": "Outomatisering"
-  },
   "title": "Outomatiseringsreëls",
   "subtitle": "Stel gebeurtenisgedrewe snellers en outomatiese antwoorde vir jou bediener op.",
   "createRule": "Skep Reël",
@@ -45,6 +41,7 @@
   "bulk": {
     "selected": "{{count}} reël gekies",
     "selected_other": "{{count}} reëls gekies",
+    "selected_one": "{{count}} reël gekies",
     "enable": "Aktiveer",
     "disable": "Deaktiveer",
     "delete": "Verwyder",
@@ -52,8 +49,7 @@
   },
   "empty": {
     "title": "Begin met Outomatisering",
-    "description": "Kies 'n sjabloon om vinnig te begin, of skep 'n reël van nuuts af.",
-    "createFromScratch": "Skep van Nuuts Af"
+    "description": "Kies 'n sjabloon om vinnig te begin, of skep 'n reël van nuuts af."
   },
   "noResults": {
     "title": "Geen ooreenstemmende reëls nie",
@@ -72,15 +68,16 @@
     "banLoggerDesc": "Log verban-gebeurtenisse na 'n modereringskanaal",
     "autoThread": "Outo-draad",
     "autoThreadDesc": "Skep outomaties 'n draad wanneer 'n boodskap gestuur word",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "Welkomboodskap",
+    "welcomeMessageDefault": "Welkom by die bediener, {user}! Ons is bly jy's hier.",
+    "autoRoleName": "Outo-rol",
+    "logDeletedName": "Log verwyderde boodskappe",
+    "boostThankYouName": "Boost-dankie",
+    "boostThankYouDefault": "Dankie dat jy {guild} boost, {user}! Jy's fantasties!",
+    "banLoggerName": "Verban-logger",
+    "autoThreadName": "Outo-draad",
+    "autoThreadDefault": "Bespreking: {user.name}",
+    "browse": "Blaai deur sjablone"
   },
   "deleteDialog": {
     "title": "Verwyder Reël",
@@ -91,6 +88,7 @@
     "title": "Verwyder Geselekteerde Reëls",
     "description": "Is jy seker jy wil {{count}} reël verwyder? Hierdie aksie kan nie ongedaan gemaak word nie.",
     "description_other": "Is jy seker jy wil {{count}} reëls verwyder? Hierdie aksie kan nie ongedaan gemaak word nie.",
+    "description_one": "Is jy seker jy wil {{count}} reël verwyder? Hierdie aksie kan nie ongedaan gemaak word nie.",
     "confirm": "Verwyder Almal"
   },
   "toast": {
@@ -108,27 +106,17 @@
     "bulkDeleted": "{{count}} reëls verwyder",
     "bulkDeleteFailed": "Kon nie reëls verwyder nie",
     "updated": "Reël opgedateer",
-    "created": "Reël geskep"
+    "created": "Reël geskep",
+    "ruleRestored": "Reël herstel"
   },
   "form": {
-    "ruleName": "Reëlnaam",
-    "ruleNamePlaceholder": "My reël...",
     "eventType": "Gebeurtenistipe",
-    "selectEvent": "Kies gebeurtenis...",
-    "priority": "Prioriteit",
     "actions": "Aksies",
-    "addAction": "+ Voeg Aksie By",
     "enabled": "Geaktiveer",
-    "editRule": "Wysig Reël",
-    "createRule": "Skep Reël",
-    "workflowView": "Werkstroom-aansig",
-    "draftRestored": "Konsep herstel van vorige sessie.",
-    "dismiss": "Verwerp",
     "atLeastOneAction": "Ten minste een aksie moet gekonfigureer wees met 'n tipe.",
     "saving": "Stoor...",
     "update": "Dateer Reël Op",
-    "create": "Skep Reël",
-    "cancel": "Kanselleer"
+    "create": "Skep Reël"
   },
   "conditions": {
     "title": "Voorwaardes",
@@ -139,17 +127,13 @@
     "addRole": "Voeg rol by...",
     "excludeChannel": "Sluit kanaal uit...",
     "excludeRole": "Sluit rol uit...",
-    "userId": "Gebruiker-ID...",
     "addConditions": "Voeg voorwaardes by om te filtreer wanneer hierdie reël geaktiveer word",
     "active": "aktief",
     "description": "Wanneer gestel, word hierdie reël slegs geaktiveer as die gebeurtenis aan alle insluitingsfilters voldoen en geen uitsluitingsfilters nie.",
     "include": "Sluit In (witlys)",
     "exclude": "Sluit Uit (swartelys)",
     "clearAll": "Maak alle voorwaardes skoon",
-    "removeItem": "Verwyder {{label}}",
     "collapse": "Vou voorwaardes in",
-    "userIdInvalid": "Voer 'n geldige Discord-gebruiker-ID in (17–20 syfers)",
-    "addUserId": "Voeg gebruiker-ID by",
     "includeChannels": "Slegs in hierdie kanale",
     "includeRoles": "Slegs lede met hierdie rolle",
     "includeUsers": "Slegs hierdie lede",
@@ -157,190 +141,199 @@
     "excludeRoles": "Nooit lede met hierdie rolle nie",
     "excludeUsers": "Nooit hierdie lede nie",
     "unsupportedWarning": "Hierdie sneller kan nie hierdie filters ({{filters}}) evalueer nie, dus sal die reël nooit afgaan solank hulle gestel is nie.",
-    "removeUnsupported": "Verwyder filters wat nie kan geld nie"
+    "removeUnsupported": "Verwyder filters wat nie kan geld nie",
+    "addMember": "Voeg lid by...",
+    "memberSearchHint": "Tik 'n naam om lede te soek"
   },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "Kan nie koppel nie: sal 'n siklus skep"
-    },
-    "labels": {
-      "rules": "Reëls",
-      "field": "Veld",
-      "operator": "Operateur",
-      "value": "Waarde"
-    },
-    "status": {
-      "ready": "Gereed",
-      "notConfigured": "Nie gekonfigureer nie"
-    },
+  "editor": {
+    "backToRules": "Reëls",
+    "ruleNamePlaceholder": "Reëlnaam...",
+    "priorityTooltip": "Prioriteit (0–100)",
+    "addAction": "Aksie",
+    "addCondition": "Voorwaarde",
+    "addDelay": "Vertraging",
+    "genericError": "'n Fout het voorgekom",
+    "canvasLabel": "Doek van die werkstroomredigeerder. Sleep die verbindingspunte van knope om stappe te koppel.",
+    "fitToView": "Pas by aansig aan",
+    "disconnectHint": "Sleep verbindingspunte om te koppel. Klik op 'n lyn en druk Del om te ontkoppel",
     "shortcuts": {
       "close": "Sluit",
       "save": "Stoor",
       "removeNode": "Verwyder knoop",
       "addAction": "Voeg aksie by",
       "fitView": "Pas aansig aan"
-    }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "Pas by aansig aan",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
     },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
+    "issues_one": "{{count}} probleem",
+    "issues_other": "{{count}} probleme",
+    "draftRestored": "Konsep herstel uit 'n vorige sessie",
+    "discardDraftAction": "Gooi konsep weg",
     "discardChangesTitle": "Onopgeslane veranderinge weggooi?",
     "discardChangesDescription": "Hierdie reël het veranderinge wat nie gestoor is nie. As jy die redigeerder toemaak, gaan hulle verlore.",
     "discardChanges": "Gooi veranderinge weg",
-    "draftRestored": "Konsep herstel uit 'n vorige sessie",
-    "discardDraftAction": "Gooi konsep weg",
-    "discardTitle": "Veranderinge weggooi?",
-    "discardDescription": "Jy het onopgeslane veranderinge. Jou konsep word plaaslik gestoor, maar jy verlaat die redigeerder.",
-    "discardConfirm": "Gooi weg en maak toe"
+    "issuesErrorHint": "Maak dit eers reg voordat die reël gestoor kan word. Kies een om daarheen te spring.",
+    "issuesWarningHint": "Jy kan steeds stoor, maar die reël werk dalk nie soos jy verwag nie.",
+    "saveBlocked_one": "Kan nie stoor nie: {{count}} probleem moet eers reggemaak word",
+    "saveBlocked_other": "Kan nie stoor nie: {{count}} probleme moet eers reggemaak word",
+    "zoomIn": "Zoem in",
+    "zoomOut": "Zoem uit",
+    "miniMap": "Klein kaart van die werkstroom",
+    "nodeHint": "Druk Enter of Spasie om 'n stap te kies. Daarna skuif die pyltjiesleutels dit, Delete verwyder dit en Escape kanselleer.",
+    "edgeHint": "Druk Enter of Spasie om 'n verbinding te kies. Daarna verwyder Delete dit en Escape kanselleer."
   },
   "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
+    "trigger": "Snellerinstellings",
+    "condition": "Voorwaarde",
+    "delay": "Vertraging",
+    "actionStep": "Aksiestap",
+    "action": "Aksie {{index}}",
+    "settings": "Instellings",
     "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
+    "vars": "Verand.",
+    "variables": "Veranderlikes",
+    "eventType": "Gebeurtenistipe",
+    "selectEvent": "Kies gebeurtenis...",
+    "searchEvent": "Soek gebeurtenisse...",
+    "noEventResults": "Geen gebeurtenisse gevind nie",
+    "search": "Soek...",
+    "noResults": "Geen resultate nie",
+    "actionType": "Aksietipe",
+    "selectAction": "Kies aksie...",
     "moveUp": "Skuif op",
     "moveDown": "Skuif af",
     "removeAction": "Verwyder aksie",
     "removeStep": "Verwyder stap",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+    "removeCondition": "Verwyder voorwaarde",
+    "removeDelay": "Verwyder vertraging",
+    "stepNotFound": "Stap nie gevind nie",
+    "field": "Veld",
+    "selectField": "Kies veld...",
+    "operator": "Operateur",
+    "selectOperator": "Kies operateur...",
+    "value": "Waarde",
+    "valuePlaceholder": "Waarde om mee te vergelyk...",
+    "commaSeparated": "Waardes geskei deur kommas",
+    "yesBranchLabel": "Ja-tak →",
+    "yesBranchDesc": " gaan voort wanneer die voorwaarde waar is",
+    "noBranchLabel": "Nee-tak →",
+    "noBranchDesc": " gaan voort wanneer die voorwaarde onwaar is",
+    "delaySeconds": "Vertraging (sekondes)",
+    "delayRange": "1–300 sekondes (hoogstens 5 minute)",
+    "noVariables": "Kies eers 'n gebeurtenistipe om die beskikbare veranderlikes te sien.",
+    "variablesHint": "Klik op 'n veranderlike om dit te kopieer. Gebruik dit in boodskap- en teksvelde.",
+    "copied": "Gekopieer!",
+    "copyVariable": "Kopieer {{name}}",
+    "connections": "Verbindings",
+    "thenTarget": "Indien waar, gaan na",
+    "elseTarget": "Indien onwaar, gaan na",
+    "nextTarget": "Volgende stap",
+    "endStop": "Einde (stop hier)",
+    "selectStep": "Kies 'n stap",
+    "removeConfirmDescription": "Dit sal uit die werkstroom verwyder word. Jy kan nog kanselleer voordat jy stoor."
   },
   "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+    "channelId": "Kanaal-ID",
+    "channelName": "Kanaalnaam",
+    "userId": "Gebruiker-ID",
+    "userName": "Gebruikernaam",
+    "roleId": "Rol-ID",
+    "roleName": "Rolnaam",
+    "messageContent": "Boodskapinhoud",
+    "memberCount": "Aantal lede"
   },
   "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
+    "equals": "Is gelyk aan",
+    "notEquals": "Is nie gelyk aan nie",
+    "contains": "Bevat",
+    "notContains": "Bevat nie",
+    "startsWith": "Begin met",
+    "endsWith": "Eindig met",
+    "greaterThan": "Groter as",
+    "lessThan": "Kleiner as",
+    "hasRole": "Het die rol",
+    "notHasRole": "Het nie die rol nie",
+    "inList": "In lys",
+    "notInList": "Nie in lys nie"
   },
   "operatorShort": {
     "equals": "=",
     "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
+    "contains": "bevat",
+    "notContains": "bevat nie",
+    "startsWith": "begin met",
+    "endsWith": "eindig met",
     "greaterThan": ">",
     "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
+    "hasRole": "het rol",
+    "notHasRole": "sonder rol",
     "inList": "in",
-    "notInList": "not in"
+    "notInList": "nie in"
   },
   "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
+    "trigger": "Sneller",
+    "action": "Aksie {{index}}",
+    "condition": "Voorwaarde",
+    "delay": "Vertraging",
+    "selectTrigger": "Kies sneller",
+    "selectAction": "Kies aksie",
+    "ifField": "As {{field}}",
+    "configureCondition": "Konfigureer voorwaarde",
+    "delayLabel": "Vertraging",
+    "wait": "Wag {{duration}}",
+    "nextStep": "Volgende stap",
+    "yesThen": "Ja (dan)",
+    "noElse": "Nee (anders)",
+    "unconfigured": "Nie gekonfigureer nie",
+    "ariaTrigger": "Sneller: {{label}}",
+    "ariaAction": "Aksie {{index}}: {{label}}",
+    "ariaCondition": "Voorwaarde: {{label}}",
+    "ariaDelay": "Vertraging: {{label}}",
+    "branchYes": "Ja",
+    "branchNo": "Nee",
+    "hasError": "Het 'n fout",
+    "hasWarning": "Het 'n waarskuwing",
+    "activeFilters_one": "{{count}} aktiewe filter",
+    "activeFilters_other": "{{count}} aktiewe filters"
   },
   "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
+    "never": "Nooit",
     "duplicate": "Dupliseer",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
+    "select": "Kies",
+    "steps": "+{{count}} stappe",
+    "selectRule": "Kies {{name}}",
+    "enableRuleNamed": "Aktiveer {{name}}",
+    "disableRuleNamed": "Deaktiveer {{name}}",
+    "misconfiguredBadge": "Onvolledig",
+    "misconfiguredHint": "'n Aksie kort 'n verpligte instelling, so hierdie reël kan nie loop nie. Maak dit oop om die opstelling te voltooi."
   },
   "actionPreview": {
     "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
+    "roleId": "Rol-ID: {{id}}...",
+    "webhookConfigured": "Webhook gekonfigureer",
+    "channelConfigured": "Kanaal gekonfigureer"
   },
   "validation": {
     "noEntryStep": "Koppel die sneller aan 'n stap — hierdie werkvloei het geen beginpunt nie",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+    "nameRequired": "Reëlnaam is verpligtend",
+    "noEventType": "Geen gebeurtenistipe gekies nie",
+    "atLeastOneAction": "Ten minste een aksie moet gekonfigureer wees",
+    "actionLabel": "Aksie {{index}}",
+    "actionStepLabel": "Aksie \"{{id}}\"",
+    "conditionValueEmpty": "Voorwaarde \"{{id}}\": waarde is leeg",
+    "conditionNoBranches": "Voorwaarde \"{{id}}\": geen takke gekoppel nie",
+    "delayOutOfRange": "Vertraging \"{{id}}\": moet 1–300 sekondes wees",
+    "delayNotConnected": "Vertraging \"{{id}}\": nie aan 'n volgende stap gekoppel nie",
+    "stepUnreachable": "Stap \"{{id}}\" kan nie vanaf die sneller bereik word nie",
+    "noActionType": "{{label}}: geen aksietipe gekies nie",
+    "fieldRequired": "{{label}}: {{field}} is verpligtend"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "Kan nie koppel nie: sal 'n siklus skep"
+    },
+    "status": {
+      "ready": "Gereed",
+      "notConfigured": "Nie gekonfigureer nie"
+    }
   },
   "eventTypes": {
     "memberJoin": {
@@ -419,5 +412,144 @@
       "label": "Versterking eindig",
       "description": "Wanneer 'n lid ophou om die bediener te versterk"
     }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Stuur boodskap",
+      "description": "Stuur 'n boodskap na 'n kanaal"
+    },
+    "sendEmbed": {
+      "label": "Stuur embed",
+      "description": "Stuur 'n embed na 'n kanaal"
+    },
+    "sendDM": {
+      "label": "Stuur DM",
+      "description": "Stuur 'n direkte boodskap aan die gebruiker"
+    },
+    "addRole": {
+      "label": "Voeg rol by",
+      "description": "Gee 'n rol aan die lid"
+    },
+    "removeRole": {
+      "label": "Verwyder rol",
+      "description": "Verwyder 'n rol van die lid"
+    },
+    "logToChannel": {
+      "label": "Log na kanaal",
+      "description": "Log gebeurtenisbesonderhede na 'n kanaal"
+    },
+    "sendWebhook": {
+      "label": "Stuur webhook",
+      "description": "Stuur 'n HTTP-versoek na 'n eksterne URL"
+    },
+    "setNickname": {
+      "label": "Stel bynaam",
+      "description": "Stel die lid se bynaam"
+    },
+    "createThread": {
+      "label": "Skep draad",
+      "description": "Skep 'n nuwe draad in die kanaal"
+    },
+    "addReaction": {
+      "label": "Voeg reaksie by",
+      "description": "Voeg 'n reaksie by die boodskap wat die reël geaktiveer het"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Kanaal"
+    },
+    "sendMessage_message": {
+      "label": "Boodskap",
+      "placeholder": "Gebruik {user}, {channel}, ens."
+    },
+    "sendEmbed_channelId": {
+      "label": "Kanaal"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Embed-titel",
+      "placeholder": "Embed-titel..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Embed-beskrywing",
+      "placeholder": "Embed-beskrywing... ondersteun {user}, {channel}, ens."
+    },
+    "sendEmbed_embed_color": {
+      "label": "Embed-kleur"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Embed-voetskrif",
+      "placeholder": "Voetskrifteks..."
+    },
+    "sendDM_message": {
+      "label": "Boodskap",
+      "placeholder": "DM-boodskap... ondersteun {user}, {guild}, ens."
+    },
+    "addRole_roleId": {
+      "label": "Rol"
+    },
+    "removeRole_roleId": {
+      "label": "Rol"
+    },
+    "logToChannel_channelId": {
+      "label": "Kanaal"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "Webhook-URL"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "HTTP-metode"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Opskrifte (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Inhoudsjabloon",
+      "placeholder": "JSON-inhoud... ondersteun {user}, {channel}, ens."
+    },
+    "setNickname_nickname": {
+      "label": "Bynaam",
+      "placeholder": "Nuwe bynaam... ondersteun {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "Kanaal"
+    },
+    "createThread_threadName": {
+      "label": "Draadnaam",
+      "placeholder": "Draadnaam... ondersteun {user.name}, ens."
+    },
+    "addReaction_emoji": {
+      "label": "Emoji",
+      "placeholder": "Unicode-emoji of ID van 'n pasgemaakte emoji"
+    }
+  },
+  "templateVariables": {
+    "user": "Vermelding van gebruiker (bv. @Gebruiker)",
+    "user_name": "Gebruikernaam",
+    "user_tag": "Gebruikermerker (bv. Gebruiker#0001)",
+    "user_id": "Gebruiker-ID",
+    "channel": "Vermelding van kanaal",
+    "channel_name": "Kanaalnaam",
+    "channel_id": "Kanaal-ID",
+    "role": "Vermelding van rol",
+    "role_name": "Rolnaam",
+    "role_id": "Rol-ID",
+    "guild": "Bedienernaam",
+    "guild_memberCount": "Aantal lede in die bediener",
+    "timestamp": "Huidige datum en tyd",
+    "message_content": "Boodskapinhoud",
+    "message_id": "Boodskap-ID",
+    "message_url": "Boodskap-URL",
+    "emoji": "Emoji (Unicode of pasgemaak)",
+    "emoji_name": "Emoji-naam",
+    "ban_reason": "Rede vir verbanning",
+    "old_nickname": "Vorige bynaam",
+    "new_nickname": "Nuwe bynaam",
+    "boost_since": "Datum en tyd waarop die boost begin het",
+    "timeout_until": "Datum en tyd waarop die uitteltyd verval",
+    "voice_channel": "Vermelding van stemkanaal",
+    "voice_channel_name": "Naam van stemkanaal",
+    "thread_name": "Draadnaam",
+    "thread_id": "Draad-ID"
   }
 }

@@ -14,10 +14,6 @@
     "paneMenuLabel": "பணித்தளச் செயல்கள்",
     "edgeMenuLabel": "இணைப்புச் செயல்கள்"
   },
-  "breadcrumb": {
-    "guild": "கில்டு",
-    "automation": "தன்னியக்கம்"
-  },
   "title": "தன்னியக்க விதிகள்",
   "subtitle": "உங்கள் கில்டுக்கு நிகழ்வு-இயக்கப்படும் தூண்டுதல்கள் மற்றும் தானியங்கு பதில்களை கட்டமைக்கவும்.",
   "createRule": "விதி உருவாக்கு",
@@ -45,6 +41,7 @@
   "bulk": {
     "selected": "{{count}} விதி தேர்ந்தெடுக்கப்பட்டது",
     "selected_other": "{{count}} விதிகள் தேர்ந்தெடுக்கப்பட்டன",
+    "selected_one": "{{count}} விதி தேர்ந்தெடுக்கப்பட்டது",
     "enable": "செயல்படுத்து",
     "disable": "முடக்கு",
     "delete": "நீக்கு",
@@ -52,8 +49,7 @@
   },
   "empty": {
     "title": "தன்னியக்கத்துடன் தொடங்கு",
-    "description": "விரைவாகத் தொடங்க ஒரு வார்ப்புருவைத் தேர்ந்தெடுக்கவும் அல்லது புதிதாக ஒரு விதியை உருவாக்கவும்.",
-    "createFromScratch": "புதிதாக உருவாக்கு"
+    "description": "விரைவாகத் தொடங்க ஒரு வார்ப்புருவைத் தேர்ந்தெடுக்கவும் அல்லது புதிதாக ஒரு விதியை உருவாக்கவும்."
   },
   "noResults": {
     "title": "பொருத்தமான விதிகள் இல்லை",
@@ -72,15 +68,16 @@
     "banLoggerDesc": "தடை நிகழ்வுகளை மதிப்பீடு சேனலில் பதிவு செய்யவும்",
     "autoThread": "தானியங்கு நூல்",
     "autoThreadDesc": "செய்தி அனுப்பப்படும்போது தானாகவே ஒரு நூலை உருவாக்கவும்",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "வரவேற்பு செய்தி",
+    "welcomeMessageDefault": "சேவையகத்திற்கு வரவேற்கிறோம், {user}! நீங்கள் இங்கே இருப்பதில் மகிழ்ச்சி.",
+    "autoRoleName": "தானியங்கு பங்கு",
+    "logDeletedName": "நீக்கப்பட்ட செய்திகளைப் பதிவு செய்",
+    "boostThankYouName": "பூஸ்ட் நன்றி",
+    "boostThankYouDefault": "{guild} சேவையகத்தை பூஸ்ட் செய்ததற்கு நன்றி, {user}! நீங்கள் அருமை!",
+    "banLoggerName": "தடை பதிவாளர்",
+    "autoThreadName": "தானியங்கு நூல்",
+    "autoThreadDefault": "விவாதம்: {user.name}",
+    "browse": "வார்ப்புருக்களைப் பார்"
   },
   "deleteDialog": {
     "title": "விதியை நீக்கு",
@@ -91,6 +88,7 @@
     "title": "தேர்ந்தெடுக்கப்பட்ட விதிகளை நீக்கு",
     "description": "{{count}} விதியை நீக்க நிச்சயமா? இந்த செயலை மீட்டெடுக்க முடியாது.",
     "description_other": "{{count}} விதிகளை நீக்க நிச்சயமா? இந்த செயலை மீட்டெடுக்க முடியாது.",
+    "description_one": "{{count}} விதியை நீக்க நிச்சயமா? இந்த செயலை மீட்டெடுக்க முடியாது.",
     "confirm": "அனைத்தையும் நீக்கு"
   },
   "toast": {
@@ -108,27 +106,17 @@
     "bulkDeleted": "{{count}} விதிகள் நீக்கப்பட்டன",
     "bulkDeleteFailed": "விதிகளை நீக்கத் தவறியது",
     "updated": "விதி புதுப்பிக்கப்பட்டது",
-    "created": "விதி உருவாக்கப்பட்டது"
+    "created": "விதி உருவாக்கப்பட்டது",
+    "ruleRestored": "விதி மீட்டெடுக்கப்பட்டது"
   },
   "form": {
-    "ruleName": "விதியின் பெயர்",
-    "ruleNamePlaceholder": "என் விதி...",
     "eventType": "நிகழ்வு வகை",
-    "selectEvent": "நிகழ்வைத் தேர்ந்தெடு...",
-    "priority": "முன்னுரிமை",
     "actions": "செயல்கள்",
-    "addAction": "+ செயல் சேர்",
     "enabled": "செயலில்",
-    "editRule": "விதியை திருத்து",
-    "createRule": "விதி உருவாக்கு",
-    "workflowView": "பணிப்பாய்வு காட்சி",
-    "draftRestored": "முந்தைய அமர்விலிருந்து வரைவு மீட்டெடுக்கப்பட்டது.",
-    "dismiss": "மூடு",
     "atLeastOneAction": "குறைந்தது ஒரு செயலாவது வகையுடன் கட்டமைக்கப்பட வேண்டும்.",
     "saving": "சேமிக்கிறது...",
     "update": "விதியை புதுப்பி",
-    "create": "விதி உருவாக்கு",
-    "cancel": "ரத்து செய்"
+    "create": "விதி உருவாக்கு"
   },
   "conditions": {
     "title": "நிபந்தனைகள்",
@@ -139,17 +127,13 @@
     "addRole": "பங்கு சேர்...",
     "excludeChannel": "சேனலை விலக்கு...",
     "excludeRole": "பங்கை விலக்கு...",
-    "userId": "பயனர் ID...",
     "addConditions": "இந்த விதி எப்போது தூண்டப்படும் என்பதை வடிகட்ட நிபந்தனைகளை சேர்க்கவும்",
     "active": "செயலில்",
     "description": "அமைக்கப்பட்டால், இந்த விதி நிகழ்வு அனைத்து சேர்க்கை வடிகட்டிகளுடன் பொருந்தினால் மட்டுமே மற்றும் விலக்கு வடிகட்டிகள் எதுவுமில்லாமல் தூண்டப்படும்.",
     "include": "சேர்க்கை (வெள்ளைப் பட்டியல்)",
     "exclude": "விலக்கு (கறுப்பு பட்டியல்)",
     "clearAll": "அனைத்து நிபந்தனைகளையும் அழி",
-    "removeItem": "{{label}} அகற்று",
     "collapse": "நிபந்தனைகளைச் சுருக்கு",
-    "userIdInvalid": "சரியான Discord பயனர் ஐடியை உள்ளிடவும் (17–20 இலக்கங்கள்)",
-    "addUserId": "பயனர் ஐடியைச் சேர்",
     "includeChannels": "இந்தச் சேனல்களில் மட்டும்",
     "includeRoles": "இந்தப் பாத்திரங்களைக் கொண்ட உறுப்பினர்கள் மட்டும்",
     "includeUsers": "இந்த உறுப்பினர்கள் மட்டும்",
@@ -157,189 +141,415 @@
     "excludeRoles": "இந்தப் பாத்திரங்களைக் கொண்ட உறுப்பினர்கள் ஒருபோதும் இல்லை",
     "excludeUsers": "இந்த உறுப்பினர்கள் ஒருபோதும் இல்லை",
     "unsupportedWarning": "இந்தத் தூண்டுதலால் இந்த வடிப்பான்களை ({{filters}}) மதிப்பிட முடியாது, எனவே அவை அமைக்கப்பட்டிருக்கும் வரை விதி ஒருபோதும் இயங்காது.",
-    "removeUnsupported": "பொருந்தாத வடிப்பான்களை அகற்று"
+    "removeUnsupported": "பொருந்தாத வடிப்பான்களை அகற்று",
+    "addMember": "உறுப்பினர் சேர்...",
+    "memberSearchHint": "உறுப்பினர்களைத் தேட ஒரு பெயரைத் தட்டச்சு செய்யவும்"
   },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "இணைக்க முடியாது: ஒரு சுழற்சி உருவாகும்"
-    },
-    "labels": {
-      "rules": "விதிகள்",
-      "field": "புலம்",
-      "operator": "ஆபரேட்டர்",
-      "value": "மதிப்பு"
-    },
-    "status": {
-      "ready": "தயார்",
-      "notConfigured": "கட்டமைக்கப்படவில்லை"
-    },
+  "editor": {
+    "backToRules": "விதிகள்",
+    "ruleNamePlaceholder": "விதியின் பெயர்...",
+    "priorityTooltip": "முன்னுரிமை (0–100)",
+    "addAction": "செயல்",
+    "addCondition": "நிபந்தனை",
+    "addDelay": "தாமதம்",
+    "genericError": "பிழை ஏற்பட்டது",
+    "canvasLabel": "பணிப்பாய்வு திருத்தியின் பணித்தளம். படிகளை இணைக்க முனைகளின் இணைப்புப் புள்ளிகளை இழுக்கவும்.",
+    "fitToView": "காட்சிக்கு பொருத்து",
+    "disconnectHint": "இணைக்க புள்ளிகளை இழுக்கவும். துண்டிக்க ஒரு கோட்டைக் கிளிக் செய்யவும் + Del",
     "shortcuts": {
       "close": "மூடு",
       "save": "சேமி",
       "removeNode": "முனையை நீக்கு",
       "addAction": "செயல் சேர்",
       "fitView": "காட்சியை பொருத்து"
-    }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "காட்சிக்கு பொருத்து",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
     },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
+    "issues_one": "{{count}} சிக்கல்",
+    "issues_other": "{{count}} சிக்கல்கள்",
+    "draftRestored": "முந்தைய அமர்விலிருந்து வரைவு மீட்டெடுக்கப்பட்டது",
+    "discardDraftAction": "வரைவை நிராகரி",
     "discardChangesTitle": "சேமிக்கப்படாத மாற்றங்களை நிராகரிக்கவா?",
     "discardChangesDescription": "இந்த விதியில் சேமிக்கப்படாத மாற்றங்கள் உள்ளன. திருத்தியை மூடினால் அவை இழக்கப்படும்.",
     "discardChanges": "மாற்றங்களை நிராகரி",
-    "draftRestored": "முந்தைய அமர்விலிருந்து வரைவு மீட்டெடுக்கப்பட்டது",
-    "discardDraftAction": "வரைவை நிராகரி",
-    "discardTitle": "மாற்றங்களை நிராகரிக்கவா?",
-    "discardDescription": "சேமிக்கப்படாத மாற்றங்கள் உள்ளன. வரைவு அக்கணினியில் சேமிக்கப்படும், ஆனால் திருத்தியை விட்டு வெளியேறுவீர்கள்.",
-    "discardConfirm": "நிராகரித்து மூடு"
+    "issuesErrorHint": "விதியைச் சேமிக்கும் முன் இவற்றைச் சரிசெய்யவும். ஒன்றைத் தேர்ந்தெடுத்தால் நேரடியாக அதற்குச் செல்லலாம்.",
+    "issuesWarningHint": "இவை சேமிப்பதைத் தடுக்காது, ஆனால் விதி நீங்கள் எதிர்பார்த்தபடி செயல்படாமல் போகலாம்.",
+    "saveBlocked_one": "சேமிக்க முடியாது: முதலில் {{count}} சிக்கலைச் சரிசெய்ய வேண்டும்",
+    "saveBlocked_other": "சேமிக்க முடியாது: முதலில் {{count}} சிக்கல்களைச் சரிசெய்ய வேண்டும்",
+    "zoomIn": "பெரிதாக்கு",
+    "zoomOut": "சிறிதாக்கு",
+    "miniMap": "பணிப்பாய்வின் சிறிய வரைபடம்",
+    "nodeHint": "ஒரு படியைத் தேர்ந்தெடுக்க Enter அல்லது Space விசையை அழுத்தவும். பிறகு அம்பு விசைகள் அதை நகர்த்தும், Delete அதை நீக்கும், Escape ரத்து செய்யும்.",
+    "edgeHint": "ஒரு இணைப்பைத் தேர்ந்தெடுக்க Enter அல்லது Space விசையை அழுத்தவும். பிறகு Delete அதை நீக்கும், Escape ரத்து செய்யும்."
   },
   "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
+    "trigger": "தூண்டி அமைப்புகள்",
+    "condition": "நிபந்தனை",
+    "delay": "தாமதம்",
+    "actionStep": "செயல் படி",
+    "action": "செயல் {{index}}",
+    "settings": "அமைப்புகள்",
+    "filters": "வடிகட்டிகள்",
+    "vars": "மாறி.",
+    "variables": "மாறிகள்",
+    "eventType": "நிகழ்வு வகை",
+    "selectEvent": "நிகழ்வைத் தேர்ந்தெடு...",
+    "searchEvent": "நிகழ்வுகளைத் தேடு...",
+    "noEventResults": "நிகழ்வுகள் எதுவும் கிடைக்கவில்லை",
+    "search": "தேடு...",
+    "noResults": "முடிவுகள் இல்லை",
+    "actionType": "செயல் வகை",
+    "selectAction": "செயலைத் தேர்ந்தெடு...",
     "moveUp": "மேலே நகர்த்து",
     "moveDown": "கீழே நகர்த்து",
     "removeAction": "செயலை நீக்கு",
     "removeStep": "படியை நீக்கு",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+    "removeCondition": "நிபந்தனையை நீக்கு",
+    "removeDelay": "தாமதத்தை நீக்கு",
+    "stepNotFound": "படி கிடைக்கவில்லை",
+    "field": "புலம்",
+    "selectField": "புலத்தைத் தேர்ந்தெடு...",
+    "operator": "ஆபரேட்டர்",
+    "selectOperator": "ஆபரேட்டரைத் தேர்ந்தெடு...",
+    "value": "மதிப்பு",
+    "valuePlaceholder": "ஒப்பிட வேண்டிய மதிப்பு...",
+    "commaSeparated": "காற்புள்ளியால் பிரிக்கப்பட்ட மதிப்புகள்",
+    "yesBranchLabel": "ஆம் கிளை →",
+    "yesBranchDesc": " நிபந்தனை உண்மையானால் தொடரும்",
+    "noBranchLabel": "இல்லை கிளை →",
+    "noBranchDesc": " நிபந்தனை பொய்யானால் தொடரும்",
+    "delaySeconds": "தாமதம் (வினாடிகள்)",
+    "delayRange": "1–300 வினாடிகள் (அதிகபட்சம் 5 நிமிடங்கள்)",
+    "noVariables": "கிடைக்கும் மாறிகளைப் பார்க்க முதலில் ஒரு நிகழ்வு வகையைத் தேர்ந்தெடுக்கவும்.",
+    "variablesHint": "ஒரு மாறியை நகலெடுக்க அதைக் கிளிக் செய்யவும். செய்தி மற்றும் உரைப் புலங்களில் பயன்படுத்தவும்.",
+    "copied": "நகலெடுக்கப்பட்டது!",
+    "copyVariable": "{{name}} மாறியை நகலெடு",
+    "connections": "இணைப்புகள்",
+    "thenTarget": "உண்மையானால் செல்லும் படி",
+    "elseTarget": "பொய்யானால் செல்லும் படி",
+    "nextTarget": "அடுத்த படி",
+    "endStop": "முடிவு (இங்கே நிற்கும்)",
+    "selectStep": "ஒரு படியைத் தேர்ந்தெடு",
+    "removeConfirmDescription": "இது பணிப்பாய்விலிருந்து நீக்கப்படும். சேமிக்கும் முன் நீங்கள் இதை ரத்து செய்யலாம்."
   },
   "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+    "channelId": "சேனல் ஐடி",
+    "channelName": "சேனல் பெயர்",
+    "userId": "பயனர் ஐடி",
+    "userName": "பயனர் பெயர்",
+    "roleId": "பங்கு ஐடி",
+    "roleName": "பங்கின் பெயர்",
+    "messageContent": "செய்தியின் உள்ளடக்கம்",
+    "memberCount": "உறுப்பினர் எண்ணிக்கை"
   },
   "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
+    "equals": "சமம்",
+    "notEquals": "சமமில்லை",
+    "contains": "கொண்டுள்ளது",
+    "notContains": "கொண்டிருக்கவில்லை",
+    "startsWith": "இதில் தொடங்குகிறது",
+    "endsWith": "இதில் முடிகிறது",
+    "greaterThan": "இதைவிட அதிகம்",
+    "lessThan": "இதைவிடக் குறைவு",
+    "hasRole": "பங்கு உள்ளது",
+    "notHasRole": "பங்கு இல்லை",
+    "inList": "பட்டியலில் உள்ளது",
+    "notInList": "பட்டியலில் இல்லை"
   },
   "operatorShort": {
     "equals": "=",
     "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
+    "contains": "கொண்டது",
+    "notContains": "கொண்டதல்ல",
+    "startsWith": "தொடக்கம்",
+    "endsWith": "முடிவு",
     "greaterThan": ">",
     "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
+    "hasRole": "பங்கு உண்டு",
+    "notHasRole": "பங்கு இல்லை",
+    "inList": "பட்டியலில்",
+    "notInList": "பட்டியலில் இல்லை"
   },
   "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
+    "trigger": "தூண்டி",
+    "action": "செயல் {{index}}",
+    "condition": "நிபந்தனை",
+    "delay": "தாமதம்",
+    "selectTrigger": "தூண்டியைத் தேர்ந்தெடு",
+    "selectAction": "செயலைத் தேர்ந்தெடு",
+    "ifField": "நிபந்தனை: {{field}}",
+    "configureCondition": "நிபந்தனையைக் கட்டமை",
+    "delayLabel": "தாமதம்",
+    "wait": "காத்திரு: {{duration}}",
+    "nextStep": "அடுத்த படி",
+    "yesThen": "ஆம் (எனில்)",
+    "noElse": "இல்லை (இல்லையெனில்)",
+    "unconfigured": "கட்டமைக்கப்படவில்லை",
+    "ariaTrigger": "தூண்டி: {{label}}",
+    "ariaAction": "செயல் {{index}}: {{label}}",
+    "ariaCondition": "நிபந்தனை: {{label}}",
+    "ariaDelay": "தாமதம்: {{label}}",
+    "branchYes": "ஆம்",
+    "branchNo": "இல்லை",
+    "hasError": "பிழை உள்ளது",
+    "hasWarning": "எச்சரிக்கை உள்ளது",
+    "activeFilters_one": "செயலில் உள்ள {{count}} வடிகட்டி",
+    "activeFilters_other": "செயலில் உள்ள {{count}} வடிகட்டிகள்"
   },
   "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
+    "never": "ஒருபோதும் இல்லை",
     "duplicate": "நகலெடு",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
+    "select": "தேர்ந்தெடு",
+    "steps": "+{{count}} படிகள்",
+    "selectRule": "{{name}} விதியைத் தேர்ந்தெடு",
+    "enableRuleNamed": "{{name}} விதியைச் செயல்படுத்து",
+    "disableRuleNamed": "{{name}} விதியை முடக்கு",
+    "misconfiguredBadge": "முழுமையடையவில்லை",
+    "misconfiguredHint": "ஒரு செயலில் தேவையான அமைப்பு இல்லாததால் இந்த விதி இயங்க முடியாது. அமைப்பை முடிக்க அதைத் திறக்கவும்."
   },
   "actionPreview": {
     "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
+    "roleId": "பங்கு ஐடி: {{id}}...",
+    "webhookConfigured": "Webhook கட்டமைக்கப்பட்டது",
+    "channelConfigured": "சேனல் கட்டமைக்கப்பட்டது"
   },
   "validation": {
     "noEntryStep": "தூண்டியை ஒரு படியுடன் இணைக்கவும் — இந்தப் பணிப்பாய்வுக்குத் தொடக்கப் புள்ளி இல்லை",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+    "nameRequired": "விதியின் பெயர் தேவை",
+    "noEventType": "நிகழ்வு வகை தேர்ந்தெடுக்கப்படவில்லை",
+    "atLeastOneAction": "குறைந்தது ஒரு செயலாவது கட்டமைக்கப்பட வேண்டும்",
+    "actionLabel": "செயல் {{index}}",
+    "actionStepLabel": "செயல் \"{{id}}\"",
+    "conditionValueEmpty": "நிபந்தனை \"{{id}}\": மதிப்பு காலியாக உள்ளது",
+    "conditionNoBranches": "நிபந்தனை \"{{id}}\": எந்தக் கிளையும் இணைக்கப்படவில்லை",
+    "delayOutOfRange": "தாமதம் \"{{id}}\": 1–300 வினாடிகளாக இருக்க வேண்டும்",
+    "delayNotConnected": "தாமதம் \"{{id}}\": அடுத்த படியுடன் இணைக்கப்படவில்லை",
+    "stepUnreachable": "படி \"{{id}}\": தூண்டியிலிருந்து இதை அடைய முடியாது",
+    "noActionType": "{{label}}: செயல் வகை தேர்ந்தெடுக்கப்படவில்லை",
+    "fieldRequired": "{{label}}: {{field}} தேவை"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "இணைக்க முடியாது: ஒரு சுழற்சி உருவாகும்"
+    },
+    "status": {
+      "ready": "தயார்",
+      "notConfigured": "கட்டமைக்கப்படவில்லை"
+    }
+  },
+  "eventTypes": {
+    "memberJoin": {
+      "label": "உறுப்பினர் சேர்தல்",
+      "description": "புதிய உறுப்பினர் சேவையகத்தில் சேரும்போது"
+    },
+    "memberLeave": {
+      "label": "உறுப்பினர் வெளியேறுதல்",
+      "description": "உறுப்பினர் சேவையகத்தை விட்டு வெளியேறும்போது"
+    },
+    "memberBanned": {
+      "label": "உறுப்பினருக்குத் தடை",
+      "description": "உறுப்பினர் தடை செய்யப்படும்போது"
+    },
+    "memberUnbanned": {
+      "label": "உறுப்பினரின் தடை நீக்கம்",
+      "description": "உறுப்பினரின் தடை நீக்கப்படும்போது"
+    },
+    "messageDeleted": {
+      "label": "செய்தி நீக்கம்",
+      "description": "ஒரு செய்தி நீக்கப்படும்போது"
+    },
+    "roleAdded": {
+      "label": "பங்கு சேர்ப்பு",
+      "description": "உறுப்பினருக்கு ஒரு பங்கு சேர்க்கப்படும்போது"
+    },
+    "roleRemoved": {
+      "label": "பங்கு நீக்கம்",
+      "description": "உறுப்பினரிடமிருந்து ஒரு பங்கு நீக்கப்படும்போது"
+    },
+    "channelCreated": {
+      "label": "சேனல் உருவாக்கம்",
+      "description": "புதிய சேனல் உருவாக்கப்படும்போது"
+    },
+    "channelDeleted": {
+      "label": "சேனல் நீக்கம்",
+      "description": "ஒரு சேனல் நீக்கப்படும்போது"
+    },
+    "voiceJoin": {
+      "label": "குரல் சேனலில் சேர்தல்",
+      "description": "உறுப்பினர் குரல் சேனலில் சேரும்போது"
+    },
+    "voiceLeave": {
+      "label": "குரல் சேனலிலிருந்து வெளியேறுதல்",
+      "description": "உறுப்பினர் குரல் சேனலிலிருந்து வெளியேறும்போது"
+    },
+    "messageCreated": {
+      "label": "செய்தி அனுப்பப்படுதல்",
+      "description": "ஒரு சேனலில் செய்தி அனுப்பப்படும்போது"
+    },
+    "reactionAdded": {
+      "label": "எதிர்வினை சேர்ப்பு",
+      "description": "ஒரு செய்திக்கு எதிர்வினை சேர்க்கப்படும்போது"
+    },
+    "reactionRemoved": {
+      "label": "எதிர்வினை நீக்கம்",
+      "description": "ஒரு செய்தியிலிருந்து எதிர்வினை நீக்கப்படும்போது"
+    },
+    "nicknameChanged": {
+      "label": "புனைப்பெயர் மாற்றம்",
+      "description": "உறுப்பினரின் புனைப்பெயர் மாற்றப்படும்போது"
+    },
+    "memberTimeout": {
+      "label": "உறுப்பினருக்கு நேர முடிவு",
+      "description": "உறுப்பினருக்கு நேர முடிவு விதிக்கப்படும்போது"
+    },
+    "threadCreated": {
+      "label": "நூல் உருவாக்கம்",
+      "description": "புதிய நூல் உருவாக்கப்படும்போது"
+    },
+    "boostStart": {
+      "label": "பூஸ்ட் தொடக்கம்",
+      "description": "உறுப்பினர் சேவையகத்தை பூஸ்ட் செய்யத் தொடங்கும்போது"
+    },
+    "boostEnd": {
+      "label": "பூஸ்ட் முடிவு",
+      "description": "உறுப்பினர் சேவையகத்தை பூஸ்ட் செய்வதை நிறுத்தும்போது"
+    }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "செய்தி அனுப்பு",
+      "description": "ஒரு சேனலுக்குச் செய்தி அனுப்பு"
+    },
+    "sendEmbed": {
+      "label": "Embed அனுப்பு",
+      "description": "ஒரு சேனலுக்கு embed அனுப்பு"
+    },
+    "sendDM": {
+      "label": "DM அனுப்பு",
+      "description": "பயனருக்கு நேரடிச் செய்தி அனுப்பு"
+    },
+    "addRole": {
+      "label": "பங்கு சேர்",
+      "description": "உறுப்பினருக்கு ஒரு பங்கைச் சேர்"
+    },
+    "removeRole": {
+      "label": "பங்கை நீக்கு",
+      "description": "உறுப்பினரிடமிருந்து ஒரு பங்கை நீக்கு"
+    },
+    "logToChannel": {
+      "label": "சேனலில் பதிவு செய்",
+      "description": "நிகழ்வு விவரங்களை ஒரு சேனலில் பதிவு செய்"
+    },
+    "sendWebhook": {
+      "label": "Webhook அனுப்பு",
+      "description": "வெளிப்புற URL-க்கு HTTP கோரிக்கை அனுப்பு"
+    },
+    "setNickname": {
+      "label": "புனைப்பெயர் அமை",
+      "description": "உறுப்பினரின் புனைப்பெயரை அமை"
+    },
+    "createThread": {
+      "label": "நூல் உருவாக்கு",
+      "description": "சேனலில் புதிய நூலை உருவாக்கு"
+    },
+    "addReaction": {
+      "label": "எதிர்வினை சேர்",
+      "description": "விதியைத் தூண்டிய செய்திக்கு எதிர்வினை சேர்"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "சேனல்"
+    },
+    "sendMessage_message": {
+      "label": "செய்தி",
+      "placeholder": "{user}, {channel} போன்றவற்றைப் பயன்படுத்தவும்"
+    },
+    "sendEmbed_channelId": {
+      "label": "சேனல்"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Embed தலைப்பு",
+      "placeholder": "Embed தலைப்பு..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Embed விளக்கம்",
+      "placeholder": "Embed விளக்கம்... {user}, {channel} போன்றவற்றைப் பயன்படுத்தலாம்"
+    },
+    "sendEmbed_embed_color": {
+      "label": "Embed நிறம்"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Embed அடிக்குறிப்பு",
+      "placeholder": "அடிக்குறிப்பு உரை..."
+    },
+    "sendDM_message": {
+      "label": "செய்தி",
+      "placeholder": "DM செய்தி... {user}, {guild} போன்றவற்றைப் பயன்படுத்தலாம்"
+    },
+    "addRole_roleId": {
+      "label": "பங்கு"
+    },
+    "removeRole_roleId": {
+      "label": "பங்கு"
+    },
+    "logToChannel_channelId": {
+      "label": "சேனல்"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "Webhook URL"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "HTTP முறை"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "தலைப்புகள் (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "உள்ளடக்க வார்ப்புரு",
+      "placeholder": "JSON உள்ளடக்கம்... {user}, {channel} போன்றவற்றைப் பயன்படுத்தலாம்"
+    },
+    "setNickname_nickname": {
+      "label": "புனைப்பெயர்",
+      "placeholder": "புதிய புனைப்பெயர்... {user.name} பயன்படுத்தலாம்"
+    },
+    "createThread_channelId": {
+      "label": "சேனல்"
+    },
+    "createThread_threadName": {
+      "label": "நூலின் பெயர்",
+      "placeholder": "நூலின் பெயர்... {user.name} போன்றவற்றைப் பயன்படுத்தலாம்"
+    },
+    "addReaction_emoji": {
+      "label": "எமோஜி",
+      "placeholder": "Unicode எமோஜி அல்லது தனிப்பயன் எமோஜி ஐடி"
+    }
+  },
+  "templateVariables": {
+    "user": "பயனர் குறிப்பீடு (எ.கா. @பயனர்)",
+    "user_name": "பயனர் பெயர்",
+    "user_tag": "பயனர் குறிச்சொல் (எ.கா. பயனர்#0001)",
+    "user_id": "பயனர் ஐடி",
+    "channel": "சேனல் குறிப்பீடு",
+    "channel_name": "சேனல் பெயர்",
+    "channel_id": "சேனல் ஐடி",
+    "role": "பங்கு குறிப்பீடு",
+    "role_name": "பங்கின் பெயர்",
+    "role_id": "பங்கு ஐடி",
+    "guild": "சேவையகத்தின் பெயர்",
+    "guild_memberCount": "சேவையக உறுப்பினர் எண்ணிக்கை",
+    "timestamp": "தற்போதைய தேதி மற்றும் நேரம்",
+    "message_content": "செய்தியின் உள்ளடக்கம்",
+    "message_id": "செய்தி ஐடி",
+    "message_url": "செய்தியின் URL",
+    "emoji": "எமோஜி (Unicode அல்லது தனிப்பயன்)",
+    "emoji_name": "எமோஜியின் பெயர்",
+    "ban_reason": "தடைக்கான காரணம்",
+    "old_nickname": "முந்தைய புனைப்பெயர்",
+    "new_nickname": "புதிய புனைப்பெயர்",
+    "boost_since": "பூஸ்ட் தொடங்கிய தேதி மற்றும் நேரம்",
+    "timeout_until": "நேர முடிவு காலாவதியாகும் தேதி மற்றும் நேரம்",
+    "voice_channel": "குரல் சேனல் குறிப்பீடு",
+    "voice_channel_name": "குரல் சேனலின் பெயர்",
+    "thread_name": "நூலின் பெயர்",
+    "thread_id": "நூல் ஐடி"
   }
 }

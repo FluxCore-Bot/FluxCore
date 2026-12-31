@@ -14,10 +14,6 @@
     "paneMenuLabel": "Audekla darbības",
     "edgeMenuLabel": "Savienojuma darbības"
   },
-  "breadcrumb": {
-    "guild": "Serveris",
-    "automation": "Automatizācija"
-  },
   "title": "Automatizācijas noteikumi",
   "subtitle": "Konfigurējiet notikumos balstītus trigerus un automatizētas atbildes savam serverim.",
   "createRule": "Izveidot noteikumu",
@@ -45,6 +41,8 @@
   "bulk": {
     "selected": "{{count}} noteikums izvēlēts",
     "selected_other": "{{count}} noteikumi izvēlēti",
+    "selected_zero": "{{count}} noteikumu izvēlēti",
+    "selected_one": "{{count}} noteikums izvēlēts",
     "enable": "Iespējot",
     "disable": "Atspējot",
     "delete": "Dzēst",
@@ -52,8 +50,7 @@
   },
   "empty": {
     "title": "Sāciet ar automatizāciju",
-    "description": "Izvēlieties veidni ātram sākumam vai izveidojiet noteikumu no nulles.",
-    "createFromScratch": "Izveidot no nulles"
+    "description": "Izvēlieties veidni ātram sākumam vai izveidojiet noteikumu no nulles."
   },
   "noResults": {
     "title": "Nav atbilstošu noteikumu",
@@ -72,15 +69,16 @@
     "banLoggerDesc": "Reģistrēt aizliegumu notikumus moderācijas kanālā",
     "autoThread": "Automātiskais pavediens",
     "autoThreadDesc": "Automātiski izveidot pavedienu, kad tiek nosūtīta ziņa",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "Sveiciena ziņa",
+    "welcomeMessageDefault": "Laipni lūdzam serverī, {user}! Priecājamies, ka esi šeit.",
+    "autoRoleName": "Automātiskā loma",
+    "logDeletedName": "Dzēsto ziņu reģistrēšana",
+    "boostThankYouName": "Paldies par pastiprinājumu",
+    "boostThankYouDefault": "Paldies, ka pastiprini serveri {guild}, {user}! Tas ir lieliski!",
+    "banLoggerName": "Aizliegumu reģistrēšana",
+    "autoThreadName": "Automātiskais pavediens",
+    "autoThreadDefault": "Diskusija: {user.name}",
+    "browse": "Pārlūkot veidnes"
   },
   "deleteDialog": {
     "title": "Dzēst noteikumu",
@@ -91,6 +89,8 @@
     "title": "Dzēst izvēlētos noteikumus",
     "description": "Vai tiešām vēlaties dzēst {{count}} noteikumu? Šo darbību nevar atsaukt.",
     "description_other": "Vai tiešām vēlaties dzēst {{count}} noteikumus? Šo darbību nevar atsaukt.",
+    "description_zero": "Vai tiešām vēlaties dzēst {{count}} noteikumu? Šo darbību nevar atsaukt.",
+    "description_one": "Vai tiešām vēlaties dzēst {{count}} noteikumu? Šo darbību nevar atsaukt.",
     "confirm": "Dzēst visus"
   },
   "toast": {
@@ -108,27 +108,17 @@
     "bulkDeleted": "{{count}} noteikumi dzēsti",
     "bulkDeleteFailed": "Neizdevās dzēst noteikumus",
     "updated": "Noteikums atjaunināts",
-    "created": "Noteikums izveidots"
+    "created": "Noteikums izveidots",
+    "ruleRestored": "Noteikums atjaunots"
   },
   "form": {
-    "ruleName": "Noteikuma nosaukums",
-    "ruleNamePlaceholder": "Mans noteikums...",
     "eventType": "Notikuma tips",
-    "selectEvent": "Izvēlēties notikumu...",
-    "priority": "Prioritāte",
     "actions": "Darbības",
-    "addAction": "+ Pievienot darbību",
     "enabled": "Iespējots",
-    "editRule": "Rediģēt noteikumu",
-    "createRule": "Izveidot noteikumu",
-    "workflowView": "Darbplūsmas skats",
-    "draftRestored": "Melnraksts atjaunots no iepriekšējās sesijas.",
-    "dismiss": "Noraidīt",
     "atLeastOneAction": "Vismaz vienai darbībai jābūt konfigurētai ar tipu.",
     "saving": "Saglabā...",
     "update": "Atjaunināt noteikumu",
-    "create": "Izveidot noteikumu",
-    "cancel": "Atcelt"
+    "create": "Izveidot noteikumu"
   },
   "conditions": {
     "title": "Nosacījumi",
@@ -139,17 +129,13 @@
     "addRole": "Pievienot lomu...",
     "excludeChannel": "Izslēgt kanālu...",
     "excludeRole": "Izslēgt lomu...",
-    "userId": "Lietotāja ID...",
     "addConditions": "Pievienojiet nosacījumus, lai filtrētu, kad šis noteikums tiek aktivizēts",
     "active": "aktīvs",
     "description": "Kad iestatīts, šis noteikums tiek aktivizēts tikai tad, ja notikums atbilst visiem iekļaušanas filtriem un nevienam izslēgšanas filtram.",
     "include": "Iekļaut (baltais saraksts)",
     "exclude": "Izslēgt (melnais saraksts)",
     "clearAll": "Notīrīt visus nosacījumus",
-    "removeItem": "Noņemt {{label}}",
     "collapse": "Sakļaut nosacījumus",
-    "userIdInvalid": "Ievadiet derīgu Discord lietotāja ID (17–20 cipari)",
-    "addUserId": "Pievienot lietotāja ID",
     "includeChannels": "Tikai šajos kanālos",
     "includeRoles": "Tikai dalībnieki ar šīm lomām",
     "includeUsers": "Tikai šie dalībnieki",
@@ -157,189 +143,418 @@
     "excludeRoles": "Nekad dalībnieki ar šīm lomām",
     "excludeUsers": "Nekad šie dalībnieki",
     "unsupportedWarning": "Šis aktivizētājs nevar novērtēt šos filtrus ({{filters}}), tāpēc noteikums nekad netiks izpildīts, kamēr tie ir iestatīti.",
-    "removeUnsupported": "Noņemt filtrus, kurus nevar piemērot"
+    "removeUnsupported": "Noņemt filtrus, kurus nevar piemērot",
+    "addMember": "Pievienot dalībnieku...",
+    "memberSearchHint": "Ierakstiet vārdu, lai meklētu dalībniekus"
   },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "Nevar savienot: radītu ciklu"
-    },
-    "labels": {
-      "rules": "Noteikumi",
-      "field": "Lauks",
-      "operator": "Operators",
-      "value": "Vērtība"
-    },
-    "status": {
-      "ready": "Gatavs",
-      "notConfigured": "Nav konfigurēts"
-    },
+  "editor": {
+    "backToRules": "Noteikumi",
+    "ruleNamePlaceholder": "Noteikuma nosaukums...",
+    "priorityTooltip": "Prioritāte (0–100)",
+    "addAction": "Darbība",
+    "addCondition": "Nosacījums",
+    "addDelay": "Aizkave",
+    "genericError": "Radās kļūda",
+    "canvasLabel": "Darbplūsmas redaktora audekls. Lai savienotu soļus, velciet mezglu turus.",
+    "fitToView": "Pielāgot skatam",
+    "disconnectHint": "Velciet turus, lai savienotu. Lai atvienotu, noklikšķiniet uz līnijas un nospiediet Del",
     "shortcuts": {
       "close": "Aizvērt",
       "save": "Saglabāt",
       "removeNode": "Noņemt mezglu",
       "addAction": "Pievienot darbību",
       "fitView": "Pielāgot skatu"
-    }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "Pielāgot skatam",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
     },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
+    "issues_one": "{{count}} problēma",
+    "issues_other": "{{count}} problēmas",
+    "issues_zero": "{{count}} problēmu",
+    "draftRestored": "Melnraksts atjaunots no iepriekšējās sesijas",
+    "discardDraftAction": "Atmest melnrakstu",
     "discardChangesTitle": "Vai atmest nesaglabātās izmaiņas?",
     "discardChangesDescription": "Šim noteikumam ir nesaglabātas izmaiņas. Aizverot redaktoru, tās tiks zaudētas.",
     "discardChanges": "Atmest izmaiņas",
-    "draftRestored": "Melnraksts atjaunots no iepriekšējās sesijas",
-    "discardDraftAction": "Atmest melnrakstu",
-    "discardTitle": "Vai atmest izmaiņas?",
-    "discardDescription": "Jums ir nesaglabātas izmaiņas. Melnraksts tiek saglabāts lokāli, bet jūs pametīsiet redaktoru.",
-    "discardConfirm": "Atmest un aizvērt"
+    "issuesErrorHint": "Novērsiet šīs problēmas, lai noteikumu varētu saglabāt. Izvēlieties problēmu, lai pārietu uz to.",
+    "issuesWarningHint": "Tas netraucēs saglabāt, taču noteikums var nedarboties, kā paredzēts.",
+    "saveBlocked_one": "Nevar saglabāt: vispirms jānovērš {{count}} problēma",
+    "saveBlocked_other": "Nevar saglabāt: vispirms jānovērš {{count}} problēmas",
+    "saveBlocked_zero": "Nevar saglabāt: vispirms jānovērš {{count}} problēmu",
+    "zoomIn": "Tuvināt",
+    "zoomOut": "Tālināt",
+    "miniMap": "Darbplūsmas minikarte",
+    "nodeHint": "Nospiediet Enter vai atstarpes taustiņu, lai atlasītu soli. Pēc tam bultiņu taustiņi to pārvieto, Delete to noņem, bet Escape atceļ.",
+    "edgeHint": "Nospiediet Enter vai atstarpes taustiņu, lai atlasītu savienojumu. Pēc tam Delete to noņem, bet Escape atceļ."
   },
   "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
+    "trigger": "Aktivizētāja iestatījumi",
+    "condition": "Nosacījums",
+    "delay": "Aizkave",
+    "actionStep": "Darbības solis",
+    "action": "Darbība {{index}}",
+    "settings": "Iestatījumi",
+    "filters": "Filtri",
+    "vars": "Main.",
+    "variables": "Mainīgie",
+    "eventType": "Notikuma tips",
+    "selectEvent": "Izvēlieties notikumu...",
+    "searchEvent": "Meklēt notikumus...",
+    "noEventResults": "Notikumi nav atrasti",
+    "search": "Meklēt...",
+    "noResults": "Nav rezultātu",
+    "actionType": "Darbības tips",
+    "selectAction": "Izvēlieties darbību...",
     "moveUp": "Pārvietot uz augšu",
     "moveDown": "Pārvietot uz leju",
     "removeAction": "Noņemt darbību",
     "removeStep": "Noņemt soli",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+    "removeCondition": "Noņemt nosacījumu",
+    "removeDelay": "Noņemt aizkavi",
+    "stepNotFound": "Solis nav atrasts",
+    "field": "Lauks",
+    "selectField": "Izvēlieties lauku...",
+    "operator": "Operators",
+    "selectOperator": "Izvēlieties operatoru...",
+    "value": "Vērtība",
+    "valuePlaceholder": "Salīdzināmā vērtība...",
+    "commaSeparated": "Ar komatiem atdalītas vērtības",
+    "yesBranchLabel": "Zars „Jā” →",
+    "yesBranchDesc": " turpinās, ja nosacījums ir izpildīts",
+    "noBranchLabel": "Zars „Nē” →",
+    "noBranchDesc": " turpinās, ja nosacījums nav izpildīts",
+    "delaySeconds": "Aizkave (sekundēs)",
+    "delayRange": "1–300 sekundes (ne vairāk kā 5 minūtes)",
+    "noVariables": "Vispirms izvēlieties notikuma tipu, lai redzētu pieejamos mainīgos.",
+    "variablesHint": "Noklikšķiniet uz mainīgā, lai to kopētu. Izmantojiet mainīgos ziņu un teksta laukos.",
+    "copied": "Nokopēts!",
+    "copyVariable": "Kopēt {{name}}",
+    "connections": "Savienojumi",
+    "thenTarget": "Ja izpildīts, pāriet uz",
+    "elseTarget": "Ja nav izpildīts, pāriet uz",
+    "nextTarget": "Nākamais solis",
+    "endStop": "Beigas (apstāties šeit)",
+    "selectStep": "Izvēlieties soli",
+    "removeConfirmDescription": "Tas tiks noņemts no darbplūsmas. Pirms saglabāšanas to vēl varēsiet atcelt."
   },
   "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+    "channelId": "Kanāla ID",
+    "channelName": "Kanāla nosaukums",
+    "userId": "Lietotāja ID",
+    "userName": "Lietotāja vārds",
+    "roleId": "Lomas ID",
+    "roleName": "Lomas nosaukums",
+    "messageContent": "Ziņas saturs",
+    "memberCount": "Dalībnieku skaits"
   },
   "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
+    "equals": "Ir vienāds ar",
+    "notEquals": "Nav vienāds ar",
+    "contains": "Satur",
+    "notContains": "Nesatur",
+    "startsWith": "Sākas ar",
+    "endsWith": "Beidzas ar",
+    "greaterThan": "Lielāks par",
+    "lessThan": "Mazāks par",
+    "hasRole": "Ir loma",
+    "notHasRole": "Nav lomas",
+    "inList": "Ir sarakstā",
+    "notInList": "Nav sarakstā"
   },
   "operatorShort": {
     "equals": "=",
     "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
+    "contains": "satur",
+    "notContains": "nesatur",
+    "startsWith": "sākas ar",
+    "endsWith": "beidzas ar",
     "greaterThan": ">",
     "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
+    "hasRole": "ir loma",
+    "notHasRole": "nav lomas",
+    "inList": "sarakstā",
+    "notInList": "nav sarakstā"
   },
   "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
+    "trigger": "Aktivizētājs",
+    "action": "Darbība {{index}}",
+    "condition": "Nosacījums",
+    "delay": "Aizkave",
+    "selectTrigger": "Izvēlieties aktivizētāju",
+    "selectAction": "Izvēlieties darbību",
+    "ifField": "Ja {{field}}",
+    "configureCondition": "Konfigurēt nosacījumu",
+    "delayLabel": "Aizkave",
+    "wait": "Gaidīt {{duration}}",
+    "nextStep": "Nākamais solis",
+    "yesThen": "Jā (tad)",
+    "noElse": "Nē (citādi)",
+    "unconfigured": "Nav konfigurēts",
+    "ariaTrigger": "Aktivizētājs: {{label}}",
+    "ariaAction": "Darbība {{index}}: {{label}}",
+    "ariaCondition": "Nosacījums: {{label}}",
+    "ariaDelay": "Aizkave: {{label}}",
+    "branchYes": "Jā",
+    "branchNo": "Nē",
+    "hasError": "Ir kļūda",
+    "hasWarning": "Ir brīdinājums",
+    "activeFilters_one": "{{count}} aktīvs filtrs",
+    "activeFilters_other": "{{count}} aktīvi filtri",
+    "activeFilters_zero": "{{count}} aktīvu filtru"
   },
   "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
+    "never": "Nekad",
     "duplicate": "Dublēt",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
+    "select": "Atlasīt",
+    "steps": "Soļi: +{{count}}",
+    "selectRule": "Atlasīt: {{name}}",
+    "enableRuleNamed": "Iespējot: {{name}}",
+    "disableRuleNamed": "Atspējot: {{name}}",
+    "misconfiguredBadge": "Nepilnīgs",
+    "misconfiguredHint": "Kādai darbībai trūkst obligāta iestatījuma, tāpēc šis noteikums nevar darboties. Atveriet to, lai pabeigtu iestatīšanu."
   },
   "actionPreview": {
     "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
+    "roleId": "Lomas ID: {{id}}...",
+    "webhookConfigured": "Webhook konfigurēts",
+    "channelConfigured": "Kanāls konfigurēts"
   },
   "validation": {
     "noEntryStep": "Savienojiet aktivizētāju ar soli — šai darbplūsmai nav sākuma punkta",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+    "nameRequired": "Noteikuma nosaukums ir obligāts",
+    "noEventType": "Nav izvēlēts notikuma tips",
+    "atLeastOneAction": "Jākonfigurē vismaz viena darbība",
+    "actionLabel": "Darbība {{index}}",
+    "actionStepLabel": "Darbība „{{id}}”",
+    "conditionValueEmpty": "Nosacījums „{{id}}”: vērtība ir tukša",
+    "conditionNoBranches": "Nosacījums „{{id}}”: nav pievienots neviens zars",
+    "delayOutOfRange": "Aizkave „{{id}}”: jābūt no 1 līdz 300 sekundēm",
+    "delayNotConnected": "Aizkave „{{id}}”: nav savienota ar nākamo soli",
+    "stepUnreachable": "Solis „{{id}}” nav sasniedzams no aktivizētāja",
+    "noActionType": "{{label}}: nav izvēlēts darbības tips",
+    "fieldRequired": "{{label}}: aizpildiet lauku „{{field}}”"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "Nevar savienot: radītu ciklu"
+    },
+    "status": {
+      "ready": "Gatavs",
+      "notConfigured": "Nav konfigurēts"
+    }
+  },
+  "eventTypes": {
+    "memberJoin": {
+      "label": "Dalībnieks pievienojās",
+      "description": "Kad serverim pievienojas jauns dalībnieks"
+    },
+    "memberLeave": {
+      "label": "Dalībnieks aizgāja",
+      "description": "Kad dalībnieks pamet serveri"
+    },
+    "memberBanned": {
+      "label": "Dalībniekam piešķirts aizliegums",
+      "description": "Kad dalībniekam tiek piešķirts aizliegums"
+    },
+    "memberUnbanned": {
+      "label": "Aizliegums atcelts",
+      "description": "Kad dalībniekam tiek atcelts aizliegums"
+    },
+    "messageDeleted": {
+      "label": "Ziņa dzēsta",
+      "description": "Kad tiek dzēsta ziņa"
+    },
+    "roleAdded": {
+      "label": "Loma pievienota",
+      "description": "Kad dalībniekam tiek pievienota loma"
+    },
+    "roleRemoved": {
+      "label": "Loma noņemta",
+      "description": "Kad dalībniekam tiek noņemta loma"
+    },
+    "channelCreated": {
+      "label": "Kanāls izveidots",
+      "description": "Kad tiek izveidots jauns kanāls"
+    },
+    "channelDeleted": {
+      "label": "Kanāls dzēsts",
+      "description": "Kad tiek dzēsts kanāls"
+    },
+    "voiceJoin": {
+      "label": "Pievienojās balss kanālam",
+      "description": "Kad dalībnieks pievienojas balss kanālam"
+    },
+    "voiceLeave": {
+      "label": "Pameta balss kanālu",
+      "description": "Kad dalībnieks pamet balss kanālu"
+    },
+    "messageCreated": {
+      "label": "Ziņa nosūtīta",
+      "description": "Kad kanālā tiek nosūtīta ziņa"
+    },
+    "reactionAdded": {
+      "label": "Reakcija pievienota",
+      "description": "Kad ziņai tiek pievienota reakcija"
+    },
+    "reactionRemoved": {
+      "label": "Reakcija noņemta",
+      "description": "Kad ziņai tiek noņemta reakcija"
+    },
+    "nicknameChanged": {
+      "label": "Segvārds mainīts",
+      "description": "Kad tiek mainīts dalībnieka segvārds"
+    },
+    "memberTimeout": {
+      "label": "Dalībniekam piešķirta noildze",
+      "description": "Kad dalībniekam tiek piešķirta noildze"
+    },
+    "threadCreated": {
+      "label": "Pavediens izveidots",
+      "description": "Kad tiek izveidots jauns pavediens"
+    },
+    "boostStart": {
+      "label": "Pastiprināšana sākta",
+      "description": "Kad dalībnieks sāk pastiprināt serveri"
+    },
+    "boostEnd": {
+      "label": "Pastiprināšana beigta",
+      "description": "Kad dalībnieks pārstāj pastiprināt serveri"
+    }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Sūtīt ziņu",
+      "description": "Nosūtīt ziņu kanālā"
+    },
+    "sendEmbed": {
+      "label": "Sūtīt embed",
+      "description": "Nosūtīt embed kanālā"
+    },
+    "sendDM": {
+      "label": "Sūtīt privātu ziņu",
+      "description": "Nosūtīt lietotājam privātu ziņu"
+    },
+    "addRole": {
+      "label": "Pievienot lomu",
+      "description": "Pievienot dalībniekam lomu"
+    },
+    "removeRole": {
+      "label": "Noņemt lomu",
+      "description": "Noņemt dalībniekam lomu"
+    },
+    "logToChannel": {
+      "label": "Reģistrēt kanālā",
+      "description": "Reģistrēt notikuma informāciju kanālā"
+    },
+    "sendWebhook": {
+      "label": "Sūtīt webhook",
+      "description": "Nosūtīt HTTP pieprasījumu uz ārēju URL"
+    },
+    "setNickname": {
+      "label": "Iestatīt segvārdu",
+      "description": "Iestatīt dalībnieka segvārdu"
+    },
+    "createThread": {
+      "label": "Izveidot pavedienu",
+      "description": "Izveidot kanālā jaunu pavedienu"
+    },
+    "addReaction": {
+      "label": "Pievienot reakciju",
+      "description": "Pievienot reakciju ziņai, kas aktivizēja noteikumu"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Kanāls"
+    },
+    "sendMessage_message": {
+      "label": "Ziņa",
+      "placeholder": "Izmantojiet {user}, {channel} u. c."
+    },
+    "sendEmbed_channelId": {
+      "label": "Kanāls"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Embed virsraksts",
+      "placeholder": "Embed virsraksts..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Embed apraksts",
+      "placeholder": "Embed apraksts... atbalsta {user}, {channel} u. c."
+    },
+    "sendEmbed_embed_color": {
+      "label": "Embed krāsa"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Embed kājene",
+      "placeholder": "Kājenes teksts..."
+    },
+    "sendDM_message": {
+      "label": "Ziņa",
+      "placeholder": "Privātā ziņa... atbalsta {user}, {guild} u. c."
+    },
+    "addRole_roleId": {
+      "label": "Loma"
+    },
+    "removeRole_roleId": {
+      "label": "Loma"
+    },
+    "logToChannel_channelId": {
+      "label": "Kanāls"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "Webhook URL"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "HTTP metode"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Galvenes (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Pamatteksta veidne",
+      "placeholder": "JSON pamatteksts... atbalsta {user}, {channel} u. c."
+    },
+    "setNickname_nickname": {
+      "label": "Segvārds",
+      "placeholder": "Jaunais segvārds... atbalsta {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "Kanāls"
+    },
+    "createThread_threadName": {
+      "label": "Pavediena nosaukums",
+      "placeholder": "Pavediena nosaukums... atbalsta {user.name} u. c."
+    },
+    "addReaction_emoji": {
+      "label": "Emocijzīme",
+      "placeholder": "Unicode emocijzīme vai pielāgotas emocijzīmes ID"
+    }
+  },
+  "templateVariables": {
+    "user": "Lietotāja pieminējums (piem., @Lietotājs)",
+    "user_name": "Lietotājvārds",
+    "user_tag": "Lietotāja tags (piem., Lietotājs#0001)",
+    "user_id": "Lietotāja ID",
+    "channel": "Kanāla pieminējums",
+    "channel_name": "Kanāla nosaukums",
+    "channel_id": "Kanāla ID",
+    "role": "Lomas pieminējums",
+    "role_name": "Lomas nosaukums",
+    "role_id": "Lomas ID",
+    "guild": "Servera nosaukums",
+    "guild_memberCount": "Servera dalībnieku skaits",
+    "timestamp": "Pašreizējais laikspiedols",
+    "message_content": "Ziņas saturs",
+    "message_id": "Ziņas ID",
+    "message_url": "Ziņas URL",
+    "emoji": "Emocijzīme (Unicode vai pielāgota)",
+    "emoji_name": "Emocijzīmes nosaukums",
+    "ban_reason": "Aizlieguma iemesls",
+    "old_nickname": "Iepriekšējais segvārds",
+    "new_nickname": "Jaunais segvārds",
+    "boost_since": "Pastiprināšanas sākuma laiks",
+    "timeout_until": "Noildzes beigu laiks",
+    "voice_channel": "Balss kanāla pieminējums",
+    "voice_channel_name": "Balss kanāla nosaukums",
+    "thread_name": "Pavediena nosaukums",
+    "thread_id": "Pavediena ID"
   }
 }

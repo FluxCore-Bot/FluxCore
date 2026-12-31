@@ -109,7 +109,7 @@ function ConditionNodeComponent({ data, selected }: NodeProps) {
         <p className="text-sm font-medium text-text">{label}</p>
         {isConfigured && (
           <p className="mt-1 truncate text-[11px] text-text-muted">
-            {field} {opLabel} {value || "..."}
+            {t(`conditionFields.${field}`)} {opLabel} {value || "..."}
           </p>
         )}
       </div>

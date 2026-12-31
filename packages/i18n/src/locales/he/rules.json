@@ -14,10 +14,6 @@
     "paneMenuLabel": "פעולות על הקנבס",
     "edgeMenuLabel": "פעולות על החיבור"
   },
-  "breadcrumb": {
-    "guild": "שרת",
-    "automation": "אוטומציה"
-  },
   "title": "כללי אוטומציה",
   "subtitle": "הגדר טריגרים מונחי אירועים ותגובות אוטומטיות עבור השרת שלך.",
   "createRule": "צור כלל",
@@ -45,6 +41,8 @@
   "bulk": {
     "selected": "נבחר {{count}} כלל",
     "selected_other": "נבחרו {{count}} כללים",
+    "selected_one": "נבחר כלל אחד",
+    "selected_two": "נבחרו שני כללים",
     "enable": "הפעלה",
     "disable": "השבתה",
     "delete": "מחיקה",
@@ -52,8 +50,7 @@
   },
   "empty": {
     "title": "התחל עם אוטומציה",
-    "description": "בחר תבנית כדי להתחיל במהירות, או צור כלל מאפס.",
-    "createFromScratch": "צור מאפס"
+    "description": "בחר תבנית כדי להתחיל במהירות, או צור כלל מאפס."
   },
   "noResults": {
     "title": "אין כללים תואמים",
@@ -72,15 +69,16 @@
     "banLoggerDesc": "רשום אירועי חסימה בערוץ ניהול",
     "autoThread": "שרשור אוטומטי",
     "autoThreadDesc": "צור שרשור אוטומטית כאשר נשלחת הודעה",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "הודעת ברוכים הבאים",
+    "welcomeMessageDefault": "ברוך בואך לשרת, {user}! איזה כיף שהצטרפת אלינו.",
+    "autoRoleName": "תפקיד אוטומטי",
+    "logDeletedName": "רישום הודעות שנמחקו",
+    "boostThankYouName": "תודה על בוסט",
+    "boostThankYouDefault": "תודה על הבוסט ל-{guild}, {user}! אין עליך!",
+    "banLoggerName": "רישום חסימות",
+    "autoThreadName": "שרשור אוטומטי",
+    "autoThreadDefault": "דיון: {user.name}",
+    "browse": "עיון בתבניות"
   },
   "deleteDialog": {
     "title": "מחיקת כלל",
@@ -91,6 +89,8 @@
     "title": "מחיקת כללים נבחרים",
     "description": "האם אתה בטוח שברצונך למחוק {{count}} כלל? לא ניתן לבטל פעולה זו.",
     "description_other": "האם אתה בטוח שברצונך למחוק {{count}} כללים? לא ניתן לבטל פעולה זו.",
+    "description_one": "האם אתה בטוח שברצונך למחוק כלל אחד? לא ניתן לבטל פעולה זו.",
+    "description_two": "האם אתה בטוח שברצונך למחוק שני כללים? לא ניתן לבטל פעולה זו.",
     "confirm": "מחק הכל"
   },
   "toast": {
@@ -108,27 +108,17 @@
     "bulkDeleted": "{{count}} כללים נמחקו",
     "bulkDeleteFailed": "מחיקת הכללים נכשלה",
     "updated": "הכלל עודכן",
-    "created": "הכלל נוצר"
+    "created": "הכלל נוצר",
+    "ruleRestored": "הכלל שוחזר"
   },
   "form": {
-    "ruleName": "שם הכלל",
-    "ruleNamePlaceholder": "הכלל שלי...",
     "eventType": "סוג אירוע",
-    "selectEvent": "בחר אירוע...",
-    "priority": "עדיפות",
     "actions": "פעולות",
-    "addAction": "+ הוסף פעולה",
     "enabled": "מופעל",
-    "editRule": "ערוך כלל",
-    "createRule": "צור כלל",
-    "workflowView": "תצוגת תהליך עבודה",
-    "draftRestored": "הטיוטה שוחזרה מהסשן הקודם.",
-    "dismiss": "סגור",
     "atLeastOneAction": "יש להגדיר לפחות פעולה אחת עם סוג.",
     "saving": "שומר...",
     "update": "עדכן כלל",
-    "create": "צור כלל",
-    "cancel": "ביטול"
+    "create": "צור כלל"
   },
   "conditions": {
     "title": "תנאים",
@@ -139,17 +129,13 @@
     "addRole": "הוסף תפקיד...",
     "excludeChannel": "אל תכלול ערוץ...",
     "excludeRole": "אל תכלול תפקיד...",
-    "userId": "מזהה משתמש...",
     "addConditions": "הוסף תנאים לסינון מתי הכלל יופעל",
     "active": "פעיל",
     "description": "כאשר מוגדר, כלל זה יופעל רק אם האירוע תואם לכל מסנני ההכללה ואף אחד ממסנני ההחרגה.",
     "include": "כלול (רשימה לבנה)",
     "exclude": "אל תכלול (רשימה שחורה)",
     "clearAll": "נקה את כל התנאים",
-    "removeItem": "הסר את {{label}}",
     "collapse": "כווץ תנאים",
-    "userIdInvalid": "הזן מזהה משתמש Discord תקין (17–20 ספרות)",
-    "addUserId": "הוסף מזהה משתמש",
     "includeChannels": "רק בערוצים אלה",
     "includeRoles": "רק חברים עם תפקידים אלה",
     "includeUsers": "רק חברים אלה",
@@ -157,189 +143,418 @@
     "excludeRoles": "אף פעם חברים עם תפקידים אלה",
     "excludeUsers": "אף פעם חברים אלה",
     "unsupportedWarning": "טריגר זה אינו יכול להעריך את המסננים האלה ({{filters}}), ולכן הכלל לעולם לא יופעל כל עוד הם מוגדרים.",
-    "removeUnsupported": "הסר מסננים שאינם ישימים"
+    "removeUnsupported": "הסר מסננים שאינם ישימים",
+    "addMember": "הוסף חבר...",
+    "memberSearchHint": "הקלד שם כדי לחפש חברים"
+  },
+  "editor": {
+    "backToRules": "כללים",
+    "ruleNamePlaceholder": "שם הכלל...",
+    "priorityTooltip": "עדיפות (0–100)",
+    "addAction": "פעולה",
+    "addCondition": "תנאי",
+    "addDelay": "השהיה",
+    "genericError": "אירעה שגיאה",
+    "canvasLabel": "קנבס עורך תהליך העבודה. גרור את נקודות החיבור של הצמתים כדי לחבר בין שלבים.",
+    "fitToView": "התאמה לתצוגה",
+    "disconnectHint": "גרור נקודות חיבור כדי לחבר. לניתוק: לחיצה על קו + Del",
+    "shortcuts": {
+      "close": "סגירה",
+      "save": "שמירה",
+      "removeNode": "הסרת צומת",
+      "addAction": "הוספת פעולה",
+      "fitView": "התאמה לתצוגה"
+    },
+    "issues_one": "בעיה אחת",
+    "issues_other": "{{count}} בעיות",
+    "issues_two": "שתי בעיות",
+    "draftRestored": "טיוטה שוחזרה מהפעלה קודמת",
+    "discardDraftAction": "בטל טיוטה",
+    "discardChangesTitle": "לבטל שינויים שלא נשמרו?",
+    "discardChangesDescription": "לכלל הזה יש שינויים שלא נשמרו. סגירת העורך תמחק אותם.",
+    "discardChanges": "בטל שינויים",
+    "issuesErrorHint": "יש לתקן את הבעיות האלה לפני שמירת הכלל. בחר בעיה כדי לעבור אליה.",
+    "issuesWarningHint": "הבעיות האלה לא ימנעו את השמירה, אבל ייתכן שהכלל לא יפעל כמצופה.",
+    "saveBlocked_one": "לא ניתן לשמור: יש לתקן קודם בעיה אחת",
+    "saveBlocked_other": "לא ניתן לשמור: יש לתקן קודם {{count}} בעיות",
+    "saveBlocked_two": "לא ניתן לשמור: יש לתקן קודם שתי בעיות",
+    "zoomIn": "הגדלת התצוגה",
+    "zoomOut": "הקטנת התצוגה",
+    "miniMap": "מפה מוקטנת של תהליך העבודה",
+    "nodeHint": "הקש Enter או רווח כדי לבחור שלב. לאחר מכן מקשי החצים מזיזים אותו, Delete מסיר אותו ו-Escape מבטל.",
+    "edgeHint": "הקש Enter או רווח כדי לבחור חיבור. לאחר מכן Delete מסיר אותו ו-Escape מבטל."
+  },
+  "panel": {
+    "trigger": "הגדרות הטריגר",
+    "condition": "תנאי",
+    "delay": "השהיה",
+    "actionStep": "שלב פעולה",
+    "action": "פעולה {{index}}",
+    "settings": "הגדרות",
+    "filters": "מסננים",
+    "vars": "משתנים",
+    "variables": "משתנים",
+    "eventType": "סוג אירוע",
+    "selectEvent": "בחר אירוע...",
+    "searchEvent": "חפש אירועים...",
+    "noEventResults": "לא נמצאו אירועים",
+    "search": "חיפוש...",
+    "noResults": "אין תוצאות",
+    "actionType": "סוג פעולה",
+    "selectAction": "בחר פעולה...",
+    "moveUp": "העברה למעלה",
+    "moveDown": "העברה למטה",
+    "removeAction": "הסרת הפעולה",
+    "removeStep": "הסרת השלב",
+    "removeCondition": "הסרת התנאי",
+    "removeDelay": "הסרת ההשהיה",
+    "stepNotFound": "השלב לא נמצא",
+    "field": "שדה",
+    "selectField": "בחר שדה...",
+    "operator": "אופרטור",
+    "selectOperator": "בחר אופרטור...",
+    "value": "ערך",
+    "valuePlaceholder": "ערך להשוואה...",
+    "commaSeparated": "ערכים מופרדים בפסיקים",
+    "yesBranchLabel": "ענף כן ←",
+    "yesBranchDesc": " ממשיך כשהתנאי מתקיים",
+    "noBranchLabel": "ענף לא ←",
+    "noBranchDesc": " ממשיך כשהתנאי לא מתקיים",
+    "delaySeconds": "השהיה (בשניות)",
+    "delayRange": "1–300 שניות (עד 5 דקות)",
+    "noVariables": "בחר קודם סוג אירוע כדי לראות את המשתנים הזמינים.",
+    "variablesHint": "לחץ על משתנה כדי להעתיק אותו. אפשר להשתמש בו בשדות הודעה וטקסט.",
+    "copied": "הועתק!",
+    "copyVariable": "העתקת {{name}}",
+    "connections": "חיבורים",
+    "thenTarget": "אם מתקיים, עבור אל",
+    "elseTarget": "אם לא מתקיים, עבור אל",
+    "nextTarget": "השלב הבא",
+    "endStop": "סיום (עצירה כאן)",
+    "selectStep": "בחר שלב",
+    "removeConfirmDescription": "הפריט יוסר מתהליך העבודה. עדיין אפשר לבטל לפני השמירה."
+  },
+  "conditionFields": {
+    "channelId": "מזהה ערוץ",
+    "channelName": "שם ערוץ",
+    "userId": "מזהה משתמש",
+    "userName": "שם משתמש",
+    "roleId": "מזהה תפקיד",
+    "roleName": "שם תפקיד",
+    "messageContent": "תוכן ההודעה",
+    "memberCount": "מספר החברים"
+  },
+  "conditionOperators": {
+    "equals": "שווה ל",
+    "notEquals": "לא שווה ל",
+    "contains": "מכיל",
+    "notContains": "לא מכיל",
+    "startsWith": "מתחיל ב",
+    "endsWith": "מסתיים ב",
+    "greaterThan": "גדול מ",
+    "lessThan": "קטן מ",
+    "hasRole": "בעל התפקיד",
+    "notHasRole": "ללא התפקיד",
+    "inList": "ברשימה",
+    "notInList": "לא ברשימה"
+  },
+  "operatorShort": {
+    "equals": "=",
+    "notEquals": "≠",
+    "contains": "מכיל",
+    "notContains": "לא מכיל",
+    "startsWith": "מתחיל ב",
+    "endsWith": "מסתיים ב",
+    "greaterThan": ">",
+    "lessThan": "<",
+    "hasRole": "עם תפקיד",
+    "notHasRole": "בלי תפקיד",
+    "inList": "בתוך",
+    "notInList": "לא בתוך"
+  },
+  "nodes": {
+    "trigger": "טריגר",
+    "action": "פעולה {{index}}",
+    "condition": "תנאי",
+    "delay": "השהיה",
+    "selectTrigger": "בחר טריגר",
+    "selectAction": "בחר פעולה",
+    "ifField": "אם {{field}}",
+    "configureCondition": "הגדרת התנאי",
+    "delayLabel": "השהיה",
+    "wait": "המתנה של {{duration}}",
+    "nextStep": "השלב הבא",
+    "yesThen": "כן (אז)",
+    "noElse": "לא (אחרת)",
+    "unconfigured": "לא מוגדר",
+    "ariaTrigger": "טריגר: {{label}}",
+    "ariaAction": "פעולה {{index}}: {{label}}",
+    "ariaCondition": "תנאי: {{label}}",
+    "ariaDelay": "השהיה: {{label}}",
+    "branchYes": "כן",
+    "branchNo": "לא",
+    "hasError": "יש שגיאה",
+    "hasWarning": "יש אזהרה",
+    "activeFilters_one": "מסנן פעיל אחד",
+    "activeFilters_other": "{{count}} מסננים פעילים",
+    "activeFilters_two": "שני מסננים פעילים"
+  },
+  "ruleList": {
+    "never": "אף פעם",
+    "duplicate": "שכפול",
+    "select": "בחירה",
+    "steps": "+{{count}} שלבים",
+    "selectRule": "בחירת {{name}}",
+    "enableRuleNamed": "הפעלת {{name}}",
+    "disableRuleNamed": "השבתת {{name}}",
+    "misconfiguredBadge": "לא הושלם",
+    "misconfiguredHint": "באחת הפעולות חסרה הגדרה נדרשת, ולכן הכלל לא יכול לפעול. פתח אותו כדי להשלים את ההגדרה."
+  },
+  "actionPreview": {
+    "embed": "Embed: {{title}}",
+    "roleId": "מזהה תפקיד: {{id}}...",
+    "webhookConfigured": "ה-Webhook הוגדר",
+    "channelConfigured": "הערוץ הוגדר"
+  },
+  "validation": {
+    "noEntryStep": "חברו את הטריגר לשלב — לתהליך העבודה הזה אין נקודת התחלה",
+    "nameRequired": "חובה להזין שם לכלל",
+    "noEventType": "לא נבחר סוג אירוע",
+    "atLeastOneAction": "יש להגדיר לפחות פעולה אחת",
+    "actionLabel": "פעולה {{index}}",
+    "actionStepLabel": "פעולה \"{{id}}\"",
+    "conditionValueEmpty": "תנאי \"{{id}}\": הערך ריק",
+    "conditionNoBranches": "תנאי \"{{id}}\": אין ענפים מחוברים",
+    "delayOutOfRange": "השהיה \"{{id}}\": חייבת להיות בין 1 ל-300 שניות",
+    "delayNotConnected": "השהיה \"{{id}}\": לא מחוברת לשלב הבא",
+    "stepUnreachable": "אי אפשר להגיע לשלב \"{{id}}\" מהטריגר",
+    "noActionType": "{{label}}: לא נבחר סוג פעולה",
+    "fieldRequired": "{{label}}: {{field}} הוא שדה חובה"
   },
   "workflow": {
     "errors": {
       "cyclicConnection": "לא ניתן להתחבר: יגרום ליצירת מחזור"
     },
-    "labels": {
-      "rules": "כללים",
-      "field": "שדה",
-      "operator": "אופרטור",
-      "value": "ערך"
-    },
     "status": {
       "ready": "מוכן",
       "notConfigured": "לא מוגדר"
-    },
-    "shortcuts": {
-      "close": "סגור",
-      "save": "שמור",
-      "removeNode": "הסר צומת",
-      "addAction": "הוסף פעולה",
-      "fitView": "התאם תצוגה"
     }
   },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "התאמה לתצוגה",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
+  "eventTypes": {
+    "memberJoin": {
+      "label": "הצטרפות חבר",
+      "description": "כאשר חבר חדש מצטרף לשרת"
     },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
-    "discardChangesTitle": "לבטל שינויים שלא נשמרו?",
-    "discardChangesDescription": "לכלל הזה יש שינויים שלא נשמרו. סגירת העורך תמחק אותם.",
-    "discardChanges": "בטל שינויים",
-    "draftRestored": "טיוטה שוחזרה מהפעלה קודמת",
-    "discardDraftAction": "בטל טיוטה",
-    "discardTitle": "לבטל שינויים?",
-    "discardDescription": "יש לך שינויים שלא נשמרו. הטיוטה נשמרת מקומית, אך תצא מהעורך.",
-    "discardConfirm": "בטל וסגור"
+    "memberLeave": {
+      "label": "עזיבת חבר",
+      "description": "כאשר חבר עוזב את השרת"
+    },
+    "memberBanned": {
+      "label": "חסימת חבר",
+      "description": "כאשר חבר נחסם"
+    },
+    "memberUnbanned": {
+      "label": "הסרת חסימה של חבר",
+      "description": "כאשר מוסרת החסימה של חבר"
+    },
+    "messageDeleted": {
+      "label": "מחיקת הודעה",
+      "description": "כאשר הודעה נמחקת"
+    },
+    "roleAdded": {
+      "label": "הוספת תפקיד",
+      "description": "כאשר תפקיד נוסף לחבר"
+    },
+    "roleRemoved": {
+      "label": "הסרת תפקיד",
+      "description": "כאשר תפקיד מוסר מחבר"
+    },
+    "channelCreated": {
+      "label": "יצירת ערוץ",
+      "description": "כאשר נוצר ערוץ חדש"
+    },
+    "channelDeleted": {
+      "label": "מחיקת ערוץ",
+      "description": "כאשר ערוץ נמחק"
+    },
+    "voiceJoin": {
+      "label": "הצטרפות לערוץ קולי",
+      "description": "כאשר חבר מצטרף לערוץ קולי"
+    },
+    "voiceLeave": {
+      "label": "עזיבת ערוץ קולי",
+      "description": "כאשר חבר עוזב ערוץ קולי"
+    },
+    "messageCreated": {
+      "label": "שליחת הודעה",
+      "description": "כאשר נשלחת הודעה בערוץ"
+    },
+    "reactionAdded": {
+      "label": "הוספת תגובה",
+      "description": "כאשר תגובה נוספת להודעה"
+    },
+    "reactionRemoved": {
+      "label": "הסרת תגובה",
+      "description": "כאשר תגובה מוסרת מהודעה"
+    },
+    "nicknameChanged": {
+      "label": "שינוי כינוי",
+      "description": "כאשר הכינוי של חבר משתנה"
+    },
+    "memberTimeout": {
+      "label": "השתקת חבר",
+      "description": "כאשר חבר מושתק זמנית"
+    },
+    "threadCreated": {
+      "label": "יצירת שרשור",
+      "description": "כאשר נוצר שרשור חדש"
+    },
+    "boostStart": {
+      "label": "תחילת בוסט",
+      "description": "כאשר חבר מתחיל לעשות בוסט לשרת"
+    },
+    "boostEnd": {
+      "label": "סיום בוסט",
+      "description": "כאשר חבר מפסיק לעשות בוסט לשרת"
+    }
   },
-  "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
-    "moveUp": "העברה למעלה",
-    "moveDown": "העברה למטה",
-    "removeAction": "הסרת הפעולה",
-    "removeStep": "הסרת השלב",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+  "actionTypes": {
+    "sendMessage": {
+      "label": "שליחת הודעה",
+      "description": "שליחת הודעה לערוץ"
+    },
+    "sendEmbed": {
+      "label": "שליחת Embed",
+      "description": "שליחת Embed לערוץ"
+    },
+    "sendDM": {
+      "label": "שליחת הודעה פרטית",
+      "description": "שליחת הודעה פרטית למשתמש"
+    },
+    "addRole": {
+      "label": "הוספת תפקיד",
+      "description": "הוספת תפקיד לחבר"
+    },
+    "removeRole": {
+      "label": "הסרת תפקיד",
+      "description": "הסרת תפקיד מהחבר"
+    },
+    "logToChannel": {
+      "label": "רישום בערוץ",
+      "description": "רישום פרטי האירוע בערוץ"
+    },
+    "sendWebhook": {
+      "label": "שליחת Webhook",
+      "description": "שליחת בקשת HTTP לכתובת URL חיצונית"
+    },
+    "setNickname": {
+      "label": "הגדרת כינוי",
+      "description": "הגדרת הכינוי של החבר"
+    },
+    "createThread": {
+      "label": "יצירת שרשור",
+      "description": "יצירת שרשור חדש בערוץ"
+    },
+    "addReaction": {
+      "label": "הוספת תגובה",
+      "description": "הוספת תגובה להודעה שהפעילה את הכלל"
+    }
   },
-  "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "ערוץ"
+    },
+    "sendMessage_message": {
+      "label": "הודעה",
+      "placeholder": "אפשר להשתמש ב-{user}, {channel} ועוד"
+    },
+    "sendEmbed_channelId": {
+      "label": "ערוץ"
+    },
+    "sendEmbed_embed_title": {
+      "label": "כותרת Embed",
+      "placeholder": "כותרת Embed..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "תיאור Embed",
+      "placeholder": "תיאור Embed... תומך ב-{user}, {channel} ועוד"
+    },
+    "sendEmbed_embed_color": {
+      "label": "צבע Embed"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "כותרת תחתונה של Embed",
+      "placeholder": "טקסט הכותרת התחתונה..."
+    },
+    "sendDM_message": {
+      "label": "הודעה",
+      "placeholder": "תוכן ההודעה הפרטית... תומך ב-{user}, {guild} ועוד"
+    },
+    "addRole_roleId": {
+      "label": "תפקיד"
+    },
+    "removeRole_roleId": {
+      "label": "תפקיד"
+    },
+    "logToChannel_channelId": {
+      "label": "ערוץ"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "כתובת Webhook"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "שיטת HTTP"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "כותרות (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "תבנית גוף הבקשה",
+      "placeholder": "גוף JSON... תומך ב-{user}, {channel} ועוד"
+    },
+    "setNickname_nickname": {
+      "label": "כינוי",
+      "placeholder": "כינוי חדש... תומך ב-{user.name}"
+    },
+    "createThread_channelId": {
+      "label": "ערוץ"
+    },
+    "createThread_threadName": {
+      "label": "שם השרשור",
+      "placeholder": "שם השרשור... תומך ב-{user.name} ועוד"
+    },
+    "addReaction_emoji": {
+      "label": "אימוג'י",
+      "placeholder": "אימוג'י Unicode או מזהה של אימוג'י מותאם אישית"
+    }
   },
-  "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
-  },
-  "operatorShort": {
-    "equals": "=",
-    "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
-    "greaterThan": ">",
-    "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
-  },
-  "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
-  },
-  "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
-    "duplicate": "שכפול",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
-  },
-  "actionPreview": {
-    "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
-  },
-  "validation": {
-    "noEntryStep": "חברו את הטריגר לשלב — לתהליך העבודה הזה אין נקודת התחלה",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+  "templateVariables": {
+    "user": "אזכור המשתמש (לדוגמה @User)",
+    "user_name": "שם המשתמש",
+    "user_tag": "תג המשתמש (לדוגמה User#0001)",
+    "user_id": "מזהה המשתמש",
+    "channel": "אזכור הערוץ",
+    "channel_name": "שם הערוץ",
+    "channel_id": "מזהה הערוץ",
+    "role": "אזכור התפקיד",
+    "role_name": "שם התפקיד",
+    "role_id": "מזהה התפקיד",
+    "guild": "שם השרת",
+    "guild_memberCount": "מספר החברים בשרת",
+    "timestamp": "התאריך והשעה הנוכחיים",
+    "message_content": "תוכן ההודעה",
+    "message_id": "מזהה ההודעה",
+    "message_url": "קישור להודעה",
+    "emoji": "אימוג'י (Unicode או מותאם אישית)",
+    "emoji_name": "שם האימוג'י",
+    "ban_reason": "סיבת החסימה",
+    "old_nickname": "הכינוי הקודם",
+    "new_nickname": "הכינוי החדש",
+    "boost_since": "תאריך ושעת תחילת הבוסט",
+    "timeout_until": "תאריך ושעת סיום ההשתקה",
+    "voice_channel": "אזכור הערוץ הקולי",
+    "voice_channel_name": "שם הערוץ הקולי",
+    "thread_name": "שם השרשור",
+    "thread_id": "מזהה השרשור"
   }
 }

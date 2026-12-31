@@ -14,10 +14,6 @@
     "paneMenuLabel": "Ενέργειες καμβά",
     "edgeMenuLabel": "Ενέργειες σύνδεσης"
   },
-  "breadcrumb": {
-    "guild": "Server",
-    "automation": "Αυτοματισμός"
-  },
   "title": "Κανόνες αυτοματισμού",
   "subtitle": "Ρυθμίστε ενεργοποιητές βάσει γεγονότων και αυτοματοποιημένες αποκρίσεις για τον server σας.",
   "createRule": "Δημιουργία κανόνα",
@@ -45,6 +41,7 @@
   "bulk": {
     "selected": "{{count}} κανόνας επιλεγμένος",
     "selected_other": "{{count}} κανόνες επιλεγμένοι",
+    "selected_one": "{{count}} κανόνας επιλεγμένος",
     "enable": "Ενεργοποίηση",
     "disable": "Απενεργοποίηση",
     "delete": "Διαγραφή",
@@ -52,8 +49,7 @@
   },
   "empty": {
     "title": "Ξεκινήστε με τον αυτοματισμό",
-    "description": "Επιλέξτε ένα πρότυπο για γρήγορη εκκίνηση ή δημιουργήστε έναν κανόνα από μηδενική βάση.",
-    "createFromScratch": "Δημιουργία από μηδενική βάση"
+    "description": "Επιλέξτε ένα πρότυπο για γρήγορη εκκίνηση ή δημιουργήστε έναν κανόνα από μηδενική βάση."
   },
   "noResults": {
     "title": "Δεν βρέθηκαν κανόνες",
@@ -72,15 +68,16 @@
     "banLoggerDesc": "Καταγραφή γεγονότων ban σε κανάλι διαχείρισης",
     "autoThread": "Αυτόματο νήμα",
     "autoThreadDesc": "Αυτόματη δημιουργία νήματος κατά την αποστολή μηνύματος",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "Μήνυμα καλωσορίσματος",
+    "welcomeMessageDefault": "Καλώς ήρθες στον server, {user}! Χαιρόμαστε που είσαι εδώ.",
+    "autoRoleName": "Αυτόματος ρόλος",
+    "logDeletedName": "Καταγραφή διαγραμμένων μηνυμάτων",
+    "boostThankYouName": "Ευχαριστία για boost",
+    "boostThankYouDefault": "Σε ευχαριστούμε για το boost στον server {guild}, {user}! Τα σπας!",
+    "banLoggerName": "Καταγραφέας ban",
+    "autoThreadName": "Αυτόματο νήμα",
+    "autoThreadDefault": "Συζήτηση: {user.name}",
+    "browse": "Περιήγηση στα πρότυπα"
   },
   "deleteDialog": {
     "title": "Διαγραφή κανόνα",
@@ -91,6 +88,7 @@
     "title": "Διαγραφή επιλεγμένων κανόνων",
     "description": "Είστε σίγουροι ότι θέλετε να διαγράψετε {{count}} κανόνα; Αυτή η ενέργεια δεν μπορεί να αναιρεθεί.",
     "description_other": "Είστε σίγουροι ότι θέλετε να διαγράψετε {{count}} κανόνες; Αυτή η ενέργεια δεν μπορεί να αναιρεθεί.",
+    "description_one": "Είστε σίγουροι ότι θέλετε να διαγράψετε {{count}} κανόνα; Αυτή η ενέργεια δεν μπορεί να αναιρεθεί.",
     "confirm": "Διαγραφή όλων"
   },
   "toast": {
@@ -108,27 +106,17 @@
     "bulkDeleted": "{{count}} κανόνες διαγράφηκαν",
     "bulkDeleteFailed": "Αποτυχία διαγραφής κανόνων",
     "updated": "Ο κανόνας ενημερώθηκε",
-    "created": "Ο κανόνας δημιουργήθηκε"
+    "created": "Ο κανόνας δημιουργήθηκε",
+    "ruleRestored": "Ο κανόνας επαναφέρθηκε"
   },
   "form": {
-    "ruleName": "Όνομα κανόνα",
-    "ruleNamePlaceholder": "Ο κανόνας μου...",
     "eventType": "Τύπος γεγονότος",
-    "selectEvent": "Επιλογή γεγονότος...",
-    "priority": "Προτεραιότητα",
     "actions": "Ενέργειες",
-    "addAction": "+ Προσθήκη ενέργειας",
     "enabled": "Ενεργός",
-    "editRule": "Επεξεργασία κανόνα",
-    "createRule": "Δημιουργία κανόνα",
-    "workflowView": "Προβολή ροής εργασίας",
-    "draftRestored": "Το πρόχειρο αποκαταστάθηκε από προηγούμενη συνεδρία.",
-    "dismiss": "Απόρριψη",
     "atLeastOneAction": "Τουλάχιστον μία ενέργεια πρέπει να ρυθμιστεί με τύπο.",
     "saving": "Αποθήκευση...",
     "update": "Ενημέρωση κανόνα",
-    "create": "Δημιουργία κανόνα",
-    "cancel": "Ακύρωση"
+    "create": "Δημιουργία κανόνα"
   },
   "conditions": {
     "title": "Συνθήκες",
@@ -139,17 +127,13 @@
     "addRole": "Προσθήκη ρόλου...",
     "excludeChannel": "Εξαίρεση καναλιού...",
     "excludeRole": "Εξαίρεση ρόλου...",
-    "userId": "ID χρήστη...",
     "addConditions": "Προσθέστε συνθήκες για να φιλτράρετε πότε ενεργοποιείται αυτός ο κανόνας",
     "active": "ενεργός",
     "description": "Όταν ορίζεται, ο κανόνας ενεργοποιείται μόνο εάν το γεγονός ταιριάζει με όλα τα φίλτρα συμπερίληψης και κανένα από τα φίλτρα εξαίρεσης.",
     "include": "Συμπερίληψη (λευκή λίστα)",
     "exclude": "Εξαίρεση (μαύρη λίστα)",
     "clearAll": "Εκκαθάριση όλων των συνθηκών",
-    "removeItem": "Κατάργηση {{label}}",
     "collapse": "Σύμπτυξη συνθηκών",
-    "userIdInvalid": "Εισαγάγετε έγκυρο αναγνωριστικό χρήστη Discord (17–20 ψηφία)",
-    "addUserId": "Προσθήκη αναγνωριστικού χρήστη",
     "includeChannels": "Μόνο σε αυτά τα κανάλια",
     "includeRoles": "Μόνο μέλη με αυτούς τους ρόλους",
     "includeUsers": "Μόνο αυτά τα μέλη",
@@ -157,190 +141,199 @@
     "excludeRoles": "Ποτέ μέλη με αυτούς τους ρόλους",
     "excludeUsers": "Ποτέ αυτά τα μέλη",
     "unsupportedWarning": "Αυτή η ενεργοποίηση δεν μπορεί να αξιολογήσει αυτά τα φίλτρα ({{filters}}), οπότε ο κανόνας δεν θα εκτελεστεί ποτέ όσο είναι ορισμένα.",
-    "removeUnsupported": "Κατάργηση φίλτρων που δεν μπορούν να εφαρμοστούν"
+    "removeUnsupported": "Κατάργηση φίλτρων που δεν μπορούν να εφαρμοστούν",
+    "addMember": "Προσθήκη μέλους...",
+    "memberSearchHint": "Πληκτρολογήστε ένα όνομα για αναζήτηση μελών"
   },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "Δεν είναι δυνατή η σύνδεση: θα δημιουργούσε κύκλο"
-    },
-    "labels": {
-      "rules": "Κανόνες",
-      "field": "Πεδίο",
-      "operator": "Τελεστής",
-      "value": "Τιμή"
-    },
-    "status": {
-      "ready": "Έτοιμο",
-      "notConfigured": "Μη ρυθμισμένο"
-    },
+  "editor": {
+    "backToRules": "Κανόνες",
+    "ruleNamePlaceholder": "Όνομα κανόνα...",
+    "priorityTooltip": "Προτεραιότητα (0–100)",
+    "addAction": "Ενέργεια",
+    "addCondition": "Συνθήκη",
+    "addDelay": "Καθυστέρηση",
+    "genericError": "Παρουσιάστηκε σφάλμα",
+    "canvasLabel": "Καμβάς επεξεργασίας ροής εργασίας. Σύρετε τις λαβές των κόμβων για να συνδέσετε βήματα.",
+    "fitToView": "Προσαρμογή στην προβολή",
+    "disconnectHint": "Σύρετε τις λαβές για σύνδεση. Για αποσύνδεση, κλικ σε μια γραμμή + Del",
     "shortcuts": {
       "close": "Κλείσιμο",
       "save": "Αποθήκευση",
       "removeNode": "Αφαίρεση κόμβου",
       "addAction": "Προσθήκη ενέργειας",
       "fitView": "Προσαρμογή προβολής"
-    }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "Προσαρμογή στην προβολή",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
     },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
+    "issues_one": "{{count}} πρόβλημα",
+    "issues_other": "{{count}} προβλήματα",
+    "draftRestored": "Το πρόχειρο αποκαταστάθηκε από προηγούμενη συνεδρία",
+    "discardDraftAction": "Απόρριψη προχείρου",
     "discardChangesTitle": "Απόρριψη μη αποθηκευμένων αλλαγών;",
     "discardChangesDescription": "Αυτός ο κανόνας έχει αλλαγές που δεν έχουν αποθηκευτεί. Αν κλείσετε το πρόγραμμα επεξεργασίας, θα χαθούν.",
     "discardChanges": "Απόρριψη αλλαγών",
-    "draftRestored": "Το πρόχειρο αποκαταστάθηκε από προηγούμενη συνεδρία",
-    "discardDraftAction": "Απόρριψη προχείρου",
-    "discardTitle": "Απόρριψη αλλαγών;",
-    "discardDescription": "Έχετε μη αποθηκευμένες αλλαγές. Το πρόχειρο αποθηκεύεται τοπικά, αλλά θα φύγετε από το πρόγραμμα επεξεργασίας.",
-    "discardConfirm": "Απόρριψη και κλείσιμο"
+    "issuesErrorHint": "Διορθώστε τα για να μπορέσει να αποθηκευτεί ο κανόνας. Επιλέξτε ένα για να μεταβείτε σε αυτό.",
+    "issuesWarningHint": "Δεν εμποδίζουν την αποθήκευση, αλλά ο κανόνας ίσως δεν λειτουργεί όπως περιμένετε.",
+    "saveBlocked_one": "Δεν είναι δυνατή η αποθήκευση: πρέπει πρώτα να διορθωθεί {{count}} πρόβλημα",
+    "saveBlocked_other": "Δεν είναι δυνατή η αποθήκευση: πρέπει πρώτα να διορθωθούν {{count}} προβλήματα",
+    "zoomIn": "Μεγέθυνση",
+    "zoomOut": "Σμίκρυνση",
+    "miniMap": "Μικρός χάρτης της ροής εργασίας",
+    "nodeHint": "Πατήστε Enter ή το πλήκτρο διαστήματος για να επιλέξετε ένα βήμα. Στη συνέχεια, τα βέλη το μετακινούν, το Delete το αφαιρεί και το Escape ακυρώνει.",
+    "edgeHint": "Πατήστε Enter ή το πλήκτρο διαστήματος για να επιλέξετε μια σύνδεση. Στη συνέχεια, το Delete την αφαιρεί και το Escape ακυρώνει."
   },
   "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
+    "trigger": "Ρυθμίσεις εναύσματος",
+    "condition": "Συνθήκη",
+    "delay": "Καθυστέρηση",
+    "actionStep": "Βήμα ενέργειας",
+    "action": "Ενέργεια {{index}}",
+    "settings": "Ρυθμίσεις",
+    "filters": "Φίλτρα",
+    "vars": "Μεταβλ.",
+    "variables": "Μεταβλητές",
+    "eventType": "Τύπος γεγονότος",
+    "selectEvent": "Επιλογή γεγονότος...",
+    "searchEvent": "Αναζήτηση γεγονότων...",
+    "noEventResults": "Δεν βρέθηκαν γεγονότα",
+    "search": "Αναζήτηση...",
+    "noResults": "Κανένα αποτέλεσμα",
+    "actionType": "Τύπος ενέργειας",
+    "selectAction": "Επιλογή ενέργειας...",
     "moveUp": "Μετακίνηση επάνω",
     "moveDown": "Μετακίνηση κάτω",
     "removeAction": "Αφαίρεση ενέργειας",
     "removeStep": "Αφαίρεση βήματος",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+    "removeCondition": "Αφαίρεση συνθήκης",
+    "removeDelay": "Αφαίρεση καθυστέρησης",
+    "stepNotFound": "Το βήμα δεν βρέθηκε",
+    "field": "Πεδίο",
+    "selectField": "Επιλογή πεδίου...",
+    "operator": "Τελεστής",
+    "selectOperator": "Επιλογή τελεστή...",
+    "value": "Τιμή",
+    "valuePlaceholder": "Τιμή για σύγκριση...",
+    "commaSeparated": "Τιμές χωρισμένες με κόμμα",
+    "yesBranchLabel": "Ο κλάδος «Ναι» →",
+    "yesBranchDesc": " συνεχίζει όταν η συνθήκη είναι αληθής",
+    "noBranchLabel": "Ο κλάδος «Όχι» →",
+    "noBranchDesc": " συνεχίζει όταν η συνθήκη είναι ψευδής",
+    "delaySeconds": "Καθυστέρηση (δευτερόλεπτα)",
+    "delayRange": "1–300 δευτερόλεπτα (έως 5 λεπτά)",
+    "noVariables": "Επιλέξτε πρώτα έναν τύπο γεγονότος για να δείτε τις διαθέσιμες μεταβλητές.",
+    "variablesHint": "Κάντε κλικ σε μια μεταβλητή για να την αντιγράψετε. Χρησιμοποιήστε την σε πεδία μηνύματος και κειμένου.",
+    "copied": "Αντιγράφηκε!",
+    "copyVariable": "Αντιγραφή {{name}}",
+    "connections": "Συνδέσεις",
+    "thenTarget": "Αν ισχύει, μετάβαση σε",
+    "elseTarget": "Αν δεν ισχύει, μετάβαση σε",
+    "nextTarget": "Επόμενο βήμα",
+    "endStop": "Τέλος (διακοπή εδώ)",
+    "selectStep": "Επιλέξτε βήμα",
+    "removeConfirmDescription": "Θα αφαιρεθεί από τη ροή εργασίας. Μπορείτε ακόμα να ακυρώσετε πριν από την αποθήκευση."
   },
   "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+    "channelId": "ID καναλιού",
+    "channelName": "Όνομα καναλιού",
+    "userId": "ID χρήστη",
+    "userName": "Όνομα χρήστη",
+    "roleId": "ID ρόλου",
+    "roleName": "Όνομα ρόλου",
+    "messageContent": "Περιεχόμενο μηνύματος",
+    "memberCount": "Αριθμός μελών"
   },
   "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
+    "equals": "Ισούται με",
+    "notEquals": "Δεν ισούται με",
+    "contains": "Περιέχει",
+    "notContains": "Δεν περιέχει",
+    "startsWith": "Ξεκινά με",
+    "endsWith": "Τελειώνει με",
+    "greaterThan": "Μεγαλύτερο από",
+    "lessThan": "Μικρότερο από",
+    "hasRole": "Έχει τον ρόλο",
+    "notHasRole": "Δεν έχει τον ρόλο",
+    "inList": "Είναι στη λίστα",
+    "notInList": "Δεν είναι στη λίστα"
   },
   "operatorShort": {
     "equals": "=",
     "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
+    "contains": "περιέχει",
+    "notContains": "δεν περιέχει",
+    "startsWith": "ξεκινά με",
+    "endsWith": "τελειώνει με",
     "greaterThan": ">",
     "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
+    "hasRole": "έχει ρόλο",
+    "notHasRole": "δεν έχει ρόλο",
+    "inList": "σε",
+    "notInList": "όχι σε"
   },
   "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
+    "trigger": "Έναυσμα",
+    "action": "Ενέργεια {{index}}",
+    "condition": "Συνθήκη",
+    "delay": "Καθυστέρηση",
+    "selectTrigger": "Επιλογή εναύσματος",
+    "selectAction": "Επιλογή ενέργειας",
+    "ifField": "Αν {{field}}",
+    "configureCondition": "Διαμόρφωση συνθήκης",
+    "delayLabel": "Καθυστέρηση",
+    "wait": "Αναμονή {{duration}}",
+    "nextStep": "Επόμενο βήμα",
+    "yesThen": "Ναι (τότε)",
+    "noElse": "Όχι (αλλιώς)",
+    "unconfigured": "Μη ρυθμισμένο",
+    "ariaTrigger": "Έναυσμα: {{label}}",
+    "ariaAction": "Ενέργεια {{index}}: {{label}}",
+    "ariaCondition": "Συνθήκη: {{label}}",
+    "ariaDelay": "Καθυστέρηση: {{label}}",
+    "branchYes": "Ναι",
+    "branchNo": "Όχι",
+    "hasError": "Έχει σφάλμα",
+    "hasWarning": "Έχει προειδοποίηση",
+    "activeFilters_one": "{{count}} ενεργό φίλτρο",
+    "activeFilters_other": "{{count}} ενεργά φίλτρα"
   },
   "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
+    "never": "Ποτέ",
     "duplicate": "Διπλότυπο",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
+    "select": "Επιλογή",
+    "steps": "+{{count}} βήματα",
+    "selectRule": "Επιλογή: {{name}}",
+    "enableRuleNamed": "Ενεργοποίηση: {{name}}",
+    "disableRuleNamed": "Απενεργοποίηση: {{name}}",
+    "misconfiguredBadge": "Ελλιπής",
+    "misconfiguredHint": "Από μια ενέργεια λείπει μια απαραίτητη ρύθμιση, οπότε ο κανόνας δεν μπορεί να εκτελεστεί. Ανοίξτε τον για να ολοκληρώσετε τη ρύθμισή του."
   },
   "actionPreview": {
     "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
+    "roleId": "ID ρόλου: {{id}}...",
+    "webhookConfigured": "Το webhook ρυθμίστηκε",
+    "channelConfigured": "Το κανάλι ρυθμίστηκε"
   },
   "validation": {
     "noEntryStep": "Συνδέστε το έναυσμα με ένα βήμα — αυτή η ροή εργασίας δεν έχει σημείο εκκίνησης",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+    "nameRequired": "Το όνομα του κανόνα είναι υποχρεωτικό",
+    "noEventType": "Δεν έχει επιλεγεί τύπος γεγονότος",
+    "atLeastOneAction": "Πρέπει να ρυθμιστεί τουλάχιστον μία ενέργεια",
+    "actionLabel": "Ενέργεια {{index}}",
+    "actionStepLabel": "Ενέργεια «{{id}}»",
+    "conditionValueEmpty": "Συνθήκη «{{id}}»: η τιμή είναι κενή",
+    "conditionNoBranches": "Συνθήκη «{{id}}»: δεν έχει συνδεθεί κανένας κλάδος",
+    "delayOutOfRange": "Καθυστέρηση «{{id}}»: πρέπει να είναι 1–300 δευτερόλεπτα",
+    "delayNotConnected": "Καθυστέρηση «{{id}}»: δεν είναι συνδεδεμένη με επόμενο βήμα",
+    "stepUnreachable": "Το βήμα «{{id}}» δεν είναι προσβάσιμο από το έναυσμα",
+    "noActionType": "{{label}}: δεν έχει επιλεγεί τύπος ενέργειας",
+    "fieldRequired": "{{label}}: το πεδίο «{{field}}» είναι υποχρεωτικό"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "Δεν είναι δυνατή η σύνδεση: θα δημιουργούσε κύκλο"
+    },
+    "status": {
+      "ready": "Έτοιμο",
+      "notConfigured": "Μη ρυθμισμένο"
+    }
   },
   "eventTypes": {
     "memberJoin": {
@@ -419,5 +412,144 @@
       "label": "Λήξη ενίσχυσης",
       "description": "Όταν ένα μέλος σταματά να ενισχύει τον διακομιστή"
     }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Αποστολή μηνύματος",
+      "description": "Αποστολή μηνύματος σε κανάλι"
+    },
+    "sendEmbed": {
+      "label": "Αποστολή embed",
+      "description": "Αποστολή embed σε κανάλι"
+    },
+    "sendDM": {
+      "label": "Αποστολή DM",
+      "description": "Αποστολή άμεσου μηνύματος στον χρήστη"
+    },
+    "addRole": {
+      "label": "Προσθήκη ρόλου",
+      "description": "Προσθήκη ρόλου στο μέλος"
+    },
+    "removeRole": {
+      "label": "Αφαίρεση ρόλου",
+      "description": "Αφαίρεση ρόλου από το μέλος"
+    },
+    "logToChannel": {
+      "label": "Καταγραφή σε κανάλι",
+      "description": "Καταγραφή των στοιχείων του γεγονότος σε κανάλι"
+    },
+    "sendWebhook": {
+      "label": "Αποστολή webhook",
+      "description": "Αποστολή αιτήματος HTTP σε εξωτερικό URL"
+    },
+    "setNickname": {
+      "label": "Ορισμός ψευδωνύμου",
+      "description": "Ορισμός του ψευδωνύμου του μέλους"
+    },
+    "createThread": {
+      "label": "Δημιουργία νήματος",
+      "description": "Δημιουργία νέου νήματος στο κανάλι"
+    },
+    "addReaction": {
+      "label": "Προσθήκη αντίδρασης",
+      "description": "Προσθήκη αντίδρασης στο μήνυμα που ενεργοποίησε τον κανόνα"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Κανάλι"
+    },
+    "sendMessage_message": {
+      "label": "Μήνυμα",
+      "placeholder": "Χρησιμοποιήστε {user}, {channel} κ.λπ."
+    },
+    "sendEmbed_channelId": {
+      "label": "Κανάλι"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Τίτλος embed",
+      "placeholder": "Τίτλος embed..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Περιγραφή embed",
+      "placeholder": "Περιγραφή embed... υποστηρίζει {user}, {channel} κ.λπ."
+    },
+    "sendEmbed_embed_color": {
+      "label": "Χρώμα embed"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Υποσέλιδο embed",
+      "placeholder": "Κείμενο υποσέλιδου..."
+    },
+    "sendDM_message": {
+      "label": "Μήνυμα",
+      "placeholder": "Μήνυμα DM... υποστηρίζει {user}, {guild} κ.λπ."
+    },
+    "addRole_roleId": {
+      "label": "Ρόλος"
+    },
+    "removeRole_roleId": {
+      "label": "Ρόλος"
+    },
+    "logToChannel_channelId": {
+      "label": "Κανάλι"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "URL του webhook"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "Μέθοδος HTTP"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Κεφαλίδες (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Πρότυπο σώματος",
+      "placeholder": "Σώμα JSON... υποστηρίζει {user}, {channel} κ.λπ."
+    },
+    "setNickname_nickname": {
+      "label": "Ψευδώνυμο",
+      "placeholder": "Νέο ψευδώνυμο... υποστηρίζει {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "Κανάλι"
+    },
+    "createThread_threadName": {
+      "label": "Όνομα νήματος",
+      "placeholder": "Όνομα νήματος... υποστηρίζει {user.name} κ.λπ."
+    },
+    "addReaction_emoji": {
+      "label": "Emoji",
+      "placeholder": "Emoji Unicode ή ID προσαρμοσμένου emoji"
+    }
+  },
+  "templateVariables": {
+    "user": "Αναφορά χρήστη (π.χ. @Χρήστης)",
+    "user_name": "Όνομα χρήστη",
+    "user_tag": "Ετικέτα χρήστη (π.χ. Χρήστης#0001)",
+    "user_id": "ID χρήστη",
+    "channel": "Αναφορά καναλιού",
+    "channel_name": "Όνομα καναλιού",
+    "channel_id": "ID καναλιού",
+    "role": "Αναφορά ρόλου",
+    "role_name": "Όνομα ρόλου",
+    "role_id": "ID ρόλου",
+    "guild": "Όνομα διακομιστή",
+    "guild_memberCount": "Αριθμός μελών του διακομιστή",
+    "timestamp": "Τρέχουσα ημερομηνία και ώρα",
+    "message_content": "Περιεχόμενο μηνύματος",
+    "message_id": "ID μηνύματος",
+    "message_url": "URL μηνύματος",
+    "emoji": "Emoji (Unicode ή προσαρμοσμένο)",
+    "emoji_name": "Όνομα emoji",
+    "ban_reason": "Λόγος αποκλεισμού",
+    "old_nickname": "Προηγούμενο ψευδώνυμο",
+    "new_nickname": "Νέο ψευδώνυμο",
+    "boost_since": "Ημερομηνία και ώρα έναρξης της ενίσχυσης",
+    "timeout_until": "Ημερομηνία και ώρα λήξης της σίγασης",
+    "voice_channel": "Αναφορά φωνητικού καναλιού",
+    "voice_channel_name": "Όνομα φωνητικού καναλιού",
+    "thread_name": "Όνομα νήματος",
+    "thread_id": "ID νήματος"
   }
 }

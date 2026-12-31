@@ -14,10 +14,6 @@
     "paneMenuLabel": "Радње платна",
     "edgeMenuLabel": "Радње везе"
   },
-  "breadcrumb": {
-    "guild": "Сервер",
-    "automation": "Аутоматизација"
-  },
   "title": "Правила аутоматизације",
   "subtitle": "Конфигуришите окидаче засноване на догађајима и аутоматизоване одговоре за ваш сервер.",
   "createRule": "Креирај правило",
@@ -45,6 +41,8 @@
   "bulk": {
     "selected": "{{count}} правило изабрано",
     "selected_other": "{{count}} правила изабрано",
+    "selected_one": "{{count}} правило изабрано",
+    "selected_few": "{{count}} правила изабрана",
     "enable": "Омогући",
     "disable": "Онемогући",
     "delete": "Обриши",
@@ -52,8 +50,7 @@
   },
   "empty": {
     "title": "Започните са аутоматизацијом",
-    "description": "Изаберите шаблон за брзи почетак или креирајте правило од нуле.",
-    "createFromScratch": "Креирај од нуле"
+    "description": "Изаберите шаблон за брзи почетак или креирајте правило од нуле."
   },
   "noResults": {
     "title": "Нема одговарајућих правила",
@@ -72,15 +69,16 @@
     "banLoggerDesc": "Евидентирајте забране у модерацијски канал",
     "autoThread": "Аутоматска нит",
     "autoThreadDesc": "Аутоматски креирајте нит када се пошаље порука",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "Порука добродошлице",
+    "welcomeMessageDefault": "Добро дошли на сервер, {user}! Драго нам је што сте овде.",
+    "autoRoleName": "Аутоматска улога",
+    "logDeletedName": "Евиденција обрисаних порука",
+    "boostThankYouName": "Захвалност за буст",
+    "boostThankYouDefault": "Хвала на бусту за {guild}, {user}! Сјајни сте!",
+    "banLoggerName": "Записивач забрана",
+    "autoThreadName": "Аутоматска нит",
+    "autoThreadDefault": "Дискусија: {user.name}",
+    "browse": "Прегледај шаблоне"
   },
   "deleteDialog": {
     "title": "Обриши правило",
@@ -91,6 +89,8 @@
     "title": "Обриши изабрана правила",
     "description": "Да ли сте сигурни да желите да обришете {{count}} правило? Ова радња се не може поништити.",
     "description_other": "Да ли сте сигурни да желите да обришете {{count}} правила? Ова радња се не може поништити.",
+    "description_one": "Да ли сте сигурни да желите да обришете {{count}} правило? Ова радња се не може поништити.",
+    "description_few": "Да ли сте сигурни да желите да обришете {{count}} правила? Ова радња се не може поништити.",
     "confirm": "Обриши све"
   },
   "toast": {
@@ -108,27 +108,17 @@
     "bulkDeleted": "{{count}} правила обрисано",
     "bulkDeleteFailed": "Брисање правила није успело",
     "updated": "Правило ажурирано",
-    "created": "Правило креирано"
+    "created": "Правило креирано",
+    "ruleRestored": "Правило враћено"
   },
   "form": {
-    "ruleName": "Назив правила",
-    "ruleNamePlaceholder": "Моје правило...",
     "eventType": "Тип догађаја",
-    "selectEvent": "Изаберите догађај...",
-    "priority": "Приоритет",
     "actions": "Акције",
-    "addAction": "+ Додај акцију",
     "enabled": "Омогућено",
-    "editRule": "Уреди правило",
-    "createRule": "Креирај правило",
-    "workflowView": "Приказ тока рада",
-    "draftRestored": "Нацрт је враћен из претходне сесије.",
-    "dismiss": "Одбаци",
     "atLeastOneAction": "Мора бити конфигурисана најмање једна акција са типом.",
     "saving": "Чување...",
     "update": "Ажурирај правило",
-    "create": "Креирај правило",
-    "cancel": "Откажи"
+    "create": "Креирај правило"
   },
   "conditions": {
     "title": "Услови",
@@ -139,17 +129,13 @@
     "addRole": "Додај улогу...",
     "excludeChannel": "Искључи канал...",
     "excludeRole": "Искључи улогу...",
-    "userId": "ID корисника...",
     "addConditions": "Додајте услове за филтрирање покретања овог правила",
     "active": "активно",
     "description": "Када је постављено, ово правило се активира само ако догађај одговара свим филтерима укључивања и ниједном филтеру искључивања.",
     "include": "Укључи (бела листа)",
     "exclude": "Искључи (црна листа)",
     "clearAll": "Обриши све услове",
-    "removeItem": "Уклони {{label}}",
     "collapse": "Скупи услове",
-    "userIdInvalid": "Унесите важећи Discord кориснички ИД (17–20 цифара)",
-    "addUserId": "Додај кориснички ИД",
     "includeChannels": "Само у овим каналима",
     "includeRoles": "Само чланови са овим улогама",
     "includeUsers": "Само ови чланови",
@@ -157,189 +143,418 @@
     "excludeRoles": "Никада чланови са овим улогама",
     "excludeUsers": "Никада ови чланови",
     "unsupportedWarning": "Овај окидач не може да процени ове филтере ({{filters}}), па се правило никада неће покренути док су подешени.",
-    "removeUnsupported": "Уклони филтере који се не могу применити"
+    "removeUnsupported": "Уклони филтере који се не могу применити",
+    "addMember": "Додај члана...",
+    "memberSearchHint": "Унесите име да бисте пронашли члана"
+  },
+  "editor": {
+    "backToRules": "Правила",
+    "ruleNamePlaceholder": "Назив правила...",
+    "priorityTooltip": "Приоритет (0–100)",
+    "addAction": "Радња",
+    "addCondition": "Услов",
+    "addDelay": "Одлагање",
+    "genericError": "Дошло је до грешке",
+    "canvasLabel": "Платно уређивача тока рада. Превуците тачке на чворовима да бисте повезали кораке.",
+    "fitToView": "Уклопи у приказ",
+    "disconnectHint": "Превуците тачке да бисте повезали кораке. За прекид изаберите везу + Del",
+    "shortcuts": {
+      "close": "Затвори",
+      "save": "Сачувај",
+      "removeNode": "Уклони чвор",
+      "addAction": "Додај радњу",
+      "fitView": "Уклопи приказ"
+    },
+    "issues_one": "{{count}} проблем",
+    "issues_other": "{{count}} проблема",
+    "issues_few": "{{count}} проблема",
+    "draftRestored": "Нацрт враћен из претходне сесије",
+    "discardDraftAction": "Одбаци нацрт",
+    "discardChangesTitle": "Одбацити несачуване измене?",
+    "discardChangesDescription": "Ово правило има измене које нису сачуване. Затварањем уређивача биће изгубљене.",
+    "discardChanges": "Одбаци измене",
+    "issuesErrorHint": "Исправите ове проблеме да би правило могло да се сачува. Изаберите проблем да бисте прешли на њега.",
+    "issuesWarningHint": "Ово неће спречити чување, али правило можда неће радити онако како очекујете.",
+    "saveBlocked_one": "Чување није могуће: прво исправите {{count}} проблем",
+    "saveBlocked_other": "Чување није могуће: прво исправите {{count}} проблема",
+    "saveBlocked_few": "Чување није могуће: прво исправите {{count}} проблема",
+    "zoomIn": "Увећај",
+    "zoomOut": "Умањи",
+    "miniMap": "Мала мапа тока рада",
+    "nodeHint": "Притисните Enter или размак да бисте изабрали корак. Затим га стрелице померају, Delete га уклања, а Escape отказује избор.",
+    "edgeHint": "Притисните Enter или размак да бисте изабрали везу. Затим је Delete уклања, а Escape отказује избор."
+  },
+  "panel": {
+    "trigger": "Подешавања окидача",
+    "condition": "Услов",
+    "delay": "Одлагање",
+    "actionStep": "Корак радње",
+    "action": "Радња {{index}}",
+    "settings": "Подешавања",
+    "filters": "Филтери",
+    "vars": "Пром.",
+    "variables": "Променљиве",
+    "eventType": "Тип догађаја",
+    "selectEvent": "Изаберите догађај...",
+    "searchEvent": "Претражи догађаје...",
+    "noEventResults": "Нема пронађених догађаја",
+    "search": "Претражи...",
+    "noResults": "Нема резултата",
+    "actionType": "Тип радње",
+    "selectAction": "Изаберите радњу...",
+    "moveUp": "Помери нагоре",
+    "moveDown": "Помери надоле",
+    "removeAction": "Уклони радњу",
+    "removeStep": "Уклони корак",
+    "removeCondition": "Уклони услов",
+    "removeDelay": "Уклони одлагање",
+    "stepNotFound": "Корак није пронађен",
+    "field": "Поље",
+    "selectField": "Изаберите поље...",
+    "operator": "Оператор",
+    "selectOperator": "Изаберите оператор...",
+    "value": "Вредност",
+    "valuePlaceholder": "Вредност за поређење...",
+    "commaSeparated": "Вредности раздвојене зарезом",
+    "yesBranchLabel": "Грана „Да“ →",
+    "yesBranchDesc": " наставља се када је услов испуњен",
+    "noBranchLabel": "Грана „Не“ →",
+    "noBranchDesc": " наставља се када услов није испуњен",
+    "delaySeconds": "Одлагање (секунде)",
+    "delayRange": "1–300 секунди (највише 5 минута)",
+    "noVariables": "Прво изаберите тип догађаја да бисте видели доступне променљиве.",
+    "variablesHint": "Кликните на променљиву да бисте је копирали. Користите је у порукама и текстуалним пољима.",
+    "copied": "Копирано!",
+    "copyVariable": "Копирај {{name}}",
+    "connections": "Везе",
+    "thenTarget": "Ако је испуњено, иди на",
+    "elseTarget": "Ако није испуњено, иди на",
+    "nextTarget": "Следећи корак",
+    "endStop": "Крај (стани овде)",
+    "selectStep": "Изаберите корак",
+    "removeConfirmDescription": "Овај корак ће бити уклоњен из тока рада. Још увек можете да одустанете пре чувања."
+  },
+  "conditionFields": {
+    "channelId": "ID канала",
+    "channelName": "Назив канала",
+    "userId": "ID корисника",
+    "userName": "Корисничко име",
+    "roleId": "ID улоге",
+    "roleName": "Назив улоге",
+    "messageContent": "Садржај поруке",
+    "memberCount": "Број чланова"
+  },
+  "conditionOperators": {
+    "equals": "Једнако",
+    "notEquals": "Није једнако",
+    "contains": "Садржи",
+    "notContains": "Не садржи",
+    "startsWith": "Почиње са",
+    "endsWith": "Завршава се са",
+    "greaterThan": "Веће од",
+    "lessThan": "Мање од",
+    "hasRole": "Има улогу",
+    "notHasRole": "Нема улогу",
+    "inList": "Јесте на листи",
+    "notInList": "Није на листи"
+  },
+  "operatorShort": {
+    "equals": "=",
+    "notEquals": "≠",
+    "contains": "садржи",
+    "notContains": "не садржи",
+    "startsWith": "почиње са",
+    "endsWith": "завршава се са",
+    "greaterThan": ">",
+    "lessThan": "<",
+    "hasRole": "има улогу",
+    "notHasRole": "нема улогу",
+    "inList": "у",
+    "notInList": "није у"
+  },
+  "nodes": {
+    "trigger": "Окидач",
+    "action": "Радња {{index}}",
+    "condition": "Услов",
+    "delay": "Одлагање",
+    "selectTrigger": "Изабери окидач",
+    "selectAction": "Изабери радњу",
+    "ifField": "Ако {{field}}",
+    "configureCondition": "Подеси услов",
+    "delayLabel": "Одлагање",
+    "wait": "Сачекај {{duration}}",
+    "nextStep": "Следећи корак",
+    "yesThen": "Да (онда)",
+    "noElse": "Не (иначе)",
+    "unconfigured": "Није подешено",
+    "ariaTrigger": "Окидач: {{label}}",
+    "ariaAction": "Радња {{index}}: {{label}}",
+    "ariaCondition": "Услов: {{label}}",
+    "ariaDelay": "Одлагање: {{label}}",
+    "branchYes": "Да",
+    "branchNo": "Не",
+    "hasError": "Има грешку",
+    "hasWarning": "Има упозорење",
+    "activeFilters_one": "{{count}} активан филтер",
+    "activeFilters_other": "{{count}} активних филтера",
+    "activeFilters_few": "{{count}} активна филтера"
+  },
+  "ruleList": {
+    "never": "Никад",
+    "duplicate": "Дуплирај",
+    "select": "Изабери",
+    "steps": "Кораци: +{{count}}",
+    "selectRule": "Изабери „{{name}}“",
+    "enableRuleNamed": "Омогући „{{name}}“",
+    "disableRuleNamed": "Онемогући „{{name}}“",
+    "misconfiguredBadge": "Недовршено",
+    "misconfiguredHint": "Једној радњи недостаје обавезно подешавање, па ово правило не може да се покрене. Отворите га да бисте довршили подешавање."
+  },
+  "actionPreview": {
+    "embed": "Ембед: {{title}}",
+    "roleId": "ID улоге: {{id}}...",
+    "webhookConfigured": "Вебхук је подешен",
+    "channelConfigured": "Канал је подешен"
+  },
+  "validation": {
+    "noEntryStep": "Повежи окидач са кораком — овај ток рада нема почетну тачку",
+    "nameRequired": "Назив правила је обавезан",
+    "noEventType": "Тип догађаја није изабран",
+    "atLeastOneAction": "Мора бити подешена најмање једна радња",
+    "actionLabel": "Радња {{index}}",
+    "actionStepLabel": "Радња „{{id}}“",
+    "conditionValueEmpty": "Услов „{{id}}“: вредност је празна",
+    "conditionNoBranches": "Услов „{{id}}“: ниједна грана није повезана",
+    "delayOutOfRange": "Одлагање „{{id}}“: мора бити 1–300 секунди",
+    "delayNotConnected": "Одлагање „{{id}}“: није повезано са следећим кораком",
+    "stepUnreachable": "До корака „{{id}}“ не може да се дође од окидача",
+    "noActionType": "{{label}}: тип радње није изабран",
+    "fieldRequired": "{{label}}: поље „{{field}}“ је обавезно"
   },
   "workflow": {
     "errors": {
       "cyclicConnection": "Не може да се повеже: направило би циклус"
     },
-    "labels": {
-      "rules": "Правила",
-      "field": "Поље",
-      "operator": "Оператор",
-      "value": "Вредност"
-    },
     "status": {
       "ready": "Спремно",
       "notConfigured": "Није конфигурисано"
-    },
-    "shortcuts": {
-      "close": "Затвори",
-      "save": "Сачувај",
-      "removeNode": "Уклони чвор",
-      "addAction": "Додај акцију",
-      "fitView": "Уклопи приказ"
     }
   },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "Уклопи у приказ",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
+  "eventTypes": {
+    "memberJoin": {
+      "label": "Члан се придружио",
+      "description": "Када се нови члан придружи серверу"
     },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
-    "discardChangesTitle": "Одбацити несачуване измене?",
-    "discardChangesDescription": "Ово правило има измене које нису сачуване. Затварањем уређивача биће изгубљене.",
-    "discardChanges": "Одбаци измене",
-    "draftRestored": "Нацрт враћен из претходне сесије",
-    "discardDraftAction": "Одбаци нацрт",
-    "discardTitle": "Одбацити измене?",
-    "discardDescription": "Имате несачуване измене. Нацрт се чува локално, али ћете напустити уређивач.",
-    "discardConfirm": "Одбаци и затвори"
+    "memberLeave": {
+      "label": "Члан је отишао",
+      "description": "Када члан напусти сервер"
+    },
+    "memberBanned": {
+      "label": "Члан је добио забрану",
+      "description": "Када члан добије забрану"
+    },
+    "memberUnbanned": {
+      "label": "Члану је укинута забрана",
+      "description": "Када се члану укине забрана"
+    },
+    "messageDeleted": {
+      "label": "Порука је обрисана",
+      "description": "Када се порука обрише"
+    },
+    "roleAdded": {
+      "label": "Улога је додата",
+      "description": "Када се члану дода улога"
+    },
+    "roleRemoved": {
+      "label": "Улога је уклоњена",
+      "description": "Када се члану уклони улога"
+    },
+    "channelCreated": {
+      "label": "Канал је креиран",
+      "description": "Када се креира нови канал"
+    },
+    "channelDeleted": {
+      "label": "Канал је обрисан",
+      "description": "Када се канал обрише"
+    },
+    "voiceJoin": {
+      "label": "Улазак у гласовни канал",
+      "description": "Када члан уђе у гласовни канал"
+    },
+    "voiceLeave": {
+      "label": "Излазак из гласовног канала",
+      "description": "Када члан изађе из гласовног канала"
+    },
+    "messageCreated": {
+      "label": "Порука је послата",
+      "description": "Када се у канал пошаље порука"
+    },
+    "reactionAdded": {
+      "label": "Реакција је додата",
+      "description": "Када се на поруку дода реакција"
+    },
+    "reactionRemoved": {
+      "label": "Реакција је уклоњена",
+      "description": "Када се са поруке уклони реакција"
+    },
+    "nicknameChanged": {
+      "label": "Надимак је промењен",
+      "description": "Када се промени надимак члана"
+    },
+    "memberTimeout": {
+      "label": "Члан је добио тајмаут",
+      "description": "Када члан добије тајмаут"
+    },
+    "threadCreated": {
+      "label": "Нит је креирана",
+      "description": "Када се креира нова нит"
+    },
+    "boostStart": {
+      "label": "Почетак буста",
+      "description": "Када члан почне да бустује сервер"
+    },
+    "boostEnd": {
+      "label": "Крај буста",
+      "description": "Када члан престане да бустује сервер"
+    }
   },
-  "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
-    "moveUp": "Помери нагоре",
-    "moveDown": "Помери надоле",
-    "removeAction": "Уклони радњу",
-    "removeStep": "Уклони корак",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Пошаљи поруку",
+      "description": "Пошаљи поруку у канал"
+    },
+    "sendEmbed": {
+      "label": "Пошаљи ембед",
+      "description": "Пошаљи ембед у канал"
+    },
+    "sendDM": {
+      "label": "Пошаљи DM",
+      "description": "Пошаљи кориснику приватну поруку"
+    },
+    "addRole": {
+      "label": "Додај улогу",
+      "description": "Додај улогу члану"
+    },
+    "removeRole": {
+      "label": "Уклони улогу",
+      "description": "Уклони улогу члану"
+    },
+    "logToChannel": {
+      "label": "Забележи у канал",
+      "description": "Забележи детаље догађаја у канал"
+    },
+    "sendWebhook": {
+      "label": "Пошаљи вебхук",
+      "description": "Пошаљи HTTP захтев на спољни URL"
+    },
+    "setNickname": {
+      "label": "Постави надимак",
+      "description": "Постави надимак члана"
+    },
+    "createThread": {
+      "label": "Креирај нит",
+      "description": "Креирај нову нит у каналу"
+    },
+    "addReaction": {
+      "label": "Додај реакцију",
+      "description": "Додај реакцију на поруку која је покренула правило"
+    }
   },
-  "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Канал"
+    },
+    "sendMessage_message": {
+      "label": "Порука",
+      "placeholder": "Користите {user}, {channel} итд."
+    },
+    "sendEmbed_channelId": {
+      "label": "Канал"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Наслов ембеда",
+      "placeholder": "Наслов ембеда..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Опис ембеда",
+      "placeholder": "Опис ембеда... подржава {user}, {channel} итд."
+    },
+    "sendEmbed_embed_color": {
+      "label": "Боја ембеда"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Подножје ембеда",
+      "placeholder": "Текст подножја..."
+    },
+    "sendDM_message": {
+      "label": "Порука",
+      "placeholder": "Приватна порука... подржава {user}, {guild} итд."
+    },
+    "addRole_roleId": {
+      "label": "Улога"
+    },
+    "removeRole_roleId": {
+      "label": "Улога"
+    },
+    "logToChannel_channelId": {
+      "label": "Канал"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "URL вебхука"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "HTTP метод"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Заглавља (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Шаблон тела захтева",
+      "placeholder": "JSON тело... подржава {user}, {channel} итд."
+    },
+    "setNickname_nickname": {
+      "label": "Надимак",
+      "placeholder": "Нови надимак... подржава {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "Канал"
+    },
+    "createThread_threadName": {
+      "label": "Назив нити",
+      "placeholder": "Назив нити... подржава {user.name} итд."
+    },
+    "addReaction_emoji": {
+      "label": "Емоџи",
+      "placeholder": "Unicode емоџи или ID прилагођеног емоџија"
+    }
   },
-  "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
-  },
-  "operatorShort": {
-    "equals": "=",
-    "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
-    "greaterThan": ">",
-    "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
-  },
-  "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
-  },
-  "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
-    "duplicate": "Дуплирај",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
-  },
-  "actionPreview": {
-    "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
-  },
-  "validation": {
-    "noEntryStep": "Повежи окидач са кораком — овај ток рада нема почетну тачку",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+  "templateVariables": {
+    "user": "Помињање корисника (нпр. @Корисник)",
+    "user_name": "Корисничко име",
+    "user_tag": "Ознака корисника (нпр. User#0001)",
+    "user_id": "ID корисника",
+    "channel": "Помињање канала",
+    "channel_name": "Назив канала",
+    "channel_id": "ID канала",
+    "role": "Помињање улоге",
+    "role_name": "Назив улоге",
+    "role_id": "ID улоге",
+    "guild": "Назив сервера",
+    "guild_memberCount": "Број чланова сервера",
+    "timestamp": "Тренутни датум и време",
+    "message_content": "Садржај поруке",
+    "message_id": "ID поруке",
+    "message_url": "URL поруке",
+    "emoji": "Емоџи (Unicode или прилагођени)",
+    "emoji_name": "Назив емоџија",
+    "ban_reason": "Разлог забране",
+    "old_nickname": "Претходни надимак",
+    "new_nickname": "Нови надимак",
+    "boost_since": "Датум и време почетка буста",
+    "timeout_until": "Датум и време истека тајмаута",
+    "voice_channel": "Помињање гласовног канала",
+    "voice_channel_name": "Назив гласовног канала",
+    "thread_name": "Назив нити",
+    "thread_id": "ID нити"
   }
 }

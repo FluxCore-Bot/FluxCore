@@ -14,10 +14,6 @@
     "paneMenuLabel": "Lõuendi tegevused",
     "edgeMenuLabel": "Ühenduse tegevused"
   },
-  "breadcrumb": {
-    "guild": "Server",
-    "automation": "Automatiseerimine"
-  },
   "title": "Automatiseerimisreeglid",
   "subtitle": "Seadista sündmuspõhised käivitajad ja automaatreaktsioonid oma serveris.",
   "createRule": "Loo reegel",
@@ -45,6 +41,7 @@
   "bulk": {
     "selected": "{{count}} reegel valitud",
     "selected_other": "{{count}} reeglit valitud",
+    "selected_one": "{{count}} reegel valitud",
     "enable": "Luba",
     "disable": "Keela",
     "delete": "Kustuta",
@@ -52,8 +49,7 @@
   },
   "empty": {
     "title": "Alusta automatiseerimisega",
-    "description": "Vali mall kiireks alustamiseks või loo reegel nullist.",
-    "createFromScratch": "Loo nullist"
+    "description": "Vali mall kiireks alustamiseks või loo reegel nullist."
   },
   "noResults": {
     "title": "Sobivaid reegleid ei leitud",
@@ -72,15 +68,16 @@
     "banLoggerDesc": "Logi banni sündmused modereerimiskanalile",
     "autoThread": "Automaatne lõim",
     "autoThreadDesc": "Loo automaatselt lõim, kui sõnum saadetakse",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "Tervitussõnum",
+    "welcomeMessageDefault": "Tere tulemast serverisse, {user}! Meil on hea meel, et oled siin.",
+    "autoRoleName": "Automaatne roll",
+    "logDeletedName": "Kustutatud sõnumite logimine",
+    "boostThankYouName": "Tänu boostimise eest",
+    "boostThankYouDefault": "Aitäh, et boostid serverit {guild}, {user}! Oled super!",
+    "banLoggerName": "Bännide logimine",
+    "autoThreadName": "Automaatne lõim",
+    "autoThreadDefault": "Arutelu: {user.name}",
+    "browse": "Sirvi malle"
   },
   "deleteDialog": {
     "title": "Kustuta reegel",
@@ -89,8 +86,9 @@
   },
   "bulkDeleteDialog": {
     "title": "Kustuta valitud reeglid",
-    "description": "Kas oled kindel, et soovid kustutada {{count}} reegeli? Seda toimingut ei saa tagasi võtta.",
+    "description": "Kas oled kindel, et soovid kustutada {{count}} reegli? Seda toimingut ei saa tagasi võtta.",
     "description_other": "Kas oled kindel, et soovid kustutada {{count}} reeglit? Seda toimingut ei saa tagasi võtta.",
+    "description_one": "Kas oled kindel, et soovid kustutada {{count}} reegli? Seda toimingut ei saa tagasi võtta.",
     "confirm": "Kustuta kõik"
   },
   "toast": {
@@ -108,27 +106,17 @@
     "bulkDeleted": "{{count}} reeglit kustutatud",
     "bulkDeleteFailed": "Reeglite kustutamine ebaõnnestus",
     "updated": "Reegel uuendatud",
-    "created": "Reegel loodud"
+    "created": "Reegel loodud",
+    "ruleRestored": "Reegel taastatud"
   },
   "form": {
-    "ruleName": "Reegli nimi",
-    "ruleNamePlaceholder": "Minu reegel...",
     "eventType": "Sündmuse tüüp",
-    "selectEvent": "Vali sündmus...",
-    "priority": "Prioriteet",
     "actions": "Toimingud",
-    "addAction": "+ Lisa toiming",
     "enabled": "Lubatud",
-    "editRule": "Muuda reeglit",
-    "createRule": "Loo reegel",
-    "workflowView": "Töövoo vaade",
-    "draftRestored": "Mustand taastati eelmisest seansist.",
-    "dismiss": "Sulge",
     "atLeastOneAction": "Vähemalt üks toiming peab olema konfigureeritud tüübiga.",
     "saving": "Salvestamine...",
     "update": "Uuenda reeglit",
-    "create": "Loo reegel",
-    "cancel": "Tühista"
+    "create": "Loo reegel"
   },
   "conditions": {
     "title": "Tingimused",
@@ -139,17 +127,13 @@
     "addRole": "Lisa roll...",
     "excludeChannel": "Välista kanal...",
     "excludeRole": "Välista roll...",
-    "userId": "Kasutaja ID...",
     "addConditions": "Lisa tingimused, et filtreerida, millal see reegel käivitub",
     "active": "aktiivne",
     "description": "Kui on seadistatud, käivitub see reegel ainult siis, kui sündmus vastab kõigile kaasamisfilritele ja ühelegi välistamisfiltritele.",
     "include": "Kaasa (valge nimekiri)",
     "exclude": "Välista (must nimekiri)",
     "clearAll": "Tühjenda kõik tingimused",
-    "removeItem": "Eemalda {{label}}",
     "collapse": "Ahenda tingimused",
-    "userIdInvalid": "Sisesta kehtiv Discordi kasutaja ID (17–20 numbrit)",
-    "addUserId": "Lisa kasutaja ID",
     "includeChannels": "Ainult nendes kanalites",
     "includeRoles": "Ainult nende rollidega liikmed",
     "includeUsers": "Ainult need liikmed",
@@ -157,190 +141,199 @@
     "excludeRoles": "Mitte kunagi nende rollidega liikmed",
     "excludeUsers": "Mitte kunagi need liikmed",
     "unsupportedWarning": "See päästik ei suuda neid filtreid ({{filters}}) hinnata, seega reegel ei käivitu kunagi, kuni need on määratud.",
-    "removeUnsupported": "Eemalda filtrid, mida ei saa rakendada"
+    "removeUnsupported": "Eemalda filtrid, mida ei saa rakendada",
+    "addMember": "Lisa liige...",
+    "memberSearchHint": "Liikmete otsimiseks sisesta nimi"
+  },
+  "editor": {
+    "backToRules": "Reeglid",
+    "ruleNamePlaceholder": "Reegli nimi...",
+    "priorityTooltip": "Prioriteet (0–100)",
+    "addAction": "Tegevus",
+    "addCondition": "Tingimus",
+    "addDelay": "Viivitus",
+    "genericError": "Tekkis viga",
+    "canvasLabel": "Töövoo redaktori lõuend. Sammude ühendamiseks lohista sõlmede pidemeid.",
+    "fitToView": "Mahuta vaatesse",
+    "disconnectHint": "Ühendamiseks lohista pidemeid. Lahtiühendamiseks klõpsa joonel ja vajuta Del",
+    "shortcuts": {
+      "close": "Sulge",
+      "save": "Salvesta",
+      "removeNode": "Eemalda sõlm",
+      "addAction": "Lisa tegevus",
+      "fitView": "Kohanda vaadet"
+    },
+    "issues_one": "{{count}} probleem",
+    "issues_other": "{{count}} probleemi",
+    "draftRestored": "Mustand taastati eelmisest seansist",
+    "discardDraftAction": "Loobu mustandist",
+    "discardChangesTitle": "Kas loobuda salvestamata muudatustest?",
+    "discardChangesDescription": "Sellel reeglil on salvestamata muudatusi. Redaktori sulgemisel lähevad need kaotsi.",
+    "discardChanges": "Loobu muudatustest",
+    "issuesErrorHint": "Reegli salvestamiseks paranda need probleemid. Probleemi juurde liikumiseks vali see.",
+    "issuesWarningHint": "Need ei takista salvestamist, kuid reegel ei pruugi töötada ootuspäraselt.",
+    "saveBlocked_one": "Ei saa salvestada: enne tuleb lahendada {{count}} probleem",
+    "saveBlocked_other": "Ei saa salvestada: enne tuleb lahendada {{count}} probleemi",
+    "zoomIn": "Suurenda",
+    "zoomOut": "Vähenda",
+    "miniMap": "Töövoo minikaart",
+    "nodeHint": "Sammu valimiseks vajuta Enter või tühikut. Seejärel liigutavad nooleklahvid sammu, Delete eemaldab selle ja Escape tühistab.",
+    "edgeHint": "Ühenduse valimiseks vajuta Enter või tühikut. Seejärel eemaldab Delete selle ja Escape tühistab."
+  },
+  "panel": {
+    "trigger": "Päästiku seaded",
+    "condition": "Tingimus",
+    "delay": "Viivitus",
+    "actionStep": "Tegevuse samm",
+    "action": "Tegevus {{index}}",
+    "settings": "Seaded",
+    "filters": "Filtrid",
+    "vars": "Muut.",
+    "variables": "Muutujad",
+    "eventType": "Sündmuse tüüp",
+    "selectEvent": "Vali sündmus...",
+    "searchEvent": "Otsi sündmusi...",
+    "noEventResults": "Sündmusi ei leitud",
+    "search": "Otsi...",
+    "noResults": "Tulemusi pole",
+    "actionType": "Tegevuse tüüp",
+    "selectAction": "Vali tegevus...",
+    "moveUp": "Liiguta üles",
+    "moveDown": "Liiguta alla",
+    "removeAction": "Eemalda tegevus",
+    "removeStep": "Eemalda samm",
+    "removeCondition": "Eemalda tingimus",
+    "removeDelay": "Eemalda viivitus",
+    "stepNotFound": "Sammu ei leitud",
+    "field": "Väli",
+    "selectField": "Vali väli...",
+    "operator": "Operaator",
+    "selectOperator": "Vali operaator...",
+    "value": "Väärtus",
+    "valuePlaceholder": "Võrreldav väärtus...",
+    "commaSeparated": "Komadega eraldatud väärtused",
+    "yesBranchLabel": "Jah-haru →",
+    "yesBranchDesc": " jätkub, kui tingimus on täidetud",
+    "noBranchLabel": "Ei-haru →",
+    "noBranchDesc": " jätkub, kui tingimus pole täidetud",
+    "delaySeconds": "Viivitus (sekundites)",
+    "delayRange": "1–300 sekundit (kuni 5 minutit)",
+    "noVariables": "Saadaolevate muutujate nägemiseks vali esmalt sündmuse tüüp.",
+    "variablesHint": "Muutuja kopeerimiseks klõpsa sellel. Kasuta muutujaid sõnumi- ja tekstiväljadel.",
+    "copied": "Kopeeritud!",
+    "copyVariable": "Kopeeri {{name}}",
+    "connections": "Ühendused",
+    "thenTarget": "Kui tingimus on täidetud, mine sammule",
+    "elseTarget": "Kui tingimus pole täidetud, mine sammule",
+    "nextTarget": "Järgmine samm",
+    "endStop": "Lõpp (peatu siin)",
+    "selectStep": "Vali samm",
+    "removeConfirmDescription": "See eemaldatakse töövoost. Enne salvestamist saad veel loobuda."
+  },
+  "conditionFields": {
+    "channelId": "Kanali ID",
+    "channelName": "Kanali nimi",
+    "userId": "Kasutaja ID",
+    "userName": "Kasutaja nimi",
+    "roleId": "Rolli ID",
+    "roleName": "Rolli nimi",
+    "messageContent": "Sõnumi sisu",
+    "memberCount": "Liikmete arv"
+  },
+  "conditionOperators": {
+    "equals": "Võrdub",
+    "notEquals": "Ei võrdu",
+    "contains": "Sisaldab",
+    "notContains": "Ei sisalda",
+    "startsWith": "Algab",
+    "endsWith": "Lõpeb",
+    "greaterThan": "Suurem kui",
+    "lessThan": "Väiksem kui",
+    "hasRole": "On roll",
+    "notHasRole": "Pole rolli",
+    "inList": "On loendis",
+    "notInList": "Pole loendis"
+  },
+  "operatorShort": {
+    "equals": "=",
+    "notEquals": "≠",
+    "contains": "sisaldab",
+    "notContains": "ei sisalda",
+    "startsWith": "algab",
+    "endsWith": "lõpeb",
+    "greaterThan": ">",
+    "lessThan": "<",
+    "hasRole": "on roll",
+    "notHasRole": "pole rolli",
+    "inList": "loendis",
+    "notInList": "pole loendis"
+  },
+  "nodes": {
+    "trigger": "Päästik",
+    "action": "Tegevus {{index}}",
+    "condition": "Tingimus",
+    "delay": "Viivitus",
+    "selectTrigger": "Vali päästik",
+    "selectAction": "Vali tegevus",
+    "ifField": "Kui {{field}}",
+    "configureCondition": "Seadista tingimus",
+    "delayLabel": "Viivitus",
+    "wait": "Oota {{duration}}",
+    "nextStep": "Järgmine samm",
+    "yesThen": "Jah (siis)",
+    "noElse": "Ei (muidu)",
+    "unconfigured": "Seadistamata",
+    "ariaTrigger": "Päästik: {{label}}",
+    "ariaAction": "Tegevus {{index}}: {{label}}",
+    "ariaCondition": "Tingimus: {{label}}",
+    "ariaDelay": "Viivitus: {{label}}",
+    "branchYes": "Jah",
+    "branchNo": "Ei",
+    "hasError": "Sisaldab viga",
+    "hasWarning": "Sisaldab hoiatust",
+    "activeFilters_one": "{{count}} aktiivne filter",
+    "activeFilters_other": "{{count}} aktiivset filtrit"
+  },
+  "ruleList": {
+    "never": "Mitte kunagi",
+    "duplicate": "Dubleeri",
+    "select": "Vali",
+    "steps": "+{{count}} sammu",
+    "selectRule": "Vali {{name}}",
+    "enableRuleNamed": "Luba {{name}}",
+    "disableRuleNamed": "Keela {{name}}",
+    "misconfiguredBadge": "Pooleli",
+    "misconfiguredHint": "Tegevusel puudub kohustuslik seade, seega ei saa see reegel käivituda. Ava reegel ja vii seadistamine lõpule."
+  },
+  "actionPreview": {
+    "embed": "Manus: {{title}}",
+    "roleId": "Rolli ID: {{id}}...",
+    "webhookConfigured": "Webhook seadistatud",
+    "channelConfigured": "Kanal seadistatud"
+  },
+  "validation": {
+    "noEntryStep": "Ühenda päästik sammuga — sellel töövool puudub alguspunkt",
+    "nameRequired": "Reegli nimi on kohustuslik",
+    "noEventType": "Sündmuse tüüp on valimata",
+    "atLeastOneAction": "Vähemalt üks tegevus peab olema seadistatud",
+    "actionLabel": "Tegevus {{index}}",
+    "actionStepLabel": "Tegevus „{{id}}“",
+    "conditionValueEmpty": "Tingimus „{{id}}“: väärtus on tühi",
+    "conditionNoBranches": "Tingimus „{{id}}“: ükski haru pole ühendatud",
+    "delayOutOfRange": "Viivitus „{{id}}“: peab olema 1–300 sekundit",
+    "delayNotConnected": "Viivitus „{{id}}“: pole järgmise sammuga ühendatud",
+    "stepUnreachable": "Samm „{{id}}“ pole päästikust kättesaadav",
+    "noActionType": "{{label}}: tegevuse tüüp on valimata",
+    "fieldRequired": "{{label}}: {{field}} on kohustuslik"
   },
   "workflow": {
     "errors": {
       "cyclicConnection": "Ei saa ühendada: tekitaks tsükli"
     },
-    "labels": {
-      "rules": "Reeglid",
-      "field": "Väli",
-      "operator": "Operaator",
-      "value": "Väärtus"
-    },
     "status": {
       "ready": "Valmis",
       "notConfigured": "Seadistamata"
-    },
-    "shortcuts": {
-      "close": "Sulge",
-      "save": "Salvesta",
-      "removeNode": "Eemalda sõlm",
-      "addAction": "Lisa toiming",
-      "fitView": "Kohanda vaadet"
     }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "Mahuta vaatesse",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
-    },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
-    "discardChangesTitle": "Kas loobuda salvestamata muudatustest?",
-    "discardChangesDescription": "Sellel reeglil on salvestamata muudatusi. Redaktori sulgemisel lähevad need kaotsi.",
-    "discardChanges": "Loobu muudatustest",
-    "draftRestored": "Mustand taastati eelmisest seansist",
-    "discardDraftAction": "Loobu mustandist",
-    "discardTitle": "Kas loobuda muudatustest?",
-    "discardDescription": "Sul on salvestamata muudatusi. Mustand salvestatakse kohalikult, kuid lahkud redaktorist.",
-    "discardConfirm": "Loobu ja sulge"
-  },
-  "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
-    "moveUp": "Liiguta üles",
-    "moveDown": "Liiguta alla",
-    "removeAction": "Eemalda tegevus",
-    "removeStep": "Eemalda samm",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
-  },
-  "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
-  },
-  "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
-  },
-  "operatorShort": {
-    "equals": "=",
-    "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
-    "greaterThan": ">",
-    "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
-  },
-  "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
-  },
-  "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
-    "duplicate": "Dubleeri",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
-  },
-  "actionPreview": {
-    "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
-  },
-  "validation": {
-    "noEntryStep": "Ühenda päästik sammuga — sellel töövool puudub alguspunkt",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
   },
   "eventTypes": {
     "memberJoin": {
@@ -419,5 +412,144 @@
       "label": "Boost lõppes",
       "description": "Kui liige lõpetab serveri boostimise"
     }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Saada sõnum",
+      "description": "Saada kanalisse sõnum"
+    },
+    "sendEmbed": {
+      "label": "Saada manus",
+      "description": "Saada kanalisse manus"
+    },
+    "sendDM": {
+      "label": "Saada otsesõnum",
+      "description": "Saada kasutajale otsesõnum"
+    },
+    "addRole": {
+      "label": "Lisa roll",
+      "description": "Lisa liikmele roll"
+    },
+    "removeRole": {
+      "label": "Eemalda roll",
+      "description": "Eemalda liikmelt roll"
+    },
+    "logToChannel": {
+      "label": "Logi kanalisse",
+      "description": "Logi sündmuse üksikasjad kanalisse"
+    },
+    "sendWebhook": {
+      "label": "Saada webhook",
+      "description": "Saada HTTP-päring välisele URL-ile"
+    },
+    "setNickname": {
+      "label": "Määra hüüdnimi",
+      "description": "Määra liikme hüüdnimi"
+    },
+    "createThread": {
+      "label": "Loo lõim",
+      "description": "Loo kanalis uus lõim"
+    },
+    "addReaction": {
+      "label": "Lisa reaktsioon",
+      "description": "Lisa reaktsioon sõnumile, mis reegli käivitas"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Kanal"
+    },
+    "sendMessage_message": {
+      "label": "Sõnum",
+      "placeholder": "Kasuta muutujaid {user}, {channel} jne."
+    },
+    "sendEmbed_channelId": {
+      "label": "Kanal"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Manuse pealkiri",
+      "placeholder": "Manuse pealkiri..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Manuse kirjeldus",
+      "placeholder": "Manuse kirjeldus... toetab muutujaid {user}, {channel} jne."
+    },
+    "sendEmbed_embed_color": {
+      "label": "Manuse värv"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Manuse jalus",
+      "placeholder": "Jaluse tekst..."
+    },
+    "sendDM_message": {
+      "label": "Sõnum",
+      "placeholder": "Otsesõnum... toetab muutujaid {user}, {guild} jne."
+    },
+    "addRole_roleId": {
+      "label": "Roll"
+    },
+    "removeRole_roleId": {
+      "label": "Roll"
+    },
+    "logToChannel_channelId": {
+      "label": "Kanal"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "Webhooki URL"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "HTTP-meetod"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Päised (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Päringu keha mall",
+      "placeholder": "JSON-keha... toetab muutujaid {user}, {channel} jne."
+    },
+    "setNickname_nickname": {
+      "label": "Hüüdnimi",
+      "placeholder": "Uus hüüdnimi... toetab muutujat {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "Kanal"
+    },
+    "createThread_threadName": {
+      "label": "Lõime nimi",
+      "placeholder": "Lõime nimi... toetab muutujat {user.name} jne."
+    },
+    "addReaction_emoji": {
+      "label": "Emoji",
+      "placeholder": "Unicode'i emoji või kohandatud emoji ID"
+    }
+  },
+  "templateVariables": {
+    "user": "Kasutaja mainimine (nt @Kasutaja)",
+    "user_name": "Kasutajanimi",
+    "user_tag": "Kasutaja silt (nt Kasutaja#0001)",
+    "user_id": "Kasutaja ID",
+    "channel": "Kanali mainimine",
+    "channel_name": "Kanali nimi",
+    "channel_id": "Kanali ID",
+    "role": "Rolli mainimine",
+    "role_name": "Rolli nimi",
+    "role_id": "Rolli ID",
+    "guild": "Serveri nimi",
+    "guild_memberCount": "Serveri liikmete arv",
+    "timestamp": "Praegune ajatempel",
+    "message_content": "Sõnumi sisu",
+    "message_id": "Sõnumi ID",
+    "message_url": "Sõnumi URL",
+    "emoji": "Emoji (Unicode või kohandatud)",
+    "emoji_name": "Emoji nimi",
+    "ban_reason": "Bänni põhjus",
+    "old_nickname": "Eelmine hüüdnimi",
+    "new_nickname": "Uus hüüdnimi",
+    "boost_since": "Boostimise algusaeg",
+    "timeout_until": "Vaigistuse lõppaeg",
+    "voice_channel": "Häälkanali mainimine",
+    "voice_channel_name": "Häälkanali nimi",
+    "thread_name": "Lõime nimi",
+    "thread_id": "Lõime ID"
   }
 }

@@ -14,10 +14,6 @@
     "paneMenuLabel": "Дії з полотном",
     "edgeMenuLabel": "Дії зі зв'язком"
   },
-  "breadcrumb": {
-    "guild": "Сервер",
-    "automation": "Автоматизація"
-  },
   "title": "Правила автоматизації",
   "subtitle": "Налаштуйте подієві тригери та автоматичні відповіді для вашого сервера.",
   "createRule": "Створити правило",
@@ -45,6 +41,9 @@
   "bulk": {
     "selected": "{{count}} правило обрано",
     "selected_other": "{{count}} правил обрано",
+    "selected_one": "{{count}} правило обрано",
+    "selected_few": "{{count}} правила обрано",
+    "selected_many": "{{count}} правил обрано",
     "enable": "Увімкнути",
     "disable": "Вимкнути",
     "delete": "Видалити",
@@ -52,8 +51,7 @@
   },
   "empty": {
     "title": "Почніть з автоматизації",
-    "description": "Оберіть шаблон для швидкого старту або створіть правило з нуля.",
-    "createFromScratch": "Створити з нуля"
+    "description": "Оберіть шаблон для швидкого старту або створіть правило з нуля."
   },
   "noResults": {
     "title": "Правил не знайдено",
@@ -72,15 +70,16 @@
     "banLoggerDesc": "Записуйте події банів у канал модерації",
     "autoThread": "Авто-гілка",
     "autoThreadDesc": "Автоматично створюйте гілку при надсиланні повідомлення",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "Привітальне повідомлення",
+    "welcomeMessageDefault": "Ласкаво просимо на сервер, {user}! Ми раді, що ти з нами.",
+    "autoRoleName": "Автоматична роль",
+    "logDeletedName": "Лог видалених повідомлень",
+    "boostThankYouName": "Подяка за буст",
+    "boostThankYouDefault": "Дякуємо за буст сервера {guild}, {user}! Ти супер!",
+    "banLoggerName": "Лог банів",
+    "autoThreadName": "Автоматична гілка",
+    "autoThreadDefault": "Обговорення: {user.name}",
+    "browse": "Переглянути шаблони"
   },
   "deleteDialog": {
     "title": "Видалити правило",
@@ -91,6 +90,9 @@
     "title": "Видалити обрані правила",
     "description": "Ви впевнені, що хочете видалити {{count}} правило? Цю дію не можна скасувати.",
     "description_other": "Ви впевнені, що хочете видалити {{count}} правил? Цю дію не можна скасувати.",
+    "description_one": "Ви впевнені, що хочете видалити {{count}} правило? Цю дію не можна скасувати.",
+    "description_few": "Ви впевнені, що хочете видалити {{count}} правила? Цю дію не можна скасувати.",
+    "description_many": "Ви впевнені, що хочете видалити {{count}} правил? Цю дію не можна скасувати.",
     "confirm": "Видалити всі"
   },
   "toast": {
@@ -108,27 +110,17 @@
     "bulkDeleted": "{{count}} правил видалено",
     "bulkDeleteFailed": "Не вдалося видалити правила",
     "updated": "Правило оновлено",
-    "created": "Правило створено"
+    "created": "Правило створено",
+    "ruleRestored": "Правило відновлено"
   },
   "form": {
-    "ruleName": "Назва правила",
-    "ruleNamePlaceholder": "Моє правило...",
     "eventType": "Тип події",
-    "selectEvent": "Оберіть подію...",
-    "priority": "Пріоритет",
     "actions": "Дії",
-    "addAction": "+ Додати дію",
     "enabled": "Увімкнено",
-    "editRule": "Редагувати правило",
-    "createRule": "Створити правило",
-    "workflowView": "Вид робочого процесу",
-    "draftRestored": "Чернетку відновлено з попередньої сесії.",
-    "dismiss": "Приховати",
     "atLeastOneAction": "Необхідно налаштувати хоча б одну дію з типом.",
     "saving": "Збереження...",
     "update": "Оновити правило",
-    "create": "Створити правило",
-    "cancel": "Скасувати"
+    "create": "Створити правило"
   },
   "conditions": {
     "title": "Умови",
@@ -139,17 +131,13 @@
     "addRole": "Додати роль...",
     "excludeChannel": "Виключити канал...",
     "excludeRole": "Виключити роль...",
-    "userId": "ID користувача...",
     "addConditions": "Додайте умови для фільтрації спрацьовування цього правила",
     "active": "активно",
     "description": "Якщо задано, це правило спрацьовує лише якщо подія відповідає всім фільтрам включення та жодному з фільтрів виключення.",
     "include": "Включити (білий список)",
     "exclude": "Виключити (чорний список)",
     "clearAll": "Очистити всі умови",
-    "removeItem": "Видалити {{label}}",
     "collapse": "Згорнути умови",
-    "userIdInvalid": "Введіть дійсний ідентифікатор користувача Discord (17–20 цифр)",
-    "addUserId": "Додати ідентифікатор користувача",
     "includeChannels": "Лише в цих каналах",
     "includeRoles": "Лише учасники з цими ролями",
     "includeUsers": "Лише ці учасники",
@@ -157,189 +145,421 @@
     "excludeRoles": "Ніколи учасники з цими ролями",
     "excludeUsers": "Ніколи ці учасники",
     "unsupportedWarning": "Цей тригер не може обчислити ці фільтри ({{filters}}), тому правило ніколи не спрацює, доки їх задано.",
-    "removeUnsupported": "Видалити фільтри, які неможливо застосувати"
+    "removeUnsupported": "Видалити фільтри, які неможливо застосувати",
+    "addMember": "Додати учасника...",
+    "memberSearchHint": "Введіть ім'я, щоб знайти учасника"
   },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "Неможливо з'єднати: створить цикл"
-    },
-    "labels": {
-      "rules": "Правила",
-      "field": "Поле",
-      "operator": "Оператор",
-      "value": "Значення"
-    },
-    "status": {
-      "ready": "Готово",
-      "notConfigured": "Не налаштовано"
-    },
+  "editor": {
+    "backToRules": "Правила",
+    "ruleNamePlaceholder": "Назва правила...",
+    "priorityTooltip": "Пріоритет (0–100)",
+    "addAction": "Дія",
+    "addCondition": "Умова",
+    "addDelay": "Затримка",
+    "genericError": "Сталася помилка",
+    "canvasLabel": "Полотно редактора робочого процесу. Перетягуйте точки на вузлах, щоб з'єднати кроки.",
+    "fitToView": "Вмістити в область перегляду",
+    "disconnectHint": "Перетягуйте точки, щоб з'єднати кроки. Щоб роз'єднати, оберіть зв'язок + Del",
     "shortcuts": {
       "close": "Закрити",
       "save": "Зберегти",
       "removeNode": "Видалити вузол",
       "addAction": "Додати дію",
       "fitView": "Вмістити вид"
-    }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "Вмістити в область перегляду",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
     },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
+    "issues_one": "{{count}} проблема",
+    "issues_other": "{{count}} проблеми",
+    "issues_few": "{{count}} проблеми",
+    "issues_many": "{{count}} проблем",
+    "draftRestored": "Чернетку відновлено з попереднього сеансу",
+    "discardDraftAction": "Скасувати чернетку",
     "discardChangesTitle": "Скасувати незбережені зміни?",
     "discardChangesDescription": "У цьому правилі є незбережені зміни. Закриття редактора призведе до їх втрати.",
     "discardChanges": "Скасувати зміни",
-    "draftRestored": "Чернетку відновлено з попереднього сеансу",
-    "discardDraftAction": "Скасувати чернетку",
-    "discardTitle": "Скасувати зміни?",
-    "discardDescription": "Є незбережені зміни. Чернетка зберігається локально, але ви залишите редактор.",
-    "discardConfirm": "Скасувати й закрити"
+    "issuesErrorHint": "Виправте ці помилки, щоб зберегти правило. Натисніть на помилку, щоб перейти до неї.",
+    "issuesWarningHint": "Це не завадить збереженню, але правило може працювати не так, як ви очікуєте.",
+    "saveBlocked_one": "Не можна зберегти: спершу виправте {{count}} проблему",
+    "saveBlocked_other": "Не можна зберегти: спершу виправте {{count}} проблеми",
+    "saveBlocked_few": "Не можна зберегти: спершу виправте {{count}} проблеми",
+    "saveBlocked_many": "Не можна зберегти: спершу виправте {{count}} проблем",
+    "zoomIn": "Наблизити",
+    "zoomOut": "Віддалити",
+    "miniMap": "Мінікарта робочого процесу",
+    "nodeHint": "Натисніть Enter або пробіл, щоб обрати крок. Потім клавіші зі стрілками переміщують його, Delete видаляє, а Escape скасовує вибір.",
+    "edgeHint": "Натисніть Enter або пробіл, щоб обрати зв'язок. Потім Delete видаляє його, а Escape скасовує вибір."
   },
   "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
+    "trigger": "Налаштування тригера",
+    "condition": "Умова",
+    "delay": "Затримка",
+    "actionStep": "Крок дії",
+    "action": "Дія {{index}}",
+    "settings": "Налаштування",
+    "filters": "Фільтри",
+    "vars": "Змін.",
+    "variables": "Змінні",
+    "eventType": "Тип події",
+    "selectEvent": "Оберіть подію...",
+    "searchEvent": "Пошук подій...",
+    "noEventResults": "Подій не знайдено",
+    "search": "Пошук...",
+    "noResults": "Нічого не знайдено",
+    "actionType": "Тип дії",
+    "selectAction": "Оберіть дію...",
     "moveUp": "Перемістити вгору",
     "moveDown": "Перемістити вниз",
     "removeAction": "Видалити дію",
     "removeStep": "Видалити крок",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+    "removeCondition": "Видалити умову",
+    "removeDelay": "Видалити затримку",
+    "stepNotFound": "Крок не знайдено",
+    "field": "Поле",
+    "selectField": "Оберіть поле...",
+    "operator": "Оператор",
+    "selectOperator": "Оберіть оператор...",
+    "value": "Значення",
+    "valuePlaceholder": "Значення для порівняння...",
+    "commaSeparated": "Значення через кому",
+    "yesBranchLabel": "Гілка «Так» →",
+    "yesBranchDesc": " виконується, коли умова істинна",
+    "noBranchLabel": "Гілка «Ні» →",
+    "noBranchDesc": " виконується, коли умова хибна",
+    "delaySeconds": "Затримка (секунди)",
+    "delayRange": "1–300 секунд (макс. 5 хвилин)",
+    "noVariables": "Спершу оберіть тип події, щоб побачити доступні змінні.",
+    "variablesHint": "Натисніть на змінну, щоб скопіювати її. Використовуйте в повідомленнях і текстових полях.",
+    "copied": "Скопійовано!",
+    "copyVariable": "Скопіювати {{name}}",
+    "connections": "Зв'язки",
+    "thenTarget": "Якщо умова істинна, перейти до",
+    "elseTarget": "Якщо умова хибна, перейти до",
+    "nextTarget": "Наступний крок",
+    "endStop": "Кінець (зупинитися тут)",
+    "selectStep": "Оберіть крок",
+    "removeConfirmDescription": "Цей крок буде видалено з робочого процесу. До збереження зміни ще можна скасувати."
   },
   "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+    "channelId": "ID каналу",
+    "channelName": "Назва каналу",
+    "userId": "ID користувача",
+    "userName": "Ім'я користувача",
+    "roleId": "ID ролі",
+    "roleName": "Назва ролі",
+    "messageContent": "Вміст повідомлення",
+    "memberCount": "Кількість учасників"
   },
   "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
+    "equals": "Дорівнює",
+    "notEquals": "Не дорівнює",
+    "contains": "Містить",
+    "notContains": "Не містить",
+    "startsWith": "Починається з",
+    "endsWith": "Закінчується на",
+    "greaterThan": "Більше ніж",
+    "lessThan": "Менше ніж",
+    "hasRole": "Має роль",
+    "notHasRole": "Не має ролі",
+    "inList": "Є у списку",
+    "notInList": "Немає у списку"
   },
   "operatorShort": {
     "equals": "=",
     "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
+    "contains": "містить",
+    "notContains": "не містить",
+    "startsWith": "починається з",
+    "endsWith": "закінчується на",
     "greaterThan": ">",
     "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
+    "hasRole": "має роль",
+    "notHasRole": "не має ролі",
+    "inList": "у",
+    "notInList": "не в"
   },
   "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
+    "trigger": "Тригер",
+    "action": "Дія {{index}}",
+    "condition": "Умова",
+    "delay": "Затримка",
+    "selectTrigger": "Обрати тригер",
+    "selectAction": "Обрати дію",
+    "ifField": "Якщо {{field}}",
+    "configureCondition": "Налаштувати умову",
+    "delayLabel": "Затримка",
+    "wait": "Чекати {{duration}}",
+    "nextStep": "Наступний крок",
+    "yesThen": "Так (тоді)",
+    "noElse": "Ні (інакше)",
+    "unconfigured": "Не налаштовано",
+    "ariaTrigger": "Тригер: {{label}}",
+    "ariaAction": "Дія {{index}}: {{label}}",
+    "ariaCondition": "Умова: {{label}}",
+    "ariaDelay": "Затримка: {{label}}",
+    "branchYes": "Так",
+    "branchNo": "Ні",
+    "hasError": "Є помилка",
+    "hasWarning": "Є попередження",
+    "activeFilters_one": "{{count}} активний фільтр",
+    "activeFilters_other": "{{count}} активного фільтра",
+    "activeFilters_few": "{{count}} активні фільтри",
+    "activeFilters_many": "{{count}} активних фільтрів"
   },
   "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
+    "never": "Ніколи",
     "duplicate": "Дублювати",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
+    "select": "Обрати",
+    "steps": "Кроки: +{{count}}",
+    "selectRule": "Обрати «{{name}}»",
+    "enableRuleNamed": "Увімкнути «{{name}}»",
+    "disableRuleNamed": "Вимкнути «{{name}}»",
+    "misconfiguredBadge": "Не завершено",
+    "misconfiguredHint": "В одній із дій не заповнено обов'язковий параметр, тому правило не може працювати. Відкрийте його й завершіть налаштування."
   },
   "actionPreview": {
-    "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
+    "embed": "Ембед: {{title}}",
+    "roleId": "ID ролі: {{id}}...",
+    "webhookConfigured": "Вебхук налаштовано",
+    "channelConfigured": "Канал налаштовано"
   },
   "validation": {
     "noEntryStep": "З'єднайте тригер із кроком — цей робочий процес не має початкової точки",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+    "nameRequired": "Вкажіть назву правила",
+    "noEventType": "Тип події не обрано",
+    "atLeastOneAction": "Потрібно налаштувати хоча б одну дію",
+    "actionLabel": "Дія {{index}}",
+    "actionStepLabel": "Дія «{{id}}»",
+    "conditionValueEmpty": "Умова «{{id}}»: значення порожнє",
+    "conditionNoBranches": "Умова «{{id}}»: немає під'єднаних гілок",
+    "delayOutOfRange": "Затримка «{{id}}»: має бути 1–300 секунд",
+    "delayNotConnected": "Затримка «{{id}}»: не з'єднана з наступним кроком",
+    "stepUnreachable": "Крок «{{id}}» недосяжний від тригера",
+    "noActionType": "{{label}}: тип дії не обрано",
+    "fieldRequired": "{{label}}: поле «{{field}}» обов'язкове"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "Неможливо з'єднати: створить цикл"
+    },
+    "status": {
+      "ready": "Готово",
+      "notConfigured": "Не налаштовано"
+    }
+  },
+  "eventTypes": {
+    "memberJoin": {
+      "label": "Учасник приєднався",
+      "description": "Коли на сервер приходить новий учасник"
+    },
+    "memberLeave": {
+      "label": "Учасник вийшов",
+      "description": "Коли учасник залишає сервер"
+    },
+    "memberBanned": {
+      "label": "Учасника забанено",
+      "description": "Коли учасник отримує бан"
+    },
+    "memberUnbanned": {
+      "label": "Учасника розбанено",
+      "description": "Коли з учасника знімають бан"
+    },
+    "messageDeleted": {
+      "label": "Повідомлення видалено",
+      "description": "Коли видаляють повідомлення"
+    },
+    "roleAdded": {
+      "label": "Роль надано",
+      "description": "Коли учаснику надають роль"
+    },
+    "roleRemoved": {
+      "label": "Роль знято",
+      "description": "Коли з учасника знімають роль"
+    },
+    "channelCreated": {
+      "label": "Канал створено",
+      "description": "Коли створюють новий канал"
+    },
+    "channelDeleted": {
+      "label": "Канал видалено",
+      "description": "Коли видаляють канал"
+    },
+    "voiceJoin": {
+      "label": "Вхід у голосовий канал",
+      "description": "Коли учасник заходить у голосовий канал"
+    },
+    "voiceLeave": {
+      "label": "Вихід із голосового каналу",
+      "description": "Коли учасник виходить із голосового каналу"
+    },
+    "messageCreated": {
+      "label": "Повідомлення надіслано",
+      "description": "Коли в канал надсилають повідомлення"
+    },
+    "reactionAdded": {
+      "label": "Реакцію додано",
+      "description": "Коли до повідомлення додають реакцію"
+    },
+    "reactionRemoved": {
+      "label": "Реакцію видалено",
+      "description": "Коли з повідомлення прибирають реакцію"
+    },
+    "nicknameChanged": {
+      "label": "Нікнейм змінено",
+      "description": "Коли змінюється нікнейм учасника"
+    },
+    "memberTimeout": {
+      "label": "Тайм-аут учасника",
+      "description": "Коли учасник отримує тайм-аут"
+    },
+    "threadCreated": {
+      "label": "Гілку створено",
+      "description": "Коли створюють нову гілку"
+    },
+    "boostStart": {
+      "label": "Початок бусту",
+      "description": "Коли учасник починає бустити сервер"
+    },
+    "boostEnd": {
+      "label": "Завершення бусту",
+      "description": "Коли учасник припиняє бустити сервер"
+    }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Надіслати повідомлення",
+      "description": "Надіслати повідомлення в канал"
+    },
+    "sendEmbed": {
+      "label": "Надіслати ембед",
+      "description": "Надіслати ембед у канал"
+    },
+    "sendDM": {
+      "label": "Надіслати ОП",
+      "description": "Надіслати користувачу особисте повідомлення"
+    },
+    "addRole": {
+      "label": "Надати роль",
+      "description": "Надати роль учаснику"
+    },
+    "removeRole": {
+      "label": "Зняти роль",
+      "description": "Зняти роль з учасника"
+    },
+    "logToChannel": {
+      "label": "Записати в канал",
+      "description": "Записати відомості про подію в канал"
+    },
+    "sendWebhook": {
+      "label": "Надіслати вебхук",
+      "description": "Надіслати HTTP-запит на зовнішній URL"
+    },
+    "setNickname": {
+      "label": "Задати нікнейм",
+      "description": "Задати нікнейм учасника"
+    },
+    "createThread": {
+      "label": "Створити гілку",
+      "description": "Створити нову гілку в каналі"
+    },
+    "addReaction": {
+      "label": "Додати реакцію",
+      "description": "Додати реакцію до повідомлення, що запустило правило"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Канал"
+    },
+    "sendMessage_message": {
+      "label": "Повідомлення",
+      "placeholder": "Використовуйте {user}, {channel} тощо"
+    },
+    "sendEmbed_channelId": {
+      "label": "Канал"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Заголовок ембеду",
+      "placeholder": "Заголовок ембеду..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Опис ембеду",
+      "placeholder": "Опис ембеду... можна використовувати {user}, {channel} тощо"
+    },
+    "sendEmbed_embed_color": {
+      "label": "Колір ембеду"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Нижній текст ембеду",
+      "placeholder": "Нижній текст..."
+    },
+    "sendDM_message": {
+      "label": "Повідомлення",
+      "placeholder": "Особисте повідомлення... можна використовувати {user}, {guild} тощо"
+    },
+    "addRole_roleId": {
+      "label": "Роль"
+    },
+    "removeRole_roleId": {
+      "label": "Роль"
+    },
+    "logToChannel_channelId": {
+      "label": "Канал"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "URL вебхука"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "Метод HTTP"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Заголовки (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Шаблон тіла запиту",
+      "placeholder": "Тіло запиту в JSON... можна використовувати {user}, {channel} тощо"
+    },
+    "setNickname_nickname": {
+      "label": "Нікнейм",
+      "placeholder": "Новий нікнейм... можна використовувати {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "Канал"
+    },
+    "createThread_threadName": {
+      "label": "Назва гілки",
+      "placeholder": "Назва гілки... можна використовувати {user.name} тощо"
+    },
+    "addReaction_emoji": {
+      "label": "Емодзі",
+      "placeholder": "Емодзі Unicode або ID власного емодзі"
+    }
+  },
+  "templateVariables": {
+    "user": "Згадка користувача (напр. @Користувач)",
+    "user_name": "Ім'я користувача",
+    "user_tag": "Тег користувача (напр. User#0001)",
+    "user_id": "ID користувача",
+    "channel": "Згадка каналу",
+    "channel_name": "Назва каналу",
+    "channel_id": "ID каналу",
+    "role": "Згадка ролі",
+    "role_name": "Назва ролі",
+    "role_id": "ID ролі",
+    "guild": "Назва сервера",
+    "guild_memberCount": "Кількість учасників сервера",
+    "timestamp": "Поточні дата й час",
+    "message_content": "Вміст повідомлення",
+    "message_id": "ID повідомлення",
+    "message_url": "URL повідомлення",
+    "emoji": "Емодзі (Unicode або власний)",
+    "emoji_name": "Назва емодзі",
+    "ban_reason": "Причина бану",
+    "old_nickname": "Попередній нікнейм",
+    "new_nickname": "Новий нікнейм",
+    "boost_since": "Дата й час початку бусту",
+    "timeout_until": "Дата й час завершення тайм-ауту",
+    "voice_channel": "Згадка голосового каналу",
+    "voice_channel_name": "Назва голосового каналу",
+    "thread_name": "Назва гілки",
+    "thread_id": "ID гілки"
   }
 }
