@@ -1,71 +1,71 @@
 {
-  "title": "Upozorenja",
-  "subtitle": "Pratite i upravljajte upozorenjima clanova sa automatskom eskalacijom.",
+  "title": "Упозорења",
+  "subtitle": "Пратите и управљајте упозорењима чланова са аутоматском ескалацијом.",
   "stats": {
-    "totalWarnings": "Ukupno upozorenja",
-    "escalationRules": "Pravila eskalacije"
+    "totalWarnings": "Укупно упозорења",
+    "escalationRules": "Правила ескалације"
   },
   "tabs": {
-    "warnings": "Zapis upozorenja",
-    "escalation": "Eskalacija",
-    "settings": "Podesavanja"
+    "warnings": "Запис упозорења",
+    "escalation": "Ескалација",
+    "settings": "Подешавања"
   },
   "table": {
     "id": "ID",
-    "user": "Korisnik",
-    "moderator": "Moderator",
-    "reason": "Razlog",
-    "date": "Datum"
+    "user": "Корисник",
+    "moderator": "Модератор",
+    "reason": "Разлог",
+    "date": "Датум"
   },
   "pagination": {
-    "previous": "Prethodna",
-    "next": "Sledeca",
-    "page": "Stranica {{page}} od {{total}} ({{count}} ukupno)"
+    "previous": "Претходна",
+    "next": "Следећа",
+    "page": "Страница {{page}} од {{total}} ({{count}} укупно)"
   },
-  "loading": "Ucitavanje upozorenja...",
-  "noWarnings": "Nisu pronadena upozorenja.",
+  "loading": "Учитавање упозорења...",
+  "noWarnings": "Нису пронађена упозорења.",
   "toast": {
-    "warningRemoved": "Upozorenje uklonjeno",
-    "warningsFailed": "Brisanje upozorenja nije uspelo",
-    "allCleared": "Sva upozorenja obrisana za korisnika",
-    "clearFailed": "Brisanje upozorenja nije uspelo",
-    "thresholdAdded": "Prag kazne dodat",
-    "thresholdFailed": "Dodavanje kazne nije uspelo",
-    "thresholdRemoved": "Kazna uklonjena",
-    "removeFailed": "Uklanjanje kazne nije uspelo",
-    "settingFailed": "Azuriranje podesavanja nije uspelo",
-    "thresholdInvalid": "Prag mora biti pozitivan broj"
+    "warningRemoved": "Упозорење уклоњено",
+    "warningsFailed": "Брисање упозорења није успело",
+    "allCleared": "Сва упозорења обрисана за корисника",
+    "clearFailed": "Брисање упозорења није успело",
+    "thresholdAdded": "Праг казне додат",
+    "thresholdFailed": "Додавање казне није успело",
+    "thresholdRemoved": "Казна уклоњена",
+    "removeFailed": "Уклањање казне није успело",
+    "settingFailed": "Ажурирање подешавања није успело",
+    "thresholdInvalid": "Праг мора бити позитиван број"
   },
   "escalation": {
-    "title": "Eskalacija kazni",
-    "description": "Konfigurisi automatske radnje kada korisnik dostigne odredeni broj upozorenja.",
-    "threshold": "Prag",
-    "action": "Radnja",
-    "duration": "Trajanje",
-    "noRules": "Nema konfigurisanih pravila eskalacije.",
-    "addRule": "Dodaj pravilo eskalacije",
-    "addButton": "Dodaj pravilo",
-    "warnings": "{{count}} upozorenja",
+    "title": "Ескалација казни",
+    "description": "Конфигуриши аутоматске радње када корисник достигне одређени број упозорења.",
+    "threshold": "Праг",
+    "action": "Радња",
+    "duration": "Трајање",
+    "noRules": "Нема конфигурисаних правила ескалације.",
+    "addRule": "Додај правило ескалације",
+    "addButton": "Додај правило",
+    "warnings": "{{count}} упозорења",
     "min": "{{count}} min",
-    "timeout": "Tajmaut",
-    "kick": "Izbacivanje",
-    "ban": "Zabrana",
-    "durationLabel": "Trajanje (sekunde)",
-    "thresholdPlaceholder": "npr. 3",
-    "durationPlaceholder": "npr. 3600"
+    "timeout": "Тајмаут",
+    "kick": "Избацивање",
+    "ban": "Забрана",
+    "durationLabel": "Трајање (секунде)",
+    "thresholdPlaceholder": "нпр. 3",
+    "durationPlaceholder": "нпр. 3600"
   },
   "settings": {
-    "title": "Podesavanja upozorenja",
-    "dmOnWarn": "Poruka pri upozorenju",
-    "dmOnWarnDesc": "Posaljite korisniku privatnu poruku kada primi upozorenje.",
-    "requireReason": "Obavezan razlog",
-    "requireReasonDesc": "Moderatori moraju navesti razlog prilikom izdavanja upozorenja."
+    "title": "Подешавања упозорења",
+    "dmOnWarn": "Порука при упозорењу",
+    "dmOnWarnDesc": "Пошаљите кориснику приватну поруку када прими упозорење.",
+    "requireReason": "Обавезан разлог",
+    "requireReasonDesc": "Модератори морају навести разлог приликом издавања упозорења."
   },
-  "noWarningsDesc": "Još nije izdato nijedno upozorenje",
-  "confirmDelete": "Da li ste sigurni da želite da obrišete ovu stavku? Ova radnja se ne može poništiti.",
-  "deleteTitle": "Obrisati upozorenje #{{id}}?",
-  "deleteAll": "Obriši sva upozorenja ({{total}})",
-  "deleteAllTitle": "Obrisati sva upozorenja člana {{name}} ({{total}})?",
-  "removeRuleTitle": "Ukloniti pravilo za {{threshold}} upozorenja?",
-  "details": "Upozorenje #{{id}}"
+  "noWarningsDesc": "Још није издато ниједно упозорење",
+  "confirmDelete": "Да ли сте сигурни да желите да обришете ову ставку? Ова радња се не може поништити.",
+  "deleteTitle": "Обрисати упозорење #{{id}}?",
+  "deleteAll": "Обриши сва упозорења ({{total}})",
+  "deleteAllTitle": "Обрисати сва упозорења члана {{name}} ({{total}})?",
+  "removeRuleTitle": "Уклонити правило за {{threshold}} упозорења?",
+  "details": "Упозорење #{{id}}"
 }

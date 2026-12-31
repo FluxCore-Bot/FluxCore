@@ -1,153 +1,153 @@
 {
-  "title": "Dobrodoslica i oprostaj",
-  "subtitle": "Konfigurisi poruke dobrodoslice i oprostaja, slike i automatske uloge.",
+  "title": "Добродошлица и опроштај",
+  "subtitle": "Конфигуриши поруке добродошлице и опроштаја, слике и аутоматске улоге.",
   "tabs": {
-    "welcome": "Dobrodoslica",
-    "welcomeImage": "Slika dobrodoslice",
-    "farewell": "Oprostaj",
-    "farewellImage": "Slika oprostaja",
-    "dm": "Privatna poruka dobrodoslice",
-    "autorole": "Automatska uloga"
+    "welcome": "Добродошлица",
+    "welcomeImage": "Слика добродошлице",
+    "farewell": "Опроштај",
+    "farewellImage": "Слика опроштаја",
+    "dm": "Приватна порука добродошлице",
+    "autorole": "Аутоматска улога"
   },
   "welcome": {
-    "title": "Poruka dobrodoslice",
-    "description": "Posaljite prilagodeni embed kada se novi clan pridruzuje.",
-    "embedBuilder": "Graditelj embeda"
+    "title": "Порука добродошлице",
+    "description": "Пошаљите прилагођени ембед када се нови члан придружује.",
+    "embedBuilder": "Градитељ ембеда"
   },
   "welcomeImage": {
-    "title": "Slika dobrodoslice",
-    "description": "Generisi prilagodenu slikovnu karticu sa avatarom clana kada se pridruzuje."
+    "title": "Слика добродошлице",
+    "description": "Генериши прилагођену сликовну картицу са аватаром члана када се придружује."
   },
   "farewell": {
-    "title": "Poruka oprostaja",
-    "description": "Posaljite poruku kada clan napusti server."
+    "title": "Порука опроштаја",
+    "description": "Пошаљите поруку када члан напусти сервер."
   },
   "farewellImage": {
-    "title": "Slika oprostaja",
-    "description": "Generisi prilagodenu oprostajnu karticu kada clan napusti."
+    "title": "Слика опроштаја",
+    "description": "Генериши прилагођену опроштајну картицу када члан напусти."
   },
   "dm": {
-    "title": "Privatna poruka dobrodoslice",
-    "description": "Posaljite privatnu poruku novim clanovima. Tiho ce propasti ako su privatne poruke onemogucene."
+    "title": "Приватна порука добродошлице",
+    "description": "Пошаљите приватну поруку новим члановима. Тихо ће пропасти ако су приватне поруке онемогућене."
   },
   "autorole": {
-    "title": "Automatska uloga",
-    "description": "Automatski dodelite uloge novim clanovima kada se pridruzuju. Botovi su iskljuceni. Bot mora imati ulogu viseg ranga od ovde navedenih uloga."
+    "title": "Аутоматска улога",
+    "description": "Аутоматски доделите улоге новим члановима када се придружују. Ботови су искључени. Бот мора имати улогу вишег ранга од овде наведених улога."
   },
   "embed": {
-    "title": "Naslov",
-    "description": "Opis",
-    "color": "Boja (hex)",
-    "footer": "Podnozje",
-    "thumbnail": "URL slike za prikaz",
-    "image": "URL slike",
-    "variables": "Promenljive:",
-    "titlePlaceholder": "Dobrodošli na {server}!",
-    "descriptionPlaceholder": "Zdravo {user}, dobrodošli na **{server}**! Vi ste član br. {membercount}.",
-    "footerPlaceholder": "Tekst podnožja..."
+    "title": "Наслов",
+    "description": "Опис",
+    "color": "Боја (hex)",
+    "footer": "Подножје",
+    "thumbnail": "URL слике за приказ",
+    "image": "URL слике",
+    "variables": "Променљиве:",
+    "titlePlaceholder": "Добродошли на {server}!",
+    "descriptionPlaceholder": "Здраво {user}, добродошли на **{server}**! Ви сте члан бр. {membercount}.",
+    "footerPlaceholder": "Текст подножја..."
   },
   "defaults": {
-    "welcomeSubtitle": "Dobrodošli na {server}!",
-    "farewellSubtitle": "Doviđenja, {user.name}!"
+    "welcomeSubtitle": "Добродошли на {server}!",
+    "farewellSubtitle": "Довиђења, {user.name}!"
   },
   "messageStyle": {
-    "label": "Stil poruke",
-    "plain": "Obična poruka",
-    "embed": "Umetnuta poruka",
-    "plainHint": "Slika se objavljuje u punoj širini sa opcionim tekstom iznad nje.",
-    "embedHint": "Slika se prikazuje unutar okvira umetnute poruke.",
-    "contentLabel": "Tekst poruke",
-    "contentPlaceholder": "Dobrodošli {user} na {server}!"
+    "label": "Стил поруке",
+    "plain": "Обична порука",
+    "embed": "Уметнута порука",
+    "plainHint": "Слика се објављује у пуној ширини са опционим текстом изнад ње.",
+    "embedHint": "Слика се приказује унутар оквира уметнуте поруке.",
+    "contentLabel": "Текст поруке",
+    "contentPlaceholder": "Добродошли {user} на {server}!"
   },
   "imageEditor": {
-    "livePreview": "Pregled uživo",
-    "generatingPreview": "Generisanje pregleda...",
-    "previewPlaceholder": "Pregled će se pojaviti ovde",
-    "previewFailedHint": "Pregled nije mogao da se prikaže. Pokušajte da ga osvežite ili promenite režim.",
-    "clientMode": "Brzi",
-    "serverMode": "Serverski",
-    "switchToServer": "Pređi na serverski pregled",
-    "switchToClient": "Pređi na brzi pregled",
-    "template": "Šablon",
+    "livePreview": "Преглед уживо",
+    "generatingPreview": "Генерисање прегледа...",
+    "previewPlaceholder": "Преглед ће се појавити овде",
+    "previewFailedHint": "Преглед није могао да се прикаже. Покушајте да га освежите или промените режим.",
+    "clientMode": "Брзи",
+    "serverMode": "Серверски",
+    "switchToServer": "Пређи на серверски преглед",
+    "switchToClient": "Пређи на брзи преглед",
+    "template": "Шаблон",
     "background": {
-      "title": "Pozadina",
-      "solidColor": "Puna boja",
-      "gradient": "Gradijent",
-      "customImage": "Sopstvena slika",
-      "colorPicker": "Birač boje pozadine",
-      "colorHex": "Hex vrednost boje pozadine",
-      "uploadImage": "Otpremi sliku pozadine",
-      "upload": "Otpremi sliku",
-      "uploading": "Otpremanje...",
-      "set": "Pozadina je postavljena",
-      "fileHint": "JPG, PNG ili WebP. Najviše 3 MB."
+      "title": "Позадина",
+      "solidColor": "Пуна боја",
+      "gradient": "Градијент",
+      "customImage": "Сопствена слика",
+      "colorPicker": "Бирач боје позадине",
+      "colorHex": "Hex вредност боје позадине",
+      "uploadImage": "Отпреми слику позадине",
+      "upload": "Отпреми слику",
+      "uploading": "Отпремање...",
+      "set": "Позадина је постављена",
+      "fileHint": "JPG, PNG или WebP. Највише 3 MB."
     },
     "overlay": {
-      "title": "Zatamnjenje pozadine",
-      "opacity": "Neprozirnost"
+      "title": "Затамњење позадине",
+      "opacity": "Непрозирност"
     },
     "avatar": {
-      "title": "Avatar",
-      "shape": "Oblik",
-      "shapeCircle": "Krug",
-      "shapeRounded": "Zaobljeni kvadrat",
-      "shapeSquare": "Kvadrat",
-      "borderWidth": "Debljina ivice",
-      "borderColor": "Boja ivice",
-      "borderColorPicker": "Birač boje ivice avatara",
-      "borderColorHex": "Hex vrednost boje ivice avatara",
-      "glowEffect": "Efekat sjaja",
-      "glowColorPicker": "Birač boje sjaja avatara",
-      "glowColorHex": "Hex vrednost boje sjaja avatara"
+      "title": "Аватар",
+      "shape": "Облик",
+      "shapeCircle": "Круг",
+      "shapeRounded": "Заобљени квадрат",
+      "shapeSquare": "Квадрат",
+      "borderWidth": "Дебљина ивице",
+      "borderColor": "Боја ивице",
+      "borderColorPicker": "Бирач боје ивице аватара",
+      "borderColorHex": "Hex вредност боје ивице аватара",
+      "glowEffect": "Ефекат сјаја",
+      "glowColorPicker": "Бирач боје сјаја аватара",
+      "glowColorHex": "Hex вредност боје сјаја аватара"
     },
     "typography": {
-      "title": "Tipografija",
-      "titleSection": "Naslov (korisničko ime)",
-      "subtitleSection": "Podnaslov (sopstveni tekst)",
-      "font": "Font",
-      "color": "Boja",
-      "size": "Veličina",
-      "text": "Tekst",
-      "titleColorPicker": "Birač boje naslova",
-      "titleColorHex": "Hex vrednost boje naslova",
-      "subtitleColorPicker": "Birač boje podnaslova",
-      "subtitleColorHex": "Hex vrednost boje podnaslova",
-      "subtitlePlaceholder": "Dobrodošli na {server}!",
-      "subtitleVariables": "Promenljive: {user.name} {server} {membercount}"
+      "title": "Типографија",
+      "titleSection": "Наслов (корисничко име)",
+      "subtitleSection": "Поднаслов (сопствени текст)",
+      "font": "Фонт",
+      "color": "Боја",
+      "size": "Величина",
+      "text": "Текст",
+      "titleColorPicker": "Бирач боје наслова",
+      "titleColorHex": "Hex вредност боје наслова",
+      "subtitleColorPicker": "Бирач боје поднаслова",
+      "subtitleColorHex": "Hex вредност боје поднаслова",
+      "subtitlePlaceholder": "Добродошли на {server}!",
+      "subtitleVariables": "Променљиве: {user.name} {server} {membercount}"
     },
     "accent": {
-      "title": "Boja za isticanje",
-      "colorPicker": "Birač boje za isticanje",
-      "colorHex": "Hex vrednost boje za isticanje",
-      "hint": "Koristi se za ukrase, ivice i istaknute delove šablona."
+      "title": "Боја за истицање",
+      "colorPicker": "Бирач боје за истицање",
+      "colorHex": "Hex вредност боје за истицање",
+      "hint": "Користи се за украсе, ивице и истакнуте делове шаблона."
     },
     "delivery": {
-      "title": "Način slanja",
-      "with": "Uz umetnutu poruku",
-      "before": "Pre umetnute poruke",
-      "only": "Samo slika (bez umetnute poruke)"
+      "title": "Начин слања",
+      "with": "Уз уметнуту поруку",
+      "before": "Пре уметнуте поруке",
+      "only": "Само слика (без уметнуте поруке)"
     },
     "toast": {
-      "imageTooLarge": "Slika pozadine mora biti manja od 3 MB",
-      "uploaded": "Pozadina je otpremljena",
-      "uploadFailed": "Otpremanje pozadine nije uspelo",
-      "previewFailed": "Generisanje pregleda nije uspelo"
+      "imageTooLarge": "Слика позадине мора бити мања од 3 MB",
+      "uploaded": "Позадина је отпремљена",
+      "uploadFailed": "Отпремање позадине није успело",
+      "previewFailed": "Генерисање прегледа није успело"
     },
     "templates": {
-      "aurora": "Sanjivi prelivi boja sa mekim sjajem. Eterično i atmosferično.",
-      "elegant": "Prefinjen raspored sa tankim ivicama i diskretnim linijama. Otmeno i sofisticirano.",
-      "horizon": "Vodoravna podela: avatar levo, tekst desno. Moderno i uravnoteženo.",
-      "minimal": "Krajnje svedeno, sa malim avatarom i kratkim tekstom. Pozadina dolazi do izražaja.",
-      "neon": "Nadahnuto sajberpankom, sa neonskim detaljima i sjajem. Stvoreno za gejming servere.",
-      "starter": "Klasičan centriran raspored. Čist i univerzalan, odgovara svakom serveru."
+      "aurora": "Сањиви преливи боја са меким сјајем. Етерично и атмосферично.",
+      "elegant": "Префињен распоред са танким ивицама и дискретним линијама. Отмено и софистицирано.",
+      "horizon": "Водоравна подела: аватар лево, текст десно. Модерно и уравнотежено.",
+      "minimal": "Крајње сведено, са малим аватаром и кратким текстом. Позадина долази до изражаја.",
+      "neon": "Надахнуто сајберпанком, са неонским детаљима и сјајем. Створено за гејминг сервере.",
+      "starter": "Класичан центриран распоред. Чист и универзалан, одговара сваком серверу."
     }
   },
-  "sendTest": "Posalji test poruku",
-  "sending": "Slanje...",
+  "sendTest": "Пошаљи тест поруку",
+  "sending": "Слање...",
   "toast": {
-    "saved": "Konfiguracija dobrodoslice sacuvana",
-    "saveFailed": "Cuvanje konfiguracije nije uspelo",
-    "testSent": "Test poruka poslata",
-    "testFailed": "Slanje test poruke nije uspelo"
+    "saved": "Конфигурација добродошлице сачувана",
+    "saveFailed": "Чување конфигурације није успело",
+    "testSent": "Тест порука послата",
+    "testFailed": "Слање тест поруке није успело"
   }
 }

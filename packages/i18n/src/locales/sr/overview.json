@@ -1,38 +1,38 @@
 {
-  "title": "Pregled",
-  "subtitle": "Šta zahteva pažnju vašeg tima i kako radi automatizacija.",
+  "title": "Преглед",
+  "subtitle": "Шта захтева пажњу вашег тима и како ради аутоматизација.",
   "stats": {
-    "actionRules": "Pravila radnji",
-    "activeNow": "Trenutno aktivno",
-    "executions": "Izvrsavanja",
-    "successRate": "Stopa uspesnosti"
+    "actionRules": "Правила радњи",
+    "activeNow": "Тренутно активно",
+    "executions": "Извршавања",
+    "successRate": "Стопа успешности"
   },
   "recentActivity": {
-    "title": "Nedavna aktivnost",
-    "viewAllLogs": "Prikaži sve zapise",
-    "empty": "Još nema zabeležene aktivnosti"
+    "title": "Недавна активност",
+    "viewAllLogs": "Прикажи све записе",
+    "empty": "Још нема забележене активности"
   },
   "eventDistribution": {
-    "title": "Najčešći događaji",
-    "empty": "Još nema podataka o događajima"
+    "title": "Најчешћи догађаји",
+    "empty": "Још нема података о догађајима"
   },
   "executionChart": {
-    "title": "Trend izvršavanja",
-    "success": "Uspešno",
-    "errors": "Greške"
+    "title": "Тренд извршавања",
+    "success": "Успешно",
+    "errors": "Грешке"
   },
   "attention": {
-    "title": "Zahteva pažnju",
-    "openTickets": "Otvoreni tiketi",
-    "pendingSuggestions": "Predlozi na čekanju",
-    "recentCases": "Slučajevi za 24 h",
-    "recentWarnings": "Upozorenja za 24 h",
-    "securityEvents": "Bezbednosni događaji za 24 h",
-    "failedRules": "Neuspela pravila za 24 h"
+    "title": "Захтева пажњу",
+    "openTickets": "Отворени тикети",
+    "pendingSuggestions": "Предлози на чекању",
+    "recentCases": "Случајеви за 24 h",
+    "recentWarnings": "Упозорења за 24 h",
+    "securityEvents": "Безбедносни догађаји за 24 h",
+    "failedRules": "Неуспела правила за 24 h"
   },
   "access": {
-    "title": "Vaš pristup",
-    "subtitle": "Dobili ste pristup delovima kontrolne table ovog servera.",
-    "empty": "Još uvek nemate pristup nijednom modulu."
+    "title": "Ваш приступ",
+    "subtitle": "Добили сте приступ деловима контролне табле овог сервера.",
+    "empty": "Још увек немате приступ ниједном модулу."
   }
 }

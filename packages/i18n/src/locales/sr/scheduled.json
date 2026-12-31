@@ -1,85 +1,85 @@
 {
-  "title": "Zakazane poruke",
-  "subtitle": "Kreirajte ponavljajuce automatski objavljene poruke prema podesivim rasporedima.",
+  "title": "Заказане поруке",
+  "subtitle": "Креирајте понављајуће аутоматски објављене поруке према подесивим распоредима.",
   "stats": {
-    "totalMessages": "Ukupno poruka",
-    "active": "Aktivno"
+    "totalMessages": "Укупно порука",
+    "active": "Активно"
   },
   "table": {
-    "name": "Naziv",
-    "channel": "Kanal",
-    "schedule": "Raspored",
-    "nextRun": "Sledece pokretanje",
-    "status": "Status"
+    "name": "Назив",
+    "channel": "Канал",
+    "schedule": "Распоред",
+    "nextRun": "Следеће покретање",
+    "status": "Статус"
   },
   "dialog": {
-    "editTitle": "Uredi zakazanu poruku",
-    "createTitle": "Nova zakazana poruka"
+    "editTitle": "Уреди заказану поруку",
+    "createTitle": "Нова заказана порука"
   },
   "form": {
-    "name": "Naziv",
-    "channel": "Kanal",
-    "schedulePreset": "Sablon rasporeda",
-    "cronExpression": "Cron izraz",
-    "timezone": "Vremenska zona",
-    "messageContent": "Sadrzaj poruke",
-    "text": "Tekst",
-    "embed": "Embed",
-    "enabled": "Omoguceno",
-    "enabledDesc": "Da li je ova zakazana poruka aktivna."
+    "name": "Назив",
+    "channel": "Канал",
+    "schedulePreset": "Шаблон распореда",
+    "cronExpression": "Cron израз",
+    "timezone": "Временска зона",
+    "messageContent": "Садржај поруке",
+    "text": "Текст",
+    "embed": "Ембед",
+    "enabled": "Омогућено",
+    "enabledDesc": "Да ли је ова заказана порука активна."
   },
   "cronPresets": {
-    "everyHour": "Svakog sata",
-    "every6Hours": "Svakih 6 sati",
-    "daily9am": "Dnevno u 9:00",
-    "dailyMidnight": "Dnevno u ponoc",
-    "weeklyMonday": "Nedeljno u ponedeljak",
-    "monthly1st": "Mesecno 1. u mesecu",
-    "custom": "Prilagodeno"
+    "everyHour": "Сваког сата",
+    "every6Hours": "Сваких 6 сати",
+    "daily9am": "Дневно у 9:00",
+    "dailyMidnight": "Дневно у поноћ",
+    "weeklyMonday": "Недељно у понедељак",
+    "monthly1st": "Месечно 1. у месецу",
+    "custom": "Прилагођено"
   },
   "embed": {
-    "title": "Naslov",
-    "description": "Opis",
-    "color": "Boja (hex)",
-    "footer": "Podnozje",
-    "thumbnail": "URL slike za prikaz",
-    "image": "URL slike"
+    "title": "Наслов",
+    "description": "Опис",
+    "color": "Боја (hex)",
+    "footer": "Подножје",
+    "thumbnail": "URL слике за приказ",
+    "image": "URL слике"
   },
   "toast": {
-    "created": "Zakazana poruka kreirana",
-    "createFailed": "Kreiranje zakazane poruke nije uspelo",
-    "updated": "Zakazana poruka azurirana",
-    "updateFailed": "Azuriranje zakazane poruke nije uspelo",
-    "deleted": "Zakazana poruka obrisana",
-    "deleteFailed": "Brisanje zakazane poruke nije uspelo",
-    "testSent": "Test poruka poslata",
-    "testFailed": "Slanje test poruke nije uspelo"
+    "created": "Заказана порука креирана",
+    "createFailed": "Креирање заказане поруке није успело",
+    "updated": "Заказана порука ажурирана",
+    "updateFailed": "Ажурирање заказане поруке није успело",
+    "deleted": "Заказана порука обрисана",
+    "deleteFailed": "Брисање заказане поруке није успело",
+    "testSent": "Тест порука послата",
+    "testFailed": "Слање тест поруке није успело"
   },
   "empty": {
-    "title": "Nema zakazanih poruka",
-    "description": "Kreirajte zakazanu poruku za automatsko objavljivanje sadrzaja na ponavljajucoj osnovi.",
-    "createButton": "Kreiraj poruku"
+    "title": "Нема заказаних порука",
+    "description": "Креирајте заказану поруку за аутоматско објављивање садржаја на понављајућој основи.",
+    "createButton": "Креирај поруку"
   },
   "pagination": {
-    "previous": "Prethodna",
-    "next": "Sledeca",
-    "page": "Stranica {{page}} od {{total}}"
+    "previous": "Претходна",
+    "next": "Следећа",
+    "page": "Страница {{page}} од {{total}}"
   },
   "actions": {
-    "newMessage": "Nova poruka",
-    "testSend": "Testno slanje",
-    "edit": "Uredi",
-    "delete": "Obrisi",
-    "save": "Sacuvaj",
-    "cancel": "Otkazi"
+    "newMessage": "Нова порука",
+    "testSend": "Тестно слање",
+    "edit": "Уреди",
+    "delete": "Обриши",
+    "save": "Сачувај",
+    "cancel": "Откажи"
   },
   "validation": {
-    "nameRequired": "Naziv poruke je obavezan",
-    "channelRequired": "Kanal je obavezan"
+    "nameRequired": "Назив поруке је обавезан",
+    "channelRequired": "Канал је обавезан"
   },
   "cronPreview": {
-    "nextRuns": "Sledeca pokretanja"
+    "nextRuns": "Следећа покретања"
   },
-  "characters": "{{count}}/2000 znakova",
-  "never": "Nikada"
+  "characters": "{{count}}/2000 знакова",
+  "never": "Никада"
 }

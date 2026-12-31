@@ -1,82 +1,82 @@
 {
   "hero": {
-    "titleLine1": "Sve-u-jednom",
-    "titleLine2": "Discord bot okvir",
-    "subtitle": "Moderacija, tiketi, nivoi, automatizacija i još mnogo toga. Jedan bot i jedna kontrolna tabla za ceo vaš server."
+    "titleLine1": "Све-у-једном",
+    "titleLine2": "Discord бот оквир",
+    "subtitle": "Модерација, тикети, нивои, аутоматизација и још много тога. Један бот и једна контролна табла за цео ваш сервер."
   },
   "cta": {
-    "addToServer": "Dodaj na server",
-    "openDashboard": "Otvori kontrolnu tablu",
-    "exploreFeatures": "Istrazite mogucnosti"
+    "addToServer": "Додај на сервер",
+    "openDashboard": "Отвори контролну таблу",
+    "exploreFeatures": "Истражите могућности"
   },
   "stats": {
-    "modules": "Moduli",
-    "languages": "Jezici",
-    "triggers": "Okidači automatizacije",
-    "actions": "Radnje automatizacije"
+    "modules": "Модули",
+    "languages": "Језици",
+    "triggers": "Окидачи аутоматизације",
+    "actions": "Радње аутоматизације"
   },
   "features": {
-    "label": "Mogucnosti",
-    "title": "Sve sto vas server treba",
-    "subtitle": "Modularni alat dizajniran za zajednice koje zahtevaju pouzdanost, fleksibilnost i kontrolu.",
+    "label": "Могућности",
+    "title": "Све што ваш сервер треба",
+    "subtitle": "Модуларни алат дизајниран за заједнице које захтевају поузданост, флексибилност и контролу.",
     "automation": {
-      "title": "Pravila automatizacije",
-      "description": "Kreirajte slozene radne tokove zasnovane na dogadajima bez koda. Okidaci tipa ako-ovo-onda-to sa {{triggers}} tipa dogadaja i {{actions}} tipova radnji."
+      "title": "Правила аутоматизације",
+      "description": "Креирајте сложене радне токове засноване на догађајима без кода. Окидачи типа ако-ово-онда-то са {{triggers}} типа догађаја и {{actions}} типова радњи."
     },
     "tempVoice": {
       "title": "TempVoice",
-      "description": "Dinamicko upravljanje glasovnim kanalima. Automatsko kreiranje sa prilagodenim sablonima naziva, dozvolama i ciscenjem."
+      "description": "Динамичко управљање гласовним каналима. Аутоматско креирање са прилагођеним шаблонима назива, дозволама и чишћењем."
     },
     "moderation": {
-      "title": "Moderacija",
-      "description": "Pregledajte i upravljajte moderacijskim slucajevima, konfigurisi podesavanja kazni."
+      "title": "Модерација",
+      "description": "Прегледајте и управљајте модерацијским случајевима, конфигуриши подешавања казни."
     },
     "warnings": {
-      "title": "Upozorenja",
-      "description": "Pratite i upravljajte upozorenjima clanova sa automatskom eskalacijom."
+      "title": "Упозорења",
+      "description": "Пратите и управљајте упозорењима чланова са аутоматском ескалацијом."
     },
     "tickets": {
-      "title": "Sistem tiketa",
-      "description": "Kreirajte panele za tikete podrske i upravljajte otvorenim tiketima sa kontrolne table."
+      "title": "Систем тикета",
+      "description": "Креирајте панеле за тикете подршке и управљајте отвореним тикетима са контролне табле."
     },
     "security": {
-      "title": "Bezbednost",
-      "description": "Konfigurisi zastitu od napada i bezbednosna podesavanja servera."
+      "title": "Безбедност",
+      "description": "Конфигуриши заштиту од напада и безбедносна подешавања сервера."
     },
     "logs": {
       "title": "Записи",
       "description": "Пратите извршавања правила и евидентирање догађаја."
     },
     "welcome": {
-      "title": "Dobrodoslica i oprostaj",
-      "description": "Konfigurisi poruke dobrodoslice i oprostaja, slike i automatske uloge."
+      "title": "Добродошлица и опроштај",
+      "description": "Конфигуриши поруке добродошлице и опроштаја, слике и аутоматске улоге."
     },
     "roles": {
-      "title": "Paneli uloga",
-      "description": "Kreirajte panele za samododelu uloga pomocu dugmadi, padajucih menija ili reakcija."
+      "title": "Панели улога",
+      "description": "Креирајте панеле за самододелу улога помоћу дугмади, падајућих менија или реакција."
     },
     "leveling": {
-      "title": "Sistem napredovanja",
-      "description": "Konfigurisi zaradu XP-a, obavestenja o napredovanju, nagrade uloga i mnozioce."
+      "title": "Систем напредовања",
+      "description": "Конфигуриши зараду XP-а, обавештења о напредовању, награде улога и множиоце."
     },
     "giveaways": {
-      "title": "Nagradne igre",
-      "description": "Pokrenite nagradne igre sa prilagodljivim trajanjem, uslovima za ucesce i izborom pobednika."
+      "title": "Наградне игре",
+      "description": "Покрените наградне игре са прилагодљивим трајањем, условима за учешће и избором победника."
     },
     "permissions": {
-      "title": "Uloge i dozvole",
-      "description": "Kontrolisite ko moze pristupiti i upravljati svakim modulom kontrolne table."
+      "title": "Улоге и дозволе",
+      "description": "Контролишите ко може приступити и управљати сваким модулом контролне табле."
     }
   },
   "ctaSection": {
-    "title": "Spremni da unapredite svoju zajednicu?",
-    "subtitle": "Dodajte bota, prijavite se preko Discorda i izaberite šta da uključite."
+    "title": "Спремни да унапредите своју заједницу?",
+    "subtitle": "Додајте бота, пријавите се преко Discord-а и изаберите шта да укључите."
   },
   "footer": {
     "brand": "FluxCore",
     "copyright": "© {{year}} FluxCore",
     "links": {
-      "documentation": "Dokumentacija"
+      "documentation": "Документација"
     }
   }
 }

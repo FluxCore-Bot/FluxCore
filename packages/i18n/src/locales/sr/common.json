@@ -57,7 +57,7 @@
     "loading": "Учитавање...",
     "retry": "Покушај поново",
     "undo": "Опозови",
-    "openInDiscord": "Otvori u Discordu"
+    "openInDiscord": "Отвори у Discord-у"
   },
   "labels": {
     "enabled": "Омогућено",
@@ -200,20 +200,20 @@
     "resultCount": "Резултати: {{total}}"
   },
   "load": {
-    "title": "Ovo nije moglo da se učita",
-    "desc": "To ne znači da je prazno. Proverite vezu i pokušajte ponovo.",
-    "noAccess": "Nemate dozvolu da vidite ovo."
+    "title": "Ово није могло да се учита",
+    "desc": "То не значи да је празно. Проверите везу и покушајте поново.",
+    "noAccess": "Немате дозволу да видите ово."
   },
   "server": {
-    "noBot": "FluxCore nije na ovom serveru",
-    "noAccess": "Ne možete da otvorite ovaj server",
-    "permissionsFailed": "Vaše dozvole nisu mogle da se provere, pa se neke stranice možda neće otvoriti."
+    "noBot": "FluxCore није на овом серверу",
+    "noAccess": "Не можете да отворите овај сервер",
+    "permissionsFailed": "Ваше дозволе нису могле да се провере, па се неке странице можда неће отворити."
   },
   "history": {
-    "title": "Istorija člana",
-    "showFor": "Prikaži istoriju člana {{name}}",
-    "nothing": "Za ovog člana još nema zapisa.",
-    "hidden": "Neke zapise ovog člana ne možete da vidite.",
-    "latest": "Prikazano je poslednjih {{max}} od svake vrste."
+    "title": "Историја члана",
+    "showFor": "Прикажи историју члана {{name}}",
+    "nothing": "За овог члана још нема записа.",
+    "hidden": "Неке записе овог члана не можете да видите.",
+    "latest": "Приказано је последњих {{max}} од сваке врсте."
   }
 }

@@ -1,106 +1,106 @@
 {
-  "title": "Moderacija",
-  "subtitle": "Pregledajte i upravljajte moderacijskim slucajevima, konfigurisi podesavanja kazni.",
+  "title": "Модерација",
+  "subtitle": "Прегледајте и управљајте модерацијским случајевима, конфигуриши подешавања казни.",
   "stats": {
-    "totalCases": "Ukupno slucajeva",
-    "activeTempbans": "Aktivne privremene zabrane",
-    "last24h": "Poslednjih 24h"
+    "totalCases": "Укупно случајева",
+    "activeTempbans": "Активне привремене забране",
+    "last24h": "Последњих 24h"
   },
-  "cases": "Slucajevi",
+  "cases": "Случајеви",
   "actions": {
-    "ban": "Zabrana",
-    "tempban": "Privremena zabrana",
-    "kick": "Izbacivanje",
-    "timeout": "Tajmaut",
-    "softban": "Meka zabrana",
-    "warn": "Upozorenje",
-    "note": "Beleska"
+    "ban": "Забрана",
+    "tempban": "Привремена забрана",
+    "kick": "Избацивање",
+    "timeout": "Тајмаут",
+    "softban": "Мека забрана",
+    "warn": "Упозорење",
+    "note": "Белешка"
   },
   "table": {
     "id": "ID",
-    "action": "Radnja",
-    "target": "Cilj",
-    "moderator": "Moderator",
-    "reason": "Razlog",
-    "date": "Datum",
-    "noCases": "Nisu pronadeni slucajevi.",
-    "noReason": "Bez razloga",
-    "noCasesDesc": "Nijedan slučaj ne odgovara vašim filterima",
-    "controls": "Radnje slučaja"
+    "action": "Радња",
+    "target": "Циљ",
+    "moderator": "Модератор",
+    "reason": "Разлог",
+    "date": "Датум",
+    "noCases": "Нису пронађени случајеви.",
+    "noReason": "Без разлога",
+    "noCasesDesc": "Ниједан случај не одговара вашим филтерима",
+    "controls": "Радње случаја"
   },
   "filter": {
-    "allActions": "Sve radnje",
-    "anyMember": "Svi članovi",
-    "memberHint": "Pretražite po imenu ili nalepite ID korisnika da pronađete nekoga ko je otišao.",
-    "searchFailed": "Pretraga članova nije uspela. Pokušajte ponovo.",
-    "useId": "Koristi ID {{id}}",
-    "anyModerator": "Svi moderatori",
-    "to": "Do",
-    "clear": "Obriši filtere",
-    "from": "Od"
+    "allActions": "Све радње",
+    "anyMember": "Сви чланови",
+    "memberHint": "Претражите по имену или налепите ID корисника да пронађете некога ко је отишао.",
+    "searchFailed": "Претрага чланова није успела. Покушајте поново.",
+    "useId": "Користи ID {{id}}",
+    "anyModerator": "Сви модератори",
+    "to": "До",
+    "clear": "Обриши филтере",
+    "from": "Од"
   },
   "pagination": {
-    "previous": "Prethodna",
-    "next": "Sledeca",
-    "page": "Stranica {{page}} od {{total}}"
+    "previous": "Претходна",
+    "next": "Следећа",
+    "page": "Страница {{page}} од {{total}}"
   },
   "editDialog": {
-    "title": "Uredi razlog slucaja #{{id}}",
-    "placeholder": "Unesite novi razlog...",
-    "saving": "Cuvanje...",
-    "required": "Unesite razlog.",
-    "tooLong": "Skratite razlog na najviše {{max}} znakova.",
-    "restored": "Vaše nesačuvane izmene su vraćene."
+    "title": "Уреди разлог случаја #{{id}}",
+    "placeholder": "Унесите нови разлог...",
+    "saving": "Чување...",
+    "required": "Унесите разлог.",
+    "tooLong": "Скратите разлог на највише {{max}} знакова.",
+    "restored": "Ваше несачуване измене су враћене."
   },
-  "editReason": "Uredi razlog",
-  "deleteCase": "Obrisi slucaj",
+  "editReason": "Уреди разлог",
+  "deleteCase": "Обриши случај",
   "settings": {
-    "title": "Podesavanja",
-    "dmOnPunishment": "Poruka pri kazni",
-    "dmOnPunishmentDesc": "Pošalji DM korisnicima kada dobiju zabranu, privremenu zabranu, softban, izbacivanje ili timeout.",
-    "modLogChannel": "Kanal za moderacijske zapise",
-    "modLogChannelDesc": "Kanal u koji se evidentiraju moderacijske radnje.",
-    "loadFailed": "Podešavanja nisu mogla da se učitaju.",
-    "noAccess": "Nemate dozvolu da vidite ili menjate ova podešavanja.",
-    "channelMissing": "Ovaj kanal više ne postoji. Izaberite drugi."
+    "title": "Подешавања",
+    "dmOnPunishment": "Порука при казни",
+    "dmOnPunishmentDesc": "Пошаљи DM корисницима када добију забрану, привремену забрану, софтбан, избацивање или тајмаут.",
+    "modLogChannel": "Канал за модерацијске записе",
+    "modLogChannelDesc": "Канал у који се евидентирају модерацијске радње.",
+    "loadFailed": "Подешавања нису могла да се учитају.",
+    "noAccess": "Немате дозволу да видите или мењате ова подешавања.",
+    "channelMissing": "Овај канал више не постоји. Изаберите други."
   },
   "toast": {
-    "caseDeleted": "Slučaj obrisan",
-    "caseUpdated": "Slučaj ažuriran",
-    "deleteFailed": "Brisanje slučaja nije uspelo",
-    "updateFailed": "Ažuriranje slučaja nije uspelo",
-    "settingFailed": "Azuriranje podesavanja nije uspelo"
+    "caseDeleted": "Случај обрисан",
+    "caseUpdated": "Случај ажуриран",
+    "deleteFailed": "Брисање случаја није успело",
+    "updateFailed": "Ажурирање случаја није успело",
+    "settingFailed": "Ажурирање подешавања није успело"
   },
   "loadError": {
-    "title": "Slučajevi nisu mogli da se učitaju",
-    "desc": "To ne znači da nema slučajeva. Proverite vezu i pokušajte ponovo.",
-    "noAccess": "Nemate dozvolu da vidite slučajeve."
+    "title": "Случајеви нису могли да се учитају",
+    "desc": "То не значи да нема случајева. Проверите везу и покушајте поново.",
+    "noAccess": "Немате дозволу да видите случајеве."
   },
   "deleteDialog": {
-    "title": "Obrisati slučaj #{{id}}?",
-    "irreversible": "Ovo ne može da se opozove.",
-    "blockedTitle": "Slučaj #{{id}} još ne može da se obriše",
-    "blockedDesc": "Ova privremena zabrana je još aktivna. Brisanjem slučaja otkazalo bi se automatsko ukidanje i zabrana bi postala trajna. Možete ga obrisati kada zabrana istekne.",
-    "expires": "Ističe"
+    "title": "Обрисати случај #{{id}}?",
+    "irreversible": "Ово не може да се опозове.",
+    "blockedTitle": "Случај #{{id}} још не може да се обрише",
+    "blockedDesc": "Ова привремена забрана је још активна. Брисањем случаја отказало би се аутоматско укидање и забрана би постала трајна. Можете га обрисати када забрана истекне.",
+    "expires": "Истиче"
   },
   "status": {
-    "running": "Ističe {{when}}",
-    "ended": "Završeno",
-    "overdue": "Isteklo, čeka ukidanje",
-    "unbanFailed": "Automatsko ukidanje nije uspelo"
+    "running": "Истиче {{when}}",
+    "ended": "Завршено",
+    "overdue": "Истекло, чека укидање",
+    "unbanFailed": "Аутоматско укидање није успело"
   },
-  "details": "Detalji slučaja #{{id}}",
-  "memberWarnings": "Upozorenja za ovog člana: {{total}}",
+  "details": "Детаљи случаја #{{id}}",
+  "memberWarnings": "Упозорења за овог члана: {{total}}",
   "empty": {
-    "title": "Još nema slučajeva",
-    "desc": "Slučajevi se pojavljuju ovde kada tim koristi /ban, /tempban, /softban, /kick, /timeout ili /note."
+    "title": "Још нема случајева",
+    "desc": "Случајеви се појављују овде када тим користи /ban, /tempban, /softban, /kick, /timeout или /note."
   },
   "problem": {
-    "gone": "Ovaj slučaj više ne postoji.",
-    "forbidden": "Nemate dozvolu da menjate slučajeve.",
-    "retry": "Pokušajte ponovo za trenutak."
+    "gone": "Овај случај више не постоји.",
+    "forbidden": "Немате дозволу да мењате случајеве.",
+    "retry": "Покушајте поново за тренутак."
   },
-  "edited": "Izmenio/la {{name}}",
-  "previousReason": "Prethodni razlog",
-  "showCases": "Prikaži sve slučajeve: {{name}}"
+  "edited": "Изменио/ла {{name}}",
+  "previousReason": "Претходни разлог",
+  "showCases": "Прикажи све случајеве: {{name}}"
 }

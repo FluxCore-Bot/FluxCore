@@ -7,6 +7,6 @@
     "noLogChannel": "Нема канала за записе",
     "globalEnable": "Глобално омогући (онемогућите да паузирате сва правила)",
     "saved": "Подешавања сачувана",
-    "logChannelDesc": "FluxCore objavljuje ovde kada pravilo ne uspe."
+    "logChannelDesc": "FluxCore објављује овде када правило не успе."
   }
 }
