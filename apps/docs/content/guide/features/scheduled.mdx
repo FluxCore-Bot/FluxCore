@@ -14,8 +14,10 @@ weekly on Monday, or any cron expression you type yourself.
 - **The bot is in your server.** The dashboard refuses every scheduled-message
   request for a server the bot has not joined.
 - **You can open the dashboard for the server.** Access goes to the server
-  owner and to members whose Discord permissions include **Administrator** or
-  **Manage Server**. Anyone else is turned away with a permission error.
+  owner, to members whose Discord permissions include **Administrator** or
+  **Manage Server**, and to members given a role on the
+  [Permissions](/guide/features/permissions) page. Anyone else is turned away
+  with a permission error.
 - **The bot is running.** A scheduled message is posted by the bot, not by the
   dashboard. While the bot is offline nothing is posted, and when it comes back
   each overdue message is posted **once** — not once for every occurrence that
@@ -39,9 +41,9 @@ weekly on Monday, or any cron expression you type yourself.
   create/edit dialog all render whichever permissions you hold. Acting without
   the permission fails with an *Insufficient permissions* message. While the
   permission system is off,
-  everyone who can open the dashboard for the server — the owner, and members
-  with **Administrator** or **Manage Server** — has full access to every part
-  of this page.
+  the owner and members with **Administrator** or **Manage Server** have full
+  access to every part of this page; anyone else has what their dashboard role
+  grants.
 
 ## Using scheduled messages
 
