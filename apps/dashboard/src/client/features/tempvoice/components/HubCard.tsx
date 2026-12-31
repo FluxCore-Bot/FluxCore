@@ -1,6 +1,7 @@
 import { useEffect, useId, useRef, useState, type FormEvent } from "react";
 import { useTranslation } from "react-i18next";
 import { DEFAULT_NAME_TEMPLATE } from "@fluxcore/systems/tempVoice/constants";
+import { useDiscardPrompt } from "../../../shared/hooks/useDiscardPrompt";
 import { Button } from "../../../shared/ui/button";
 import { Alert } from "../../../shared/ui/alert";
 import { DiscordSelect } from "../../../shared/ui/discord-select";
@@ -98,6 +99,12 @@ export function HubCard({
   }, [mode]);
 
   const preview = usePreviewContext(guildId);
+  const { guard, prompt } = useDiscardPrompt(
+    mode === "editor" &&
+      (hubChannelId !== (config?.hubChannelId ?? "") ||
+        categoryId !== (config?.categoryId ?? null) ||
+        nameTemplate !== (config?.nameTemplate ?? DEFAULT_NAME_TEMPLATE)),
+  );
 
   if (mode === "summary" && config) {
     // Always read from the saved `config`, never from the editor's draft state —
@@ -184,6 +191,7 @@ export function HubCard({
       className="rounded-lg border border-accent bg-surface p-4"
       noValidate
     >
+      {prompt}
       {submitError && (
         <Alert variant="destructive" className="mb-4">
           {submitError}
@@ -252,7 +260,7 @@ export function HubCard({
           type="button"
           variant="ghost"
           className="min-h-11"
-          onClick={onCancel}
+          onClick={() => guard(onCancel)}
           disabled={busy}
         >
           {t("editor.cancel")}

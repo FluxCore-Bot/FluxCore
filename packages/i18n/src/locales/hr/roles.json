@@ -106,7 +106,8 @@
     "deployFailed": "Slanje panela nije uspjelo",
     "nameRequired": "Naziv panela je obavezan",
     "channelRequired": "Kanal je obavezan",
-    "maxRolesReached": "Maksimalno 25 uloga po panelu"
+    "maxRolesReached": "Maksimalno 25 uloga po panelu",
+    "roleRequired": "Odaberite ulogu za svaku stavku."
   },
   "loading": "Ucitavanje panela...",
   "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."

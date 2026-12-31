@@ -19,7 +19,8 @@
     "invalidFormat": "Formato non valido per {{field}}",
     "tooLong": "{{field}} supera la lunghezza massima di {{max}} caratteri",
     "tooShort": "{{field}} deve avere almeno {{min}} caratteri",
-    "outOfRange": "{{field}} deve essere compreso tra {{min}} e {{max}}"
+    "outOfRange": "{{field}} deve essere compreso tra {{min}} e {{max}}",
+    "emptyMessage": "Scrivi prima qualcosa. Non è possibile inviare un messaggio vuoto."
   },
   "resources": {
     "notFound": "Non trovato",

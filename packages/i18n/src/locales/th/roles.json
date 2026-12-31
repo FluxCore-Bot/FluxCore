@@ -106,7 +106,8 @@
     "deployFailed": "ไม่สามารถส่งแผงได้",
     "nameRequired": "ต้องระบุชื่อแผง",
     "channelRequired": "ต้องระบุแชนเนล",
-    "maxRolesReached": "สูงสุด 25 บทบาทต่อแผง"
+    "maxRolesReached": "สูงสุด 25 บทบาทต่อแผง",
+    "roleRequired": "เลือกบทบาทให้ทุกรายการ"
   },
   "loading": "กำลังโหลดแผง...",
   "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."

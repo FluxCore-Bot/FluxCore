@@ -7,7 +7,8 @@ vi.mock("react-i18next", () => ({
     t: (k: string, o?: Record<string, unknown>) => (o ? `${k}:${JSON.stringify(o)}` : k),
   }),
 }));
-vi.mock("@tanstack/react-router", () => ({ useParams: () => ({ guildId: "g1" }) }));
+vi.mock("@tanstack/react-router", () => ({
+  useBlocker: () => ({ status: "idle" }), useParams: () => ({ guildId: "g1" }) }));
 
 // Captures the toast payload so the Undo action can be asserted structurally
 // rather than by rendering sonner. `vi.mock` factories are hoisted above

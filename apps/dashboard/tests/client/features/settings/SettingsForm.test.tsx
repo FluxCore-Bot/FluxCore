@@ -7,7 +7,8 @@ vi.mock("react-i18next", () => {
   const t = (k: string) => k;
   return { useTranslation: () => ({ t }) };
 });
-vi.mock("@tanstack/react-router", () => ({ useParams: () => ({ guildId: "g1" }) }));
+vi.mock("@tanstack/react-router", () => ({
+  useBlocker: () => ({ status: "idle" }), useParams: () => ({ guildId: "g1" }) }));
 vi.mock("sonner", () => ({ toast: { success: vi.fn(), error: vi.fn() } }));
 
 import { SettingsForm } from "../../../../src/client/features/settings/components/SettingsForm";

@@ -36,7 +36,6 @@ import {
   useWelcomePresets,
   useWelcomeImagePreview,
   useUploadBackground,
-  useDeleteBackground,
   type WelcomeImageSettings,
 } from "../hooks/useWelcome";
 import { useAuth } from "../../../shared/hooks/useAuth";
@@ -73,7 +72,6 @@ export function WelcomeImageEditor({
   const serverPreview = useWelcomeImagePreview(guildId);
 
   const uploadBg = useUploadBackground(guildId);
-  const deleteBg = useDeleteBackground(guildId);
 
   const [previewUrl, setPreviewUrl] = useState<string | null>(null);
   const [previewMode, setPreviewMode] = useState<"client" | "server">("client");
@@ -268,9 +266,7 @@ export function WelcomeImageEditor({
   }
 
   function handleRemoveBackground() {
-    if (settings.background.imageKey) {
-      deleteBg.mutate(settings.background.imageKey);
-    }
+    // The file stays until the change is saved; the server then removes it.
     update("background", {
       ...settings.background,
       type: "color",

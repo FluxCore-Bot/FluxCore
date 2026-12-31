@@ -39,6 +39,7 @@ vi.mock("sonner", () => ({
 }));
 
 vi.mock("@tanstack/react-router", () => ({
+  useBlocker: () => ({ status: "idle" }),
   useParams: () => ({ guildId: "123456789" }),
 }));
 

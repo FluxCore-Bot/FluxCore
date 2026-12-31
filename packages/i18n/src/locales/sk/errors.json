@@ -19,7 +19,8 @@
     "invalidFormat": "Invalid format for {{field}}",
     "tooLong": "{{field}} exceeds maximum length of {{max}} characters",
     "tooShort": "{{field}} must be at least {{min}} characters",
-    "outOfRange": "{{field}} must be between {{min}} and {{max}}"
+    "outOfRange": "{{field}} must be between {{min}} and {{max}}",
+    "emptyMessage": "Najprv niečo napíšte. Prázdnu správu nemožno odoslať."
   },
   "resources": {
     "notFound": "Not found",

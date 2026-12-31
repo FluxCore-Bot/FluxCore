@@ -106,7 +106,8 @@
     "deployFailed": "Non se puido enviar o painel",
     "nameRequired": "O nome do painel é obrigatorio",
     "channelRequired": "O canal é obrigatorio",
-    "maxRolesReached": "Máximo de 25 roles por painel"
+    "maxRolesReached": "Máximo de 25 roles por painel",
+    "roleRequired": "Escolle un rol para cada entrada."
   },
   "loading": "Cargando paneis...",
   "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."

@@ -19,7 +19,8 @@
     "invalidFormat": "Невалиден формат за {{field}}",
     "tooLong": "{{field}} надвишава максималната дължина от {{max}} символа",
     "tooShort": "{{field}} трябва да бъде поне {{min}} символа",
-    "outOfRange": "{{field}} трябва да е между {{min}} и {{max}}"
+    "outOfRange": "{{field}} трябва да е между {{min}} и {{max}}",
+    "emptyMessage": "Първо напишете нещо. Празно съобщение не може да се изпрати."
   },
   "resources": {
     "notFound": "Не е намерено",

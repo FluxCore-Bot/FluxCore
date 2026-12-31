@@ -106,7 +106,8 @@
     "deployFailed": "Panel gönderilemedi",
     "nameRequired": "Panel adı zorunludur",
     "channelRequired": "Kanal zorunludur",
-    "maxRolesReached": "Panel başına en fazla 25 rol"
+    "maxRolesReached": "Panel başına en fazla 25 rol",
+    "roleRequired": "Her giriş için bir rol seçin."
   },
   "loading": "Paneller yükleniyor...",
   "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."

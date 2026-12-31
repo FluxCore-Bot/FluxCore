@@ -19,7 +19,8 @@
     "invalidFormat": "Neplatný formát pro {{field}}",
     "tooLong": "{{field}} přesahuje maximální délku {{max}} znaků",
     "tooShort": "{{field}} musí mít alespoň {{min}} znaků",
-    "outOfRange": "{{field}} musí být mezi {{min}} a {{max}}"
+    "outOfRange": "{{field}} musí být mezi {{min}} a {{max}}",
+    "emptyMessage": "Nejdřív něco napište. Prázdnou zprávu nelze odeslat."
   },
   "resources": {
     "notFound": "Nenalezeno",

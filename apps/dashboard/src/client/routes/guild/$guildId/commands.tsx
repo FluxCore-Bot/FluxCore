@@ -2,6 +2,8 @@ import { useMemo, useState } from "react";
 import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
+import { isEmptyMessage } from "@fluxcore/systems/messageBody";
+import { useDiscardPrompt } from "../../../shared/hooks/useDiscardPrompt";
 import { ApiError } from "../../../shared/lib/client";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
 import { EmptyState } from "../../../shared/components/EmptyState";
@@ -69,7 +71,7 @@ function emptyAction(): CustomCommandAction {
 
 export function CommandsPage() {
   const { guildId } = useParams({ from: "/guild/$guildId" });
-  const { t } = useTranslation(["commands", "common"]);
+  const { t } = useTranslation(["commands", "common", "errors"]);
 
   const { data: commands, isLoading } = useCustomCommands(guildId);
   const createCommand = useCreateCustomCommand(guildId);
@@ -179,6 +181,8 @@ export function CommandsPage() {
     setDialogOpen(true);
   }
 
+  const { prompt: leavePrompt } = useDiscardPrompt(dialogOpen && dirty);
+
   function markDirty() {
     setDirty(true);
   }
@@ -231,6 +235,11 @@ export function CommandsPage() {
 
     const response = buildResponse();
     const validActions = formActions.filter((a) => a.roleId);
+    // Giving a role without saying anything is fine; doing nothing is not.
+    if (isEmptyMessage(response) && validActions.length === 0) {
+      toast.error(t("errors:validation.emptyMessage"));
+      return;
+    }
 
     if (editingCommand) {
       updateCommand.mutate(
@@ -344,6 +353,7 @@ export function CommandsPage() {
 
   return (
     <div className="space-y-8">
+      {leavePrompt}
       <PageHeader
         title={t("title")}
         subtitle={t("subtitle")}

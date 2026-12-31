@@ -19,7 +19,8 @@
     "invalidFormat": "Neispravan format za {{field}}",
     "tooLong": "{{field}} prelazi maksimalnu duljinu od {{max}} znakova",
     "tooShort": "{{field}} mora imati najmanje {{min}} znakova",
-    "outOfRange": "{{field}} mora biti izmedu {{min}} i {{max}}"
+    "outOfRange": "{{field}} mora biti izmedu {{min}} i {{max}}",
+    "emptyMessage": "Najprije nešto napišite. Prazna poruka ne može se poslati."
   },
   "resources": {
     "notFound": "Nije pronadeno",

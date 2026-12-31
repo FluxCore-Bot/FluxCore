@@ -106,7 +106,8 @@
     "deployFailed": "Не вдалося надіслати панель",
     "nameRequired": "Назва панелі обов'язкова",
     "channelRequired": "Канал обов'язковий",
-    "maxRolesReached": "Максимум 25 ролей на панель"
+    "maxRolesReached": "Максимум 25 ролей на панель",
+    "roleRequired": "Виберіть роль для кожного пункту."
   },
   "loading": "Завантаження панелей...",
   "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."

@@ -1,6 +1,8 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
 
 const mockAskBot = vi.fn();
+const mocks = vi.hoisted(() => ({ deleteFile: vi.fn() }));
+
 vi.mock("@fluxcore/systems/bridge/client", () => ({
   askBot: (...args: unknown[]) => mockAskBot(...args),
 }));
@@ -84,7 +86,7 @@ vi.mock("@fluxcore/systems/welcome/image", () => ({
   ],
   createStorageAdapter: () => ({
     upload: vi.fn().mockResolvedValue("key"),
-    delete: vi.fn().mockResolvedValue(undefined),
+    delete: mocks.deleteFile,
     get: vi.fn().mockResolvedValue(Buffer.from("")),
     exists: vi.fn().mockResolvedValue(false),
     getUrl: vi.fn().mockReturnValue("/uploads/test"),
@@ -244,6 +246,38 @@ describe("welcome routes", () => {
           welcomeChannelId: "ch-1",
         }),
       );
+    });
+
+    it("deletes a background only once a save stops using it", async () => {
+      const own = "backgrounds/guild-1/old.png";
+      const image = (imageKey?: string) => ({ background: { type: "image", imageKey } });
+      const save = async (after: (string | undefined)[], before: (string | undefined)[]) => {
+        mockGetWelcomeConfig.mockResolvedValueOnce({
+          welcomeImageConfig: image(before[0]),
+          farewellImageConfig: image(before[1]),
+        });
+        mockUpsertWelcomeConfig.mockResolvedValueOnce({
+          welcomeImageConfig: image(after[0]),
+          farewellImageConfig: image(after[1]),
+        });
+        const res = await app.inject({
+          method: "PUT",
+          url: "/api/guilds/guild-1/welcome",
+          cookies: { session: app.signCookie("valid") },
+          payload: { welcomeEnabled: true },
+        });
+        expect(res.statusCode).toBe(200);
+      };
+
+      await save([own], [own]);
+      await save([undefined, own], [own, own]);
+      // Not this server's to delete.
+      await save([], ["presets/night.png", "backgrounds/guild-2/theirs.png"]);
+      expect(mocks.deleteFile).not.toHaveBeenCalled();
+
+      mocks.deleteFile.mockRejectedValueOnce(new Error("disk full"));
+      await save([undefined], [own]);
+      expect(mocks.deleteFile.mock.calls).toEqual([[own]]);
     });
 
     it("ignores unknown body fields and succeeds", async () => {

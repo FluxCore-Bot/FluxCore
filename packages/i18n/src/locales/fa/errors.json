@@ -19,7 +19,8 @@
     "invalidFormat": "قالب نامعتبر برای {{field}}",
     "tooLong": "{{field}} از حداکثر {{max}} کاراکتر بیشتر است",
     "tooShort": "{{field}} باید حداقل {{min}} کاراکتر باشد",
-    "outOfRange": "{{field}} باید بین {{min}} و {{max}} باشد"
+    "outOfRange": "{{field}} باید بین {{min}} و {{max}} باشد",
+    "emptyMessage": "ابتدا چیزی بنویسید. پیام خالی قابل ارسال نیست."
   },
   "resources": {
     "notFound": "یافت نشد",

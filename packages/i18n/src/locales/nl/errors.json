@@ -19,7 +19,8 @@
     "invalidFormat": "Ongeldig formaat voor {{field}}",
     "tooLong": "{{field}} overschrijdt de maximale lengte van {{max}} tekens",
     "tooShort": "{{field}} moet minimaal {{min}} tekens bevatten",
-    "outOfRange": "{{field}} moet tussen {{min}} en {{max}} liggen"
+    "outOfRange": "{{field}} moet tussen {{min}} en {{max}} liggen",
+    "emptyMessage": "Schrijf eerst iets. Een leeg bericht kan niet worden verstuurd."
   },
   "resources": {
     "notFound": "Niet gevonden",

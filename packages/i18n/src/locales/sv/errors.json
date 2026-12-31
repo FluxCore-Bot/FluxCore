@@ -19,7 +19,8 @@
     "invalidFormat": "Ogiltigt format för {{field}}",
     "tooLong": "{{field}} överskrider maxlängden på {{max}} tecken",
     "tooShort": "{{field}} måste vara minst {{min}} tecken",
-    "outOfRange": "{{field}} måste vara mellan {{min}} och {{max}}"
+    "outOfRange": "{{field}} måste vara mellan {{min}} och {{max}}",
+    "emptyMessage": "Skriv något först. Ett tomt meddelande kan inte skickas."
   },
   "resources": {
     "notFound": "Hittades inte",

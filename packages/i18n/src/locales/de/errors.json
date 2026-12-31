@@ -19,7 +19,8 @@
     "invalidFormat": "Ungueltiges Format fuer {{field}}",
     "tooLong": "{{field}} ueberschreitet die maximale Laenge von {{max}} Zeichen",
     "tooShort": "{{field}} muss mindestens {{min}} Zeichen lang sein",
-    "outOfRange": "{{field}} muss zwischen {{min}} und {{max}} liegen"
+    "outOfRange": "{{field}} muss zwischen {{min}} und {{max}} liegen",
+    "emptyMessage": "Schreiben Sie zuerst etwas. Eine leere Nachricht kann nicht gesendet werden."
   },
   "resources": {
     "notFound": "Nicht gefunden",

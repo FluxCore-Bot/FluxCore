@@ -19,7 +19,8 @@
     "invalidFormat": "{{field}} için geçersiz biçim",
     "tooLong": "{{field}}, {{max}} karakter sınırını aşıyor",
     "tooShort": "{{field}} en az {{min}} karakter olmalıdır",
-    "outOfRange": "{{field}}, {{min}} ile {{max}} arasında olmalıdır"
+    "outOfRange": "{{field}}, {{min}} ile {{max}} arasında olmalıdır",
+    "emptyMessage": "Önce bir şey yazın. Boş mesaj gönderilemez."
   },
   "resources": {
     "notFound": "Bulunamadı",

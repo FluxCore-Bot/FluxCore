@@ -106,7 +106,8 @@
     "deployFailed": "Error al enviar el panel",
     "nameRequired": "El nombre del panel es obligatorio",
     "channelRequired": "El canal es obligatorio",
-    "maxRolesReached": "Maximo 25 roles por panel"
+    "maxRolesReached": "Maximo 25 roles por panel",
+    "roleRequired": "Elige un rol para cada entrada."
   },
   "loading": "Cargando paneles...",
   "confirmDeletePanel": "¿Seguro que quieres eliminar este panel de roles? Esta acción no se puede deshacer."

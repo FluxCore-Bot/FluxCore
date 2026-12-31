@@ -19,7 +19,8 @@
     "invalidFormat": "Format invalid pentru {{field}}",
     "tooLong": "{{field}} depășește lungimea maximă de {{max}} caractere",
     "tooShort": "{{field}} trebuie să aibă cel puțin {{min}} caractere",
-    "outOfRange": "{{field}} trebuie să fie între {{min}} și {{max}}"
+    "outOfRange": "{{field}} trebuie să fie între {{min}} și {{max}}",
+    "emptyMessage": "Scrie mai întâi ceva. Un mesaj gol nu poate fi trimis."
   },
   "resources": {
     "notFound": "Nu a fost găsit",

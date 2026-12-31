@@ -19,7 +19,8 @@
     "invalidFormat": "פורמט לא תקין עבור {{field}}",
     "tooLong": "{{field}} חורג מאורך מרבי של {{max}} תווים",
     "tooShort": "{{field}} חייב להכיל לפחות {{min}} תווים",
-    "outOfRange": "{{field}} חייב להיות בין {{min}} ל-{{max}}"
+    "outOfRange": "{{field}} חייב להיות בין {{min}} ל-{{max}}",
+    "emptyMessage": "יש לכתוב משהו קודם. לא ניתן לשלוח הודעה ריקה."
   },
   "resources": {
     "notFound": "לא נמצא",

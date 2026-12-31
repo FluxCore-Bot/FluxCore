@@ -106,7 +106,8 @@
     "deployFailed": "पैनल भेजने में विफल",
     "nameRequired": "पैनल का नाम आवश्यक है",
     "channelRequired": "चैनल आवश्यक है",
-    "maxRolesReached": "प्रति पैनल अधिकतम 25 रोल"
+    "maxRolesReached": "प्रति पैनल अधिकतम 25 रोल",
+    "roleRequired": "हर प्रविष्टि के लिए एक भूमिका चुनें।"
   },
   "loading": "पैनल लोड हो रहे हैं...",
   "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."

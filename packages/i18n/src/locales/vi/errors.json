@@ -19,7 +19,8 @@
     "invalidFormat": "Định dạng không hợp lệ cho {{field}}",
     "tooLong": "{{field}} vượt quá độ dài tối đa {{max}} ký tự",
     "tooShort": "{{field}} phải có ít nhất {{min}} ký tự",
-    "outOfRange": "{{field}} phải nằm trong khoảng {{min}} và {{max}}"
+    "outOfRange": "{{field}} phải nằm trong khoảng {{min}} và {{max}}",
+    "emptyMessage": "Hãy viết gì đó trước. Không thể gửi tin nhắn trống."
   },
   "resources": {
     "notFound": "Không tìm thấy",

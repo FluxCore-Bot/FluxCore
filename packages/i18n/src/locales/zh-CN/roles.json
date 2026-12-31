@@ -106,7 +106,8 @@
     "deployFailed": "发送面板失败",
     "nameRequired": "面板名称为必填项",
     "channelRequired": "频道为必填项",
-    "maxRolesReached": "每个面板最多 25 个角色"
+    "maxRolesReached": "每个面板最多 25 个角色",
+    "roleRequired": "请为每个条目选择身份组。"
   },
   "loading": "正在加载面板...",
   "confirmDeletePanel": "确定要删除此身份组面板吗？此操作无法撤销。"

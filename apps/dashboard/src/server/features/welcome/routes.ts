@@ -3,8 +3,10 @@ import { performBotTask } from "../../shared/botTasks.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
 import { randomUUID } from "node:crypto";
 import { requireAuth, requireGuildAdmin, requirePermission } from "../../shared/middleware.js";
+import { logger } from "@fluxcore/utils";
 import { rateLimits } from "../../shared/rateLimit.js";
 import { getWelcomeConfig, upsertWelcomeConfig } from "@fluxcore/systems/welcome/config";
+import type { WelcomeConfig } from "@fluxcore/systems/welcome/types";
 import {
   generateWelcomeImage,
   getAllTemplates,
@@ -29,6 +31,29 @@ const storage = createStorageAdapter();
  * MAX_BACKGROUND_SIZE. Base64 inflates by 4/3; 8KB covers the JSON envelope.
  */
 const BACKGROUND_BODY_LIMIT = Math.ceil((MAX_BACKGROUND_SIZE * 4) / 3) + 8 * 1024;
+
+const backgroundKeys = (config: WelcomeConfig | null) =>
+  [config?.welcomeImageConfig, config?.farewellImageConfig]
+    .map((image) => image?.background?.imageKey)
+    .filter((key): key is string => Boolean(key));
+
+/** Remove uploads this save stopped using. Never fails the save itself. */
+async function deleteUnusedBackgrounds(
+  guildId: string,
+  before: WelcomeConfig | null,
+  after: WelcomeConfig,
+): Promise<void> {
+  const inUse = new Set(backgroundKeys(after));
+  for (const key of new Set(backgroundKeys(before))) {
+    // Presets and other servers' files are not ours to delete.
+    if (inUse.has(key) || !key.startsWith(`backgrounds/${guildId}/`)) continue;
+    try {
+      await storage.delete(key);
+    } catch (error) {
+      logger.warn(`Could not delete ${key}: ${error instanceof Error ? error.message : String(error)}`);
+    }
+  }
+}
 
 export function registerWelcomeRoutes(app: FastifyInstance): void {
   // GET full welcome config
@@ -165,7 +190,9 @@ export function registerWelcomeRoutes(app: FastifyInstance): void {
         update.farewellImageConfig = parsed.data;
       }
 
+      const before = await getWelcomeConfig(guildId);
       const config = await upsertWelcomeConfig(guildId, update);
+      await deleteUnusedBackgrounds(guildId, before, config);
       reply.send(config);
     },
   );

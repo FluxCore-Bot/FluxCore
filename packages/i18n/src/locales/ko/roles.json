@@ -106,7 +106,8 @@
     "deployFailed": "패널 전송에 실패했습니다",
     "nameRequired": "패널 이름은 필수입니다",
     "channelRequired": "채널은 필수입니다",
-    "maxRolesReached": "패널당 최대 25개 역할"
+    "maxRolesReached": "패널당 최대 25개 역할",
+    "roleRequired": "모든 항목에 역할을 선택하세요."
   },
   "loading": "패널 불러오는 중...",
   "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."

@@ -106,7 +106,8 @@
     "deployFailed": "Kon nie paneel stuur nie",
     "nameRequired": "Paneelnaam is verpligtend",
     "channelRequired": "Kanaal is verpligtend",
-    "maxRolesReached": "Maksimum 25 rolle per paneel"
+    "maxRolesReached": "Maksimum 25 rolle per paneel",
+    "roleRequired": "Kies 'n rol vir elke inskrywing."
   },
   "loading": "Laai panele...",
   "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."

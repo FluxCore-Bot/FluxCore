@@ -174,3 +174,34 @@ describe("useWorkflowKeyboard — Escape inside a form control", () => {
     expect(opts.onSubmit).toHaveBeenCalledTimes(1);
   });
 });
+
+describe("useWorkflowKeyboard and the side panel", () => {
+  const step = { selectedNode: { type: "step", stepId: "s1" }, isStepMode: true };
+  const button = (parent: HTMLElement) => parent.appendChild(document.createElement("button"));
+
+  it.each(["Backspace", "Delete", "a"])("leaves the workflow alone when %s is pressed on a picker", (key) => {
+    const opts = setup(step);
+    press(key, {}, button(document.body));
+    expect(opts.onStepRemove).not.toHaveBeenCalled();
+    expect(opts.onAddAction).not.toHaveBeenCalled();
+  });
+
+  it("still deletes the selected step from the canvas", () => {
+    const opts = setup(step);
+    const canvas = document.body.appendChild(document.createElement("div"));
+    canvas.className = "react-flow";
+    press("Backspace", {}, button(canvas));
+    press("Delete", {}, document.body);
+    expect(opts.onStepRemove).toHaveBeenCalledTimes(2);
+    expect(opts.onStepRemove).toHaveBeenCalledWith("s1");
+  });
+
+  it("still saves and closes from anywhere", () => {
+    const opts = setup();
+    const picker = button(document.body);
+    press("s", { ctrlKey: true }, picker);
+    press("Escape", {}, picker);
+    expect(opts.onSubmit).toHaveBeenCalledTimes(1);
+    expect(opts.onClose).toHaveBeenCalledTimes(1);
+  });
+});

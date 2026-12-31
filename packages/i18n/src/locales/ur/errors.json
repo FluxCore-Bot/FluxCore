@@ -19,7 +19,8 @@
     "invalidFormat": "{{field}} کے لیے غلط فارمیٹ",
     "tooLong": "{{field}} زیادہ سے زیادہ {{max}} حروف کی حد سے تجاوز کر گیا",
     "tooShort": "{{field}} کم از کم {{min}} حروف ہونے چاہئیں",
-    "outOfRange": "{{field}} {{min}} اور {{max}} کے درمیان ہونا چاہیے"
+    "outOfRange": "{{field}} {{min}} اور {{max}} کے درمیان ہونا چاہیے",
+    "emptyMessage": "پہلے کچھ لکھیں۔ خالی پیغام نہیں بھیجا جا سکتا۔"
   },
   "resources": {
     "notFound": "نہیں ملا",

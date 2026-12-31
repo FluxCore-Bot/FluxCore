@@ -19,7 +19,8 @@
     "invalidFormat": "รูปแบบ {{field}} ไม่ถูกต้อง",
     "tooLong": "{{field}} เกินความยาวสูงสุด {{max}} ตัวอักษร",
     "tooShort": "{{field}} ต้องมีอย่างน้อย {{min}} ตัวอักษร",
-    "outOfRange": "{{field}} ต้องอยู่ระหว่าง {{min}} และ {{max}}"
+    "outOfRange": "{{field}} ต้องอยู่ระหว่าง {{min}} และ {{max}}",
+    "emptyMessage": "เขียนข้อความก่อน ส่งข้อความว่างไม่ได้"
   },
   "resources": {
     "notFound": "ไม่พบ",

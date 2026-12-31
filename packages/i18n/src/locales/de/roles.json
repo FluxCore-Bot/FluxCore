@@ -106,7 +106,8 @@
     "deployFailed": "Panel konnte nicht gesendet werden",
     "nameRequired": "Panel-Name ist erforderlich",
     "channelRequired": "Kanal ist erforderlich",
-    "maxRolesReached": "Maximal 25 Rollen pro Panel"
+    "maxRolesReached": "Maximal 25 Rollen pro Panel",
+    "roleRequired": "Wählen Sie für jeden Eintrag eine Rolle."
   },
   "loading": "Panels werden geladen...",
   "confirmDeletePanel": "Möchtest du dieses Rollen-Panel wirklich löschen? Diese Aktion kann nicht rückgängig gemacht werden."

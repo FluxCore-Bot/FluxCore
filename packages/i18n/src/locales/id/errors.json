@@ -19,7 +19,8 @@
     "invalidFormat": "Format tidak valid untuk {{field}}",
     "tooLong": "{{field}} melebihi panjang maksimum {{max}} karakter",
     "tooShort": "{{field}} harus setidaknya {{min}} karakter",
-    "outOfRange": "{{field}} harus berada di antara {{min}} dan {{max}}"
+    "outOfRange": "{{field}} harus berada di antara {{min}} dan {{max}}",
+    "emptyMessage": "Tulis sesuatu dulu. Pesan kosong tidak dapat dikirim."
   },
   "resources": {
     "notFound": "Tidak ditemukan",

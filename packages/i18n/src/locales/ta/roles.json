@@ -106,7 +106,8 @@
     "deployFailed": "பேனல் அனுப்பத் தவறியது",
     "nameRequired": "பேனல் பெயர் தேவை",
     "channelRequired": "சேனல் தேவை",
-    "maxRolesReached": "ஒரு பேனலுக்கு அதிகபட்சம் 25 பங்குகள்"
+    "maxRolesReached": "ஒரு பேனலுக்கு அதிகபட்சம் 25 பங்குகள்",
+    "roleRequired": "ஒவ்வொரு பதிவுக்கும் ஒரு பங்கைத் தேர்ந்தெடுக்கவும்."
   },
   "loading": "பேனல்கள் ஏற்றப்படுகின்றன...",
   "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
