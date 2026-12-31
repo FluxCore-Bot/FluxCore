@@ -121,8 +121,7 @@ removes them or closes the thread.
 
 Open **Suggestions** from the guild sidebar. The page is headed
 *Suggestions* over the line *Let members submit ideas and vote on them.
-Manage status and feedback.*, with three cards across the top — **Total
-Suggestions**, **System Status**, and **Channel** — over two tabs:
+Manage status and feedback.*, with two tabs:
 **Suggestions** and **Settings**.
 
 ## What each dashboard control does
@@ -133,30 +132,32 @@ Suggestions**, **System Status**, and **Channel** — over two tabs:
   route="/guild/$guildId/suggestions"
 />
 
-### The three cards
+### The numbers and warnings beside the tabs
 
 **Total Suggestions** counts the suggestions matching the filter currently
 applied on the Suggestions tab — set the filter to Approved and this number
 becomes the number of approved suggestions, not the number of suggestions
-overall. **System Status** reads *Enabled* or *Disabled* to match the Enable
-switch. **Channel** reads *Channel Configured* or *Channel Not Set*. As
-noted in the Prerequisites, the last two also read *Disabled* and *Channel
-Not Set* whenever the page could not load your settings.
+overall. A yellow *System Status: Disabled* or *Channel Not Set* appears next to
+it when that stops members from suggesting anything.
 
 ### Suggestions tab
 
 | Control | Effect |
 | --- | --- |
-| **Filter by Status** | *All*, *Pending*, *Approved*, *Rejected*, *Implemented*. *Rejected* is the label this dropdown gives the Denied status — they are the same thing. Changing the filter returns you to page 1. |
-| Table columns | ID, Content (the whole text, with its author's name underneath), Status, Votes, Date, and a final column of action buttons whose header repeats *Status*. |
+| Status dropdown | *All*, *Pending*, *Approved*, *Rejected*, *Implemented*. *Rejected* is the label this dropdown gives the Denied status — they are the same thing. Changing the filter returns you to page 1. |
+| Table columns | ID, Content (its first two lines), Author, Status, Votes, and Date, then the decision buttons. |
+| Clicking a row | Opens the suggestion in a panel at the side, with the whole text, the reason given for a decision, and every action. The table stays usable, so you can click the next one or use the arrows at the top of the panel. **Esc** closes it. On narrower screens the panel covers the page. |
 | Votes | The 👍 and 👎 reactions on the Discord message, as *+3 / -1*, without the bot's own two. The counts follow each vote as it is cast. Votes cast while the bot was offline are counted at the next vote. |
 | **Approve** / **Reject** | Shown on Pending rows. Each opens a dialog showing the suggestion, with an optional **Reason** box of up to 500 characters; **Confirm** applies it and **Cancel** closes it unchanged. |
 | **Mark Implemented** | Shown on Pending and Approved rows, through the same dialog. |
-| **Delete** | Shown on every row. Asks *Are you sure you want to delete this suggestion? This action cannot be undone.* and then removes the record. The message in the suggestions channel is left where it is, so the suggestion goes on being visible and votable in Discord after it has left the dashboard. |
+| **Delete** | In the panel. Asks *Are you sure you want to delete this suggestion? This action cannot be undone.* and then removes the record. The message in the suggestions channel is left where it is, so the suggestion goes on being visible and votable in Discord after it has left the dashboard. |
 | **Previous** / **Next** | Move through the list ten suggestions at a time. They appear only when there is more than one page. |
 
 If the decision was saved but the message in Discord could not be updated, for
 example because it was deleted, the toast says so.
+
+The decision buttons and **Delete** appear only if you hold **Manage
+Suggestions**.
 
 Nothing on this page or in Discord returns a suggestion to Pending once its
 status has changed.
@@ -169,7 +170,7 @@ settings*.
 
 | Control | Effect |
 | --- | --- |
-| **Enable** | Off makes `/suggest` refuse with *The suggestions system is not enabled on this server.* Suggestions already recorded are untouched, and `/suggestion` goes on working — switching the system off stops new submissions, it does not freeze the ones you have. The line under this switch reads *The channel where suggestions are posted for voting.*, which describes the channel picker below rather than this switch. |
+| **Enable** | Off makes `/suggest` refuse with *The suggestions system is not enabled on this server.* Suggestions already recorded are untouched, and `/suggestion` goes on working — switching the system off stops new submissions, it does not freeze the ones you have. |
 | **Suggestions Channel** | A picker over your server's standard text channels, with a *None* option. This is where new suggestions are posted and where `/suggestion` looks for the message it rewrites. Clearing it stops `/suggest` from posting anything. |
 | **DM on Status Change** | *Notify the author via DM when their suggestion status changes.* On by default. |
 | **Auto-Create Thread** | *Automatically create a discussion thread on each new suggestion.* Off by default. On, each posted suggestion gets a thread named *Discussion: Suggestion #N*. |

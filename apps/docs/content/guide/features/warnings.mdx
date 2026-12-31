@@ -115,16 +115,15 @@ posted in Discord.
 ## What each dashboard control does
 
 The **Warnings** page is in the guild sidebar, below Moderation. It opens
-with three counters — **Total Warnings**, **Escalation Rules** (how many
-thresholds you have configured), and **DM on Warn** (Enabled or Disabled) —
-above three tabs.
+with three tabs and two numbers beside them: **Total Warnings** and
+**Escalation Rules** (how many thresholds you have configured).
 
 **Total Warnings** counts every warning in the server and does not change when
 you filter the table.
 
 <ScreenshotPlaceholder
   src="/screenshots/warnings.png"
-  alt="The dashboard Warnings page: the three counters, the Warning Log table with its user filter, and the Escalation and Settings tabs"
+  alt="The dashboard Warnings page: the two numbers, the Warning Log table with its user filter, and the Escalation and Settings tabs"
   route="/guild/$guildId/warnings"
 />
 
@@ -135,12 +134,16 @@ you filter the table.
 - **Delete all N warnings** appears while the table is filtered to a member who
   has warnings. It asks first, naming the member and the number of warnings,
   and there is no undo.
-- **The table** lists each warning's ID, the member, the moderator, the full
-  reason, and the date, newest first, ten rows to a page, with **Previous** and
+- **The table** lists each warning's ID, the member, the moderator, the start of
+  the reason, and the date, newest first, ten rows to a page, with **Previous** and
   **Next** below when there is more than one page. A member's name opens their
   [history](/guide/features/moderation#member-history).
-- **The trash icon** on a row deletes that one warning, after showing you whose
-  it is and why it was given.
+- **Clicking a row** opens the warning in a panel at the side, with the full
+  reason and the exact time. The table stays usable, so you can click the next
+  one or use the arrows at the top of the panel. **Esc** closes it. On narrower
+  screens the panel covers the page.
+- **The trash icon** on a row, or **Delete** in the panel, deletes that one
+  warning, after showing you whose it is and why it was given.
 
 Deleting needs **Manage Warnings**; without it the buttons are not shown. Every
 deletion is kept in the **Audit Log** on the Permissions page, with who did it.
