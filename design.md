@@ -144,7 +144,8 @@ Fonts are served by the dashboard (Fontsource), not by Google.
 - **`PageHeader`:** title, one line of explanation, main button at the end. No label above the title, no breadcrumb.
 - **`StatLine`:** key numbers on one line. `StatsCard` is only for pages not moved to this layout yet.
 - **Tables:** `ListTable` with `ListRow` and `OpenButton`, filters above, `Pagination` below. On phones keep what identifies the row and hide the rest; the panel has it.
-- **`DetailPanel`:** details of one row, beside the list, with every action on it. Use a dialog only to confirm or to edit.
+- **`DetailPanel`:** details of one row, beside the list, with every action on it. Use a dialog only to confirm.
+- **`EditorPanel`:** creates or edits one item of a list in a wide panel at the side, opened by the row or by the main button of the page. Its fields are `Field`, grouped under `FieldGroup`. Embeds use `EmbedEditor`. Staff who may only view get it `readOnly`, and buttons they may not use are left out.
 - **`SettingsGroup` / `SettingRow` / `SwitchRow`:** name and explanation on one side, control on the other. A tab of only switches and pickers saves at once. Anything with typed fields is one `SettingsForm` around a `useDraft`, with its save bar; `NumberRow` explains numbers out of range. Titled parts are `SettingsSection`.
 
 ### Cards & Lists

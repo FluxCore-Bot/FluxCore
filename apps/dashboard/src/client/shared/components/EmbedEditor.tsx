@@ -1,29 +1,57 @@
 import { useTranslation } from "react-i18next";
-import { ColorPicker } from "../../../shared/ui/color-picker";
-import { Input } from "../../../shared/ui/input";
-import { Label } from "../../../shared/ui/label";
+import { isWebLink } from "@fluxcore/systems/messageBody";
+import { ColorPicker } from "../ui/color-picker";
+import { Input } from "../ui/input";
+import { Label } from "../ui/label";
 import {
   DiscordMessagePreview,
   VariableBrowser,
   VariableEditor,
-  welcomeVariables,
   type PreviewRealData,
-} from "../../../shared/ui/variable-field";
-import type { EmbedConfig } from "../hooks/useWelcome";
+  type VariableDescriptor,
+} from "../ui/variable-field";
+
+export interface EmbedConfig {
+  title?: string;
+  description?: string;
+  color?: number;
+  thumbnail?: string;
+  image?: string;
+  footer?: string;
+}
+
+/** Whether Discord can show this picture: a link, or a variable that becomes one. */
+const isPicture = (text: string | undefined, variables: VariableDescriptor[]) =>
+  !text || isWebLink(text) || variables.some(({ token, example }) => token === text && isWebLink(example));
+
+/** Which picture Discord would refuse, if any. */
+export const badPicture = (embed: EmbedConfig, variables: VariableDescriptor[]) =>
+  (["thumbnail", "image"] as const).find((field) => !isPicture(embed[field], variables));
 
 /** Builds a Discord embed next to a preview of it. */
-export function EmbedEditor({
+export function EmbedEditor<T extends EmbedConfig>({
   value,
   onChange,
   real,
+  variables,
+  stacked,
 }: {
-  value: EmbedConfig;
-  onChange: (config: EmbedConfig) => void;
+  value: T;
+  onChange: (config: T) => void;
   real: PreviewRealData;
+  variables: VariableDescriptor[];
+  /** Puts the preview below, where there is no room beside the fields. */
+  stacked?: boolean;
 }) {
-  const { t } = useTranslation("welcome");
+  const { t } = useTranslation(["welcome", "errors"]);
+  // The example texts greet a member, which only some messages can do.
+  const greets = variables.some(({ token }) => token === "{user.avatar}");
+  const example = (text: string) => (greets ? text : undefined);
+  const badThumbnail = !isPicture(value.thumbnail, variables);
+  const badImage = !isPicture(value.image, variables);
+  const invalid = (field: string) => t("errors:validation.invalidFormat", { field });
   return (
-    <div className="grid gap-6 lg:grid-cols-2">
+    <div className={`grid gap-6 ${stacked ? "" : "lg:grid-cols-2"}`}>
       <div className="space-y-4">
         <div>
           <Label htmlFor="embed-title">{t("embed.title")}</Label>
@@ -31,8 +59,8 @@ export function EmbedEditor({
             id="embed-title"
             value={value.title ?? ""}
             onChange={(v) => onChange({ ...value, title: v || undefined })}
-            variables={welcomeVariables}
-            placeholder={t("embed.titlePlaceholder")}
+            variables={variables}
+            placeholder={example(t("embed.titlePlaceholder"))}
             maxLength={256}
           />
         </div>
@@ -40,7 +68,7 @@ export function EmbedEditor({
           <div className="flex items-center justify-between">
             <Label htmlFor="embed-description">{t("embed.description")}</Label>
             <VariableBrowser
-              variables={welcomeVariables}
+              variables={variables}
               onInsert={(tok) => onChange({ ...value, description: (value.description ?? "") + tok })}
             />
           </div>
@@ -50,8 +78,8 @@ export function EmbedEditor({
             rows={3}
             value={value.description ?? ""}
             onChange={(v) => onChange({ ...value, description: v || undefined })}
-            variables={welcomeVariables}
-            placeholder={t("embed.descriptionPlaceholder")}
+            variables={variables}
+            placeholder={example(t("embed.descriptionPlaceholder"))}
             maxLength={4096}
           />
         </div>
@@ -74,7 +102,7 @@ export function EmbedEditor({
               id="embed-footer"
               value={value.footer ?? ""}
               onChange={(v) => onChange({ ...value, footer: v || undefined })}
-              variables={welcomeVariables}
+              variables={variables}
               placeholder={t("embed.footerPlaceholder")}
               maxLength={2048}
             />
@@ -87,10 +115,12 @@ export function EmbedEditor({
               id="embed-thumbnail"
               value={value.thumbnail ?? ""}
               onChange={(v) => onChange({ ...value, thumbnail: v || undefined })}
-              variables={welcomeVariables}
-              placeholder="{user.avatar}"
-              maxLength={2048}
+              variables={variables}
+              placeholder={greets ? "{user.avatar}" : "https://..."}
+              maxLength={2000}
+              aria-invalid={badThumbnail}
             />
+            {badThumbnail && <p className="mt-1 text-xs text-danger">{invalid(t("embed.thumbnail"))}</p>}
           </div>
           <div>
             <Label htmlFor="embed-image">{t("embed.image")}</Label>
@@ -98,13 +128,16 @@ export function EmbedEditor({
               id="embed-image"
               placeholder="https://..."
               value={value.image ?? ""}
+              maxLength={2000}
               onChange={(e) => onChange({ ...value, image: e.target.value || undefined })}
+              aria-invalid={badImage}
             />
+            {badImage && <p className="mt-1 text-xs text-danger">{invalid(t("embed.image"))}</p>}
           </div>
         </div>
       </div>
       <DiscordMessagePreview
-        variables={welcomeVariables}
+        variables={variables}
         real={real}
         embed={{
           title: value.title,
@@ -112,6 +145,7 @@ export function EmbedEditor({
           footer: value.footer,
           thumbnail: value.thumbnail,
           color: value.color,
+          image: value.image,
         }}
       />
     </div>

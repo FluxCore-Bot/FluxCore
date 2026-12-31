@@ -4,7 +4,7 @@ import { useChannels } from "../hooks/useChannels";
 import { useRoles } from "../hooks/useRoles";
 import { SearchableSelect, type SearchableSelectOption } from "./searchable-select";
 
-export type DiscordSelectType = "text" | "voice" | "category" | "any" | "role";
+export type DiscordSelectType = "text" | "voice" | "category" | "any" | "role" | "post";
 
 export interface DiscordSelectProps {
   guildId: string;
@@ -79,6 +79,8 @@ export function DiscordSelect({
       : (channels ?? [])
           .filter((c) => {
             if (type === "text") return c.type === 0;
+            // Where a message can be posted: announcement channels too.
+            if (type === "post") return c.type === 0 || c.type === 5;
             if (type === "voice") return c.type === 2;
             if (type === "category") return c.type === 4;
             return c.type === 0 || c.type === 2;

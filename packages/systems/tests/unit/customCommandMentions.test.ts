@@ -27,4 +27,23 @@ describe("custom command replies", () => {
       expect.objectContaining({ allowedMentions: { parse: [], users: ["u1"] } }),
     );
   });
+
+  it("still replies and gives the role when a picture is not a link", async () => {
+    const send = vi.fn().mockResolvedValue(undefined);
+    const add = vi.fn().mockResolvedValue(undefined);
+    const message = {
+      author: { id: "u1", displayName: "Ada", send },
+      channel: { name: "general", send },
+      channelId: "c1", guild: { name: "S", memberCount: 1 }, member: { roles: { add } }, deletable: false,
+    };
+    const embed = { title: "Rules", thumbnail: "{user.avatar}", image: "https://cdn.test/{userId}.png" };
+    await executeCustomCommand(
+      { ...command, response: { type: "embed", embed }, actions: [{ type: "addRole", roleId: "r1" }] },
+      message as never,
+    );
+    const sent = send.mock.calls[0][0].embeds[0].toJSON();
+    expect(sent).toMatchObject({ title: "Rules", image: { url: "https://cdn.test/u1.png" } });
+    expect(sent.thumbnail).toBeUndefined();
+    expect(add).toHaveBeenCalledWith("r1");
+  });
 });

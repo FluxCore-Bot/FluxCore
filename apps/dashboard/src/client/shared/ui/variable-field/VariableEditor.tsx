@@ -22,6 +22,7 @@ interface VariableEditorProps {
   id?: string;
   "aria-label"?: string;
   "aria-required"?: boolean;
+  "aria-invalid"?: boolean;
   className?: string;
 }
 
@@ -223,6 +224,7 @@ export default function VariableEditor(props: VariableEditorProps) {
                 disabled={disabled}
                 aria-label={props["aria-label"]}
                 aria-required={props["aria-required"]}
+                aria-invalid={props["aria-invalid"]}
                 role="combobox"
                 aria-expanded={open && matches.length > 0}
                 aria-controls={listboxId}
@@ -252,6 +254,7 @@ export default function VariableEditor(props: VariableEditorProps) {
                 disabled={disabled}
                 aria-label={props["aria-label"]}
                 aria-required={props["aria-required"]}
+                aria-invalid={props["aria-invalid"]}
                 role="combobox"
                 aria-expanded={open && matches.length > 0}
                 aria-controls={listboxId}

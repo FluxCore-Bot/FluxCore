@@ -14,6 +14,8 @@ interface SheetProps {
    * in a list is one click away. Set this where the panel covers the page.
    */
   modal?: boolean;
+  /** For editing, which needs more room than reading. */
+  wide?: boolean;
   /** Buttons next to the close button, such as previous and next. */
   controls?: React.ReactNode;
   children: React.ReactNode;
@@ -22,7 +24,7 @@ interface SheetProps {
 }
 
 /** A panel at the end of the screen for the details of one thing on the page. */
-export function Sheet({ open, onClose, title, modal = false, controls, children, footer }: SheetProps) {
+export function Sheet({ open, onClose, title, modal = false, wide, controls, children, footer }: SheetProps) {
   const { t } = useTranslation("common");
   const opener = React.useRef<Element | null>(null);
 
@@ -46,7 +48,8 @@ export function Sheet({ open, onClose, title, modal = false, controls, children,
             if (opener.current instanceof HTMLElement && opener.current.isConnected) opener.current.focus();
           }}
           className={cn(
-            "fixed inset-e-0 bottom-0 z-50 flex w-full flex-col border-s border-border bg-surface-container text-text shadow-[0_8px_32px_rgba(0,0,0,0.4)] duration-200 sm:w-md",
+            "fixed inset-e-0 bottom-0 z-50 flex w-full flex-col border-s border-border bg-surface-container text-text shadow-[0_8px_32px_rgba(0,0,0,0.4)] duration-200",
+            wide ? "sm:w-2xl" : "sm:w-md",
             modal ? "top-0" : "top-14 z-40",
             "data-[state=open]:animate-in data-[state=open]:slide-in-from-right-8 data-[state=open]:fade-in-0 rtl:data-[state=open]:slide-in-from-left-8",
           )}

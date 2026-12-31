@@ -136,7 +136,7 @@ it("offers no decisions to staff who may only read suggestions", async () => {
 it("names giveaway winners and asks before replacing them", async () => {
   await open(GiveawaysPage, "statuses.ended");
   expect(await screen.findByText("Ada")).toBeInTheDocument();
-  fireEvent.click(screen.getByRole("button", { name: "actions.reroll" }));
+  fireEvent.click(await screen.findByRole("button", { name: "actions.reroll" }));
   const dialog = screen.getByRole("dialog", { name: "rerollTitle:Nitro" });
   expect(requests.some((r) => r.method === "POST")).toBe(false);
   fireEvent.click(within(dialog).getByRole("button", { name: "actions.reroll" }));

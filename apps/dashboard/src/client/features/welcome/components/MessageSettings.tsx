@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { EmbedEditor } from "../../../shared/components/EmbedEditor";
 import { SettingRow, SettingsGroup } from "../../../shared/components/SettingRow";
 import { SettingsSection } from "../../../shared/components/SettingsForm";
 import { SwitchRow } from "../../../shared/components/SwitchRow";
@@ -18,7 +19,6 @@ import {
   type PreviewRealData,
 } from "../../../shared/ui/variable-field";
 import type { EmbedConfig, MessageStyle, WelcomeImageSettings } from "../hooks/useWelcome";
-import { EmbedEditor } from "./EmbedEditor";
 import { WelcomeImageEditor } from "./WelcomeImageEditor";
 
 export interface MessageDraft {
@@ -108,7 +108,7 @@ export function MessageSettings({ guildId, kind, value, onChange, real }: Messag
           </SettingRow>
         ) : (
           <SettingRow id={`${kind}-embed`} label={t("welcome.embedBuilder")} layout="wide">
-            <EmbedEditor value={value.message} onChange={(message) => onChange({ message })} real={real} />
+            <EmbedEditor variables={welcomeVariables} value={value.message} onChange={(message) => onChange({ message })} real={real} />
           </SettingRow>
         )}
       </SettingsGroup>

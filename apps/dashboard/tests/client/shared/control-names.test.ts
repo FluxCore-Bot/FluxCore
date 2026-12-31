@@ -18,7 +18,8 @@ export function unnamedControls(source: string, file: string): string[] {
     if (tag === "DiscordMultiSelect" && /\slabel=/.test(props)) continue;
     const id = /\sid="([^"]+)"/.exec(props)?.[1];
     // An id only helps when a label points at it.
-    if (id ? !source.includes(`htmlFor="${id}"`) : !/\sid=\{/.test(props)) found.push(where);
+    const labelled = source.includes(`htmlFor="${id}"`) || new RegExp(`<Field\\s+id="${id}"`).test(source);
+    if (id ? !labelled : !/\sid=\{/.test(props)) found.push(where);
   }
   return found;
 }
@@ -36,6 +37,8 @@ describe("form controls", () => {
     ]);
     expect(unnamedControls('<Label htmlFor="a" />\n<Input id="b" />', "x")).toEqual(["x:2 <Input>"]);
     expect(unnamedControls('<Label htmlFor="a" />\n<Input id="a" />', "x")).toEqual([]);
+    expect(unnamedControls('<Field id="a" label={b}>\n<Input id="a" />', "x")).toEqual([]);
+    expect(unnamedControls('<Field id="b" label={b}>\n<Input id="a" />', "x")).toEqual(["x:2 <Input>"]);
   });
 
   it("all have a name on every page", () => {

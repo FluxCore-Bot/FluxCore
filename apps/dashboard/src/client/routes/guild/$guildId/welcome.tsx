@@ -3,7 +3,6 @@ import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
 import { usePermissions } from "../../../features/permissions/hooks/usePermissions";
-import { EmbedEditor } from "../../../features/welcome/components/EmbedEditor";
 import { MessageSettings, type MessageDraft } from "../../../features/welcome/components/MessageSettings";
 import {
   useTestWelcome,
@@ -16,6 +15,7 @@ import {
   createDefaultWelcomeImage,
 } from "../../../features/welcome/lib/defaultImages";
 import { PageHeader } from "../../../shared/components/PageHeader";
+import { EmbedEditor } from "../../../shared/components/EmbedEditor";
 import { SettingRow, SettingsGroup } from "../../../shared/components/SettingRow";
 import { SettingsForm } from "../../../shared/components/SettingsForm";
 import { SwitchRow } from "../../../shared/components/SwitchRow";
@@ -26,7 +26,7 @@ import { Button } from "../../../shared/ui/button";
 import { DiscordMultiSelect } from "../../../shared/ui/discord-multi-select";
 import { PageSkeleton } from "../../../shared/ui/skeletons";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "../../../shared/ui/tabs";
-import { usePreviewContext } from "../../../shared/ui/variable-field";
+import { usePreviewContext, welcomeVariables } from "../../../shared/ui/variable-field";
 
 const TABS = ["welcome", "farewell", "dm", "autorole"];
 
@@ -164,7 +164,7 @@ export function WelcomePage() {
                 onChange={(dmEnabled) => set({ dmEnabled })}
               />
               <SettingRow id="dm-embed" label={t("welcome.embedBuilder")} layout="wide">
-                <EmbedEditor value={draft.dmMessage} onChange={(dmMessage) => set({ dmMessage })} real={real} />
+                <EmbedEditor variables={welcomeVariables} value={draft.dmMessage} onChange={(dmMessage) => set({ dmMessage })} real={real} />
               </SettingRow>
             </SettingsGroup>
           </TabsContent>
