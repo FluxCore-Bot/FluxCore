@@ -28,7 +28,7 @@
   },
   "dm": {
     "title": "MD di benvenuto",
-    "description": "Invia un messaggio diretto ai nuovi membri. Fallira silenziosamente se i MD sono disattivati."
+    "description": "Invia un messaggio diretto ai nuovi membri. Fallirà silenziosamente se i MD sono disattivati."
   },
   "autorole": {
     "title": "Ruolo automatico",
@@ -38,7 +38,7 @@
     "title": "Titolo",
     "description": "Descrizione",
     "color": "Colore (hex)",
-    "footer": "Pie di pagina",
+    "footer": "Piè di pagina",
     "thumbnail": "URL miniatura",
     "image": "URL immagine",
     "variables": "Variabili:",

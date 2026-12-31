@@ -1,84 +1,84 @@
 {
-  "title": "Drosiba",
-  "subtitle": "Konfigurejiet aizsardzibu pret uzbrukumiem un servera drosibas iestatijumus.",
+  "title": "Drošība",
+  "subtitle": "Konfigurējiet aizsardzību pret uzbrukumiem un servera drošības iestatījumus.",
   "antiRaid": {
-    "title": "Aizsardziba pret uzbrukumiem",
-    "description": "Iespejojiet automatisku noteeksanu un reakciju uz koordinetiem uzbrukumiem, aizdomiigiem kontiem un destruktivam darbiibam."
+    "title": "Aizsardzība pret uzbrukumiem",
+    "description": "Iespējojiet automātisku noteikšanu un reakciju uz koordinētiem uzbrukumiem, aizdomīgiem kontiem un destruktīvām darbībām."
   },
   "sections": {
     "antiNuke": "Anti-Nuke",
     "events": "Notikumi"
   },
   "joinRate": {
-    "title": "Pievienosanas atruma noteeksana",
-    "description": "Noteikiet masveida pievienosanos, uzraugot jauno dalibnieku atrumu.",
-    "threshold": "Pievienosanas slieksnis",
-    "thresholdHint": "Pievienosanas skaits noteeksanas aktivizesanai",
+    "title": "Pievienošanās ātruma noteikšana",
+    "description": "Nosakiet masveida pievienošanos, uzraugot jauno dalībnieku ātrumu.",
+    "threshold": "Pievienošanās slieksnis",
+    "thresholdHint": "Pievienošanās skaits noteikšanas aktivizēšanai",
     "window": "Laika logs (sekundes)",
-    "windowHint": "Logs, kura tiek skaititas pievienosanas",
-    "action": "Darbiba pec noteeksanas",
-    "actionHint": "Darbiba, kas tiek veikta ar aizdomiigiem uzbrukuma dalibniekiem",
+    "windowHint": "Logs, kurā tiek skaitītas pievienošanās",
+    "action": "Darbība pēc noteikšanas",
+    "actionHint": "Darbība, kas tiek veikta ar aizdomīgiem uzbrukuma dalībniekiem",
     "actions": {
       "ban": "Aizliegums",
-      "kick": "Izraidisana",
+      "kick": "Izraidīšana",
       "timeout": "Noildze",
-      "lockdown": "Blokeesana"
+      "lockdown": "Bloķēšana"
     }
   },
   "accountAge": {
     "title": "Konta vecuma filtrs",
-    "description": "Automatiski veiciet darbibu ar kontiem, kas ir jaunaki par minimalo vecumu. Iestatiet uz 0, lai atspejotu.",
-    "minAge": "Minimalais konta vecums (dienas)",
-    "minAgeHint": "0 = atspejots. Konti jaunaki par so tiks apstradati.",
-    "action": "Darbiba"
+    "description": "Automātiski veiciet darbību ar kontiem, kas ir jaunāki par minimālo vecumu. Iestatiet uz 0, lai atspējotu.",
+    "minAge": "Minimālais konta vecums (dienas)",
+    "minAgeHint": "0 = atspējots. Konti jaunāki par šo tiks apstrādāti.",
+    "action": "Darbība"
   },
   "antiNuke": {
-    "title": "Anti-Nuke aizsardziba",
-    "description": "Noteikiet masveida kanalu/lomu dzeesanu un izoliejiet atbildiigo lietotaju, noneemot visas vina lomas.",
-    "threshold": "Dzeesanas slieksnis",
-    "thresholdHint": "Dzeesanu skaits 10 sekunzu laika izolacijas aktivizesanai"
+    "title": "Anti-Nuke aizsardzība",
+    "description": "Nosakiet masveida kanālu/lomu dzēšanu un izolējiet atbildīgo lietotāju, noņemot visas viņa lomas.",
+    "threshold": "Dzēšanas slieksnis",
+    "thresholdHint": "Dzēšanu skaits 10 sekunžu laikā izolācijas aktivizēšanai"
   },
   "lockdown": {
-    "title": "Automatiska blokeesana uzbrukuma laika",
-    "description": "Automatiski blokeejiet visus kanalus, kad tiek noteikts uzbrukums.",
-    "whitelistedRolesHint": "Dalibnieki ar sam lomam buus izsslegti no uzbrukuma noteeksanas.",
-    "disableButton": "Atspejot blokeesanu",
-    "active": "Blokeesana aktiva",
+    "title": "Automātiska bloķēšana uzbrukuma laikā",
+    "description": "Automātiski bloķējiet visus kanālus, kad tiek noteikts uzbrukums.",
+    "whitelistedRolesHint": "Dalībnieki ar šīm lomām būs izslēgti no uzbrukuma noteikšanas.",
+    "disableButton": "Atspējot bloķēšanu",
+    "active": "Bloķēšana aktīva",
     "liftDesc": "Dalībnieki atkal varēs rakstīt. Tas atiestata @everyone ziņu sūtīšanas atļauju visos teksta kanālos, arī tajos, kurus slēdzāt pats."
   },
   "events": {
     "title": "Nesenie uzbrukuma notikumi",
-    "empty": "Uzbrukuma notikumi nav registreti. Notikumi paradisies seit, kad uzbrukuma noteeksana tiks aktivizeta.",
+    "empty": "Uzbrukuma notikumi nav reģistrēti. Notikumi parādīsies šeit, kad uzbrukuma noteikšana tiks aktivizēta.",
     "accountAgeLabel": "Konta vecums: {{days}}d",
     "table": {
       "type": "Tips",
       "description": "Apraksts",
       "time": "Laiks",
-      "action": "Veikta darbiba"
+      "action": "Veikta darbība"
     },
     "failed": "Bots to nevarēja izdarīt. Pārbaudiet tā lomu un atļaujas."
   },
   "raidEventTypes": {
-    "join_spike": "Pievienosanas leciens",
+    "join_spike": "Pievienošanās lēciens",
     "account_age": "Konta vecums",
-    "nuke_attempt": "Izniciinasanas meginajums",
-    "lockdown": "Blokeesana",
-    "massJoin": "Masveida pievienosanas",
-    "suspiciousAccounts": "Aizdomiigi konti",
-    "channelDeletion": "Kanalu dzeesana",
-    "roleDeletion": "Lomu dzeesana",
+    "nuke_attempt": "Iznīcināšanas mēģinājums",
+    "lockdown": "Bloķēšana",
+    "massJoin": "Masveida pievienošanās",
+    "suspiciousAccounts": "Aizdomīgi konti",
+    "channelDeletion": "Kanālu dzēšana",
+    "roleDeletion": "Lomu dzēšana",
     "massBan": "Masveida aizliegums"
   },
   "pagination": {
-    "previous": "Iepriekssejais",
-    "next": "Nakamais",
+    "previous": "Iepriekšējais",
+    "next": "Nākamais",
     "page": "Lapa {{current}} no {{total}}"
   },
   "toast": {
-    "saved": "Aizsardzibas pret uzbrukumiem konfiguracija saglabata",
-    "saveFailed": "Neizdevas saglabar konfiguraciju",
-    "lockdownEnabled": "Servera blokeesana iespejota",
-    "lockdownDisabled": "Servera blokeesana atspejota",
-    "lockdownFailed": "Neizdevas parlikt blokeesanu"
+    "saved": "Aizsardzības pret uzbrukumiem konfigurācija saglabāta",
+    "saveFailed": "Neizdevās saglabāt konfigurāciju",
+    "lockdownEnabled": "Servera bloķēšana iespējota",
+    "lockdownDisabled": "Servera bloķēšana atspējota",
+    "lockdownFailed": "Neizdevās pārslēgt bloķēšanu"
   }
 }

@@ -36,8 +36,8 @@
   "settings": {
     "transcriptChannel": "Canal de transcripcions",
     "transcriptChannelDesc": "Canal on es desen les transcripcions dels tiquets en tancar-los.",
-    "maxTicketsPerUser": "Maxim de tiquets per usuari",
-    "maxTicketsPerUserDesc": "Nombre maxim de tiquets oberts que un sol usuari pot tenir.",
+    "maxTicketsPerUser": "Màxim de tiquets per usuari",
+    "maxTicketsPerUserDesc": "Nombre màxim de tiquets oberts que un sol usuari pot tenir.",
     "staffRolesPlaceholder": "Rols de l'equip",
     "namingFormatHint": "Variables: {number} (amb zeros a l'esquerra), {username}",
     "autoClose": "Tancament automàtic després de (hores)",

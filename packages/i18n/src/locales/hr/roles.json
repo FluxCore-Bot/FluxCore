@@ -1,6 +1,6 @@
 {
   "title": "Paneli uloga",
-  "subtitle": "Stvorite panele za samododjeljivanje uloga pomocu gumba, padajucih izbornika ili reakcija.",
+  "subtitle": "Stvorite panele za samododjeljivanje uloga pomoću gumba, padajućih izbornika ili reakcija.",
   "stats": {
     "totalPanels": "Ukupno panela",
     "deployed": "Postavljeno",
@@ -13,14 +13,14 @@
   "table": {
     "name": "Naziv",
     "type": "Vrsta",
-    "mode": "Nacin",
+    "mode": "Način",
     "roles": "Uloge",
     "status": "Status"
   },
   "panelTypes": {
     "reaction": "Reakcija",
     "button": "Gumb",
-    "dropdown": "Padajuci izbornik"
+    "dropdown": "Padajući izbornik"
   },
   "panelModes": {
     "toggle": "Prebacivanje",
@@ -44,7 +44,7 @@
     "name": "Naziv",
     "namePlaceholder": "npr. Uloge boja",
     "type": "Vrsta",
-    "mode": "Nacin",
+    "mode": "Način",
     "channel": "Kanal",
     "minRoles": "Min uloga",
     "minRolesPlaceholder": "0",
@@ -73,23 +73,23 @@
   },
   "actions": {
     "create": "Stvori",
-    "update": "Azuriraj",
+    "update": "Ažuriraj",
     "cancel": "Odustani",
     "deploy": "Postavi",
-    "delete": "Obrisi",
+    "delete": "Obriši",
     "addEntry": "Dodaj stavku",
     "removeEntry": "Ukloni stavku"
   },
   "preview": {
-    "title": "Pregled uzivo",
+    "title": "Pregled uživo",
     "selectRoles": "Odaberite uloge..."
   },
-  "empty": "Nema stvorenih panela uloga. Kliknite \"Stvori panel\" za pocetak.",
+  "empty": "Nema stvorenih panela uloga. Kliknite \"Stvori panel\" za početak.",
   "toast": {
     "created": "Panel stvoren",
     "createFailed": "Stvaranje panela nije uspjelo",
-    "updated": "Panel azuriran",
-    "updateFailed": "Azuriranje panela nije uspjelo",
+    "updated": "Panel ažuriran",
+    "updateFailed": "Ažuriranje panela nije uspjelo",
     "deleted": "Panel obrisan",
     "deleteFailed": "Brisanje panela nije uspjelo",
     "deployed": "Panel uloga postavljen u kanal",
@@ -99,6 +99,6 @@
     "maxRolesReached": "Maksimalno 25 uloga po panelu",
     "roleRequired": "Odaberite ulogu za svaku stavku."
   },
-  "loading": "Ucitavanje panela...",
+  "loading": "Učitavanje panela...",
   "confirmDeletePanel": "Jeste li sigurni da želite obrisati ovaj panel uloga? Ova radnja se ne može poništiti."
 }

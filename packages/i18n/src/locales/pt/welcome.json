@@ -1,13 +1,13 @@
 {
   "title": "Boas-vindas e despedida",
-  "subtitle": "Configure mensagens de boas-vindas e despedida, imagens e cargos automaticos.",
+  "subtitle": "Configure mensagens de boas-vindas e despedida, imagens e cargos automáticos.",
   "tabs": {
     "welcome": "Boas-vindas",
     "welcomeImage": "Imagem de boas-vindas",
     "farewell": "Despedida",
     "farewellImage": "Imagem de despedida",
     "dm": "MD de boas-vindas",
-    "autorole": "Cargo automatico"
+    "autorole": "Cargo automático"
   },
   "welcome": {
     "title": "Mensagem de boas-vindas",
@@ -16,7 +16,7 @@
   },
   "welcomeImage": {
     "title": "Imagem de boas-vindas",
-    "description": "Gere um cartao de imagem personalizado com o avatar do membro ao entrar."
+    "description": "Gere um cartão de imagem personalizado com o avatar do membro ao entrar."
   },
   "farewell": {
     "title": "Mensagem de despedida",
@@ -24,24 +24,24 @@
   },
   "farewellImage": {
     "title": "Imagem de despedida",
-    "description": "Gere um cartao de despedida personalizado quando um membro sai."
+    "description": "Gere um cartão de despedida personalizado quando um membro sai."
   },
   "dm": {
     "title": "MD de boas-vindas",
-    "description": "Envie uma mensagem direta aos novos membros. Falhara silenciosamente se as MDs estiverem desativadas."
+    "description": "Envie uma mensagem direta aos novos membros. Falhará silenciosamente se as MDs estiverem desativadas."
   },
   "autorole": {
-    "title": "Cargo automatico",
-    "description": "Atribua cargos automaticamente aos novos membros ao entrar. Os bots sao excluidos. O bot deve ter um cargo superior aos cargos listados aqui."
+    "title": "Cargo automático",
+    "description": "Atribua cargos automaticamente aos novos membros ao entrar. Os bots são excluídos. O bot deve ter um cargo superior aos cargos listados aqui."
   },
   "embed": {
-    "title": "Titulo",
-    "description": "Descricao",
+    "title": "Título",
+    "description": "Descrição",
     "color": "Cor (hex)",
-    "footer": "Rodape",
+    "footer": "Rodapé",
     "thumbnail": "URL da miniatura",
     "image": "URL da imagem",
-    "variables": "Variaveis:",
+    "variables": "Variáveis:",
     "titlePlaceholder": "Bem-vindo(a) ao {server}!",
     "descriptionPlaceholder": "Olá {user}, bem-vindo(a) ao **{server}**! Você é o membro nº {membercount}.",
     "footerPlaceholder": "Texto do rodapé..."
@@ -145,8 +145,8 @@
   "sendTest": "Enviar mensagem de teste",
   "sending": "A enviar...",
   "toast": {
-    "saved": "Configuracao de boas-vindas guardada",
-    "saveFailed": "Falha ao guardar a configuracao",
+    "saved": "Configuração de boas-vindas guardada",
+    "saveFailed": "Falha ao guardar a configuração",
     "testSent": "Mensagem de teste enviada",
     "testFailed": "Falha ao enviar a mensagem de teste"
   }

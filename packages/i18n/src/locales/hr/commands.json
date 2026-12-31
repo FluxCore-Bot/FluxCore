@@ -1,9 +1,9 @@
 {
-  "title": "Prilagodene naredbe",
+  "title": "Prilagođene naredbe",
   "subtitle": "Stvorite automatske odgovore i naredbe s prefiksom pokrenute porukama.",
   "stats": {
     "totalCommands": "Ukupno naredbi",
-    "enabled": "Omoguceno",
+    "enabled": "Omogućeno",
     "limit": "{{count}} / 50"
   },
   "tabs": {
@@ -12,18 +12,18 @@
   },
   "table": {
     "name": "Naziv",
-    "trigger": "Okidac",
+    "trigger": "Okidač",
     "response": "Odgovor",
-    "cooldown": "Hladenje",
+    "cooldown": "Hlađenje",
     "status": "Status"
   },
   "triggerTypes": {
     "command": "!naredba",
-    "keyword": "Kljucna rijec",
-    "startsWith": "Pocinje s",
+    "keyword": "Ključna rijec",
+    "startsWith": "Počinje s",
     "regex": "Regex",
     "prefixCommand": "Naredba s prefiksom (!naziv)",
-    "keywordContains": "Kljucna rijec (sadrzi)"
+    "keywordContains": "Ključna rijec (sadrži)"
   },
   "dialog": {
     "createCommand": "Stvori naredbu",
@@ -31,31 +31,31 @@
   },
   "form": {
     "commandName": "Naziv naredbe",
-    "triggerText": "Tekst okidaca",
+    "triggerText": "Tekst okidača",
     "regexPattern": "Regex uzorak",
-    "triggerType": "Vrsta okidaca",
+    "triggerType": "Vrsta okidača",
     "response": "Odgovor",
     "message": "Poruka",
     "embedTitle": "Naslov embeda",
     "embedDescription": "Opis embeda"
   },
   "options": {
-    "cooldown": "Hladenje (sekunde)",
-    "enabled": "Omoguceno",
+    "cooldown": "Hlađenje (sekunde)",
+    "enabled": "Omogućeno",
     "enabledDesc": "Je li ova naredba aktivna",
-    "deleteTrigger": "Obrisi poruku okidaca",
-    "deleteTriggerDesc": "Automatski obrisite poruku koja je pokrenula ovu naredbu.",
+    "deleteTrigger": "Obriši poruku okidača",
+    "deleteTriggerDesc": "Automatski obrišite poruku koja je pokrenula ovu naredbu.",
     "dmResponse": "Odgovor privatnom porukom",
-    "dmResponseDesc": "Posaljite odgovor kao privatnu poruku umjesto u kanal."
+    "dmResponseDesc": "Pošaljite odgovor kao privatnu poruku umjesto u kanal."
   },
   "restrictions": {
-    "title": "Ogranicenja",
+    "title": "Ograničenja",
     "allowedChannels": "Dozvoljeni kanali (prazno = svi)",
     "allowedRoles": "Dozvoljene uloge (prazno = svi)"
   },
   "actions": {
     "create": "Stvori",
-    "update": "Azuriraj",
+    "update": "Ažuriraj",
     "cancel": "Odustani",
     "addAction": "Dodaj radnju",
     "addRole": "Dodaj ulogu",
@@ -65,7 +65,7 @@
     "title": "Radnje ({{count}}/5)"
   },
   "variables": {
-    "description": "Koristite ove varijable u odgovorima svojih naredbi. Bit ce zamijenjene stvarnim vrijednostima kada se naredba pokrene.",
+    "description": "Koristite ove varijable u odgovorima svojih naredbi. Bit će zamijenjene stvarnim vrijednostima kada se naredba pokrene.",
     "table": {
       "variable": "Varijabla",
       "description": "Opis"
@@ -74,25 +74,25 @@
       "user": "{user} — Spominje korisnika koji je pokrenuo naredbu",
       "username": "{username} — Prikazno ime korisnika",
       "userId": "{userId} — ID korisnika",
-      "server": "{server} — Naziv posluzitelja",
+      "server": "{server} — Naziv poslužitelja",
       "channel": "{channel} — Spominje trenutni kanal",
       "channelName": "{channelName} — Naziv kanala",
-      "memberCount": "{memberCount} — Ukupan broj clanova posluzitelja"
+      "memberCount": "{memberCount} — Ukupan broj članova poslužitelja"
     }
   },
   "toast": {
     "created": "Naredba stvorena",
     "createFailed": "Stvaranje naredbe nije uspjelo",
-    "updated": "Naredba azurirana",
-    "updateFailed": "Azuriranje naredbe nije uspjelo",
+    "updated": "Naredba ažurirana",
+    "updateFailed": "Ažuriranje naredbe nije uspjelo",
     "deleted": "Naredba obrisana",
     "deleteFailed": "Brisanje naredbe nije uspjelo",
-    "toggleEnabled": "Naredba omogucena",
-    "toggleDisabled": "Naredba onemogucena",
+    "toggleEnabled": "Naredba omogućena",
+    "toggleDisabled": "Naredba onemogućena",
     "toggleFailed": "Prebacivanje naredbe nije uspjelo"
   },
-  "empty": "Nema stvorenih prilagodenih naredbi.",
-  "loading": "Ucitavanje naredbi...",
+  "empty": "Nema stvorenih prilagođenih naredbi.",
+  "loading": "Učitavanje naredbi...",
   "badge": {
     "text": "Tekst",
     "embed": "Embed"
@@ -100,6 +100,6 @@
   "validation": {
     "nameRequired": "Naziv naredbe je obavezan"
   },
-  "triggerPrefix": "Okidac: !{{name}}",
+  "triggerPrefix": "Okidač: !{{name}}",
   "confirmDelete": "Jeste li sigurni da želite obrisati ovu naredbu? Ova radnja se ne može poništiti."
 }

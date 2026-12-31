@@ -1,35 +1,35 @@
 {
-  "title": "Dovanojimal",
-  "subtitle": "Renkite dovanojimus su pritaikomu trukme, dalyvavimo reikalavimais ir laimetojo parinkimu.",
+  "title": "Dovanojimai",
+  "subtitle": "Renkite dovanojimus su pritaikoma trukme, dalyvavimo reikalavimais ir laimėtojo parinkimu.",
   "stats": {
-    "activeGiveaways": "Aktyvus dovanojimal",
-    "pastGiveaways": "Praeje dovanojimal"
+    "activeGiveaways": "Aktyvūs dovanojimai",
+    "pastGiveaways": "Praėję dovanojimai"
   },
   "table": {
     "prize": "Prizas",
-    "winners": "Laimetojai",
+    "winners": "Laimėtojai",
     "entries": "Dalyviai",
     "endsIn": "Baigiasi po",
-    "status": "Busena"
+    "status": "Būsena"
   },
   "statuses": {
     "active": "Aktyvus",
-    "ended": "Pasibaige",
-    "cancelled": "Atsauktas"
+    "ended": "Pasibaigė",
+    "cancelled": "Atšauktas"
   },
   "actions": {
-    "create": "Sukurti dovanojima",
+    "create": "Sukurti dovanojimą",
     "edit": "Redaguoti",
     "end": "Baigti",
     "reroll": "Perpasirinkti",
-    "delete": "Istrinti"
+    "delete": "Ištrinti"
   },
   "form": {
     "prize": "Prizas",
-    "winnersCount": "Laimetoju skaicius",
-    "duration": "Trukme",
+    "winnersCount": "Laimėtojų skaičius",
+    "duration": "Trukmė",
     "channel": "Kanalas",
-    "requiredRole": "Reikalinga role"
+    "requiredRole": "Reikalinga rolė"
   },
   "toast": {
     "created": "Dovanojimas sukurtas",
@@ -38,12 +38,12 @@
     "updateFailed": "Nepavyko atnaujinti dovanojimo",
     "ended": "Dovanojimas baigtas",
     "endFailed": "Nepavyko baigti dovanojimo",
-    "rerolled": "Laimetojai perpasirinkti",
-    "rerollFailed": "Nepavyko perpasirinkti laimetoju",
-    "deleted": "Dovanojimas istrintas",
-    "deleteFailed": "Nepavyko istrinti dovanojimo"
+    "rerolled": "Laimėtojai perpasirinkti",
+    "rerollFailed": "Nepavyko perpasirinkti laimėtojų",
+    "deleted": "Dovanojimas ištrintas",
+    "deleteFailed": "Nepavyko ištrinti dovanojimo"
   },
-  "empty": "Dovanojimo nera. Sukurkite viena pradziai.",
+  "empty": "Dovanojimų nėra. Sukurkite vieną pradžiai.",
   "loading": "Kraunami dovanojimai...",
   "rerollTitle": "Ištraukti naujus {{prize}} laimėtojus?",
   "rerollDesc": "Tai pakeičia dabartinius laimėtojus ir paskelbia naujus „Discord“."

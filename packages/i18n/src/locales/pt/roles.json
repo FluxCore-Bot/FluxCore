@@ -1,14 +1,14 @@
 {
-  "title": "Paineis de cargos",
-  "subtitle": "Crie paineis de cargos autoatribuiveis usando botoes, menus suspensos ou reacoes.",
+  "title": "Painéis de cargos",
+  "subtitle": "Crie painéis de cargos autoatribuíveis usando botões, menus suspensos ou reações.",
   "stats": {
-    "totalPanels": "Total de paineis",
+    "totalPanels": "Total de painéis",
     "deployed": "Implementados",
     "totalRoles": "Total de cargos"
   },
   "tabs": {
-    "panels": "Paineis",
-    "preview": "Pre-visualizacao"
+    "panels": "Painéis",
+    "preview": "Pré-visualização"
   },
   "table": {
     "name": "Nome",
@@ -18,18 +18,18 @@
     "status": "Estado"
   },
   "panelTypes": {
-    "reaction": "Reacao",
-    "button": "Botao",
+    "reaction": "Reação",
+    "button": "Botão",
     "dropdown": "Menu suspenso"
   },
   "panelModes": {
     "toggle": "Alternar",
-    "unique": "Unico",
+    "unique": "Único",
     "verify": "Verificar"
   },
   "panelModeDescriptions": {
     "toggle": "Alternar (adicionar/remover)",
-    "unique": "Unico (um de cada vez)",
+    "unique": "Único (um de cada vez)",
     "verify": "Verificar (apenas adicionar)"
   },
   "status": {
@@ -46,15 +46,15 @@
     "type": "Tipo",
     "mode": "Modo",
     "channel": "Canal",
-    "minRoles": "Cargos minimos",
+    "minRoles": "Cargos mínimos",
     "minRolesPlaceholder": "0",
-    "maxRoles": "Cargos maximos",
+    "maxRoles": "Cargos máximos",
     "maxRolesPlaceholder": "Todos",
     "embedSection": "Embed",
-    "embedTitle": "Titulo",
-    "embedTitlePlaceholder": "Titulo do painel (predefinido e o nome do painel)",
-    "embedDescription": "Descricao",
-    "embedDescriptionPlaceholder": "Texto de descricao",
+    "embedTitle": "Título",
+    "embedTitlePlaceholder": "Título do painel (predefinido é o nome do painel)",
+    "embedDescription": "Descrição",
+    "embedDescriptionPlaceholder": "Texto de descrição",
     "rolesCount": "Cargos ({{count}}/25)",
     "addRole": "Adicionar cargo"
   },
@@ -62,12 +62,12 @@
     "role": "Cargo",
     "label": "Etiqueta",
     "emoji": "Emoji",
-    "description": "Descricao",
+    "description": "Descrição",
     "style": "Estilo"
   },
   "buttonStyles": {
     "primary": "Principal",
-    "secondary": "Secundario",
+    "secondary": "Secundário",
     "success": "Sucesso",
     "danger": "Perigo"
   },
@@ -81,10 +81,10 @@
     "removeEntry": "Remover entrada"
   },
   "preview": {
-    "title": "Pre-visualizacao ao vivo",
+    "title": "Pré-visualização ao vivo",
     "selectRoles": "Selecionar cargos..."
   },
-  "empty": "Nenhum painel de cargos criado ainda. Clique em \"Criar painel\" para comecar.",
+  "empty": "Nenhum painel de cargos criado ainda. Clique em \"Criar painel\" para começar.",
   "toast": {
     "created": "Painel criado",
     "createFailed": "Falha ao criar o painel",
@@ -94,11 +94,11 @@
     "deleteFailed": "Falha ao eliminar o painel",
     "deployed": "Painel de cargos implementado no canal",
     "deployFailed": "Falha ao enviar o painel",
-    "nameRequired": "O nome do painel e obrigatorio",
-    "channelRequired": "O canal e obrigatorio",
-    "maxRolesReached": "Maximo de 25 cargos por painel",
+    "nameRequired": "O nome do painel é obrigatório",
+    "channelRequired": "O canal é obrigatório",
+    "maxRolesReached": "Máximo de 25 cargos por painel",
     "roleRequired": "Escolha um cargo para cada entrada."
   },
-  "loading": "A carregar paineis...",
+  "loading": "A carregar painéis...",
   "confirmDeletePanel": "Tem certeza de que deseja excluir este painel de cargos? Esta ação não pode ser desfeita."
 }

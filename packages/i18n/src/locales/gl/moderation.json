@@ -3,7 +3,7 @@
   "subtitle": "Ver e xestionar casos de moderación, configurar os axustes de sancións.",
   "stats": {
     "totalCases": "Total de Casos",
-    "activeTempbans": "Banos Temporais Activos",
+    "activeTempbans": "Bans Temporais Activos",
     "last24h": "Últimas 24h"
   },
   "cases": "Casos",

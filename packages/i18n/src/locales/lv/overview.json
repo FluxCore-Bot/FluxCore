@@ -1,11 +1,11 @@
 {
-  "title": "Parskats",
+  "title": "Pārskats",
   "subtitle": "Kam jāpievērš jūsu komandas uzmanība un kā veicas automatizācijai.",
   "stats": {
-    "actionRules": "Darbibu noteikumi",
-    "activeNow": "Paslaik aktivi",
+    "actionRules": "Darbību noteikumi",
+    "activeNow": "Pašlaik aktīvi",
     "executions": "Izpildes",
-    "successRate": "Veiksmibas raditajs"
+    "successRate": "Veiksmības rādītājs"
   },
   "recentActivity": {
     "title": "Nesenās aktivitātes",

@@ -2,10 +2,10 @@
   "title": "Vue d'ensemble",
   "subtitle": "Ce qui demande l'attention de votre équipe, et l'état de vos automatisations.",
   "stats": {
-    "actionRules": "Regles d'action",
+    "actionRules": "Règles d'action",
     "activeNow": "Actives maintenant",
     "executions": "Exécutions",
-    "successRate": "Taux de reussite"
+    "successRate": "Taux de réussite"
   },
   "recentActivity": {
     "title": "Activité récente",

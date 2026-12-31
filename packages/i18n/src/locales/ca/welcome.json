@@ -1,13 +1,13 @@
 {
   "title": "Benvinguda i comiat",
-  "subtitle": "Configura missatges de benvinguda i comiat, imatges i rols automatics.",
+  "subtitle": "Configura missatges de benvinguda i comiat, imatges i rols automàtics.",
   "tabs": {
     "welcome": "Benvinguda",
     "welcomeImage": "Imatge de benvinguda",
     "farewell": "Comiat",
     "farewellImage": "Imatge de comiat",
     "dm": "DM de benvinguda",
-    "autorole": "Rol automatic"
+    "autorole": "Rol automàtic"
   },
   "welcome": {
     "title": "Missatge de benvinguda",
@@ -28,17 +28,17 @@
   },
   "dm": {
     "title": "DM de benvinguda",
-    "description": "Envia un missatge directe als nous membres. Fallara silenciosament si els DM estan desactivats."
+    "description": "Envia un missatge directe als nous membres. Fallarà silenciosament si els DM estan desactivats."
   },
   "autorole": {
-    "title": "Rol automatic",
-    "description": "Assigna automaticament rols als nous membres quan s'uneixen. Els bots estan exclosos. El bot ha de tenir un rol superior als rols llistats aqui."
+    "title": "Rol automàtic",
+    "description": "Assigna automàticament rols als nous membres quan s'uneixen. Els bots estan exclosos. El bot ha de tenir un rol superior als rols llistats aquí."
   },
   "embed": {
     "title": "Títol",
     "description": "Descripció",
     "color": "Color (hex)",
-    "footer": "Peu de pagina",
+    "footer": "Peu de pàgina",
     "thumbnail": "URL de la miniatura",
     "image": "URL de la imatge",
     "variables": "Variables:",

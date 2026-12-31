@@ -1,6 +1,6 @@
 {
   "title": "Sorteos",
-  "subtitle": "Organiza sorteos con duracion, requisitos de entrada y seleccion de ganadores personalizables.",
+  "subtitle": "Organiza sorteos con duración, requisitos de entrada y selección de ganadores personalizables.",
   "stats": {
     "activeGiveaways": "Sorteos activos",
     "pastGiveaways": "Sorteos pasados"
@@ -26,8 +26,8 @@
   },
   "form": {
     "prize": "Premio",
-    "winnersCount": "Numero de ganadores",
-    "duration": "Duracion",
+    "winnersCount": "Número de ganadores",
+    "duration": "Duración",
     "channel": "Canal",
     "requiredRole": "Rol requerido"
   },
@@ -43,7 +43,7 @@
     "deleted": "Sorteo eliminado",
     "deleteFailed": "Error al eliminar el sorteo"
   },
-  "empty": "Aun no hay sorteos. Crea uno para comenzar.",
+  "empty": "Aún no hay sorteos. Crea uno para comenzar.",
   "loading": "Cargando sorteos...",
   "rerollTitle": "¿Sortear nuevos ganadores de {{prize}}?",
   "rerollDesc": "Esto sustituye a los ganadores actuales y anuncia a los nuevos en Discord."

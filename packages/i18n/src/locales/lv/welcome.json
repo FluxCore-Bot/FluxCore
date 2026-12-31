@@ -1,47 +1,47 @@
 {
   "title": "Sveiciens un atvadas",
-  "subtitle": "Konfigurejiet sveicinasanas un atvadu zinojumus, attealus un automatiskas lomas.",
+  "subtitle": "Konfigurējiet sveicināšanas un atvadu ziņojumus, attēlus un automātiskas lomas.",
   "tabs": {
     "welcome": "Sveiciens",
-    "welcomeImage": "Sveicinasanas attels",
+    "welcomeImage": "Sveicināšanas attēls",
     "farewell": "Atvadas",
-    "farewellImage": "Atvadu attels",
-    "dm": "Sveicinasanas privatais zinojums",
-    "autorole": "Automatiska loma"
+    "farewellImage": "Atvadu attēls",
+    "dm": "Sveicināšanas privātais ziņojums",
+    "autorole": "Automātiskā loma"
   },
   "welcome": {
-    "title": "Sveicinasanas zinojums",
-    "description": "Nosutiet pielgotu embed, kad pievienojas jauns dalibnieks.",
-    "embedBuilder": "Embed veideljs"
+    "title": "Sveicināšanas ziņojums",
+    "description": "Nosūtiet pielāgotu embed, kad pievienojas jauns dalībnieks.",
+    "embedBuilder": "Embed veidotājs"
   },
   "welcomeImage": {
-    "title": "Sveicinasanas attels",
-    "description": "Generejiet pielgotu attela karti ar dalibnieka avataru, kad vins pievienojas."
+    "title": "Sveicināšanas attēls",
+    "description": "Ģenerējiet pielāgotu attēla karti ar dalībnieka avataru, kad viņš pievienojas."
   },
   "farewell": {
-    "title": "Atvadu zinojums",
-    "description": "Nosutiet zinojumu, kad dalibnieks pamet serveri."
+    "title": "Atvadu ziņojums",
+    "description": "Nosūtiet ziņojumu, kad dalībnieks pamet serveri."
   },
   "farewellImage": {
-    "title": "Atvadu attels",
-    "description": "Generejiet pielgotu atvadu karti, kad dalibnieks pamet."
+    "title": "Atvadu attēls",
+    "description": "Ģenerējiet pielāgotu atvadu karti, kad dalībnieks pamet."
   },
   "dm": {
-    "title": "Sveicinasanas privatais zinojums",
-    "description": "Nosutiet privatu zinojumu jaunajiem dalibniekiem. Klusi nedarbosies, ja privatie zinojumi ir atspejoti."
+    "title": "Sveicināšanas privātais ziņojums",
+    "description": "Nosūtiet privātu ziņojumu jaunajiem dalībniekiem. Klusi nedarbosies, ja privātie ziņojumi ir atspējoti."
   },
   "autorole": {
-    "title": "Automatiska loma",
-    "description": "Automatiski piesskiriet lomas jaunajiem dalibniekiem, kad vini pievienojas. Boti ir izsliegti. Botam jabet ar augstaku lomu neka seit noraditas lomas."
+    "title": "Automātiskā loma",
+    "description": "Automātiski piešķiriet lomas jaunajiem dalībniekiem, kad viņi pievienojas. Boti ir izslēgti. Botam jābūt ar augstāku lomu nekā šeit norādītās lomas."
   },
   "embed": {
     "title": "Virsraksts",
     "description": "Apraksts",
-    "color": "Krasa (hex)",
-    "footer": "Kajene",
-    "thumbnail": "Sikattela URL",
-    "image": "Attela URL",
-    "variables": "Maingie:",
+    "color": "Krāsa (hex)",
+    "footer": "Kājene",
+    "thumbnail": "Sīkattēla URL",
+    "image": "Attēla URL",
+    "variables": "Mainīgie:",
     "titlePlaceholder": "Laipni lūdzam serverī {server}!",
     "descriptionPlaceholder": "Čau, {user}! Laipni lūdzam serverī **{server}**! Tu esi mūsu {membercount}. dalībnieks.",
     "footerPlaceholder": "Kājenes teksts..."
@@ -113,7 +113,7 @@
       "subtitleColorPicker": "Apakšvirsraksta krāsas atlasītājs",
       "subtitleColorHex": "Apakšvirsraksta krāsas hex vērtība",
       "subtitlePlaceholder": "Laipni lūdzam serverī {server}!",
-      "subtitleVariables": "Maingie: {user.name} {server} {membercount}"
+      "subtitleVariables": "Mainīgie: {user.name} {server} {membercount}"
     },
     "accent": {
       "title": "Akcenta krāsa",
@@ -142,12 +142,12 @@
       "starter": "Klasisks centrēts izkārtojums. Vienkāršs un universāls, der jebkuram serverim."
     }
   },
-  "sendTest": "Sutit testa zinojumu",
-  "sending": "Suta...",
+  "sendTest": "Sūtīt testa ziņojumu",
+  "sending": "Sūta...",
   "toast": {
-    "saved": "Sveicinasanas konfiguracija saglabata",
-    "saveFailed": "Neizdevas saglabar konfiguraciju",
-    "testSent": "Testa zinojums nosutits",
-    "testFailed": "Neizdevas nosutit testa zinojumu"
+    "saved": "Sveicināšanas konfigurācija saglabāta",
+    "saveFailed": "Neizdevās saglabāt konfigurāciju",
+    "testSent": "Testa ziņojums nosūtīts",
+    "testFailed": "Neizdevās nosūtīt testa ziņojumu"
   }
 }

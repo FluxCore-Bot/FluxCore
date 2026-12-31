@@ -1,38 +1,38 @@
 {
   "title": "Starboard",
-  "subtitle": "Mettez en avant les meilleurs messages en collectant les reactions etoiles dans un salon dedie.",
+  "subtitle": "Mettez en avant les meilleurs messages en collectant les réactions étoiles dans un salon dédié.",
   "tabs": {
-    "settings": "Parametres",
-    "starredMessages": "Messages etoiles"
+    "settings": "Paramètres",
+    "starredMessages": "Messages étoilés"
   },
   "settings": {
     "title": "Configuration du Starboard",
     "channelId": "Salon Starboard",
-    "channelIdDesc": "Le salon ou les messages etoiles sont publies.",
-    "starEmoji": "Emoji etoile",
-    "starEmojiDesc": "L'emoji utilise pour mettre en avant les messages. Par defaut l'emoji etoile.",
-    "threshold": "Seuil d'etoiles",
-    "thresholdDesc": "Nombre minimum de reactions requises pour publier un message sur le starboard.",
-    "selfStar": "Auto-etoile",
+    "channelIdDesc": "Le salon où les messages étoilés sont publiés.",
+    "starEmoji": "Emoji étoile",
+    "starEmojiDesc": "L'emoji utilisé pour mettre en avant les messages. Par défaut l'emoji étoile.",
+    "threshold": "Seuil d'étoiles",
+    "thresholdDesc": "Nombre minimum de réactions requises pour publier un message sur le starboard.",
+    "selfStar": "Auto-étoile",
     "selfStarDesc": "Permettre aux auteurs de messages de mettre en avant leurs propres messages.",
-    "nsfwAllowed": "NSFW autorise",
-    "nsfwAllowedDesc": "Permettre aux messages des salons NSFW d'apparaitre sur le starboard.",
-    "ignoredChannels": "Salons ignores",
-    "ignoredChannelsDesc": "Les messages de ces salons n'apparaitront jamais sur le starboard."
+    "nsfwAllowed": "NSFW autorisé",
+    "nsfwAllowedDesc": "Permettre aux messages des salons NSFW d'apparaître sur le starboard.",
+    "ignoredChannels": "Salons ignorés",
+    "ignoredChannelsDesc": "Les messages de ces salons n'apparaîtront jamais sur le starboard."
   },
   "messages": {
     "table": {
       "original": "Message original",
-      "stars": "Etoiles",
+      "stars": "Étoiles",
       "channel": "Salon",
       "date": "Date",
       "author": "Auteur"
     },
-    "noMessages": "Aucun message etoile pour l'instant."
+    "noMessages": "Aucun message étoilé pour l'instant."
   },
   "toast": {
-    "saved": "Parametres du starboard enregistres",
-    "saveFailed": "Echec de l'enregistrement des parametres du starboard"
+    "saved": "Paramètres du starboard enregistrés",
+    "saveFailed": "Échec de l'enregistrement des paramètres du starboard"
   },
   "actions": {
     "save": "Enregistrer",

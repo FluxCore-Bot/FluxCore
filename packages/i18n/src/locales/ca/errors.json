@@ -4,25 +4,25 @@
     "sessionExpired": "La sessió ha expirat"
   },
   "permissions": {
-    "noGuildPermission": "No tens permis per a aquest servidor",
-    "botNotInGuild": "El bot no es en aquest servidor",
+    "noGuildPermission": "No tens permís per a aquest servidor",
+    "botNotInGuild": "El bot no és en aquest servidor",
     "insufficientPermissions": "Permisos insuficients",
     "permissionsNotResolved": "Permisos no resolts"
   },
   "validation": {
-    "invalidFormat": "Format no valid per a {{field}}",
+    "invalidFormat": "Format no vàlid per a {{field}}",
     "emptyMessage": "Escriu alguna cosa primer. No es pot enviar un missatge buit."
   },
   "resources": {
     "notFound": "No trobat",
     "alreadyExists": "{{resource}} ja existeix",
-    "limitReached": "Maxim de {{max}} {{resource}} per servidor",
+    "limitReached": "Màxim de {{max}} {{resource}} per servidor",
     "createFailed": "No s'ha pogut crear {{resource}}",
     "updateFailed": "No s'ha pogut actualitzar {{resource}}",
     "deleteFailed": "No s'ha pogut eliminar {{resource}}"
   },
   "server": {
-    "rateLimited": "Massa sol·licituds. Si us plau, torna-ho a intentar mes tard."
+    "rateLimited": "Massa sol·licituds. Si us plau, torna-ho a intentar més tard."
   },
   "bot": {
     "unreachable": "El bot no ha respost. Comprova Discord i torna-ho a provar.",

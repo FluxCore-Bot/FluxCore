@@ -1,9 +1,9 @@
 {
-  "title": "Commandes personnalisees",
-  "subtitle": "Creez des repondeurs automatiques et des commandes a prefixe declenchees par des messages.",
+  "title": "Commandes personnalisées",
+  "subtitle": "Créez des répondeurs automatiques et des commandes à préfixe déclenchées par des messages.",
   "stats": {
     "totalCommands": "Total des commandes",
-    "enabled": "Activees",
+    "enabled": "Activées",
     "limit": "{{count}} / 50"
   },
   "tabs": {
@@ -12,66 +12,66 @@
   },
   "table": {
     "name": "Nom",
-    "trigger": "Declencheur",
-    "response": "Reponse",
-    "cooldown": "Delai de recharge",
+    "trigger": "Déclencheur",
+    "response": "Réponse",
+    "cooldown": "Délai de recharge",
     "status": "Statut"
   },
   "triggerTypes": {
     "command": "!commande",
-    "keyword": "Mot-cle",
+    "keyword": "Mot-clé",
     "startsWith": "Commence par",
     "regex": "Regex",
-    "prefixCommand": "Commande a prefixe (!nom)",
-    "keywordContains": "Mot-cle (contient)"
+    "prefixCommand": "Commande à préfixe (!nom)",
+    "keywordContains": "Mot-clé (contient)"
   },
   "dialog": {
-    "createCommand": "Creer une commande",
+    "createCommand": "Créer une commande",
     "editCommand": "Modifier la commande"
   },
   "form": {
     "commandName": "Nom de la commande",
-    "triggerText": "Texte declencheur",
+    "triggerText": "Texte déclencheur",
     "regexPattern": "Motif Regex",
-    "triggerType": "Type de declencheur",
-    "response": "Reponse",
+    "triggerType": "Type de déclencheur",
+    "response": "Réponse",
     "message": "Message",
     "embedTitle": "Titre de l'embed",
     "embedDescription": "Description de l'embed"
   },
   "options": {
-    "cooldown": "Delai de recharge (secondes)",
-    "enabled": "Activee",
+    "cooldown": "Délai de recharge (secondes)",
+    "enabled": "Activée",
     "enabledDesc": "Indique si cette commande est active",
-    "deleteTrigger": "Supprimer le message declencheur",
-    "deleteTriggerDesc": "Supprime automatiquement le message qui a declenche cette commande.",
-    "dmResponse": "Reponse en MP",
-    "dmResponseDesc": "Envoie la reponse en message prive au lieu du salon."
+    "deleteTrigger": "Supprimer le message déclencheur",
+    "deleteTriggerDesc": "Supprime automatiquement le message qui a déclenché cette commande.",
+    "dmResponse": "Réponse en MP",
+    "dmResponseDesc": "Envoie la réponse en message privé au lieu du salon."
   },
   "restrictions": {
     "title": "Restrictions",
-    "allowedChannels": "Salons autorises (vide = tous)",
-    "allowedRoles": "Roles autorises (vide = tout le monde)"
+    "allowedChannels": "Salons autorisés (vide = tous)",
+    "allowedRoles": "Rôles autorisés (vide = tout le monde)"
   },
   "actions": {
-    "create": "Creer",
-    "update": "Mettre a jour",
+    "create": "Créer",
+    "update": "Mettre à jour",
     "cancel": "Annuler",
     "addAction": "Ajouter une action",
-    "addRole": "Ajouter un role",
-    "removeRole": "Retirer un role"
+    "addRole": "Ajouter un rôle",
+    "removeRole": "Retirer un rôle"
   },
   "actionsSection": {
     "title": "Actions ({{count}}/5)"
   },
   "variables": {
-    "description": "Utilisez ces variables dans vos reponses de commande. Elles seront remplacees par les valeurs reelles lorsque la commande est declenchee.",
+    "description": "Utilisez ces variables dans vos réponses de commande. Elles seront remplacées par les valeurs réelles lorsque la commande est déclenchée.",
     "table": {
       "variable": "Variable",
       "description": "Description"
     },
     "entries": {
-      "user": "{user} — Mentionne l'utilisateur qui a declenche la commande",
+      "user": "{user} — Mentionne l'utilisateur qui a déclenché la commande",
       "username": "{username} — Le nom d'affichage de l'utilisateur",
       "userId": "{userId} — L'identifiant de l'utilisateur",
       "server": "{server} — Le nom du serveur",
@@ -81,17 +81,17 @@
     }
   },
   "toast": {
-    "created": "Commande creee",
-    "createFailed": "Echec de la creation de la commande",
-    "updated": "Commande mise a jour",
-    "updateFailed": "Echec de la mise a jour de la commande",
-    "deleted": "Commande supprimee",
-    "deleteFailed": "Echec de la suppression de la commande",
-    "toggleEnabled": "Commande activee",
-    "toggleDisabled": "Commande desactivee",
-    "toggleFailed": "Echec du changement d'etat de la commande"
+    "created": "Commande créée",
+    "createFailed": "Échec de la création de la commande",
+    "updated": "Commande mise à jour",
+    "updateFailed": "Échec de la mise à jour de la commande",
+    "deleted": "Commande supprimée",
+    "deleteFailed": "Échec de la suppression de la commande",
+    "toggleEnabled": "Commande activée",
+    "toggleDisabled": "Commande désactivée",
+    "toggleFailed": "Échec du changement d'état de la commande"
   },
-  "empty": "Aucune commande personnalisee creee pour l'instant.",
+  "empty": "Aucune commande personnalisée créée pour l'instant.",
   "loading": "Chargement des commandes...",
   "badge": {
     "text": "Texte",
@@ -100,6 +100,6 @@
   "validation": {
     "nameRequired": "Le nom de la commande est requis"
   },
-  "triggerPrefix": "Declencheur : !{{name}}",
+  "triggerPrefix": "Déclencheur : !{{name}}",
   "confirmDelete": "Voulez-vous vraiment supprimer cette commande ? Cette action est irréversible."
 }

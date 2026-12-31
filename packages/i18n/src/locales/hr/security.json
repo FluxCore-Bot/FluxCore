@@ -1,55 +1,55 @@
 {
   "title": "Sigurnost",
-  "subtitle": "Konfigurirajte zastitu od napada i sigurnosne postavke posluzitelja.",
+  "subtitle": "Konfigurirajte zaštitu od napada i sigurnosne postavke poslužitelja.",
   "antiRaid": {
-    "title": "Zastita od napada",
-    "description": "Omogucite automatsku detekciju i odgovor na koordinirane napade, sumnjive racune i destruktivne radnje."
+    "title": "Zaštita od napada",
+    "description": "Omogućite automatsku detekciju i odgovor na koordinirane napade, sumnjive račune i destruktivne radnje."
   },
   "sections": {
     "antiNuke": "Zaštita od masovnog brisanja",
-    "events": "Dogadaji"
+    "events": "Događaji"
   },
   "joinRate": {
-    "title": "Detekcija stope pridruzivanja",
-    "description": "Detektirajte masovna pridruzivanja pracenjem stope novih clanova.",
-    "threshold": "Prag pridruzivanja",
-    "thresholdHint": "Broj pridruzivanja za aktiviranje detekcije",
+    "title": "Detekcija stope pridruživanja",
+    "description": "Detektirajte masovna pridruživanja praćenjem stope novih članova.",
+    "threshold": "Prag pridruživanja",
+    "thresholdHint": "Broj pridruživanja za aktiviranje detekcije",
     "window": "Vremenski prozor (sekunde)",
-    "windowHint": "Prozor u kojem se broje pridruzivanja",
+    "windowHint": "Prozor u kojem se broje pridruživanja",
     "action": "Radnja pri detekciji",
-    "actionHint": "Radnja koja se poduzima nad sumnjivim clanovima napada",
+    "actionHint": "Radnja koja se poduzima nad sumnjivim članovima napada",
     "actions": {
       "ban": "Zabrana",
       "kick": "Izbacivanje",
       "timeout": "Istek vremena",
-      "lockdown": "Zakljucavanje"
+      "lockdown": "Zaključavanje"
     }
   },
   "accountAge": {
-    "title": "Filtar starosti racuna",
-    "description": "Automatski poduzmite radnju nad racunima koji su mladi od minimalne starosti. Postavite na 0 za onemogucavanje.",
-    "minAge": "Minimalna starost racuna (dani)",
-    "minAgeHint": "0 = onemoguceno. Racuni mladi od ovoga ce biti obradjeni.",
+    "title": "Filtar starosti računa",
+    "description": "Automatski poduzmite radnju nad računima koji su mlađi od minimalne starosti. Postavite na 0 za onemogućavanje.",
+    "minAge": "Minimalna starost računa (dani)",
+    "minAgeHint": "0 = onemogućeno. Računi mlađi od ovoga će biti obrađeni.",
     "action": "Radnja"
   },
   "antiNuke": {
-    "title": "Anti-Nuke zastita",
+    "title": "Anti-Nuke zaštita",
     "description": "Detektirajte masovno brisanje kanala/uloga i stavite odgovornog korisnika u karantenu uklanjanjem svih njegovih uloga.",
     "threshold": "Prag brisanja",
     "thresholdHint": "Broj brisanja unutar 10 sekundi za aktiviranje karantene"
   },
   "lockdown": {
-    "title": "Automatsko zakljucavanje pri napadu",
-    "description": "Automatski zakljucajte sve kanale kada se detektira napad.",
-    "whitelistedRolesHint": "Clanovi s ovim ulogama bit ce izuzeti od detekcije napada.",
-    "disableButton": "Onemogudi zakljucavanje",
-    "active": "Zakljucavanje aktivno",
+    "title": "Automatsko zaključavanje pri napadu",
+    "description": "Automatski zaključajte sve kanale kada se detektira napad.",
+    "whitelistedRolesHint": "Članovi s ovim ulogama bit će izuzeti od detekcije napada.",
+    "disableButton": "Onemogući zaključavanje",
+    "active": "Zaključavanje aktivno",
     "liftDesc": "Članovi će opet moći pisati. Time se vraća slanje poruka za @everyone u svim tekstualnim kanalima, i u onima koje ste sami zaključali."
   },
   "events": {
-    "title": "Nedavni dogadaji napada",
-    "empty": "Nema zabilježenih dogadaja napada. Dogadaji ce se pojaviti ovdje kada se aktivira detekcija napada.",
-    "accountAgeLabel": "Starost racuna: {{days}}d",
+    "title": "Nedavni događaji napada",
+    "empty": "Nema zabilježenih događaja napada. Događaji će se pojaviti ovdje kada se aktivira detekcija napada.",
+    "accountAgeLabel": "Starost računa: {{days}}d",
     "table": {
       "type": "Vrsta",
       "description": "Opis",
@@ -59,26 +59,26 @@
     "failed": "Bot to nije mogao učiniti. Provjerite njegovu ulogu i dopuštenja."
   },
   "raidEventTypes": {
-    "join_spike": "Skok pridruzivanja",
-    "account_age": "Starost racuna",
-    "nuke_attempt": "Pokusaj nukleacije",
-    "lockdown": "Zakljucavanje",
-    "massJoin": "Masovno pridruzivanje",
-    "suspiciousAccounts": "Sumnjivi racuni",
+    "join_spike": "Skok pridruživanja",
+    "account_age": "Starost računa",
+    "nuke_attempt": "Pokušaj nuke napada",
+    "lockdown": "Zaključavanje",
+    "massJoin": "Masovno pridruživanje",
+    "suspiciousAccounts": "Sumnjivi računi",
     "channelDeletion": "Brisanje kanala",
     "roleDeletion": "Brisanje uloga",
     "massBan": "Masovna zabrana"
   },
   "pagination": {
     "previous": "Prethodna",
-    "next": "Sljedeca",
+    "next": "Sljedeća",
     "page": "Stranica {{current}} od {{total}}"
   },
   "toast": {
-    "saved": "Konfiguracija zastite od napada spremljena",
+    "saved": "Konfiguracija zaštite od napada spremljena",
     "saveFailed": "Spremanje konfiguracije nije uspjelo",
-    "lockdownEnabled": "Zakljucavanje posluzitelja omoguceno",
-    "lockdownDisabled": "Zakljucavanje posluzitelja onemoguceno",
-    "lockdownFailed": "Prebacivanje zakljucavanja nije uspjelo"
+    "lockdownEnabled": "Zaključavanje poslužitelja omogućeno",
+    "lockdownDisabled": "Zaključavanje poslužitelja onemogućeno",
+    "lockdownFailed": "Prebacivanje zaključavanja nije uspjelo"
   }
 }

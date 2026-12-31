@@ -1,15 +1,15 @@
 {
   "title": "Rols i permisos",
-  "subtitle": "Controla qui pot accedir i gestionar cada modul del panell de control.",
+  "subtitle": "Controla qui pot accedir i gestionar cada mòdul del panell de control.",
   "actions": {
     "createRole": "Crear rol"
   },
   "permissionSystem": {
     "title": "Sistema de permisos",
     "active": "Actiu — els administradors estan restringits als seus permisos assignats.",
-    "inactive": "Inactiu — tots els administradors amb MANAGE_GUILD tenen acces complet.",
+    "inactive": "Inactiu — tots els administradors amb MANAGE_GUILD tenen accés complet.",
     "enabledToast": "Sistema de permisos activat",
-    "disabledToast": "Sistema de permisos desactivat — tots els administradors tenen acces complet",
+    "disabledToast": "Sistema de permisos desactivat — tots els administradors tenen accés complet",
     "enableTitle": "Vols activar el sistema de permisos?",
     "enableDesc": "Tothom excepte el propietari del servidor només podrà accedir al que permetin els seus rols del tauler. Qui no tingui cap rol perdrà l'accés fins que en rebi un."
   },
@@ -24,7 +24,7 @@
     "delete": "Eliminar"
   },
   "presets": {
-    "title": "Afegir rapidament des de plantilla",
+    "title": "Afegir ràpidament des de plantilla",
     "createdToast": "Rol \"{{name}}\" creat"
   },
   "roleEditor": {
@@ -116,8 +116,8 @@
   },
   "pagination": {
     "previous": "Anterior",
-    "next": "Seguent",
-    "page": "Pagina {{current}} de {{total}}"
+    "next": "Següent",
+    "page": "Pàgina {{current}} de {{total}}"
   },
   "toast": {
     "roleCreated": "Rol \"{{name}}\" creat",
@@ -132,7 +132,7 @@
   },
   "confirm": {
     "deleteTitle": "Eliminar el rol \"{{name}}\"?",
-    "deleteMessage": "Aixo eliminara el rol i desassignara tots els membres. Aquesta acció no es pot desfer."
+    "deleteMessage": "Això eliminarà el rol i desassignarà tots els membres. Aquesta acció no es pot desfer."
   },
   "deleteButton": {
     "delete": "Eliminar"

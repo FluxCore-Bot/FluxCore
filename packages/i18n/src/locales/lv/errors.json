@@ -1,28 +1,28 @@
 {
   "auth": {
-    "notAuthenticated": "Nav autentificets",
+    "notAuthenticated": "Nav autentificēts",
     "sessionExpired": "Sesija beigusies"
   },
   "permissions": {
-    "noGuildPermission": "Nav atlaujas sim serverim",
-    "botNotInGuild": "Bots nav si serveri",
-    "insufficientPermissions": "Nepietieksamas atlaujas",
-    "permissionsNotResolved": "Atlaujas nav atrisinatas"
+    "noGuildPermission": "Nav atļaujas šim serverim",
+    "botNotInGuild": "Bots nav šajā serverī",
+    "insufficientPermissions": "Nepietiekamas atļaujas",
+    "permissionsNotResolved": "Atļaujas nav atrisinātas"
   },
   "validation": {
-    "invalidFormat": "Nederigs formats laukam {{field}}",
+    "invalidFormat": "Nederīgs formāts laukam {{field}}",
     "emptyMessage": "Vispirms kaut ko uzrakstiet. Tukšu ziņu nevar nosūtīt."
   },
   "resources": {
     "notFound": "Nav atrasts",
-    "alreadyExists": "{{resource}} jau eksiste",
-    "limitReached": "Maksimali {{max}} {{resource}} vienam serverim",
-    "createFailed": "Neizdevas izveidot {{resource}}",
-    "updateFailed": "Neizdevas atjaunot {{resource}}",
-    "deleteFailed": "Neizdevas dzest {{resource}}"
+    "alreadyExists": "{{resource}} jau eksistē",
+    "limitReached": "Maksimāli {{max}} {{resource}} vienam serverim",
+    "createFailed": "Neizdevās izveidot {{resource}}",
+    "updateFailed": "Neizdevās atjaunot {{resource}}",
+    "deleteFailed": "Neizdevās dzēst {{resource}}"
   },
   "server": {
-    "rateLimited": "Par daudz pieprasijumu. Luudzu, meginiet velak."
+    "rateLimited": "Par daudz pieprasījumu. Lūdzu, mēģiniet vēlāk."
   },
   "bot": {
     "unreachable": "Bots neatbildēja. Pārbaudiet Discord un mēģiniet vēlreiz.",

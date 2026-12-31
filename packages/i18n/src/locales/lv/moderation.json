@@ -1,35 +1,35 @@
 {
-  "title": "Moderacija",
-  "subtitle": "Parskatiet un parvaldiet moderacijas gadijumus, konfigurejiet sodu iestatijumus.",
+  "title": "Moderācija",
+  "subtitle": "Pārskatiet un pārvaldiet moderācijas gadījumus, konfigurējiet sodu iestatījumus.",
   "stats": {
-    "totalCases": "Kopejie gadijumi",
-    "activeTempbans": "Aktivi pagaidu aizliegumi",
-    "last24h": "Pedejas 24h"
+    "totalCases": "Kopējie gadījumi",
+    "activeTempbans": "Aktīvi pagaidu aizliegumi",
+    "last24h": "Pēdējās 24h"
   },
-  "cases": "Gadijumi",
+  "cases": "Gadījumi",
   "actions": {
     "ban": "Aizliegums",
     "tempban": "Pagaidu aizliegums",
-    "kick": "Izraidisana",
+    "kick": "Izraidīšana",
     "timeout": "Noildze",
-    "softban": "Mekstais aizliegums",
-    "warn": "Bridinajums",
-    "note": "Piezime"
+    "softban": "Mīkstais aizliegums",
+    "warn": "Brīdinājums",
+    "note": "Piezīme"
   },
   "table": {
     "id": "ID",
-    "action": "Darbiba",
-    "target": "Merkis",
+    "action": "Darbība",
+    "target": "Mērķis",
     "moderator": "Moderators",
     "reason": "Iemesls",
     "date": "Datums",
-    "noCases": "Gadijumi nav atrasti.",
+    "noCases": "Gadījumi nav atrasti.",
     "noReason": "Bez iemesla",
     "noCasesDesc": "Neviens gadījums neatbilst filtriem",
     "controls": "Gadījuma darbības"
   },
   "filter": {
-    "allActions": "Visas darbibas",
+    "allActions": "Visas darbības",
     "anyMember": "Visi dalībnieki",
     "memberHint": "Meklējiet pēc vārda vai ielīmējiet lietotāja ID, lai atrastu kādu, kurš ir aizgājis.",
     "searchFailed": "Neizdevās meklēt dalībniekus. Mēģiniet vēlreiz.",
@@ -40,26 +40,26 @@
     "from": "No"
   },
   "pagination": {
-    "previous": "Iepriekssejais",
-    "next": "Nakamais",
+    "previous": "Iepriekšējais",
+    "next": "Nākamais",
     "page": "Lapa {{page}} no {{total}}"
   },
   "editDialog": {
-    "title": "Rediget gadijuma #{{id}} iemeslu",
+    "title": "Rediģēt gadījuma #{{id}} iemeslu",
     "placeholder": "Ievadiet jaunu iemeslu...",
-    "saving": "Saglaba...",
+    "saving": "Saglabā...",
     "required": "Ievadiet iemeslu.",
     "tooLong": "Saīsiniet iemeslu līdz {{max}} rakstzīmēm.",
     "restored": "Nesaglabātās izmaiņas ir atjaunotas."
   },
-  "editReason": "Rediget iemeslu",
-  "deleteCase": "Dzest gadijumu",
+  "editReason": "Rediģēt iemeslu",
+  "deleteCase": "Dzēst gadījumu",
   "settings": {
-    "title": "Iestatijumi",
-    "dmOnPunishment": "Zinojums par sodu",
+    "title": "Iestatījumi",
+    "dmOnPunishment": "Ziņojums par sodu",
     "dmOnPunishmentDesc": "Sūtīt lietotājiem privātu ziņu, kad viņi saņem aizliegumu, pagaidu aizliegumu, softban, izmešanu vai timeout.",
-    "modLogChannel": "Moderacijas zurnala kanals",
-    "modLogChannelDesc": "Kanals, kura tiek registretas moderacijas darbibas.",
+    "modLogChannel": "Moderācijas žurnāla kanāls",
+    "modLogChannelDesc": "Kanāls, kurā tiek reģistrētas moderācijas darbības.",
     "loadFailed": "Neizdevās ielādēt iestatījumus.",
     "noAccess": "Jums nav atļaujas skatīt vai mainīt šos iestatījumus.",
     "channelMissing": "Šis kanāls vairs nepastāv. Izvēlieties citu."
@@ -69,7 +69,7 @@
     "caseUpdated": "Gadījums atjaunināts",
     "deleteFailed": "Neizdevās dzēst gadījumu",
     "updateFailed": "Neizdevās atjaunināt gadījumu",
-    "settingFailed": "Neizdevas atjaunot iestatijumu"
+    "settingFailed": "Neizdevās atjaunot iestatījumu"
   },
   "loadError": {
     "title": "Neizdevās ielādēt gadījumus",

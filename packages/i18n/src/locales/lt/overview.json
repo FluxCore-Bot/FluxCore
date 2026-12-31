@@ -1,11 +1,11 @@
 {
-  "title": "Apzvalga",
+  "title": "Apžvalga",
   "subtitle": "Kam reikia jūsų komandos dėmesio ir kaip sekasi automatizavimui.",
   "stats": {
-    "actionRules": "Veiksmu taisykles",
+    "actionRules": "Veiksmų taisyklės",
     "activeNow": "Dabar aktyvios",
     "executions": "Vykdymai",
-    "successRate": "Sekmes rodiklis"
+    "successRate": "Sėkmės rodiklis"
   },
   "recentActivity": {
     "title": "Naujausia veikla",

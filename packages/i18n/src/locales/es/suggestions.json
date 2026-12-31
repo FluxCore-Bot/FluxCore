@@ -10,7 +10,7 @@
   },
   "tabs": {
     "suggestions": "Sugerencias",
-    "settings": "Configuracion"
+    "settings": "Configuración"
   },
   "filter": {
     "filterByStatus": "Filtrar por estado",
@@ -38,8 +38,8 @@
   "settings": {
     "channel": "Canal de sugerencias",
     "channelDesc": "El canal donde se publican las sugerencias para votar.",
-    "autoThread": "Crear hilo automaticamente",
-    "autoThreadDesc": "Crear automaticamente un hilo de discusion en cada nueva sugerencia.",
+    "autoThread": "Crear hilo automáticamente",
+    "autoThreadDesc": "Crear automáticamente un hilo de discusión en cada nueva sugerencia.",
     "dmOnStatusChange": "MD al cambiar estado",
     "dmOnStatusChangeDesc": "Notificar al autor por MD cuando cambie el estado de su sugerencia.",
     "anonymousMode": "Modo anónimo",
@@ -49,18 +49,18 @@
     "approved": "Sugerencia aprobada",
     "rejected": "Sugerencia rechazada",
     "implemented": "Sugerencia marcada como implementada",
-    "considered": "Sugerencia puesta en consideracion",
+    "considered": "Sugerencia puesta en consideración",
     "deleted": "Sugerencia eliminada",
     "actionFailed": "Error al actualizar la sugerencia",
-    "settingsSaved": "Configuracion de sugerencias guardada",
-    "settingsFailed": "Error al guardar la configuracion de sugerencias"
+    "settingsSaved": "Configuración de sugerencias guardada",
+    "settingsFailed": "Error al guardar la configuración de sugerencias"
   },
-  "empty": "Aun no hay sugerencias.",
+  "empty": "Aún no hay sugerencias.",
   "loading": "Cargando sugerencias...",
   "pagination": {
     "previous": "Anterior",
     "next": "Siguiente",
-    "page": "Pagina {{page}} de {{total}}"
+    "page": "Página {{page}} de {{total}}"
   },
   "confirmDelete": "¿Seguro que quieres eliminar esta sugerencia? Esta acción no se puede deshacer.",
   "details": "Sugerencia #{{id}}"

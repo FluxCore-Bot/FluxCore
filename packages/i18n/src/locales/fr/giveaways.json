@@ -1,9 +1,9 @@
 {
   "title": "Concours",
-  "subtitle": "Organisez des concours avec une duree, des conditions de participation et une selection de gagnants personnalisables.",
+  "subtitle": "Organisez des concours avec une durée, des conditions de participation et une sélection de gagnants personnalisables.",
   "stats": {
     "activeGiveaways": "Concours actifs",
-    "pastGiveaways": "Concours termines"
+    "pastGiveaways": "Concours terminés"
   },
   "table": {
     "prize": "Prix",
@@ -14,11 +14,11 @@
   },
   "statuses": {
     "active": "Actif",
-    "ended": "Termine",
-    "cancelled": "Annule"
+    "ended": "Terminé",
+    "cancelled": "Annulé"
   },
   "actions": {
-    "create": "Creer un concours",
+    "create": "Créer un concours",
     "edit": "Modifier",
     "end": "Terminer",
     "reroll": "Retirer au sort",
@@ -27,23 +27,23 @@
   "form": {
     "prize": "Prix",
     "winnersCount": "Nombre de gagnants",
-    "duration": "Duree",
+    "duration": "Durée",
     "channel": "Salon",
-    "requiredRole": "Role requis"
+    "requiredRole": "Rôle requis"
   },
   "toast": {
-    "created": "Concours cree",
-    "createFailed": "Echec de la creation du concours",
-    "updated": "Concours mis a jour",
-    "updateFailed": "Echec de la mise a jour du concours",
-    "ended": "Concours termine",
-    "endFailed": "Echec de la cloture du concours",
-    "rerolled": "Gagnants retires au sort",
-    "rerollFailed": "Echec du nouveau tirage au sort",
-    "deleted": "Concours supprime",
-    "deleteFailed": "Echec de la suppression du concours"
+    "created": "Concours créé",
+    "createFailed": "Échec de la création du concours",
+    "updated": "Concours mis à jour",
+    "updateFailed": "Échec de la mise à jour du concours",
+    "ended": "Concours terminé",
+    "endFailed": "Échec de la clôture du concours",
+    "rerolled": "Gagnants retirés au sort",
+    "rerollFailed": "Échec du nouveau tirage au sort",
+    "deleted": "Concours supprimé",
+    "deleteFailed": "Échec de la suppression du concours"
   },
-  "empty": "Aucun concours pour l'instant. Creez-en un pour commencer.",
+  "empty": "Aucun concours pour l'instant. Créez-en un pour commencer.",
   "loading": "Chargement des concours...",
   "rerollTitle": "Tirer de nouveaux gagnants pour {{prize}} ?",
   "rerollDesc": "Cela remplace les gagnants actuels et annonce les nouveaux dans Discord."

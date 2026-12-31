@@ -1,43 +1,43 @@
 {
-  "title": "Bilesu sistema",
-  "subtitle": "Izveidojiet atbalsta bilesu panelus un parvaldiet atvertas biletes no vadibas panela.",
+  "title": "Biļešu sistēma",
+  "subtitle": "Izveidojiet atbalsta biļešu paneļus un pārvaldiet atvērtas biļetes no vadības paneļa.",
   "stats": {
-    "totalTickets": "Kopejais bilestes",
-    "open": "Atvertas",
-    "claimed": "Pienetemas",
-    "panels": "Paneli"
+    "totalTickets": "Kopējās biļetes",
+    "open": "Atvērtas",
+    "claimed": "Pieņemtas",
+    "panels": "Paneļi"
   },
   "tabs": {
-    "activeTickets": "Aktivas biletes",
-    "panelBuilder": "Panelu veideljs",
-    "settings": "Iestatijumi"
+    "activeTickets": "Aktīvas biļetes",
+    "panelBuilder": "Paneļu veidotājs",
+    "settings": "Iestatījumi"
   },
   "table": {
     "id": "ID",
-    "user": "Lietotajs",
+    "user": "Lietotājs",
     "subject": "Tema",
     "status": "Statuss",
-    "assignee": "Piesskirits",
+    "assignee": "Piešķirts",
     "created": "Izveidots"
   },
   "statuses": {
-    "open": "Atverta",
-    "claimed": "Pienemta",
-    "closed": "Aizverta"
+    "open": "Atvērta",
+    "claimed": "Pieņemta",
+    "closed": "Aizvērta"
   },
   "panelBuilder": {
-    "title": "Panela virsraksts",
-    "channel": "Kanals",
-    "category": "Biletes kategorija",
+    "title": "Paneļa virsraksts",
+    "channel": "Kanāls",
+    "category": "Biļetes kategorija",
     "create": "Izveidot paneli",
     "deploy": "Izvietot paneli",
     "openTicket": "Atvērt biļeti"
   },
   "settings": {
-    "transcriptChannel": "Transkriptu kanals",
-    "transcriptChannelDesc": "Kanals, kura tiek saglaabati bilesu transkripti aizverot.",
-    "maxTicketsPerUser": "Maks. bilestes lietotajam",
-    "maxTicketsPerUserDesc": "Maksimalais atvertu bilesu skaits, ko var but vienam lietotajam.",
+    "transcriptChannel": "Transkriptu kanāls",
+    "transcriptChannelDesc": "Kanāls, kurā tiek saglabāti biļešu transkripti aizverot.",
+    "maxTicketsPerUser": "Maks. biļetes lietotājam",
+    "maxTicketsPerUserDesc": "Maksimālais atvērtu biļešu skaits, kas var būt vienam lietotājam.",
     "staffRolesPlaceholder": "Komandas lomas",
     "namingFormatHint": "Mainīgie: {number} (ar nullēm priekšā), {username}",
     "autoClose": "Automātiski aizvērt pēc (stundām)",
@@ -46,34 +46,34 @@
     "namingFormat": "Kanāla nosaukuma formāts"
   },
   "actions": {
-    "claim": "Piienemt",
-    "close": "Aizvart",
-    "delete": "Dzest",
-    "reopen": "Atvart atkartoti"
+    "claim": "Pieņemt",
+    "close": "Aizvērt",
+    "delete": "Dzēst",
+    "reopen": "Atvērt atkārtoti"
   },
   "toast": {
-    "panelCreated": "Bilesu panelis izveidots",
-    "panelCreateFailed": "Neizdevas izveidot bilesu paneli",
-    "panelUpdated": "Bilesu panelis atjaunots",
-    "panelUpdateFailed": "Neizdevas atjaunot bilesu paneli",
-    "panelDeployed": "Bilesu panelis izvietots",
-    "panelDeployFailed": "Neizdevas izvietot bilesu paneli",
-    "ticketClaimed": "Bilete pienemta",
-    "ticketClaimFailed": "Neizdevas pienemt bileti",
-    "ticketClosed": "Bilete aizverta",
-    "ticketCloseFailed": "Neizdevas aizveart bileti",
-    "ticketReopened": "Bilete atverta atkartoti",
-    "ticketReopenFailed": "Neizdevas atkartoti atveart bileti",
-    "ticketDeleted": "Bilete dzesta",
-    "ticketDeleteFailed": "Neizdevas dzest bileti",
-    "settingsSaved": "Bilesu iestatijumi saglabati",
-    "settingsFailed": "Neizdevas saglabar bilesu iestatijumus"
+    "panelCreated": "Biļešu panelis izveidots",
+    "panelCreateFailed": "Neizdevās izveidot biļešu paneli",
+    "panelUpdated": "Biļešu panelis atjaunots",
+    "panelUpdateFailed": "Neizdevās atjaunot biļešu paneli",
+    "panelDeployed": "Biļešu panelis izvietots",
+    "panelDeployFailed": "Neizdevās izvietot biļešu paneli",
+    "ticketClaimed": "Biļete pieņemta",
+    "ticketClaimFailed": "Neizdevās pieņemt biļeti",
+    "ticketClosed": "Biļete aizvērta",
+    "ticketCloseFailed": "Neizdevās aizvērt biļeti",
+    "ticketReopened": "Biļete atvērta atkārtoti",
+    "ticketReopenFailed": "Neizdevās atkārtoti atvērt biļeti",
+    "ticketDeleted": "Biļete dzēsta",
+    "ticketDeleteFailed": "Neizdevās dzēst biļeti",
+    "settingsSaved": "Biļešu iestatījumi saglabāti",
+    "settingsFailed": "Neizdevās saglabāt biļešu iestatījumus"
   },
   "empty": {
-    "tickets": "Nav aktivu bilesu.",
-    "panels": "Bilesu paneli nav izveidoti."
+    "tickets": "Nav aktīvu biļešu.",
+    "panels": "Biļešu paneļi nav izveidoti."
   },
-  "loading": "Iellade biletes...",
+  "loading": "Ielādē biļetes...",
   "details": "Pieteikums #{{id}}",
   "closeTitle": "Aizvērt pieteikumu #{{id}}?",
   "closeDesc": "Atšifrējums tiek saglabāts, ja ir iestatīts atšifrējumu kanāls. Pēc tam kanāls tiek dzēsts."

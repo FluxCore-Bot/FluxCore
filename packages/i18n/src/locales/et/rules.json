@@ -129,7 +129,7 @@
     "excludeRole": "Välista roll...",
     "addConditions": "Lisa tingimused, et filtreerida, millal see reegel käivitub",
     "active": "aktiivne",
-    "description": "Kui on seadistatud, käivitub see reegel ainult siis, kui sündmus vastab kõigile kaasamisfilritele ja ühelegi välistamisfiltritele.",
+    "description": "Kui on seadistatud, käivitub see reegel ainult siis, kui sündmus vastab kõigile kaasamisfiltritele ja mitte ühelegi välistamisfiltrile.",
     "include": "Kaasa (valge nimekiri)",
     "exclude": "Välista (must nimekiri)",
     "clearAll": "Tühjenda kõik tingimused",

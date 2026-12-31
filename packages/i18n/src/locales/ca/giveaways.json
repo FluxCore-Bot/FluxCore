@@ -43,7 +43,7 @@
     "deleted": "Sorteig eliminat",
     "deleteFailed": "No s'ha pogut eliminar el sorteig"
   },
-  "empty": "Encara no hi ha sortejos. Crea'n un per comencar.",
+  "empty": "Encara no hi ha sortejos. Crea'n un per començar.",
   "loading": "Carregant sortejos...",
   "rerollTitle": "Vols sortejar nous guanyadors per a {{prize}}?",
   "rerollDesc": "Això substitueix els guanyadors actuals i anuncia els nous a Discord."

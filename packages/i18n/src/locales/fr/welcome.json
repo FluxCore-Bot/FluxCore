@@ -1,22 +1,22 @@
 {
   "title": "Bienvenue et adieu",
-  "subtitle": "Configurez les messages de bienvenue et d'adieu, les images et les roles automatiques.",
+  "subtitle": "Configurez les messages de bienvenue et d'adieu, les images et les rôles automatiques.",
   "tabs": {
     "welcome": "Bienvenue",
     "welcomeImage": "Image de bienvenue",
     "farewell": "Adieu",
     "farewellImage": "Image d'adieu",
     "dm": "MP de bienvenue",
-    "autorole": "Role automatique"
+    "autorole": "Rôle automatique"
   },
   "welcome": {
     "title": "Message de bienvenue",
-    "description": "Envoyez un embed personnalise lorsqu'un nouveau membre rejoint.",
-    "embedBuilder": "Editeur d'embed"
+    "description": "Envoyez un embed personnalisé lorsqu'un nouveau membre rejoint.",
+    "embedBuilder": "Éditeur d'embed"
   },
   "welcomeImage": {
     "title": "Image de bienvenue",
-    "description": "Generez une carte image personnalisee avec l'avatar du membre lorsqu'il rejoint."
+    "description": "Générez une carte image personnalisée avec l'avatar du membre lorsqu'il rejoint."
   },
   "farewell": {
     "title": "Message d'adieu",
@@ -24,15 +24,15 @@
   },
   "farewellImage": {
     "title": "Image d'adieu",
-    "description": "Generez une carte d'adieu personnalisee lorsqu'un membre quitte."
+    "description": "Générez une carte d'adieu personnalisée lorsqu'un membre quitte."
   },
   "dm": {
     "title": "MP de bienvenue",
-    "description": "Envoyez un message prive aux nouveaux membres. Echouera silencieusement si les MP sont desactives."
+    "description": "Envoyez un message privé aux nouveaux membres. Échouera silencieusement si les MP sont désactivés."
   },
   "autorole": {
-    "title": "Role automatique",
-    "description": "Attribuez automatiquement des roles aux nouveaux membres lorsqu'ils rejoignent. Les bots sont exclus. Le bot doit avoir un role superieur aux roles listes ici."
+    "title": "Rôle automatique",
+    "description": "Attribuez automatiquement des rôles aux nouveaux membres lorsqu'ils rejoignent. Les bots sont exclus. Le bot doit avoir un rôle supérieur aux rôles listés ici."
   },
   "embed": {
     "title": "Titre",
@@ -145,9 +145,9 @@
   "sendTest": "Envoyer un message test",
   "sending": "Envoi...",
   "toast": {
-    "saved": "Configuration de bienvenue enregistree",
-    "saveFailed": "Echec de l'enregistrement de la configuration",
-    "testSent": "Message de test envoye",
-    "testFailed": "Echec de l'envoi du message de test"
+    "saved": "Configuration de bienvenue enregistrée",
+    "saveFailed": "Échec de l'enregistrement de la configuration",
+    "testSent": "Message de test envoyé",
+    "testFailed": "Échec de l'envoi du message de test"
   }
 }

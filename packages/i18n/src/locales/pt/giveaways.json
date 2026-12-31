@@ -1,14 +1,14 @@
 {
   "title": "Sorteios",
-  "subtitle": "Realize sorteios com duracao, requisitos de participacao e selecao de vencedores personalizaveis.",
+  "subtitle": "Realize sorteios com duração, requisitos de participação e seleção de vencedores personalizáveis.",
   "stats": {
     "activeGiveaways": "Sorteios ativos",
     "pastGiveaways": "Sorteios anteriores"
   },
   "table": {
-    "prize": "Premio",
+    "prize": "Prémio",
     "winners": "Vencedores",
-    "entries": "Participacoes",
+    "entries": "Participações",
     "endsIn": "Termina em",
     "status": "Estado"
   },
@@ -25,11 +25,11 @@
     "delete": "Eliminar"
   },
   "form": {
-    "prize": "Premio",
-    "winnersCount": "Numero de vencedores",
-    "duration": "Duracao",
+    "prize": "Prémio",
+    "winnersCount": "Número de vencedores",
+    "duration": "Duração",
     "channel": "Canal",
-    "requiredRole": "Cargo necessario"
+    "requiredRole": "Cargo necessário"
   },
   "toast": {
     "created": "Sorteio criado",
@@ -43,7 +43,7 @@
     "deleted": "Sorteio eliminado",
     "deleteFailed": "Falha ao eliminar o sorteio"
   },
-  "empty": "Ainda sem sorteios. Crie um para comecar.",
+  "empty": "Ainda sem sorteios. Crie um para começar.",
   "loading": "A carregar sorteios...",
   "rerollTitle": "Sortear novos vencedores de {{prize}}?",
   "rerollDesc": "Isto substitui os vencedores atuais e anuncia os novos no Discord."

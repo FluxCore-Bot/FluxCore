@@ -1,66 +1,66 @@
 {
-  "title": "Pasiulymai",
-  "subtitle": "Leiskite nariams teikti idejas ir balsuoti uz jas. Valdykite busena ir atsiliepimus.",
+  "title": "Pasiūlymai",
+  "subtitle": "Leiskite nariams teikti idėjas ir balsuoti už jas. Valdykite būseną ir atsiliepimus.",
   "stats": {
-    "totalSuggestions": "Viso pasiulymu",
-    "systemStatus": "Sistemos busena",
+    "totalSuggestions": "Viso pasiūlymų",
+    "systemStatus": "Sistemos būsena",
     "channel": {
       "notSet": "Kanalas nenustatytas"
     }
   },
   "tabs": {
-    "suggestions": "Pasiulymai",
+    "suggestions": "Pasiūlymai",
     "settings": "Nustatymai"
   },
   "filter": {
-    "filterByStatus": "Filtruoti pagal busena",
+    "filterByStatus": "Filtruoti pagal būseną",
     "all": "Visi",
     "pending": "Laukiantys",
     "approved": "Patvirtinti",
     "rejected": "Atmesti",
-    "implemented": "Igyvendinti"
+    "implemented": "Įgyvendinti"
   },
   "table": {
     "id": "ID",
     "author": "Autorius",
     "content": "Turinys",
-    "status": "Busena",
+    "status": "Būsena",
     "votes": "Balsai",
     "date": "Data"
   },
   "actions": {
     "approve": "Patvirtinti",
     "reject": "Atmesti",
-    "implement": "Pazymeti kaip igyvendinta",
+    "implement": "Pažymėti kaip įgyvendinta",
     "consider": "Apsvarstyti",
-    "delete": "Istrinti"
+    "delete": "Ištrinti"
   },
   "settings": {
-    "channel": "Pasiulymu kanalas",
-    "channelDesc": "Kanalas, kuriame skelbiami pasiulymai balsavimui.",
-    "autoThread": "Automatinis gijos kurimas",
-    "autoThreadDesc": "Automatiskai sukurti diskusijos gija kiekvienam naujam pasiulymui.",
-    "dmOnStatusChange": "Pranesimas apie busenos pakeitima",
-    "dmOnStatusChangeDesc": "Pranesti autoriui privatia zinute, kai pasiciu busena pasikeicia.",
+    "channel": "Pasiūlymų kanalas",
+    "channelDesc": "Kanalas, kuriame skelbiami pasiūlymai balsavimui.",
+    "autoThread": "Automatinis gijos kūrimas",
+    "autoThreadDesc": "Automatiškai sukurti diskusijos giją kiekvienam naujam pasiūlymui.",
+    "dmOnStatusChange": "Pranešimas apie būsenos pakeitimą",
+    "dmOnStatusChangeDesc": "Pranešti autoriui privačia žinute, kai pasiūlymo būsena pasikeičia.",
     "anonymousMode": "Anoniminis režimas",
     "anonymousModeDesc": "Slėpti pasiūlymus teikiančių narių tapatybę."
   },
   "toast": {
-    "approved": "Pasiulymas patvirtintas",
-    "rejected": "Pasiulymas atmestas",
-    "implemented": "Pasiulymas pazymetas kaip igyvendintas",
-    "considered": "Pasiulymas pazymetas kaip svarstomas",
-    "deleted": "Pasiulymas istrintas",
-    "actionFailed": "Nepavyko atnaujinti pasiulymo",
-    "settingsSaved": "Pasiulymu nustatymai issaugoti",
-    "settingsFailed": "Nepavyko issaugoti pasiulymu nustatymu"
+    "approved": "Pasiūlymas patvirtintas",
+    "rejected": "Pasiūlymas atmestas",
+    "implemented": "Pasiūlymas pažymėtas kaip įgyvendintas",
+    "considered": "Pasiūlymas pažymėtas kaip svarstomas",
+    "deleted": "Pasiūlymas ištrintas",
+    "actionFailed": "Nepavyko atnaujinti pasiūlymo",
+    "settingsSaved": "Pasiūlymų nustatymai išsaugoti",
+    "settingsFailed": "Nepavyko išsaugoti pasiūlymų nustatymų"
   },
-  "empty": "Pasiulymu nera.",
-  "loading": "Kraunami pasiulymai...",
+  "empty": "Pasiūlymų nėra.",
+  "loading": "Kraunami pasiūlymai...",
   "pagination": {
     "previous": "Ankstesnis",
     "next": "Kitas",
-    "page": "Puslapis {{page}} is {{total}}"
+    "page": "Puslapis {{page}} iš {{total}}"
   },
   "confirmDelete": "Ar tikrai norite ištrinti šį pasiūlymą? Šio veiksmo negalima atšaukti.",
   "details": "Pasiūlymas #{{id}}"

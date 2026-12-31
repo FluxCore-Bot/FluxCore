@@ -34,7 +34,7 @@
     "openTicket": "Åpne sak"
   },
   "settings": {
-    "transcriptChannel": "Transkripsjonkanal",
+    "transcriptChannel": "Transkripsjonskanal",
     "transcriptChannelDesc": "Kanal der sakstranskripsjoner lagres ved lukking.",
     "maxTicketsPerUser": "Maks saker per bruker",
     "maxTicketsPerUserDesc": "Maksimalt antall åpne saker en enkelt bruker kan ha.",

@@ -1,36 +1,36 @@
 {
-  "title": "Lomu paneli",
-  "subtitle": "Izveidojiet pasobligtas lomu panelus, izmantojot pogas, nolaizamos sarakstus vai reakcijas.",
+  "title": "Lomu paneļi",
+  "subtitle": "Izveidojiet pašapkalpošanās lomu paneļus, izmantojot pogas, nolaižamos sarakstus vai reakcijas.",
   "stats": {
-    "totalPanels": "Kopejie paneli",
+    "totalPanels": "Kopējie paneļi",
     "deployed": "Izvietoti",
-    "totalRoles": "Kopejais lomas"
+    "totalRoles": "Kopējās lomas"
   },
   "tabs": {
-    "panels": "Paneli",
-    "preview": "Prieksskats"
+    "panels": "Paneļi",
+    "preview": "Priekšskats"
   },
   "table": {
     "name": "Nosaukums",
     "type": "Tips",
-    "mode": "Rezims",
+    "mode": "Režīms",
     "roles": "Lomas",
     "status": "Statuss"
   },
   "panelTypes": {
     "reaction": "Reakcija",
     "button": "Poga",
-    "dropdown": "Nolaizamais saraksts"
+    "dropdown": "Nolaižamais saraksts"
   },
   "panelModes": {
-    "toggle": "Parsleegsana",
-    "unique": "Unikals",
-    "verify": "Verifikacija"
+    "toggle": "Pārslēgšana",
+    "unique": "Unikāls",
+    "verify": "Verifikācija"
   },
   "panelModeDescriptions": {
-    "toggle": "Parsleegsana (pievienot/nonemt)",
-    "unique": "Unikals (pa vienai)",
-    "verify": "Verifikacija (tikai pievienot)"
+    "toggle": "Pārslēgšana (pievienot/noņemt)",
+    "unique": "Unikāls (pa vienai)",
+    "verify": "Verifikācija (tikai pievienot)"
   },
   "status": {
     "deployed": "Izvietots",
@@ -38,21 +38,21 @@
   },
   "dialog": {
     "createPanel": "Izveidot paneli",
-    "editPanel": "Rediget paneli"
+    "editPanel": "Rediģēt paneli"
   },
   "form": {
     "name": "Nosaukums",
-    "namePlaceholder": "piem. Krassu lomas",
+    "namePlaceholder": "piem. Krāsu lomas",
     "type": "Tips",
-    "mode": "Rezims",
-    "channel": "Kanals",
+    "mode": "Režīms",
+    "channel": "Kanāls",
     "minRoles": "Min lomu",
     "minRolesPlaceholder": "0",
     "maxRoles": "Maks lomu",
     "maxRolesPlaceholder": "Visas",
     "embedSection": "Embed",
     "embedTitle": "Virsraksts",
-    "embedTitlePlaceholder": "Panela virsraksts (noklusetais — panela nosaukums)",
+    "embedTitlePlaceholder": "Paneļa virsraksts (noklusētais — paneļa nosaukums)",
     "embedDescription": "Apraksts",
     "embedDescriptionPlaceholder": "Apraksta teksts",
     "rolesCount": "Lomas ({{count}}/25)",
@@ -60,15 +60,15 @@
   },
   "entry": {
     "role": "Loma",
-    "label": "Etiksete",
+    "label": "Etiķete",
     "emoji": "Emodzijs",
     "description": "Apraksts",
     "style": "Stils"
   },
   "buttonStyles": {
     "primary": "Pamata",
-    "secondary": "Sekundarais",
-    "success": "Veeiksme",
+    "secondary": "Sekundārais",
+    "success": "Veiksme",
     "danger": "Briesmas"
   },
   "actions": {
@@ -76,29 +76,29 @@
     "update": "Atjaunot",
     "cancel": "Atcelt",
     "deploy": "Izvietot",
-    "delete": "Dzest",
+    "delete": "Dzēst",
     "addEntry": "Pievienot ierakstu",
-    "removeEntry": "Nonemt ierakstu"
+    "removeEntry": "Noņemt ierakstu"
   },
   "preview": {
-    "title": "Tiesraides prieksskats",
-    "selectRoles": "Izvelieties lomas..."
+    "title": "Tiešraides priekšskats",
+    "selectRoles": "Izvēlieties lomas..."
   },
-  "empty": "Lomu paneli nav izveidoti. Nospiediet \"Izveidot paneli\", lai saaktu.",
+  "empty": "Lomu paneļi nav izveidoti. Nospiediet \"Izveidot paneli\", lai sāktu.",
   "toast": {
     "created": "Panelis izveidots",
-    "createFailed": "Neizdevas izveidot paneli",
+    "createFailed": "Neizdevās izveidot paneli",
     "updated": "Panelis atjaunots",
-    "updateFailed": "Neizdevas atjaunot paneli",
-    "deleted": "Panelis dzests",
-    "deleteFailed": "Neizdevas dzest paneli",
-    "deployed": "Lomu panelis izvietots kanala",
-    "deployFailed": "Neizdevas nosutit paneli",
-    "nameRequired": "Panela nosaukums ir obligats",
-    "channelRequired": "Kanals ir obligats",
-    "maxRolesReached": "Maksimali 25 lomas paneli",
+    "updateFailed": "Neizdevās atjaunot paneli",
+    "deleted": "Panelis dzēsts",
+    "deleteFailed": "Neizdevās dzēst paneli",
+    "deployed": "Lomu panelis izvietots kanālā",
+    "deployFailed": "Neizdevās nosūtīt paneli",
+    "nameRequired": "Paneļa nosaukums ir obligāts",
+    "channelRequired": "Kanāls ir obligāts",
+    "maxRolesReached": "Maksimāli 25 lomas panelī",
     "roleRequired": "Katram ierakstam izvēlieties lomu."
   },
-  "loading": "Iellade panelus...",
+  "loading": "Ielādē paneļus...",
   "confirmDeletePanel": "Vai tiešām vēlaties dzēst šo lomu paneli? Šo darbību nevar atsaukt."
 }

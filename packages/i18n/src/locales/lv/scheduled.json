@@ -1,85 +1,85 @@
 {
-  "title": "Ieplanotie zinojumi",
-  "subtitle": "Izveidojiet atkartojosooss automatiski publicetus zinojumus pec konfigurejamiem grafikiem.",
+  "title": "Ieplānotie ziņojumi",
+  "subtitle": "Izveidojiet atkārtotus, automātiski publicētus ziņojumus pēc konfigurējamiem grafikiem.",
   "stats": {
-    "totalMessages": "Kopejie zinojumi",
-    "active": "Aktivi"
+    "totalMessages": "Kopējie ziņojumi",
+    "active": "Aktīvi"
   },
   "table": {
     "name": "Nosaukums",
-    "channel": "Kanals",
+    "channel": "Kanāls",
     "schedule": "Grafiks",
-    "nextRun": "Nakamais palaisisana",
+    "nextRun": "Nākamā palaišana",
     "status": "Statuss"
   },
   "dialog": {
-    "editTitle": "Rediget iepllanotu zinojumu",
-    "createTitle": "Jauns ieplanotais zinojums"
+    "editTitle": "Rediģēt ieplānotu ziņojumu",
+    "createTitle": "Jauns ieplānotais ziņojums"
   },
   "form": {
     "name": "Nosaukums",
-    "channel": "Kanals",
+    "channel": "Kanāls",
     "schedulePreset": "Grafika veidne",
     "cronExpression": "Cron izteiksme",
     "timezone": "Laika zona",
-    "messageContent": "Zinojuma saturs",
+    "messageContent": "Ziņojuma saturs",
     "text": "Teksts",
     "embed": "Embed",
-    "enabled": "Iespejots",
-    "enabledDesc": "Vai sis ieplanotais zinojums ir aktivs."
+    "enabled": "Iespējots",
+    "enabledDesc": "Vai šis ieplānotais ziņojums ir aktīvs."
   },
   "cronPresets": {
     "everyHour": "Katru stundu",
     "every6Hours": "Katras 6 stundas",
     "daily9am": "Katru dienu plkst. 9:00",
-    "dailyMidnight": "Katru dienu pusnakti",
-    "weeklyMonday": "Katru nedelu pirmdien",
-    "monthly1st": "Katru menesi 1. datuma",
-    "custom": "Pielgots"
+    "dailyMidnight": "Katru dienu pusnaktī",
+    "weeklyMonday": "Katru nedēļu pirmdien",
+    "monthly1st": "Katru mēnesi 1. datumā",
+    "custom": "Pielāgots"
   },
   "embed": {
     "title": "Virsraksts",
     "description": "Apraksts",
-    "color": "Krasa (hex)",
-    "footer": "Kajene",
-    "thumbnail": "Sikattela URL",
-    "image": "Attela URL"
+    "color": "Krāsa (hex)",
+    "footer": "Kājene",
+    "thumbnail": "Sīkattēla URL",
+    "image": "Attēla URL"
   },
   "toast": {
-    "created": "Ieplanotais zinojums izveidots",
-    "createFailed": "Neizdevas izveidot ieplanoto zinojumu",
-    "updated": "Ieplanotais zinojums atjaunots",
-    "updateFailed": "Neizdevas atjaunot ieplanoto zinojumu",
-    "deleted": "Ieplanotais zinojums dzests",
-    "deleteFailed": "Neizdevas dzest ieplanoto zinojumu",
-    "testSent": "Testa zinojums nosutits",
-    "testFailed": "Neizdevas nosutit testa zinojumu"
+    "created": "Ieplānotais ziņojums izveidots",
+    "createFailed": "Neizdevās izveidot ieplānoto ziņojumu",
+    "updated": "Ieplānotais ziņojums atjaunots",
+    "updateFailed": "Neizdevās atjaunot ieplānoto ziņojumu",
+    "deleted": "Ieplānotais ziņojums dzēsts",
+    "deleteFailed": "Neizdevās dzēst ieplānoto ziņojumu",
+    "testSent": "Testa ziņojums nosūtīts",
+    "testFailed": "Neizdevās nosūtīt testa ziņojumu"
   },
   "empty": {
-    "title": "Nav iepllanotu zinojumu",
-    "description": "Izveidojiet ieplanotu zinojumu automatiskai satura publicesanai atkartojosoaa veida.",
-    "createButton": "Izveidot zinojumu"
+    "title": "Nav ieplānotu ziņojumu",
+    "description": "Izveidojiet ieplānotu ziņojumu automātiskai satura publicēšanai atkārtotā veidā.",
+    "createButton": "Izveidot ziņojumu"
   },
   "pagination": {
-    "previous": "Iepriekssejais",
-    "next": "Nakamais",
+    "previous": "Iepriekšējais",
+    "next": "Nākamais",
     "page": "Lapa {{page}} no {{total}}"
   },
   "actions": {
-    "newMessage": "Jauns zinojums",
-    "testSend": "Testa sutisana",
-    "edit": "Rediget",
-    "delete": "Dzest",
-    "save": "Saglabar",
+    "newMessage": "Jauns ziņojums",
+    "testSend": "Testa sūtīšana",
+    "edit": "Rediģēt",
+    "delete": "Dzēst",
+    "save": "Saglabāt",
     "cancel": "Atcelt"
   },
   "validation": {
-    "nameRequired": "Zinojuma nosaukums ir obligats",
-    "channelRequired": "Kanals ir obligats"
+    "nameRequired": "Ziņojuma nosaukums ir obligāts",
+    "channelRequired": "Kanāls ir obligāts"
   },
   "cronPreview": {
-    "nextRuns": "Nakamas palaissanas"
+    "nextRuns": "Nākamās palaišanas"
   },
-  "characters": "{{count}}/2000 rakstzimju",
+  "characters": "{{count}}/2000 rakstzīmju",
   "never": "Nekad"
 }

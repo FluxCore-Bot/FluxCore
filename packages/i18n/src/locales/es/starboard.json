@@ -2,23 +2,23 @@
   "title": "Starboard",
   "subtitle": "Destaca los mejores mensajes recopilando reacciones de estrellas en un canal dedicado.",
   "tabs": {
-    "settings": "Configuracion",
+    "settings": "Configuración",
     "starredMessages": "Mensajes destacados"
   },
   "settings": {
-    "title": "Configuracion del Starboard",
+    "title": "Configuración del Starboard",
     "channelId": "Canal del Starboard",
     "channelIdDesc": "El canal donde se publican los mensajes destacados.",
     "starEmoji": "Emoji de estrella",
     "starEmojiDesc": "El emoji usado para destacar mensajes. Por defecto el emoji de estrella.",
     "threshold": "Umbral de estrellas",
-    "thresholdDesc": "Numero minimo de reacciones requeridas para publicar un mensaje en el starboard.",
+    "thresholdDesc": "Número mínimo de reacciones requeridas para publicar un mensaje en el starboard.",
     "selfStar": "Auto-estrella",
     "selfStarDesc": "Permitir a los autores destacar sus propios mensajes.",
     "nsfwAllowed": "NSFW permitido",
     "nsfwAllowedDesc": "Permitir que los mensajes de canales NSFW aparezcan en el starboard.",
     "ignoredChannels": "Canales ignorados",
-    "ignoredChannelsDesc": "Los mensajes de estos canales nunca apareceran en el starboard."
+    "ignoredChannelsDesc": "Los mensajes de estos canales nunca aparecerán en el starboard."
   },
   "messages": {
     "table": {
@@ -28,11 +28,11 @@
       "date": "Fecha",
       "author": "Autor"
     },
-    "noMessages": "Aun no hay mensajes destacados."
+    "noMessages": "Aún no hay mensajes destacados."
   },
   "toast": {
-    "saved": "Configuracion del starboard guardada",
-    "saveFailed": "Error al guardar la configuracion del starboard"
+    "saved": "Configuración del starboard guardada",
+    "saveFailed": "Error al guardar la configuración del starboard"
   },
   "actions": {
     "save": "Guardar",

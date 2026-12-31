@@ -2,10 +2,10 @@
   "title": "Vista general",
   "subtitle": "Qué necesita la atención de tu equipo y cómo va la automatización.",
   "stats": {
-    "actionRules": "Reglas de accion",
+    "actionRules": "Reglas de acción",
     "activeNow": "Activas ahora",
     "executions": "Ejecuciones",
-    "successRate": "Tasa de exito"
+    "successRate": "Tasa de éxito"
   },
   "recentActivity": {
     "title": "Actividad reciente",

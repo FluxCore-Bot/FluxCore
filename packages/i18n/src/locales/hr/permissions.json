@@ -1,15 +1,15 @@
 {
   "title": "Uloge i dozvole",
-  "subtitle": "Kontrolirajte tko moze pristupiti i upravljati svakim modulom nadzorne ploce.",
+  "subtitle": "Kontrolirajte tko može pristupiti i upravljati svakim modulom nadzorne ploče.",
   "actions": {
     "createRole": "Stvori ulogu"
   },
   "permissionSystem": {
     "title": "Sustav dozvola",
-    "active": "Aktivno — administratori su ograniceni na dodijeljene dozvole.",
+    "active": "Aktivno — administratori su ograničeni na dodijeljene dozvole.",
     "inactive": "Neaktivno — svi administratori s MANAGE_GUILD imaju puni pristup.",
-    "enabledToast": "Sustav dozvola omogucen",
-    "disabledToast": "Sustav dozvola onemogucen — svi administratori imaju puni pristup",
+    "enabledToast": "Sustav dozvola omogućen",
+    "disabledToast": "Sustav dozvola onemogućen — svi administratori imaju puni pristup",
     "enableTitle": "Uključiti sustav dopuštenja?",
     "enableDesc": "Svi osim vlasnika poslužitelja moći će pristupiti samo onome što dopuštaju njihove uloge na nadzornoj ploči. Osobe bez uloge gube pristup dok je ne dobiju."
   },
@@ -18,13 +18,13 @@
     "auditLog": "Revizijski zapis"
   },
   "roleList": {
-    "title": "Uloge nadzorne ploce",
+    "title": "Uloge nadzorne ploče",
     "empty": "Nema stvorenih uloga.",
     "default": "Zadano",
-    "delete": "Obrisi"
+    "delete": "Obriši"
   },
   "presets": {
-    "title": "Brzo dodavanje iz predloska",
+    "title": "Brzo dodavanje iz predloška",
     "createdToast": "Uloga \"{{name}}\" stvorena"
   },
   "roleEditor": {
@@ -54,7 +54,7 @@
     }
   },
   "createDialog": {
-    "title": "Stvori ulogu nadzorne ploce",
+    "title": "Stvori ulogu nadzorne ploče",
     "name": "Naziv",
     "namePlaceholder": "npr. Moderator",
     "color": "Boja"
@@ -63,7 +63,7 @@
     "dashboard": "Nadzorna ploča",
     "actions": "Radnje i automatizacija",
     "tempvoice": "TempVoice",
-    "welcome": "Dobrodoslica i oprostaj",
+    "welcome": "Dobrodošlica i oproštaj",
     "moderation": "Moderacija",
     "logging": "Zapisivanje",
     "leveling": "Napredovanje",
@@ -74,8 +74,8 @@
     "giveaways": "Nagradne igre",
     "security": "Sigurnost",
     "scheduled": "Zakazane poruke",
-    "commands": "Prilagodene naredbe",
-    "settings": "Postavke posluzitelja"
+    "commands": "Prilagođene naredbe",
+    "settings": "Postavke poslužitelja"
   },
   "resources": {
     "roles": "Uloge",
@@ -116,14 +116,14 @@
   },
   "pagination": {
     "previous": "Prethodna",
-    "next": "Sljedeca",
+    "next": "Sljedeća",
     "page": "Stranica {{current}} od {{total}}"
   },
   "toast": {
     "roleCreated": "Uloga \"{{name}}\" stvorena",
     "roleCreateFailed": "Stvaranje uloge nije uspjelo",
-    "roleUpdated": "Uloga azurirana",
-    "roleUpdateFailed": "Azuriranje uloge nije uspjelo",
+    "roleUpdated": "Uloga ažurirana",
+    "roleUpdateFailed": "Ažuriranje uloge nije uspjelo",
     "roleDeleted": "Uloga obrisana",
     "roleDeleteFailed": "Brisanje uloge nije uspjelo",
     "memberAdded": "{{name}} dodan u ulogu",
@@ -132,15 +132,15 @@
   },
   "confirm": {
     "deleteTitle": "Obrisati ulogu \"{{name}}\"?",
-    "deleteMessage": "Ovo ce ukloniti ulogu i poništiti dodjelu svim clanovima. Ova radnja se ne moze ponistiti."
+    "deleteMessage": "Ovo će ukloniti ulogu i poništiti dodjelu svim članovima. Ova radnja se ne može poništiti."
   },
   "deleteButton": {
-    "delete": "Obrisi"
+    "delete": "Obriši"
   },
   "createButton": {
     "create": "Stvori"
   },
-  "loading": "Ucitavanje dozvola...",
+  "loading": "Učitavanje dozvola...",
   "guard": {
     "deniedTitle": "Pristup odbijen",
     "deniedMessage": "Nemate dozvolu za pristup modulu <1>{{module}}</1>.",

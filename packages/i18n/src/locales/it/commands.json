@@ -42,7 +42,7 @@
   "options": {
     "cooldown": "Tempo di attesa (secondi)",
     "enabled": "Attivato",
-    "enabledDesc": "Se questo comando e attivo",
+    "enabledDesc": "Se questo comando è attivo",
     "deleteTrigger": "Elimina messaggio attivatore",
     "deleteTriggerDesc": "Elimina automaticamente il messaggio che ha attivato questo comando.",
     "dmResponse": "Risposta in MD",
@@ -98,7 +98,7 @@
     "embed": "Embed"
   },
   "validation": {
-    "nameRequired": "Il nome del comando e obbligatorio"
+    "nameRequired": "Il nome del comando è obbligatorio"
   },
   "triggerPrefix": "Attivatore: !{{name}}",
   "confirmDelete": "Sei sicuro di voler eliminare questo comando? Questa azione non può essere annullata."

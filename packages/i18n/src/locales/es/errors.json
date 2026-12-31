@@ -1,28 +1,28 @@
 {
   "auth": {
     "notAuthenticated": "No autenticado",
-    "sessionExpired": "Sesion expirada"
+    "sessionExpired": "Sesión expirada"
   },
   "permissions": {
     "noGuildPermission": "Sin permisos para este servidor",
-    "botNotInGuild": "El bot no esta en este servidor",
+    "botNotInGuild": "El bot no está en este servidor",
     "insufficientPermissions": "Permisos insuficientes",
     "permissionsNotResolved": "Permisos no resueltos"
   },
   "validation": {
-    "invalidFormat": "Formato no valido para {{field}}",
+    "invalidFormat": "Formato no válido para {{field}}",
     "emptyMessage": "Escribe algo primero. No se puede enviar un mensaje vacío."
   },
   "resources": {
     "notFound": "No encontrado",
     "alreadyExists": "{{resource}} ya existe",
-    "limitReached": "Maximo de {{max}} {{resource}} por servidor",
+    "limitReached": "Máximo de {{max}} {{resource}} por servidor",
     "createFailed": "Error al crear {{resource}}",
     "updateFailed": "Error al actualizar {{resource}}",
     "deleteFailed": "Error al eliminar {{resource}}"
   },
   "server": {
-    "rateLimited": "Demasiadas solicitudes. Por favor, intentelo mas tarde."
+    "rateLimited": "Demasiadas solicitudes. Por favor, inténtelo más tarde."
   },
   "bot": {
     "unreachable": "El bot no respondió. Comprueba Discord e inténtalo de nuevo.",

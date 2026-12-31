@@ -1,12 +1,12 @@
 {
-  "title": "Advertencies",
-  "subtitle": "Segueix i gestiona les advertencies dels membres amb escalat automatic.",
+  "title": "Advertències",
+  "subtitle": "Segueix i gestiona les advertències dels membres amb escalat automàtic.",
   "stats": {
-    "totalWarnings": "Total d'advertencies",
+    "totalWarnings": "Total d'advertències",
     "escalationRules": "Regles d'escalat"
   },
   "tabs": {
-    "warnings": "Registre d'advertencies",
+    "warnings": "Registre d'advertències",
     "escalation": "Escalat",
     "settings": "Configuració"
   },
@@ -19,16 +19,16 @@
   },
   "pagination": {
     "previous": "Anterior",
-    "next": "Seguent",
-    "page": "Pagina {{page}} de {{total}} ({{count}} en total)"
+    "next": "Següent",
+    "page": "Pàgina {{page}} de {{total}} ({{count}} en total)"
   },
-  "loading": "Carregant advertencies...",
-  "noWarnings": "No s'han trobat advertencies.",
+  "loading": "Carregant advertències...",
+  "noWarnings": "No s'han trobat advertències.",
   "toast": {
-    "warningRemoved": "Advertencia eliminada",
-    "warningsFailed": "No s'ha pogut eliminar l'advertencia",
-    "allCleared": "Totes les advertencies netejades per a l'usuari",
-    "clearFailed": "No s'han pogut netejar les advertencies",
+    "warningRemoved": "Advertència eliminada",
+    "warningsFailed": "No s'ha pogut eliminar l'advertència",
+    "allCleared": "Totes les advertències netejades per a l'usuari",
+    "clearFailed": "No s'han pogut netejar les advertències",
     "thresholdAdded": "Llindar de sanció afegit",
     "thresholdFailed": "No s'ha pogut afegir la sanció",
     "thresholdRemoved": "Sanció eliminada",
@@ -38,14 +38,14 @@
   },
   "escalation": {
     "title": "Escalat de sancions",
-    "description": "Configura accions automatiques quan un usuari arriba a un cert nombre d'advertencies.",
+    "description": "Configura accions automàtiques quan un usuari arriba a un cert nombre d'advertències.",
     "threshold": "Llindar",
     "action": "Acció",
     "duration": "Durada",
     "noRules": "No hi ha regles d'escalat configurades.",
     "addRule": "Afegir regla d'escalat",
     "addButton": "Afegir regla",
-    "warnings": "{{count}} advertencies",
+    "warnings": "{{count}} advertències",
     "min": "{{count}} min",
     "timeout": "Temps mort",
     "kick": "Expulsar",
@@ -55,11 +55,11 @@
     "durationPlaceholder": "p. ex. 3600"
   },
   "settings": {
-    "title": "Configuració d'advertencies",
-    "dmOnWarn": "DM per advertencia",
-    "dmOnWarnDesc": "Envia un missatge directe a l'usuari quan rep una advertencia.",
+    "title": "Configuració d'advertències",
+    "dmOnWarn": "DM per advertència",
+    "dmOnWarnDesc": "Envia un missatge directe a l'usuari quan rep una advertència.",
     "requireReason": "Requerir motiu",
-    "requireReasonDesc": "Els moderadors han de proporcionar un motiu en emetre una advertencia."
+    "requireReasonDesc": "Els moderadors han de proporcionar un motiu en emetre una advertència."
   },
   "noWarningsDesc": "Encara no s'ha posat cap advertència",
   "confirmDelete": "Segur que vols eliminar aquest element? Aquesta acció no es pot desfer.",

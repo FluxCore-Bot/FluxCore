@@ -1,23 +1,23 @@
 {
   "title": "Sistema de tickets",
-  "subtitle": "Crie paineis de tickets de suporte e gira os tickets abertos a partir do painel.",
+  "subtitle": "Crie painéis de tickets de suporte e gira os tickets abertos a partir do painel.",
   "stats": {
     "totalTickets": "Total de tickets",
     "open": "Abertos",
     "claimed": "Reivindicados",
-    "panels": "Paineis"
+    "panels": "Painéis"
   },
   "tabs": {
     "activeTickets": "Tickets ativos",
-    "panelBuilder": "Editor de paineis",
-    "settings": "Definicoes"
+    "panelBuilder": "Editor de painéis",
+    "settings": "Definições"
   },
   "table": {
     "id": "ID",
     "user": "Utilizador",
     "subject": "Assunto",
     "status": "Estado",
-    "assignee": "Atribuido a",
+    "assignee": "Atribuído a",
     "created": "Criado"
   },
   "statuses": {
@@ -26,7 +26,7 @@
     "closed": "Fechado"
   },
   "panelBuilder": {
-    "title": "Titulo do painel",
+    "title": "Título do painel",
     "channel": "Canal",
     "category": "Categoria do ticket",
     "create": "Criar painel",
@@ -34,10 +34,10 @@
     "openTicket": "Abrir Ticket"
   },
   "settings": {
-    "transcriptChannel": "Canal de transcricao",
-    "transcriptChannelDesc": "Canal onde as transcricoes de tickets sao guardadas ao fechar.",
-    "maxTicketsPerUser": "Tickets maximos por utilizador",
-    "maxTicketsPerUserDesc": "Numero maximo de tickets abertos que um utilizador pode ter.",
+    "transcriptChannel": "Canal de transcrição",
+    "transcriptChannelDesc": "Canal onde as transcrições de tickets são guardadas ao fechar.",
+    "maxTicketsPerUser": "Tickets máximos por utilizador",
+    "maxTicketsPerUserDesc": "Número máximo de tickets abertos que um utilizador pode ter.",
     "staffRolesPlaceholder": "Cargos da equipe",
     "namingFormatHint": "Variáveis: {number} (com zeros à esquerda), {username}",
     "autoClose": "Fecho automático após (horas)",
@@ -66,8 +66,8 @@
     "ticketReopenFailed": "Falha ao reabrir o ticket",
     "ticketDeleted": "Ticket eliminado",
     "ticketDeleteFailed": "Falha ao eliminar o ticket",
-    "settingsSaved": "Definicoes de tickets guardadas",
-    "settingsFailed": "Falha ao guardar as definicoes de tickets"
+    "settingsSaved": "Definições de tickets guardadas",
+    "settingsFailed": "Falha ao guardar as definições de tickets"
   },
   "empty": {
     "tickets": "Sem tickets ativos.",

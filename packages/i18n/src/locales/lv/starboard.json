@@ -1,41 +1,41 @@
 {
   "title": "Starboard",
-  "subtitle": "Izceciet labakos zinojumus, vai rakstot zvaiagznitu reakcijas dediketa kanala.",
+  "subtitle": "Izceliet labākos ziņojumus, vācot zvaigznīšu reakcijas īpašā kanālā.",
   "tabs": {
-    "settings": "Iestatijumi",
-    "starredMessages": "Atzimeti zinojumi"
+    "settings": "Iestatījumi",
+    "starredMessages": "Atzīmēti ziņojumi"
   },
   "settings": {
-    "title": "Starboard konfiguracija",
-    "channelId": "Starboard kanals",
-    "channelIdDesc": "Kanals, kura tiek publiceti atzimeti zinojumi.",
-    "starEmoji": "Zvaiagznites emodzijs",
-    "starEmojiDesc": "Emodzijs, ko izmanto zinojumu atzimesanai. Noklusetais ir zvaiagznites emodzijs.",
-    "threshold": "Zvaiagzniisu slieksnis",
-    "thresholdDesc": "Minimalais reakciju skaits, lai zinojums tiktu publicets starboard.",
-    "selfStar": "Sevis atzimesana",
-    "selfStarDesc": "Atlaujiet zinojumu autoriem atzimet savus pasu zinojumus.",
-    "nsfwAllowed": "NSFW atlauts",
-    "nsfwAllowedDesc": "Atlaujiet zinojumiem no NSFW kanaliem paradities starboard.",
-    "ignoredChannels": "Ignoretie kanali",
-    "ignoredChannelsDesc": "Zinojumi no siem kanaliem nekad neparadisies starboard."
+    "title": "Starboard konfigurācija",
+    "channelId": "Starboard kanāls",
+    "channelIdDesc": "Kanāls, kurā tiek publicēti atzīmēti ziņojumi.",
+    "starEmoji": "Zvaigznītes emodzijs",
+    "starEmojiDesc": "Emodzijs, ko izmanto ziņojumu atzīmēšanai. Noklusētais ir zvaigznītes emodzijs.",
+    "threshold": "Zvaigznīšu slieksnis",
+    "thresholdDesc": "Minimālais reakciju skaits, lai ziņojums tiktu publicēts starboard.",
+    "selfStar": "Sevis atzīmēšana",
+    "selfStarDesc": "Atļaujiet ziņojumu autoriem atzīmēt savus pašu ziņojumus.",
+    "nsfwAllowed": "NSFW atļauts",
+    "nsfwAllowedDesc": "Atļaujiet ziņojumiem no NSFW kanāliem parādīties starboard.",
+    "ignoredChannels": "Ignorētie kanāli",
+    "ignoredChannelsDesc": "Ziņojumi no šiem kanāliem nekad neparādīsies starboard."
   },
   "messages": {
     "table": {
-      "original": "Originalais zinojums",
-      "stars": "Zvaiagznites",
-      "channel": "Kanals",
+      "original": "Oriģinālais ziņojums",
+      "stars": "Zvaigznītes",
+      "channel": "Kanāls",
       "date": "Datums",
       "author": "Autors"
     },
-    "noMessages": "Nav atziimetu zinojumu."
+    "noMessages": "Nav atzīmētu ziņojumu."
   },
   "toast": {
-    "saved": "Starboard iestatijumi saglabati",
-    "saveFailed": "Neizdevas saglabar starboard iestatijumus"
+    "saved": "Starboard iestatījumi saglabāti",
+    "saveFailed": "Neizdevās saglabāt starboard iestatījumus"
   },
   "actions": {
-    "save": "Saglabar",
-    "saving": "Saglaba..."
+    "save": "Saglabāt",
+    "saving": "Saglabā..."
   }
 }

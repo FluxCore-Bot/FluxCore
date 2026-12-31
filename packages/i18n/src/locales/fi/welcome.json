@@ -23,7 +23,7 @@
     "description": "Lähetä viesti kun jäsen poistuu palvelimelta."
   },
   "farewellImage": {
-    "title": "Hyvästelyuva",
+    "title": "Hyvästelykuva",
     "description": "Luo mukautettu hyvästelykortti kun jäsen poistuu."
   },
   "dm": {

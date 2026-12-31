@@ -1,23 +1,23 @@
 {
-  "title": "Seguranca",
-  "subtitle": "Configure a protecao anti-raid e as definicoes de seguranca do servidor.",
+  "title": "Segurança",
+  "subtitle": "Configure a proteção anti-raid e as definições de segurança do servidor.",
   "antiRaid": {
-    "title": "Protecao anti-raid",
-    "description": "Ative a detecao e resposta automatica a raids coordenados, contas suspeitas e acoes destrutivas."
+    "title": "Proteção anti-raid",
+    "description": "Ative a deteção e resposta automática a raids coordenados, contas suspeitas e ações destrutivas."
   },
   "sections": {
     "antiNuke": "Anti-Nuke",
     "events": "Eventos"
   },
   "joinRate": {
-    "title": "Detecao de taxa de entrada",
+    "title": "Deteção de taxa de entrada",
     "description": "Detetar entradas em massa monitorizando a taxa de novos membros.",
     "threshold": "Limiar de entradas",
-    "thresholdHint": "Numero de entradas para acionar a detecao",
+    "thresholdHint": "Número de entradas para acionar a deteção",
     "window": "Janela de tempo (segundos)",
-    "windowHint": "Janela na qual as entradas sao contadas",
-    "action": "Acao ao detetar",
-    "actionHint": "Acao a tomar com membros suspeitos de raid",
+    "windowHint": "Janela na qual as entradas são contadas",
+    "action": "Ação ao detetar",
+    "actionHint": "Ação a tomar com membros suspeitos de raid",
     "actions": {
       "ban": "Banir",
       "kick": "Expulsar",
@@ -27,34 +27,34 @@
   },
   "accountAge": {
     "title": "Filtro de idade da conta",
-    "description": "Sancionar automaticamente contas mais novas que uma idade minima. Defina como 0 para desativar.",
-    "minAge": "Idade minima da conta (dias)",
-    "minAgeHint": "0 = desativado. Contas mais novas serao sancionadas.",
-    "action": "Acao"
+    "description": "Sancionar automaticamente contas mais novas que uma idade mínima. Defina como 0 para desativar.",
+    "minAge": "Idade mínima da conta (dias)",
+    "minAgeHint": "0 = desativado. Contas mais novas serão sancionadas.",
+    "action": "Ação"
   },
   "antiNuke": {
-    "title": "Protecao Anti-Nuke",
-    "description": "Detetar eliminacoes em massa de canais/cargos e colocar em quarentena o utilizador responsavel removendo todos os seus cargos.",
-    "threshold": "Limiar de eliminacao",
-    "thresholdHint": "Numero de eliminacoes em 10 segundos para acionar a quarentena"
+    "title": "Proteção Anti-Nuke",
+    "description": "Detetar eliminações em massa de canais/cargos e colocar em quarentena o utilizador responsável removendo todos os seus cargos.",
+    "threshold": "Limiar de eliminação",
+    "thresholdHint": "Número de eliminações em 10 segundos para acionar a quarentena"
   },
   "lockdown": {
-    "title": "Bloqueio automatico em caso de raid",
-    "description": "Bloquear automaticamente todos os canais quando um raid e detetado.",
-    "whitelistedRolesHint": "Membros com estes cargos estarao isentos da detecao de raid.",
+    "title": "Bloqueio automático em caso de raid",
+    "description": "Bloquear automaticamente todos os canais quando um raid é detetado.",
+    "whitelistedRolesHint": "Membros com estes cargos estarão isentos da deteção de raid.",
     "disableButton": "Desativar bloqueio",
     "active": "Bloqueio ativo",
     "liftDesc": "Os membros podem voltar a escrever. Isto repõe Enviar mensagens para @everyone em todos os canais de texto, incluindo os que bloqueou manualmente."
   },
   "events": {
     "title": "Eventos de raid recentes",
-    "empty": "Ainda sem eventos de raid registados. Os eventos aparecerao aqui quando a detecao de raid for acionada.",
+    "empty": "Ainda sem eventos de raid registados. Os eventos aparecerão aqui quando a deteção de raid for acionada.",
     "accountAgeLabel": "Idade da conta: {{days}}d",
     "table": {
       "type": "Tipo",
-      "description": "Descricao",
+      "description": "Descrição",
       "time": "Hora",
-      "action": "Acao tomada"
+      "action": "Ação tomada"
     },
     "failed": "O bot não conseguiu fazer isto. Verifique o cargo e as permissões dele."
   },
@@ -65,18 +65,18 @@
     "lockdown": "Bloqueio",
     "massJoin": "Entrada em massa",
     "suspiciousAccounts": "Contas suspeitas",
-    "channelDeletion": "Eliminacao de canais",
-    "roleDeletion": "Eliminacao de cargos",
+    "channelDeletion": "Eliminação de canais",
+    "roleDeletion": "Eliminação de cargos",
     "massBan": "Ban em massa"
   },
   "pagination": {
     "previous": "Anterior",
     "next": "Seguinte",
-    "page": "Pagina {{current}} de {{total}}"
+    "page": "Página {{current}} de {{total}}"
   },
   "toast": {
-    "saved": "Configuracao anti-raid guardada",
-    "saveFailed": "Falha ao guardar a configuracao",
+    "saved": "Configuração anti-raid guardada",
+    "saveFailed": "Falha ao guardar a configuração",
     "lockdownEnabled": "Bloqueio do servidor ativado",
     "lockdownDisabled": "Bloqueio do servidor desativado",
     "lockdownFailed": "Falha ao alternar o bloqueio"

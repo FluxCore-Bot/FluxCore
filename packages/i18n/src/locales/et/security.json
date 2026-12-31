@@ -34,7 +34,7 @@
   },
   "antiNuke": {
     "title": "Nuke-kaitse",
-    "description": "Tuvasta massilised kanalite/rollide kustutamised ja karantini vastutav kasutaja, eemaldades kõik tema rollid.",
+    "description": "Tuvasta massilised kanalite/rollide kustutamised ja pane vastutav kasutaja karantiini, eemaldades kõik tema rollid.",
     "threshold": "Kustutamise lävi",
     "thresholdHint": "Kustutamiste arv 10 sekundi jooksul karantiini käivitamiseks"
   },

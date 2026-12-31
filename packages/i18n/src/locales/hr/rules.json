@@ -61,7 +61,7 @@
     "welcomeMessageDesc": "Pozdravite nove članove prilagođenom porukom u kanalu",
     "autoRole": "Automatska uloga",
     "autoRoleDesc": "Automatski dodijelite ulogu kada se član pridružuje",
-    "logDeleted": "Zapisi obrisane poruke",
+    "logDeleted": "Zapiši obrisane poruke",
     "logDeletedDesc": "Pošaljite podatke o obrisanim porukama u kanal za zapise",
     "boostThankYou": "Zahvala za pojačanje",
     "boostThankYouDesc": "Pošaljite DM zahvale korisnicima koji pojačaju poslužitelj",

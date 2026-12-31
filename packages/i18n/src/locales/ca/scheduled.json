@@ -1,6 +1,6 @@
 {
   "title": "Missatges programats",
-  "subtitle": "Crea missatges recurrents publicats automaticament segons horaris configurables.",
+  "subtitle": "Crea missatges recurrents publicats automàticament segons horaris configurables.",
   "stats": {
     "totalMessages": "Total de missatges",
     "active": "Actius"
@@ -21,18 +21,18 @@
     "channel": "Canal",
     "schedulePreset": "Plantilla d'horari",
     "cronExpression": "Expressió Cron",
-    "timezone": "Zona horaria",
+    "timezone": "Zona horària",
     "messageContent": "Contingut del missatge",
     "text": "Text",
     "embed": "Embed",
     "enabled": "Activat",
-    "enabledDesc": "Si aquest missatge programat esta actiu."
+    "enabledDesc": "Si aquest missatge programat està actiu."
   },
   "cronPresets": {
     "everyHour": "Cada hora",
     "every6Hours": "Cada 6 hores",
-    "daily9am": "Diariament a les 9 del mati",
-    "dailyMidnight": "Diariament a mitjanit",
+    "daily9am": "Diàriament a les 9 del matí",
+    "dailyMidnight": "Diàriament a mitjanit",
     "weeklyMonday": "Setmanalment el dilluns",
     "monthly1st": "Mensualment el dia 1",
     "custom": "Personalitzat"
@@ -41,7 +41,7 @@
     "title": "Títol",
     "description": "Descripció",
     "color": "Color (hex)",
-    "footer": "Peu de pagina",
+    "footer": "Peu de pàgina",
     "thumbnail": "URL de la miniatura",
     "image": "URL de la imatge"
   },
@@ -57,13 +57,13 @@
   },
   "empty": {
     "title": "Encara no hi ha missatges programats",
-    "description": "Crea un missatge programat per publicar contingut automaticament de forma recurrent.",
+    "description": "Crea un missatge programat per publicar contingut automàticament de forma recurrent.",
     "createButton": "Crear missatge"
   },
   "pagination": {
     "previous": "Anterior",
-    "next": "Seguent",
-    "page": "Pagina {{page}} de {{total}}"
+    "next": "Següent",
+    "page": "Pàgina {{page}} de {{total}}"
   },
   "actions": {
     "newMessage": "Nou missatge",
@@ -74,12 +74,12 @@
     "cancel": "Cancel·lar"
   },
   "validation": {
-    "nameRequired": "El nom del missatge es obligatori",
-    "channelRequired": "El canal es obligatori"
+    "nameRequired": "El nom del missatge és obligatori",
+    "channelRequired": "El canal és obligatori"
   },
   "cronPreview": {
     "nextRuns": "Properes execucions"
   },
-  "characters": "{{count}}/2000 caracters",
+  "characters": "{{count}}/2000 caràcters",
   "never": "Mai"
 }

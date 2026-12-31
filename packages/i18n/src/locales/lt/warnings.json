@@ -1,12 +1,12 @@
 {
-  "title": "Ispejimai",
-  "subtitle": "Sekite ir valdykite nariu ispejimus su automatiniu eskalavimo.",
+  "title": "Įspėjimai",
+  "subtitle": "Sekite ir valdykite narių įspėjimus su automatiniu eskalavimu.",
   "stats": {
-    "totalWarnings": "Viso ispejimu",
-    "escalationRules": "Eskalavimo taisykles"
+    "totalWarnings": "Viso įspėjimų",
+    "escalationRules": "Eskalavimo taisyklės"
   },
   "tabs": {
-    "warnings": "Ispejimu zurnalas",
+    "warnings": "Įspėjimų žurnalas",
     "escalation": "Eskalavimas",
     "settings": "Nustatymai"
   },
@@ -14,52 +14,52 @@
     "id": "ID",
     "user": "Naudotojas",
     "moderator": "Moderatorius",
-    "reason": "Priezastis",
+    "reason": "Priežastis",
     "date": "Data"
   },
   "pagination": {
     "previous": "Ankstesnis",
     "next": "Kitas",
-    "page": "Puslapis {{page}} is {{total}} ({{count}} viso)"
+    "page": "Puslapis {{page}} iš {{total}} ({{count}} viso)"
   },
-  "loading": "Kraunami ispejimai...",
-  "noWarnings": "Ispejimu nerasta.",
+  "loading": "Kraunami įspėjimai...",
+  "noWarnings": "Įspėjimų nerasta.",
   "toast": {
-    "warningRemoved": "Ispejimas pasalintas",
-    "warningsFailed": "Nepavyko istrinti ispejimo",
-    "allCleared": "Visi ispejimai istrinti naudotojui",
-    "clearFailed": "Nepavyko istrinti ispejimu",
-    "thresholdAdded": "Bausmes riba prideta",
-    "thresholdFailed": "Nepavyko prideti bausmes",
-    "thresholdRemoved": "Bausme pasalinta",
-    "removeFailed": "Nepavyko pasalinti bausmes",
+    "warningRemoved": "Įspėjimas pašalintas",
+    "warningsFailed": "Nepavyko ištrinti įspėjimo",
+    "allCleared": "Visi įspėjimai ištrinti naudotojui",
+    "clearFailed": "Nepavyko ištrinti įspėjimų",
+    "thresholdAdded": "Bausmės riba pridėta",
+    "thresholdFailed": "Nepavyko pridėti bausmės",
+    "thresholdRemoved": "Bausmė pašalinta",
+    "removeFailed": "Nepavyko pašalinti bausmės",
     "settingFailed": "Nepavyko atnaujinti nustatymo",
-    "thresholdInvalid": "Riba turi buti teigiamas skaicius"
+    "thresholdInvalid": "Riba turi būti teigiamas skaičius"
   },
   "escalation": {
-    "title": "Bausniu eskalavimas",
-    "description": "Konfigurukite automatinius veiksmus, kai naudotojas pasiekia tam tikra ispejimu skaiciu.",
+    "title": "Bausmių eskalavimas",
+    "description": "Konfigūruokite automatinius veiksmus, kai naudotojas pasiekia tam tikrą įspėjimų skaičių.",
     "threshold": "Riba",
     "action": "Veiksmas",
-    "duration": "Trukme",
-    "noRules": "Eskalavimo taisykliu nera.",
-    "addRule": "Prideti eskalavimo taisykle",
-    "addButton": "Prideti taisykle",
-    "warnings": "{{count}} ispejimu",
+    "duration": "Trukmė",
+    "noRules": "Eskalavimo taisyklių nėra.",
+    "addRule": "Pridėti eskalavimo taisyklę",
+    "addButton": "Pridėti taisyklę",
+    "warnings": "{{count}} įspėjimų",
     "min": "{{count}} min",
     "timeout": "Laikinas nutildymas",
-    "kick": "Ismetimas",
+    "kick": "Išmetimas",
     "ban": "Draudimas",
-    "durationLabel": "Trukme (sekundes)",
+    "durationLabel": "Trukmė (sekundės)",
     "thresholdPlaceholder": "pvz. 3",
     "durationPlaceholder": "pvz. 3600"
   },
   "settings": {
-    "title": "Ispejimu nustatymai",
-    "dmOnWarn": "Pranesimas apie ispejima",
-    "dmOnWarnDesc": "Siusti privatia zinute naudotojui, kai jis gauna ispejima.",
-    "requireReason": "Privaloma priezastis",
-    "requireReasonDesc": "Moderatoriai privalo nurodyti priezasti issduodant ispejima."
+    "title": "Įspėjimų nustatymai",
+    "dmOnWarn": "Pranešimas apie įspėjimą",
+    "dmOnWarnDesc": "Siųsti privačią žinutę naudotojui, kai jis gauna įspėjimą.",
+    "requireReason": "Privaloma priežastis",
+    "requireReasonDesc": "Moderatoriai privalo nurodyti priežastį, išduodami įspėjimą."
   },
   "noWarningsDesc": "Įspėjimų dar neskirta",
   "confirmDelete": "Ar tikrai norite ištrinti šį elementą? Šio veiksmo negalima atšaukti.",

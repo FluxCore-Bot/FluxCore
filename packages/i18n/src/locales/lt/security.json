@@ -1,84 +1,84 @@
 {
   "title": "Saugumas",
-  "subtitle": "Konfigurukite apsauga nuo uzpuolimu ir serverio saugumo nustatymus.",
+  "subtitle": "Konfigūruokite apsaugą nuo užpuolimų ir serverio saugumo nustatymus.",
   "antiRaid": {
-    "title": "Apsauga nuo uzpuolimu",
-    "description": "Ijunkite automatini aptikima ir atsaka i koordinuotus uzpuolimus, itartinas paskyras ir destruktyvius veiksmus."
+    "title": "Apsauga nuo užpuolimų",
+    "description": "Įjunkite automatinį aptikimą ir atsaką į koordinuotus užpuolimus, įtartinas paskyras ir destruktyvius veiksmus."
   },
   "sections": {
     "antiNuke": "Anti-Nuke",
-    "events": "Ivykiai"
+    "events": "Įvykiai"
   },
   "joinRate": {
-    "title": "Prisijungimu greicio aptikimas",
-    "description": "Aptikite masinius prisijungimus stebedami nauju nariu greiti.",
-    "threshold": "Prisijungimu riba",
-    "thresholdHint": "Prisijungimu skaicius aptikimui suaktyvinti",
-    "window": "Laiko langas (sekundes)",
+    "title": "Prisijungimų greičio aptikimas",
+    "description": "Aptikite masinius prisijungimus stebėdami naujų narių greitį.",
+    "threshold": "Prisijungimų riba",
+    "thresholdHint": "Prisijungimų skaičius aptikimui suaktyvinti",
+    "window": "Laiko langas (sekundės)",
     "windowHint": "Langas, kuriame skaičiuojami prisijungimai",
     "action": "Veiksmas aptikus",
-    "actionHint": "Veiksmas, kuris bus atliktas su itartinais uzpuolimo nariais",
+    "actionHint": "Veiksmas, kuris bus atliktas su įtartinais užpuolimo nariais",
     "actions": {
       "ban": "Draudimas",
-      "kick": "Ismetimas",
+      "kick": "Išmetimas",
       "timeout": "Laikinas nutildymas",
-      "lockdown": "Uzrakinimas"
+      "lockdown": "Užrakinimas"
     }
   },
   "accountAge": {
-    "title": "Paskyros amziaus filtras",
-    "description": "Automatiskai imkites veiksmu su paskyromis, kurios yra jaunesnes nei minimalus amzius. Nustatykite 0, kad isjungtumete.",
-    "minAge": "Minimalus paskyros amzius (dienos)",
-    "minAgeHint": "0 = isjungta. Paskyros jaunesnes uz si bus apdorotos.",
+    "title": "Paskyros amžiaus filtras",
+    "description": "Automatiškai imkitės veiksmų su paskyromis, kurios yra jaunesnės nei minimalus amžius. Nustatykite 0, kad išjungtumėte.",
+    "minAge": "Minimalus paskyros amžius (dienos)",
+    "minAgeHint": "0 = išjungta. Paskyros jaunesnės už šį bus apdorotos.",
     "action": "Veiksmas"
   },
   "antiNuke": {
     "title": "Anti-Nuke apsauga",
-    "description": "Aptikite masini kanalu/roliu trinima ir izoliuokite atsakinga naudotoja pasalindami visas jo roles.",
-    "threshold": "Trinimu riba",
-    "thresholdHint": "Trinimu skaicius per 10 sekundziu izoliacijos suaktyvinimui"
+    "description": "Aptikite masinį kanalų/rolių trynimą ir izoliuokite atsakingą naudotoją pašalindami visas jo roles.",
+    "threshold": "Trynimų riba",
+    "thresholdHint": "Trynimų skaičius per 10 sekundžių izoliacijos suaktyvinimui"
   },
   "lockdown": {
-    "title": "Automatinis uzrakinimas uzpuolimo metu",
-    "description": "Automatiskai uzrakinkite visus kanalus, kai aptinkamas uzpuolimas.",
-    "whitelistedRolesHint": "Nariai su siomis rolemis bus isklyčiami is uzpuolimo aptikimo.",
-    "disableButton": "Isjungti uzrakinima",
-    "active": "Uzrakinimas aktyvus",
+    "title": "Automatinis užrakinimas užpuolimo metu",
+    "description": "Automatiškai užrakinkite visus kanalus, kai aptinkamas užpuolimas.",
+    "whitelistedRolesHint": "Nariai su šiomis rolėmis nebus įtraukiami į užpuolimo aptikimą.",
+    "disableButton": "Išjungti užrakinimą",
+    "active": "Užrakinimas aktyvus",
     "liftDesc": "Nariai vėl galės rašyti. Tai atkuria @everyone žinučių siuntimo leidimą visuose tekstiniuose kanaluose, taip pat ir jūsų užrakintuose."
   },
   "events": {
-    "title": "Naujausios uzpuolimo ivykiai",
-    "empty": "Uzpuolimo ivykiu neuzregistruota. Ivykiai pasirodys cia, kai suveiks uzpuolimo aptikimas.",
-    "accountAgeLabel": "Paskyros amzius: {{days}}d",
+    "title": "Naujausi užpuolimo įvykiai",
+    "empty": "Užpuolimo įvykių neužregistruota. Įvykiai pasirodys čia, kai suveiks užpuolimo aptikimas.",
+    "accountAgeLabel": "Paskyros amžius: {{days}}d",
     "table": {
       "type": "Tipas",
-      "description": "Aprasymas",
+      "description": "Aprašymas",
       "time": "Laikas",
       "action": "Atliktas veiksmas"
     },
     "failed": "Botas negalėjo to padaryti. Patikrinkite jo rolę ir leidimus."
   },
   "raidEventTypes": {
-    "join_spike": "Prisijungimu suolis",
-    "account_age": "Paskyros amzius",
+    "join_spike": "Prisijungimų šuolis",
+    "account_age": "Paskyros amžius",
     "nuke_attempt": "Naikinimo bandymas",
-    "lockdown": "Uzrakinimas",
+    "lockdown": "Užrakinimas",
     "massJoin": "Masinis prisijungimas",
-    "suspiciousAccounts": "Itartinos paskyros",
-    "channelDeletion": "Kanalu trinimas",
-    "roleDeletion": "Roliu trinimas",
+    "suspiciousAccounts": "Įtartinos paskyros",
+    "channelDeletion": "Kanalų trynimas",
+    "roleDeletion": "Rolių trynimas",
     "massBan": "Masinis draudimas"
   },
   "pagination": {
     "previous": "Ankstesnis",
     "next": "Kitas",
-    "page": "Puslapis {{current}} is {{total}}"
+    "page": "Puslapis {{current}} iš {{total}}"
   },
   "toast": {
-    "saved": "Apsaugos nuo uzpuolimu konfiguracija issaugota",
-    "saveFailed": "Nepavyko issaugoti konfiguracijos",
-    "lockdownEnabled": "Serverio uzrakinimas ijungtas",
-    "lockdownDisabled": "Serverio uzrakinimas isjungtas",
-    "lockdownFailed": "Nepavyko perjungti uzrakinimo"
+    "saved": "Apsaugos nuo užpuolimų konfigūracija išsaugota",
+    "saveFailed": "Nepavyko išsaugoti konfigūracijos",
+    "lockdownEnabled": "Serverio užrakinimas įjungtas",
+    "lockdownDisabled": "Serverio užrakinimas išjungtas",
+    "lockdownFailed": "Nepavyko perjungti užrakinimo"
   }
 }

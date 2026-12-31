@@ -1,6 +1,6 @@
 {
   "title": "Prijedlozi",
-  "subtitle": "Omogucite clanovima da salju ideje i glasaju o njima. Upravljajte statusom i povratnim informacijama.",
+  "subtitle": "Omogućite članovima da šalju ideje i glasaju o njima. Upravljajte statusom i povratnim informacijama.",
   "stats": {
     "totalSuggestions": "Ukupno prijedloga",
     "systemStatus": "Status sustava",
@@ -15,7 +15,7 @@
   "filter": {
     "filterByStatus": "Filtriraj po statusu",
     "all": "Sve",
-    "pending": "Na cekanju",
+    "pending": "Na čekanju",
     "approved": "Odobreno",
     "rejected": "Odbijeno",
     "implemented": "Implementirano"
@@ -23,7 +23,7 @@
   "table": {
     "id": "ID",
     "author": "Autor",
-    "content": "Sadrzaj",
+    "content": "Sadržaj",
     "status": "Status",
     "votes": "Glasovi",
     "date": "Datum"
@@ -31,9 +31,9 @@
   "actions": {
     "approve": "Odobri",
     "reject": "Odbij",
-    "implement": "Oznaci kao implementirano",
+    "implement": "Označi kao implementirano",
     "consider": "Razmotri",
-    "delete": "Obrisi"
+    "delete": "Obriši"
   },
   "settings": {
     "channel": "Kanal za prijedloge",
@@ -48,18 +48,18 @@
   "toast": {
     "approved": "Prijedlog odobren",
     "rejected": "Prijedlog odbijen",
-    "implemented": "Prijedlog oznacen kao implementiran",
-    "considered": "Prijedlog oznacen kao u razmatranju",
+    "implemented": "Prijedlog označen kao implementiran",
+    "considered": "Prijedlog označen kao u razmatranju",
     "deleted": "Prijedlog obrisan",
-    "actionFailed": "Azuriranje prijedloga nije uspjelo",
+    "actionFailed": "Ažuriranje prijedloga nije uspjelo",
     "settingsSaved": "Postavke prijedloga spremljene",
     "settingsFailed": "Spremanje postavki prijedloga nije uspjelo"
   },
   "empty": "Nema prijedloga.",
-  "loading": "Ucitavanje prijedloga...",
+  "loading": "Učitavanje prijedloga...",
   "pagination": {
     "previous": "Prethodna",
-    "next": "Sljedeca",
+    "next": "Sljedeća",
     "page": "Stranica {{page}} od {{total}}"
   },
   "confirmDelete": "Jeste li sigurni da želite obrisati ovaj prijedlog? Ova radnja se ne može poništiti.",

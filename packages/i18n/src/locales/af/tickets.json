@@ -4,7 +4,7 @@
   "stats": {
     "totalTickets": "Totale Kaartjies",
     "open": "Oop",
-    "claimed": "Geeis",
+    "claimed": "Geëis",
     "panels": "Panele"
   },
   "tabs": {
@@ -22,7 +22,7 @@
   },
   "statuses": {
     "open": "Oop",
-    "claimed": "Geeis",
+    "claimed": "Geëis",
     "closed": "Gesluit"
   },
   "panelBuilder": {
@@ -37,7 +37,7 @@
     "transcriptChannel": "Transkripsiekanaal",
     "transcriptChannelDesc": "Kanaal waar kaartjietranskripsies gestoor word by sluiting.",
     "maxTicketsPerUser": "Maks Kaartjies per Gebruiker",
-    "maxTicketsPerUserDesc": "Maksimum aantal oop kaartjies wat 'n enkele gebruiker kan he.",
+    "maxTicketsPerUserDesc": "Maksimum aantal oop kaartjies wat 'n enkele gebruiker kan hê.",
     "staffRolesPlaceholder": "Personeelrolle",
     "namingFormatHint": "Veranderlikes: {number} (met voorloopnulle), {username}",
     "autoClose": "Sluit outomaties ná (ure)",

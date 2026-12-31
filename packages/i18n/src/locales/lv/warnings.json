@@ -1,65 +1,65 @@
 {
-  "title": "Bridinajumi",
-  "subtitle": "Sekojiet un parvaldiet dalibnieku bridinajumus ar automatisku eskalaciju.",
+  "title": "Brīdinājumi",
+  "subtitle": "Sekojiet un pārvaldiet dalībnieku brīdinājumus ar automātisku eskalāciju.",
   "stats": {
-    "totalWarnings": "Kopejie bridinajumi",
-    "escalationRules": "Eskalacijas noteikumi"
+    "totalWarnings": "Kopējie brīdinājumi",
+    "escalationRules": "Eskalācijas noteikumi"
   },
   "tabs": {
-    "warnings": "Bridinajumu zurnals",
-    "escalation": "Eskalacija",
-    "settings": "Iestatijumi"
+    "warnings": "Brīdinājumu žurnāls",
+    "escalation": "Eskalācija",
+    "settings": "Iestatījumi"
   },
   "table": {
     "id": "ID",
-    "user": "Lietotajs",
+    "user": "Lietotājs",
     "moderator": "Moderators",
     "reason": "Iemesls",
     "date": "Datums"
   },
   "pagination": {
-    "previous": "Iepriekssejais",
-    "next": "Nakamais",
-    "page": "Lapa {{page}} no {{total}} ({{count}} kopaa)"
+    "previous": "Iepriekšējais",
+    "next": "Nākamais",
+    "page": "Lapa {{page}} no {{total}} ({{count}} kopā)"
   },
-  "loading": "Iellade bridinajumus...",
-  "noWarnings": "Bridinajumi nav atrasti.",
+  "loading": "Ielādē brīdinājumus...",
+  "noWarnings": "Brīdinājumi nav atrasti.",
   "toast": {
-    "warningRemoved": "Bridinajums nonems",
-    "warningsFailed": "Neizdevas dzest bridinajumu",
-    "allCleared": "Visi bridinajumi dzesti lietotajam",
-    "clearFailed": "Neizdevas dzest bridinajumus",
+    "warningRemoved": "Brīdinājums noņemts",
+    "warningsFailed": "Neizdevās dzēst brīdinājumu",
+    "allCleared": "Visi brīdinājumi dzēsti lietotājam",
+    "clearFailed": "Neizdevās dzēst brīdinājumus",
     "thresholdAdded": "Soda slieksnis pievienots",
-    "thresholdFailed": "Neizdevas pievienot sodu",
-    "thresholdRemoved": "Sods nonems",
-    "removeFailed": "Neizdevas nonemt sodu",
-    "settingFailed": "Neizdevas atjaunot iestatijumu",
-    "thresholdInvalid": "Slieksniam jabut pozitivam skaitlim"
+    "thresholdFailed": "Neizdevās pievienot sodu",
+    "thresholdRemoved": "Sods noņemts",
+    "removeFailed": "Neizdevās noņemt sodu",
+    "settingFailed": "Neizdevās atjaunot iestatījumu",
+    "thresholdInvalid": "Slieksnim jābūt pozitīvam skaitlim"
   },
   "escalation": {
-    "title": "Sodu eskalacija",
-    "description": "Konfigurejiet automatiskas darbibas, kad lietotajs sasniedz noteiktu bridinajumu skaitu.",
+    "title": "Sodu eskalācija",
+    "description": "Konfigurējiet automātiskas darbības, kad lietotājs sasniedz noteiktu brīdinājumu skaitu.",
     "threshold": "Slieksnis",
-    "action": "Darbiba",
+    "action": "Darbība",
     "duration": "Ilgums",
-    "noRules": "Eskalacijas noteikumi nav konfiguret.",
-    "addRule": "Pievienot eskalacijas noteikumu",
+    "noRules": "Eskalācijas noteikumi nav konfigurēti.",
+    "addRule": "Pievienot eskalācijas noteikumu",
     "addButton": "Pievienot noteikumu",
-    "warnings": "{{count}} bridinajumi",
+    "warnings": "{{count}} brīdinājumi",
     "min": "{{count}} min",
     "timeout": "Noildze",
-    "kick": "Izraidisana",
+    "kick": "Izraidīšana",
     "ban": "Aizliegums",
     "durationLabel": "Ilgums (sekundes)",
     "thresholdPlaceholder": "piem. 3",
     "durationPlaceholder": "piem. 3600"
   },
   "settings": {
-    "title": "Bridinajumu iestatijumi",
-    "dmOnWarn": "Zinojums par bridinajumu",
-    "dmOnWarnDesc": "Suutit lietotajam privatu zinojumu, kad vins sanem bridinajumu.",
-    "requireReason": "Obligats iemesls",
-    "requireReasonDesc": "Moderatoriem jabut noraditam iemeslam, izssniedzot bridinajumu."
+    "title": "Brīdinājumu iestatījumi",
+    "dmOnWarn": "Ziņojums par brīdinājumu",
+    "dmOnWarnDesc": "Sūtīt lietotājam privātu ziņojumu, kad viņš saņem brīdinājumu.",
+    "requireReason": "Obligāts iemesls",
+    "requireReasonDesc": "Moderatoriem jānorāda iemesls, izsniedzot brīdinājumu."
   },
   "noWarningsDesc": "Vēl nav izteikts neviens brīdinājums",
   "confirmDelete": "Vai tiešām vēlaties dzēst šo vienumu? Šo darbību nevar atsaukt.",

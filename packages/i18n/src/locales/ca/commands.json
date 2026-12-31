@@ -1,6 +1,6 @@
 {
   "title": "Comandes personalitzades",
-  "subtitle": "Crea respostes automatiques i comandes amb prefix activades per missatges.",
+  "subtitle": "Crea respostes automàtiques i comandes amb prefix activades per missatges.",
   "stats": {
     "totalCommands": "Total de comandes",
     "enabled": "Activades",
@@ -20,7 +20,7 @@
   "triggerTypes": {
     "command": "!comanda",
     "keyword": "Paraula clau",
-    "startsWith": "Comenca amb",
+    "startsWith": "Comença amb",
     "regex": "Regex",
     "prefixCommand": "Comanda amb prefix (!nom)",
     "keywordContains": "Paraula clau (conté)"
@@ -42,9 +42,9 @@
   "options": {
     "cooldown": "Temps d'espera (segons)",
     "enabled": "Activada",
-    "enabledDesc": "Si aquesta comanda esta activa",
+    "enabledDesc": "Si aquesta comanda està activa",
     "deleteTrigger": "Eliminar missatge activador",
-    "deleteTriggerDesc": "Elimina automaticament el missatge que ha activat aquesta comanda.",
+    "deleteTriggerDesc": "Elimina automàticament el missatge que ha activat aquesta comanda.",
     "dmResponse": "Resposta per DM",
     "dmResponseDesc": "Envia la resposta com a missatge directe en lloc del canal."
   },
@@ -98,7 +98,7 @@
     "embed": "Embed"
   },
   "validation": {
-    "nameRequired": "El nom de la comanda es obligatori"
+    "nameRequired": "El nom de la comanda és obligatori"
   },
   "triggerPrefix": "Activador: !{{name}}",
   "confirmDelete": "Segur que vols eliminar aquesta comanda? Aquesta acció no es pot desfer."

@@ -46,7 +46,7 @@
     "deleteTrigger": "Triggerbericht verwijderen",
     "deleteTriggerDesc": "Verwijder automatisch het bericht dat dit commando heeft geactiveerd.",
     "dmResponse": "DM-reactie",
-    "dmResponseDesc": "Stuur de reactie als een directe berichtgeving in plaats van in het kanaal."
+    "dmResponseDesc": "Stuur de reactie als een direct bericht in plaats van in het kanaal."
   },
   "restrictions": {
     "title": "Beperkingen",

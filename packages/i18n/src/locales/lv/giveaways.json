@@ -1,50 +1,50 @@
 {
   "title": "Izlozes",
-  "subtitle": "Riekojiet izlozes ar pielgojiamu ilgumu, dalibas prasibam un uzvaretraja izveeli.",
+  "subtitle": "Rīkojiet izlozes ar pielāgojamu ilgumu, dalības prasībām un uzvarētāja izvēli.",
   "stats": {
-    "activeGiveaways": "Aktivaas izlozes",
-    "pastGiveaways": "Ieprieksejas izlozes"
+    "activeGiveaways": "Aktīvās izlozes",
+    "pastGiveaways": "Iepriekšējās izlozes"
   },
   "table": {
     "prize": "Balva",
-    "winners": "Uzvaretaji",
-    "entries": "Daliibnieki",
-    "endsIn": "Beidzas pec",
+    "winners": "Uzvarētāji",
+    "entries": "Dalībnieki",
+    "endsIn": "Beidzas pēc",
     "status": "Statuss"
   },
   "statuses": {
-    "active": "Aktiva",
+    "active": "Aktīva",
     "ended": "Beigusies",
     "cancelled": "Atcelta"
   },
   "actions": {
     "create": "Izveidot izlozi",
-    "edit": "Rediget",
+    "edit": "Rediģēt",
     "end": "Beigt",
-    "reroll": "Paarizvielet",
-    "delete": "Dzest"
+    "reroll": "Pārizvēlēt",
+    "delete": "Dzēst"
   },
   "form": {
     "prize": "Balva",
-    "winnersCount": "Uzvaretaju skaits",
+    "winnersCount": "Uzvarētāju skaits",
     "duration": "Ilgums",
-    "channel": "Kanals",
-    "requiredRole": "Nepieciesama loma"
+    "channel": "Kanāls",
+    "requiredRole": "Nepieciešama loma"
   },
   "toast": {
     "created": "Izloze izveidota",
-    "createFailed": "Neizdevas izveidot izlozi",
+    "createFailed": "Neizdevās izveidot izlozi",
     "updated": "Izloze atjaunota",
-    "updateFailed": "Neizdevas atjaunot izlozi",
+    "updateFailed": "Neizdevās atjaunot izlozi",
     "ended": "Izloze beigusies",
-    "endFailed": "Neizdevas beigt izlozi",
-    "rerolled": "Uzvaretaji paarizveletii",
-    "rerollFailed": "Neizdevas paarizvielet uzvaretajus",
-    "deleted": "Izloze dzesta",
-    "deleteFailed": "Neizdevas dzest izlozi"
+    "endFailed": "Neizdevās beigt izlozi",
+    "rerolled": "Uzvarētāji pārizvēlēti",
+    "rerollFailed": "Neizdevās pārizvēlēt uzvarētājus",
+    "deleted": "Izloze dzēsta",
+    "deleteFailed": "Neizdevās dzēst izlozi"
   },
-  "empty": "Izlozu nav. Izveidojiet vienu, lai saaktu.",
-  "loading": "Iellade izlozes...",
+  "empty": "Izložu nav. Izveidojiet vienu, lai sāktu.",
+  "loading": "Ielādē izlozes...",
   "rerollTitle": "Izlozēt jaunus {{prize}} uzvarētājus?",
   "rerollDesc": "Tas aizstāj pašreizējos uzvarētājus un paziņo jaunos Discord."
 }

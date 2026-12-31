@@ -1,13 +1,13 @@
 {
   "auth": {
-    "notAuthenticated": "Non authentifie",
-    "sessionExpired": "Session expiree"
+    "notAuthenticated": "Non authentifié",
+    "sessionExpired": "Session expirée"
   },
   "permissions": {
     "noGuildPermission": "Aucune permission pour ce serveur",
     "botNotInGuild": "Le bot n'est pas dans ce serveur",
     "insufficientPermissions": "Permissions insuffisantes",
-    "permissionsNotResolved": "Permissions non resolues"
+    "permissionsNotResolved": "Permissions non résolues"
   },
   "validation": {
     "invalidFormat": "Format invalide pour {{field}}",
@@ -15,14 +15,14 @@
   },
   "resources": {
     "notFound": "Introuvable",
-    "alreadyExists": "{{resource}} existe deja",
+    "alreadyExists": "{{resource}} existe déjà",
     "limitReached": "Maximum de {{max}} {{resource}} par serveur",
-    "createFailed": "Echec de la creation de {{resource}}",
-    "updateFailed": "Echec de la mise a jour de {{resource}}",
-    "deleteFailed": "Echec de la suppression de {{resource}}"
+    "createFailed": "Échec de la création de {{resource}}",
+    "updateFailed": "Échec de la mise à jour de {{resource}}",
+    "deleteFailed": "Échec de la suppression de {{resource}}"
   },
   "server": {
-    "rateLimited": "Trop de requetes. Veuillez reessayer plus tard."
+    "rateLimited": "Trop de requêtes. Veuillez réessayer plus tard."
   },
   "bot": {
     "unreachable": "Le bot n'a pas répondu. Vérifiez Discord, puis réessayez.",

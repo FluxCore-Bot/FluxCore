@@ -1,44 +1,44 @@
 {
-  "title": "Dobrodoslica i oprostaj",
-  "subtitle": "Konfigurirajte poruke dobrodoslice i oprostaja, slike i automatske uloge.",
+  "title": "Dobrodošlica i oproštaj",
+  "subtitle": "Konfigurirajte poruke dobrodošlice i oproštaja, slike i automatske uloge.",
   "tabs": {
-    "welcome": "Dobrodoslica",
-    "welcomeImage": "Slika dobrodoslice",
-    "farewell": "Oprostaj",
-    "farewellImage": "Slika oprostaja",
-    "dm": "Privatna poruka dobrodoslice",
+    "welcome": "Dobrodošlica",
+    "welcomeImage": "Slika dobrodošlice",
+    "farewell": "Oproštaj",
+    "farewellImage": "Slika oproštaja",
+    "dm": "Privatna poruka dobrodošlice",
     "autorole": "Automatska uloga"
   },
   "welcome": {
-    "title": "Poruka dobrodoslice",
-    "description": "Posaljite prilagodeni embed kada se novi clan pridruzuje.",
+    "title": "Poruka dobrodošlice",
+    "description": "Pošaljite prilagođeni embed kada se novi član pridružuje.",
     "embedBuilder": "Graditelj embeda"
   },
   "welcomeImage": {
-    "title": "Slika dobrodoslice",
-    "description": "Generirajte prilagodenu slikovnu karticu s avatarom clana kada se pridruzuje."
+    "title": "Slika dobrodošlice",
+    "description": "Generirajte prilagođenu slikovnu karticu s avatarom člana kada se pridružuje."
   },
   "farewell": {
-    "title": "Poruka oprostaja",
-    "description": "Posaljite poruku kada clan napusti posluzitelj."
+    "title": "Poruka oproštaja",
+    "description": "Pošaljite poruku kada član napusti poslužitelj."
   },
   "farewellImage": {
-    "title": "Slika oprostaja",
-    "description": "Generirajte prilagodenu oprostajnu karticu kada clan napusti."
+    "title": "Slika oproštaja",
+    "description": "Generirajte prilagođenu oproštajnu karticu kada član napusti."
   },
   "dm": {
-    "title": "Privatna poruka dobrodoslice",
-    "description": "Posaljite privatnu poruku novim clanovima. Tiho ce propasti ako su privatne poruke onemogucene."
+    "title": "Privatna poruka dobrodošlice",
+    "description": "Pošaljite privatnu poruku novim članovima. Tiho će propasti ako su privatne poruke onemogućene."
   },
   "autorole": {
     "title": "Automatska uloga",
-    "description": "Automatski dodijelite uloge novim clanovima kada se pridruzuju. Botovi su iskljuceni. Bot mora imati ulogu viseg ranga od ovdje navedenih uloga."
+    "description": "Automatski dodijelite uloge novim članovima kada se pridružuju. Botovi su isključeni. Bot mora imati ulogu višeg ranga od ovdje navedenih uloga."
   },
   "embed": {
     "title": "Naslov",
     "description": "Opis",
     "color": "Boja (hex)",
-    "footer": "Podnozje",
+    "footer": "Podnožje",
     "thumbnail": "URL slike za prikaz",
     "image": "URL slike",
     "variables": "Varijable:",
@@ -142,10 +142,10 @@
       "starter": "Klasičan centriran raspored. Čist i univerzalan, odgovara svakom poslužitelju."
     }
   },
-  "sendTest": "Posalji testnu poruku",
+  "sendTest": "Pošalji testnu poruku",
   "sending": "Slanje...",
   "toast": {
-    "saved": "Konfiguracija dobrodoslice spremljena",
+    "saved": "Konfiguracija dobrodošlice spremljena",
     "saveFailed": "Spremanje konfiguracije nije uspjelo",
     "testSent": "Testna poruka poslana",
     "testFailed": "Slanje testne poruke nije uspjelo"

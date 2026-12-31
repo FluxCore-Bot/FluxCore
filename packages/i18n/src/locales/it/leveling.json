@@ -89,7 +89,7 @@
     "exclusionUpdated": "Esclusioni salvate",
     "exclusionFailed": "Impossibile salvare le esclusioni",
     "levelValidation": "Il livello deve essere compreso tra 1 e 100",
-    "roleIdRequired": "L'ID del ruolo e obbligatorio",
+    "roleIdRequired": "L'ID del ruolo è obbligatorio",
     "multiplierIdRequired": "L'ID e il valore del moltiplicatore sono obbligatori",
     "multiplierRange": "Il moltiplicatore deve essere compreso tra 0 e 10"
   },

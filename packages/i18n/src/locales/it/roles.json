@@ -13,7 +13,7 @@
   "table": {
     "name": "Nome",
     "type": "Tipo",
-    "mode": "Modalita",
+    "mode": "Modalità",
     "roles": "Ruoli",
     "status": "Stato"
   },
@@ -44,7 +44,7 @@
     "name": "Nome",
     "namePlaceholder": "es. Ruoli colore",
     "type": "Tipo",
-    "mode": "Modalita",
+    "mode": "Modalità",
     "channel": "Canale",
     "minRoles": "Ruoli minimi",
     "minRolesPlaceholder": "0",
@@ -52,7 +52,7 @@
     "maxRolesPlaceholder": "Tutti",
     "embedSection": "Embed",
     "embedTitle": "Titolo",
-    "embedTitlePlaceholder": "Titolo del pannello (predefinito e il nome del pannello)",
+    "embedTitlePlaceholder": "Titolo del pannello (predefinito è il nome del pannello)",
     "embedDescription": "Descrizione",
     "embedDescriptionPlaceholder": "Testo di descrizione",
     "rolesCount": "Ruoli ({{count}}/25)",
@@ -94,8 +94,8 @@
     "deleteFailed": "Impossibile eliminare il pannello",
     "deployed": "Pannello ruoli pubblicato nel canale",
     "deployFailed": "Impossibile inviare il pannello",
-    "nameRequired": "Il nome del pannello e obbligatorio",
-    "channelRequired": "Il canale e obbligatorio",
+    "nameRequired": "Il nome del pannello è obbligatorio",
+    "channelRequired": "Il canale è obbligatorio",
     "maxRolesReached": "Massimo 25 ruoli per pannello",
     "roleRequired": "Scegli un ruolo per ogni voce."
   },

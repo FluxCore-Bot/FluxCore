@@ -1,6 +1,6 @@
 {
   "title": "Upozorenja",
-  "subtitle": "Pratite i upravljajte upozorenjima clanova s automatskom eskalacijom.",
+  "subtitle": "Pratite i upravljajte upozorenjima članova s automatskom eskalacijom.",
   "stats": {
     "totalWarnings": "Ukupno upozorenja",
     "escalationRules": "Pravila eskalacije"
@@ -19,11 +19,11 @@
   },
   "pagination": {
     "previous": "Prethodna",
-    "next": "Sljedeca",
+    "next": "Sljedeća",
     "page": "Stranica {{page}} od {{total}} ({{count}} ukupno)"
   },
-  "loading": "Ucitavanje upozorenja...",
-  "noWarnings": "Nisu pronadena upozorenja.",
+  "loading": "Učitavanje upozorenja...",
+  "noWarnings": "Nisu pronađena upozorenja.",
   "toast": {
     "warningRemoved": "Upozorenje uklonjeno",
     "warningsFailed": "Brisanje upozorenja nije uspjelo",
@@ -33,12 +33,12 @@
     "thresholdFailed": "Dodavanje kazne nije uspjelo",
     "thresholdRemoved": "Kazna uklonjena",
     "removeFailed": "Uklanjanje kazne nije uspjelo",
-    "settingFailed": "Azuriranje postavke nije uspjelo",
+    "settingFailed": "Ažuriranje postavke nije uspjelo",
     "thresholdInvalid": "Prag mora biti pozitivan broj"
   },
   "escalation": {
     "title": "Eskalacija kazni",
-    "description": "Konfigurirajte automatske radnje kada korisnik dosegne odredeni broj upozorenja.",
+    "description": "Konfigurirajte automatske radnje kada korisnik dosegne određeni broj upozorenja.",
     "threshold": "Prag",
     "action": "Radnja",
     "duration": "Trajanje",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Postavke upozorenja",
     "dmOnWarn": "Poruka pri upozorenju",
-    "dmOnWarnDesc": "Posaljite korisniku privatnu poruku kada primi upozorenje.",
+    "dmOnWarnDesc": "Pošaljite korisniku privatnu poruku kada primi upozorenje.",
     "requireReason": "Obavezan razlog",
     "requireReasonDesc": "Moderatori moraju navesti razlog prilikom izdavanja upozorenja."
   },

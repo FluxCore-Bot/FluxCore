@@ -1,8 +1,8 @@
 {
-  "title": "Suplanuotos zinutes",
-  "subtitle": "Kurkite pasikartojanciai automatiskai skelbiamas zinutes pagal konfigurujamus grafikus.",
+  "title": "Suplanuotos žinutės",
+  "subtitle": "Kurkite pasikartojančiai automatiškai skelbiamas žinutes pagal konfigūruojamus grafikus.",
   "stats": {
-    "totalMessages": "Viso zinuciu",
+    "totalMessages": "Viso žinučių",
     "active": "Aktyvios"
   },
   "table": {
@@ -10,76 +10,76 @@
     "channel": "Kanalas",
     "schedule": "Grafikas",
     "nextRun": "Kitas paleidimas",
-    "status": "Busena"
+    "status": "Būsena"
   },
   "dialog": {
-    "editTitle": "Redaguoti suplanuota zinute",
-    "createTitle": "Nauja suplanuota zinute"
+    "editTitle": "Redaguoti suplanuotą žinutę",
+    "createTitle": "Nauja suplanuota žinutė"
   },
   "form": {
     "name": "Pavadinimas",
     "channel": "Kanalas",
-    "schedulePreset": "Grafiko sablonas",
-    "cronExpression": "Cron israiska",
+    "schedulePreset": "Grafiko šablonas",
+    "cronExpression": "Cron išraiška",
     "timezone": "Laiko zona",
-    "messageContent": "Zinutes turinys",
+    "messageContent": "Žinutės turinys",
     "text": "Tekstas",
     "embed": "Embed",
-    "enabled": "Ijungta",
-    "enabledDesc": "Ar si suplanuota zinute yra aktyvi."
+    "enabled": "Įjungta",
+    "enabledDesc": "Ar ši suplanuota žinutė yra aktyvi."
   },
   "cronPresets": {
-    "everyHour": "Kas valanda",
+    "everyHour": "Kas valandą",
     "every6Hours": "Kas 6 valandas",
     "daily9am": "Kasdien 9:00",
-    "dailyMidnight": "Kasdien vidurnakti",
-    "weeklyMonday": "Kas savaite pirmadieni",
-    "monthly1st": "Kas menesi 1 diena",
+    "dailyMidnight": "Kasdien vidurnaktį",
+    "weeklyMonday": "Kas savaitę pirmadienį",
+    "monthly1st": "Kas mėnesį 1 dieną",
     "custom": "Pasirinktinis"
   },
   "embed": {
     "title": "Pavadinimas",
-    "description": "Aprasymas",
+    "description": "Aprašymas",
     "color": "Spalva (hex)",
-    "footer": "Porastine",
-    "thumbnail": "Miniatiuros URL",
-    "image": "Paveikslelo URL"
+    "footer": "Poraštinė",
+    "thumbnail": "Miniatiūros URL",
+    "image": "Paveikslėlio URL"
   },
   "toast": {
-    "created": "Suplanuota zinute sukurta",
-    "createFailed": "Nepavyko sukurti suplanuotos zinutes",
-    "updated": "Suplanuota zinute atnaujinta",
-    "updateFailed": "Nepavyko atnaujinti suplanuotos zinutes",
-    "deleted": "Suplanuota zinute istrinta",
-    "deleteFailed": "Nepavyko istrinti suplanuotos zinutes",
-    "testSent": "Testine zinute issiusta",
-    "testFailed": "Nepavyko issiusti testines zinutes"
+    "created": "Suplanuota žinutė sukurta",
+    "createFailed": "Nepavyko sukurti suplanuotos žinutės",
+    "updated": "Suplanuota žinutė atnaujinta",
+    "updateFailed": "Nepavyko atnaujinti suplanuotos žinutės",
+    "deleted": "Suplanuota žinutė ištrinta",
+    "deleteFailed": "Nepavyko ištrinti suplanuotos žinutės",
+    "testSent": "Testinė žinutė išsiųsta",
+    "testFailed": "Nepavyko išsiųsti testinės žinutės"
   },
   "empty": {
-    "title": "Nera suplanuotu zinuciu",
-    "description": "Sukurkite suplanuota zinute automatiniam turinio skelbimui pasikartojanciai.",
-    "createButton": "Sukurti zinute"
+    "title": "Nėra suplanuotų žinučių",
+    "description": "Sukurkite suplanuotą žinutę automatiniam turinio skelbimui pasikartojančiai.",
+    "createButton": "Sukurti žinutę"
   },
   "pagination": {
     "previous": "Ankstesnis",
     "next": "Kitas",
-    "page": "Puslapis {{page}} is {{total}}"
+    "page": "Puslapis {{page}} iš {{total}}"
   },
   "actions": {
-    "newMessage": "Nauja zinute",
+    "newMessage": "Nauja žinutė",
     "testSend": "Testinis siuntimas",
     "edit": "Redaguoti",
-    "delete": "Istrinti",
-    "save": "Issaugoti",
-    "cancel": "Atsaukti"
+    "delete": "Ištrinti",
+    "save": "Išsaugoti",
+    "cancel": "Atšaukti"
   },
   "validation": {
-    "nameRequired": "Zinutes pavadinimas privalomas",
+    "nameRequired": "Žinutės pavadinimas privalomas",
     "channelRequired": "Kanalas privalomas"
   },
   "cronPreview": {
     "nextRuns": "Kiti paleidimai"
   },
-  "characters": "{{count}}/2000 simboliu",
+  "characters": "{{count}}/2000 simbolių",
   "never": "Niekada"
 }

@@ -4,25 +4,25 @@
     "sessionExpired": "Sesija je istekla"
   },
   "permissions": {
-    "noGuildPermission": "Nemate dozvolu za ovaj posluzitelj",
-    "botNotInGuild": "Bot nije na ovom posluzitelju",
+    "noGuildPermission": "Nemate dozvolu za ovaj poslužitelj",
+    "botNotInGuild": "Bot nije na ovom poslužitelju",
     "insufficientPermissions": "Nedovoljne dozvole",
-    "permissionsNotResolved": "Dozvole nisu razrijesene"
+    "permissionsNotResolved": "Dozvole nisu razriješene"
   },
   "validation": {
     "invalidFormat": "Neispravan format za {{field}}",
     "emptyMessage": "Najprije nešto napišite. Prazna poruka ne može se poslati."
   },
   "resources": {
-    "notFound": "Nije pronadeno",
-    "alreadyExists": "{{resource}} vec postoji",
-    "limitReached": "Maksimalno {{max}} {{resource}} po posluzitelju",
+    "notFound": "Nije pronađeno",
+    "alreadyExists": "{{resource}} već postoji",
+    "limitReached": "Maksimalno {{max}} {{resource}} po poslužitelju",
     "createFailed": "Stvaranje {{resource}} nije uspjelo",
-    "updateFailed": "Azuriranje {{resource}} nije uspjelo",
+    "updateFailed": "Ažuriranje {{resource}} nije uspjelo",
     "deleteFailed": "Brisanje {{resource}} nije uspjelo"
   },
   "server": {
-    "rateLimited": "Previse zahtjeva. Pokusajte ponovo kasnije."
+    "rateLimited": "Previše zahtjeva. Pokušajte ponovo kasnije."
   },
   "bot": {
     "unreachable": "Bot nije odgovorio. Provjerite Discord pa pokušajte ponovo.",

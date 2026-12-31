@@ -1,24 +1,24 @@
 {
-  "title": "Ierosinajumi",
-  "subtitle": "Laujiet dalibniekiem iesniegt idejas un balsot par tam. Parvaldiet statusu un atsauksmes.",
+  "title": "Ierosinājumi",
+  "subtitle": "Ļaujiet dalībniekiem iesniegt idejas un balsot par tām. Pārvaldiet statusu un atsauksmes.",
   "stats": {
-    "totalSuggestions": "Kopejie ierosinajumi",
-    "systemStatus": "Sistemas statuss",
+    "totalSuggestions": "Kopējie ierosinājumi",
+    "systemStatus": "Sistēmas statuss",
     "channel": {
-      "notSet": "Kanals nav iestatits"
+      "notSet": "Kanāls nav iestatīts"
     }
   },
   "tabs": {
-    "suggestions": "Ierosinajumi",
-    "settings": "Iestatijumi"
+    "suggestions": "Ierosinājumi",
+    "settings": "Iestatījumi"
   },
   "filter": {
-    "filterByStatus": "Filtret pec statusa",
+    "filterByStatus": "Filtrēt pēc statusa",
     "all": "Visi",
-    "pending": "Gaidoss",
-    "approved": "Apstiprindats",
-    "rejected": "Noraidits",
-    "implemented": "Ievietss"
+    "pending": "Gaidošs",
+    "approved": "Apstiprināts",
+    "rejected": "Noraidīts",
+    "implemented": "Ieviests"
   },
   "table": {
     "id": "ID",
@@ -29,37 +29,37 @@
     "date": "Datums"
   },
   "actions": {
-    "approve": "Apstiprint",
-    "reject": "Noraiddet",
-    "implement": "Atzimmeet ka ieviests",
-    "consider": "Apsvert",
-    "delete": "Dzest"
+    "approve": "Apstiprināt",
+    "reject": "Noraidīt",
+    "implement": "Atzīmēt kā ieviestu",
+    "consider": "Apsvērt",
+    "delete": "Dzēst"
   },
   "settings": {
-    "channel": "Ierosinajumu kanals",
-    "channelDesc": "Kanals, kura tiek publiceti ierosinajumi balsosanai.",
-    "autoThread": "Automatiski izveidot pavedienu",
-    "autoThreadDesc": "Automatiski izveidot diskusijas pavedienu katram jaunam ierosinajumam.",
-    "dmOnStatusChange": "Zinojums par statusa mainu",
-    "dmOnStatusChangeDesc": "Informet autoru privataa zinojuma, kad vina ierosinajuma statuss mainas.",
+    "channel": "Ierosinājumu kanāls",
+    "channelDesc": "Kanāls, kurā tiek publicēti ierosinājumi balsošanai.",
+    "autoThread": "Automātiski izveidot pavedienu",
+    "autoThreadDesc": "Automātiski izveidot diskusijas pavedienu katram jaunam ierosinājumam.",
+    "dmOnStatusChange": "Ziņojums par statusa maiņu",
+    "dmOnStatusChangeDesc": "Informēt autoru privātā ziņojumā, kad viņa ierosinājuma statuss mainās.",
     "anonymousMode": "Anonīmais režīms",
     "anonymousModeDesc": "Slēpt to dalībnieku identitāti, kuri iesniedz ierosinājumus."
   },
   "toast": {
-    "approved": "Ierosinajums apstiprindats",
-    "rejected": "Ierosinajums noraidits",
-    "implemented": "Ierosinajums atzimets ka ieviests",
-    "considered": "Ierosinajums atzimets ka apsverams",
-    "deleted": "Ierosinajums dzests",
-    "actionFailed": "Neizdevas atjaunot ierosinajumu",
-    "settingsSaved": "Ierosinajumu iestatijumi saglabati",
-    "settingsFailed": "Neizdevas saglabar ierosinajumu iestatijumus"
+    "approved": "Ierosinājums apstiprināts",
+    "rejected": "Ierosinājums noraidīts",
+    "implemented": "Ierosinājums atzīmēts kā ieviests",
+    "considered": "Ierosinājums atzīmēts kā apsverams",
+    "deleted": "Ierosinājums dzēsts",
+    "actionFailed": "Neizdevās atjaunot ierosinājumu",
+    "settingsSaved": "Ierosinājumu iestatījumi saglabāti",
+    "settingsFailed": "Neizdevās saglabāt ierosinājumu iestatījumus"
   },
-  "empty": "Ierosinajumu nav.",
-  "loading": "Iellade ierosinajumus...",
+  "empty": "Ierosinājumu nav.",
+  "loading": "Ielādē ierosinājumus...",
   "pagination": {
-    "previous": "Iepriekssejais",
-    "next": "Nakamais",
+    "previous": "Iepriekšējais",
+    "next": "Nākamais",
     "page": "Lapa {{page}} no {{total}}"
   },
   "confirmDelete": "Vai tiešām vēlaties dzēst šo ierosinājumu? Šo darbību nevar atsaukt.",

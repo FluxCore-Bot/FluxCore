@@ -1,47 +1,47 @@
 {
   "hero": {
-    "titleLine1": "Viss vienaa",
+    "titleLine1": "Viss vienā",
     "titleLine2": "Discord botu ietvars",
     "subtitle": "Moderēšana, pieteikumi, līmeņi, automatizācija un vēl vairāk. Viens bots un viens panelis visam jūsu serverim."
   },
   "cta": {
     "addToServer": "Pievienot serverim",
-    "openDashboard": "Atveart vadibas paneli",
-    "exploreFeatures": "Izpetit iespejas"
+    "openDashboard": "Atvērt vadības paneli",
+    "exploreFeatures": "Izpētīt iespējas"
   },
   "stats": {
-    "modules": "Moduli",
+    "modules": "Moduļi",
     "languages": "Valodas",
     "triggers": "Automatizācijas trigeri",
     "actions": "Automatizācijas darbības"
   },
   "features": {
-    "label": "Iespejas",
-    "title": "Viss, kas nepieciessams jasu serverim",
-    "subtitle": "Modulars riku komplekts, veidots kopienam, kas prasa uzticamibu, elastibu un kontroli.",
+    "label": "Iespējas",
+    "title": "Viss, kas nepieciešams jūsu serverim",
+    "subtitle": "Modulārs rīku komplekts, veidots kopienām, kas prasa uzticamību, elastību un kontroli.",
     "automation": {
-      "title": "Automatizacijas noteikumi",
-      "description": "Izveidojiet sarezgitas notikumos balstitas darbu pllusmas bez koda. Ja-si-tad-ta trigeri ar {{triggers}} notikumu tipiem un {{actions}} darbibu tipiem."
+      "title": "Automatizācijas noteikumi",
+      "description": "Izveidojiet sarežģītas, notikumos balstītas darbplūsmas bez koda. „Ja šis, tad tas” trigeri ar {{triggers}} notikumu tipiem un {{actions}} darbību tipiem."
     },
     "tempVoice": {
       "title": "TempVoice",
-      "description": "Dinamiska balss kanalu parvaldiba. Automatiska izveide ar pielgotam nosaukumu veidnem, atlaujaam un tirisanu."
+      "description": "Dinamiska balss kanālu pārvaldība. Automātiska izveide ar pielāgotām nosaukumu veidnēm, atļaujām un tīrīšanu."
     },
     "moderation": {
-      "title": "Moderacija",
-      "description": "Parskatiet un parvaldiet moderacijas gadijumus, konfigurejiet sodu iestatijumus."
+      "title": "Moderācija",
+      "description": "Pārskatiet un pārvaldiet moderācijas gadījumus, konfigurējiet sodu iestatījumus."
     },
     "warnings": {
-      "title": "Bridinajumi",
-      "description": "Sekojiet un parvaldiet dalibnieku bridinajumus ar automatisku eskalaciju."
+      "title": "Brīdinājumi",
+      "description": "Sekojiet un pārvaldiet dalībnieku brīdinājumus ar automātisku eskalāciju."
     },
     "tickets": {
-      "title": "Bilesu sistema",
-      "description": "Izveidojiet atbalsta bilesu panelus un parvaldiet atvertas biletes no vadibas panela."
+      "title": "Biļešu sistēma",
+      "description": "Izveidojiet atbalsta biļešu paneļus un pārvaldiet atvērtas biļetes no vadības paneļa."
     },
     "security": {
-      "title": "Drosiba",
-      "description": "Konfigurejiet aizsardzibu pret uzbrukumiem un servera drosibas iestatijumus."
+      "title": "Drošība",
+      "description": "Konfigurējiet aizsardzību pret uzbrukumiem un servera drošības iestatījumus."
     },
     "logs": {
       "title": "Žurnāls",
@@ -49,23 +49,23 @@
     },
     "welcome": {
       "title": "Sveiciens un atvadas",
-      "description": "Konfigurejiet sveicinasanas un atvadu zinojumus, attealus un automatiskas lomas."
+      "description": "Konfigurējiet sveicināšanas un atvadu ziņojumus, attēlus un automātiskas lomas."
     },
     "roles": {
-      "title": "Lomu paneli",
-      "description": "Izveidojiet pasobligtas lomu panelus, izmantojot pogas, nolaizamos sarakstus vai reakcijas."
+      "title": "Lomu paneļi",
+      "description": "Izveidojiet pašapkalpošanās lomu paneļus, izmantojot pogas, nolaižamos sarakstus vai reakcijas."
     },
     "leveling": {
-      "title": "Limenu sistema",
-      "description": "Konfigurejiet XP pelnesanu, limena paaugstinasanas pazinojumus, lomu atliidzibas un reizinataajus."
+      "title": "Līmeņu sistēma",
+      "description": "Konfigurējiet XP pelnīšanu, līmeņa paaugstināšanas paziņojumus, lomu atlīdzības un reizinātājus."
     },
     "giveaways": {
       "title": "Izlozes",
-      "description": "Riekojiet izlozes ar pielgojiamu ilgumu, dalibas prasibam un uzvaretraja izveeli."
+      "description": "Rīkojiet izlozes ar pielāgojamu ilgumu, dalības prasībām un uzvarētāja izvēli."
     },
     "permissions": {
-      "title": "Lomas un atlaujas",
-      "description": "Kontrolejiet, kas var piekluut un parvalddit katru vadibas panela moduli."
+      "title": "Lomas un atļaujas",
+      "description": "Kontrolējiet, kas var piekļūt katram vadības paneļa modulim un to pārvaldīt."
     }
   },
   "ctaSection": {
@@ -76,7 +76,7 @@
     "brand": "FluxCore",
     "copyright": "© {{year}} FluxCore",
     "links": {
-      "documentation": "Dokumentacija"
+      "documentation": "Dokumentācija"
     }
   }
 }

@@ -18,7 +18,7 @@
     "pending": "Hangende",
     "approved": "Goedgekeur",
     "rejected": "Afgekeur",
-    "implemented": "Geimplementeer"
+    "implemented": "Geïmplementeer"
   },
   "table": {
     "id": "ID",
@@ -31,7 +31,7 @@
   "actions": {
     "approve": "Keur Goed",
     "reject": "Keur Af",
-    "implement": "Merk as Geimplementeer",
+    "implement": "Merk as Geïmplementeer",
     "consider": "Oorweeg",
     "delete": "Verwyder"
   },
@@ -48,7 +48,7 @@
   "toast": {
     "approved": "Voorstel goedgekeur",
     "rejected": "Voorstel afgekeur",
-    "implemented": "Voorstel as geimplementeer gemerk",
+    "implemented": "Voorstel as geïmplementeer gemerk",
     "considered": "Voorstel as onder oorweging gemerk",
     "deleted": "Voorstel verwyder",
     "actionFailed": "Kon nie voorstel bywerk nie",

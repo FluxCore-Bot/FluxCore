@@ -132,7 +132,7 @@
   },
   "confirm": {
     "deleteTitle": "Verwyder rol \"{{name}}\"?",
-    "deleteMessage": "Dit sal die rol verwyder en alle lede onttoewy. Hierdie aksie kan nie ongedaan gemaak word nie."
+    "deleteMessage": "Dit sal die rol verwyder en dit van alle lede wegneem. Hierdie aksie kan nie ongedaan gemaak word nie."
   },
   "deleteButton": {
     "delete": "Verwyder"

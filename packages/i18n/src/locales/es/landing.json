@@ -10,7 +10,7 @@
     "exploreFeatures": "Explorar funciones"
   },
   "stats": {
-    "modules": "Modulos",
+    "modules": "Módulos",
     "languages": "Idiomas",
     "triggers": "Activadores de automatización",
     "actions": "Acciones de automatización"
@@ -18,22 +18,22 @@
   "features": {
     "label": "Funcionalidades",
     "title": "Todo lo que tu servidor necesita",
-    "subtitle": "Un kit de herramientas modular disenado para comunidades que exigen fiabilidad, flexibilidad y control.",
+    "subtitle": "Un kit de herramientas modular diseñado para comunidades que exigen fiabilidad, flexibilidad y control.",
     "automation": {
-      "title": "Reglas de automatizacion",
-      "description": "Crea flujos de trabajo complejos basados en eventos sin codigo. Disparadores si-esto-entonces-aquello con {{triggers}} tipos de eventos y {{actions}} tipos de acciones."
+      "title": "Reglas de automatización",
+      "description": "Crea flujos de trabajo complejos basados en eventos sin código. Disparadores si-esto-entonces-aquello con {{triggers}} tipos de eventos y {{actions}} tipos de acciones."
     },
     "tempVoice": {
       "title": "TempVoice",
-      "description": "Gestion dinamica de canales de voz. Creacion automatica con plantillas de nombres personalizados, permisos y limpieza."
+      "description": "Gestión dinámica de canales de voz. Creación automática con plantillas de nombres personalizados, permisos y limpieza."
     },
     "moderation": {
-      "title": "Moderacion",
-      "description": "Consulta y gestiona los casos de moderacion, configura los ajustes de sanciones."
+      "title": "Moderación",
+      "description": "Consulta y gestiona los casos de moderación, configura los ajustes de sanciones."
     },
     "warnings": {
       "title": "Advertencias",
-      "description": "Rastrea y gestiona las advertencias de miembros con escalado automatico."
+      "description": "Rastrea y gestiona las advertencias de miembros con escalado automático."
     },
     "tickets": {
       "title": "Sistema de tickets",
@@ -41,7 +41,7 @@
     },
     "security": {
       "title": "Seguridad",
-      "description": "Configura la proteccion anti-raid y los ajustes de seguridad del servidor."
+      "description": "Configura la protección anti-raid y los ajustes de seguridad del servidor."
     },
     "logs": {
       "title": "Registros",
@@ -49,11 +49,11 @@
     },
     "welcome": {
       "title": "Bienvenida y despedida",
-      "description": "Configura mensajes de bienvenida y despedida, imagenes y roles automaticos."
+      "description": "Configura mensajes de bienvenida y despedida, imágenes y roles automáticos."
     },
     "roles": {
       "title": "Paneles de roles",
-      "description": "Crea paneles de roles autoasignables usando botones, menus desplegables o reacciones."
+      "description": "Crea paneles de roles autoasignables usando botones, menús desplegables o reacciones."
     },
     "leveling": {
       "title": "Sistema de niveles",
@@ -61,22 +61,22 @@
     },
     "giveaways": {
       "title": "Sorteos",
-      "description": "Organiza sorteos con duracion, requisitos de entrada y seleccion de ganadores personalizables."
+      "description": "Organiza sorteos con duración, requisitos de entrada y selección de ganadores personalizables."
     },
     "permissions": {
       "title": "Roles y permisos",
-      "description": "Controla quien puede acceder y gestionar cada modulo del panel."
+      "description": "Controla quién puede acceder y gestionar cada módulo del panel."
     }
   },
   "ctaSection": {
-    "title": "Listo para mejorar tu comunidad?",
+    "title": "¿Listo para mejorar tu comunidad?",
     "subtitle": "Añade el bot, inicia sesión con Discord y elige qué activar."
   },
   "footer": {
     "brand": "FluxCore",
     "copyright": "© {{year}} FluxCore",
     "links": {
-      "documentation": "Documentacion"
+      "documentation": "Documentación"
     }
   }
 }

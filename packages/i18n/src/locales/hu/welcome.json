@@ -16,7 +16,7 @@
   },
   "welcomeImage": {
     "title": "Üdvözlő kép",
-    "description": "Egyéni képet készít a tag avatarjával, amikor csatlakozik."
+    "description": "Egyéni képet készít a tag avatárjával, amikor csatlakozik."
   },
   "farewell": {
     "title": "Búcsúüzenet",

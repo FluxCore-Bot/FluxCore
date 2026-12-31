@@ -17,8 +17,8 @@
     "selfStarDesc": "Permitir aos autores das mensaxes destacar as súas propias mensaxes.",
     "nsfwAllowed": "NSFW Permitido",
     "nsfwAllowedDesc": "Permitir que mensaxes de canles NSFW aparezan no starboard.",
-    "ignoredChannels": "Canles Ignorados",
-    "ignoredChannelsDesc": "As mensaxes destes canles nunca aparecerán no starboard."
+    "ignoredChannels": "Canles Ignoradas",
+    "ignoredChannelsDesc": "As mensaxes destas canles nunca aparecerán no starboard."
   },
   "messages": {
     "table": {
