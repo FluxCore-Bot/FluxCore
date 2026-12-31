@@ -638,18 +638,6 @@ function WorkflowEditorInner({ rule, draft, onClose }: WorkflowEditorProps) {
 
   const content = (
     <div className="fixed inset-0 z-50 flex flex-col bg-surface-lowest">
-      <style>{`
-        .react-flow__edge.selected .react-flow__edge-path,
-        .react-flow__edge:focus .react-flow__edge-path,
-        .react-flow__edge:focus-visible .react-flow__edge-path {
-          stroke: rgba(163, 166, 255, 0.9) !important;
-          stroke-width: 3px !important;
-          filter: drop-shadow(0 0 6px rgba(163, 166, 255, 0.5));
-        }
-        .react-flow__edge.selected .react-flow__edge-interaction {
-          stroke-width: 20px;
-        }
-      `}</style>
       {/* Floating toolbar */}
       <div className="flex flex-wrap items-center gap-2 border-b border-border bg-surface-low/90 px-3 py-2 backdrop-blur-sm sm:gap-3 sm:px-4 sm:py-2.5">
         <Button variant="ghost" size="sm" onClick={requestClose} className="gap-1.5">
@@ -693,7 +681,7 @@ function WorkflowEditorInner({ rule, draft, onClose }: WorkflowEditorProps) {
           </span>
         </div>
 
-        <div className="ms-auto flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2 sm:ms-auto">
           <Button
             variant="ghost"
             size="sm"

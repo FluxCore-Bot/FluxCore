@@ -94,9 +94,9 @@ export function ModerationPage() {
         }
       >
         {showTabs && (
-          <TabsList className="pointer-coarse:h-12">
-            <TabsTrigger className="pointer-coarse:h-10" value="cases">{t("cases")}</TabsTrigger>
-            <TabsTrigger className="pointer-coarse:h-10" value="settings">{t("settings.title")}</TabsTrigger>
+          <TabsList>
+            <TabsTrigger value="cases">{t("cases")}</TabsTrigger>
+            <TabsTrigger value="settings">{t("settings.title")}</TabsTrigger>
           </TabsList>
         )}
         <TabsContent value="cases" className={showTabs ? undefined : "mt-0"}>

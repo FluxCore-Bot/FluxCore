@@ -13,6 +13,27 @@ function parseJson<T>(value: string, fallback: T): T {
   }
 }
 
+/**
+ * Fill in whatever a stored image config is missing. The column's default is
+ * "{}", which parses fine but has no background, avatar or title, and crashed
+ * everything that reads one.
+ */
+export function parseImageSettings(
+  value: string | null,
+  defaults: WelcomeImageSettings,
+): WelcomeImageSettings {
+  const stored = parseJson<Partial<WelcomeImageSettings> | null>(value ?? "{}", null) ?? {};
+  return {
+    ...defaults,
+    ...stored,
+    background: { ...defaults.background, ...stored.background },
+    overlay: { ...defaults.overlay, ...stored.overlay },
+    avatar: { ...defaults.avatar, ...stored.avatar },
+    title: { ...defaults.title, ...stored.title },
+    subtitle: { ...defaults.subtitle, ...stored.subtitle },
+  };
+}
+
 /** Narrow a raw DB value to a MessageStyle, defaulting unknowns to "plain". */
 function toMessageStyle(value: unknown): MessageStyle {
   return value === "embed" ? "embed" : "plain";
@@ -40,13 +61,13 @@ function rowToConfig(row: Record<string, unknown>): WelcomeConfig {
     dmMessage: parseJson<EmbedConfig>(row.dmMessage as string, {}),
     autoRoleIds: parseJson<string[]>(row.autoRoleIds as string, []),
     welcomeImageEnabled: (row.welcomeImageEnabled as boolean) ?? false,
-    welcomeImageConfig: parseJson<WelcomeImageSettings>(
-      (row.welcomeImageConfig as string) ?? "{}",
+    welcomeImageConfig: parseImageSettings(
+      row.welcomeImageConfig as string | null,
       DEFAULT_WELCOME_IMAGE_SETTINGS,
     ),
     farewellImageEnabled: (row.farewellImageEnabled as boolean) ?? false,
-    farewellImageConfig: parseJson<WelcomeImageSettings>(
-      (row.farewellImageConfig as string) ?? "{}",
+    farewellImageConfig: parseImageSettings(
+      row.farewellImageConfig as string | null,
       DEFAULT_FAREWELL_IMAGE_SETTINGS,
     ),
   };
