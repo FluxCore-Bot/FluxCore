@@ -29,7 +29,7 @@ export function LandingHeader() {
           </a>
           <a
             href="/auth/login"
-            className="inline-flex h-9 items-center gap-1.5 rounded-lg bg-accent px-4 text-sm font-semibold text-bg transition-all duration-200 hover:brightness-110 active:scale-[0.98]"
+            className="inline-flex h-9 items-center gap-1.5 rounded-lg bg-accent px-4 text-sm font-semibold text-bg transition duration-200 hover:brightness-110 active:scale-[0.98]"
           >
             {t("cta.openDashboard")}
           </a>

@@ -1,4 +1,4 @@
-import type { MouseEvent, ReactNode } from "react";
+import { useEffect, useRef, type MouseEvent, type ReactNode } from "react";
 import { Button } from "../ui/button";
 import { Table, TableRow } from "../ui/table";
 
@@ -29,8 +29,16 @@ export function openOnClick(onOpen: () => void) {
 
 /** A row that opens its details. It also needs an OpenButton, for the keyboard. */
 export function ListRow({ open, onOpen, children }: OpenProps & { children: ReactNode }) {
+  const row = useRef<HTMLTableRowElement>(null);
+  // Going through items in the panel can lead past the edge of the screen.
+  useEffect(() => {
+    if (!open) return;
+    const still = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    row.current?.scrollIntoView?.({ block: "nearest", behavior: still ? "auto" : "smooth" });
+  }, [open]);
+
   return (
-    <TableRow onClick={openOnClick(onOpen)} className={`cursor-pointer ${open ? "bg-surface-high" : ""}`}>
+    <TableRow ref={row} onClick={openOnClick(onOpen)} className={`cursor-pointer scroll-mt-20 scroll-mb-6 ${open ? "bg-surface-high" : ""}`}>
       {children}
     </TableRow>
   );
@@ -50,6 +58,7 @@ export function OpenButton({ open, onOpen, label, className = "", children }: Op
       size="sm"
       className={`px-2 text-start sm:-ms-2 font-mono text-text-muted ${className}`}
       aria-haspopup="dialog"
+      data-panel-opener=""
       aria-expanded={open}
       aria-label={label}
       onClick={onOpen}

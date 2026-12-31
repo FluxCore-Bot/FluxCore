@@ -3,6 +3,7 @@ import * as DialogPrimitive from "@radix-ui/react-dialog";
 import { X } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { cn } from "../lib/utils";
+import { usePanelExit } from "../components/PanelPresence";
 import { Button } from "./button";
 
 interface SheetProps {
@@ -27,12 +28,19 @@ interface SheetProps {
 export function Sheet({ open, onClose, title, modal = false, wide, controls, children, footer }: SheetProps) {
   const { t } = useTranslation("common");
   const opener = React.useRef<Element | null>(null);
+  const onExited = usePanelExit();
+  // Going through a list from the panel ends at another row than it began, and
+  // closing should leave the user there.
+  React.useEffect(() => {
+    const row = open && document.querySelector('[data-panel-opener][aria-expanded="true"]');
+    if (row) opener.current = row;
+  });
 
   return (
-    <DialogPrimitive.Root open={open} onOpenChange={(next) => !next && onClose()} modal={modal}>
+    <DialogPrimitive.Root open={open && !onExited} onOpenChange={(next) => !next && onClose()} modal={modal}>
       <DialogPrimitive.Portal>
         {modal && (
-          <DialogPrimitive.Overlay className="fixed inset-0 z-50 bg-black/60 data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0" />
+          <DialogPrimitive.Overlay className="fixed inset-0 z-50 bg-black/60 data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=open]:duration-250" />
         )}
         <DialogPrimitive.Content
           aria-describedby={undefined}
@@ -45,13 +53,20 @@ export function Sheet({ open, onClose, title, modal = false, wide, controls, chi
           }}
           onCloseAutoFocus={(event) => {
             event.preventDefault();
+            onExited?.();
+            // By now the user may have moved on to something else.
+            if (document.activeElement !== document.body) return;
             if (opener.current instanceof HTMLElement && opener.current.isConnected) opener.current.focus();
           }}
           className={cn(
-            "fixed inset-e-0 bottom-0 z-50 flex w-full flex-col border-s border-border bg-surface-container text-text shadow-[0_8px_32px_rgba(0,0,0,0.4)] duration-200",
+            "fixed inset-e-0 bottom-0 z-50 flex w-full flex-col border-s border-border bg-surface-container text-text shadow-[0_8px_32px_rgba(0,0,0,0.4)]",
             wide ? "sm:w-2xl" : "sm:w-md",
             modal ? "top-0" : "top-14 z-40",
-            "data-[state=open]:animate-in data-[state=open]:slide-in-from-right-8 data-[state=open]:fade-in-0 rtl:data-[state=open]:slide-in-from-left-8",
+            "data-[state=open]:animate-in data-[state=open]:duration-250 data-[state=open]:ease-arrive data-[state=open]:slide-in-from-right rtl:data-[state=open]:slide-in-from-left",
+            // Not in the way of the next click while it leaves.
+            "data-[state=closed]:pointer-events-none data-[state=closed]:animate-out data-[state=closed]:duration-150 data-[state=closed]:slide-out-to-right rtl:data-[state=closed]:slide-out-to-left",
+            // Solid while it moves, or its text shows through on top of the page's.
+            "motion-reduce:data-[state=open]:fade-in-0 motion-reduce:data-[state=closed]:fade-out-0",
           )}
         >
           <div className="flex items-center gap-1 border-b border-border py-2 ps-5 pe-3">

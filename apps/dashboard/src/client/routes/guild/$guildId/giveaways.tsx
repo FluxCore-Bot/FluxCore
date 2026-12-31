@@ -5,6 +5,7 @@ import { GiveawayCreator } from "../../../features/giveaways/components/Giveaway
 import { GIVEAWAYS_PER_PAGE, GiveawayList } from "../../../features/giveaways/components/GiveawayList";
 import { useGiveaways } from "../../../features/giveaways/hooks/useGiveaways";
 import { usePermissions } from "../../../features/permissions/hooks/usePermissions";
+import { PanelPresence } from "../../../shared/components/PanelPresence";
 import { Icon } from "../../../shared/components/Icon";
 import { PageHeader } from "../../../shared/components/PageHeader";
 import { StatLine } from "../../../shared/components/StatLine";
@@ -60,7 +61,9 @@ export function GiveawaysPage() {
         </TabsContent>
       </Tabs>
 
-      {creating && <GiveawayCreator guildId={guildId} onClose={() => setCreating(false)} />}
+      <PanelPresence>
+        {creating && <GiveawayCreator guildId={guildId} onClose={() => setCreating(false)} />}
+      </PanelPresence>
     </div>
   );
 }

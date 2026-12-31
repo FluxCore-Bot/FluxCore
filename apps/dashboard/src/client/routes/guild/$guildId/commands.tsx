@@ -9,6 +9,7 @@ import {
   useUpdateCustomCommand,
 } from "../../../features/commands/hooks/useCustomCommands";
 import { usePermissions } from "../../../features/permissions/hooks/usePermissions";
+import { PanelPresence } from "../../../shared/components/PanelPresence";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
 import { EmptyState } from "../../../shared/components/EmptyState";
 import { Icon } from "../../../shared/components/Icon";
@@ -167,15 +168,17 @@ export function CommandsPage() {
         </TabsContent>
       </Tabs>
 
-      {editing && (
-        <CommandEditor
-          key={editing === "new" ? "new" : editing.id}
-          guildId={guildId}
-          command={editing === "new" ? null : editing}
-          readOnly={!canManage}
-          onClose={() => setEditing(null)}
-        />
-      )}
+      <PanelPresence>
+        {editing && (
+          <CommandEditor
+            key={editing === "new" ? "new" : editing.id}
+            guildId={guildId}
+            command={editing === "new" ? null : editing}
+            readOnly={!canManage}
+            onClose={() => setEditing(null)}
+          />
+        )}
+      </PanelPresence>
       <ConfirmDialog
         open={deleting !== null}
         onOpenChange={(open) => { if (!open) setDeleting(null); }}

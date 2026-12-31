@@ -26,10 +26,10 @@ export function Sidebar({ guildId, isOpen, onClose }: SidebarProps) {
 
   return (
     <aside
-      className={`fixed inset-s-0 top-14 z-50 flex h-[calc(100dvh-56px)] w-60 flex-col border-e border-border bg-bg p-3 text-sm tracking-tight transition-[translate,visibility] duration-300 lg:visible lg:z-auto lg:translate-x-0 rtl:lg:translate-x-0 ${
+      className={`fixed inset-s-0 top-14 z-50 flex h-[calc(100dvh-56px)] w-60 flex-col border-e border-border bg-bg p-3 text-sm tracking-tight transition-[translate,visibility] ease-arrive lg:visible lg:z-auto lg:translate-x-0 rtl:lg:translate-x-0 ${
         isOpen
-          ? "translate-x-0 rtl:translate-x-0"
-          : "invisible -translate-x-full rtl:translate-x-full"
+          ? "translate-x-0 duration-250 rtl:translate-x-0"
+          : "invisible -translate-x-full duration-150 rtl:translate-x-full"
       }`}
     >
       <div className="flex items-center gap-1">

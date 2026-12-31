@@ -97,6 +97,10 @@
   --radius-lg: 0.25rem;
   --radius-xl: 0.5rem;
   --radius-full: 0.75rem;
+
+  /* ── Motion ── */
+  /* Fast at first, then settling: for anything that arrives. */
+  --ease-arrive: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 /* Anything the browser still draws itself (autofill, scroll corners) is dark. */
@@ -255,6 +259,12 @@ body {
   outline-offset: 2px;
 }
 
+/* Escape turns the ring on for whatever was clicked last, just as it leaves. */
+[role="dialog"][data-state="closed"] :focus-visible {
+  --tw-ring-shadow: 0 0 #0000;
+  outline: none;
+}
+
 /*
  * The command palette's search field opts out of that ring.
  *
@@ -272,15 +282,29 @@ body {
   outline: none;
 }
 
-/* ── Reduced motion preference ── */
+/*
+ * ── Reduced motion preference ──
+ * Nothing travels, grows or loops. Fades and colour changes stay, because they
+ * show that something opened, closed or was accepted.
+ */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
+    transition-property: color, background-color, border-color, opacity, box-shadow !important;
+    scroll-behavior: auto !important;
+    --tw-enter-translate-x: 0 !important;
+    --tw-enter-translate-y: 0 !important;
+    --tw-enter-scale: 1 !important;
+    --tw-exit-translate-x: 0 !important;
+    --tw-exit-translate-y: 0 !important;
+    --tw-exit-scale: 1 !important;
+  }
+  *:not([class*="animate-in"], [class*="animate-out"]),
+  *::before,
+  *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
   }
 }
 

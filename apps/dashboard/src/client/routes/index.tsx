@@ -131,7 +131,7 @@ export function IndexPage() {
                   href={botInfo.inviteUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex h-10 items-center gap-2 rounded-lg bg-accent px-5 text-sm font-semibold text-bg shadow-lg shadow-accent/20 transition-all hover:brightness-110 active:scale-[0.98]"
+                  className="inline-flex h-10 items-center gap-2 rounded-lg bg-accent px-5 text-sm font-semibold text-bg shadow-lg shadow-accent/20 transition hover:brightness-110 active:scale-[0.98]"
                 >
                   <Icon name="add_circle" size={16} />
                   {t("common:sidebar.addToServer")}
@@ -161,7 +161,7 @@ export function IndexPage() {
               href={botInfo.inviteUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-10 items-center gap-2 rounded-lg bg-accent px-5 text-sm font-semibold text-bg shadow-lg shadow-accent/20 transition-all hover:brightness-110 active:scale-[0.98]"
+              className="inline-flex h-10 items-center gap-2 rounded-lg bg-accent px-5 text-sm font-semibold text-bg shadow-lg shadow-accent/20 transition hover:brightness-110 active:scale-[0.98]"
             >
               <Icon name="add_circle" size={16} />
               {t("common:sidebar.addToServer")}

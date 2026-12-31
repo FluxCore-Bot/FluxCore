@@ -39,7 +39,7 @@ export function FeaturesSection() {
           {featureKeys.map((feature) => (
             <div
               key={feature.key}
-              className="group rounded-lg bg-surface-low p-6 transition-all duration-300 hover:bg-surface-high glass-edge"
+              className="group rounded-lg bg-surface-low p-6 transition duration-300 hover:bg-surface-high glass-edge"
             >
               <div className="mb-4 inline-flex rounded-lg bg-accent/10 p-2.5">
                 <Icon name={feature.icon} className="text-accent" size={22} />

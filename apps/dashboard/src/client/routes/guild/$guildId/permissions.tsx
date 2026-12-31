@@ -10,6 +10,7 @@ import {
   usePermissions,
   useUpdateDashboardSettings,
 } from "../../../features/permissions/hooks/usePermissions";
+import { PanelPresence } from "../../../shared/components/PanelPresence";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
 import { EmptyState } from "../../../shared/components/EmptyState";
 import { Icon } from "../../../shared/components/Icon";
@@ -160,16 +161,18 @@ export function PermissionsPage() {
         )}
       </Tabs>
 
-      {creating && (
-        <RoleCreator
-          guildId={guildId}
-          onClose={() => setCreating(false)}
-          onCreated={(role) => {
-            setOpenId(role.id);
-            setCreating(false);
-          }}
-        />
-      )}
+      <PanelPresence>
+        {creating && (
+          <RoleCreator
+            guildId={guildId}
+            onClose={() => setCreating(false)}
+            onCreated={(role) => {
+              setOpenId(role.id);
+              setCreating(false);
+            }}
+          />
+        )}
+      </PanelPresence>
     </div>
   );
 }

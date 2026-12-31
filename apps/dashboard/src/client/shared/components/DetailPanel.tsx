@@ -1,6 +1,7 @@
 import { useState, type ReactNode } from "react";
 import { useTranslation } from "react-i18next";
 import { useMediaQuery } from "../hooks/useMediaQuery";
+import { cn } from "../lib/utils";
 import { Button } from "../ui/button";
 import { Sheet } from "../ui/sheet";
 import { Icon } from "./Icon";
@@ -17,6 +18,12 @@ interface DetailPanelProps<T> {
   children: (item: T) => ReactNode;
 }
 
+/** The next item comes from below and the previous one from above, as in the list. */
+const TRAVEL = {
+  down: "slide-in-from-bottom-3",
+  up: "slide-in-from-top-3",
+};
+
 /** Everything about one row, beside the list it came from. */
 export function DetailPanel<T extends { id: number | string }>({
   item,
@@ -31,7 +38,19 @@ export function DetailPanel<T extends { id: number | string }>({
   const covers = useMediaQuery("(max-width: 1023px)");
   // Keep the item on screen while the panel closes.
   const [shown, setShown] = useState(item);
-  if (item && item !== shown) setShown(item);
+  const [open, setOpen] = useState(item !== undefined);
+  const [travel, setTravel] = useState<keyof typeof TRAVEL | null>(null);
+  if (open !== (item !== undefined)) {
+    setOpen(item !== undefined);
+    setTravel(null);
+  }
+  if (item && item !== shown) {
+    setShown(item);
+    if (open && shown && item.id !== shown.id) {
+      const index = (id: T["id"]) => items.findIndex((other) => other.id === id);
+      setTravel(index(item.id) < index(shown.id) ? "up" : "down");
+    }
+  }
   if (!shown) return null;
 
   const position = items.findIndex((other) => other.id === shown.id);
@@ -62,7 +81,12 @@ export function DetailPanel<T extends { id: number | string }>({
       }
       footer={footer?.(shown)}
     >
-      <div className="space-y-6 text-sm">{children(shown)}</div>
+      <div
+        key={shown.id}
+        className={cn("space-y-6 text-sm", travel && `animate-in fade-in-70 duration-200 ease-arrive ${TRAVEL[travel]}`)}
+      >
+        {children(shown)}
+      </div>
     </Sheet>
   );
 }
