@@ -23,10 +23,10 @@
     "moderator": "Moderaator",
     "reason": "Põhjus",
     "date": "Kuupäev",
-    "actions": "Toimingud",
     "noCases": "Juhtumeid ei leitud.",
     "noReason": "Põhjus puudub",
-    "noCasesDesc": "Ükski juhtum ei vasta filtritele"
+    "noCasesDesc": "Ükski juhtum ei vasta filtritele",
+    "controls": "Juhtumi toimingud"
   },
   "filter": {
     "allActions": "Kõik toimingud",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Seaded",
     "dmOnPunishment": "DM karistuse korral",
-    "dmOnPunishmentDesc": "Saada kasutajatele DM, kui neid karistatakse (bann, kick, timeout).",
+    "dmOnPunishmentDesc": "Saada kasutajatele privaatsõnum, kui nad saavad banni, ajutise banni, softbanni, väljaviskamise või ajalõpu.",
     "modLogChannel": "Modereerimislogi kanal",
     "modLogChannelDesc": "Kanal, kuhu modereerimistoimingud logitakse.",
     "loadFailed": "Seadeid ei õnnestunud laadida.",

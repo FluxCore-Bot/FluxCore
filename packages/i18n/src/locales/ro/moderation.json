@@ -23,10 +23,10 @@
     "moderator": "Moderator",
     "reason": "Motiv",
     "date": "Dată",
-    "actions": "Acțiuni",
     "noCases": "Nu s-au găsit cazuri.",
     "noReason": "Niciun motiv",
-    "noCasesDesc": "Niciun caz nu se potrivește filtrelor"
+    "noCasesDesc": "Niciun caz nu se potrivește filtrelor",
+    "controls": "Acțiuni pentru caz"
   },
   "filter": {
     "allActions": "Toate Acțiunile",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Setări",
     "dmOnPunishment": "MP la Sancțiune",
-    "dmOnPunishmentDesc": "Trimite un MP utilizatorilor când sunt sancționați (ban, expulzare, timeout).",
+    "dmOnPunishmentDesc": "Trimite un DM utilizatorilor când primesc ban, ban temporar, softban, kick sau timeout.",
     "modLogChannel": "Canal Jurnal Moderare",
     "modLogChannelDesc": "Canalul unde sunt înregistrate acțiunile de moderare.",
     "loadFailed": "Setările nu au putut fi încărcate.",

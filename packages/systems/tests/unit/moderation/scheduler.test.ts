@@ -37,7 +37,8 @@ const MINUTE = 60_000;
 
 function makeCase(overrides: Partial<ModCase> = {}): ModCase {
   return {
-    id: 7,
+    id: 9001,
+    number: 7,
     guildId: "g1",
     targetId: "u1",
     moderatorId: "m1",
@@ -98,7 +99,7 @@ describe("checkExpiredTempbans", () => {
     const { client, unban } = setup();
     await checkExpiredTempbans(client);
     expect(unban).toHaveBeenCalledWith("u1", "Tempban expired");
-    expect(mocks.deactivateModCase).toHaveBeenCalledWith(7);
+    expect(mocks.deactivateModCase).toHaveBeenCalledWith(9001);
     expect(mocks.recordUnbanFailure).not.toHaveBeenCalled();
   });
 
@@ -106,7 +107,7 @@ describe("checkExpiredTempbans", () => {
     const { client, unban } = setup();
     unban.mockRejectedValue(discordError(10026, "Unknown Ban", 404));
     await checkExpiredTempbans(client);
-    expect(mocks.deactivateModCase).toHaveBeenCalledWith(7);
+    expect(mocks.deactivateModCase).toHaveBeenCalledWith(9001);
     expect(mocks.recordUnbanFailure).not.toHaveBeenCalled();
     expect(mocks.createLogEntry).not.toHaveBeenCalled();
   });
@@ -119,7 +120,7 @@ describe("checkExpiredTempbans", () => {
     unban.mockRejectedValue(error);
     await checkExpiredTempbans(client);
     expect(mocks.deactivateModCase).not.toHaveBeenCalled();
-    expect(mocks.recordUnbanFailure).toHaveBeenCalledWith(expect.objectContaining({ id: 7 }), {
+    expect(mocks.recordUnbanFailure).toHaveBeenCalledWith(expect.objectContaining({ id: 9001 }), {
       error: error.message,
       retryAt: new Date(NOW.getTime() + MINUTE),
     });
@@ -169,7 +170,7 @@ describe("checkExpiredTempbans", () => {
       const { client, unban } = setup();
       unban.mockRejectedValue(discordError(50013, "Missing Permissions", 403));
       await checkExpiredTempbans(client);
-      expect(mocks.recordUnbanFailure).toHaveBeenCalledWith(expect.objectContaining({ id: 7 }), {
+      expect(mocks.recordUnbanFailure).toHaveBeenCalledWith(expect.objectContaining({ id: 9001 }), {
         error: "Missing Permissions",
         retryAt: null,
       });

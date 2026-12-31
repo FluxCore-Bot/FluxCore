@@ -23,10 +23,10 @@
     "moderator": "Moderator",
     "reason": "Rede",
     "date": "Datum",
-    "actions": "Aksies",
     "noCases": "Geen sake gevind nie.",
     "noReason": "Geen rede",
-    "noCasesDesc": "Geen moderasiesake pas by jou filters nie"
+    "noCasesDesc": "Geen moderasiesake pas by jou filters nie",
+    "controls": "Saakkontroles"
   },
   "filter": {
     "allActions": "Alle Aksies",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Instellings",
     "dmOnPunishment": "DM by Straf",
-    "dmOnPunishmentDesc": "Stuur 'n DM aan gebruikers wanneer hulle gestraf word (verban, skop, tyduit).",
+    "dmOnPunishmentDesc": "Stuur 'n DM aan gebruikers wanneer hulle verban, tydelik verban, sagverban, uitgeskop of op uitteltyd geplaas word.",
     "modLogChannel": "Moderering-logkanaal",
     "modLogChannelDesc": "Kanaal waar modereringsaksies gelogboek word.",
     "loadFailed": "Instellings kon nie gelaai word nie.",

@@ -23,10 +23,10 @@
     "moderator": "Moderatör",
     "reason": "Sebep",
     "date": "Tarih",
-    "actions": "İşlemler",
     "noCases": "Vaka bulunamadı.",
     "noReason": "Sebep yok",
-    "noCasesDesc": "Filtrelerinizle eşleşen vaka yok"
+    "noCasesDesc": "Filtrelerinizle eşleşen vaka yok",
+    "controls": "Vaka işlemleri"
   },
   "filter": {
     "allActions": "Tüm İşlemler",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Ayarlar",
     "dmOnPunishment": "Cezada DM Gönder",
-    "dmOnPunishmentDesc": "Kullanıcılar cezalandırıldığında (yasak, atma, zaman aşımı) DM gönderin.",
+    "dmOnPunishmentDesc": "Kullanıcılara ban, geçici ban, softban, atılma veya zaman aşımı aldıklarında DM gönder.",
     "modLogChannel": "Moderasyon Günlük Kanalı",
     "modLogChannelDesc": "Moderasyon eylemlerinin günlüğe kaydedildiği kanal.",
     "loadFailed": "Ayarlar yüklenemedi.",

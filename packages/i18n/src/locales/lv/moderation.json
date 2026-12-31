@@ -23,10 +23,10 @@
     "moderator": "Moderators",
     "reason": "Iemesls",
     "date": "Datums",
-    "actions": "Darbibas",
     "noCases": "Gadijumi nav atrasti.",
     "noReason": "Bez iemesla",
-    "noCasesDesc": "Neviens gadījums neatbilst filtriem"
+    "noCasesDesc": "Neviens gadījums neatbilst filtriem",
+    "controls": "Gadījuma darbības"
   },
   "filter": {
     "allActions": "Visas darbibas",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Iestatijumi",
     "dmOnPunishment": "Zinojums par sodu",
-    "dmOnPunishmentDesc": "Suutit lietotajiem privatu zinojumu, kad vini tiek soditi (aizliegums, izraidisana, noildze).",
+    "dmOnPunishmentDesc": "Sūtīt lietotājiem privātu ziņu, kad viņi saņem aizliegumu, pagaidu aizliegumu, softban, izmešanu vai timeout.",
     "modLogChannel": "Moderacijas zurnala kanals",
     "modLogChannelDesc": "Kanals, kura tiek registretas moderacijas darbibas.",
     "loadFailed": "Neizdevās ielādēt iestatījumus.",

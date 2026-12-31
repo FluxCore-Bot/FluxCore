@@ -38,7 +38,7 @@ export async function checkExpiredTempbans(client: TempbanClient): Promise<void>
       await liftTempban(client, modCase);
     } catch (error) {
       // The case is still active, so the next check picks it up again.
-      logger.error(`Failed to process expired tempban case ${modCase.id}`, toError(error));
+      logger.error(`Failed to process expired tempban case #${modCase.number} in ${modCase.guildId}`, toError(error));
     }
   }
 }
@@ -95,7 +95,7 @@ async function reportGivingUp(
     category: "moderation",
     eventType: "modTempbanLiftFailed",
     targetId: modCase.targetId,
-    content: { caseId: modCase.id, attempts, error },
+    content: { caseId: modCase.number, attempts, error },
   });
   if (!guild) return;
 

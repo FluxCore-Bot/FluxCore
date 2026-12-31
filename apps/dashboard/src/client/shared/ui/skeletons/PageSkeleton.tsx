@@ -33,10 +33,10 @@ export function PageSkeleton({
       {/* Stats row */}
       {stats > 0 && (
         <div
-          className="grid grid-cols-1 gap-4"
-          style={{
-            gridTemplateColumns: `repeat(${Math.min(stats, 4)}, minmax(0, 1fr))`,
-          }}
+          className="grid grid-cols-1 gap-4 sm:grid-cols-(--stat-columns)"
+          style={
+            { "--stat-columns": `repeat(${Math.min(stats, 4)}, minmax(0, 1fr))` } as React.CSSProperties
+          }
         >
           {Array.from({ length: stats }).map((_, i) => (
             <StatsCardSkeleton key={i} />

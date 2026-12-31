@@ -30,7 +30,8 @@ import { ModerationPage } from "../../../../src/client/routes/guild/$guildId/mod
 
 function makeCase(overrides: Partial<ModCase> = {}): ModCase {
   return {
-    id: 1281,
+    id: 9001,
+    number: 1281,
     guildId: "g1",
     targetId: "284719203847561200",
     moderatorId: "193847562019384700",
@@ -170,7 +171,7 @@ describe("ModerationPage deletion", () => {
   }
 
   it("identifies the case and deletes it", async () => {
-    replies["DELETE /cases/1281"] = ok({ success: true });
+    replies["DELETE /cases/9001"] = ok({ success: true });
     renderPage();
     const dialog = await openDelete();
     expect(dialog).toHaveTextContent("deleteDialog.title#1281");
@@ -180,7 +181,7 @@ describe("ModerationPage deletion", () => {
 
     await userEvent.click(within(dialog).getByRole("button", { name: "deleteCase" }));
     await waitFor(() => expect(toast.success).toHaveBeenCalled());
-    expect(requests).toContain("DELETE /api/guilds/g1/cases/1281");
+    expect(requests).toContain("DELETE /api/guilds/g1/cases/9001");
   });
 
   it("explains, and offers no delete, for an active tempban", async () => {
@@ -203,7 +204,7 @@ describe("ModerationPage deletion", () => {
   });
 
   it("explains a refusal from the server", async () => {
-    replies["DELETE /cases/1281"] = fail(409);
+    replies["DELETE /cases/9001"] = fail(409);
     renderPage();
     const dialog = await openDelete();
     await userEvent.click(within(dialog).getByRole("button", { name: "deleteCase" }));
@@ -238,13 +239,32 @@ describe("ModerationPage settings", () => {
     expect(await screen.findByRole("switch")).not.toBeChecked();
   });
 
+  it("moves the switch at once and confirms the save", async () => {
+    let finish = (): void => {};
+    const saved = new Promise<void>((resolve) => { finish = resolve; });
+    replies["PUT /mod-settings"] = ok({ guildId: "g1", dmOnPunishment: false, modLogChannelId: null });
+    const respond = globalThis.fetch;
+    vi.stubGlobal("fetch", async (url: string, init?: RequestInit) => {
+      if (init?.method === "PUT") await saved;
+      return respond(url, init);
+    });
+    renderPage("?tab=settings");
+    const toggle = await screen.findByRole("switch");
+    await userEvent.click(toggle);
+    await waitFor(() => expect(toggle).not.toBeChecked());
+    expect(toast.success).not.toHaveBeenCalled();
+    replies["GET /mod-settings"] = replies["PUT /mod-settings"];
+    finish();
+    await waitFor(() => expect(toast.success).toHaveBeenCalledWith("settings:actionSystem.saved"));
+  });
+
   it("says so when a change is not saved", async () => {
     replies["PUT /mod-settings"] = fail(500);
     renderPage("?tab=settings");
     const toggle = await screen.findByRole("switch");
     await userEvent.click(toggle);
     await waitFor(() => expect(toast.error).toHaveBeenCalledWith("toast.settingFailed"));
-    expect(toggle).toBeChecked();
+    await waitFor(() => expect(toggle).toBeChecked());
   });
 });
 
@@ -302,7 +322,7 @@ describe("ModerationPage case rows", () => {
     expect(await screen.findByRole("button", { name: "details#1281" })).toBeInTheDocument();
     await waitFor(() => expect(requests.some((r) => r.includes("/my-permissions"))).toBe(true));
     expect(screen.queryByRole("button", { name: /editReason|deleteCase/ })).not.toBeInTheDocument();
-    expect(screen.queryByText("table.actions")).not.toBeInTheDocument();
+    expect(screen.queryByText("table.controls")).not.toBeInTheDocument();
   });
 });
 
@@ -425,7 +445,7 @@ describe("ModerationPage editing", () => {
   const save = () => screen.getByRole("button", { name: "common:actions.save" });
 
   it("saves a trimmed correction and returns focus to its button", async () => {
-    replies["PUT /cases/1281"] = ok(makeCase());
+    replies["PUT /cases/9001"] = ok(makeCase());
     renderPage();
     const { button, field } = await openEdit();
     expect(save()).toBeDisabled();
@@ -466,7 +486,7 @@ describe("ModerationPage editing", () => {
     [403, "problem.forbidden"],
     [500, "problem.retry"],
   ])("explains a %i in the reader's language and keeps the text", async (status, why) => {
-    replies["PUT /cases/1281"] = fail(status);
+    replies["PUT /cases/9001"] = fail(status);
     renderPage();
     const { field } = await openEdit();
     await userEvent.type(field, "!");
@@ -518,5 +538,27 @@ describe("ModerationPage layout", () => {
     replies["GET /mod-settings"] = ok({ guildId: "g1", dmOnPunishment: true, modLogChannelId: "9" });
     renderPage("?tab=settings");
     expect(await screen.findByText("settings.channelMissing")).toBeInTheDocument();
+  });
+});
+
+describe("ModerationPage help", () => {
+  const botInfo = (docsUrl: string | null) =>
+    vi.stubGlobal("fetch", ((respond) => async (url: string, init?: RequestInit) =>
+      url === "/api/bot-info"
+        ? new Response(JSON.stringify({ clientId: "1", inviteUrl: "", latency: 1, docsUrl }))
+        : respond(url, init))(globalThis.fetch));
+
+  it("links to the guide when the docs are hosted", async () => {
+    botInfo("https://docs.example.com");
+    renderPage();
+    expect(await screen.findByRole("link", { name: "landing:footer.links.documentation" }))
+      .toHaveAttribute("href", "https://docs.example.com/guide/features/moderation");
+  });
+
+  it("shows no dead link when they are not", async () => {
+    botInfo(null);
+    renderPage();
+    await screen.findByText("#1281");
+    expect(screen.queryByRole("link")).not.toBeInTheDocument();
   });
 });

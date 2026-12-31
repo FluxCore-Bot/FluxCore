@@ -23,10 +23,10 @@
     "moderator": "Moderator",
     "reason": "Dahilan",
     "date": "Petsa",
-    "actions": "Mga Aksyon",
     "noCases": "Walang nahanap na kaso.",
     "noReason": "Walang dahilan",
-    "noCasesDesc": "Walang kasong tumutugma sa iyong mga filter"
+    "noCasesDesc": "Walang kasong tumutugma sa iyong mga filter",
+    "controls": "Mga kontrol ng kaso"
   },
   "filter": {
     "allActions": "Lahat ng Aksyon",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Mga Setting",
     "dmOnPunishment": "DM sa Parusa",
-    "dmOnPunishmentDesc": "Magpadala ng DM sa mga user kapag sila ay pinarusahan (ban, kick, timeout).",
+    "dmOnPunishmentDesc": "Magpadala ng DM sa mga user kapag sila ay na-ban, na-tempban, na-softban, na-kick o na-timeout.",
     "modLogChannel": "Channel ng Mod Log",
     "modLogChannelDesc": "Channel kung saan nilo-log ang mga aksyon ng moderasyon.",
     "loadFailed": "Hindi ma-load ang mga setting.",

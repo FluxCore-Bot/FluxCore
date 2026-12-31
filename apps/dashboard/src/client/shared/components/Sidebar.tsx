@@ -58,7 +58,7 @@ export function Sidebar({ guildId, isOpen, onClose }: SidebarProps) {
             <span className="inline-block h-1.5 w-1.5 rounded-full bg-success" aria-hidden="true" />
             <span className="section-label text-text-muted">{t("status.online")}</span>
             <span className="section-label text-text-muted/50" aria-hidden="true">|</span>
-            <span className="font-mono text-[0.625rem] text-text-muted">
+            <span className="font-mono text-xs text-text-muted">
               {t("status.latency", { ms: botInfo?.latency ?? "\u2014" })}
             </span>
           </div>

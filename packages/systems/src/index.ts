@@ -13,7 +13,7 @@ export { checkAndExecutePunishment } from "./warnings/escalation.js";
 export { getWarnSettings, upsertWarnSettings, getPunishments, addPunishment, removePunishment } from "./warnings/config.js";
 
 // Moderation
-export { createModCase, getModCases, getModCaseById, getModCaseStats, updateModCase, deleteModCase, getModSettings, upsertModSettings } from "./moderation/persistence.js";
+export { createModCase, getModCases, getModCaseById, getModCaseByNumber, getModCaseStats, updateModCase, deleteModCase, getModSettings, upsertModSettings } from "./moderation/persistence.js";
 export { startTempbanScheduler, stopTempbanScheduler, checkExpiredTempbans } from "./moderation/scheduler.js";
 export { dmOnPunishment } from "./moderation/dm.js";
 export { postToModLog } from "./moderation/modLog.js";

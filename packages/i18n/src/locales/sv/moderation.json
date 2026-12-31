@@ -23,10 +23,10 @@
     "moderator": "Moderator",
     "reason": "Orsak",
     "date": "Datum",
-    "actions": "Åtgärder",
     "noCases": "Inga ärenden hittades.",
     "noReason": "Ingen orsak",
-    "noCasesDesc": "Inga ärenden matchar dina filter"
+    "noCasesDesc": "Inga ärenden matchar dina filter",
+    "controls": "Ärendeåtgärder"
   },
   "filter": {
     "allActions": "Alla åtgärder",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Inställningar",
     "dmOnPunishment": "DM vid bestraffning",
-    "dmOnPunishmentDesc": "Skicka ett DM till användare när de bestraffas (banning, spark, timeout).",
+    "dmOnPunishmentDesc": "Skicka ett DM till användare när de bannas, bannas tillfälligt, softbannas, sparkas eller får timeout.",
     "modLogChannel": "Modereringsloggkanal",
     "modLogChannelDesc": "Kanal där modereringsåtgärder loggas.",
     "loadFailed": "Inställningarna kunde inte läsas in.",

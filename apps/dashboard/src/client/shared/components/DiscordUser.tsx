@@ -19,7 +19,7 @@ export function DiscordUser({ id, user, showId = false, action }: DiscordUserPro
         type="button"
         onClick={action.onClick}
         aria-label={action.label}
-        className="max-w-full truncate rounded-sm text-start underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+        className="max-w-full truncate rounded-sm text-start pointer-coarse:py-3 underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
       >
         {name}
       </button>

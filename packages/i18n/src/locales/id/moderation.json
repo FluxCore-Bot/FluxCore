@@ -23,10 +23,10 @@
     "moderator": "Moderator",
     "reason": "Alasan",
     "date": "Tanggal",
-    "actions": "Aksi",
     "noCases": "Tidak ada kasus ditemukan.",
     "noReason": "Tidak ada alasan",
-    "noCasesDesc": "Tidak ada kasus yang cocok dengan filter Anda"
+    "noCasesDesc": "Tidak ada kasus yang cocok dengan filter Anda",
+    "controls": "Kontrol kasus"
   },
   "filter": {
     "allActions": "Semua Aksi",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Pengaturan",
     "dmOnPunishment": "DM saat Hukuman",
-    "dmOnPunishmentDesc": "Kirim DM ke pengguna ketika mereka dihukum (ban, kick, timeout).",
+    "dmOnPunishmentDesc": "Kirim DM ke pengguna saat mereka diban, ditempban, disoftban, dikick, atau ditimeout.",
     "modLogChannel": "Saluran Log Moderasi",
     "modLogChannelDesc": "Saluran tempat tindakan moderasi dicatat.",
     "loadFailed": "Pengaturan tidak dapat dimuat.",

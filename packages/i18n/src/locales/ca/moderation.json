@@ -23,10 +23,10 @@
     "moderator": "Moderador",
     "reason": "Motiu",
     "date": "Data",
-    "actions": "Accions",
     "noCases": "No s'han trobat casos.",
     "noReason": "Sense motiu",
-    "noCasesDesc": "Cap cas coincideix amb els filtres"
+    "noCasesDesc": "Cap cas coincideix amb els filtres",
+    "controls": "Controls del cas"
   },
   "filter": {
     "allActions": "Totes les accions",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Configuració",
     "dmOnPunishment": "DM per sanció",
-    "dmOnPunishmentDesc": "Envia un DM als usuaris quan son sancionats (ban, expulsió, temps mort).",
+    "dmOnPunishmentDesc": "Envia un MD als usuaris quan reben un ban, un ban temporal, un softban, una expulsió o un timeout.",
     "modLogChannel": "Canal de registre de moderació",
     "modLogChannelDesc": "Canal on es registren les accions de moderació.",
     "loadFailed": "No s'ha pogut carregar la configuració.",

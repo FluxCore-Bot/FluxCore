@@ -23,10 +23,10 @@
     "moderator": "Moderator",
     "reason": "Reason",
     "date": "Date",
-    "actions": "Actions",
     "noCases": "No cases found.",
     "noReason": "No reason",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "No moderation cases match your filters",
+    "controls": "Case controls"
   },
   "filter": {
     "allActions": "All Actions",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Settings",
     "dmOnPunishment": "DM on Punishment",
-    "dmOnPunishmentDesc": "Send a DM to users when they are punished (ban, kick, timeout).",
+    "dmOnPunishmentDesc": "Send a DM to users when they are banned, tempbanned, softbanned, kicked or timed out.",
     "modLogChannel": "Mod Log Channel",
     "modLogChannelDesc": "Channel where moderation actions are logged.",
     "loadFailed": "Settings couldn't be loaded.",

@@ -13,18 +13,27 @@ import { CASES_PER_PAGE } from "./constants.js";
 
 export async function createModCase(input: CreateModCaseInput): Promise<ModCase> {
   const prisma = getPrisma();
-  const row = await prisma.modCase.create({
-    data: {
-      guildId: input.guildId,
-      targetId: input.targetId,
-      moderatorId: input.moderatorId,
-      action: input.action,
-      reason: input.reason ?? null,
-      duration: input.duration ?? null,
-      expiresAt: input.expiresAt ?? null,
-    },
+  return prisma.$transaction(async (tx) => {
+    // One atomic upsert, so two commands at once cannot get the same number.
+    const { last } = await tx.modCaseCounter.upsert({
+      where: { guildId: input.guildId },
+      create: { guildId: input.guildId, last: 1 },
+      update: { last: { increment: 1 } },
+    });
+    const row = await tx.modCase.create({
+      data: {
+        number: last,
+        guildId: input.guildId,
+        targetId: input.targetId,
+        moderatorId: input.moderatorId,
+        action: input.action,
+        reason: input.reason ?? null,
+        duration: input.duration ?? null,
+        expiresAt: input.expiresAt ?? null,
+      },
+    });
+    return row as ModCase;
   });
-  return row as ModCase;
 }
 
 export async function getModCases(
@@ -55,6 +64,13 @@ export async function getModCases(
   ]);
 
   return { cases: cases as ModCaseWithEdits[], total };
+}
+
+/** Find a case by the number staff see. */
+export async function getModCaseByNumber(number: number, guildId: string): Promise<ModCase | null> {
+  const prisma = getPrisma();
+  const row = await prisma.modCase.findUnique({ where: { guildId_number: { guildId, number } } });
+  return (row as ModCase) ?? null;
 }
 
 export async function getModCaseById(id: number, guildId: string): Promise<ModCase | null> {

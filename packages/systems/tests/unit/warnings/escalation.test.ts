@@ -27,7 +27,7 @@ const run = (count = 3) => checkAndExecutePunishment("g1", "u1", count, member);
 
 beforeEach(() => {
   vi.resetAllMocks();
-  mocks.createModCase.mockResolvedValue({ id: 9, expiresAt: null });
+  mocks.createModCase.mockResolvedValue({ id: 900, number: 9, expiresAt: null });
 });
 
 describe("checkAndExecutePunishment", () => {

@@ -23,10 +23,10 @@
     "moderator": "Moderator",
     "reason": "Powód",
     "date": "Data",
-    "actions": "Akcje",
     "noCases": "Nie znaleziono spraw.",
     "noReason": "Brak powodu",
-    "noCasesDesc": "Żadna sprawa nie pasuje do filtrów"
+    "noCasesDesc": "Żadna sprawa nie pasuje do filtrów",
+    "controls": "Działania na sprawie"
   },
   "filter": {
     "allActions": "Wszystkie akcje",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Ustawienia",
     "dmOnPunishment": "PW przy karze",
-    "dmOnPunishmentDesc": "Wysyłaj wiadomość prywatną do użytkowników przy ukaraniu (ban, kick, timeout).",
+    "dmOnPunishmentDesc": "Wysyłaj użytkownikom DM, gdy otrzymają bana, bana tymczasowego, softbana, wyrzucenie lub timeout.",
     "modLogChannel": "Kanał logów moderacji",
     "modLogChannelDesc": "Kanał, w którym rejestrowane są akcje moderacji.",
     "loadFailed": "Nie udało się wczytać ustawień.",

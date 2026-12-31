@@ -23,10 +23,10 @@
     "moderator": "Moderateur",
     "reason": "Raison",
     "date": "Date",
-    "actions": "Actions",
     "noCases": "Aucun cas trouve.",
     "noReason": "Aucune raison",
-    "noCasesDesc": "Aucun dossier de modération ne correspond à vos filtres"
+    "noCasesDesc": "Aucun dossier de modération ne correspond à vos filtres",
+    "controls": "Actions du cas"
   },
   "filter": {
     "allActions": "Toutes les actions",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Parametres",
     "dmOnPunishment": "MP lors d'une sanction",
-    "dmOnPunishmentDesc": "Envoyer un MP aux utilisateurs lorsqu'ils sont sanctionnes (ban, expulsion, exclusion temporaire).",
+    "dmOnPunishmentDesc": "Envoyer un MP aux utilisateurs lorsqu'ils sont bannis, bannis temporairement, softbannis, expulsés ou mis en timeout.",
     "modLogChannel": "Salon de journal de moderation",
     "modLogChannelDesc": "Salon ou les actions de moderation sont enregistrees.",
     "loadFailed": "Impossible de charger les paramètres.",

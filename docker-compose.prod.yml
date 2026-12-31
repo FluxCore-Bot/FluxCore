@@ -40,6 +40,7 @@ services:
       NODE_ENV: production
       DISCORD_TOKEN_FILE: /run/secrets/discord_token
       DASHBOARD_CLIENT_SECRET_FILE: /run/secrets/dashboard_client_secret
+      DOCS_URL: ${DOCS_URL:-}
       DASHBOARD_SESSION_SECRET_FILE: /run/secrets/dashboard_session_secret
       BOT_SYNC_SECRET_FILE: /run/secrets/bot_sync_secret
       POSTGRES_PASSWORD_FILE: /run/secrets/postgres_password

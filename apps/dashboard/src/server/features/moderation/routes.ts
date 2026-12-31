@@ -212,7 +212,7 @@ export function registerModerationRoutes(app: FastifyInstance): void {
         username: request.session!.username,
         action: "moderation.case.delete",
         targetType: "case",
-        targetId: String(caseIdNum),
+        targetId: `#${modCase?.number ?? caseIdNum}`,
         details: {
           action: modCase?.action,
           targetId: modCase?.targetId,

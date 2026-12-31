@@ -224,6 +224,7 @@ model WarnGuildSettings {
 
 model ModCase {
   id          Int       @id @default(autoincrement())
+  number      Int       // What staff see. Counts up per server; see ModCaseCounter
   guildId     String
   targetId    String
   moderatorId String
@@ -242,10 +243,18 @@ model ModCase {
 
   edits ModCaseEdit[]
 
+  @@unique([guildId, number])
   @@index([guildId, targetId])
   @@index([guildId, createdAt])
   @@index([guildId, action])
   @@index([expiresAt, active])
+}
+
+/// The last case number given out in a server. Kept apart from the cases so a
+/// deleted case's number is never reused.
+model ModCaseCounter {
+  guildId String @id
+  last    Int
 }
 
 /// One correction to a case's reason, keeping what it said before.

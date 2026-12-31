@@ -62,7 +62,7 @@ export function MemberFilter({ guildId, label, anyLabel, value, onChange }: Memb
           <button
             type="button"
             aria-label={`${label}: ${selected}`}
-            className="flex h-9 min-w-0 flex-1 items-center gap-2 rounded-sm bg-surface-lowest px-3 py-2 text-start text-sm text-text focus:outline-none focus-visible:ring-1 focus-visible:ring-ring"
+            className="flex h-9 min-w-0 flex-1 items-center gap-2 rounded-sm border border-field-border bg-surface-lowest pointer-coarse:h-11 px-3 py-2 text-start text-sm text-text focus:outline-none focus-visible:ring-1 focus-visible:ring-ring"
           >
             <Icon name="search" size={16} className="shrink-0 text-text-muted" />
             <span className="min-w-0 flex-1 truncate">{selected}</span>
@@ -128,6 +128,7 @@ export function MemberFilter({ guildId, label, anyLabel, value, onChange }: Memb
         <Button
           variant="ghost"
           size="icon"
+          className="pointer-coarse:h-11 pointer-coarse:w-11"
           onClick={() => onChange("")}
           aria-label={t("common:form.removeItem", { label: selected })}
         >

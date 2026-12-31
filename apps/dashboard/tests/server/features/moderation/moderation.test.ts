@@ -195,7 +195,7 @@ describe("moderation routes", () => {
     const del = (id: string) => app.inject({ method: "DELETE", url: `${BASE}/cases/${id}`, cookies });
 
     it("deletes a case", async () => {
-      mocks.getModCaseById.mockResolvedValue({ id: 12, action: "ban", reason: "Raid" });
+      mocks.getModCaseById.mockResolvedValue({ id: 12, number: 3, action: "ban", reason: "Raid" });
       mocks.deleteModCase.mockResolvedValue("deleted");
       const res = await del("12");
       expect(res.statusCode).toBe(200);
@@ -205,7 +205,7 @@ describe("moderation routes", () => {
         expect.objectContaining({
           userId: "user-1",
           action: "moderation.case.delete",
-          targetId: "12",
+          targetId: "#3",
           details: expect.objectContaining({ reason: "Raid" }),
         }),
       );

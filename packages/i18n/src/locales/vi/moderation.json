@@ -23,10 +23,10 @@
     "moderator": "Điều Phối Viên",
     "reason": "Lý Do",
     "date": "Ngày",
-    "actions": "Hành Động",
     "noCases": "Không tìm thấy trường hợp nào.",
     "noReason": "Không có lý do",
-    "noCasesDesc": "Không có trường hợp nào khớp với bộ lọc"
+    "noCasesDesc": "Không có trường hợp nào khớp với bộ lọc",
+    "controls": "Thao tác trường hợp"
   },
   "filter": {
     "allActions": "Tất Cả Hành Động",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Cài Đặt",
     "dmOnPunishment": "DM Khi Bị Phạt",
-    "dmOnPunishmentDesc": "Gửi DM cho người dùng khi họ bị phạt (cấm, đuổi, hết thời gian).",
+    "dmOnPunishmentDesc": "Gửi DM cho người dùng khi họ bị cấm, cấm tạm thời, cấm mềm, đuổi hoặc bị timeout.",
     "modLogChannel": "Kênh Nhật Ký Kiểm Duyệt",
     "modLogChannelDesc": "Kênh nơi các hành động kiểm duyệt được ghi lại.",
     "loadFailed": "Không thể tải cài đặt.",

@@ -62,6 +62,7 @@ function SettingsForm({ guildId, settings }: { guildId: string; settings: ModSet
 
   const save = (change: Partial<Omit<ModSettings, "guildId">>) =>
     updateSettings.mutate(change, {
+      onSuccess: () => toast.success(t("settings:actionSystem.saved")),
       onError: () => toast.error(t("toast.settingFailed")),
     });
 

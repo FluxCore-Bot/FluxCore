@@ -404,7 +404,9 @@ export type WarnSettings = z.infer<typeof WarnSettingsSchema>;
 
 // --- Moderation ---
 export const ModCaseSchema = z.object({
+  /** Database key, for requests only. Show `number` instead. */
   id: z.number(),
+  number: z.number(),
   guildId: z.string(),
   targetId: z.string(),
   moderatorId: z.string(),

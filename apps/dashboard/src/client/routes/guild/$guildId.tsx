@@ -1,5 +1,8 @@
 import { useEffect } from "react";
 import { Outlet, useParams, useLocation } from "@tanstack/react-router";
+import { useTranslation } from "react-i18next";
+import { useGuilds } from "../../shared/hooks/useGuilds";
+import { navItems } from "../../shared/lib/navigation";
 import { Sidebar } from "../../shared/components/Sidebar";
 import { useMobileSidebar } from "../../shared/hooks/useMobileSidebar";
 
@@ -12,6 +15,19 @@ export function GuildLayout() {
   useEffect(() => {
     close();
   }, [location.pathname, close]);
+
+  // "Moderation · Northwind", so staff can tell their tabs apart.
+  const { t } = useTranslation();
+  const { data: guilds } = useGuilds();
+  const server = guilds?.find((g) => g.id === guildId)?.name;
+  const item = navItems.find((i) => location.pathname.startsWith(i.path.replace("$guildId", guildId)));
+  const title = [item && t(item.i18nKey), server].filter(Boolean).join(" \u00b7 ");
+  useEffect(() => {
+    document.title = title || t("brand.dashboard");
+    return () => {
+      document.title = t("brand.dashboard");
+    };
+  }, [title, t]);
 
   return (
     <div className="flex min-h-[calc(100vh-56px)]">

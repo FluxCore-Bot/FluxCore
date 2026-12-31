@@ -5,12 +5,18 @@ interface StatsCardProps {
   label: string;
   value: string | number;
   icon?: LucideIcon;
-  accent?: "primary" | "success" | "warning" | "danger" | "info" | "secondary";
+  accent?: "neutral" | "primary" | "success" | "warning" | "danger" | "info" | "secondary";
   /** Optional tooltip describing the metric */
   tooltip?: string;
 }
 
 const accentMap = {
+  neutral: {
+    border: "border-border",
+    iconBg: "bg-surface-high",
+    iconText: "text-text-muted",
+    value: "text-text",
+  },
   primary: {
     border: "border-primary/30",
     iconBg: "bg-primary/10",

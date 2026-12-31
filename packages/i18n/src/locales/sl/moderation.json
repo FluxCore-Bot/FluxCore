@@ -23,10 +23,10 @@
     "moderator": "Moderator",
     "reason": "Razlog",
     "date": "Datum",
-    "actions": "Dejanja",
     "noCases": "Ni najdenih primerov.",
     "noReason": "Brez razloga",
-    "noCasesDesc": "Noben primer ne ustreza filtrom"
+    "noCasesDesc": "Noben primer ne ustreza filtrom",
+    "controls": "Dejanja primera"
   },
   "filter": {
     "allActions": "Vsa dejanja",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Nastavitve",
     "dmOnPunishment": "DM ob kazni",
-    "dmOnPunishmentDesc": "Pošljite DM uporabnikom, ko so kaznovani (prepoved, izklop, odmor).",
+    "dmOnPunishmentDesc": "Pošlji uporabnikom zasebno sporočilo ob prepovedi, začasni prepovedi, softbanu, izključitvi ali timeoutu.",
     "modLogChannel": "Kanal dnevnika moderiranja",
     "modLogChannelDesc": "Kanal, kjer so zabeležena dejanja moderiranja.",
     "loadFailed": "Nastavitev ni bilo mogoče naložiti.",

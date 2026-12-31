@@ -18,7 +18,7 @@ const Strings = z.object({
     blockedDesc: text,
     expires: text,
   }),
-  settings: z.object({ loadFailed: text, noAccess: text, channelMissing: text }),
+  settings: z.object({ loadFailed: text, noAccess: text, channelMissing: text, dmOnPunishmentDesc: text }),
   toast: z.object({
     settingFailed: text,
     caseDeleted: text,
@@ -32,7 +32,7 @@ const Strings = z.object({
   edited: text.includes("{{name}}"),
   previousReason: text,
   showCases: text.includes("{{name}}"),
-  table: z.object({ noCasesDesc: text }),
+  table: z.object({ noCasesDesc: text, controls: text }),
   filter: z.object({
     anyModerator: text,
     from: text,

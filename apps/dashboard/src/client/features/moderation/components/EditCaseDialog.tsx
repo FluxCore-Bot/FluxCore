@@ -90,7 +90,7 @@ function EditForm({ modCase, draft, saving, onDraft, onCancel, onSave }: EditFor
       }}
     >
       <DialogHeader>
-        <DialogTitle>{t("editDialog.title", { id: modCase.id })}</DialogTitle>
+        <DialogTitle>{t("editDialog.title", { id: modCase.number })}</DialogTitle>
       </DialogHeader>
       <div>
         <Label htmlFor={fieldId}>{t("table.reason")}</Label>
