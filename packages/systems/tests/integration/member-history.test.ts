@@ -29,12 +29,18 @@ beforeEach(async () => {
 });
 afterAll(() => teardownTestDatabase());
 
+/** Records made in the same millisecond have no order to test. */
+const tick = () => new Promise((resolve) => setTimeout(resolve, 3));
+
 describe("getMemberHistory", () => {
   beforeEach(async () => {
     for (const userId of [ADA, BOB]) {
       await createModCase({ guildId: G, targetId: userId, moderatorId: "m1", action: "kick", reason: "Raid" });
+      await tick();
       await createWarning({ guildId: G, userId, moderatorId: "m1", reason: "Spam" });
+      await tick();
       await createLogEntry({ guildId: G, category: "message", eventType: "messageDelete", targetId: userId, content: { content: "buy now" } });
+      await tick();
       await createLogEntry({ guildId: G, category: "moderation", eventType: "modKick", targetId: userId });
       await createRaidEvent(G, "account_age", { userIds: [userId], action: "kick", reason: "Too new" });
     }
