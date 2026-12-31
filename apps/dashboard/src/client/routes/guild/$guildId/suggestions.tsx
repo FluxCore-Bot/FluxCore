@@ -4,6 +4,8 @@ import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
 import { toastOutcome } from "../../../shared/lib/toastOutcome";
 import { ApiError } from "../../../shared/lib/client";
+import { MemberName } from "../../../shared/components/MemberName";
+import { usePeople } from "../../../shared/hooks/usePeople";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
 import { EmptyState } from "../../../shared/components/EmptyState";
 import { LoadError } from "../../../shared/components/LoadError";
@@ -95,6 +97,9 @@ export function SuggestionsPage() {
   }>({ open: false, id: 0, action: "" });
   const [statusReason, setStatusReason] = useState("");
   const [deleteConfirmId, setDeleteConfirmId] = useState<number | null>(null);
+
+  const people = usePeople(guildId, (suggestionsData?.suggestions ?? []).map((s) => s.userId));
+  const deciding = suggestionsData?.suggestions.find((s) => s.id === statusDialog.id);
 
   const totalPages = suggestionsData
     ? Math.max(1, Math.ceil(suggestionsData.total / 10))
@@ -240,14 +245,19 @@ export function SuggestionsPage() {
                         <TableRow key={s.id}>
                           <TableCell className="font-mono text-xs font-bold">#{s.id}</TableCell>
                           <TableCell>
-                            <p className="max-w-md truncate text-sm">{s.content}</p>
-                            <p className="mt-0.5 font-mono text-xs text-text-muted">
-                              by {s.userId}
+                            <p
+                              dir="auto"
+                              className="max-h-48 min-w-64 max-w-md overflow-y-auto text-sm whitespace-pre-wrap wrap-break-word"
+                            >
+                              {s.content}
                             </p>
+                            <div className="mt-2 text-sm text-text-muted">
+                              <MemberName guildId={guildId} id={s.userId} people={people} />
+                            </div>
                           </TableCell>
                           <TableCell>
                             <Badge variant={STATUS_BADGE_VARIANT[s.status] ?? "outline"}>
-                              {s.status}
+                              {t(`filter.${s.status === "denied" ? "rejected" : s.status}`)}
                             </Badge>
                           </TableCell>
                           <TableCell className="text-xs">
@@ -454,8 +464,9 @@ export function SuggestionsPage() {
             </DialogTitle>
           </DialogHeader>
           <div className="space-y-3">
-            <p className="text-sm text-text-muted">
-              {t("table.id")} #{statusDialog.id} — <strong>{statusDialog.action}</strong>
+            <p className="font-mono text-xs text-text-muted">#{statusDialog.id}</p>
+            <p dir="auto" className="max-h-60 overflow-y-auto text-sm whitespace-pre-wrap wrap-break-word">
+              {deciding?.content}
             </p>
             <div>
               <Label htmlFor="status-reason">{t("common:labels.reason")} ({t("common:labels.optional")})</Label>
@@ -463,6 +474,7 @@ export function SuggestionsPage() {
                 id="status-reason"
                 placeholder={t("common:labels.reason")}
                 value={statusReason}
+                maxLength={500}
                 onChange={(e) => setStatusReason(e.target.value)}
                 className="mt-1"
               />

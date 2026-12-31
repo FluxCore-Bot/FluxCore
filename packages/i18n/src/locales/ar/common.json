@@ -53,7 +53,8 @@
     "import": "استيراد",
     "submit": "إرسال",
     "loading": "جارٍ التحميل...",
-    "retry": "إعادة المحاولة"
+    "retry": "إعادة المحاولة",
+    "openInDiscord": "فتح في Discord"
   },
   "labels": {
     "enabled": "مفعّل",

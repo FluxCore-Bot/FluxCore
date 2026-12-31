@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Level-up Announcements",
     "levelUpAnnouncementsDesc": "Announce when a member levels up.",
     "announceDest": "Announcement Destination",
-    "announceDestHint": "You can also enter a channel ID directly in the input above.",
     "announceDestSameChannel": "Same Channel",
     "announceDestDM": "Direct Message",
     "announceMessage": "Announcement Message",
     "announceMessagePlaceholder": "{user} just reached **Level {level}**!",
-    "announceMessageVars": "Variables: {user}, {level}, {username}"
+    "announceMessageVars": "Variables: {user}, {level}, {username}",
+    "announceDestChannel": "Konkrétny kanál"
   },
   "roleRewards": {
     "title": "Role Rewards",

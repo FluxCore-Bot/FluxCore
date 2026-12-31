@@ -53,7 +53,8 @@
     "import": "Tuo",
     "submit": "Lähetä",
     "loading": "Ladataan...",
-    "retry": "Yritä uudelleen"
+    "retry": "Yritä uudelleen",
+    "openInDiscord": "Avaa Discordissa"
   },
   "labels": {
     "enabled": "Käytössä",

@@ -46,5 +46,7 @@
     "deleteFailed": "Imeshindwa kufuta zawadi"
   },
   "empty": "Hakuna zawadi bado. Unda moja ili kuanza.",
-  "loading": "Inapakia zawadi..."
+  "loading": "Inapakia zawadi...",
+  "rerollTitle": "Chagua washindi wapya wa {{prize}}?",
+  "rerollDesc": "Hii hubadilisha washindi wa sasa na kutangaza wapya kwenye Discord."
 }

@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Tancament automàtic després de (hores)",
-    "autoCloseDesc": "Tanca un tiquet on ningú ha escrit durant aquest temps. 0 ho desactiva."
+    "autoCloseDesc": "Tanca un tiquet on ningú ha escrit durant aquest temps. 0 ho desactiva.",
+    "staffRolesDesc": "Poden veure i assumir tiquets.",
+    "namingFormat": "Format del nom del canal"
   },
   "actions": {
     "claim": "Reclamar",
@@ -76,5 +78,8 @@
     "tickets": "No hi ha tiquets actius.",
     "panels": "Encara no s'han creat panells de tiquets."
   },
-  "loading": "Carregant tiquets..."
+  "loading": "Carregant tiquets...",
+  "details": "Tiquet #{{id}}",
+  "closeTitle": "Vols tancar el tiquet #{{id}}?",
+  "closeDesc": "La transcripció es desa si hi ha un canal de transcripcions definit. Després se suprimeix el canal."
 }

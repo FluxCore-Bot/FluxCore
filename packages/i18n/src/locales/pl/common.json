@@ -53,7 +53,8 @@
     "import": "Importuj",
     "submit": "Wyślij",
     "loading": "Ładowanie...",
-    "retry": "Ponów"
+    "retry": "Ponów",
+    "openInDiscord": "Otwórz w Discordzie"
   },
   "labels": {
     "enabled": "Włączone",

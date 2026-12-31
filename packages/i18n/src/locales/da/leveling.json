@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Niveau-op-beskeder",
     "levelUpAnnouncementsDesc": "Annoncér, når et medlem stiger i niveau.",
     "announceDest": "Beskeddestination",
-    "announceDestHint": "Du kan også indtaste et kanal-ID direkte i feltet ovenfor.",
     "announceDestSameChannel": "Samme kanal",
     "announceDestDM": "Direkte besked",
     "announceMessage": "Beskedtekst",
     "announceMessagePlaceholder": "{user} har netop nået **Niveau {level}**!",
-    "announceMessageVars": "Variabler: {user}, {level}, {username}"
+    "announceMessageVars": "Variabler: {user}, {level}, {username}",
+    "announceDestChannel": "En bestemt kanal"
   },
   "roleRewards": {
     "title": "Rollebelønninger",

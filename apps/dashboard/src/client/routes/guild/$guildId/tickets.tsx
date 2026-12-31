@@ -1,9 +1,15 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
 import { toastOutcome } from "../../../shared/lib/toastOutcome";
 import { ApiError } from "../../../shared/lib/client";
+import { TicketDetailsDialog } from "../../../features/tickets/components/TicketDetailsDialog";
+import { TicketSettingsForm } from "../../../features/tickets/components/TicketSettingsForm";
+import { ChannelName } from "../../../shared/components/ChannelName";
+import { MemberName } from "../../../shared/components/MemberName";
+import { usePeople } from "../../../shared/hooks/usePeople";
+import type { TicketItem } from "../../../shared/lib/schemas";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
 import { EmptyState } from "../../../shared/components/EmptyState";
 import { LoadError } from "../../../shared/components/LoadError";
@@ -16,7 +22,6 @@ import {
   useDeleteTicketPanel,
   useSendTicketPanel,
   useTicketSettings,
-  useUpdateTicketSettings,
 } from "../../../features/tickets/hooks/useTickets";
 import { Button } from "../../../shared/ui/button";
 import { Input } from "../../../shared/ui/input";
@@ -37,7 +42,6 @@ import { Icon } from "../../../shared/components/Icon";
 import { StatsCard } from "../../../shared/components/StatsCard";
 import { PageSkeleton, TableSkeleton, FormSkeleton } from "../../../shared/ui/skeletons";
 import { DiscordSelect } from "../../../shared/ui/discord-select";
-import { DiscordMultiSelect } from "../../../shared/ui/discord-multi-select";
 import { Ticket, FolderOpen, UserCheck, LayoutGrid } from "lucide-react";
 
 function statusColor(status: string) {
@@ -75,24 +79,23 @@ export function TicketsPage() {
 
   // Settings
   const { data: settings, isLoading: settingsLoading, error: settingsError, refetch: refetchSettings } = useTicketSettings(guildId);
-  const updateSettings = useUpdateTicketSettings(guildId);
 
   // Panel form state
   const [newPanelName, setNewPanelName] = useState("");
   const [newPanelChannel, setNewPanelChannel] = useState<string | null>(null);
 
-  // Settings form state
-  const [staffRoles, setStaffRoles] = useState<string[]>([]);
-  const [transcriptChannelId, setTranscriptChannelId] = useState<string | null>(null);
-
   // Confirmation dialog state
-  const [closeConfirmId, setCloseConfirmId] = useState<number | null>(null);
+  const [viewing, setViewing] = useState<TicketItem | null>(null);
+  const [closing, setClosing] = useState<TicketItem | null>(null);
+  const people = usePeople(
+    guildId,
+    (ticketData?.tickets ?? []).flatMap((ticket) => [ticket.userId, ticket.claimedBy]),
+  );
   const [deletePanelConfirmId, setDeletePanelConfirmId] = useState<number | null>(null);
 
   const totalPages = ticketData ? Math.max(1, Math.ceil(ticketData.total / 20)) : 1;
 
-  const openCount = ticketData?.tickets.filter((t) => t.status === "open").length ?? 0;
-  const claimedCount = ticketData?.tickets.filter((t) => t.status === "claimed").length ?? 0;
+  const counts = ticketData?.counts;
 
   function handleCloseTicket(ticketId: number) {
     closeTicketMutation.mutate(ticketId, {
@@ -141,46 +144,6 @@ export function TicketsPage() {
     });
   }
 
-  function handleSaveSettings() {
-    updateSettings.mutate(
-      { staffRoleIds: staffRoles, transcriptChannelId },
-      {
-        onSuccess: () => toast.success(t("toast.settingsSaved")),
-        onError: (err) =>
-          toast.error(err instanceof ApiError ? err.message : t("toast.settingsFailed")),
-      },
-    );
-  }
-
-  function handleNumberSetting(key: "maxOpenPerUser" | "autoCloseHours", value: string) {
-    const num = parseInt(value, 10);
-    if (!Number.isFinite(num) || num < 0) return;
-    updateSettings.mutate(
-      { [key]: num },
-      {
-        onError: (err) =>
-          toast.error(err instanceof ApiError ? err.message : t("toast.settingsFailed")),
-      },
-    );
-  }
-
-  function handleNamingFormatChange(value: string) {
-    updateSettings.mutate(
-      { namingFormat: value },
-      {
-        onError: (err) =>
-          toast.error(err instanceof ApiError ? err.message : t("toast.settingsFailed")),
-      },
-    );
-  }
-
-  // Sync settings into form state when loaded
-  useEffect(() => {
-    if (!settings) return;
-    setStaffRoles(settings.staffRoleIds ?? []);
-    setTranscriptChannelId(settings.transcriptChannelId ?? null);
-  }, [settings]);
-
   if (ticketsLoading && panelsLoading && settingsLoading) {
     return <PageSkeleton stats={4} tabCount={3} content="table" />;
   }
@@ -196,19 +159,19 @@ export function TicketsPage() {
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-4">
         <StatsCard
           label={t("stats.totalTickets")}
-          value={ticketsLoading ? "..." : ticketData?.total ?? "\u2014"}
+          value={ticketsLoading ? "..." : counts?.total ?? "\u2014"}
           icon={Ticket}
           accent="primary"
         />
         <StatsCard
           label={t("stats.open")}
-          value={ticketsLoading ? "..." : openCount}
+          value={ticketsLoading ? "..." : counts?.open ?? "\u2014"}
           icon={FolderOpen}
           accent="success"
         />
         <StatsCard
           label={t("stats.claimed")}
-          value={ticketsLoading ? "..." : claimedCount}
+          value={ticketsLoading ? "..." : counts?.claimed ?? "\u2014"}
           icon={UserCheck}
           accent="warning"
         />
@@ -270,20 +233,32 @@ export function TicketsPage() {
                     <TableBody>
                       {ticketData.tickets.map((ticket) => (
                         <TableRow key={ticket.id}>
-                          <TableCell className="font-mono text-xs font-bold">
-                            {ticket.id}
+                          <TableCell>
+                            <Button
+                              variant="ghost"
+                              size="sm"
+                              className="font-mono"
+                              aria-label={t("details", { id: ticket.id })}
+                              onClick={() => setViewing(ticket)}
+                            >
+                              #{ticket.id}
+                            </Button>
                           </TableCell>
-                          <TableCell className="font-mono text-xs">
-                            {ticket.userId}
+                          <TableCell>
+                            <MemberName guildId={guildId} id={ticket.userId} people={people} />
                           </TableCell>
                           <TableCell>{ticket.categoryName || "--"}</TableCell>
                           <TableCell>
                             <Badge variant={statusColor(ticket.status)}>
-                              {ticket.status}
+                              {t(`statuses.${ticket.status}`)}
                             </Badge>
                           </TableCell>
-                          <TableCell className="font-mono text-xs">
-                            {ticket.claimedBy || "--"}
+                          <TableCell>
+                            {ticket.claimedBy ? (
+                              <MemberName guildId={guildId} id={ticket.claimedBy} people={people} />
+                            ) : (
+                              "\u2014"
+                            )}
                           </TableCell>
                           <TableCell className="text-xs">
                             {new Date(ticket.createdAt).toLocaleDateString()}
@@ -293,8 +268,8 @@ export function TicketsPage() {
                               <Button
                                 variant="ghost"
                                 size="sm"
-                                aria-label={t("actions.close")}
-                                onClick={() => setCloseConfirmId(ticket.id)}
+                                aria-label={t("closeTitle", { id: ticket.id })}
+                                onClick={() => setClosing(ticket)}
                                 disabled={closeTicketMutation.isPending}
                               >
                                 <Icon name="close" size={16} className="text-danger" />
@@ -382,7 +357,9 @@ export function TicketsPage() {
                     {panels.map((panel) => (
                       <TableRow key={panel.id}>
                         <TableCell className="font-medium">{panel.name}</TableCell>
-                        <TableCell className="font-mono text-xs">{panel.channelId}</TableCell>
+                        <TableCell>
+                            <ChannelName guildId={guildId} id={panel.channelId} />
+                          </TableCell>
                         <TableCell>
                           {panel.categories.map((c) => (
                             <Badge key={c.name} variant="secondary" className="me-1">
@@ -474,112 +451,7 @@ export function TicketsPage() {
             {settingsLoading ? (
               <FormSkeleton />
             ) : settings ? (
-              <div className="space-y-6">
-                <div>
-                  <Label htmlFor="staff-roles">{t("common:labels.role")}</Label>
-                  <DiscordMultiSelect id="staff-roles"
-                    guildId={guildId}
-                    type="role"
-                    selectedIds={staffRoles}
-                    onChange={setStaffRoles}
-                    placeholder={t("settings.staffRolesPlaceholder")}
-                  />
-                  <p className="mt-1 text-xs text-text-muted">
-                    {t("settings.transcriptChannelDesc")}
-                  </p>
-                </div>
-
-                <Separator />
-
-                <div>
-                  <Label htmlFor="transcript-channel">{t("settings.transcriptChannel")}</Label>
-                  <DiscordSelect id="transcript-channel"
-                    guildId={guildId}
-                    type="text"
-                    value={transcriptChannelId}
-                    onValueChange={setTranscriptChannelId}
-                    allowNone
-                    placeholder={t("settings.transcriptChannelDesc")}
-                  />
-                  <p className="mt-1 text-xs text-text-muted">
-                    {t("settings.transcriptChannelDesc")}
-                  </p>
-                </div>
-
-                <Separator />
-
-                <div className="flex items-center justify-between">
-                  <div>
-                    <p className="font-medium">{t("settings.maxTicketsPerUser")}</p>
-                    <p className="text-sm text-text-muted">
-                      {t("settings.maxTicketsPerUserDesc")}
-                    </p>
-                  </div>
-                  <Input
-                    aria-label={t("settings.maxTicketsPerUser")}
-                    type="number"
-                    min={1}
-                    max={25}
-                    value={settings.maxOpenPerUser}
-                    onChange={(e) => handleNumberSetting("maxOpenPerUser", e.target.value)}
-                    className="w-24"
-                  />
-                </div>
-
-                <Separator />
-
-                <div className="flex items-center justify-between">
-                  <div>
-                    <Label htmlFor="ticket-auto-close" className="mb-0 text-base font-medium">
-                      {t("settings.autoClose")}
-                    </Label>
-                    <p id="ticket-auto-close-desc" className="text-sm text-text-muted">
-                      {t("settings.autoCloseDesc")}
-                    </p>
-                  </div>
-                  <Input
-                    // Saved on leaving the field: closing deletes channels, so
-                    // typing "24" must not pass through "2".
-                    key={settings.autoCloseHours}
-                    id="ticket-auto-close"
-                    aria-describedby="ticket-auto-close-desc"
-                    type="number"
-                    min={0}
-                    max={720}
-                    defaultValue={settings.autoCloseHours}
-                    onBlur={(e) => {
-                      if (e.target.value !== String(settings.autoCloseHours)) {
-                        handleNumberSetting("autoCloseHours", e.target.value);
-                      }
-                    }}
-                    onKeyDown={(e) => {
-                      if (e.key === "Enter") e.currentTarget.blur();
-                    }}
-                    className="w-24"
-                  />
-                </div>
-
-                <Separator />
-
-                <div>
-                  <Label htmlFor="naming-format">{t("common:labels.name")}</Label>
-                  <Input
-                    id="naming-format"
-                    value={settings.namingFormat}
-                    onChange={(e) => handleNamingFormatChange(e.target.value)}
-                    className="w-64"
-                  />
-                  <p className="mt-1 text-xs text-text-muted">
-                    {t("settings.namingFormatHint")}
-                  </p>
-                </div>
-
-                <Separator />
-
-                <Button onClick={handleSaveSettings} disabled={updateSettings.isPending}>
-                  {t("common:actions.save")}
-                </Button>
-              </div>
+              <TicketSettingsForm guildId={guildId} settings={settings} />
             ) : (
               <LoadError error={settingsError} onRetry={() => void refetchSettings()} />
             )}
@@ -587,17 +459,25 @@ export function TicketsPage() {
         </TabsContent>
       </Tabs>
 
-      {/* Close Ticket Confirmation */}
+      <TicketDetailsDialog
+        guildId={guildId}
+        ticket={viewing}
+        people={people}
+        onClose={() => setViewing(null)}
+      />
       <ConfirmDialog
-        open={closeConfirmId !== null}
-        onOpenChange={(open) => { if (!open) setCloseConfirmId(null); }}
-        title={t("actions.close")}
-        description={t("common:confirm.deleteMessage")}
+        open={closing !== null}
+        onOpenChange={(open) => { if (!open) setClosing(null); }}
+        title={t("closeTitle", { id: closing?.id })}
+        description={
+          closing
+            ? `${people.get(closing.userId)?.displayName ?? closing.userId}\n\n${t("closeDesc")}`
+            : ""
+        }
         confirmLabel={t("actions.close")}
         destructive
         onConfirm={() => {
-          if (closeConfirmId !== null) handleCloseTicket(closeConfirmId);
-          setCloseConfirmId(null);
+          if (closing) handleCloseTicket(closing.id);
         }}
       />
 

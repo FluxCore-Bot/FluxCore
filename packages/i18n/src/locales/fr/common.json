@@ -53,7 +53,8 @@
     "import": "Importer",
     "submit": "Soumettre",
     "loading": "Chargement...",
-    "retry": "Réessayer"
+    "retry": "Réessayer",
+    "openInDiscord": "Ouvrir dans Discord"
   },
   "labels": {
     "enabled": "Activé",

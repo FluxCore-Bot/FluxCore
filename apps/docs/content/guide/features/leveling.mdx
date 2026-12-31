@@ -175,7 +175,7 @@ switch, or a dash when you are not allowed to read the settings.
 
 | Control | Effect |
 | --- | --- |
-| Table columns | Rank, User ID, Level, XP, Messages, Voice Time. Members are identified by Discord user ID, not by name. Rows are ordered by total XP, highest first. |
+| Table columns | Rank, User, Level, XP, Messages, Voice Time. A name opens that member's [history](/guide/features/moderation#member-history). Rows are ordered by total XP, highest first. |
 | **Previous** / **Next** | Move through the ranking ten members at a time. They appear only when there is more than one page. |
 
 The table is read-only: there is no control here for changing a member's XP.
@@ -201,7 +201,7 @@ Either way, a number on screen is not proof it was stored.
 | **Voice XP** | *Grant XP for time spent in voice channels.* Off stops voice XP without affecting message XP. Switching it off also hides the Voice XP per Minute box. |
 | **Voice XP per Minute** | 0 to 100, shown only while Voice XP is on. XP earned per whole minute counted in voice. Set to 0 and voice time earns nothing and is not added to the member's voice-time total either — the Voice Time column and `/rank`'s voice figure stop growing. |
 | **Level-up Announcements** | *Announce when a member levels up.* Off stops the announcement; the level, the XP, and the role rewards still happen. Only message-driven level-ups are ever announced — a level reached in voice is silent either way. |
-| **Announcement Destination** | Shown only while announcements are on. Two choices: **Same Channel** posts the announcement in the channel where the member's message landed; **Direct Message** sends it to the member privately, and if their direct messages are closed nothing is sent and nothing is reported to you. The hint under the dropdown mentions typing a channel ID into an input above it; there is no such input, and the dropdown offers only these two destinations. |
+| **Announcement Destination** | Shown only while announcements are on. **Same Channel** posts in the channel where the member's message landed. **Direct Message** sends it to the member privately; if their direct messages are closed, nothing is sent. **A specific channel** adds a channel picker, and saves once you pick one. |
 | **Announcement Message** | Shown only while announcements are on. 1 to 500 characters. `{user}` becomes a mention of the member, `{level}` their new level, and `{username}` the display name on their Discord account — the global one, or their username if they have set no display name, and never a nickname they hold in your server — only the first occurrence of each is replaced, so writing `{user}` twice leaves the second one as literal text. The variable browser below the box lists `{user}` and `{level}`. Whatever you write, the announcement can only ever mention the member who levelled up: it cannot ping `@everyone`, `@here`, or any role. The preview underneath shows how the message will read. |
 
 ### Role Rewards tab
@@ -210,9 +210,9 @@ Either way, a number on screen is not proof it was stored.
 
 | Control | Effect |
 | --- | --- |
-| Table columns | Level, Role ID, and a remove button per row. |
+| Table columns | Level, Role, and a remove button per row. |
 | **Level** (in *Add Role Reward*) | 1 to 100. Anything outside that replies *Level must be between 1 and 100* and nothing is added. |
-| **Role ID** (in *Add Role Reward*) | A picker over your server's roles. Leaving it empty replies *Role ID is required*. |
+| **Role** (in *Add Role Reward*) | A picker over your server's roles. Leaving it empty replies *Role ID is required*. |
 | **Add Reward** | Saves the pairing. A level and role pairing that already exists is refused with *A reward for this level and role already exists*; two different roles at the same level are allowed. |
 | Remove (bin) | Asks for confirmation, then deletes the reward. Members who already hold the role keep it — deleting a reward stops future grants, it does not strip anyone. |
 
@@ -242,7 +242,7 @@ earned.*
 
 | Control | Effect |
 | --- | --- |
-| **Channel Multipliers** / **Role Multipliers** tables | Every multiplier you have set, listed by Channel ID or Role ID with its value shown as e.g. *2x*, each with a remove button that asks for confirmation before deleting. |
+| **Channel Multipliers** / **Role Multipliers** tables | Every multiplier you have set, listed by channel or role name with its value shown as e.g. *2x*, each with a remove button that asks for confirmation before deleting. |
 | **Type** (in *Add Multiplier*) | **Channel** or **Role**, which decides what the ID picker beside it offers. Channel lists standard text channels only. |
 | **ID** (in *Add Multiplier*) | The channel or role the multiplier applies to. |
 | **Multiplier** (in *Add Multiplier*) | Greater than 0 and at most 10. A value outside that range replies *Multiplier must be between 0 and 10* and nothing is added; an empty box replies *ID and multiplier value are required*. The box's arrows move in steps of 0.1, but the step is not a rule — a value between steps, such as 2.05, is accepted, stored, and applied to XP exactly as typed. |

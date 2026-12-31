@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "スタッフロール",
     "namingFormatHint": "変数: {number}（ゼロ埋め）、{username}",
     "autoClose": "自動で閉じるまでの時間（時間）",
-    "autoCloseDesc": "この時間、誰も書き込んでいないチケットを閉じます。0で無効になります。"
+    "autoCloseDesc": "この時間、誰も書き込んでいないチケットを閉じます。0で無効になります。",
+    "staffRolesDesc": "チケットの閲覧と担当ができます。",
+    "namingFormat": "チャンネル名の形式"
   },
   "actions": {
     "claim": "対応する",
@@ -76,5 +78,8 @@
     "tickets": "アクティブなチケットはありません。",
     "panels": "チケットパネルはまだ作成されていません。"
   },
-  "loading": "チケットを読み込み中..."
+  "loading": "チケットを読み込み中...",
+  "details": "チケット #{{id}}",
+  "closeTitle": "チケット #{{id}} を閉じますか？",
+  "closeDesc": "記録用チャンネルが設定されている場合は記録が保存されます。その後、チャンネルは削除されます。"
 }

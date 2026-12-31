@@ -53,7 +53,8 @@
     "import": "Impordi",
     "submit": "Esita",
     "loading": "Laadimine...",
-    "retry": "Proovi uuesti"
+    "retry": "Proovi uuesti",
+    "openInDiscord": "Ava Discordis"
   },
   "labels": {
     "enabled": "Lubatud",

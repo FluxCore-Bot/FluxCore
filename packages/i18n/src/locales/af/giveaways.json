@@ -46,5 +46,7 @@
     "deleteFailed": "Kon nie weggeeaksie verwyder nie"
   },
   "empty": "Nog geen weggeeaksies nie. Skep een om te begin.",
-  "loading": "Laai weggeeaksies..."
+  "loading": "Laai weggeeaksies...",
+  "rerollTitle": "Trek nuwe wenners vir {{prize}}?",
+  "rerollDesc": "Dit vervang die huidige wenners en kondig die nuwes in Discord aan."
 }

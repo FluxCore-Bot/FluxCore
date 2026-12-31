@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Anuncis de pujada de nivell",
     "levelUpAnnouncementsDesc": "Anuncia quan un membre puja de nivell.",
     "announceDest": "Destinació de l'anunci",
-    "announceDestHint": "També pots introduir un ID de canal directament al camp d'entrada de dalt.",
     "announceDestSameChannel": "Mateix canal",
     "announceDestDM": "Missatge directe",
     "announceMessage": "Missatge d'anunci",
     "announceMessagePlaceholder": "{user} acaba d'arribar al **Nivell {level}**!",
-    "announceMessageVars": "Variables: {user}, {level}, {username}"
+    "announceMessageVars": "Variables: {user}, {level}, {username}",
+    "announceDestChannel": "Un canal concret"
   },
   "roleRewards": {
     "title": "Recompenses de rols",

@@ -46,5 +46,7 @@
     "deleteFailed": "Ezin izan da zozketa ezabatu"
   },
   "empty": "Oraindik ez dago zozketarik. Sortu bat hasteko.",
-  "loading": "Zozketak kargatzen..."
+  "loading": "Zozketak kargatzen...",
+  "rerollTitle": "{{prize}} sariaren irabazle berriak zozketatu?",
+  "rerollDesc": "Honek uneko irabazleak ordezten ditu eta berriak Discorden iragartzen ditu."
 }

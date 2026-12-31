@@ -53,7 +53,8 @@
     "import": "Inportatu",
     "submit": "Bidali",
     "loading": "Kargatzen...",
-    "retry": "Saiatu berriro"
+    "retry": "Saiatu berriro",
+    "openInDiscord": "Ireki Discorden"
   },
   "labels": {
     "enabled": "Gaituta",

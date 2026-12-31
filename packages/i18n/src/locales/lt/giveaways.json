@@ -46,5 +46,7 @@
     "deleteFailed": "Nepavyko istrinti dovanojimo"
   },
   "empty": "Dovanojimo nera. Sukurkite viena pradziai.",
-  "loading": "Kraunami dovanojimai..."
+  "loading": "Kraunami dovanojimai...",
+  "rerollTitle": "Ištraukti naujus {{prize}} laimėtojus?",
+  "rerollDesc": "Tai pakeičia dabartinius laimėtojus ir paskelbia naujus „Discord“."
 }

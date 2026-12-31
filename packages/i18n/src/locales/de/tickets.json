@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Team-Rollen",
     "namingFormatHint": "Variablen: {number} (mit Nullen aufgefüllt), {username}",
     "autoClose": "Automatisch schließen nach (Stunden)",
-    "autoCloseDesc": "Schließt ein Ticket, in dem so lange niemand geschrieben hat. 0 schaltet das aus."
+    "autoCloseDesc": "Schließt ein Ticket, in dem so lange niemand geschrieben hat. 0 schaltet das aus.",
+    "staffRolesDesc": "Können Tickets sehen und übernehmen.",
+    "namingFormat": "Format des Kanalnamens"
   },
   "actions": {
     "claim": "Uebernehmen",
@@ -76,5 +78,8 @@
     "tickets": "Keine aktiven Tickets.",
     "panels": "Noch keine Ticket-Panels erstellt."
   },
-  "loading": "Tickets werden geladen..."
+  "loading": "Tickets werden geladen...",
+  "details": "Ticket #{{id}}",
+  "closeTitle": "Ticket #{{id}} schließen?",
+  "closeDesc": "Das Transkript wird gespeichert, wenn ein Transkriptkanal festgelegt ist. Danach wird der Kanal gelöscht."
 }

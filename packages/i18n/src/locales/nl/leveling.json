@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Niveau-omhoogmeldingen",
     "levelUpAnnouncementsDesc": "Meld wanneer een lid een hoger niveau bereikt.",
     "announceDest": "Aankondigingsbestemming",
-    "announceDestHint": "Je kunt ook een kanaal-ID rechtstreeks invoeren in het bovenstaande veld.",
     "announceDestSameChannel": "Hetzelfde kanaal",
     "announceDestDM": "Directe berichtgeving",
     "announceMessage": "Aankondigingsbericht",
     "announceMessagePlaceholder": "{user} heeft zojuist **Niveau {level}** bereikt!",
-    "announceMessageVars": "Variabelen: {user}, {level}, {username}"
+    "announceMessageVars": "Variabelen: {user}, {level}, {username}",
+    "announceDestChannel": "Een bepaald kanaal"
   },
   "roleRewards": {
     "title": "Rolbeloningen",

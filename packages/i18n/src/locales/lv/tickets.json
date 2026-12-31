@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Automātiski aizvērt pēc (stundām)",
-    "autoCloseDesc": "Aizver pieteikumu, kurā tik ilgi neviens nav rakstījis. 0 to izslēdz."
+    "autoCloseDesc": "Aizver pieteikumu, kurā tik ilgi neviens nav rakstījis. 0 to izslēdz.",
+    "staffRolesDesc": "Var redzēt un pārņemt pieteikumus.",
+    "namingFormat": "Kanāla nosaukuma formāts"
   },
   "actions": {
     "claim": "Piienemt",
@@ -76,5 +78,8 @@
     "tickets": "Nav aktivu bilesu.",
     "panels": "Bilesu paneli nav izveidoti."
   },
-  "loading": "Iellade biletes..."
+  "loading": "Iellade biletes...",
+  "details": "Pieteikums #{{id}}",
+  "closeTitle": "Aizvērt pieteikumu #{{id}}?",
+  "closeDesc": "Atšifrējums tiek saglabāts, ja ir iestatīts atšifrējumu kanāls. Pēc tam kanāls tiek dzēsts."
 }

@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Oznámení o postupu",
     "levelUpAnnouncementsDesc": "Oznamovat, když člen postoupí na vyšší úroveň.",
     "announceDest": "Místo oznámení",
-    "announceDestHint": "Můžete také zadat ID kanálu přímo do pole výše.",
     "announceDestSameChannel": "Stejný kanál",
     "announceDestDM": "Soukromá zpráva",
     "announceMessage": "Text oznámení",
     "announceMessagePlaceholder": "{user} právě dosáhl **úrovně {level}**!",
-    "announceMessageVars": "Proměnné: {user}, {level}, {username}"
+    "announceMessageVars": "Proměnné: {user}, {level}, {username}",
+    "announceDestChannel": "Konkrétní kanál"
   },
   "roleRewards": {
     "title": "Odměny rolí",

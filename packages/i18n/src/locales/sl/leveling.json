@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Obvestila o napredovanju",
     "levelUpAnnouncementsDesc": "Objavi, ko član napreduje na novo raven.",
     "announceDest": "Cilj obvestila",
-    "announceDestHint": "Lahko vnesete ID kanala neposredno v zgornje polje.",
     "announceDestSameChannel": "Isti kanal",
     "announceDestDM": "Neposredno sporočilo",
     "announceMessage": "Sporočilo obvestila",
     "announceMessagePlaceholder": "{user} je pravkar dosegel **Raven {level}**!",
-    "announceMessageVars": "Spremenljivke: {user}, {level}, {username}"
+    "announceMessageVars": "Spremenljivke: {user}, {level}, {username}",
+    "announceDestChannel": "Določen kanal"
   },
   "roleRewards": {
     "title": "Nagrade za vloge",

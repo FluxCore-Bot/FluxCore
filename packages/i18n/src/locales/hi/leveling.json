@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "लेवल-अप घोषणाएं",
     "levelUpAnnouncementsDesc": "जब कोई सदस्य लेवल अप करे तो घोषणा करें।",
     "announceDest": "घोषणा गंतव्य",
-    "announceDestHint": "आप ऊपर इनपुट में सीधे चैनल ID भी दर्ज कर सकते हैं।",
     "announceDestSameChannel": "वही चैनल",
     "announceDestDM": "डायरेक्ट मैसेज",
     "announceMessage": "घोषणा संदेश",
     "announceMessagePlaceholder": "{user} ने अभी **लेवल {level}** प्राप्त किया!",
-    "announceMessageVars": "वेरिएबल: {user}, {level}, {username}"
+    "announceMessageVars": "वेरिएबल: {user}, {level}, {username}",
+    "announceDestChannel": "कोई विशेष चैनल"
   },
   "roleRewards": {
     "title": "रोल पुरस्कार",

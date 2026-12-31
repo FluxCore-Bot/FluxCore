@@ -617,7 +617,10 @@ export type TicketItem = z.infer<typeof TicketSchema>;
 
 export const TicketListResponseSchema = z.object({
   tickets: z.array(TicketSchema),
+  /** Tickets matching the filter. */
   total: z.number(),
+  /** All of the server's tickets. */
+  counts: z.object({ total: z.number(), open: z.number(), claimed: z.number() }),
 });
 export type TicketListResponse = z.infer<typeof TicketListResponseSchema>;
 

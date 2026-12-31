@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Otomatik kapatma süresi (saat)",
-    "autoCloseDesc": "Bu süre boyunca kimsenin yazmadığı talebi kapatır. 0 bunu kapatır."
+    "autoCloseDesc": "Bu süre boyunca kimsenin yazmadığı talebi kapatır. 0 bunu kapatır.",
+    "staffRolesDesc": "Talepleri görebilir ve üstlenebilir.",
+    "namingFormat": "Kanal adı biçimi"
   },
   "actions": {
     "claim": "Üstlen",
@@ -76,5 +78,8 @@
     "tickets": "Aktif talep yok.",
     "panels": "Henüz destek talebi paneli oluşturulmadı."
   },
-  "loading": "Talepler yükleniyor..."
+  "loading": "Talepler yükleniyor...",
+  "details": "Talep #{{id}}",
+  "closeTitle": "Talep #{{id}} kapatılsın mı?",
+  "closeDesc": "Döküm kanalı ayarlandıysa döküm kaydedilir. Ardından kanal silinir."
 }

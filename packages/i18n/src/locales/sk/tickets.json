@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Automaticky zatvoriť po (hodinách)",
-    "autoCloseDesc": "Zatvorí tiket, do ktorého tak dlho nikto nenapísal. 0 to vypne."
+    "autoCloseDesc": "Zatvorí tiket, do ktorého tak dlho nikto nenapísal. 0 to vypne.",
+    "staffRolesDesc": "Vidia tikety a môžu si ich prevziať.",
+    "namingFormat": "Formát názvu kanála"
   },
   "actions": {
     "claim": "Claim",
@@ -76,5 +78,8 @@
     "tickets": "No active tickets.",
     "panels": "No ticket panels created yet."
   },
-  "loading": "Loading tickets..."
+  "loading": "Loading tickets...",
+  "details": "Tiket #{{id}}",
+  "closeTitle": "Zatvoriť tiket #{{id}}?",
+  "closeDesc": "Prepis sa uloží, ak je nastavený kanál na prepisy. Potom sa kanál odstráni."
 }

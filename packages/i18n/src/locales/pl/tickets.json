@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Automatyczne zamknięcie po (godzinach)",
-    "autoCloseDesc": "Zamyka zgłoszenie, w którym nikt tak długo nie pisał. 0 wyłącza tę opcję."
+    "autoCloseDesc": "Zamyka zgłoszenie, w którym nikt tak długo nie pisał. 0 wyłącza tę opcję.",
+    "staffRolesDesc": "Mogą widzieć i przejmować zgłoszenia.",
+    "namingFormat": "Format nazwy kanału"
   },
   "actions": {
     "claim": "Przypisz",
@@ -76,5 +78,8 @@
     "tickets": "Brak aktywnych tiketów.",
     "panels": "Nie utworzono jeszcze żadnych paneli tiketów."
   },
-  "loading": "Ładowanie tiketów..."
+  "loading": "Ładowanie tiketów...",
+  "details": "Zgłoszenie #{{id}}",
+  "closeTitle": "Zamknąć zgłoszenie #{{id}}?",
+  "closeDesc": "Zapis rozmowy zostanie zachowany, jeśli ustawiono kanał zapisów. Potem kanał zostanie usunięty."
 }

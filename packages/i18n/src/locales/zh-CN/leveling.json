@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "升级公告",
     "levelUpAnnouncementsDesc": "当成员升级时发送公告。",
     "announceDest": "公告目标",
-    "announceDestHint": "您也可以在上方的输入框中直接输入频道 ID。",
     "announceDestSameChannel": "相同频道",
     "announceDestDM": "私信",
     "announceMessage": "公告消息",
     "announceMessagePlaceholder": "{user} 刚刚达到了 **{level} 级**！",
-    "announceMessageVars": "变量：{user}、{level}、{username}"
+    "announceMessageVars": "变量：{user}、{level}、{username}",
+    "announceDestChannel": "指定频道"
   },
   "roleRewards": {
     "title": "角色奖励",

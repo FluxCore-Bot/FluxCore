@@ -4,6 +4,9 @@ import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
 import { toastOutcome } from "../../../shared/lib/toastOutcome";
 import { ApiError } from "../../../shared/lib/client";
+import { MemberName } from "../../../shared/components/MemberName";
+import { usePeople } from "../../../shared/hooks/usePeople";
+import type { GiveawayItem } from "../../../shared/lib/schemas";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
 import { EmptyState } from "../../../shared/components/EmptyState";
 import { PageHeader } from "../../../shared/components/PageHeader";
@@ -153,6 +156,9 @@ export function GiveawaysPage() {
       },
     );
   }
+
+  const [rerolling, setRerolling] = useState<GiveawayItem | null>(null);
+  const people = usePeople(guildId, (pastData?.giveaways ?? []).flatMap((g) => g.winnerIds));
 
   function handleEnd(id: number) {
     endGiveaway.mutate(id, {
@@ -329,9 +335,15 @@ export function GiveawaysPage() {
                           </TableCell>
                           <TableCell className="font-medium">{g.prize}</TableCell>
                           <TableCell>
-                            {g.winnerIds.length > 0
-                              ? g.winnerIds.map((id) => id.slice(0, 8)).join(", ")
-                              : t("common:labels.none")}
+                            {g.winnerIds.length > 0 ? (
+                              <div className="space-y-2">
+                                {g.winnerIds.map((id) => (
+                                  <MemberName key={id} guildId={guildId} id={id} people={people} />
+                                ))}
+                              </div>
+                            ) : (
+                              t("common:labels.none")
+                            )}
                           </TableCell>
                           <TableCell>{g.entrantIds.length}</TableCell>
                           <TableCell>
@@ -341,7 +353,7 @@ export function GiveawaysPage() {
                             <Button
                               variant="outline"
                               size="sm"
-                              onClick={() => handleReroll(g.id)}
+                              onClick={() => setRerolling(g)}
                               disabled={rerollGiveaway.isPending}
                             >
                               {t("actions.reroll")}
@@ -490,6 +502,16 @@ export function GiveawaysPage() {
       </Tabs>
 
       {/* End Giveaway Confirmation */}
+      <ConfirmDialog
+        open={rerolling !== null}
+        onOpenChange={(open) => { if (!open) setRerolling(null); }}
+        title={t("rerollTitle", { prize: rerolling?.prize })}
+        description={t("rerollDesc")}
+        confirmLabel={t("actions.reroll")}
+        onConfirm={() => {
+          if (rerolling) handleReroll(rerolling.id);
+        }}
+      />
       <ConfirmDialog
         open={endConfirmId !== null}
         onOpenChange={(open) => { if (!open) setEndConfirmId(null); }}

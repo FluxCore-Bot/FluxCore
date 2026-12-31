@@ -53,7 +53,8 @@
     "import": "Voer In",
     "submit": "Dien In",
     "loading": "Laai...",
-    "retry": "Probeer Weer"
+    "retry": "Probeer Weer",
+    "openInDiscord": "Maak oop in Discord"
   },
   "labels": {
     "enabled": "Geaktiveer",

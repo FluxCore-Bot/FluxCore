@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "员工身份组",
     "namingFormatHint": "变量：{number}（补零）、{username}",
     "autoClose": "自动关闭时间（小时）",
-    "autoCloseDesc": "关闭在此时间内无人发言的工单。0 表示不启用。"
+    "autoCloseDesc": "关闭在此时间内无人发言的工单。0 表示不启用。",
+    "staffRolesDesc": "可以查看和接手工单。",
+    "namingFormat": "频道名称格式"
   },
   "actions": {
     "claim": "认领",
@@ -76,5 +78,8 @@
     "tickets": "没有活跃工单。",
     "panels": "尚未创建工单面板。"
   },
-  "loading": "正在加载工单..."
+  "loading": "正在加载工单...",
+  "details": "工单 #{{id}}",
+  "closeTitle": "关闭工单 #{{id}}？",
+  "closeDesc": "如果设置了记录频道，将保存聊天记录。然后频道会被删除。"
 }

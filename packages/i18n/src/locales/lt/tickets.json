@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Automatiškai uždaryti po (valandų)",
-    "autoCloseDesc": "Uždaro užklausą, kurioje tiek laiko niekas nerašė. 0 tai išjungia."
+    "autoCloseDesc": "Uždaro užklausą, kurioje tiek laiko niekas nerašė. 0 tai išjungia.",
+    "staffRolesDesc": "Gali matyti ir perimti užklausas.",
+    "namingFormat": "Kanalo pavadinimo formatas"
   },
   "actions": {
     "claim": "Paimti",
@@ -76,5 +78,8 @@
     "tickets": "Nera aktyviu bilietu.",
     "panels": "Bilietu paneliu nesukurta."
   },
-  "loading": "Kraunami bilietai..."
+  "loading": "Kraunami bilietai...",
+  "details": "Užklausa #{{id}}",
+  "closeTitle": "Uždaryti užklausą #{{id}}?",
+  "closeDesc": "Išrašas išsaugomas, jei nustatytas išrašų kanalas. Tada kanalas ištrinamas."
 }

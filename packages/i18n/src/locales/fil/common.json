@@ -53,7 +53,8 @@
     "import": "I-import",
     "submit": "Isumite",
     "loading": "Naglo-load...",
-    "retry": "Subukan Muli"
+    "retry": "Subukan Muli",
+    "openInDiscord": "Buksan sa Discord"
   },
   "labels": {
     "enabled": "Pinagana",

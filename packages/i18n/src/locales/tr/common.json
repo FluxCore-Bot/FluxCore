@@ -53,7 +53,8 @@
     "import": "İçe Aktar",
     "submit": "Gönder",
     "loading": "Yükleniyor...",
-    "retry": "Tekrar Dene"
+    "retry": "Tekrar Dene",
+    "openInDiscord": "Discord'da aç"
   },
   "labels": {
     "enabled": "Etkin",

@@ -121,6 +121,15 @@ export async function getTickets(
   return { tickets: rows.map(rowToTicket), total };
 }
 
+/** The server's tickets by status, whatever the list is filtered to. */
+export async function countTickets(
+  guildId: string,
+): Promise<{ total: number; open: number; claimed: number }> {
+  const rows = await getPrisma().ticket.groupBy({ by: ["status"], where: { guildId }, _count: true });
+  const of = (status: TicketStatus) => rows.find((row) => row.status === status)?._count ?? 0;
+  return { total: rows.reduce((sum, row) => sum + row._count, 0), open: of("open"), claimed: of("claimed") };
+}
+
 export async function getOpenTicketCount(guildId: string, userId: string): Promise<number> {
   const prisma = getPrisma();
   return prisma.ticket.count({

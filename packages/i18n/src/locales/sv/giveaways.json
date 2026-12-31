@@ -46,5 +46,7 @@
     "deleteFailed": "Misslyckades med att ta bort utlottning"
   },
   "empty": "Inga utlottningar ännu. Skapa en för att komma igång.",
-  "loading": "Laddar utlottningar..."
+  "loading": "Laddar utlottningar...",
+  "rerollTitle": "Dra nya vinnare av {{prize}}?",
+  "rerollDesc": "Detta ersätter de nuvarande vinnarna och tillkännager de nya i Discord."
 }

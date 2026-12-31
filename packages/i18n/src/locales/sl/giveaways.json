@@ -46,5 +46,7 @@
     "deleteFailed": "Brisanje nagradne igre ni uspelo"
   },
   "empty": "Še ni nagradnih iger. Ustvarite eno za začetek.",
-  "loading": "Nalaganje nagradnih iger..."
+  "loading": "Nalaganje nagradnih iger...",
+  "rerollTitle": "Izžrebati nove zmagovalce za {{prize}}?",
+  "rerollDesc": "To zamenja trenutne zmagovalce in nove objavi v Discordu."
 }

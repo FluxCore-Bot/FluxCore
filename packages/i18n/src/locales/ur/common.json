@@ -53,7 +53,8 @@
     "import": "درآمد",
     "submit": "جمع کرائیں",
     "loading": "لوڈ ہو رہا ہے...",
-    "retry": "دوبارہ کوشش کریں"
+    "retry": "دوبارہ کوشش کریں",
+    "openInDiscord": "Discord میں کھولیں"
   },
   "labels": {
     "enabled": "فعال",

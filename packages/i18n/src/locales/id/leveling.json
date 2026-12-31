@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Pengumuman Naik Level",
     "levelUpAnnouncementsDesc": "Umumkan ketika anggota naik level.",
     "announceDest": "Tujuan Pengumuman",
-    "announceDestHint": "Anda juga dapat memasukkan ID saluran langsung di kolom input di atas.",
     "announceDestSameChannel": "Saluran yang Sama",
     "announceDestDM": "Pesan Langsung",
     "announceMessage": "Pesan Pengumuman",
     "announceMessagePlaceholder": "{user} baru saja mencapai **Level {level}**!",
-    "announceMessageVars": "Variabel: {user}, {level}, {username}"
+    "announceMessageVars": "Variabel: {user}, {level}, {username}",
+    "announceDestChannel": "Saluran tertentu"
   },
   "roleRewards": {
     "title": "Hadiah Peran",

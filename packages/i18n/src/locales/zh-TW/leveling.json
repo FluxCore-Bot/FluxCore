@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "升級公告",
     "levelUpAnnouncementsDesc": "當成員升級時傳送公告。",
     "announceDest": "公告目標",
-    "announceDestHint": "您也可以在上方的輸入框中直接輸入頻道 ID。",
     "announceDestSameChannel": "相同頻道",
     "announceDestDM": "私訊",
     "announceMessage": "公告訊息",
     "announceMessagePlaceholder": "{user} 剛剛達到了 **{level} 級**！",
-    "announceMessageVars": "變數：{user}、{level}、{username}"
+    "announceMessageVars": "變數：{user}、{level}、{username}",
+    "announceDestChannel": "指定頻道"
   },
   "roleRewards": {
     "title": "角色獎勵",

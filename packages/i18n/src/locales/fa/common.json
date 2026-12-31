@@ -53,7 +53,8 @@
     "import": "ورودی",
     "submit": "ارسال",
     "loading": "در حال بارگذاری...",
-    "retry": "تلاش مجدد"
+    "retry": "تلاش مجدد",
+    "openInDiscord": "باز کردن در Discord"
   },
   "labels": {
     "enabled": "فعال",

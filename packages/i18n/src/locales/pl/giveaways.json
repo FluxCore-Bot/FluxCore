@@ -46,5 +46,7 @@
     "deleteFailed": "Nie udało się usunąć losowania"
   },
   "empty": "Brak losowań. Utwórz pierwsze, aby rozpocząć.",
-  "loading": "Ładowanie losowań..."
+  "loading": "Ładowanie losowań...",
+  "rerollTitle": "Wylosować nowych zwycięzców: {{prize}}?",
+  "rerollDesc": "Zastąpi to obecnych zwycięzców i ogłosi nowych na Discordzie."
 }

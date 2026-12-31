@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Annonces de montee de niveau",
     "levelUpAnnouncementsDesc": "Annoncer quand un membre monte de niveau.",
     "announceDest": "Destination des annonces",
-    "announceDestHint": "Vous pouvez egalement entrer un ID de salon directement dans le champ ci-dessus.",
     "announceDestSameChannel": "Meme salon",
     "announceDestDM": "Message prive",
     "announceMessage": "Message d'annonce",
     "announceMessagePlaceholder": "{user} vient d'atteindre le **Niveau {level}** !",
-    "announceMessageVars": "Variables : {user}, {level}, {username}"
+    "announceMessageVars": "Variables : {user}, {level}, {username}",
+    "announceDestChannel": "Un salon précis"
   },
   "roleRewards": {
     "title": "Recompenses de roles",

@@ -46,5 +46,7 @@
     "deleteFailed": "Failed to delete giveaway"
   },
   "empty": "No giveaways yet. Create one to get started.",
-  "loading": "Loading giveaways..."
+  "loading": "Loading giveaways...",
+  "rerollTitle": "Vyžrebovať nových výhercov ceny {{prize}}?",
+  "rerollDesc": "Nahradí to súčasných výhercov a nových oznámi na Discorde."
 }

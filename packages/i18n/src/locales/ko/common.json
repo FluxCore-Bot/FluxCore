@@ -53,7 +53,8 @@
     "import": "가져오기",
     "submit": "제출",
     "loading": "불러오는 중...",
-    "retry": "재시도"
+    "retry": "재시도",
+    "openInDiscord": "Discord에서 열기"
   },
   "labels": {
     "enabled": "활성화됨",

@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Ogłoszenia o awansach",
     "levelUpAnnouncementsDesc": "Ogłaszaj, gdy członek awansuje na wyższy poziom.",
     "announceDest": "Miejsce ogłoszenia",
-    "announceDestHint": "Możesz również wpisać ID kanału bezpośrednio w polu powyżej.",
     "announceDestSameChannel": "Ten sam kanał",
     "announceDestDM": "Wiadomość prywatna",
     "announceMessage": "Treść ogłoszenia",
     "announceMessagePlaceholder": "{user} właśnie osiągnął **poziom {level}**!",
-    "announceMessageVars": "Zmienne: {user}, {level}, {username}"
+    "announceMessageVars": "Zmienne: {user}, {level}, {username}",
+    "announceDestChannel": "Konkretny kanał"
   },
   "roleRewards": {
     "title": "Nagrody ról",

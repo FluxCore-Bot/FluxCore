@@ -14,6 +14,7 @@ import {
   getTicketById,
   getTickets,
   getOpenTicketCount,
+  countTickets,
   closeTicket,
   claimTicket,
   getTicketPanels,
@@ -77,6 +78,17 @@ describe("Ticket system persistence", () => {
 
   // --- Tickets ---
   describe("ticket CRUD", () => {
+    it("counts every ticket of the server by status", async () => {
+      expect(await countTickets(GUILD_ID)).toEqual({ total: 0, open: 0, claimed: 0 });
+      const ids: number[] = [];
+      for (const [i, guildId] of [GUILD_ID, GUILD_ID, GUILD_ID, "another-guild"].entries()) {
+        ids.push((await createTicket({ guildId, channelId: `count-${i}`, userId: "u1" })).id);
+      }
+      await claimTicket(ids[1], "staff");
+      await closeTicket(ids[2]);
+      expect(await countTickets(GUILD_ID)).toEqual({ total: 3, open: 1, claimed: 1 });
+    });
+
     it("creates and retrieves a ticket by channel", async () => {
       const ticket = await createTicket({
         guildId: GUILD_ID,

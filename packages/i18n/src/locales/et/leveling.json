@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Taseme tõusu teated",
     "levelUpAnnouncementsDesc": "Teata, kui liige tõuseb tasemele.",
     "announceDest": "Teate sihtkoht",
-    "announceDestHint": "Võid sisestada kanali ID ka otse ülaltoodud väljale.",
     "announceDestSameChannel": "Sama kanal",
     "announceDestDM": "Otse-sõnum",
     "announceMessage": "Teate sõnum",
     "announceMessagePlaceholder": "{user} jõudis just **tasemele {level}**!",
-    "announceMessageVars": "Muutujad: {user}, {level}, {username}"
+    "announceMessageVars": "Muutujad: {user}, {level}, {username}",
+    "announceDestChannel": "Kindel kanal"
   },
   "roleRewards": {
     "title": "Rolli auhinnad",

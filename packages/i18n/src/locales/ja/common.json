@@ -53,7 +53,8 @@
     "import": "インポート",
     "submit": "送信",
     "loading": "読み込み中...",
-    "retry": "再試行"
+    "retry": "再試行",
+    "openInDiscord": "Discordで開く"
   },
   "labels": {
     "enabled": "有効",

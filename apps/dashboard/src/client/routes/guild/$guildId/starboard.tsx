@@ -3,6 +3,10 @@ import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
 import { ApiError } from "../../../shared/lib/client";
+import { ChannelName } from "../../../shared/components/ChannelName";
+import { MemberName } from "../../../shared/components/MemberName";
+import { usePeople } from "../../../shared/hooks/usePeople";
+import { discordLink } from "../../../shared/lib/discordLinks";
 import { LoadError } from "../../../shared/components/LoadError";
 import { PageHeader } from "../../../shared/components/PageHeader";
 import {
@@ -40,11 +44,13 @@ import { PageSkeleton, TableSkeleton } from "../../../shared/ui/skeletons";
 
 export function StarboardPage() {
   const { guildId } = useParams({ from: "/guild/$guildId" });
-  const { t } = useTranslation("starboard");
+  const { t } = useTranslation(["starboard", "common"]);
   const { data: settings, isLoading, error: settingsError, refetch: refetchSettings } = useStarboardSettings(guildId);
   const updateSettings = useUpdateStarboardSettings(guildId);
   const [page, setPage] = useState(1);
   const { data: entriesData, isLoading: entriesLoading } = useStarboardEntries(guildId, page);
+
+  const people = usePeople(guildId, (entriesData?.entries ?? []).map((entry) => entry.authorId));
 
   // Local state for form
   const [enabled, setEnabled] = useState(true);
@@ -267,13 +273,22 @@ export function StarboardPage() {
                     <TableBody>
                       {entriesData.entries.map((entry) => (
                         <TableRow key={entry.id}>
-                          <TableCell className="font-mono text-xs">
-                            {entry.originalMessageId}
+                          <TableCell>
+                            <a
+                              href={discordLink(guildId, entry.originalChannelId, entry.originalMessageId)}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="text-sm text-accent"
+                            >
+                              {t("common:actions.openInDiscord")}
+                            </a>
                           </TableCell>
-                          <TableCell className="font-mono text-xs">
-                            {entry.originalChannelId}
+                          <TableCell>
+                            <ChannelName guildId={guildId} id={entry.originalChannelId} />
                           </TableCell>
-                          <TableCell className="font-mono text-xs">{entry.authorId}</TableCell>
+                          <TableCell>
+                            <MemberName guildId={guildId} id={entry.authorId} people={people} />
+                          </TableCell>
                           <TableCell>
                             <Badge variant="secondary">
                               {settings?.emoji ?? "\u2B50"} {entry.starCount}

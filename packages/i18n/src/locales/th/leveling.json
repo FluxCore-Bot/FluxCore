@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "ประกาศเลเวลอัป",
     "levelUpAnnouncementsDesc": "ประกาศเมื่อสมาชิกเลเวลอัป",
     "announceDest": "ช่องทางประกาศ",
-    "announceDestHint": "คุณสามารถป้อน ID แชนเนลโดยตรงในช่องด้านบน",
     "announceDestSameChannel": "แชนเนลเดียวกัน",
     "announceDestDM": "ข้อความส่วนตัว",
     "announceMessage": "ข้อความประกาศ",
     "announceMessagePlaceholder": "{user} เพิ่งถึง **เลเวล {level}** แล้ว!",
-    "announceMessageVars": "ตัวแปร: {user}, {level}, {username}"
+    "announceMessageVars": "ตัวแปร: {user}, {level}, {username}",
+    "announceDestChannel": "ช่องที่ระบุ"
   },
   "roleRewards": {
     "title": "รางวัลบทบาท",

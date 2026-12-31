@@ -53,7 +53,8 @@
     "import": "आयात",
     "submit": "सबमिट करें",
     "loading": "लोड हो रहा है...",
-    "retry": "पुनः प्रयास करें"
+    "retry": "पुनः प्रयास करें",
+    "openInDiscord": "Discord में खोलें"
   },
   "labels": {
     "enabled": "सक्रिय",

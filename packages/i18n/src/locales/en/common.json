@@ -53,7 +53,8 @@
     "submit": "Submit",
     "loading": "Loading...",
     "retry": "Retry",
-    "undo": "Undo"
+    "undo": "Undo",
+    "openInDiscord": "Open in Discord"
   },
   "labels": {
     "enabled": "Enabled",

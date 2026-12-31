@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "레벨업 알림",
     "levelUpAnnouncementsDesc": "멤버가 레벨업할 때 알림을 보냅니다.",
     "announceDest": "알림 채널",
-    "announceDestHint": "위의 입력란에 채널 ID를 직접 입력할 수도 있습니다.",
     "announceDestSameChannel": "같은 채널",
     "announceDestDM": "다이렉트 메시지",
     "announceMessage": "알림 메시지",
     "announceMessagePlaceholder": "{user}님이 **레벨 {level}**에 도달했습니다!",
-    "announceMessageVars": "변수: {user}, {level}, {username}"
+    "announceMessageVars": "변수: {user}, {level}, {username}",
+    "announceDestChannel": "특정 채널"
   },
   "roleRewards": {
     "title": "역할 보상",

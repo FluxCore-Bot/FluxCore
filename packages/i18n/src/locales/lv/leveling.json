@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Limena paaugstinasanas pazinojumi",
     "levelUpAnnouncementsDesc": "Pazinot, kad dalibnieks paaugstina limeni.",
     "announceDest": "Pazinojuma galamerkis",
-    "announceDestHint": "Jus varat ari ievaddit kanala ID tiesii lauka augstakk.",
     "announceDestSameChannel": "Tas pats kanals",
     "announceDestDM": "Privatais zinojums",
     "announceMessage": "Pazinojuma zinojums",
     "announceMessagePlaceholder": "{user} tikko sasniedza **limeni {level}**!",
-    "announceMessageVars": "Maingie: {user}, {level}, {username}"
+    "announceMessageVars": "Maingie: {user}, {level}, {username}",
+    "announceDestChannel": "Konkrēts kanāls"
   },
   "roleRewards": {
     "title": "Lomu atlidzibas",

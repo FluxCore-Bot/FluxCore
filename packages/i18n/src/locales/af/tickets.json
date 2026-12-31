@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Sluit outomaties ná (ure)",
-    "autoCloseDesc": "Sluit 'n kaartjie waarin niemand vir so lank geskryf het nie. 0 skakel dit af."
+    "autoCloseDesc": "Sluit 'n kaartjie waarin niemand vir so lank geskryf het nie. 0 skakel dit af.",
+    "staffRolesDesc": "Kan kaartjies sien en opeis.",
+    "namingFormat": "Kanaalnaamformaat"
   },
   "actions": {
     "claim": "Eis",
@@ -76,5 +78,8 @@
     "tickets": "Geen aktiewe kaartjies nie.",
     "panels": "Nog geen kaartjiepanele geskep nie."
   },
-  "loading": "Laai kaartjies..."
+  "loading": "Laai kaartjies...",
+  "details": "Kaartjie #{{id}}",
+  "closeTitle": "Sluit kaartjie #{{id}}?",
+  "closeDesc": "Die transkripsie word gestoor as 'n transkripsiekanaal gestel is. Daarna word die kanaal geskrap."
 }

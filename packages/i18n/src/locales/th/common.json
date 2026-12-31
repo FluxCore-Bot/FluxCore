@@ -53,7 +53,8 @@
     "import": "นำเข้า",
     "submit": "ส่ง",
     "loading": "กำลังโหลด...",
-    "retry": "ลองอีกครั้ง"
+    "retry": "ลองอีกครั้ง",
+    "openInDiscord": "เปิดใน Discord"
   },
   "labels": {
     "enabled": "เปิดใช้งาน",

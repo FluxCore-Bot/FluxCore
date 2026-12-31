@@ -53,7 +53,8 @@
     "import": "Импортирай",
     "submit": "Изпрати",
     "loading": "Зареждане...",
-    "retry": "Опитай отново"
+    "retry": "Опитай отново",
+    "openInDiscord": "Отваряне в Discord"
   },
   "labels": {
     "enabled": "Активно",

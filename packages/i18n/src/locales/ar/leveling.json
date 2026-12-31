@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "إعلانات الترقية",
     "levelUpAnnouncementsDesc": "الإعلان عندما يرتقي عضو مستوى.",
     "announceDest": "وجهة الإعلان",
-    "announceDestHint": "يمكنك أيضًا إدخال معرف قناة مباشرة في الحقل أعلاه.",
     "announceDestSameChannel": "نفس القناة",
     "announceDestDM": "رسالة خاصة",
     "announceMessage": "رسالة الإعلان",
     "announceMessagePlaceholder": "{user} وصل للتو إلى **المستوى {level}**!",
-    "announceMessageVars": "المتغيرات: {user}، {level}، {username}"
+    "announceMessageVars": "المتغيرات: {user}، {level}، {username}",
+    "announceDestChannel": "قناة محددة"
   },
   "roleRewards": {
     "title": "مكافآت الأدوار",

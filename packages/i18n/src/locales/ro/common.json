@@ -53,7 +53,8 @@
     "import": "Importă",
     "submit": "Trimite",
     "loading": "Se încarcă...",
-    "retry": "Încearcă din nou"
+    "retry": "Încearcă din nou",
+    "openInDiscord": "Deschide în Discord"
   },
   "labels": {
     "enabled": "Activat",

@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Lygio pakelimo pranesimai",
     "levelUpAnnouncementsDesc": "Pranesti, kai narys pakyla i aukstesni lygi.",
     "announceDest": "Pranesimo tikslas",
-    "announceDestHint": "Taip pat galite ivesti kanalo ID tiesiogiai i lauka virs.",
     "announceDestSameChannel": "Tas pats kanalas",
     "announceDestDM": "Privatui zinute",
     "announceMessage": "Pranesimo zinute",
     "announceMessagePlaceholder": "{user} ka tik pasieke **lygi {level}**!",
-    "announceMessageVars": "Kintamieji: {user}, {level}, {username}"
+    "announceMessageVars": "Kintamieji: {user}, {level}, {username}",
+    "announceDestChannel": "Konkretus kanalas"
   },
   "roleRewards": {
     "title": "Roliu apdovanojimai",

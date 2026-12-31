@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Объявления о повышении уровня",
     "levelUpAnnouncementsDesc": "Объявлять, когда участник повышает уровень.",
     "announceDest": "Место объявления",
-    "announceDestHint": "Вы также можете ввести ID канала напрямую в поле выше.",
     "announceDestSameChannel": "Тот же канал",
     "announceDestDM": "Личное сообщение",
     "announceMessage": "Текст объявления",
     "announceMessagePlaceholder": "{user} достиг **уровня {level}**!",
-    "announceMessageVars": "Переменные: {user}, {level}, {username}"
+    "announceMessageVars": "Переменные: {user}, {level}, {username}",
+    "announceDestChannel": "Определённый канал"
   },
   "roleRewards": {
     "title": "Наградные роли",

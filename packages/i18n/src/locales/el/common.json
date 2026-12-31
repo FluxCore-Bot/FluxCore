@@ -53,7 +53,8 @@
     "import": "Εισαγωγή",
     "submit": "Υποβολή",
     "loading": "Φόρτωση...",
-    "retry": "Επανάληψη"
+    "retry": "Επανάληψη",
+    "openInDiscord": "Άνοιγμα στο Discord"
   },
   "labels": {
     "enabled": "Ενεργό",

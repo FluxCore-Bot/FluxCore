@@ -53,7 +53,8 @@
     "import": "Importovat",
     "submit": "Odeslat",
     "loading": "Načítání...",
-    "retry": "Opakovat"
+    "retry": "Opakovat",
+    "openInDiscord": "Otevřít v Discordu"
   },
   "labels": {
     "enabled": "Povoleno",

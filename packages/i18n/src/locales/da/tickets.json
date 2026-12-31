@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Luk automatisk efter (timer)",
-    "autoCloseDesc": "Lukker en sag, som ingen har skrevet i så længe. 0 slår det fra."
+    "autoCloseDesc": "Lukker en sag, som ingen har skrevet i så længe. 0 slår det fra.",
+    "staffRolesDesc": "Kan se og overtage sager.",
+    "namingFormat": "Format for kanalnavn"
   },
   "actions": {
     "claim": "Tildel",
@@ -76,5 +78,8 @@
     "tickets": "Ingen aktive sager.",
     "panels": "Ingen sagspaneler oprettet endnu."
   },
-  "loading": "Indlæser sager..."
+  "loading": "Indlæser sager...",
+  "details": "Sag #{{id}}",
+  "closeTitle": "Luk sag #{{id}}?",
+  "closeDesc": "Udskriften gemmes, hvis der er valgt en kanal til udskrifter. Derefter slettes kanalen."
 }

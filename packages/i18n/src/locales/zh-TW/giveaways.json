@@ -46,5 +46,7 @@
     "deleteFailed": "刪除抽獎失敗"
   },
   "empty": "尚無抽獎活動。建立一個來開始吧。",
-  "loading": "正在載入抽獎..."
+  "loading": "正在載入抽獎...",
+  "rerollTitle": "為 {{prize}} 重新抽出得獎者？",
+  "rerollDesc": "這會取代目前的得獎者，並在 Discord 中公布新的得獎者。"
 }

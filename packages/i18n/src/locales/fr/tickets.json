@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Rôles du staff",
     "namingFormatHint": "Variables : {number} (complété par des zéros), {username}",
     "autoClose": "Fermeture automatique après (heures)",
-    "autoCloseDesc": "Ferme un ticket dans lequel personne n'a écrit pendant cette durée. 0 désactive cette option."
+    "autoCloseDesc": "Ferme un ticket dans lequel personne n'a écrit pendant cette durée. 0 désactive cette option.",
+    "staffRolesDesc": "Peuvent voir et prendre en charge les tickets.",
+    "namingFormat": "Format du nom du salon"
   },
   "actions": {
     "claim": "Prendre en charge",
@@ -76,5 +78,8 @@
     "tickets": "Aucun ticket actif.",
     "panels": "Aucun panneau de tickets cree pour l'instant."
   },
-  "loading": "Chargement des tickets..."
+  "loading": "Chargement des tickets...",
+  "details": "Ticket #{{id}}",
+  "closeTitle": "Fermer le ticket #{{id}} ?",
+  "closeDesc": "La transcription est enregistrée si un salon de transcription est défini. Le salon est ensuite supprimé."
 }

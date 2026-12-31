@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Tutup otomatis setelah (jam)",
-    "autoCloseDesc": "Menutup tiket yang tidak ditulisi siapa pun selama ini. 0 menonaktifkannya."
+    "autoCloseDesc": "Menutup tiket yang tidak ditulisi siapa pun selama ini. 0 menonaktifkannya.",
+    "staffRolesDesc": "Dapat melihat dan mengambil tiket.",
+    "namingFormat": "Format nama saluran"
   },
   "actions": {
     "claim": "Klaim",
@@ -76,5 +78,8 @@
     "tickets": "Tidak ada tiket aktif.",
     "panels": "Belum ada panel tiket yang dibuat."
   },
-  "loading": "Memuat tiket..."
+  "loading": "Memuat tiket...",
+  "details": "Tiket #{{id}}",
+  "closeTitle": "Tutup tiket #{{id}}?",
+  "closeDesc": "Transkrip disimpan jika saluran transkrip sudah diatur. Setelah itu saluran dihapus."
 }

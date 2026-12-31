@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Lukk automatisk etter (timer)",
-    "autoCloseDesc": "Lukker en sak ingen har skrevet i på så lenge. 0 slår dette av."
+    "autoCloseDesc": "Lukker en sak ingen har skrevet i på så lenge. 0 slår dette av.",
+    "staffRolesDesc": "Kan se og ta saker.",
+    "namingFormat": "Format for kanalnavn"
   },
   "actions": {
     "claim": "Tildel",
@@ -76,5 +78,8 @@
     "tickets": "Ingen aktive saker.",
     "panels": "Ingen sakspaneler opprettet ennå."
   },
-  "loading": "Laster saker..."
+  "loading": "Laster saker...",
+  "details": "Sak #{{id}}",
+  "closeTitle": "Lukke sak #{{id}}?",
+  "closeDesc": "Utskriften lagres hvis en utskriftskanal er valgt. Deretter slettes kanalen."
 }

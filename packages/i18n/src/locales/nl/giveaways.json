@@ -46,5 +46,7 @@
     "deleteFailed": "Weggeefactie verwijderen mislukt"
   },
   "empty": "Nog geen weggeefacties. Maak er een aan om te beginnen.",
-  "loading": "Weggeefacties laden..."
+  "loading": "Weggeefacties laden...",
+  "rerollTitle": "Nieuwe winnaars trekken voor {{prize}}?",
+  "rerollDesc": "Dit vervangt de huidige winnaars en maakt de nieuwe bekend in Discord."
 }

@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Vlakop-aankondigings",
     "levelUpAnnouncementsDesc": "Kondig aan wanneer 'n lid vlak op gaan.",
     "announceDest": "Aankondigingsbestemming",
-    "announceDestHint": "Jy kan ook 'n kanaal-ID direk in die invoerveld hierbo invoer.",
     "announceDestSameChannel": "Dieselfde Kanaal",
     "announceDestDM": "Direkte Boodskap",
     "announceMessage": "Aankondigingsboodskap",
     "announceMessagePlaceholder": "{user} het pas **Vlak {level}** bereik!",
-    "announceMessageVars": "Veranderlikes: {user}, {level}, {username}"
+    "announceMessageVars": "Veranderlikes: {user}, {level}, {username}",
+    "announceDestChannel": "'n Spesifieke kanaal"
   },
   "roleRewards": {
     "title": "Rolbelonings",

@@ -53,7 +53,8 @@
     "import": "Importuoti",
     "submit": "Pateikti",
     "loading": "Kraunama...",
-    "retry": "Bandyti dar kartą"
+    "retry": "Bandyti dar kartą",
+    "openInDiscord": "Atidaryti „Discord“"
   },
   "labels": {
     "enabled": "Įjungta",

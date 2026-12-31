@@ -53,7 +53,8 @@
     "import": "இறக்குமதி",
     "submit": "சமர்ப்பி",
     "loading": "ஏற்றுகிறது...",
-    "retry": "மீண்டும் முயற்சி"
+    "retry": "மீண்டும் முயற்சி",
+    "openInDiscord": "Discord-இல் திற"
   },
   "labels": {
     "enabled": "செயலில்",

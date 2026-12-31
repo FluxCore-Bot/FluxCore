@@ -53,7 +53,8 @@
     "import": "Importeren",
     "submit": "Versturen",
     "loading": "Laden...",
-    "retry": "Opnieuw proberen"
+    "retry": "Opnieuw proberen",
+    "openInDiscord": "Openen in Discord"
   },
   "labels": {
     "enabled": "Ingeschakeld",
