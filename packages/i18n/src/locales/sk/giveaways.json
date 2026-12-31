@@ -1,52 +1,50 @@
 {
-  "title": "Giveaways",
-  "subtitle": "Run giveaways with customizable duration, entry requirements, and winner selection.",
+  "title": "Súťaže",
+  "subtitle": "Organizujte súťaže s vlastným trvaním, podmienkami účasti a žrebovaním výhercov.",
   "stats": {
-    "activeGiveaways": "Active Giveaways",
-    "pastGiveaways": "Past Giveaways",
-    "totalEntries": "Total Entries"
+    "activeGiveaways": "Aktívne súťaže",
+    "pastGiveaways": "Minulé súťaže"
   },
   "table": {
-    "prize": "Prize",
-    "winners": "Winners",
-    "entries": "Entries",
-    "endsIn": "Ends In",
-    "status": "Status"
+    "prize": "Cena",
+    "winners": "Výhercovia",
+    "entries": "Účastníci",
+    "endsIn": "Končí sa o",
+    "status": "Stav"
   },
   "statuses": {
-    "active": "Active",
-    "ended": "Ended",
-    "cancelled": "Cancelled"
+    "active": "Aktívna",
+    "ended": "Skončená",
+    "cancelled": "Zrušená"
   },
   "actions": {
-    "create": "Create Giveaway",
-    "edit": "Edit",
-    "end": "End",
-    "reroll": "Reroll",
-    "delete": "Delete"
+    "create": "Vytvoriť súťaž",
+    "edit": "Upraviť",
+    "end": "Ukončiť",
+    "reroll": "Žrebovať znova",
+    "delete": "Odstrániť"
   },
   "form": {
-    "prize": "Prize",
-    "winnersCount": "Number of Winners",
-    "duration": "Duration",
-    "channel": "Channel",
-    "requiredRole": "Required Role",
-    "description": "Description"
+    "prize": "Cena",
+    "winnersCount": "Počet výhercov",
+    "duration": "Trvanie",
+    "channel": "Kanál",
+    "requiredRole": "Požadovaná rola"
   },
   "toast": {
-    "created": "Giveaway created",
-    "createFailed": "Failed to create giveaway",
-    "updated": "Giveaway updated",
-    "updateFailed": "Failed to update giveaway",
-    "ended": "Giveaway ended",
-    "endFailed": "Failed to end giveaway",
-    "rerolled": "Winners rerolled",
-    "rerollFailed": "Failed to reroll winners",
-    "deleted": "Giveaway deleted",
-    "deleteFailed": "Failed to delete giveaway"
+    "created": "Súťaž vytvorená",
+    "createFailed": "Súťaž sa nepodarilo vytvoriť",
+    "updated": "Súťaž aktualizovaná",
+    "updateFailed": "Súťaž sa nepodarilo aktualizovať",
+    "ended": "Súťaž ukončená",
+    "endFailed": "Súťaž sa nepodarilo ukončiť",
+    "rerolled": "Vyžrebovaní noví výhercovia",
+    "rerollFailed": "Nových výhercov sa nepodarilo vyžrebovať",
+    "deleted": "Súťaž odstránená",
+    "deleteFailed": "Súťaž sa nepodarilo odstrániť"
   },
-  "empty": "No giveaways yet. Create one to get started.",
-  "loading": "Loading giveaways...",
+  "empty": "Zatiaľ žiadne súťaže. Začnite vytvorením prvej.",
+  "loading": "Načítavajú sa súťaže...",
   "rerollTitle": "Vyžrebovať nových výhercov ceny {{prize}}?",
   "rerollDesc": "Nahradí to súčasných výhercov a nových oznámi na Discorde."
 }

@@ -7,28 +7,19 @@
     "executions": "Lần Thực Thi",
     "successRate": "Tỷ Lệ Thành Công"
   },
-  "errorsInLast24h": "{{count}} lỗi trong 24 giờ qua",
-  "errorsInLast24h_other": "{{count}} lỗi trong 24 giờ qua",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "Hoạt Động Gần Đây",
+    "viewAllLogs": "Xem tất cả nhật ký",
+    "empty": "Chưa ghi nhận hoạt động nào"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "Sự Kiện Thường Gặp Nhất",
+    "empty": "Chưa có dữ liệu sự kiện"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "Xu Hướng Thực Thi",
+    "success": "Thành Công",
+    "errors": "Lỗi"
   },
   "attention": {
     "title": "Cần chú ý",

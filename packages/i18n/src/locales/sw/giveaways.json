@@ -3,8 +3,7 @@
   "subtitle": "Endesha zawadi zenye muda, masharti ya kushiriki, na uchaguzi wa washindi unaoweza kubinafsishwa.",
   "stats": {
     "activeGiveaways": "Zawadi Hai",
-    "pastGiveaways": "Zawadi Zilizopita",
-    "totalEntries": "Jumla ya Washiriki"
+    "pastGiveaways": "Zawadi Zilizopita"
   },
   "table": {
     "prize": "Tuzo",
@@ -30,8 +29,7 @@
     "winnersCount": "Idadi ya Washindi",
     "duration": "Muda",
     "channel": "Chaneli",
-    "requiredRole": "Jukumu Linalohitajika",
-    "description": "Maelezo"
+    "requiredRole": "Jukumu Linalohitajika"
   },
   "toast": {
     "created": "Zawadi imeundwa",

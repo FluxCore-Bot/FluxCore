@@ -3,8 +3,7 @@
   "subtitle": "Run giveaways with customizable duration, entry requirements, and winner selection.",
   "stats": {
     "activeGiveaways": "Active Giveaways",
-    "pastGiveaways": "Past Giveaways",
-    "totalEntries": "Total Entries"
+    "pastGiveaways": "Past Giveaways"
   },
   "table": {
     "prize": "Prize",
@@ -30,8 +29,7 @@
     "winnersCount": "Number of Winners",
     "duration": "Duration",
     "channel": "Channel",
-    "requiredRole": "Required Role",
-    "description": "Description"
+    "requiredRole": "Required Role"
   },
   "toast": {
     "created": "Giveaway created",

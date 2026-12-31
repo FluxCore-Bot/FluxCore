@@ -13,9 +13,6 @@
     "enableTitle": "Turn on the permission system?",
     "enableDesc": "Everyone except the server owner will only reach what their dashboard roles allow. People without a role lose access until they get one."
   },
-  "warning": {
-    "disabled": "The permission system is disabled. All dashboard admins currently have full access. Enable it above to enforce granular permissions."
-  },
   "tabs": {
     "roles": "Roles",
     "auditLog": "Audit Log"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Dashboard Roles",
     "empty": "No roles created yet.",
-    "selectHint": "Select a role to edit, or create a new one.",
     "default": "Default",
-    "name": "Name",
-    "members": "Members",
-    "permissions": "Permissions",
-    "edit": "Edit",
     "delete": "Delete"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Created \"{{name}}\" role"
   },
   "roleEditor": {
-    "memberCount": "{{count}} member",
-    "memberCount_plural": "{{count}} members",
     "name": "Role Name",
     "color": "Color",
     "defaultRole": "Default role",
     "permissions": "Permissions",
     "allBadge": "All",
-    "discordRoles": "Discord Roles",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "The permission list could not be loaded. Try refreshing the page.",
     "registryEmpty": "No permissions are available to assign yet.",
@@ -63,14 +52,6 @@
       "assignedBy": "Added by {{name}} on {{date}}",
       "removeAria": "Remove {{name}} from this role"
     }
-  },
-  "roleForm": {
-    "name": "Role Name",
-    "discordRoles": "Discord Roles",
-    "permissions": "Permissions",
-    "create": "Create Role",
-    "update": "Update Role",
-    "cancel": "Cancel"
   },
   "createDialog": {
     "title": "Create Dashboard Role",
@@ -151,19 +132,12 @@
   },
   "confirm": {
     "deleteTitle": "Delete role \"{{name}}\"?",
-    "deleteMessage": "This will remove the role and unassign all members. This action cannot be undone.",
-    "deleteRole": "Are you sure you want to delete this role? Members will lose their assigned permissions."
-  },
-  "saveButton": {
-    "saving": "Saving...",
-    "save": "Save Changes"
+    "deleteMessage": "This will remove the role and unassign all members. This action cannot be undone."
   },
   "deleteButton": {
-    "deleting": "Deleting...",
     "delete": "Delete"
   },
   "createButton": {
-    "creating": "Creating...",
     "create": "Create"
   },
   "loading": "Loading permissions...",

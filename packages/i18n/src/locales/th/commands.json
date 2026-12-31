@@ -18,7 +18,7 @@
     "status": "สถานะ"
   },
   "triggerTypes": {
-    "command": "!command",
+    "command": "!คำสั่ง",
     "keyword": "คีย์เวิร์ด",
     "startsWith": "ขึ้นต้นด้วย",
     "regex": "Regex",
@@ -37,9 +37,7 @@
     "response": "การตอบกลับ",
     "message": "ข้อความ",
     "embedTitle": "ชื่อ Embed",
-    "embedDescription": "คำอธิบาย Embed",
-    "color": "สี",
-    "footer": "ส่วนท้าย"
+    "embedDescription": "คำอธิบาย Embed"
   },
   "options": {
     "cooldown": "คูลดาวน์ (วินาที)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "ข้อจำกัด",
     "allowedChannels": "แชนเนลที่อนุญาต (ว่าง = ทั้งหมด)",
-    "allowedRoles": "บทบาทที่อนุญาต (ว่าง = ทุกคน)",
-    "addChannel": "เพิ่มแชนเนล",
-    "addRole": "เพิ่มบทบาท"
+    "allowedRoles": "บทบาทที่อนุญาต (ว่าง = ทุกคน)"
   },
   "actions": {
     "create": "สร้าง",
@@ -66,12 +62,9 @@
     "removeRole": "ลบบทบาท"
   },
   "actionsSection": {
-    "title": "แอ็กชัน ({{count}}/5)",
-    "noActions": "ยังไม่ได้ตั้งค่าแอ็กชัน เพิ่มแอ็กชันเพื่อกำหนดพฤติกรรมของคำสั่งนี้",
-    "maxActions": "สูงสุด 5 แอ็กชันต่อคำสั่ง"
+    "title": "แอ็กชัน ({{count}}/5)"
   },
   "variables": {
-    "title": "ตัวแปรเทมเพลต",
     "description": "ใช้ตัวแปรเหล่านี้ในการตอบกลับคำสั่ง จะถูกแทนที่ด้วยค่าจริงเมื่อคำสั่งถูกทริกเกอร์",
     "table": {
       "variable": "ตัวแปร",
@@ -101,8 +94,6 @@
   "empty": "ยังไม่มีคำสั่งกำหนดเอง",
   "loading": "กำลังโหลดคำสั่ง...",
   "badge": {
-    "active": "ใช้งาน",
-    "disabled": "ปิดใช้งาน",
     "text": "ข้อความ",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "ต้องระบุชื่อคำสั่ง"
   },
   "triggerPrefix": "ทริกเกอร์: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "แน่ใจหรือว่าต้องการลบคำสั่งนี้? การดำเนินการนี้ไม่สามารถย้อนกลับได้"
 }

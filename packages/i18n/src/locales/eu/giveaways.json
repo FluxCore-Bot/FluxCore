@@ -3,8 +3,7 @@
   "subtitle": "Kudeatu zozketak iraupena, parte-hartze baldintzak eta irabazleen hautaketa pertsonalizagarriarekin.",
   "stats": {
     "activeGiveaways": "Zozketa aktiboak",
-    "pastGiveaways": "Iraganeko zozketak",
-    "totalEntries": "Parte-hartze guztiak"
+    "pastGiveaways": "Iraganeko zozketak"
   },
   "table": {
     "prize": "Saria",
@@ -30,8 +29,7 @@
     "winnersCount": "Irabazle kopurua",
     "duration": "Iraupena",
     "channel": "Kanala",
-    "requiredRole": "Beharrezko rola",
-    "description": "Deskripzioa"
+    "requiredRole": "Beharrezko rola"
   },
   "toast": {
     "created": "Zozketa sortuta",

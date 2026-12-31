@@ -7,23 +7,14 @@
     "executions": "ایگزیکیوشنز",
     "successRate": "کامیابی کی شرح"
   },
-  "errorsInLast24h": "گزشتہ 24 گھنٹوں میں {{count}} خرابی",
-  "errorsInLast24h_other": "گزشتہ 24 گھنٹوں میں {{count}} خرابیاں",
   "recentActivity": {
     "title": "حالیہ سرگرمی",
     "viewAllLogs": "تمام لاگز دیکھیں",
-    "empty": "ابھی تک کوئی سرگرمی ریکارڈ نہیں ہوئی",
-    "timeAgo": {
-      "justNow": "ابھی ابھی",
-      "minutes": "{{count}} منٹ پہلے",
-      "hours": "{{count}} گھنٹے پہلے",
-      "days": "{{count}} دن پہلے"
-    }
+    "empty": "ابھی تک کوئی سرگرمی ریکارڈ نہیں ہوئی"
   },
   "eventDistribution": {
     "title": "سرِفہرست ایونٹس",
-    "empty": "ابھی تک کوئی ایونٹ ڈیٹا نہیں",
-    "executions": "{{count}} ایگزیکیوشنز"
+    "empty": "ابھی تک کوئی ایونٹ ڈیٹا نہیں"
   },
   "executionChart": {
     "title": "ایگزیکیوشن رجحان",

@@ -7,28 +7,19 @@
     "executions": "Kjøringer",
     "successRate": "Suksessrate"
   },
-  "errorsInLast24h": "{{count}} feil siste 24t",
-  "errorsInLast24h_other": "{{count}} feil siste 24t",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "Nylig aktivitet",
+    "viewAllLogs": "Vis alle logger",
+    "empty": "Ingen aktivitet registrert ennå"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "Vanligste hendelser",
+    "empty": "Ingen hendelsesdata ennå"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "Kjøringer over tid",
+    "success": "Vellykket",
+    "errors": "Feil"
   },
   "attention": {
     "title": "Trenger oppmerksomhet",

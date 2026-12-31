@@ -33,7 +33,7 @@ const BADGES: Record<Exclude<MemberHistoryEntry["kind"], "cases">, BadgeProps["v
 
 /** Everything on record about one member, whichever page it came from. */
 export function MemberPage() {
-  const { t } = useTranslation(["common", "moderation", "security"]);
+  const { t } = useTranslation(["common", "moderation", "security", "logs"]);
   const { guildId, userId } = useParams({ from: "/guild/$guildId/members/$userId" });
   const navigate = useNavigate();
   const { data, isLoading } = useMemberHistory(guildId, userId);
@@ -42,9 +42,9 @@ export function MemberPage() {
   if (isLoading || !data) return <PageSkeleton tabs={false} content="table" />;
 
   const typeLabel = ({ kind, type }: MemberHistoryEntry) => {
-    if (kind === "logs") return type;
-    const key = kind === "security" ? `security:raidEventTypes.${type}` : `moderation:actions.${type}`;
-    return t(key, { defaultValue: type });
+    const texts = { logs: "logs:events.types", security: "security:raidEventTypes" };
+    const group = kind === "logs" || kind === "security" ? texts[kind] : "moderation:actions";
+    return t(`${group}.${type}`, { defaultValue: type });
   };
   const totals = Object.values(data.totals);
 

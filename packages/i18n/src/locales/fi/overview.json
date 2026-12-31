@@ -7,28 +7,19 @@
     "executions": "Suoritukset",
     "successRate": "Onnistumisprosentti"
   },
-  "errorsInLast24h": "{{count}} virhe viimeisen 24t aikana",
-  "errorsInLast24h_other": "{{count}} virhettä viimeisen 24t aikana",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "Viimeaikainen toiminta",
+    "viewAllLogs": "Näytä kaikki lokit",
+    "empty": "Toimintaa ei ole vielä kirjattu"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "Yleisimmät tapahtumat",
+    "empty": "Tapahtumatietoja ei ole vielä"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "Suoritusten kehitys",
+    "success": "Onnistuneet",
+    "errors": "Virheet"
   },
   "attention": {
     "title": "Vaatii huomiota",

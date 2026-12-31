@@ -7,28 +7,19 @@
     "executions": "Utekelezaji",
     "successRate": "Kiwango cha Mafanikio"
   },
-  "errorsInLast24h": "Hitilafu {{count}} katika masaa 24 yaliyopita",
-  "errorsInLast24h_other": "Hitilafu {{count}} katika masaa 24 yaliyopita",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "Shughuli za Hivi Karibuni",
+    "viewAllLogs": "Tazama kumbukumbu zote",
+    "empty": "Hakuna shughuli iliyorekodiwa bado"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "Matukio Yanayoongoza",
+    "empty": "Hakuna data ya matukio bado"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "Mwenendo wa Utekelezaji",
+    "success": "Mafanikio",
+    "errors": "Hitilafu"
   },
   "attention": {
     "title": "Inahitaji kuangaliwa",

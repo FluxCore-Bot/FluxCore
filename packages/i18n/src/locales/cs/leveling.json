@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Pořadí",
-    "userId": "ID uživatele",
     "level": "Úroveň",
     "xp": "XP",
     "messages": "Zprávy",
@@ -42,44 +41,27 @@
     "announceDestDM": "Soukromá zpráva",
     "announceMessage": "Text oznámení",
     "announceMessagePlaceholder": "{user} právě dosáhl **úrovně {level}**!",
-    "announceMessageVars": "Proměnné: {user}, {level}, {username}",
     "announceDestChannel": "Konkrétní kanál"
   },
   "roleRewards": {
-    "title": "Odměny rolí",
     "description": "Automaticky přidělujte role, když členové dosáhnou určitých úrovní.",
     "addReward": "Přidat odměnu",
     "addRewardTitle": "Přidat odměnu role",
     "level": "Úroveň",
     "levelPrefix": "Úroveň {{level}}",
-    "roleId": "ID role",
     "levelPlaceholder": "např. 5",
-    "rolePlaceholder": "např. 123456789",
-    "removeReward": "Odebrat",
     "noRewards": "Žádné odměny rolí nejsou nakonfigurovány."
   },
   "exclusions": {
     "title": "Výjimky XP",
-    "description": "Kanály a role, za které se neuděluje XP.",
-    "noXpChannels": "Kanály bez XP (ID oddělená čárkou)",
-    "noXpChannelsPlaceholder": "např. 123456789, 987654321",
-    "noXpRoles": "Role bez XP (ID oddělená čárkou)",
-    "noXpRolesPlaceholder": "např. 123456789, 987654321",
-    "save": "Uložit výjimky"
+    "description": "Kanály a role, za které se neuděluje XP."
   },
   "multipliers": {
-    "title": "Násobičky XP",
     "description": "Nastavte násobičky XP pro kanály nebo role. Násobička 2 zdvojnásobí získané XP.",
-    "channelMultipliers": "Násobičky kanálů",
-    "roleMultipliers": "Násobičky rolí",
-    "channelId": "ID kanálu",
-    "roleId": "ID role",
     "multiplier": "Násobička",
     "type": "Typ",
     "typeChannel": "Kanál",
     "typeRole": "Role",
-    "id": "ID",
-    "idPlaceholder": "ID kanálu nebo role",
     "value": "Násobička",
     "valuePlaceholder": "např. 2",
     "add": "Přidat násobičku",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Předchozí",
-    "next": "Další",
-    "pageInfo": "Stránka {{page}} z {{totalPages}} ({{total}} celkem)"
+    "next": "Další"
   },
   "loading": "Načítání žebříčku...",
-  "loadingGeneric": "Načítání...",
   "emptyLeaderboard": "Zatím žádný člen nezískal XP.",
   "toast": {
     "saved": "Nastavení úrovní uloženo",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}h {{minutes}}m",
     "voiceTimeMinutesOnly": "{{minutes}}m"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Opravdu chcete odebrat tuto odměnu v podobě role? Tuto akci nelze vrátit zpět.",
+  "confirmRemoveMultiplier": "Opravdu chcete odebrat tuto násobičku XP? Tuto akci nelze vrátit zpět."
 }

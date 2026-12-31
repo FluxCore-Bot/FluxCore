@@ -6,10 +6,7 @@
     "description": "Washa ugunduzi wa kiotomatiki na majibu kwa mashambulizi yaliyoratibiwa, akaunti zenye tuhuma, na vitendo vya uharibifu."
   },
   "sections": {
-    "joinRate": "Kiwango cha Kujiunga",
-    "accountAge": "Umri wa Akaunti",
     "antiNuke": "Kinga ya Uharibifu",
-    "lockdown": "Kufunga",
     "events": "Matukio"
   },
   "joinRate": {
@@ -39,33 +36,19 @@
     "title": "Ulinzi Dhidi ya Uharibifu",
     "description": "Gundua ufutaji wa chaneli/majukumu kwa wingi na kuweka karantini mtumiaji anayehusika kwa kuondoa majukumu yake yote.",
     "threshold": "Kizingiti cha Ufutaji",
-    "thresholdHint": "Idadi ya ufutaji ndani ya sekunde 10 ili kuanzisha karantini",
-    "channelDeleteThreshold": "Kizingiti cha Ufutaji wa Chaneli",
-    "roleDeleteThreshold": "Kizingiti cha Ufutaji wa Majukumu",
-    "massbanThreshold": "Kizingiti cha Kuzuia kwa Wingi",
-    "interval": "Muda (sekunde)",
-    "action": "Kitendo"
+    "thresholdHint": "Idadi ya ufutaji ndani ya sekunde 10 ili kuanzisha karantini"
   },
   "lockdown": {
     "title": "Kufunga Kiotomatiki kwa Mashambulizi",
     "description": "Funga chaneli zote kiotomatiki wakati mashambulizi yanapogunduliwa.",
-    "whitelistedRoles": "Vitambulisho vya Majukumu Yaliyoruhusiwa (vilivyotenganishwa kwa koma)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "Wanachama wenye majukumu haya watatolewa kwenye ugunduzi wa mashambulizi.",
-    "logChannel": "Kitambulisho cha Chaneli ya Kumbukumbu",
-    "logChannelPlaceholder": "Kitambulisho cha chaneli kwa kumbukumbu za matukio ya mashambulizi...",
-    "enableButton": "Washa Kufunga",
     "disableButton": "Zima Kufunga",
     "active": "Kufunga Kumetumika",
-    "inactive": "Kufunga Hakujatumika",
     "liftDesc": "Wanachama wataweza kuandika tena. Hii huweka upya ruhusa ya Kutuma Ujumbe ya @everyone katika kila chaneli ya maandishi, pamoja na ulizofunga mwenyewe."
   },
   "events": {
     "title": "Matukio ya Hivi Karibuni ya Mashambulizi",
-    "description": "Kalenda ya mashambulizi yaliyogunduliwa, vizuizi vya umri wa akaunti, na matukio ya kufunga.",
     "empty": "Hakuna matukio ya mashambulizi yaliyorekodiwa bado. Matukio yataonekana hapa wakati ugunduzi wa mashambulizi unapoanzishwa.",
-    "actionLabel": "Kitendo: {{action}}",
-    "usersLabel": "Watumiaji: {{count}}",
     "accountAgeLabel": "Umri wa akaunti: siku {{days}}",
     "table": {
       "type": "Aina",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "Kufunga kwa seva kumewashwa",
     "lockdownDisabled": "Kufunga kwa seva kumezimwa",
     "lockdownFailed": "Imeshindwa kubadilisha hali ya kufunga"
-  },
-  "saveButton": {
-    "saving": "Inahifadhi...",
-    "save": "Hifadhi Mabadiliko"
-  },
-  "labels": {
-    "seconds": "sekunde",
-    "minutes": "dakika",
-    "hours": "masaa"
   }
 }

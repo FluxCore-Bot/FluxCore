@@ -1,7 +1,6 @@
 {
   "title": "환영 및 작별",
   "subtitle": "환영 메시지, 작별 메시지, 이미지, 자동 역할을 설정합니다.",
-  "loadingSubtitle": "서버의 환영 및 작별 메시지를 설정합니다.",
   "tabs": {
     "welcome": "환영",
     "welcomeImage": "환영 이미지",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "환영 메시지",
     "description": "새 멤버가 참여하면 커스텀 임베드를 보냅니다.",
-    "channelLabel": "환영 채널 ID",
-    "channelPlaceholder": "채널 ID...",
     "embedBuilder": "임베드 빌더"
   },
   "welcomeImage": {
     "title": "환영 이미지",
-    "description": "멤버가 참여하면 아바타가 포함된 커스텀 이미지 카드를 생성합니다.",
-    "disabled": "위의 토글을 활성화하여 환영 이미지를 설정하세요."
+    "description": "멤버가 참여하면 아바타가 포함된 커스텀 이미지 카드를 생성합니다."
   },
   "farewell": {
     "title": "작별 메시지",
-    "description": "멤버가 서버를 떠나면 메시지를 보냅니다.",
-    "channelLabel": "작별 채널 ID",
-    "channelPlaceholder": "채널 ID..."
+    "description": "멤버가 서버를 떠나면 메시지를 보냅니다."
   },
   "farewellImage": {
     "title": "작별 이미지",
-    "description": "멤버가 떠나면 커스텀 작별 카드를 생성합니다.",
-    "disabled": "위의 토글을 활성화하여 작별 이미지를 설정하세요."
+    "description": "멤버가 떠나면 커스텀 작별 카드를 생성합니다."
   },
   "dm": {
     "title": "환영 DM",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "자동 역할",
-    "description": "새 멤버가 참여하면 자동으로 역할을 할당합니다. 봇은 제외됩니다. 봇은 여기에 나열된 역할보다 높은 역할을 가지고 있어야 합니다.",
-    "label": "역할 ID (쉼표 구분)",
-    "placeholder": "123456789, 987654321"
+    "description": "새 멤버가 참여하면 자동으로 역할을 할당합니다. 봇은 제외됩니다. 봇은 여기에 나열된 역할보다 높은 역할을 가지고 있어야 합니다."
   },
   "embed": {
     "title": "제목",
@@ -51,23 +42,13 @@
     "thumbnail": "썸네일 URL",
     "image": "이미지 URL",
     "variables": "변수:",
-    "titlePlaceholder": "Welcome to {server}!",
-    "descriptionPlaceholder": "Hey {user}, welcome to **{server}**! You are member #{membercount}.",
-    "footerPlaceholder": "Footer text..."
-  },
-  "saveChanges": "변경사항 저장",
-  "saving": "저장 중...",
-  "sendTest": "테스트 메시지 보내기",
-  "sending": "전송 중...",
-  "toast": {
-    "saved": "환영 설정이 저장되었습니다",
-    "saveFailed": "설정 저장에 실패했습니다",
-    "testSent": "테스트 메시지가 전송되었습니다",
-    "testFailed": "테스트 메시지 전송에 실패했습니다"
+    "titlePlaceholder": "{server}에 오신 것을 환영합니다!",
+    "descriptionPlaceholder": "안녕하세요 {user}님, **{server}**에 오신 것을 환영합니다! {membercount}번째 멤버가 되셨어요.",
+    "footerPlaceholder": "푸터 텍스트..."
   },
   "defaults": {
-    "welcomeSubtitle": "Welcome to {server}!",
-    "farewellSubtitle": "Goodbye, {user.name}!"
+    "welcomeSubtitle": "{server}에 오신 것을 환영합니다!",
+    "farewellSubtitle": "안녕히 가세요, {user.name}님!"
   },
   "messageStyle": {
     "label": "메시지 스타일",
@@ -79,79 +60,94 @@
     "contentPlaceholder": "{server}에 오신 것을 환영합니다, {user}님!"
   },
   "imageEditor": {
-    "livePreview": "Live Preview",
-    "previewAlt": "{{type}} image preview",
-    "generatingPreview": "Generating preview...",
-    "previewPlaceholder": "Preview will appear here",
-    "template": "Template",
+    "livePreview": "실시간 미리보기",
+    "generatingPreview": "미리보기 생성 중...",
+    "previewPlaceholder": "여기에 미리보기가 표시됩니다",
+    "previewFailedHint": "미리보기를 표시하지 못했습니다. 새로고침하거나 모드를 바꿔 보세요.",
+    "clientMode": "즉시",
+    "serverMode": "서버",
+    "switchToServer": "서버 미리보기로 전환",
+    "switchToClient": "즉시 미리보기로 전환",
+    "template": "템플릿",
     "background": {
-      "title": "Background",
-      "solidColor": "Solid Color",
-      "gradient": "Gradient",
-      "customImage": "Custom Image",
-      "colorPicker": "Background color picker",
-      "colorHex": "Background color hex value",
-      "uploadImage": "Upload background image",
-      "upload": "Upload Image",
-      "uploading": "Uploading...",
-      "set": "Background set",
-      "fileHint": "JPG, PNG, or WebP. Max 3 MB."
+      "title": "배경",
+      "solidColor": "단색",
+      "gradient": "그라데이션",
+      "customImage": "커스텀 이미지",
+      "colorPicker": "배경 색상 선택기",
+      "colorHex": "배경 색상 16진수 값",
+      "uploadImage": "배경 이미지 업로드",
+      "upload": "이미지 업로드",
+      "uploading": "업로드 중...",
+      "set": "배경 설정됨",
+      "fileHint": "JPG, PNG 또는 WebP. 최대 3MB."
     },
     "overlay": {
-      "title": "Overlay Darkening",
-      "opacity": "Opacity"
+      "title": "배경 어둡게",
+      "opacity": "불투명도"
     },
     "avatar": {
-      "title": "Avatar",
-      "shape": "Shape",
-      "shapeCircle": "Circle",
-      "shapeRounded": "Rounded Square",
-      "shapeSquare": "Square",
-      "borderWidth": "Border Width",
-      "borderColor": "Border Color",
-      "borderColorPicker": "Avatar border color picker",
-      "borderColorHex": "Avatar border color hex value",
-      "glowEffect": "Glow Effect",
-      "glowColorPicker": "Avatar glow color picker",
-      "glowColorHex": "Avatar glow color hex value"
+      "title": "아바타",
+      "shape": "모양",
+      "shapeCircle": "원형",
+      "shapeRounded": "둥근 사각형",
+      "shapeSquare": "사각형",
+      "borderWidth": "테두리 두께",
+      "borderColor": "테두리 색상",
+      "borderColorPicker": "아바타 테두리 색상 선택기",
+      "borderColorHex": "아바타 테두리 색상 16진수 값",
+      "glowEffect": "빛 효과",
+      "glowColorPicker": "아바타 빛 색상 선택기",
+      "glowColorHex": "아바타 빛 색상 16진수 값"
     },
     "typography": {
-      "title": "Typography",
-      "titleSection": "Title (Username)",
-      "subtitleSection": "Subtitle (Custom Text)",
-      "font": "Font",
-      "color": "Color",
-      "size": "Size",
-      "text": "Text",
-      "titleColorPicker": "Title color picker",
-      "titleColorHex": "Title color hex value",
-      "subtitleColorPicker": "Subtitle color picker",
-      "subtitleColorHex": "Subtitle color hex value",
-      "subtitlePlaceholder": "Welcome to {server}!",
-      "subtitleVariables": "Variables: {user.name} {server} {membercount}"
+      "title": "텍스트 스타일",
+      "titleSection": "제목 (사용자 이름)",
+      "subtitleSection": "부제목 (직접 입력)",
+      "font": "글꼴",
+      "color": "색상",
+      "size": "크기",
+      "text": "텍스트",
+      "titleColorPicker": "제목 색상 선택기",
+      "titleColorHex": "제목 색상 16진수 값",
+      "subtitleColorPicker": "부제목 색상 선택기",
+      "subtitleColorHex": "부제목 색상 16진수 값",
+      "subtitlePlaceholder": "{server}에 오신 것을 환영합니다!",
+      "subtitleVariables": "변수: {user.name} {server} {membercount}"
     },
     "accent": {
-      "title": "Accent Color",
-      "colorPicker": "Accent color picker",
-      "colorHex": "Accent color hex value",
-      "hint": "Used for decorations, borders, and template accents."
+      "title": "강조 색상",
+      "colorPicker": "강조 색상 선택기",
+      "colorHex": "강조 색상 16진수 값",
+      "hint": "장식, 테두리, 템플릿의 강조 요소에 사용됩니다."
     },
     "delivery": {
-      "title": "Delivery Mode",
-      "with": "With embed message",
-      "before": "Before embed message",
-      "only": "Image only (no embed)"
+      "title": "전송 방식",
+      "with": "임베드 메시지와 함께",
+      "before": "임베드 메시지보다 먼저",
+      "only": "이미지만 (임베드 없음)"
     },
     "toast": {
-      "imageTooLarge": "Background image must be under 3 MB",
-      "uploaded": "Background uploaded",
-      "uploadFailed": "Failed to upload background",
-      "previewFailed": "Failed to generate preview"
+      "imageTooLarge": "배경 이미지는 3MB보다 작아야 합니다",
+      "uploaded": "배경이 업로드되었습니다",
+      "uploadFailed": "배경 업로드에 실패했습니다",
+      "previewFailed": "미리보기 생성에 실패했습니다"
     },
-    "previewFailedHint": "Preview failed to render. Try refreshing or switching modes.",
-    "clientMode": "Instant",
-    "serverMode": "Server",
-    "switchToServer": "Switch to server preview",
-    "switchToClient": "Switch to instant preview"
+    "templates": {
+      "aurora": "은은한 빛이 감도는 몽환적인 그라데이션. 신비롭고 분위기 있는 디자인입니다.",
+      "elegant": "얇은 테두리와 은은한 구분선으로 다듬은 레이아웃. 고급스럽고 세련된 느낌입니다.",
+      "horizon": "왼쪽에 아바타, 오른쪽에 텍스트를 둔 가로형 레이아웃. 현대적이고 균형 잡힌 디자인입니다.",
+      "minimal": "작은 아바타와 간결한 텍스트로 아주 깔끔합니다. 배경이 돋보입니다.",
+      "neon": "네온 색상과 빛 효과를 더한 사이버펑크 스타일. 게임 서버에 잘 어울립니다.",
+      "starter": "가운데 정렬된 클래식 레이아웃. 깔끔하고 무난해 어떤 서버에나 어울립니다."
+    }
+  },
+  "sendTest": "테스트 메시지 보내기",
+  "sending": "전송 중...",
+  "toast": {
+    "saved": "환영 설정이 저장되었습니다",
+    "saveFailed": "설정 저장에 실패했습니다",
+    "testSent": "테스트 메시지가 전송되었습니다",
+    "testFailed": "테스트 메시지 전송에 실패했습니다"
   }
 }

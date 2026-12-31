@@ -3,8 +3,7 @@
   "subtitle": "Organizează tombole cu durată personalizabilă, cerințe de participare și selecție a câștigătorilor.",
   "stats": {
     "activeGiveaways": "Tombole Active",
-    "pastGiveaways": "Tombole Anterioare",
-    "totalEntries": "Total Participări"
+    "pastGiveaways": "Tombole Anterioare"
   },
   "table": {
     "prize": "Premiu",
@@ -30,8 +29,7 @@
     "winnersCount": "Număr de Câștigători",
     "duration": "Durată",
     "channel": "Canal",
-    "requiredRole": "Rol Necesar",
-    "description": "Descriere"
+    "requiredRole": "Rol Necesar"
   },
   "toast": {
     "created": "Tombolă creată",

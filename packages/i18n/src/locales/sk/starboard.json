@@ -1,42 +1,41 @@
 {
-  "title": "Starboard",
-  "subtitle": "Highlight the best messages by collecting star reactions into a dedicated channel.",
+  "title": "Nástenka hviezd",
+  "subtitle": "Vyzdvihnite najlepšie správy: tie, ktoré získajú dosť hviezdičiek, sa zobrazia v samostatnom kanáli.",
   "tabs": {
-    "settings": "Settings",
-    "starredMessages": "Starred Messages"
+    "settings": "Nastavenia",
+    "starredMessages": "Správy s hviezdičkou"
   },
   "settings": {
-    "title": "Starboard Configuration",
-    "description": "Configure when and where starred messages are posted.",
-    "channelId": "Starboard Channel",
-    "channelIdDesc": "The channel where starred messages are posted.",
-    "starEmoji": "Star Emoji",
-    "starEmojiDesc": "The emoji used to star messages. Defaults to the star emoji.",
-    "threshold": "Star Threshold",
-    "thresholdDesc": "Minimum number of reactions required to post a message to the starboard.",
-    "selfStar": "Self-Star",
-    "selfStarDesc": "Allow message authors to star their own messages.",
-    "nsfwAllowed": "NSFW Allowed",
-    "nsfwAllowedDesc": "Allow messages from NSFW channels to appear on the starboard.",
-    "ignoredChannels": "Ignored Channels",
-    "ignoredChannelsDesc": "Messages from these channels will never appear on the starboard."
+    "title": "Nastavenia nástenky hviezd",
+    "channelId": "Kanál nástenky hviezd",
+    "channelIdDesc": "Kanál, do ktorého sa odosielajú správy s hviezdičkou.",
+    "starEmoji": "Emoji hviezdičky",
+    "starEmojiDesc": "Emoji, ktorým sa správy označujú hviezdičkou. Predvolené je emoji hviezdy.",
+    "threshold": "Potrebný počet hviezdičiek",
+    "thresholdDesc": "Minimálny počet reakcií, aby sa správa dostala na nástenku hviezd.",
+    "selfStar": "Hviezdička vlastnej správe",
+    "selfStarDesc": "Autori môžu dať hviezdičku aj vlastným správam.",
+    "nsfwAllowed": "Povoliť NSFW",
+    "nsfwAllowedDesc": "Na nástenke hviezd sa môžu zobraziť aj správy z NSFW kanálov.",
+    "ignoredChannels": "Ignorované kanály",
+    "ignoredChannelsDesc": "Správy z týchto kanálov sa na nástenke hviezd nikdy nezobrazia."
   },
   "messages": {
     "table": {
-      "original": "Original Message",
-      "stars": "Stars",
-      "channel": "Channel",
-      "date": "Date",
-      "author": "Author"
+      "original": "Pôvodná správa",
+      "stars": "Hviezdičky",
+      "channel": "Kanál",
+      "date": "Dátum",
+      "author": "Autor"
     },
-    "noMessages": "No starred messages yet."
+    "noMessages": "Zatiaľ žiadne správy s hviezdičkou."
   },
   "toast": {
-    "saved": "Starboard settings saved",
-    "saveFailed": "Failed to save starboard settings"
+    "saved": "Nastavenia nástenky hviezd uložené",
+    "saveFailed": "Nastavenia nástenky hviezd sa nepodarilo uložiť"
   },
   "actions": {
-    "save": "Save",
-    "saving": "Saving..."
+    "save": "Uložiť",
+    "saving": "Ukladanie..."
   }
 }

@@ -1,7 +1,6 @@
 {
   "title": "Hoş Geldin ve Güle Güle",
   "subtitle": "Hoş geldin ve güle güle mesajlarını, görselleri ve otomatik rolleri yapılandırın.",
-  "loadingSubtitle": "Sunucunuz için hoş geldin ve güle güle mesajlarını yapılandırın.",
   "tabs": {
     "welcome": "Hoş Geldin",
     "welcomeImage": "Hoş Geldin Görseli",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "Hoş Geldin Mesajı",
     "description": "Yeni bir üye katıldığında özel bir gömü gönderin.",
-    "channelLabel": "Hoş Geldin Kanalı Kimliği",
-    "channelPlaceholder": "Kanal Kimliği...",
     "embedBuilder": "Gömü Oluşturucu"
   },
   "welcomeImage": {
     "title": "Hoş Geldin Görseli",
-    "description": "Üye katıldığında avatarıyla özel bir görsel kart oluşturun.",
-    "disabled": "Hoş geldin görsellerini yapılandırmak için yukarıdaki geçişi etkinleştirin."
+    "description": "Üye katıldığında avatarıyla özel bir görsel kart oluşturun."
   },
   "farewell": {
     "title": "Güle Güle Mesajı",
-    "description": "Bir üye sunucudan ayrıldığında mesaj gönderin.",
-    "channelLabel": "Güle Güle Kanalı Kimliği",
-    "channelPlaceholder": "Kanal Kimliği..."
+    "description": "Bir üye sunucudan ayrıldığında mesaj gönderin."
   },
   "farewellImage": {
     "title": "Güle Güle Görseli",
-    "description": "Bir üye ayrıldığında özel bir güle güle kartı oluşturun.",
-    "disabled": "Güle güle görsellerini yapılandırmak için yukarıdaki geçişi etkinleştirin."
+    "description": "Bir üye ayrıldığında özel bir güle güle kartı oluşturun."
   },
   "dm": {
     "title": "Hoş Geldin DM",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "Otomatik Rol",
-    "description": "Yeni üyeler katıldığında otomatik olarak rol atayın. Botlar hariç tutulur. Botun burada listelenen rollerden daha yüksek bir rolü olmalıdır.",
-    "label": "Rol Kimlikleri (virgülle ayrılmış)",
-    "placeholder": "123456789, 987654321"
+    "description": "Yeni üyeler katıldığında otomatik olarak rol atayın. Botlar hariç tutulur. Botun burada listelenen rollerden daha yüksek bir rolü olmalıdır."
   },
   "embed": {
     "title": "Başlık",
@@ -51,23 +42,13 @@
     "thumbnail": "Küçük Resim URL'si",
     "image": "Resim URL'si",
     "variables": "Değişkenler:",
-    "titlePlaceholder": "Welcome to {server}!",
-    "descriptionPlaceholder": "Hey {user}, welcome to **{server}**! You are member #{membercount}.",
-    "footerPlaceholder": "Footer text..."
-  },
-  "saveChanges": "Değişiklikleri Kaydet",
-  "saving": "Kaydediliyor...",
-  "sendTest": "Test Mesajı Gönder",
-  "sending": "Gönderiliyor...",
-  "toast": {
-    "saved": "Hoş geldin yapılandırması kaydedildi",
-    "saveFailed": "Yapılandırma kaydedilemedi",
-    "testSent": "Test mesajı gönderildi",
-    "testFailed": "Test mesajı gönderilemedi"
+    "titlePlaceholder": "{server} sunucusuna hoş geldin!",
+    "descriptionPlaceholder": "Selam {user}, **{server}** sunucusuna hoş geldin! Sen #{membercount} numaralı üyesin.",
+    "footerPlaceholder": "Alt bilgi metni..."
   },
   "defaults": {
-    "welcomeSubtitle": "Welcome to {server}!",
-    "farewellSubtitle": "Goodbye, {user.name}!"
+    "welcomeSubtitle": "{server} sunucusuna hoş geldin!",
+    "farewellSubtitle": "Güle güle, {user.name}!"
   },
   "messageStyle": {
     "label": "Mesaj Stili",
@@ -79,79 +60,94 @@
     "contentPlaceholder": "{user}, {server} sunucusuna hoş geldin!"
   },
   "imageEditor": {
-    "livePreview": "Live Preview",
-    "previewAlt": "{{type}} image preview",
-    "generatingPreview": "Generating preview...",
-    "previewPlaceholder": "Preview will appear here",
-    "template": "Template",
+    "livePreview": "Canlı Önizleme",
+    "generatingPreview": "Önizleme oluşturuluyor...",
+    "previewPlaceholder": "Önizleme burada görünecek",
+    "previewFailedHint": "Önizleme oluşturulamadı. Yenilemeyi veya mod değiştirmeyi deneyin.",
+    "clientMode": "Anında",
+    "serverMode": "Sunucu",
+    "switchToServer": "Sunucu önizlemesine geç",
+    "switchToClient": "Anında önizlemeye geç",
+    "template": "Şablon",
     "background": {
-      "title": "Background",
-      "solidColor": "Solid Color",
-      "gradient": "Gradient",
-      "customImage": "Custom Image",
-      "colorPicker": "Background color picker",
-      "colorHex": "Background color hex value",
-      "uploadImage": "Upload background image",
-      "upload": "Upload Image",
-      "uploading": "Uploading...",
-      "set": "Background set",
-      "fileHint": "JPG, PNG, or WebP. Max 3 MB."
+      "title": "Arka Plan",
+      "solidColor": "Düz Renk",
+      "gradient": "Gradyan",
+      "customImage": "Özel Görsel",
+      "colorPicker": "Arka plan rengi seçici",
+      "colorHex": "Arka plan rengi hex değeri",
+      "uploadImage": "Arka plan görseli yükle",
+      "upload": "Görsel Yükle",
+      "uploading": "Yükleniyor...",
+      "set": "Arka plan ayarlandı",
+      "fileHint": "JPG, PNG veya WebP. En fazla 3 MB."
     },
     "overlay": {
-      "title": "Overlay Darkening",
-      "opacity": "Opacity"
+      "title": "Karartma Katmanı",
+      "opacity": "Opaklık"
     },
     "avatar": {
       "title": "Avatar",
-      "shape": "Shape",
-      "shapeCircle": "Circle",
-      "shapeRounded": "Rounded Square",
-      "shapeSquare": "Square",
-      "borderWidth": "Border Width",
-      "borderColor": "Border Color",
-      "borderColorPicker": "Avatar border color picker",
-      "borderColorHex": "Avatar border color hex value",
-      "glowEffect": "Glow Effect",
-      "glowColorPicker": "Avatar glow color picker",
-      "glowColorHex": "Avatar glow color hex value"
+      "shape": "Şekil",
+      "shapeCircle": "Daire",
+      "shapeRounded": "Yuvarlatılmış Kare",
+      "shapeSquare": "Kare",
+      "borderWidth": "Kenarlık Kalınlığı",
+      "borderColor": "Kenarlık Rengi",
+      "borderColorPicker": "Avatar kenarlık rengi seçici",
+      "borderColorHex": "Avatar kenarlık rengi hex değeri",
+      "glowEffect": "Parlama Efekti",
+      "glowColorPicker": "Avatar parlama rengi seçici",
+      "glowColorHex": "Avatar parlama rengi hex değeri"
     },
     "typography": {
-      "title": "Typography",
-      "titleSection": "Title (Username)",
-      "subtitleSection": "Subtitle (Custom Text)",
-      "font": "Font",
-      "color": "Color",
-      "size": "Size",
-      "text": "Text",
-      "titleColorPicker": "Title color picker",
-      "titleColorHex": "Title color hex value",
-      "subtitleColorPicker": "Subtitle color picker",
-      "subtitleColorHex": "Subtitle color hex value",
-      "subtitlePlaceholder": "Welcome to {server}!",
-      "subtitleVariables": "Variables: {user.name} {server} {membercount}"
+      "title": "Tipografi",
+      "titleSection": "Başlık (Kullanıcı Adı)",
+      "subtitleSection": "Alt Başlık (Özel Metin)",
+      "font": "Yazı Tipi",
+      "color": "Renk",
+      "size": "Boyut",
+      "text": "Metin",
+      "titleColorPicker": "Başlık rengi seçici",
+      "titleColorHex": "Başlık rengi hex değeri",
+      "subtitleColorPicker": "Alt başlık rengi seçici",
+      "subtitleColorHex": "Alt başlık rengi hex değeri",
+      "subtitlePlaceholder": "{server} sunucusuna hoş geldin!",
+      "subtitleVariables": "Değişkenler: {user.name} {server} {membercount}"
     },
     "accent": {
-      "title": "Accent Color",
-      "colorPicker": "Accent color picker",
-      "colorHex": "Accent color hex value",
-      "hint": "Used for decorations, borders, and template accents."
+      "title": "Vurgu Rengi",
+      "colorPicker": "Vurgu rengi seçici",
+      "colorHex": "Vurgu rengi hex değeri",
+      "hint": "Süslemeler, kenarlıklar ve şablon vurguları için kullanılır."
     },
     "delivery": {
-      "title": "Delivery Mode",
-      "with": "With embed message",
-      "before": "Before embed message",
-      "only": "Image only (no embed)"
+      "title": "Gönderim Modu",
+      "with": "Gömülü mesajla birlikte",
+      "before": "Gömülü mesajdan önce",
+      "only": "Yalnızca görsel (gömülü mesaj yok)"
     },
     "toast": {
-      "imageTooLarge": "Background image must be under 3 MB",
-      "uploaded": "Background uploaded",
-      "uploadFailed": "Failed to upload background",
-      "previewFailed": "Failed to generate preview"
+      "imageTooLarge": "Arka plan görseli 3 MB'tan küçük olmalıdır",
+      "uploaded": "Arka plan yüklendi",
+      "uploadFailed": "Arka plan yüklenemedi",
+      "previewFailed": "Önizleme oluşturulamadı"
     },
-    "previewFailedHint": "Preview failed to render. Try refreshing or switching modes.",
-    "clientMode": "Instant",
-    "serverMode": "Server",
-    "switchToServer": "Switch to server preview",
-    "switchToClient": "Switch to instant preview"
+    "templates": {
+      "aurora": "Yumuşak parıltılı, rüya gibi renk geçişleri. Hafif ve atmosferik.",
+      "elegant": "İnce kenarlıklar ve zarif ayraçlarla özenli bir düzen. Seçkin ve şık.",
+      "horizon": "Avatarın solda, metnin sağda olduğu yatay düzen. Modern ve dengeli.",
+      "minimal": "Küçük avatar ve kısa metinle son derece sade. Arka planı öne çıkarır.",
+      "neon": "Neon vurgular ve parlama efektleriyle siberpunk esintili. Oyun sunucuları için tasarlandı.",
+      "starter": "Klasik ortalanmış düzen. Sade ve çok yönlü, her sunucuya uyar."
+    }
+  },
+  "sendTest": "Test Mesajı Gönder",
+  "sending": "Gönderiliyor...",
+  "toast": {
+    "saved": "Hoş geldin yapılandırması kaydedildi",
+    "saveFailed": "Yapılandırma kaydedilemedi",
+    "testSent": "Test mesajı gönderildi",
+    "testFailed": "Test mesajı gönderilemedi"
   }
 }

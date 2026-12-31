@@ -13,9 +13,6 @@
     "enableTitle": "Vols activar el sistema de permisos?",
     "enableDesc": "Tothom excepte el propietari del servidor només podrà accedir al que permetin els seus rols del tauler. Qui no tingui cap rol perdrà l'accés fins que en rebi un."
   },
-  "warning": {
-    "disabled": "El sistema de permisos esta desactivat. Tots els administradors del panell de control tenen acces complet actualment. Activa'l a dalt per aplicar permisos granulars."
-  },
   "tabs": {
     "roles": "Rols",
     "auditLog": "Registre d'auditoria"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Rols del panell de control",
     "empty": "Encara no s'han creat rols.",
-    "selectHint": "Selecciona un rol per editar o crea'n un de nou.",
     "default": "Per defecte",
-    "name": "Nom",
-    "members": "Membres",
-    "permissions": "Permisos",
-    "edit": "Editar",
     "delete": "Eliminar"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Rol \"{{name}}\" creat"
   },
   "roleEditor": {
-    "memberCount": "{{count}} membre",
-    "memberCount_plural": "{{count}} membres",
     "name": "Nom del rol",
     "color": "Color",
     "defaultRole": "Rol per defecte",
     "permissions": "Permisos",
     "allBadge": "Tots",
-    "discordRoles": "Rols de Discord",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "No s'ha pogut carregar la llista de permisos. Torna a carregar la pàgina.",
     "registryEmpty": "Encara no hi ha permisos disponibles per assignar.",
@@ -63,14 +52,6 @@
       "assignedBy": "Afegit per {{name}} el {{date}}",
       "removeAria": "Elimina {{name}} d'aquest rol"
     }
-  },
-  "roleForm": {
-    "name": "Nom del rol",
-    "discordRoles": "Rols de Discord",
-    "permissions": "Permisos",
-    "create": "Crear rol",
-    "update": "Actualitzar rol",
-    "cancel": "Cancel·lar"
   },
   "createDialog": {
     "title": "Crear rol del panell de control",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "Eliminar el rol \"{{name}}\"?",
-    "deleteMessage": "Aixo eliminara el rol i desassignara tots els membres. Aquesta acció no es pot desfer.",
-    "deleteRole": "Segur que vols eliminar aquest rol? Els membres perdran els seus permisos assignats."
-  },
-  "saveButton": {
-    "saving": "Desant...",
-    "save": "Desar canvis"
+    "deleteMessage": "Aixo eliminara el rol i desassignara tots els membres. Aquesta acció no es pot desfer."
   },
   "deleteButton": {
-    "deleting": "Eliminant...",
     "delete": "Eliminar"
   },
   "createButton": {
-    "creating": "Creant...",
     "create": "Crear"
   },
   "loading": "Carregant permisos...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Permís denegat",
+    "deniedMessage": "No tens permís per accedir a <1>{{module}}</1>.",
+    "requiredPermission": "Permís necessari:",
+    "yourRoles": "Els teus rols:",
+    "contactOwner": "Contacta amb el propietari del servidor per demanar accés."
   }
 }

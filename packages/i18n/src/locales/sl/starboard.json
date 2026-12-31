@@ -6,9 +6,8 @@
     "starredMessages": "Označena sporočila"
   },
   "settings": {
-    "title": "Konfiguracija Starborda",
-    "description": "Konfigurirajte, kdaj in kam se objavljajo označena sporočila.",
-    "channelId": "Kanal Starborda",
+    "title": "Konfiguracija Starboarda",
+    "channelId": "Kanal Starboarda",
     "channelIdDesc": "Kanal, kjer so objavljena označena sporočila.",
     "starEmoji": "Emoji zvezde",
     "starEmojiDesc": "Emoji, ki se uporablja za označevanje sporočil. Privzeto emoji zvezda.",
@@ -27,13 +26,13 @@
       "stars": "Zvezde",
       "channel": "Kanal",
       "date": "Datum",
-      "author": "Author"
+      "author": "Avtor"
     },
     "noMessages": "Še ni označenih sporočil."
   },
   "toast": {
-    "saved": "Nastavitve Starborda shranjene",
-    "saveFailed": "Shranjevanje nastavitev Starborda ni uspelo"
+    "saved": "Nastavitve Starboarda shranjene",
+    "saveFailed": "Shranjevanje nastavitev Starboarda ni uspelo"
   },
   "actions": {
     "save": "Shrani",

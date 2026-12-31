@@ -13,9 +13,6 @@
     "enableTitle": "Включване на системата за разрешения?",
     "enableDesc": "Всички освен собственика на сървъра ще имат достъп само до това, което позволяват ролите им в таблото. Хората без роля губят достъп, докато не получат такава."
   },
-  "warning": {
-    "disabled": "Системата за разрешения е деактивирана. Всички администратори на таблото в момента имат пълен достъп. Активирайте я по-горе, за да наложите детайлни разрешения."
-  },
   "tabs": {
     "roles": "Роли",
     "auditLog": "Одитен журнал"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Роли на таблото",
     "empty": "Все още няма създадени роли.",
-    "selectHint": "Изберете роля за редактиране или създайте нова.",
     "default": "По подразбиране",
-    "name": "Име",
-    "members": "Членове",
-    "permissions": "Разрешения",
-    "edit": "Редактирай",
     "delete": "Изтрий"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Създадена роля „{{name}}\""
   },
   "roleEditor": {
-    "memberCount": "{{count}} член",
-    "memberCount_plural": "{{count}} члена",
     "name": "Име на ролята",
     "color": "Цвят",
     "defaultRole": "Роля по подразбиране",
     "permissions": "Разрешения",
     "allBadge": "Всички",
-    "discordRoles": "Discord роли",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "Списъкът с разрешения не можа да се зареди. Опитайте да презаредите страницата.",
     "registryEmpty": "Все още няма налични разрешения за присвояване.",
@@ -63,14 +52,6 @@
       "assignedBy": "Добавено от {{name}} на {{date}}",
       "removeAria": "Премахване на {{name}} от тази роля"
     }
-  },
-  "roleForm": {
-    "name": "Име на ролята",
-    "discordRoles": "Discord роли",
-    "permissions": "Разрешения",
-    "create": "Създай роля",
-    "update": "Актуализирай ролята",
-    "cancel": "Отказ"
   },
   "createDialog": {
     "title": "Създай роля за таблото",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "Изтрий ролята „{{name}}\"?",
-    "deleteMessage": "Това ще премахне ролята и ще отмени назначението на всички членове. Това действие не може да бъде отменено.",
-    "deleteRole": "Сигурни ли сте, че искате да изтриете тази роля? Членовете ще загубят назначените им разрешения."
-  },
-  "saveButton": {
-    "saving": "Запазване...",
-    "save": "Запази промените"
+    "deleteMessage": "Това ще премахне ролята и ще отмени назначението на всички членове. Това действие не може да бъде отменено."
   },
   "deleteButton": {
-    "deleting": "Изтриване...",
     "delete": "Изтрий"
   },
   "createButton": {
-    "creating": "Създаване...",
     "create": "Създай"
   },
   "loading": "Зареждане на разрешения...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Достъпът е отказан",
+    "deniedMessage": "Нямате разрешение за достъп до <1>{{module}}</1>.",
+    "requiredPermission": "Необходимо разрешение:",
+    "yourRoles": "Вашите роли:",
+    "contactOwner": "Свържете се със собственика на сървъра, за да поискате достъп."
   }
 }

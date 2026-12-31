@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "Dashboard FluxCore"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Server"
   },
   "actions": {
-    "undo": "Urungkan",
     "save": "Simpan",
     "cancel": "Batal",
     "delete": "Hapus",
@@ -58,21 +56,18 @@
     "submit": "Kirim",
     "loading": "Memuat...",
     "retry": "Coba Lagi",
+    "undo": "Urungkan",
     "openInDiscord": "Buka di Discord"
   },
   "labels": {
     "enabled": "Diaktifkan",
     "disabled": "Dinonaktifkan",
     "active": "Aktif",
-    "inactive": "Tidak Aktif",
     "none": "Tidak Ada",
     "all": "Semua",
-    "custom": "Kustom",
-    "default": "Bawaan",
     "required": "Wajib",
     "optional": "Opsional",
     "name": "Nama",
-    "description": "Deskripsi",
     "type": "Tipe",
     "status": "Status",
     "channel": "Saluran",
@@ -80,35 +75,31 @@
     "role": "Peran",
     "roles": "Peran",
     "member": "Anggota",
-    "users": "Pengguna",
-    "conditions": "Kondisi",
     "duration": "Durasi",
     "reason": "Alasan",
     "language": "Bahasa",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Opsi"
   },
   "form": {
     "selectChannel": "Pilih saluran...",
     "selectRole": "Pilih peran...",
     "select": "Pilih...",
+    "search": "Cari...",
+    "noResults": "Tidak ada hasil",
     "saving": "Menyimpan...",
-    "saveSettings": "Simpan Pengaturan",
-    "previous": "Sebelumnya",
-    "next": "Berikutnya",
     "invalidJson": "JSON tidak valid — diharapkan objek berisi nilai teks",
     "fieldRequired": "{{field}} wajib diisi",
+    "removeItem": "Hapus {{label}}",
+    "selectedCount_other": "{{count}} dipilih",
+    "loading": "Memuat...",
     "numberRange": "Masukkan angka dari {{min}} hingga {{max}}."
   },
   "pagination": {
     "previous": "Sebelumnya",
     "next": "Berikutnya",
-    "page": "Halaman {{page}} dari {{total}}",
-    "showing": "Menampilkan {{from}} hingga {{to}} dari {{total}} hasil",
-    "showingPage": "Halaman {{page}} dari {{total}} ({{count}} total)"
+    "page": "Halaman {{page}} dari {{total}}"
   },
   "header": {
-    "settings": "Pengaturan",
     "logout": "Keluar",
     "toggleSidebar": "Tampilkan/sembunyikan bilah sisi",
     "refreshData": "Segarkan data Discord"
@@ -120,64 +111,57 @@
   },
   "empty": {
     "noData": "Tidak ada data tersedia",
-    "noResults": "Tidak ada hasil ditemukan",
-    "noItems": "Belum ada item"
+    "noResults": "Tidak ada hasil ditemukan"
   },
   "time": {
-    "seconds": "detik",
     "minutes": "menit",
     "hours": "jam",
     "days": "hari",
-    "ago": "{{time}} yang lalu",
-    "in": "dalam {{time}}",
-    "weeks": "weeks"
+    "weeks": "minggu"
   },
   "confirm": {
-    "title": "Apakah Anda yakin?",
     "deleteTitle": "Konfirmasi penghapusan",
     "deleteMessage": "Tindakan ini tidak dapat dibatalkan.",
     "unsavedChanges": "Anda memiliki perubahan yang belum disimpan. Apakah Anda yakin ingin meninggalkan halaman ini?"
   },
   "accessibility": {
     "skipToContent": "Lewati ke konten utama",
-    "loading": "Memuat konten",
-    "loaded": "Konten dimuat",
     "error": "Terjadi kesalahan",
-    "menuOpen": "Menu terbuka",
-    "menuClosed": "Menu tertutup"
+    "notifications": "Notifikasi"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Cari bahasa...",
+    "noResults": "Bahasa tidak ditemukan"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Sisipkan variabel",
+    "search": "Cari variabel…",
+    "noMatches": "Tidak ada yang cocok",
+    "unknown": "Variabel tidak dikenal {{token}}",
+    "didYouMean": "mungkin maksud Anda {{suggestion}}?",
+    "results_other": "{{count}} variabel tersedia",
+    "hintSr": "Ketik kurung kurawal buka untuk melihat variabel yang tersedia",
+    "errorsLabel": "Kesalahan variabel"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Mention pengguna",
+    "userTag": "Tag pengguna (mis. nama#0001)",
+    "userName": "Nama pengguna",
+    "userId": "ID pengguna",
+    "userAvatar": "URL avatar pengguna",
+    "server": "Nama server",
+    "serverId": "ID server",
+    "memberCount": "Jumlah anggota server",
+    "serverIcon": "URL ikon server",
+    "level": "Level yang dicapai anggota",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "Mention pengguna yang memicu perintah",
+      "username": "Nama tampilan pengguna",
+      "userId": "ID pengguna",
+      "server": "Nama server",
+      "channel": "Mention saluran",
+      "channelName": "Nama saluran",
+      "memberCount": "Jumlah anggota server"
     }
   },
   "palette": {

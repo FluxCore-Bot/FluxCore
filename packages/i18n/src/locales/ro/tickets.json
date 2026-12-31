@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "Titlul Panoului",
     "channel": "Canal",
-    "buttonLabel": "Eticheta Butonului",
-    "welcomeMessage": "Mesaj de Bun Venit",
     "category": "Categoria Tichetului",
     "create": "Creează Panou",
-    "edit": "Editează Panou",
     "deploy": "Implementează Panou",
-    "openTicket": "Open Ticket"
+    "openTicket": "Deschide un tichet"
   },
   "settings": {
     "transcriptChannel": "Canal Transcrieri",
     "transcriptChannelDesc": "Canalul unde sunt salvate transcrierile tichetelor la închidere.",
     "maxTicketsPerUser": "Max Tichete per Utilizator",
     "maxTicketsPerUserDesc": "Numărul maxim de tichete deschise pe care un singur utilizator le poate avea.",
-    "dmTranscript": "Transcriere prin MP",
-    "dmTranscriptDesc": "Trimite o copie a transcrierii creatorului tichetului prin MP.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "Rolurile echipei",
+    "namingFormatHint": "Variabile: {number} (completat cu zerouri), {username}",
     "autoClose": "Închidere automată după (ore)",
     "autoCloseDesc": "Închide un tichet în care nu a scris nimeni atât timp. 0 dezactivează opțiunea.",
     "staffRolesDesc": "Pot vedea și prelua tichete.",

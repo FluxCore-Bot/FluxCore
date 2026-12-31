@@ -1,16 +1,15 @@
 {
   "title": "Geplante Nachrichten",
-  "subtitle": "Erstellen Sie wiederkehrende automatische Nachrichten mit konfigurierbaren Zeitplaenen.",
+  "subtitle": "Erstellen Sie wiederkehrende automatische Nachrichten mit konfigurierbaren Zeitplänen.",
   "stats": {
     "totalMessages": "Nachrichten gesamt",
-    "active": "Aktiv",
-    "inactive": "Inaktiv"
+    "active": "Aktiv"
   },
   "table": {
     "name": "Name",
     "channel": "Kanal",
     "schedule": "Zeitplan",
-    "nextRun": "Naechste Ausfuehrung",
+    "nextRun": "Nächste Ausführung",
     "status": "Status"
   },
   "dialog": {
@@ -32,9 +31,9 @@
   "cronPresets": {
     "everyHour": "Jede Stunde",
     "every6Hours": "Alle 6 Stunden",
-    "daily9am": "Taeglich um 9 Uhr",
-    "dailyMidnight": "Taeglich um Mitternacht",
-    "weeklyMonday": "Woechentlich am Montag",
+    "daily9am": "Täglich um 9 Uhr",
+    "dailyMidnight": "Täglich um Mitternacht",
+    "weeklyMonday": "Wöchentlich am Montag",
     "monthly1st": "Monatlich am 1.",
     "custom": "Benutzerdefiniert"
   },
@@ -42,7 +41,7 @@
     "title": "Titel",
     "description": "Beschreibung",
     "color": "Farbe (Hex)",
-    "footer": "Fusszeile",
+    "footer": "Fußzeile",
     "thumbnail": "Vorschaubild-URL",
     "image": "Bild-URL"
   },
@@ -51,18 +50,18 @@
     "createFailed": "Geplante Nachricht konnte nicht erstellt werden",
     "updated": "Geplante Nachricht aktualisiert",
     "updateFailed": "Geplante Nachricht konnte nicht aktualisiert werden",
-    "deleted": "Geplante Nachricht geloescht",
-    "deleteFailed": "Geplante Nachricht konnte nicht geloescht werden",
+    "deleted": "Geplante Nachricht gelöscht",
+    "deleteFailed": "Geplante Nachricht konnte nicht gelöscht werden",
     "testSent": "Testnachricht gesendet",
     "testFailed": "Testnachricht konnte nicht gesendet werden"
   },
   "empty": {
     "title": "Noch keine geplanten Nachrichten",
-    "description": "Erstellen Sie eine geplante Nachricht, um Inhalte automatisch wiederkehrend zu veroeffentlichen.",
+    "description": "Erstellen Sie eine geplante Nachricht, um Inhalte automatisch wiederkehrend zu veröffentlichen.",
     "createButton": "Nachricht erstellen"
   },
   "pagination": {
-    "previous": "Zurueck",
+    "previous": "Zurück",
     "next": "Weiter",
     "page": "Seite {{page}} von {{total}}"
   },
@@ -70,7 +69,7 @@
     "newMessage": "Neue Nachricht",
     "testSend": "Testversand",
     "edit": "Bearbeiten",
-    "delete": "Loeschen",
+    "delete": "Löschen",
     "save": "Speichern",
     "cancel": "Abbrechen"
   },
@@ -79,7 +78,7 @@
     "channelRequired": "Kanal ist erforderlich"
   },
   "cronPreview": {
-    "nextRuns": "Naechste Ausfuehrungen"
+    "nextRuns": "Nächste Ausführungen"
   },
   "characters": "{{count}}/2000 Zeichen",
   "never": "Nie"

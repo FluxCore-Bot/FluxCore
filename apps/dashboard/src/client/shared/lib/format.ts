@@ -38,6 +38,11 @@ export function formatTimeAgo(value: string | number | Date, now = Date.now()): 
   );
 }
 
+/** "today". */
+export function formatToday(): string {
+  return new Intl.RelativeTimeFormat(i18next.language, { numeric: "auto" }).format(0, "day");
+}
+
 /** "7 days". */
 export function formatDays(days: number): string {
   return new Intl.NumberFormat(i18next.language, { style: "unit", unit: "day", unitDisplay: "long" }).format(days);

@@ -1,25 +1,16 @@
 {
   "auth": {
     "notAuthenticated": "Nepřihlášen",
-    "sessionExpired": "Relace vypršela",
-    "missingCode": "Chybějící parametr code",
-    "tokenExchangeFailed": "Výměna tokenu selhala",
-    "failedToFetchUser": "Nepodařilo se získat informace o uživateli"
+    "sessionExpired": "Relace vypršela"
   },
   "permissions": {
     "noGuildPermission": "Nemáte oprávnění pro tento server",
     "botNotInGuild": "Bot není na tomto serveru",
     "insufficientPermissions": "Nedostatečná oprávnění",
-    "permissionsNotResolved": "Oprávnění nebyla vyřešena",
-    "requiresPermission": "Tato akce vyžaduje oprávnění \"{{permission}}\""
+    "permissionsNotResolved": "Oprávnění nebyla vyřešena"
   },
   "validation": {
-    "invalidInput": "Neplatný vstup",
-    "missingField": "Chybějící povinné pole: {{field}}",
     "invalidFormat": "Neplatný formát pro {{field}}",
-    "tooLong": "{{field}} přesahuje maximální délku {{max}} znaků",
-    "tooShort": "{{field}} musí mít alespoň {{min}} znaků",
-    "outOfRange": "{{field}} musí být mezi {{min}} a {{max}}",
     "emptyMessage": "Nejdřív něco napište. Prázdnou zprávu nelze odeslat."
   },
   "resources": {
@@ -31,12 +22,7 @@
     "deleteFailed": "Nepodařilo se smazat {{resource}}"
   },
   "server": {
-    "internalError": "Interní chyba serveru",
-    "serviceUnavailable": "Služba je dočasně nedostupná",
     "rateLimited": "Příliš mnoho požadavků. Zkuste to prosím později."
-  },
-  "csrf": {
-    "invalidToken": "Neplatný nebo chybějící CSRF token"
   },
   "bot": {
     "unreachable": "Bot neodpověděl. Zkontrolujte Discord a zkuste to znovu.",

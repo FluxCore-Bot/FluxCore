@@ -40,16 +40,12 @@
     "createPanel": "Paneel aanmaken",
     "editPanel": "Paneel bewerken"
   },
-  "panelList": {
-    "title": "Alle panelen"
-  },
   "form": {
     "name": "Naam",
     "namePlaceholder": "bijv. Kleurrollan",
     "type": "Type",
     "mode": "Modus",
     "channel": "Kanaal",
-    "channelPlaceholder": "Kanaal selecteren",
     "minRoles": "Min. rollen",
     "minRolesPlaceholder": "0",
     "maxRoles": "Max. rollen",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Rol",
-    "rolePlaceholder": "Rol selecteren",
     "label": "Label",
-    "labelPlaceholder": "Knoplabel",
     "emoji": "Emoji",
-    "emojiPlaceholder": "bijv. ster",
     "description": "Beschrijving",
-    "descriptionPlaceholder": "Optiebeschrijving",
     "style": "Stijl"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Live voorbeeld",
-    "description": "Bekijk hoe je panelen eruitzien in Discord.",
-    "selectRoles": "Rollen selecteren...",
-    "noPreview": "Geen panelen om een ​​voorbeeld van te bekijken."
+    "selectRoles": "Rollen selecteren..."
   },
   "empty": "Nog geen rolpanelen aangemaakt. Klik op \"Paneel aanmaken\" om te beginnen.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Kies een rol voor elk item."
   },
   "loading": "Panelen laden...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Weet je zeker dat je dit rolpaneel wilt verwijderen? Deze actie kan niet ongedaan worden gemaakt."
 }

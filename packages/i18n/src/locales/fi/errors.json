@@ -1,25 +1,16 @@
 {
   "auth": {
     "notAuthenticated": "Ei todennettu",
-    "sessionExpired": "Istunto on vanhentunut",
-    "missingCode": "Koodiparametri puuttuu",
-    "tokenExchangeFailed": "Tokenin vaihto epäonnistui",
-    "failedToFetchUser": "Käyttäjätietojen hakeminen epäonnistui"
+    "sessionExpired": "Istunto on vanhentunut"
   },
   "permissions": {
     "noGuildPermission": "Ei oikeuksia tälle palvelimelle",
     "botNotInGuild": "Botti ei ole tällä palvelimella",
     "insufficientPermissions": "Riittämättömät oikeudet",
-    "permissionsNotResolved": "Oikeuksia ei voitu selvittää",
-    "requiresPermission": "Tämä toiminto vaatii oikeuden \"{{permission}}\""
+    "permissionsNotResolved": "Oikeuksia ei voitu selvittää"
   },
   "validation": {
-    "invalidInput": "Virheellinen syöte",
-    "missingField": "Pakollinen kenttä puuttuu: {{field}}",
     "invalidFormat": "Virheellinen muoto: {{field}}",
-    "tooLong": "{{field}} ylittää enimmäispituuden {{max}} merkkiä",
-    "tooShort": "{{field}} on oltava vähintään {{min}} merkkiä",
-    "outOfRange": "{{field}} on oltava välillä {{min}} ja {{max}}",
     "emptyMessage": "Kirjoita ensin jotain. Tyhjää viestiä ei voi lähettää."
   },
   "resources": {
@@ -31,12 +22,7 @@
     "deleteFailed": "Poistaminen epäonnistui: {{resource}}"
   },
   "server": {
-    "internalError": "Sisäinen palvelinvirhe",
-    "serviceUnavailable": "Palvelu on tilapäisesti poissa käytöstä",
     "rateLimited": "Liian monta pyyntöä. Yritä myöhemmin uudelleen."
-  },
-  "csrf": {
-    "invalidToken": "Virheellinen tai puuttuva CSRF-token"
   },
   "bot": {
     "unreachable": "Botti ei vastannut. Tarkista Discord ja yritä sitten uudelleen.",

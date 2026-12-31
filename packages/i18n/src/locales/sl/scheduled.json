@@ -3,8 +3,7 @@
   "subtitle": "Ustvarite ponavljajoča se samodejno objavljena sporočila po nastavljenih urnikih.",
   "stats": {
     "totalMessages": "Skupaj sporočil",
-    "active": "Aktivno",
-    "inactive": "Neaktivno"
+    "active": "Aktivno"
   },
   "table": {
     "name": "Ime",

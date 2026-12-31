@@ -27,11 +27,6 @@
       "success": "موفق",
       "failed": "ناموفق"
     },
-    "pagination": {
-      "showing": "نمایش {{from}} تا {{to}} از {{total}} نتیجه",
-      "previous": "قبلی",
-      "next": "بعدی"
-    },
     "empty": {
       "title": "گزارشی یافت نشد",
       "description": "گزارش‌های اجرای قوانین پس از شروع اجرای قوانین اتوماسیون اینجا نمایش داده می‌شوند."
@@ -41,7 +36,6 @@
     "title": "مرورگر گزارش رویدادها",
     "filter": {
       "allCategories": "همه دسته‌ها",
-      "byUserId": "فیلتر بر اساس شناسه کاربر...",
       "entries": "{{count}} ورودی"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "اجراکننده",
       "details": "جزئیات"
     },
-    "pagination": {
-      "page": "صفحه {{page}} از {{total}} ({{count}} کل)",
-      "previous": "قبلی",
-      "next": "بعدی"
-    },
     "empty": {
       "title": "گزارش رویدادی یافت نشد",
       "description": "گزارش‌های رویداد پس از پیکربندی ثبت و شروع رویدادها اینجا نمایش داده می‌شوند."
     },
     "config": {
-      "selectChannel": "کانال گزارش را انتخاب کنید",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "کانال گزارش را انتخاب کنید"
     },
     "details": {
       "before": "قبل",
       "after": "بعد",
       "rolesAdded": "نقش‌های افزوده",
       "rolesRemoved": "نقش‌های حذف‌شده"
+    },
+    "types": {
+      "messageDelete": "حذف پیام",
+      "messageUpdate": "ویرایش پیام",
+      "messageBulkDelete": "حذف گروهی پیام‌ها",
+      "messagePin": "سنجاق شدن پیام",
+      "messageUnpin": "برداشتن سنجاق پیام",
+      "memberJoin": "پیوستن عضو",
+      "memberLeave": "خروج عضو",
+      "memberBan": "مسدود شدن عضو",
+      "memberUnban": "رفع مسدودیت عضو",
+      "memberKick": "اخراج عضو",
+      "memberNicknameChange": "تغییر نام مستعار",
+      "memberRoleChange": "تغییر نقش‌های عضو",
+      "voiceJoin": "پیوستن به کانال صوتی",
+      "voiceLeave": "خروج از کانال صوتی",
+      "voiceSwitch": "تغییر کانال صوتی",
+      "voiceMute": "قطع یا وصل میکروفون در کانال صوتی",
+      "voiceDeafen": "قطع یا وصل شنیدن صدا در کانال صوتی",
+      "channelCreate": "ایجاد کانال",
+      "channelDelete": "حذف کانال",
+      "channelUpdate": "تغییر کانال",
+      "roleCreate": "ایجاد نقش",
+      "roleDelete": "حذف نقش",
+      "roleUpdate": "تغییر نقش",
+      "serverUpdate": "تغییر تنظیمات سرور",
+      "emojiUpdate": "تغییر ایموجی",
+      "modWarn": "صدور هشدار",
+      "modKick": "اخراج توسط مدیر",
+      "modBan": "مسدودیت توسط مدیر",
+      "modTempban": "مسدودیت موقت توسط مدیر",
+      "modTimeout": "بی‌صدا کردن موقت توسط مدیر",
+      "modSoftban": "مسدودیت نرم توسط مدیر",
+      "modTempbanLiftFailed": "ناموفق بودن رفع مسدودیت موقت"
     }
   }
 }

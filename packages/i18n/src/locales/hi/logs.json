@@ -27,11 +27,6 @@
       "success": "सफल",
       "failed": "विफल"
     },
-    "pagination": {
-      "showing": "{{total}} परिणामों में से {{from}} से {{to}} दिखाए जा रहे हैं",
-      "previous": "पिछला",
-      "next": "अगला"
-    },
     "empty": {
       "title": "कोई लॉग नहीं मिला",
       "description": "ऑटोमेशन नियम चलना शुरू होने के बाद नियम निष्पादन लॉग यहां दिखाई देंगे।"
@@ -41,7 +36,6 @@
     "title": "इवेंट लॉग ब्राउज़र",
     "filter": {
       "allCategories": "सभी श्रेणियां",
-      "byUserId": "उपयोगकर्ता ID से फ़िल्टर...",
       "entries": "{{count}} प्रविष्टियां"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "निष्पादक",
       "details": "विवरण"
     },
-    "pagination": {
-      "page": "पृष्ठ {{page}} / {{total}} ({{count}} कुल)",
-      "previous": "पिछला",
-      "next": "अगला"
-    },
     "empty": {
       "title": "कोई इवेंट लॉग नहीं मिला",
       "description": "लॉगिंग कॉन्फ़िगर होने और इवेंट शुरू होने के बाद इवेंट लॉग यहां दिखाई देंगे।"
     },
     "config": {
-      "selectChannel": "लॉग चैनल चुनें",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "लॉग चैनल चुनें"
     },
     "details": {
       "before": "पहले",
       "after": "बाद में",
       "rolesAdded": "जोड़ी गई भूमिकाएं",
       "rolesRemoved": "हटाई गई भूमिकाएं"
+    },
+    "types": {
+      "messageDelete": "संदेश हटाया गया",
+      "messageUpdate": "संदेश संपादित किया गया",
+      "messageBulkDelete": "एक साथ कई संदेश हटाए गए",
+      "messagePin": "संदेश पिन किया गया",
+      "messageUnpin": "संदेश अनपिन किया गया",
+      "memberJoin": "सदस्य शामिल हुआ",
+      "memberLeave": "सदस्य ने सर्वर छोड़ा",
+      "memberBan": "सदस्य बैन हुआ",
+      "memberUnban": "सदस्य का बैन हटा",
+      "memberKick": "सदस्य किक हुआ",
+      "memberNicknameChange": "उपनाम बदला गया",
+      "memberRoleChange": "सदस्य के रोल बदले गए",
+      "voiceJoin": "वॉइस चैनल में शामिल हुआ",
+      "voiceLeave": "वॉइस चैनल छोड़ा",
+      "voiceSwitch": "वॉइस चैनल बदला",
+      "voiceMute": "वॉइस में म्यूट या अनम्यूट हुआ",
+      "voiceDeafen": "वॉइस में सुनना बंद या चालू हुआ",
+      "channelCreate": "चैनल बनाया गया",
+      "channelDelete": "चैनल हटाया गया",
+      "channelUpdate": "चैनल बदला गया",
+      "roleCreate": "रोल बनाया गया",
+      "roleDelete": "रोल हटाया गया",
+      "roleUpdate": "रोल बदला गया",
+      "serverUpdate": "सर्वर सेटिंग्स बदली गईं",
+      "emojiUpdate": "इमोजी बदला गया",
+      "modWarn": "चेतावनी दी गई",
+      "modKick": "मॉडरेटर ने किक किया",
+      "modBan": "मॉडरेटर ने बैन किया",
+      "modTempban": "मॉडरेटर ने अस्थायी बैन किया",
+      "modTimeout": "मॉडरेटर ने टाइमआउट दिया",
+      "modSoftban": "मॉडरेटर ने सॉफ़्टबैन किया",
+      "modTempbanLiftFailed": "अस्थायी बैन हटाया नहीं जा सका"
     }
   }
 }

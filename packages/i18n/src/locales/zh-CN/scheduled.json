@@ -3,8 +3,7 @@
   "subtitle": "创建按可配置计划定期自动发布的消息。",
   "stats": {
     "totalMessages": "消息总数",
-    "active": "活跃",
-    "inactive": "未激活"
+    "active": "活跃"
   },
   "table": {
     "name": "名称",

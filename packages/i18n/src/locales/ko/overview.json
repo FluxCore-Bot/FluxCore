@@ -7,28 +7,19 @@
     "executions": "실행 횟수",
     "successRate": "성공률"
   },
-  "errorsInLast24h": "최근 24시간 동안 {{count}}건의 오류",
-  "errorsInLast24h_other": "최근 24시간 동안 {{count}}건의 오류",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "최근 활동",
+    "viewAllLogs": "모든 로그 보기",
+    "empty": "아직 기록된 활동이 없습니다"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "가장 많이 발생한 이벤트",
+    "empty": "아직 이벤트 데이터가 없습니다"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "실행 추이",
+    "success": "성공",
+    "errors": "오류"
   },
   "attention": {
     "title": "확인 필요",

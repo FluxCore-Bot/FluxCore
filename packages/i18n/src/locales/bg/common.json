@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "FluxCore Табло"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Сървър"
   },
   "actions": {
-    "undo": "Отмени",
     "save": "Запази",
     "cancel": "Отказ",
     "delete": "Изтрий",
@@ -58,21 +56,18 @@
     "submit": "Изпрати",
     "loading": "Зареждане...",
     "retry": "Опитай отново",
+    "undo": "Отмени",
     "openInDiscord": "Отваряне в Discord"
   },
   "labels": {
     "enabled": "Активно",
     "disabled": "Неактивно",
     "active": "Активен",
-    "inactive": "Неактивен",
     "none": "Няма",
     "all": "Всички",
-    "custom": "Персонализирано",
-    "default": "По подразбиране",
     "required": "Задължително",
     "optional": "Незадължително",
     "name": "Име",
-    "description": "Описание",
     "type": "Тип",
     "status": "Статус",
     "channel": "Канал",
@@ -80,35 +75,32 @@
     "role": "Роля",
     "roles": "Роли",
     "member": "Член",
-    "users": "Потребители",
-    "conditions": "Условия",
     "duration": "Продължителност",
     "reason": "Причина",
     "language": "Език",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Опции"
   },
   "form": {
     "selectChannel": "Изберете канал...",
     "selectRole": "Изберете роля...",
     "select": "Изберете...",
+    "search": "Търсене...",
+    "noResults": "Няма резултати",
     "saving": "Запазване...",
-    "saveSettings": "Запази настройките",
-    "previous": "Предишна",
-    "next": "Следваща",
     "invalidJson": "Невалиден JSON — очаква се обект с текстови стойности",
     "fieldRequired": "{{field}} е задължително",
+    "removeItem": "Премахни {{label}}",
+    "selectedCount_one": "Избрани: {{count}}",
+    "selectedCount_other": "Избрани: {{count}}",
+    "loading": "Зареждане...",
     "numberRange": "Въведете число от {{min}} до {{max}}."
   },
   "pagination": {
     "previous": "Предишна",
     "next": "Следваща",
-    "page": "Страница {{page}} от {{total}}",
-    "showing": "Показват се {{from}} до {{to}} от {{total}} резултата",
-    "showingPage": "Страница {{page}} от {{total}} (общо {{count}})"
+    "page": "Страница {{page}} от {{total}}"
   },
   "header": {
-    "settings": "Настройки",
     "logout": "Изход",
     "toggleSidebar": "Превключи страничната лента",
     "refreshData": "Обнови данните от Discord"
@@ -120,64 +112,58 @@
   },
   "empty": {
     "noData": "Няма налични данни",
-    "noResults": "Няма намерени резултати",
-    "noItems": "Все още няма елементи"
+    "noResults": "Няма намерени резултати"
   },
   "time": {
-    "seconds": "секунди",
     "minutes": "минути",
     "hours": "часове",
     "days": "дни",
-    "ago": "преди {{time}}",
-    "in": "след {{time}}",
-    "weeks": "weeks"
+    "weeks": "седмици"
   },
   "confirm": {
-    "title": "Сигурни ли сте?",
     "deleteTitle": "Потвърди изтриването",
     "deleteMessage": "Това действие не може да бъде отменено.",
     "unsavedChanges": "Имате незапазени промени. Сигурни ли сте, че искате да излезете?"
   },
   "accessibility": {
     "skipToContent": "Прескочи към основното съдържание",
-    "loading": "Зареждане на съдържание",
-    "loaded": "Съдържанието е заредено",
     "error": "Възникна грешка",
-    "menuOpen": "Менюто е отворено",
-    "menuClosed": "Менюто е затворено"
+    "notifications": "Известия"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Търсене на езици...",
+    "noResults": "Няма намерен език"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Вмъкни променлива",
+    "search": "Търсене на променливи…",
+    "noMatches": "Няма съвпадения",
+    "unknown": "Непозната променлива {{token}}",
+    "didYouMean": "може би имахте предвид {{suggestion}}?",
+    "results_one": "{{count}} налична променлива",
+    "results_other": "{{count}} налични променливи",
+    "hintSr": "Въведете отваряща фигурна скоба, за да разгледате наличните променливи",
+    "errorsLabel": "Грешки в променливите"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Споменава потребителя",
+    "userTag": "Тагът на потребителя (напр. name#0001)",
+    "userName": "Потребителското име",
+    "userId": "ID на потребителя",
+    "userAvatar": "URL на аватара на потребителя",
+    "server": "Името на сървъра",
+    "serverId": "ID на сървъра",
+    "memberCount": "Броят на членовете в сървъра",
+    "serverIcon": "URL на иконата на сървъра",
+    "level": "Нивото, което членът е достигнал",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "Споменава потребителя, който е използвал командата",
+      "username": "Показвано име на потребителя",
+      "userId": "ID на потребителя",
+      "server": "Име на сървъра",
+      "channel": "Споменаване на канала",
+      "channelName": "Име на канала",
+      "memberCount": "Брой членове в сървъра"
     }
   },
   "palette": {

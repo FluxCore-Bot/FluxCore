@@ -40,16 +40,12 @@
     "createPanel": "Ustvari ploščo",
     "editPanel": "Uredi ploščo"
   },
-  "panelList": {
-    "title": "Vse plošče"
-  },
   "form": {
     "name": "Ime",
     "namePlaceholder": "npr. Barvne vloge",
     "type": "Vrsta",
     "mode": "Način",
     "channel": "Kanal",
-    "channelPlaceholder": "Izberite kanal",
     "minRoles": "Min vlog",
     "minRolesPlaceholder": "0",
     "maxRoles": "Max vlog",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Vloga",
-    "rolePlaceholder": "Izberite vlogo",
     "label": "Oznaka",
-    "labelPlaceholder": "Oznaka gumba",
     "emoji": "Emoji",
-    "emojiPlaceholder": "npr. zvezda",
     "description": "Opis",
-    "descriptionPlaceholder": "Opis možnosti",
     "style": "Slog"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Predogled v živo",
-    "description": "Oglejte si, kako bodo vaše plošče prikazane v Discord-u.",
-    "selectRoles": "Izberite vloge...",
-    "noPreview": "Ni plošč za predogled."
+    "selectRoles": "Izberite vloge..."
   },
   "empty": "Še ni ustvarjenih plošč vlog. Kliknite \"Ustvari ploščo\" za začetek.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Izberite vlogo za vsak vnos."
   },
   "loading": "Nalaganje plošč...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Ali ste prepričani, da želite izbrisati to ploščo vlog? Tega dejanja ni mogoče razveljaviti."
 }

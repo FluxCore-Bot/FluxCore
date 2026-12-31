@@ -1,25 +1,16 @@
 {
   "auth": {
     "notAuthenticated": "Haujathibitishwa",
-    "sessionExpired": "Kipindi kimeisha",
-    "missingCode": "Parameta ya msimbo haipo",
-    "tokenExchangeFailed": "Ubadilishanaji wa tokeni umeshindwa",
-    "failedToFetchUser": "Imeshindwa kupata taarifa za mtumiaji"
+    "sessionExpired": "Kipindi kimeisha"
   },
   "permissions": {
     "noGuildPermission": "Huna ruhusa kwa seva hii",
     "botNotInGuild": "Bot haiko kwenye seva hii",
     "insufficientPermissions": "Ruhusa hazitoshi",
-    "permissionsNotResolved": "Ruhusa hazijatatuliwa",
-    "requiresPermission": "Kitendo hiki kinahitaji ruhusa ya \"{{permission}}\""
+    "permissionsNotResolved": "Ruhusa hazijatatuliwa"
   },
   "validation": {
-    "invalidInput": "Ingizo batili",
-    "missingField": "Sehemu inayohitajika haipo: {{field}}",
     "invalidFormat": "Muundo batili wa {{field}}",
-    "tooLong": "{{field}} imezidi urefu wa juu wa herufi {{max}}",
-    "tooShort": "{{field}} lazima iwe angalau herufi {{min}}",
-    "outOfRange": "{{field}} lazima iwe kati ya {{min}} na {{max}}",
     "emptyMessage": "Andika kitu kwanza. Ujumbe mtupu hauwezi kutumwa."
   },
   "resources": {
@@ -31,12 +22,7 @@
     "deleteFailed": "Imeshindwa kufuta {{resource}}"
   },
   "server": {
-    "internalError": "Hitilafu ya ndani ya seva",
-    "serviceUnavailable": "Huduma haipatikani kwa muda",
     "rateLimited": "Maombi mengi sana. Tafadhali jaribu tena baadaye."
-  },
-  "csrf": {
-    "invalidToken": "Tokeni ya CSRF batili au haipo"
   },
   "bot": {
     "unreachable": "Boti haikujibu. Angalia Discord, kisha ujaribu tena.",

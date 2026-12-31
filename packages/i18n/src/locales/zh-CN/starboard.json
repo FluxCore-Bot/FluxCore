@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "精华消息配置",
-    "description": "配置星标消息的发布时间和位置。",
     "channelId": "精华频道",
     "channelIdDesc": "星标消息发布的频道。",
     "starEmoji": "星标表情",

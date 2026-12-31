@@ -1,7 +1,6 @@
 {
   "title": "Pasisveikinimas ir atsisveikinimai",
   "subtitle": "Konfigurukite pasisveikinimo ir atsisveikinimu zinutes, paveikslus ir automatines roles.",
-  "loadingSubtitle": "Konfigurukite pasisveikinimo ir atsisveikinimu zinutes savo serveriui.",
   "tabs": {
     "welcome": "Pasisveikinimas",
     "welcomeImage": "Pasisveikinimo paveikslas",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "Pasisveikinimo zinute",
     "description": "Issiuskite pritaikyta embed, kai prisijungia naujas narys.",
-    "channelLabel": "Pasisveikinimo kanalo ID",
-    "channelPlaceholder": "Kanalo ID...",
     "embedBuilder": "Embed konstruktorius"
   },
   "welcomeImage": {
     "title": "Pasisveikinimo paveikslas",
-    "description": "Generuokite pritaikyta vaizdo kortele su nario avataru, kai jis prisijungia.",
-    "disabled": "Ijunkite jungikl virs, kad konfiguroutumete pasisveikinimo paveikslus."
+    "description": "Generuokite pritaikyta vaizdo kortele su nario avataru, kai jis prisijungia."
   },
   "farewell": {
     "title": "Atsisveikinimu zinute",
-    "description": "Issiuskite zinute, kai narys palieka serveri.",
-    "channelLabel": "Atsisveikinimu kanalo ID",
-    "channelPlaceholder": "Kanalo ID..."
+    "description": "Issiuskite zinute, kai narys palieka serveri."
   },
   "farewellImage": {
     "title": "Atsisveikinimu paveikslas",
-    "description": "Generuokite pritaikyta atsisveikinimu kortele, kai narys palieka.",
-    "disabled": "Ijunkite jungikli virs, kad konfiguroutumete atsisveikinimu paveikslus."
+    "description": "Generuokite pritaikyta atsisveikinimu kortele, kai narys palieka."
   },
   "dm": {
     "title": "Pasisveikinimo privatui zinute",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "Automatine role",
-    "description": "Automatiskai priskirkite roles naujiems nariams prisijungus. Botai yra isklyčiami. Botas privalo tureti aukstesne role nei čia nurodytos roles.",
-    "label": "Roliu ID (atskirti kableliais)",
-    "placeholder": "123456789, 987654321"
+    "description": "Automatiskai priskirkite roles naujiems nariams prisijungus. Botai yra isklyčiami. Botas privalo tureti aukstesne role nei čia nurodytos roles."
   },
   "embed": {
     "title": "Pavadinimas",
@@ -51,23 +42,13 @@
     "thumbnail": "Miniatiuros URL",
     "image": "Paveikslelo URL",
     "variables": "Kintamieji:",
-    "titlePlaceholder": "Welcome to {server}!",
-    "descriptionPlaceholder": "Hey {user}, welcome to **{server}**! You are member #{membercount}.",
-    "footerPlaceholder": "Footer text..."
-  },
-  "saveChanges": "Issaugoti pakeitimus",
-  "saving": "Issaugoma...",
-  "sendTest": "Siusti testine zinute",
-  "sending": "Siunciama...",
-  "toast": {
-    "saved": "Pasisveikinimo konfiguracija issaugota",
-    "saveFailed": "Nepavyko issaugoti konfiguracijos",
-    "testSent": "Testine zinute issiusta",
-    "testFailed": "Nepavyko issiusti testines zinutes"
+    "titlePlaceholder": "Sveiki atvykę į {server}!",
+    "descriptionPlaceholder": "Sveiki, {user}! Džiaugiamės, kad prisijungėte prie **{server}**! Esate narys Nr. {membercount}.",
+    "footerPlaceholder": "Poraštės tekstas..."
   },
   "defaults": {
-    "welcomeSubtitle": "Welcome to {server}!",
-    "farewellSubtitle": "Goodbye, {user.name}!"
+    "welcomeSubtitle": "Sveiki atvykę į {server}!",
+    "farewellSubtitle": "Viso gero, {user.name}!"
   },
   "messageStyle": {
     "label": "Žinutės stilius",
@@ -79,79 +60,94 @@
     "contentPlaceholder": "Sveiki atvykę, {user}, į {server}!"
   },
   "imageEditor": {
-    "livePreview": "Live Preview",
-    "previewAlt": "{{type}} image preview",
-    "generatingPreview": "Generating preview...",
-    "previewPlaceholder": "Preview will appear here",
-    "template": "Template",
+    "livePreview": "Peržiūra realiuoju laiku",
+    "generatingPreview": "Kuriama peržiūra...",
+    "previewPlaceholder": "Čia bus rodoma peržiūra",
+    "previewFailedHint": "Nepavyko parodyti peržiūros. Atnaujinkite ją arba perjunkite režimą.",
+    "clientMode": "Momentinė",
+    "serverMode": "Serverio",
+    "switchToServer": "Perjungti į serverio peržiūrą",
+    "switchToClient": "Perjungti į momentinę peržiūrą",
+    "template": "Šablonas",
     "background": {
-      "title": "Background",
-      "solidColor": "Solid Color",
-      "gradient": "Gradient",
-      "customImage": "Custom Image",
-      "colorPicker": "Background color picker",
-      "colorHex": "Background color hex value",
-      "uploadImage": "Upload background image",
-      "upload": "Upload Image",
-      "uploading": "Uploading...",
-      "set": "Background set",
-      "fileHint": "JPG, PNG, or WebP. Max 3 MB."
+      "title": "Fonas",
+      "solidColor": "Vientisa spalva",
+      "gradient": "Gradientas",
+      "customImage": "Pasirinktinis paveikslėlis",
+      "colorPicker": "Fono spalvos parinkiklis",
+      "colorHex": "Fono spalvos hex reikšmė",
+      "uploadImage": "Įkelti fono paveikslėlį",
+      "upload": "Įkelti paveikslėlį",
+      "uploading": "Įkeliama...",
+      "set": "Fonas nustatytas",
+      "fileHint": "JPG, PNG arba WebP. Iki 3 MB."
     },
     "overlay": {
-      "title": "Overlay Darkening",
-      "opacity": "Opacity"
+      "title": "Fono patamsinimas",
+      "opacity": "Nepermatomumas"
     },
     "avatar": {
-      "title": "Avatar",
-      "shape": "Shape",
-      "shapeCircle": "Circle",
-      "shapeRounded": "Rounded Square",
-      "shapeSquare": "Square",
-      "borderWidth": "Border Width",
-      "borderColor": "Border Color",
-      "borderColorPicker": "Avatar border color picker",
-      "borderColorHex": "Avatar border color hex value",
-      "glowEffect": "Glow Effect",
-      "glowColorPicker": "Avatar glow color picker",
-      "glowColorHex": "Avatar glow color hex value"
+      "title": "Avataras",
+      "shape": "Forma",
+      "shapeCircle": "Apskritimas",
+      "shapeRounded": "Kvadratas užapvalintais kampais",
+      "shapeSquare": "Kvadratas",
+      "borderWidth": "Rėmelio plotis",
+      "borderColor": "Rėmelio spalva",
+      "borderColorPicker": "Avataro rėmelio spalvos parinkiklis",
+      "borderColorHex": "Avataro rėmelio spalvos hex reikšmė",
+      "glowEffect": "Švytėjimo efektas",
+      "glowColorPicker": "Avataro švytėjimo spalvos parinkiklis",
+      "glowColorHex": "Avataro švytėjimo spalvos hex reikšmė"
     },
     "typography": {
-      "title": "Typography",
-      "titleSection": "Title (Username)",
-      "subtitleSection": "Subtitle (Custom Text)",
-      "font": "Font",
-      "color": "Color",
-      "size": "Size",
-      "text": "Text",
-      "titleColorPicker": "Title color picker",
-      "titleColorHex": "Title color hex value",
-      "subtitleColorPicker": "Subtitle color picker",
-      "subtitleColorHex": "Subtitle color hex value",
-      "subtitlePlaceholder": "Welcome to {server}!",
-      "subtitleVariables": "Variables: {user.name} {server} {membercount}"
+      "title": "Tipografika",
+      "titleSection": "Pavadinimas (naudotojo vardas)",
+      "subtitleSection": "Paantraštė (pasirinktinis tekstas)",
+      "font": "Šriftas",
+      "color": "Spalva",
+      "size": "Dydis",
+      "text": "Tekstas",
+      "titleColorPicker": "Pavadinimo spalvos parinkiklis",
+      "titleColorHex": "Pavadinimo spalvos hex reikšmė",
+      "subtitleColorPicker": "Paantraštės spalvos parinkiklis",
+      "subtitleColorHex": "Paantraštės spalvos hex reikšmė",
+      "subtitlePlaceholder": "Sveiki atvykę į {server}!",
+      "subtitleVariables": "Kintamieji: {user.name} {server} {membercount}"
     },
     "accent": {
-      "title": "Accent Color",
-      "colorPicker": "Accent color picker",
-      "colorHex": "Accent color hex value",
-      "hint": "Used for decorations, borders, and template accents."
+      "title": "Akcento spalva",
+      "colorPicker": "Akcento spalvos parinkiklis",
+      "colorHex": "Akcento spalvos hex reikšmė",
+      "hint": "Naudojama puošybai, rėmeliams ir šablono akcentams."
     },
     "delivery": {
-      "title": "Delivery Mode",
-      "with": "With embed message",
-      "before": "Before embed message",
-      "only": "Image only (no embed)"
+      "title": "Siuntimo būdas",
+      "with": "Kartu su įterptu pranešimu",
+      "before": "Prieš įterptą pranešimą",
+      "only": "Tik paveikslėlis (be įterpto pranešimo)"
     },
     "toast": {
-      "imageTooLarge": "Background image must be under 3 MB",
-      "uploaded": "Background uploaded",
-      "uploadFailed": "Failed to upload background",
-      "previewFailed": "Failed to generate preview"
+      "imageTooLarge": "Fono paveikslėlis turi būti mažesnis nei 3 MB",
+      "uploaded": "Fonas įkeltas",
+      "uploadFailed": "Nepavyko įkelti fono",
+      "previewFailed": "Nepavyko sukurti peržiūros"
     },
-    "previewFailedHint": "Preview failed to render. Try refreshing or switching modes.",
-    "clientMode": "Instant",
-    "serverMode": "Server",
-    "switchToServer": "Switch to server preview",
-    "switchToClient": "Switch to instant preview"
+    "templates": {
+      "aurora": "Svajingi gradientai su švelniu švytėjimu. Eteriški ir kuriantys nuotaiką.",
+      "elegant": "Rafinuotas išdėstymas su plonais rėmeliais ir subtiliais skirtukais. Prabangus ir elegantiškas.",
+      "horizon": "Horizontalus išdėstymas: avataras kairėje, tekstas dešinėje. Modernus ir subalansuotas.",
+      "minimal": "Itin švarus, su mažu avataru ir glaustu tekstu. Leidžia atsiskleisti fonui.",
+      "neon": "Įkvėptas kiberpanko, su neoniniais akcentais ir švytėjimu. Sukurtas žaidimų serveriams.",
+      "starter": "Klasikinis centruotas išdėstymas. Švarus ir universalus, tinka bet kuriam serveriui."
+    }
+  },
+  "sendTest": "Siusti testine zinute",
+  "sending": "Siunciama...",
+  "toast": {
+    "saved": "Pasisveikinimo konfiguracija issaugota",
+    "saveFailed": "Nepavyko issaugoti konfiguracijos",
+    "testSent": "Testine zinute issiusta",
+    "testFailed": "Nepavyko issiusti testines zinutes"
   }
 }

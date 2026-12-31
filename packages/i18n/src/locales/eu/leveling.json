@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Posizioa",
-    "userId": "Erabiltzaile IDa",
     "level": "Maila",
     "xp": "XP",
     "messages": "Mezuak",
@@ -42,44 +41,27 @@
     "announceDestDM": "Mezu zuzena",
     "announceMessage": "Iragarpen-mezua",
     "announceMessagePlaceholder": "{user} **{level} maila**-ra iritsi da!",
-    "announceMessageVars": "Aldagaiak: {user}, {level}, {username}",
     "announceDestChannel": "Kanal jakin bat"
   },
   "roleRewards": {
-    "title": "Rol-sariak",
     "description": "Automatikoki esleitu rolak kideek maila jakin batera iristen direnean.",
     "addReward": "Saria gehitu",
     "addRewardTitle": "Rol-saria gehitu",
     "level": "Maila",
     "levelPrefix": "{{level}} maila",
-    "roleId": "Rol IDa",
     "levelPlaceholder": "adib. 5",
-    "rolePlaceholder": "adib. 123456789",
-    "removeReward": "Kendu",
     "noRewards": "Ez dago rol-saririk konfiguratuta."
   },
   "exclusions": {
     "title": "XP bazterketak",
-    "description": "XP irabazten ez duten kanalak eta rolak.",
-    "noXpChannels": "XP gabeko kanalak (koma bidez bereizitako IDak)",
-    "noXpChannelsPlaceholder": "adib. 123456789, 987654321",
-    "noXpRoles": "XP gabeko rolak (koma bidez bereizitako IDak)",
-    "noXpRolesPlaceholder": "adib. 123456789, 987654321",
-    "save": "Bazterketak gorde"
+    "description": "XP irabazten ez duten kanalak eta rolak."
   },
   "multipliers": {
-    "title": "XP biderkatzaileak",
     "description": "Ezarri XP biderkatzaileak kanaleko edo roleko. 2 biderkatzaileak irabazitako XP bikoizten du.",
-    "channelMultipliers": "Kanal-biderkatzaileak",
-    "roleMultipliers": "Rol-biderkatzaileak",
-    "channelId": "Kanal IDa",
-    "roleId": "Rol IDa",
     "multiplier": "Biderkatzailea",
     "type": "Mota",
     "typeChannel": "Kanala",
     "typeRole": "Rola",
-    "id": "IDa",
-    "idPlaceholder": "Kanal edo Rol IDa",
     "value": "Biderkatzailea",
     "valuePlaceholder": "adib. 2",
     "add": "Biderkatzailea gehitu",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Aurrekoa",
-    "next": "Hurrengoa",
-    "pageInfo": "{{page}}. orrialdea {{totalPages}}-tik ({{total}} guztira)"
+    "next": "Hurrengoa"
   },
   "loading": "Sailkapena kargatzen...",
-  "loadingGeneric": "Kargatzen...",
   "emptyLeaderboard": "Oraindik ez du inork XP irabazi.",
   "toast": {
     "saved": "Maila-ezarpenak gordeta",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}o {{minutes}}m",
     "voiceTimeMinutesOnly": "{{minutes}}m"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Ziur zaude rol-sari hau kendu nahi duzula? Ekintza hau ezin da desegin.",
+  "confirmRemoveMultiplier": "Ziur zaude XP biderkatzaile hau kendu nahi duzula? Ekintza hau ezin da desegin."
 }

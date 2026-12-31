@@ -3,8 +3,7 @@
   "subtitle": "Следете и управлявайте предупрежденията на членовете с автоматично ескалиране.",
   "stats": {
     "totalWarnings": "Общо предупреждения",
-    "escalationRules": "Правила за ескалация",
-    "dmOnWarn": "DM при предупреждение"
+    "escalationRules": "Правила за ескалация"
   },
   "tabs": {
     "warnings": "Журнал с предупреждения",
@@ -18,7 +17,6 @@
     "reason": "Причина",
     "date": "Дата"
   },
-  "filter": {},
   "pagination": {
     "previous": "Предишна",
     "next": "Следваща",
@@ -63,9 +61,8 @@
     "requireReason": "Задължителна причина",
     "requireReasonDesc": "Модераторите трябва да предоставят причина при издаване на предупреждение."
   },
-  "noWarningsDesc": "No warnings have been issued yet",
-  "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "noWarningsDesc": "Все още няма издадени предупреждения",
+  "confirmDelete": "Сигурни ли сте, че искате да изтриете този елемент? Това действие не може да бъде отменено.",
   "deleteTitle": "Изтриване на предупреждение #{{id}}?",
   "deleteAll": "Изтриване на всички {{total}} предупреждения",
   "deleteAllTitle": "Изтриване на всички {{total}} предупреждения на {{name}}?",

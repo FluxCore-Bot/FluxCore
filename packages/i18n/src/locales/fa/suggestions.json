@@ -5,7 +5,6 @@
     "totalSuggestions": "کل پیشنهادات",
     "systemStatus": "وضعیت سیستم",
     "channel": {
-      "configured": "کانال پیکربندی شده",
       "notSet": "کانال تنظیم نشده"
     }
   },
@@ -19,8 +18,7 @@
     "pending": "در انتظار",
     "approved": "تأیید شده",
     "rejected": "رد شده",
-    "implemented": "اجرا شده",
-    "considered": "در حال بررسی"
+    "implemented": "اجرا شده"
   },
   "table": {
     "id": "شناسه",
@@ -40,14 +38,12 @@
   "settings": {
     "channel": "کانال پیشنهادات",
     "channelDesc": "کانالی که پیشنهادات برای رأی‌گیری منتشر می‌شوند.",
-    "voteEmojis": "ایموجی‌های رأی‌گیری",
-    "voteEmojisDesc": "ایموجی‌هایی که برای واکنش‌های مثبت و منفی استفاده می‌شوند.",
     "autoThread": "ایجاد خودکار رشته",
     "autoThreadDesc": "ایجاد خودکار رشته بحث برای هر پیشنهاد جدید.",
     "dmOnStatusChange": "پیام خصوصی هنگام تغییر وضعیت",
     "dmOnStatusChangeDesc": "اطلاع‌رسانی به نویسنده از طریق پیام خصوصی هنگام تغییر وضعیت پیشنهاد.",
-    "anonymousMode": "Anonymous Mode",
-    "anonymousModeDesc": "Hide the identity of members who submit suggestions."
+    "anonymousMode": "حالت ناشناس",
+    "anonymousModeDesc": "پنهان کردن هویت اعضایی که پیشنهاد می‌دهند."
   },
   "toast": {
     "approved": "پیشنهاد تأیید شد",
@@ -66,6 +62,6 @@
     "next": "بعدی",
     "page": "صفحه {{page}} از {{total}}"
   },
-  "confirmDelete": "Are you sure you want to delete this suggestion? This action cannot be undone.",
+  "confirmDelete": "آیا مطمئن هستید که می‌خواهید این پیشنهاد را حذف کنید؟ این عمل قابل بازگشت نیست.",
   "details": "پیشنهاد #{{id}}"
 }

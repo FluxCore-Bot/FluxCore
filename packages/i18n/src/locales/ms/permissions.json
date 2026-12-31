@@ -13,9 +13,6 @@
     "enableTitle": "Hidupkan sistem kebenaran?",
     "enableDesc": "Semua orang kecuali pemilik pelayan hanya boleh mencapai apa yang dibenarkan oleh peranan papan pemuka mereka. Mereka tanpa peranan hilang akses sehingga mendapatnya."
   },
-  "warning": {
-    "disabled": "Sistem kebenaran dinyahaktifkan. Semua pentadbir dashboard kini mempunyai akses penuh. Aktifkan di atas untuk menguatkuasakan kebenaran granular."
-  },
   "tabs": {
     "roles": "Peranan",
     "auditLog": "Log Audit"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Peranan Dashboard",
     "empty": "Belum ada peranan yang dicipta.",
-    "selectHint": "Pilih peranan untuk diedit, atau cipta yang baru.",
     "default": "Lalai",
-    "name": "Nama",
-    "members": "Ahli",
-    "permissions": "Kebenaran",
-    "edit": "Edit",
     "delete": "Padam"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Peranan \"{{name}}\" dicipta"
   },
   "roleEditor": {
-    "memberCount": "{{count}} ahli",
-    "memberCount_plural": "{{count}} ahli",
     "name": "Nama Peranan",
     "color": "Warna",
     "defaultRole": "Peranan lalai",
     "permissions": "Kebenaran",
     "allBadge": "Semua",
-    "discordRoles": "Peranan Discord",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "Senarai kebenaran tidak dapat dimuatkan. Cuba muat semula halaman.",
     "registryEmpty": "Belum ada kebenaran tersedia untuk diberikan.",
@@ -63,14 +52,6 @@
       "assignedBy": "Ditambah oleh {{name}} pada {{date}}",
       "removeAria": "Buang {{name}} daripada peranan ini"
     }
-  },
-  "roleForm": {
-    "name": "Nama Peranan",
-    "discordRoles": "Peranan Discord",
-    "permissions": "Kebenaran",
-    "create": "Cipta Peranan",
-    "update": "Kemaskini Peranan",
-    "cancel": "Batal"
   },
   "createDialog": {
     "title": "Cipta Peranan Dashboard",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "Padam peranan \"{{name}}\"?",
-    "deleteMessage": "Ini akan membuang peranan dan menyahperuntukkan semua ahli. Tindakan ini tidak boleh dibuat asal.",
-    "deleteRole": "Adakah anda pasti mahu memadam peranan ini? Ahli akan kehilangan kebenaran yang ditetapkan."
-  },
-  "saveButton": {
-    "saving": "Menyimpan...",
-    "save": "Simpan Perubahan"
+    "deleteMessage": "Ini akan membuang peranan dan menyahperuntukkan semua ahli. Tindakan ini tidak boleh dibuat asal."
   },
   "deleteButton": {
-    "deleting": "Memadam...",
     "delete": "Padam"
   },
   "createButton": {
-    "creating": "Mencipta...",
     "create": "Cipta"
   },
   "loading": "Memuatkan kebenaran...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Kebenaran Ditolak",
+    "deniedMessage": "Anda tidak mempunyai kebenaran untuk mengakses <1>{{module}}</1>.",
+    "requiredPermission": "Kebenaran yang diperlukan:",
+    "yourRoles": "Peranan anda:",
+    "contactOwner": "Hubungi pemilik pelayan anda untuk meminta akses."
   }
 }

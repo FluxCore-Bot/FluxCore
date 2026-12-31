@@ -27,11 +27,6 @@
       "success": "Επιτυχία",
       "failed": "Αποτυχία"
     },
-    "pagination": {
-      "showing": "Εμφάνιση {{from}} έως {{to}} από {{total}} αποτελέσματα",
-      "previous": "Προηγούμενο",
-      "next": "Επόμενο"
-    },
     "empty": {
       "title": "Δεν βρέθηκαν αρχεία",
       "description": "Τα αρχεία εκτέλεσης κανόνων θα εμφανιστούν εδώ μόλις ξεκινήσουν οι κανόνες αυτοματισμού."
@@ -41,7 +36,6 @@
     "title": "Περιηγητής αρχείων γεγονότων",
     "filter": {
       "allCategories": "Όλες οι κατηγορίες",
-      "byUserId": "Φίλτρο κατά ID χρήστη...",
       "entries": "{{count}} εγγραφές"
     },
     "categories": {
@@ -50,7 +44,7 @@
       "voice": "Φωνή",
       "channel": "Κανάλι",
       "role": "Ρόλος",
-      "server": "Server",
+      "server": "Διακομιστής",
       "moderation": "Διαχείριση"
     },
     "categoryEvents": {
@@ -70,25 +64,52 @@
       "executor": "Εκτελεστής",
       "details": "Λεπτομέρειες"
     },
-    "pagination": {
-      "page": "Σελίδα {{page}} από {{total}} ({{count}} συνολικά)",
-      "previous": "Προηγούμενο",
-      "next": "Επόμενο"
-    },
     "empty": {
       "title": "Δεν βρέθηκαν αρχεία γεγονότων",
       "description": "Τα αρχεία γεγονότων θα εμφανιστούν εδώ μόλις ρυθμιστεί η καταγραφή και αρχίσουν να εμφανίζονται γεγονότα."
     },
     "config": {
-      "selectChannel": "Επιλογή καναλιού καταγραφής",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Επιλογή καναλιού καταγραφής"
     },
     "details": {
       "before": "Πριν",
       "after": "Μετά",
       "rolesAdded": "Ρόλοι που προστέθηκαν",
       "rolesRemoved": "Ρόλοι που αφαιρέθηκαν"
+    },
+    "types": {
+      "messageDelete": "Διαγραφή μηνύματος",
+      "messageUpdate": "Επεξεργασία μηνύματος",
+      "messageBulkDelete": "Μαζική διαγραφή μηνυμάτων",
+      "messagePin": "Καρφίτσωμα μηνύματος",
+      "messageUnpin": "Ξεκαρφίτσωμα μηνύματος",
+      "memberJoin": "Είσοδος μέλους",
+      "memberLeave": "Αποχώρηση μέλους",
+      "memberBan": "Αποκλεισμός μέλους",
+      "memberUnban": "Άρση αποκλεισμού μέλους",
+      "memberKick": "Αποβολή μέλους",
+      "memberNicknameChange": "Αλλαγή ψευδωνύμου",
+      "memberRoleChange": "Αλλαγή ρόλων μέλους",
+      "voiceJoin": "Είσοδος σε φωνητικό κανάλι",
+      "voiceLeave": "Αποχώρηση από φωνητικό κανάλι",
+      "voiceSwitch": "Αλλαγή φωνητικού καναλιού",
+      "voiceMute": "Σίγαση μικροφώνου ή άρση της",
+      "voiceDeafen": "Απενεργοποίηση ήχου ή άρση της",
+      "channelCreate": "Δημιουργία καναλιού",
+      "channelDelete": "Διαγραφή καναλιού",
+      "channelUpdate": "Αλλαγή καναλιού",
+      "roleCreate": "Δημιουργία ρόλου",
+      "roleDelete": "Διαγραφή ρόλου",
+      "roleUpdate": "Αλλαγή ρόλου",
+      "serverUpdate": "Αλλαγή ρυθμίσεων διακομιστή",
+      "emojiUpdate": "Αλλαγή emoji",
+      "modWarn": "Προειδοποίηση μέλους",
+      "modKick": "Αποβολή από συντονιστή",
+      "modBan": "Αποκλεισμός από συντονιστή",
+      "modTempban": "Προσωρινός αποκλεισμός από συντονιστή",
+      "modTimeout": "Προσωρινή σίγαση από συντονιστή",
+      "modSoftban": "Ήπιο ban από συντονιστή",
+      "modTempbanLiftFailed": "Αποτυχία άρσης προσωρινού αποκλεισμού"
     }
   }
 }

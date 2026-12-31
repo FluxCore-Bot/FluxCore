@@ -1,114 +1,105 @@
 {
-  "title": "Custom Commands",
-  "subtitle": "Create auto-responders and prefix commands triggered by messages.",
+  "title": "Vlastné príkazy",
+  "subtitle": "Vytvárajte automatické odpovede a príkazy s prefixom, ktoré spúšťajú správy.",
   "stats": {
-    "totalCommands": "Total Commands",
-    "enabled": "Enabled",
+    "totalCommands": "Celkom príkazov",
+    "enabled": "Povolené",
     "limit": "{{count}} / 50"
   },
   "tabs": {
-    "commands": "Commands",
-    "variables": "Variables"
+    "commands": "Príkazy",
+    "variables": "Premenné"
   },
   "table": {
-    "name": "Name",
-    "trigger": "Trigger",
-    "response": "Response",
-    "cooldown": "Cooldown",
-    "status": "Status"
+    "name": "Názov",
+    "trigger": "Spúšťač",
+    "response": "Odpoveď",
+    "cooldown": "Čakacia doba",
+    "status": "Stav"
   },
   "triggerTypes": {
-    "command": "!command",
-    "keyword": "Keyword",
-    "startsWith": "Starts With",
-    "regex": "Regex",
-    "prefixCommand": "Prefix Command (!name)",
-    "keywordContains": "Keyword (contains)"
+    "command": "!príkaz",
+    "keyword": "Kľúčové slovo",
+    "startsWith": "Začína sa na",
+    "regex": "Regulárny výraz",
+    "prefixCommand": "Príkaz s prefixom (!názov)",
+    "keywordContains": "Kľúčové slovo (obsahuje)"
   },
   "dialog": {
-    "createCommand": "Create Command",
-    "editCommand": "Edit Command"
+    "createCommand": "Vytvoriť príkaz",
+    "editCommand": "Upraviť príkaz"
   },
   "form": {
-    "commandName": "Command Name",
-    "triggerText": "Trigger Text",
-    "regexPattern": "Regex Pattern",
-    "triggerType": "Trigger Type",
-    "response": "Response",
-    "message": "Message",
-    "embedTitle": "Embed Title",
-    "embedDescription": "Embed Description",
-    "color": "Color",
-    "footer": "Footer"
+    "commandName": "Názov príkazu",
+    "triggerText": "Spúšťací text",
+    "regexPattern": "Vzor regulárneho výrazu",
+    "triggerType": "Typ spúšťača",
+    "response": "Odpoveď",
+    "message": "Správa",
+    "embedTitle": "Nadpis embedu",
+    "embedDescription": "Popis embedu"
   },
   "options": {
-    "cooldown": "Cooldown (seconds)",
-    "enabled": "Enabled",
-    "enabledDesc": "Whether this command is active",
-    "deleteTrigger": "Delete Trigger Message",
-    "deleteTriggerDesc": "Automatically delete the message that triggered this command.",
-    "dmResponse": "DM Response",
-    "dmResponseDesc": "Send the response as a direct message instead of in the channel."
+    "cooldown": "Čakacia doba (v sekundách)",
+    "enabled": "Povolené",
+    "enabledDesc": "Či je tento príkaz aktívny",
+    "deleteTrigger": "Odstrániť spúšťaciu správu",
+    "deleteTriggerDesc": "Automaticky odstráni správu, ktorá príkaz spustila.",
+    "dmResponse": "Odpoveď cez DM",
+    "dmResponseDesc": "Odošle odpoveď ako súkromnú správu namiesto do kanála."
   },
   "restrictions": {
-    "title": "Restrictions",
-    "allowedChannels": "Allowed Channels (empty = all)",
-    "allowedRoles": "Allowed Roles (empty = everyone)",
-    "addChannel": "Add Channel",
-    "addRole": "Add Role"
+    "title": "Obmedzenia",
+    "allowedChannels": "Povolené kanály (prázdne = všetky)",
+    "allowedRoles": "Povolené roly (prázdne = všetci)"
   },
   "actions": {
-    "create": "Create",
-    "update": "Update",
-    "cancel": "Cancel",
-    "addAction": "Add Action",
-    "addRole": "Add Role",
-    "removeRole": "Remove Role"
+    "create": "Vytvoriť",
+    "update": "Aktualizovať",
+    "cancel": "Zrušiť",
+    "addAction": "Pridať akciu",
+    "addRole": "Pridať rolu",
+    "removeRole": "Odobrať rolu"
   },
   "actionsSection": {
-    "title": "Actions ({{count}}/5)",
-    "noActions": "No actions configured. Add an action to define what this command does.",
-    "maxActions": "Maximum 5 actions per command"
+    "title": "Akcie ({{count}}/5)"
   },
   "variables": {
-    "title": "Template Variables",
-    "description": "Use these variables in your command responses. They will be replaced with the actual values when the command is triggered.",
+    "description": "Tieto premenné môžete použiť v odpovediach príkazov. Po spustení príkazu sa nahradia skutočnými hodnotami.",
     "table": {
-      "variable": "Variable",
-      "description": "Description"
+      "variable": "Premenná",
+      "description": "Popis"
     },
     "entries": {
-      "user": "{user} — Mentions the user who triggered the command",
-      "username": "{username} — The user's display name",
-      "userId": "{userId} — The user's ID",
-      "server": "{server} — The server name",
-      "channel": "{channel} — Mentions the current channel",
-      "channelName": "{channelName} — The channel name",
-      "memberCount": "{memberCount} — Total number of server members"
+      "user": "{user} — Označí používateľa, ktorý príkaz spustil",
+      "username": "{username} — Zobrazované meno používateľa",
+      "userId": "{userId} — ID používateľa",
+      "server": "{server} — Názov servera",
+      "channel": "{channel} — Označí aktuálny kanál",
+      "channelName": "{channelName} — Názov kanála",
+      "memberCount": "{memberCount} — Celkový počet členov servera"
     }
   },
   "toast": {
-    "created": "Command created",
-    "createFailed": "Failed to create command",
-    "updated": "Command updated",
-    "updateFailed": "Failed to update command",
-    "deleted": "Command deleted",
-    "deleteFailed": "Failed to delete command",
-    "toggleEnabled": "Command enabled",
-    "toggleDisabled": "Command disabled",
-    "toggleFailed": "Failed to toggle command"
+    "created": "Príkaz vytvorený",
+    "createFailed": "Príkaz sa nepodarilo vytvoriť",
+    "updated": "Príkaz aktualizovaný",
+    "updateFailed": "Príkaz sa nepodarilo aktualizovať",
+    "deleted": "Príkaz odstránený",
+    "deleteFailed": "Príkaz sa nepodarilo odstrániť",
+    "toggleEnabled": "Príkaz povolený",
+    "toggleDisabled": "Príkaz zakázaný",
+    "toggleFailed": "Príkaz sa nepodarilo prepnúť"
   },
-  "empty": "No custom commands created yet.",
-  "loading": "Loading commands...",
+  "empty": "Zatiaľ žiadne vlastné príkazy.",
+  "loading": "Načítavajú sa príkazy...",
   "badge": {
-    "active": "Active",
-    "disabled": "Disabled",
     "text": "Text",
     "embed": "Embed"
   },
   "validation": {
-    "nameRequired": "Command name is required"
+    "nameRequired": "Názov príkazu je povinný"
   },
-  "triggerPrefix": "Trigger: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "triggerPrefix": "Spúšťač: !{{name}}",
+  "confirmDelete": "Naozaj chcete odstrániť tento príkaz? Túto akciu nie je možné vrátiť."
 }

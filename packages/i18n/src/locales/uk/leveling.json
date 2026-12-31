@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Місце",
-    "userId": "ID користувача",
     "level": "Рівень",
     "xp": "Досвід",
     "messages": "Повідомлення",
@@ -42,44 +41,27 @@
     "announceDestDM": "Особисте повідомлення",
     "announceMessage": "Текст оголошення",
     "announceMessagePlaceholder": "{user} досяг **рівня {level}**!",
-    "announceMessageVars": "Змінні: {user}, {level}, {username}",
     "announceDestChannel": "Певний канал"
   },
   "roleRewards": {
-    "title": "Нагородні ролі",
     "description": "Автоматично призначайте ролі, коли учасники досягають певних рівнів.",
     "addReward": "Додати нагороду",
     "addRewardTitle": "Додати нагородну роль",
     "level": "Рівень",
     "levelPrefix": "Рівень {{level}}",
-    "roleId": "ID ролі",
     "levelPlaceholder": "напр. 5",
-    "rolePlaceholder": "напр. 123456789",
-    "removeReward": "Видалити",
     "noRewards": "Нагородні ролі не налаштовані."
   },
   "exclusions": {
     "title": "Винятки з досвіду",
-    "description": "Канали та ролі, за які не нараховується досвід.",
-    "noXpChannels": "Канали без досвіду (ID через кому)",
-    "noXpChannelsPlaceholder": "напр. 123456789, 987654321",
-    "noXpRoles": "Ролі без досвіду (ID через кому)",
-    "noXpRolesPlaceholder": "напр. 123456789, 987654321",
-    "save": "Зберегти винятки"
+    "description": "Канали та ролі, за які не нараховується досвід."
   },
   "multipliers": {
-    "title": "Множники досвіду",
     "description": "Встановіть множники досвіду для каналів або ролей. Множник 2 подвоює отриманий досвід.",
-    "channelMultipliers": "Множники каналів",
-    "roleMultipliers": "Множники ролей",
-    "channelId": "ID каналу",
-    "roleId": "ID ролі",
     "multiplier": "Множник",
     "type": "Тип",
     "typeChannel": "Канал",
     "typeRole": "Роль",
-    "id": "ID",
-    "idPlaceholder": "ID каналу або ролі",
     "value": "Множник",
     "valuePlaceholder": "напр. 2",
     "add": "Додати множник",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Назад",
-    "next": "Далі",
-    "pageInfo": "Сторінка {{page}} з {{totalPages}} ({{total}} всього)"
+    "next": "Далі"
   },
   "loading": "Завантаження таблиці лідерів...",
-  "loadingGeneric": "Завантаження...",
   "emptyLeaderboard": "Жоден учасник ще не отримав досвід.",
   "toast": {
     "saved": "Налаштування рівнів збережено",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}г {{minutes}}хв",
     "voiceTimeMinutesOnly": "{{minutes}}хв"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Ви впевнені, що хочете видалити цю нагородну роль? Цю дію не можна скасувати.",
+  "confirmRemoveMultiplier": "Ви впевнені, що хочете видалити цей множник досвіду? Цю дію не можна скасувати."
 }

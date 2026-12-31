@@ -5,7 +5,6 @@
     "totalSuggestions": "Totalt antall forslag",
     "systemStatus": "Systemstatus",
     "channel": {
-      "configured": "Kanal konfigurert",
       "notSet": "Kanal ikke satt"
     }
   },
@@ -19,8 +18,7 @@
     "pending": "Ventende",
     "approved": "Godkjente",
     "rejected": "Avviste",
-    "implemented": "Implementerte",
-    "considered": "Under vurdering"
+    "implemented": "Implementerte"
   },
   "table": {
     "id": "ID",
@@ -40,14 +38,12 @@
   "settings": {
     "channel": "Forslagskanal",
     "channelDesc": "Kanalen der forslag publiseres for avstemning.",
-    "voteEmojis": "Avstemningsemojier",
-    "voteEmojisDesc": "Emojier brukt for oppstemmning og nedstemmning.",
     "autoThread": "Opprett tråd automatisk",
     "autoThreadDesc": "Opprett automatisk en diskusjonstråd på hvert nye forslag.",
     "dmOnStatusChange": "DM ved statusendring",
     "dmOnStatusChangeDesc": "Varsle forfatteren via DM når forslagsstatusen endres.",
-    "anonymousMode": "Anonymous Mode",
-    "anonymousModeDesc": "Hide the identity of members who submit suggestions."
+    "anonymousMode": "Anonym modus",
+    "anonymousModeDesc": "Skjul identiteten til medlemmer som sender inn forslag."
   },
   "toast": {
     "approved": "Forslag godkjent",
@@ -66,6 +62,6 @@
     "next": "Neste",
     "page": "Side {{page}} av {{total}}"
   },
-  "confirmDelete": "Are you sure you want to delete this suggestion? This action cannot be undone.",
+  "confirmDelete": "Er du sikker på at du vil slette dette forslaget? Denne handlingen kan ikke angres.",
   "details": "Forslag #{{id}}"
 }

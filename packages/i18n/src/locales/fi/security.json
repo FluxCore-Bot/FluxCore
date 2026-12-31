@@ -6,10 +6,7 @@
     "description": "Ota käyttöön automaattinen tunnistus ja vastaus koordinoituihin hyökkäyksiin, epäilyttäviin tileihin ja tuhoaviin toimiin."
   },
   "sections": {
-    "joinRate": "Liittymistahti",
-    "accountAge": "Tilin ikä",
     "antiNuke": "Anti-nuke",
-    "lockdown": "Lukitus",
     "events": "Tapahtumat"
   },
   "joinRate": {
@@ -39,33 +36,19 @@
     "title": "Anti-nuke-suojaus",
     "description": "Tunnista kanavien/roolien joukkopoistaminen ja eristä vastuussa oleva käyttäjä poistamalla kaikki heidän roolinsa.",
     "threshold": "Poistamisraja",
-    "thresholdHint": "Poistojen määrä 10 sekunnin sisällä eristyksen laukaisemiseksi",
-    "channelDeleteThreshold": "Kanavien poistoraja",
-    "roleDeleteThreshold": "Roolien poistoraja",
-    "massbanThreshold": "Joukkoestoraja",
-    "interval": "Aikaväli (sekuntia)",
-    "action": "Toiminto"
+    "thresholdHint": "Poistojen määrä 10 sekunnin sisällä eristyksen laukaisemiseksi"
   },
   "lockdown": {
     "title": "Automaattinen lukitus hyökkäyksessä",
     "description": "Lukitse automaattisesti kaikki kanavat kun hyökkäys tunnistetaan.",
-    "whitelistedRoles": "Sallittujen roolien ID:t (pilkuilla erotetut)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "Näiden roolien jäsenet on vapautettu hyökkäyksentunnistuksesta.",
-    "logChannel": "Lokikanavan ID",
-    "logChannelPlaceholder": "Kanava-ID hyökkäystapahtumalokeille...",
-    "enableButton": "Ota lukitus käyttöön",
     "disableButton": "Poista lukitus käytöstä",
     "active": "Lukitus aktiivinen",
-    "inactive": "Lukitus epäaktiivinen",
     "liftDesc": "Jäsenet voivat taas kirjoittaa. Tämä palauttaa @everyone-roolin viestien lähetysoikeuden jokaisella tekstikanavalla, myös itse lukitsemillasi."
   },
   "events": {
     "title": "Viimeaikaiset hyökkäystapahtumat",
-    "description": "Aikajana tunnistetuista hyökkäyksistä, tilin ikäestoista ja lukitustapahtumista.",
     "empty": "Ei hyökkäystapahtumia vielä. Tapahtumat näkyvät täällä kun hyökkäyksentunnistus laukeaa.",
-    "actionLabel": "Toiminto: {{action}}",
-    "usersLabel": "Käyttäjät: {{count}}",
     "accountAgeLabel": "Tilin ikä: {{days}}pv",
     "table": {
       "type": "Tyyppi",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "Palvelimen lukitus käytössä",
     "lockdownDisabled": "Palvelimen lukitus pois käytöstä",
     "lockdownFailed": "Lukituksen vaihtaminen epäonnistui"
-  },
-  "saveButton": {
-    "saving": "Tallennetaan...",
-    "save": "Tallenna muutokset"
-  },
-  "labels": {
-    "seconds": "sekuntia",
-    "minutes": "minuuttia",
-    "hours": "tuntia"
   }
 }

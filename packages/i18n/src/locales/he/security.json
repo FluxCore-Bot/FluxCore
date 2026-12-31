@@ -6,10 +6,7 @@
     "description": "הפעל זיהוי אוטומטי ותגובה לפשיטות מתואמות, חשבונות חשודים ופעולות הרסניות."
   },
   "sections": {
-    "joinRate": "קצב הצטרפות",
-    "accountAge": "גיל חשבון",
     "antiNuke": "הגנה נגד הרס",
-    "lockdown": "נעילה",
     "events": "אירועים"
   },
   "joinRate": {
@@ -39,33 +36,19 @@
     "title": "הגנה נגד הרס",
     "description": "זהה מחיקות המוניות של ערוצים/תפקידים והכנס להסגר את המשתמש האחראי על ידי הסרת כל תפקידיו.",
     "threshold": "סף מחיקות",
-    "thresholdHint": "מספר מחיקות תוך 10 שניות להפעלת ההסגר",
-    "channelDeleteThreshold": "סף מחיקת ערוצים",
-    "roleDeleteThreshold": "סף מחיקת תפקידים",
-    "massbanThreshold": "סף חסימות המוניות",
-    "interval": "מרווח (שניות)",
-    "action": "פעולה"
+    "thresholdHint": "מספר מחיקות תוך 10 שניות להפעלת ההסגר"
   },
   "lockdown": {
     "title": "נעילה אוטומטית בפשיטה",
     "description": "נעל אוטומטית את כל הערוצים כאשר מזוהה פשיטה.",
-    "whitelistedRoles": "מזהי תפקידים ברשימה לבנה (מופרדים בפסיק)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "חברים עם תפקידים אלו יהיו פטורים מזיהוי פשיטות.",
-    "logChannel": "מזהה ערוץ יומן",
-    "logChannelPlaceholder": "מזהה ערוץ ליומני אירועי פשיטה...",
-    "enableButton": "הפעל נעילה",
     "disableButton": "השבת נעילה",
     "active": "נעילה פעילה",
-    "inactive": "נעילה לא פעילה",
     "liftDesc": "החברים יוכלו לכתוב שוב. הפעולה מאפסת את שליחת ההודעות של @everyone בכל ערוצי הטקסט, כולל ערוצים שנעלת בעצמך."
   },
   "events": {
     "title": "אירועי פשיטה אחרונים",
-    "description": "ציר זמן של פשיטות שזוהו, חסימות גיל חשבון ואירועי נעילה.",
     "empty": "לא נרשמו אירועי פשיטה עדיין. אירועים יופיעו כאן כאשר זיהוי פשיטות מופעל.",
-    "actionLabel": "פעולה: {{action}}",
-    "usersLabel": "משתמשים: {{count}}",
     "accountAgeLabel": "גיל חשבון: {{days}} ימים",
     "table": {
       "type": "סוג",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "נעילת השרת הופעלה",
     "lockdownDisabled": "נעילת השרת הושבתה",
     "lockdownFailed": "החלפת מצב הנעילה נכשלה"
-  },
-  "saveButton": {
-    "saving": "שומר...",
-    "save": "שמור שינויים"
-  },
-  "labels": {
-    "seconds": "שניות",
-    "minutes": "דקות",
-    "hours": "שעות"
   }
 }

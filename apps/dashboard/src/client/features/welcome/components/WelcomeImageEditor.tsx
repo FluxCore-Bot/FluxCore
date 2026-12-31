@@ -345,7 +345,7 @@ export function WelcomeImageEditor({
           {previewUrl ? (
             <img
               src={previewUrl}
-              alt={t("imageEditor.previewAlt", { type })}
+              alt={t(`tabs.${type}Image`)}
               className="w-full"
             />
           ) : (
@@ -400,7 +400,7 @@ export function WelcomeImageEditor({
                 )}
                 <span className="text-sm font-medium">{tpl.displayName}</span>
                 <p className="mt-0.5 text-xs text-text-muted line-clamp-2">
-                  {tpl.description}
+                  {t(`imageEditor.templates.${tpl.name}`)}
                 </p>
               </button>
             );

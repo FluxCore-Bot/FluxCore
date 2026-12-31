@@ -7,19 +7,18 @@
   },
   "settings": {
     "title": "Starboard-Konfiguration",
-    "description": "Konfigurieren Sie, wann und wo markierte Nachrichten gepostet werden.",
     "channelId": "Starboard-Kanal",
     "channelIdDesc": "Der Kanal, in dem markierte Nachrichten gepostet werden.",
     "starEmoji": "Stern-Emoji",
-    "starEmojiDesc": "Das Emoji zum Markieren von Nachrichten. Standardmaessig das Stern-Emoji.",
+    "starEmojiDesc": "Das Emoji zum Markieren von Nachrichten. Standardmäßig das Stern-Emoji.",
     "threshold": "Stern-Schwelle",
     "thresholdDesc": "Mindestanzahl an Reaktionen, um eine Nachricht im Starboard zu posten.",
     "selfStar": "Selbst-Stern",
     "selfStarDesc": "Nachrichtenautoren erlauben, ihre eigenen Nachrichten zu markieren.",
     "nsfwAllowed": "NSFW erlaubt",
-    "nsfwAllowedDesc": "Nachrichten aus NSFW-Kanaelen im Starboard zulassen.",
-    "ignoredChannels": "Ignorierte Kanaele",
-    "ignoredChannelsDesc": "Nachrichten aus diesen Kanaelen erscheinen nie im Starboard."
+    "nsfwAllowedDesc": "Nachrichten aus NSFW-Kanälen im Starboard zulassen.",
+    "ignoredChannels": "Ignorierte Kanäle",
+    "ignoredChannelsDesc": "Nachrichten aus diesen Kanälen erscheinen nie im Starboard."
   },
   "messages": {
     "table": {

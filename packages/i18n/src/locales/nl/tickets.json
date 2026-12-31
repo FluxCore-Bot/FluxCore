@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "Paneeltitel",
     "channel": "Kanaal",
-    "buttonLabel": "Knoplabel",
-    "welcomeMessage": "Welkomstbericht",
     "category": "Ticketcategorie",
     "create": "Paneel aanmaken",
-    "edit": "Paneel bewerken",
     "deploy": "Paneel implementeren",
-    "openTicket": "Open Ticket"
+    "openTicket": "Ticket openen"
   },
   "settings": {
     "transcriptChannel": "Transcriptiekanaal",
     "transcriptChannelDesc": "Kanaal waar tickettranscripties worden opgeslagen bij sluiting.",
     "maxTicketsPerUser": "Max. tickets per gebruiker",
     "maxTicketsPerUserDesc": "Maximaal aantal open tickets dat een enkele gebruiker kan hebben.",
-    "dmTranscript": "DM-transcriptie",
-    "dmTranscriptDesc": "Stuur een kopie van de transcriptie naar de ticketmaker via DM.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "Teamrollen",
+    "namingFormatHint": "Variabelen: {number} (met voorloopnullen), {username}",
     "autoClose": "Automatisch sluiten na (uren)",
     "autoCloseDesc": "Sluit een ticket waarin zo lang niemand heeft geschreven. 0 schakelt dit uit.",
     "staffRolesDesc": "Kunnen tickets zien en oppakken.",

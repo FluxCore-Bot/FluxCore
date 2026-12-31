@@ -27,11 +27,6 @@
       "success": "Sukces",
       "failed": "Niepowodzenie"
     },
-    "pagination": {
-      "showing": "Wyświetlane {{from}} do {{to}} z {{total}} wyników",
-      "previous": "Poprzednia",
-      "next": "Następna"
-    },
     "empty": {
       "title": "Nie znaleziono logów",
       "description": "Logi wykonań reguł pojawią się tutaj, gdy reguły automatyzacji zaczną działać."
@@ -41,7 +36,6 @@
     "title": "Przeglądarka logów zdarzeń",
     "filter": {
       "allCategories": "Wszystkie kategorie",
-      "byUserId": "Filtruj po ID użytkownika...",
       "entries": "{{count}} wpisów"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Wykonawca",
       "details": "Szczegóły"
     },
-    "pagination": {
-      "page": "Strona {{page}} z {{total}} ({{count}} łącznie)",
-      "previous": "Poprzednia",
-      "next": "Następna"
-    },
     "empty": {
       "title": "Nie znaleziono logów zdarzeń",
       "description": "Logi zdarzeń pojawią się tutaj, gdy rejestrowanie zostanie skonfigurowane i zdarzenia zaczną występować."
     },
     "config": {
-      "selectChannel": "Wybierz kanał logów",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Wybierz kanał logów"
     },
     "details": {
       "before": "Przed",
       "after": "Po",
       "rolesAdded": "Dodane role",
       "rolesRemoved": "Usunięte role"
+    },
+    "types": {
+      "messageDelete": "Usunięcie wiadomości",
+      "messageUpdate": "Edycja wiadomości",
+      "messageBulkDelete": "Zbiorcze usunięcie wiadomości",
+      "messagePin": "Przypięcie wiadomości",
+      "messageUnpin": "Odpięcie wiadomości",
+      "memberJoin": "Dołączenie członka",
+      "memberLeave": "Odejście członka",
+      "memberBan": "Zbanowanie członka",
+      "memberUnban": "Odbanowanie członka",
+      "memberKick": "Wyrzucenie członka",
+      "memberNicknameChange": "Zmiana pseudonimu",
+      "memberRoleChange": "Zmiana ról członka",
+      "voiceJoin": "Dołączenie do kanału głosowego",
+      "voiceLeave": "Opuszczenie kanału głosowego",
+      "voiceSwitch": "Zmiana kanału głosowego",
+      "voiceMute": "Wyciszenie na kanale głosowym lub jego cofnięcie",
+      "voiceDeafen": "Wyłączenie lub włączenie dźwięku na kanale głosowym",
+      "channelCreate": "Utworzenie kanału",
+      "channelDelete": "Usunięcie kanału",
+      "channelUpdate": "Zmiana kanału",
+      "roleCreate": "Utworzenie roli",
+      "roleDelete": "Usunięcie roli",
+      "roleUpdate": "Zmiana roli",
+      "serverUpdate": "Zmiana ustawień serwera",
+      "emojiUpdate": "Zmiana emoji",
+      "modWarn": "Wydanie ostrzeżenia",
+      "modKick": "Wyrzucenie przez moderatora",
+      "modBan": "Ban od moderatora",
+      "modTempban": "Ban tymczasowy od moderatora",
+      "modTimeout": "Timeout od moderatora",
+      "modSoftban": "Softban od moderatora",
+      "modTempbanLiftFailed": "Nieudane zdjęcie bana tymczasowego"
     }
   }
 }

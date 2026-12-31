@@ -3,8 +3,7 @@
   "subtitle": "Sortu aldizka automatikoki argitaratzen diren mezuak konfiguragarriak diren programekin.",
   "stats": {
     "totalMessages": "Mezu Guztiak",
-    "active": "Aktibo",
-    "inactive": "Inaktibo"
+    "active": "Aktibo"
   },
   "table": {
     "name": "Izena",

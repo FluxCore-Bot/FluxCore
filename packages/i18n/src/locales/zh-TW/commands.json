@@ -18,7 +18,7 @@
     "status": "狀態"
   },
   "triggerTypes": {
-    "command": "!command",
+    "command": "!指令",
     "keyword": "關鍵字",
     "startsWith": "前綴匹配",
     "regex": "正規表達式",
@@ -37,9 +37,7 @@
     "response": "回覆",
     "message": "訊息",
     "embedTitle": "嵌入標題",
-    "embedDescription": "嵌入描述",
-    "color": "顏色",
-    "footer": "頁尾"
+    "embedDescription": "嵌入描述"
   },
   "options": {
     "cooldown": "冷卻時間（秒）",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "限制",
     "allowedChannels": "允許的頻道（留空 = 全部）",
-    "allowedRoles": "允許的角色（留空 = 所有人）",
-    "addChannel": "新增頻道",
-    "addRole": "新增角色"
+    "allowedRoles": "允許的角色（留空 = 所有人）"
   },
   "actions": {
     "create": "建立",
@@ -66,12 +62,9 @@
     "removeRole": "移除角色"
   },
   "actionsSection": {
-    "title": "動作（{{count}}/5）",
-    "noActions": "尚未設定動作。新增動作來定義此指令的行為。",
-    "maxActions": "每個指令最多 5 個動作"
+    "title": "動作（{{count}}/5）"
   },
   "variables": {
-    "title": "範本變數",
     "description": "在指令回覆中使用這些變數。指令觸發時，變數將被替換為實際值。",
     "table": {
       "variable": "變數",
@@ -101,8 +94,6 @@
   "empty": "尚未建立自訂指令。",
   "loading": "正在載入指令...",
   "badge": {
-    "active": "啟用",
-    "disabled": "停用",
     "text": "文字",
     "embed": "嵌入"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "指令名稱為必填"
   },
   "triggerPrefix": "觸發器: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "確定要刪除此指令嗎？此操作無法復原。"
 }

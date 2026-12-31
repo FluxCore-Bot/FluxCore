@@ -3,8 +3,7 @@
   "subtitle": "Track and manage member warnings with automatic escalation.",
   "stats": {
     "totalWarnings": "Total Warnings",
-    "escalationRules": "Escalation Rules",
-    "dmOnWarn": "DM on Warn"
+    "escalationRules": "Escalation Rules"
   },
   "tabs": {
     "warnings": "Warning Log",
@@ -65,7 +64,6 @@
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
   "deleteTitle": "Delete warning #{{id}}?",
   "deleteAll": "Delete all {{total}} warnings",
   "deleteAllTitle": "Delete all {{total}} warnings for {{name}}?",

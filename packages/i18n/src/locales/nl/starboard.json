@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "Starboardconfiguratie",
-    "description": "Configureer wanneer en waar gemarkeerde berichten worden geplaatst.",
     "channelId": "Starboardkanaal",
     "channelIdDesc": "Het kanaal waar gemarkeerde berichten worden geplaatst.",
     "starEmoji": "Sterremoji",
@@ -27,7 +26,7 @@
       "stars": "Sterren",
       "channel": "Kanaal",
       "date": "Datum",
-      "author": "Author"
+      "author": "Auteur"
     },
     "noMessages": "Nog geen gemarkeerde berichten."
   },

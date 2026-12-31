@@ -5,7 +5,6 @@
     "totalSuggestions": "Total de sugestoes",
     "systemStatus": "Estado do sistema",
     "channel": {
-      "configured": "Canal configurado",
       "notSet": "Canal nao definido"
     }
   },
@@ -19,8 +18,7 @@
     "pending": "Pendentes",
     "approved": "Aprovadas",
     "rejected": "Rejeitadas",
-    "implemented": "Implementadas",
-    "considered": "Em consideracao"
+    "implemented": "Implementadas"
   },
   "table": {
     "id": "ID",
@@ -40,8 +38,6 @@
   "settings": {
     "channel": "Canal de sugestoes",
     "channelDesc": "O canal onde as sugestoes sao publicadas para votacao.",
-    "voteEmojis": "Emojis de votacao",
-    "voteEmojisDesc": "Emojis usados para reacoes de voto positivo e negativo.",
     "autoThread": "Criar topico automaticamente",
     "autoThreadDesc": "Criar automaticamente um topico de discussao em cada nova sugestao.",
     "dmOnStatusChange": "MD ao alterar estado",

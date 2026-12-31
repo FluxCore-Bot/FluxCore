@@ -1,25 +1,16 @@
 {
   "auth": {
     "notAuthenticated": "Kimlik doğrulanmadı",
-    "sessionExpired": "Oturum süresi doldu",
-    "missingCode": "Kod parametresi eksik",
-    "tokenExchangeFailed": "Token değişimi başarısız oldu",
-    "failedToFetchUser": "Kullanıcı bilgisi alınamadı"
+    "sessionExpired": "Oturum süresi doldu"
   },
   "permissions": {
     "noGuildPermission": "Bu sunucu için izniniz yok",
     "botNotInGuild": "Bot bu sunucuda değil",
     "insufficientPermissions": "Yetersiz izinler",
-    "permissionsNotResolved": "İzinler çözümlenmedi",
-    "requiresPermission": "Bu işlem \"{{permission}}\" iznini gerektirir"
+    "permissionsNotResolved": "İzinler çözümlenmedi"
   },
   "validation": {
-    "invalidInput": "Geçersiz giriş",
-    "missingField": "Zorunlu alan eksik: {{field}}",
     "invalidFormat": "{{field}} için geçersiz biçim",
-    "tooLong": "{{field}}, {{max}} karakter sınırını aşıyor",
-    "tooShort": "{{field}} en az {{min}} karakter olmalıdır",
-    "outOfRange": "{{field}}, {{min}} ile {{max}} arasında olmalıdır",
     "emptyMessage": "Önce bir şey yazın. Boş mesaj gönderilemez."
   },
   "resources": {
@@ -31,12 +22,7 @@
     "deleteFailed": "{{resource}} silinemedi"
   },
   "server": {
-    "internalError": "Dahili sunucu hatası",
-    "serviceUnavailable": "Hizmet geçici olarak kullanılamıyor",
     "rateLimited": "Çok fazla istek. Lütfen daha sonra tekrar deneyin."
-  },
-  "csrf": {
-    "invalidToken": "Geçersiz veya eksik CSRF token"
   },
   "bot": {
     "unreachable": "Bot yanıt vermedi. Discord'u kontrol edip tekrar deneyin.",

@@ -3,8 +3,7 @@
   "subtitle": "Korraldage loosimisi kohandatava kestuse, osalemistingimuste ja võitjate valikuga.",
   "stats": {
     "activeGiveaways": "Aktiivsed loosimised",
-    "pastGiveaways": "Möödunud loosimised",
-    "totalEntries": "Osalejaid kokku"
+    "pastGiveaways": "Möödunud loosimised"
   },
   "table": {
     "prize": "Auhind",
@@ -30,8 +29,7 @@
     "winnersCount": "Võitjate arv",
     "duration": "Kestus",
     "channel": "Kanal",
-    "requiredRole": "Nõutav roll",
-    "description": "Kirjeldus"
+    "requiredRole": "Nõutav roll"
   },
   "toast": {
     "created": "Loosimine loodud",

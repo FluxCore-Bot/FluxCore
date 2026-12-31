@@ -6,10 +6,7 @@
     "description": "Gaitu koordinatutako erasoen, susmagarriak diren kontuen eta ekintza suntsitzaileen detekzio eta erantzun automatikoa."
   },
   "sections": {
-    "joinRate": "Sarrera Tasa",
-    "accountAge": "Kontuaren Adina",
     "antiNuke": "Nuke-Aurkakoa",
-    "lockdown": "Blokeoa",
     "events": "Gertaerak"
   },
   "joinRate": {
@@ -39,33 +36,19 @@
     "title": "Nuke-Aurkako Babesa",
     "description": "Detektatu kanal/rol ezabatze masiboak eta ardura duen erabiltzailea kuarantinatu bere rol guztiak kenduz.",
     "threshold": "Ezabatze Atalasea",
-    "thresholdHint": "10 segundotan kuarantina aktibatzeko ezabatze kopurua",
-    "channelDeleteThreshold": "Kanal Ezabatze Atalasea",
-    "roleDeleteThreshold": "Rol Ezabatze Atalasea",
-    "massbanThreshold": "Debeku Masibo Atalasea",
-    "interval": "Tartea (segundoak)",
-    "action": "Ekintza"
+    "thresholdHint": "10 segundotan kuarantina aktibatzeko ezabatze kopurua"
   },
   "lockdown": {
     "title": "Erasoan Auto-Blokeoa",
     "description": "Eraso bat detektatzean automatikoki blokeatu kanal guztiak.",
-    "whitelistedRoles": "Baimendutako Rol IDak (komaz bereizita)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "Rol hauek dituzten kideak eraso detekziotik salbuetsita egongo dira.",
-    "logChannel": "Erregistro Kanalaren IDa",
-    "logChannelPlaceholder": "Eraso gertaeren erregistroko kanal IDa...",
-    "enableButton": "Gaitu Blokeoa",
     "disableButton": "Desgaitu Blokeoa",
     "active": "Blokeoa Aktibo",
-    "inactive": "Blokeoa Inaktibo",
     "liftDesc": "Kideek berriro idatzi ahal izango dute. Honek @everyone-ren mezuak bidaltzeko baimena berrezartzen du testu-kanal guztietan, zuk blokeatutakoetan ere bai."
   },
   "events": {
     "title": "Azken Eraso Gertaerak",
-    "description": "Detektatutako erasoen, adinaren blokeoen eta blokeoen kronologia.",
     "empty": "Oraindik ez da eraso gertaerarik erregistratu. Gertaerak hemen agertuko dira eraso detekzioa aktibatzean.",
-    "actionLabel": "Ekintza: {{action}}",
-    "usersLabel": "Erabiltzaileak: {{count}}",
     "accountAgeLabel": "Kontuaren adina: {{days}}d",
     "table": {
       "type": "Mota",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "Zerbitzariaren blokeoa gaituta",
     "lockdownDisabled": "Zerbitzariaren blokeoa desgaituta",
     "lockdownFailed": "Ezin izan da blokeoa aldatu"
-  },
-  "saveButton": {
-    "saving": "Gordetzen...",
-    "save": "Aldaketak Gorde"
-  },
-  "labels": {
-    "seconds": "segundoak",
-    "minutes": "minutuak",
-    "hours": "orduak"
   }
 }

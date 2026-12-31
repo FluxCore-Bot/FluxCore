@@ -6,10 +6,7 @@
     "description": "Activează detectarea automată și răspunsul la raiduri coordonate, conturi suspecte și acțiuni distructive."
   },
   "sections": {
-    "joinRate": "Rata de Intrare",
-    "accountAge": "Vârsta Contului",
     "antiNuke": "Anti-Nuke",
-    "lockdown": "Blocare",
     "events": "Evenimente"
   },
   "joinRate": {
@@ -39,33 +36,19 @@
     "title": "Protecție Anti-Nuke",
     "description": "Detectează ștergerea în masă a canalelor/rolurilor și pune în carantină utilizatorul responsabil eliminând toate rolurile sale.",
     "threshold": "Prag de Ștergere",
-    "thresholdHint": "Numărul de ștergeri în 10 secunde pentru a declanșa carantina",
-    "channelDeleteThreshold": "Prag de Ștergere Canal",
-    "roleDeleteThreshold": "Prag de Ștergere Rol",
-    "massbanThreshold": "Prag de Ban în Masă",
-    "interval": "Interval (secunde)",
-    "action": "Acțiune"
+    "thresholdHint": "Numărul de ștergeri în 10 secunde pentru a declanșa carantina"
   },
   "lockdown": {
     "title": "Blocare Automată la Raid",
     "description": "Blochează automat toate canalele când este detectat un raid.",
-    "whitelistedRoles": "ID-uri Roluri pe Lista Albă (separate prin virgulă)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "Membrii cu aceste roluri vor fi exceptați de la detectarea raidurilor.",
-    "logChannel": "ID Canal Jurnal",
-    "logChannelPlaceholder": "ID canal pentru jurnalele evenimentelor de raid...",
-    "enableButton": "Activează Blocarea",
     "disableButton": "Dezactivează Blocarea",
     "active": "Blocare Activă",
-    "inactive": "Blocare Inactivă",
     "liftDesc": "Membrii pot scrie din nou. Aceasta resetează Trimite mesaje pentru @everyone în toate canalele text, inclusiv în cele blocate de tine."
   },
   "events": {
     "title": "Evenimente Recente de Raid",
-    "description": "Cronologia raidurilor detectate, blocărilor pe baza vârstei contului și evenimentelor de blocare.",
     "empty": "Nu există evenimente de raid înregistrate încă. Evenimentele vor apărea aici când detecția raidurilor se declanșează.",
-    "actionLabel": "Acțiune: {{action}}",
-    "usersLabel": "Utilizatori: {{count}}",
     "accountAgeLabel": "Vârsta contului: {{days}}z",
     "table": {
       "type": "Tip",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "Blocare server activată",
     "lockdownDisabled": "Blocare server dezactivată",
     "lockdownFailed": "Activarea/dezactivarea blocării a eșuat"
-  },
-  "saveButton": {
-    "saving": "Se salvează...",
-    "save": "Salvează Modificările"
-  },
-  "labels": {
-    "seconds": "secunde",
-    "minutes": "minute",
-    "hours": "ore"
   }
 }

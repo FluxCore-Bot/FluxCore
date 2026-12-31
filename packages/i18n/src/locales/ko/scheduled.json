@@ -3,8 +3,7 @@
   "subtitle": "설정 가능한 일정으로 정기적으로 자동 게시되는 메시지를 만듭니다.",
   "stats": {
     "totalMessages": "총 메시지",
-    "active": "활성",
-    "inactive": "비활성"
+    "active": "활성"
   },
   "table": {
     "name": "이름",

@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "Configurazione Starboard",
-    "description": "Configura quando e dove vengono pubblicati i messaggi con stella.",
     "channelId": "Canale Starboard",
     "channelIdDesc": "Il canale dove vengono pubblicati i messaggi con stella.",
     "starEmoji": "Emoji stella",
@@ -27,7 +26,7 @@
       "stars": "Stelle",
       "channel": "Canale",
       "date": "Data",
-      "author": "Author"
+      "author": "Autore"
     },
     "noMessages": "Ancora nessun messaggio con stella."
   },

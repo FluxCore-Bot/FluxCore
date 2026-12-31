@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "FluxCore Kontrollpanel"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Server"
   },
   "actions": {
-    "undo": "Angre",
     "save": "Lagre",
     "cancel": "Avbryt",
     "delete": "Slett",
@@ -58,21 +56,18 @@
     "submit": "Send inn",
     "loading": "Laster...",
     "retry": "Prøv igjen",
+    "undo": "Angre",
     "openInDiscord": "Åpne i Discord"
   },
   "labels": {
     "enabled": "Aktivert",
     "disabled": "Deaktivert",
     "active": "Aktiv",
-    "inactive": "Inaktiv",
     "none": "Ingen",
     "all": "Alle",
-    "custom": "Egendefinert",
-    "default": "Standard",
     "required": "Påkrevd",
     "optional": "Valgfri",
     "name": "Navn",
-    "description": "Beskrivelse",
     "type": "Type",
     "status": "Status",
     "channel": "Kanal",
@@ -80,35 +75,32 @@
     "role": "Rolle",
     "roles": "Roller",
     "member": "Medlem",
-    "users": "Brukere",
-    "conditions": "Betingelser",
     "duration": "Varighet",
     "reason": "Grunn",
     "language": "Språk",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Alternativer"
   },
   "form": {
     "selectChannel": "Velg kanal...",
     "selectRole": "Velg rolle...",
     "select": "Velg...",
+    "search": "Søk...",
+    "noResults": "Ingen resultater",
     "saving": "Lagrer...",
-    "saveSettings": "Lagre innstillinger",
-    "previous": "Forrige",
-    "next": "Neste",
     "invalidJson": "Ikke gyldig JSON — forventet et objekt med tekstverdier",
     "fieldRequired": "{{field}} er påkrevd",
+    "removeItem": "Fjern {{label}}",
+    "selectedCount_one": "{{count}} valgt",
+    "selectedCount_other": "{{count}} valgt",
+    "loading": "Laster...",
     "numberRange": "Skriv inn et tall fra {{min}} til {{max}}."
   },
   "pagination": {
     "previous": "Forrige",
     "next": "Neste",
-    "page": "Side {{page}} av {{total}}",
-    "showing": "Viser {{from}}–{{to}} av {{total}} resultater",
-    "showingPage": "Side {{page}} av {{total}} ({{count}} totalt)"
+    "page": "Side {{page}} av {{total}}"
   },
   "header": {
-    "settings": "Innstillinger",
     "logout": "Logg ut",
     "toggleSidebar": "Veksle sidefelt",
     "refreshData": "Oppdater Discord-data"
@@ -120,64 +112,58 @@
   },
   "empty": {
     "noData": "Ingen data tilgjengelig",
-    "noResults": "Ingen resultater funnet",
-    "noItems": "Ingen elementer ennå"
+    "noResults": "Ingen resultater funnet"
   },
   "time": {
-    "seconds": "sekunder",
     "minutes": "minutter",
     "hours": "timer",
     "days": "dager",
-    "ago": "{{time}} siden",
-    "in": "om {{time}}",
-    "weeks": "weeks"
+    "weeks": "uker"
   },
   "confirm": {
-    "title": "Er du sikker?",
     "deleteTitle": "Bekreft sletting",
     "deleteMessage": "Denne handlingen kan ikke angres.",
     "unsavedChanges": "Du har ulagrede endringer. Er du sikker på at du vil forlate?"
   },
   "accessibility": {
     "skipToContent": "Hopp til hovedinnhold",
-    "loading": "Laster innhold",
-    "loaded": "Innhold lastet",
     "error": "En feil oppstod",
-    "menuOpen": "Menyen er åpen",
-    "menuClosed": "Menyen er lukket"
+    "notifications": "Varsler"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Søk etter språk...",
+    "noResults": "Fant ingen språk"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Sett inn variabel",
+    "search": "Søk etter variabler…",
+    "noMatches": "Ingen treff",
+    "unknown": "Ukjent variabel {{token}}",
+    "didYouMean": "mente du {{suggestion}}?",
+    "results_one": "{{count}} variabel tilgjengelig",
+    "results_other": "{{count}} variabler tilgjengelige",
+    "hintSr": "Skriv en venstre krøllparentes for å bla gjennom tilgjengelige variabler",
+    "errorsLabel": "Feil i variabler"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Nevner brukeren",
+    "userTag": "Taggen til brukeren (f.eks. navn#0001)",
+    "userName": "Brukernavnet til brukeren",
+    "userId": "ID-en til brukeren",
+    "userAvatar": "URL til brukerens avatar",
+    "server": "Navnet på serveren",
+    "serverId": "ID-en til serveren",
+    "memberCount": "Antall medlemmer på serveren",
+    "serverIcon": "URL til serverikonet",
+    "level": "Nivået medlemmet har nådd",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "Nevner brukeren som utløste kommandoen",
+      "username": "Visningsnavnet til brukeren",
+      "userId": "Bruker-ID",
+      "server": "Servernavn",
+      "channel": "Kanalomtale",
+      "channelName": "Kanalnavn",
+      "memberCount": "Antall medlemmer på serveren"
     }
   },
   "palette": {

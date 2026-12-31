@@ -37,9 +37,7 @@
     "response": "Yanıt",
     "message": "Mesaj",
     "embedTitle": "Gömü Başlığı",
-    "embedDescription": "Gömü Açıklaması",
-    "color": "Renk",
-    "footer": "Alt Bilgi"
+    "embedDescription": "Gömü Açıklaması"
   },
   "options": {
     "cooldown": "Bekleme Süresi (saniye)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Kısıtlamalar",
     "allowedChannels": "İzin Verilen Kanallar (boş = tümü)",
-    "allowedRoles": "İzin Verilen Roller (boş = herkes)",
-    "addChannel": "Kanal Ekle",
-    "addRole": "Rol Ekle"
+    "allowedRoles": "İzin Verilen Roller (boş = herkes)"
   },
   "actions": {
     "create": "Oluştur",
@@ -66,12 +62,9 @@
     "removeRole": "Rolü Kaldır"
   },
   "actionsSection": {
-    "title": "Eylemler ({{count}}/5)",
-    "noActions": "Eylem yapılandırılmamış. Bu komutun ne yapacağını tanımlamak için bir eylem ekleyin.",
-    "maxActions": "Komut başına en fazla 5 eylem"
+    "title": "Eylemler ({{count}}/5)"
   },
   "variables": {
-    "title": "Şablon Değişkenleri",
     "description": "Bu değişkenleri komut yanıtlarınızda kullanın. Komut tetiklendiğinde gerçek değerlerle değiştirilecekler.",
     "table": {
       "variable": "Değişken",
@@ -101,8 +94,6 @@
   "empty": "Henüz özel komut oluşturulmadı.",
   "loading": "Komutlar yükleniyor...",
   "badge": {
-    "active": "Aktif",
-    "disabled": "Devre Dışı",
     "text": "Metin",
     "embed": "Gömü"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Komut adı zorunludur"
   },
   "triggerPrefix": "Tetikleyici: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Bu komutu silmek istediğinizden emin misiniz? Bu işlem geri alınamaz."
 }

@@ -3,8 +3,7 @@
   "subtitle": "Izvedite nagradne igre z nastavljivo trajanjem, pogoji sodelovanja in izborom zmagovalcev.",
   "stats": {
     "activeGiveaways": "Aktivne nagradne igre",
-    "pastGiveaways": "Pretekle nagradne igre",
-    "totalEntries": "Skupaj prijav"
+    "pastGiveaways": "Pretekle nagradne igre"
   },
   "table": {
     "prize": "Nagrada",
@@ -30,8 +29,7 @@
     "winnersCount": "Število zmagovalcev",
     "duration": "Trajanje",
     "channel": "Kanal",
-    "requiredRole": "Zahtevana vloga",
-    "description": "Opis"
+    "requiredRole": "Zahtevana vloga"
   },
   "toast": {
     "created": "Nagradna igra ustvarjena",

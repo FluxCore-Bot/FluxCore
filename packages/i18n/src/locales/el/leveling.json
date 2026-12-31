@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Κατάταξη",
-    "userId": "ID χρήστη",
     "level": "Επίπεδο",
     "xp": "XP",
     "messages": "Μηνύματα",
@@ -42,44 +41,27 @@
     "announceDestDM": "Προσωπικό μήνυμα",
     "announceMessage": "Μήνυμα ανακοίνωσης",
     "announceMessagePlaceholder": "{user} μόλις έφτασε στο **Επίπεδο {level}**!",
-    "announceMessageVars": "Μεταβλητές: {user}, {level}, {username}",
     "announceDestChannel": "Συγκεκριμένο κανάλι"
   },
   "roleRewards": {
-    "title": "Ανταμοιβές ρόλων",
     "description": "Αυτόματη ανάθεση ρόλων όταν τα μέλη φτάνουν σε ορισμένα επίπεδα.",
     "addReward": "Προσθήκη ανταμοιβής",
     "addRewardTitle": "Προσθήκη ανταμοιβής ρόλου",
     "level": "Επίπεδο",
     "levelPrefix": "Επίπεδο {{level}}",
-    "roleId": "ID ρόλου",
     "levelPlaceholder": "π.χ. 5",
-    "rolePlaceholder": "π.χ. 123456789",
-    "removeReward": "Αφαίρεση",
     "noRewards": "Δεν έχουν ρυθμιστεί ανταμοιβές ρόλων."
   },
   "exclusions": {
     "title": "Εξαιρέσεις XP",
-    "description": "Κανάλια και ρόλοι που δεν κερδίζουν XP.",
-    "noXpChannels": "Κανάλια χωρίς XP (ID διαχωρισμένα με κόμμα)",
-    "noXpChannelsPlaceholder": "π.χ. 123456789, 987654321",
-    "noXpRoles": "Ρόλοι χωρίς XP (ID διαχωρισμένα με κόμμα)",
-    "noXpRolesPlaceholder": "π.χ. 123456789, 987654321",
-    "save": "Αποθήκευση εξαιρέσεων"
+    "description": "Κανάλια και ρόλοι που δεν κερδίζουν XP."
   },
   "multipliers": {
-    "title": "Πολλαπλασιαστές XP",
     "description": "Ορίστε πολλαπλασιαστές XP ανά κανάλι ή ρόλο. Ένας πολλαπλασιαστής 2 διπλασιάζει τα κερδισμένα XP.",
-    "channelMultipliers": "Πολλαπλασιαστές καναλιών",
-    "roleMultipliers": "Πολλαπλασιαστές ρόλων",
-    "channelId": "ID καναλιού",
-    "roleId": "ID ρόλου",
     "multiplier": "Πολλαπλασιαστής",
     "type": "Τύπος",
     "typeChannel": "Κανάλι",
     "typeRole": "Ρόλος",
-    "id": "ID",
-    "idPlaceholder": "ID καναλιού ή ρόλου",
     "value": "Πολλαπλασιαστής",
     "valuePlaceholder": "π.χ. 2",
     "add": "Προσθήκη πολλαπλασιαστή",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Προηγούμενη",
-    "next": "Επόμενη",
-    "pageInfo": "Σελίδα {{page}} από {{totalPages}} ({{total}} συνολικά)"
+    "next": "Επόμενη"
   },
   "loading": "Φόρτωση κατάταξης...",
-  "loadingGeneric": "Φόρτωση...",
   "emptyLeaderboard": "Κανένα μέλος δεν έχει κερδίσει XP ακόμα.",
   "toast": {
     "saved": "Οι ρυθμίσεις επιπέδων αποθηκεύτηκαν",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}ω {{minutes}}λ",
     "voiceTimeMinutesOnly": "{{minutes}}λ"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Είστε σίγουροι ότι θέλετε να αφαιρέσετε αυτήν την ανταμοιβή ρόλου; Αυτή η ενέργεια δεν μπορεί να αναιρεθεί.",
+  "confirmRemoveMultiplier": "Είστε σίγουροι ότι θέλετε να αφαιρέσετε αυτόν τον πολλαπλασιαστή XP; Αυτή η ενέργεια δεν μπορεί να αναιρεθεί."
 }

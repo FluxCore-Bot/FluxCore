@@ -3,8 +3,7 @@
   "subtitle": "Otomatik artışla üye uyarılarını takip edin ve yönetin.",
   "stats": {
     "totalWarnings": "Toplam Uyarı",
-    "escalationRules": "Artış Kuralları",
-    "dmOnWarn": "Uyarıda DM"
+    "escalationRules": "Artış Kuralları"
   },
   "tabs": {
     "warnings": "Uyarı Günlüğü",
@@ -18,7 +17,6 @@
     "reason": "Sebep",
     "date": "Tarih"
   },
-  "filter": {},
   "pagination": {
     "previous": "Önceki",
     "next": "Sonraki",
@@ -63,9 +61,8 @@
     "requireReason": "Sebep Zorunlu",
     "requireReasonDesc": "Moderatörler uyarı verirken bir sebep belirtmek zorunda olmalı."
   },
-  "noWarningsDesc": "No warnings have been issued yet",
-  "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "noWarningsDesc": "Henüz uyarı verilmedi",
+  "confirmDelete": "Bu öğeyi silmek istediğinizden emin misiniz? Bu işlem geri alınamaz.",
   "deleteTitle": "#{{id}} numaralı uyarı silinsin mi?",
   "deleteAll": "{{total}} uyarının tümünü sil",
   "deleteAllTitle": "{{name}} için {{total}} uyarının tümü silinsin mi?",

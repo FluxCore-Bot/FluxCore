@@ -18,7 +18,7 @@
     "status": "நிலை"
   },
   "triggerTypes": {
-    "command": "!command",
+    "command": "!கட்டளை",
     "keyword": "முக்கிய வார்த்தை",
     "startsWith": "இவற்றுடன் தொடங்கும்",
     "regex": "Regex",
@@ -37,9 +37,7 @@
     "response": "பதில்",
     "message": "செய்தி",
     "embedTitle": "Embed தலைப்பு",
-    "embedDescription": "Embed விளக்கம்",
-    "color": "நிறம்",
-    "footer": "அடிக்குறிப்பு"
+    "embedDescription": "Embed விளக்கம்"
   },
   "options": {
     "cooldown": "குளிர்வு நேரம் (வினாடிகள்)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "கட்டுப்பாடுகள்",
     "allowedChannels": "அனுமதிக்கப்பட்ட சேனல்கள் (காலி = அனைத்தும்)",
-    "allowedRoles": "அனுமதிக்கப்பட்ட பங்குகள் (காலி = அனைவரும்)",
-    "addChannel": "சேனல் சேர்",
-    "addRole": "பங்கு சேர்"
+    "allowedRoles": "அனுமதிக்கப்பட்ட பங்குகள் (காலி = அனைவரும்)"
   },
   "actions": {
     "create": "உருவாக்கு",
@@ -66,12 +62,9 @@
     "removeRole": "பங்கு நீக்கு"
   },
   "actionsSection": {
-    "title": "செயல்கள் ({{count}}/5)",
-    "noActions": "செயல்கள் எதுவும் கட்டமைக்கப்படவில்லை. இந்த கட்டளை என்ன செய்யும் என்பதை வரையறுக்க ஒரு செயலைச் சேர்க்கவும்.",
-    "maxActions": "ஒரு கட்டளைக்கு அதிகபட்சம் 5 செயல்கள்"
+    "title": "செயல்கள் ({{count}}/5)"
   },
   "variables": {
-    "title": "டெம்ப்ளேட் மாறிகள்",
     "description": "உங்கள் கட்டளை பதில்களில் இந்த மாறிகளைப் பயன்படுத்தவும். கட்டளை தூண்டப்படும்போது இவை உண்மையான மதிப்புகளால் மாற்றப்படும்.",
     "table": {
       "variable": "மாறி",
@@ -101,8 +94,6 @@
   "empty": "இதுவரை தனிப்பயன் கட்டளைகள் எதுவும் உருவாக்கப்படவில்லை.",
   "loading": "கட்டளைகள் ஏற்றப்படுகின்றன...",
   "badge": {
-    "active": "செயலில்",
-    "disabled": "முடக்கப்பட்டது",
     "text": "உரை",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "கட்டளை பெயர் தேவை"
   },
   "triggerPrefix": "தூண்டுதல்: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "இந்தக் கட்டளையை நிச்சயமாக நீக்க விரும்புகிறீர்களா? இந்தச் செயலை மீட்டெடுக்க முடியாது."
 }

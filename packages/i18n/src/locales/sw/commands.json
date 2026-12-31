@@ -37,9 +37,7 @@
     "response": "Jibu",
     "message": "Ujumbe",
     "embedTitle": "Kichwa cha Embed",
-    "embedDescription": "Maelezo ya Embed",
-    "color": "Rangi",
-    "footer": "Kijachini"
+    "embedDescription": "Maelezo ya Embed"
   },
   "options": {
     "cooldown": "Muda wa Kusubiri (sekunde)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Vikwazo",
     "allowedChannels": "Chaneli Zinazoruhusiwa (tupu = zote)",
-    "allowedRoles": "Majukumu Yanayoruhusiwa (tupu = kila mtu)",
-    "addChannel": "Ongeza Chaneli",
-    "addRole": "Ongeza Jukumu"
+    "allowedRoles": "Majukumu Yanayoruhusiwa (tupu = kila mtu)"
   },
   "actions": {
     "create": "Unda",
@@ -66,12 +62,9 @@
     "removeRole": "Ondoa Jukumu"
   },
   "actionsSection": {
-    "title": "Vitendo ({{count}}/5)",
-    "noActions": "Hakuna vitendo vilivyosanidiwa. Ongeza kitendo ili kufafanua amri hii inachofanya.",
-    "maxActions": "Vitendo 5 kwa kiwango cha juu kwa kila amri"
+    "title": "Vitendo ({{count}}/5)"
   },
   "variables": {
-    "title": "Vigezo vya Kiolezo",
     "description": "Tumia vigezo hivi katika majibu ya amri zako. Vitabadilishwa na thamani halisi wakati amri inapoanzishwa.",
     "table": {
       "variable": "Kigezo",
@@ -101,8 +94,6 @@
   "empty": "Hakuna amri maalum zilizotengenezwa bado.",
   "loading": "Inapakia amri...",
   "badge": {
-    "active": "Hai",
-    "disabled": "Imezimwa",
     "text": "Maandishi",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Jina la amri linahitajika"
   },
   "triggerPrefix": "Kichocheo: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Una uhakika unataka kufuta amri hii? Kitendo hiki hakiwezi kutenduliwa."
 }

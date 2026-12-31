@@ -13,9 +13,6 @@
     "enableTitle": "سیستم مجوزها فعال شود؟",
     "enableDesc": "همه به‌جز مالک سرور فقط به چیزهایی دسترسی خواهند داشت که نقش‌های داشبوردشان اجازه می‌دهد. افراد بدون نقش تا زمان دریافت نقش دسترسی را از دست می‌دهند."
   },
-  "warning": {
-    "disabled": "سیستم دسترسی‌ها غیرفعال است. تمام مدیران داشبورد در حال حاضر دسترسی کامل دارند. آن را فعال کنید تا دسترسی‌های دقیق اعمال شود."
-  },
   "tabs": {
     "roles": "نقش‌ها",
     "auditLog": "گزارش بازرسی"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "نقش‌های داشبورد",
     "empty": "هنوز نقشی ایجاد نشده.",
-    "selectHint": "یک نقش برای ویرایش انتخاب کنید یا نقش جدیدی بسازید.",
     "default": "پیش‌فرض",
-    "name": "نام",
-    "members": "اعضا",
-    "permissions": "دسترسی‌ها",
-    "edit": "ویرایش",
     "delete": "حذف"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "نقش \"{{name}}\" ایجاد شد"
   },
   "roleEditor": {
-    "memberCount": "{{count}} عضو",
-    "memberCount_plural": "{{count}} عضو",
     "name": "نام نقش",
     "color": "رنگ",
     "defaultRole": "نقش پیش‌فرض",
     "permissions": "دسترسی‌ها",
     "allBadge": "همه",
-    "discordRoles": "نقش‌های Discord",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "فهرست دسترسی‌ها بارگذاری نشد. صفحه را دوباره بارگذاری کنید.",
     "registryEmpty": "هنوز هیچ دسترسی‌ای برای اختصاص دادن وجود ندارد.",
@@ -63,14 +52,6 @@
       "assignedBy": "افزوده‌شده توسط {{name}} در {{date}}",
       "removeAria": "حذف {{name}} از این نقش"
     }
-  },
-  "roleForm": {
-    "name": "نام نقش",
-    "discordRoles": "نقش‌های Discord",
-    "permissions": "دسترسی‌ها",
-    "create": "ایجاد نقش",
-    "update": "به‌روزرسانی نقش",
-    "cancel": "لغو"
   },
   "createDialog": {
     "title": "ایجاد نقش داشبورد",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "حذف نقش \"{{name}}\"؟",
-    "deleteMessage": "این عمل نقش را حذف و تمام اعضا را لغو اختصاص می‌کند. قابل بازگشت نیست.",
-    "deleteRole": "آیا مطمئن هستید که می‌خواهید این نقش را حذف کنید؟ اعضا دسترسی‌های اختصاص‌یافته خود را از دست خواهند داد."
-  },
-  "saveButton": {
-    "saving": "در حال ذخیره...",
-    "save": "ذخیره تغییرات"
+    "deleteMessage": "این عمل نقش را حذف و تمام اعضا را لغو اختصاص می‌کند. قابل بازگشت نیست."
   },
   "deleteButton": {
-    "deleting": "در حال حذف...",
     "delete": "حذف"
   },
   "createButton": {
-    "creating": "در حال ایجاد...",
     "create": "ایجاد"
   },
   "loading": "در حال بارگذاری دسترسی‌ها...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "دسترسی مجاز نیست",
+    "deniedMessage": "شما اجازه دسترسی به <1>{{module}}</1> را ندارید.",
+    "requiredPermission": "دسترسی مورد نیاز:",
+    "yourRoles": "نقش‌های شما:",
+    "contactOwner": "برای درخواست دسترسی با مالک سرور تماس بگیرید."
   }
 }

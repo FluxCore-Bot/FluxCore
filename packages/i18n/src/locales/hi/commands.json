@@ -18,7 +18,7 @@
     "status": "स्थिति"
   },
   "triggerTypes": {
-    "command": "!command",
+    "command": "!कमांड",
     "keyword": "कीवर्ड",
     "startsWith": "से शुरू होता है",
     "regex": "Regex",
@@ -37,9 +37,7 @@
     "response": "प्रतिक्रिया",
     "message": "संदेश",
     "embedTitle": "Embed शीर्षक",
-    "embedDescription": "Embed विवरण",
-    "color": "रंग",
-    "footer": "फ़ुटर"
+    "embedDescription": "Embed विवरण"
   },
   "options": {
     "cooldown": "कूलडाउन (सेकंड)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "प्रतिबंध",
     "allowedChannels": "अनुमत चैनल (खाली = सभी)",
-    "allowedRoles": "अनुमत रोल (खाली = सभी)",
-    "addChannel": "चैनल जोड़ें",
-    "addRole": "रोल जोड़ें"
+    "allowedRoles": "अनुमत रोल (खाली = सभी)"
   },
   "actions": {
     "create": "बनाएं",
@@ -66,12 +62,9 @@
     "removeRole": "रोल हटाएं"
   },
   "actionsSection": {
-    "title": "एक्शन ({{count}}/5)",
-    "noActions": "कोई एक्शन कॉन्फ़िगर नहीं किया गया। यह कमांड क्या करे, यह परिभाषित करने के लिए एक एक्शन जोड़ें।",
-    "maxActions": "प्रति कमांड अधिकतम 5 एक्शन"
+    "title": "एक्शन ({{count}}/5)"
   },
   "variables": {
-    "title": "टेम्पलेट वेरिएबल",
     "description": "अपनी कमांड प्रतिक्रियाओं में इन वेरिएबल का उपयोग करें। कमांड ट्रिगर होने पर ये वास्तविक मानों से बदल दिए जाएंगे।",
     "table": {
       "variable": "वेरिएबल",
@@ -101,8 +94,6 @@
   "empty": "अभी तक कोई कस्टम कमांड नहीं बनाया गया।",
   "loading": "कमांड लोड हो रहे हैं...",
   "badge": {
-    "active": "सक्रिय",
-    "disabled": "निष्क्रिय",
     "text": "टेक्स्ट",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "कमांड का नाम आवश्यक है"
   },
   "triggerPrefix": "ट्रिगर: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "क्या आप सुनिश्चित हैं कि आप इस कमांड को हटाना चाहते हैं? यह कार्रवाई पूर्ववत नहीं की जा सकती।"
 }

@@ -1,7 +1,6 @@
 {
   "title": "ウェルカム＆お別れ",
   "subtitle": "ウェルカムメッセージ、お別れメッセージ、画像、自動ロールを設定します。",
-  "loadingSubtitle": "サーバーのウェルカムメッセージとお別れメッセージを設定します。",
   "tabs": {
     "welcome": "ウェルカム",
     "welcomeImage": "ウェルカム画像",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "ウェルカムメッセージ",
     "description": "新しいメンバーが参加した時にカスタム埋め込みを送信します。",
-    "channelLabel": "ウェルカムチャンネルID",
-    "channelPlaceholder": "チャンネルID...",
     "embedBuilder": "埋め込みビルダー"
   },
   "welcomeImage": {
     "title": "ウェルカム画像",
-    "description": "メンバーが参加した時にアバター付きのカスタム画像カードを生成します。",
-    "disabled": "上のトグルを有効にしてウェルカム画像を設定してください。"
+    "description": "メンバーが参加した時にアバター付きのカスタム画像カードを生成します。"
   },
   "farewell": {
     "title": "お別れメッセージ",
-    "description": "メンバーがサーバーを離れた時にメッセージを送信します。",
-    "channelLabel": "お別れチャンネルID",
-    "channelPlaceholder": "チャンネルID..."
+    "description": "メンバーがサーバーを離れた時にメッセージを送信します。"
   },
   "farewellImage": {
     "title": "お別れ画像",
-    "description": "メンバーが離れた時にカスタムお別れカードを生成します。",
-    "disabled": "上のトグルを有効にしてお別れ画像を設定してください。"
+    "description": "メンバーが離れた時にカスタムお別れカードを生成します。"
   },
   "dm": {
     "title": "ウェルカムDM",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "自動ロール",
-    "description": "新しいメンバーが参加した時に自動的にロールを割り当てます。Botは除外されます。Botはここに記載されたロールより高いロールを持っている必要があります。",
-    "label": "ロールID (カンマ区切り)",
-    "placeholder": "123456789, 987654321"
+    "description": "新しいメンバーが参加した時に自動的にロールを割り当てます。Botは除外されます。Botはここに記載されたロールより高いロールを持っている必要があります。"
   },
   "embed": {
     "title": "タイトル",
@@ -54,16 +45,6 @@
     "titlePlaceholder": "{server}へようこそ！",
     "descriptionPlaceholder": "こんにちは {user} さん、**{server}**へようこそ！あなたは#{membercount}人目のメンバーです。",
     "footerPlaceholder": "フッターテキスト..."
-  },
-  "saveChanges": "変更を保存",
-  "saving": "保存中...",
-  "sendTest": "テストメッセージを送信",
-  "sending": "送信中...",
-  "toast": {
-    "saved": "ウェルカム設定を保存しました",
-    "saveFailed": "設定の保存に失敗しました",
-    "testSent": "テストメッセージを送信しました",
-    "testFailed": "テストメッセージの送信に失敗しました"
   },
   "defaults": {
     "welcomeSubtitle": "{server}へようこそ！",
@@ -80,9 +61,13 @@
   },
   "imageEditor": {
     "livePreview": "ライブプレビュー",
-    "previewAlt": "{{type}}画像のプレビュー",
     "generatingPreview": "プレビューを生成中...",
     "previewPlaceholder": "ここにプレビューが表示されます",
+    "previewFailedHint": "プレビューの生成に失敗しました。更新するかモードを切り替えてください。",
+    "clientMode": "即時",
+    "serverMode": "サーバー",
+    "switchToServer": "サーバープレビューに切り替え",
+    "switchToClient": "即時プレビューに切り替え",
     "template": "テンプレート",
     "background": {
       "title": "背景",
@@ -148,10 +133,21 @@
       "uploadFailed": "背景のアップロードに失敗しました",
       "previewFailed": "プレビューの生成に失敗しました"
     },
-    "previewFailedHint": "プレビューの生成に失敗しました。更新するかモードを切り替えてください。",
-    "clientMode": "即時",
-    "serverMode": "サーバー",
-    "switchToServer": "サーバープレビューに切り替え",
-    "switchToClient": "即時プレビューに切り替え"
+    "templates": {
+      "aurora": "やわらかな光をまとった、夢のようなグラデーション。幻想的で雰囲気のあるデザインです。",
+      "elegant": "細い枠線とさりげない区切り線を使った、洗練されたレイアウト。上質で上品な印象です。",
+      "horizon": "左にアバター、右にテキストを配置した横長レイアウト。モダンでバランスの取れたデザインです。",
+      "minimal": "小さなアバターと控えめなテキストで、すっきりとした仕上がり。背景が引き立ちます。",
+      "neon": "ネオンカラーとグロー効果を使ったサイバーパンク風。ゲーム系サーバーにぴったりです。",
+      "starter": "定番の中央揃えレイアウト。すっきりとしていて、どんなサーバーにも合います。"
+    }
+  },
+  "sendTest": "テストメッセージを送信",
+  "sending": "送信中...",
+  "toast": {
+    "saved": "ウェルカム設定を保存しました",
+    "saveFailed": "設定の保存に失敗しました",
+    "testSent": "テストメッセージを送信しました",
+    "testFailed": "テストメッセージの送信に失敗しました"
   }
 }

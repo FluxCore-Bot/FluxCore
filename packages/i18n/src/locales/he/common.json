@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "מנוע FluxCore",
     "dashboard": "לוח בקרה FluxCore"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "שרת"
   },
   "actions": {
-    "undo": "ביטול פעולה",
     "save": "שמירה",
     "cancel": "ביטול",
     "delete": "מחיקה",
@@ -58,21 +56,18 @@
     "submit": "שליחה",
     "loading": "טוען...",
     "retry": "ניסיון חוזר",
+    "undo": "ביטול פעולה",
     "openInDiscord": "פתיחה ב-Discord"
   },
   "labels": {
     "enabled": "מופעל",
     "disabled": "מושבת",
     "active": "פעיל",
-    "inactive": "לא פעיל",
     "none": "ללא",
     "all": "הכל",
-    "custom": "מותאם אישית",
-    "default": "ברירת מחדל",
     "required": "חובה",
     "optional": "אופציונלי",
     "name": "שם",
-    "description": "תיאור",
     "type": "סוג",
     "status": "מצב",
     "channel": "ערוץ",
@@ -80,35 +75,33 @@
     "role": "תפקיד",
     "roles": "תפקידים",
     "member": "חבר",
-    "users": "משתמשים",
-    "conditions": "תנאים",
     "duration": "משך",
     "reason": "סיבה",
     "language": "שפה",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "אפשרויות"
   },
   "form": {
     "selectChannel": "בחר ערוץ...",
     "selectRole": "בחר תפקיד...",
     "select": "בחר...",
+    "search": "חיפוש...",
+    "noResults": "אין תוצאות",
     "saving": "שומר...",
-    "saveSettings": "שמור הגדרות",
-    "previous": "הקודם",
-    "next": "הבא",
     "invalidJson": "JSON לא תקין — נדרש אובייקט של ערכי טקסט",
     "fieldRequired": "{{field}} הוא שדה חובה",
+    "removeItem": "הסרת {{label}}",
+    "selectedCount_one": "נבחר פריט אחד",
+    "selectedCount_other": "נבחרו {{count}} פריטים",
+    "selectedCount_two": "נבחרו שני פריטים",
+    "loading": "טוען...",
     "numberRange": "יש להזין מספר מ-{{min}} עד {{max}}."
   },
   "pagination": {
     "previous": "הקודם",
     "next": "הבא",
-    "page": "עמוד {{page}} מתוך {{total}}",
-    "showing": "מציג {{from}} עד {{to}} מתוך {{total}} תוצאות",
-    "showingPage": "עמוד {{page}} מתוך {{total}} ({{count}} סה\"כ)"
+    "page": "עמוד {{page}} מתוך {{total}}"
   },
   "header": {
-    "settings": "הגדרות",
     "logout": "התנתקות",
     "toggleSidebar": "החלפת סרגל צד",
     "refreshData": "רענון נתוני Discord"
@@ -120,64 +113,59 @@
   },
   "empty": {
     "noData": "אין נתונים זמינים",
-    "noResults": "לא נמצאו תוצאות",
-    "noItems": "אין פריטים עדיין"
+    "noResults": "לא נמצאו תוצאות"
   },
   "time": {
-    "seconds": "שניות",
     "minutes": "דקות",
     "hours": "שעות",
     "days": "ימים",
-    "ago": "לפני {{time}}",
-    "in": "בעוד {{time}}",
-    "weeks": "weeks"
+    "weeks": "שבועות"
   },
   "confirm": {
-    "title": "האם אתה בטוח?",
     "deleteTitle": "אישור מחיקה",
     "deleteMessage": "לא ניתן לבטל פעולה זו.",
     "unsavedChanges": "יש לך שינויים שלא נשמרו. האם אתה בטוח שברצונך לעזוב?"
   },
   "accessibility": {
     "skipToContent": "דלג לתוכן הראשי",
-    "loading": "טוען תוכן",
-    "loaded": "התוכן נטען",
     "error": "אירעה שגיאה",
-    "menuOpen": "התפריט פתוח",
-    "menuClosed": "התפריט סגור"
+    "notifications": "התראות"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "חיפוש שפות...",
+    "noResults": "לא נמצאה שפה"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "הוספת משתנה",
+    "search": "חיפוש משתנים…",
+    "noMatches": "אין התאמות",
+    "unknown": "משתנה לא מוכר {{token}}",
+    "didYouMean": "האם הכוונה ל-{{suggestion}}?",
+    "results_one": "משתנה אחד זמין",
+    "results_other": "{{count}} משתנים זמינים",
+    "results_two": "שני משתנים זמינים",
+    "hintSr": "הקלד סוגר מסולסל פותח כדי לעיין במשתנים הזמינים",
+    "errorsLabel": "שגיאות במשתנים"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "מזכיר את המשתמש",
+    "userTag": "תג המשתמש (לדוגמה name#0001)",
+    "userName": "שם המשתמש",
+    "userId": "מזהה המשתמש",
+    "userAvatar": "כתובת ה-URL של תמונת הפרופיל של המשתמש",
+    "server": "שם השרת",
+    "serverId": "מזהה השרת",
+    "memberCount": "מספר החברים בשרת",
+    "serverIcon": "כתובת ה-URL של סמל השרת",
+    "level": "הרמה שהחבר הגיע אליה",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "מזכיר את המשתמש שהפעיל את הפקודה",
+      "username": "שם התצוגה של המשתמש",
+      "userId": "מזהה המשתמש",
+      "server": "שם השרת",
+      "channel": "אזכור הערוץ",
+      "channelName": "שם הערוץ",
+      "memberCount": "מספר החברים בשרת"
     }
   },
   "palette": {

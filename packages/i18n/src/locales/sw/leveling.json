@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Cheo",
-    "userId": "Kitambulisho cha Mtumiaji",
     "level": "Kiwango",
     "xp": "XP",
     "messages": "Ujumbe",
@@ -42,44 +41,27 @@
     "announceDestDM": "Ujumbe wa Moja kwa Moja",
     "announceMessage": "Ujumbe wa Tangazo",
     "announceMessagePlaceholder": "{user} amefikia **Kiwango {level}**!",
-    "announceMessageVars": "Vigezo: {user}, {level}, {username}",
     "announceDestChannel": "Chaneli mahususi"
   },
   "roleRewards": {
-    "title": "Tuzo za Majukumu",
     "description": "Gawa majukumu kiotomatiki wakati wanachama wanapofikia viwango fulani.",
     "addReward": "Ongeza Tuzo",
     "addRewardTitle": "Ongeza Tuzo ya Jukumu",
     "level": "Kiwango",
     "levelPrefix": "Kiwango {{level}}",
-    "roleId": "Kitambulisho cha Jukumu",
     "levelPlaceholder": "mf. 5",
-    "rolePlaceholder": "mf. 123456789",
-    "removeReward": "Ondoa",
     "noRewards": "Hakuna tuzo za majukumu zilizosanidiwa."
   },
   "exclusions": {
     "title": "Vitenga vya XP",
-    "description": "Chaneli na majukumu ambayo hayapati XP.",
-    "noXpChannels": "Chaneli Zisizo na XP (vitambulisho vilivyotenganishwa kwa koma)",
-    "noXpChannelsPlaceholder": "mf. 123456789, 987654321",
-    "noXpRoles": "Majukumu Yasiyo na XP (vitambulisho vilivyotenganishwa kwa koma)",
-    "noXpRolesPlaceholder": "mf. 123456789, 987654321",
-    "save": "Hifadhi Vitenga"
+    "description": "Chaneli na majukumu ambayo hayapati XP."
   },
   "multipliers": {
-    "title": "Vizidishi vya XP",
     "description": "Weka vizidishi vya XP kwa kila chaneli au jukumu. Kizidishi cha 2 huongeza XP mara mbili.",
-    "channelMultipliers": "Vizidishi vya Chaneli",
-    "roleMultipliers": "Vizidishi vya Majukumu",
-    "channelId": "Kitambulisho cha Chaneli",
-    "roleId": "Kitambulisho cha Jukumu",
     "multiplier": "Kizidishi",
     "type": "Aina",
     "typeChannel": "Chaneli",
     "typeRole": "Jukumu",
-    "id": "Kitambulisho",
-    "idPlaceholder": "Kitambulisho cha Chaneli au Jukumu",
     "value": "Kizidishi",
     "valuePlaceholder": "mf. 2",
     "add": "Ongeza Kizidishi",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Iliyotangulia",
-    "next": "Inayofuata",
-    "pageInfo": "Ukurasa {{page}} wa {{totalPages}} ({{total}} jumla)"
+    "next": "Inayofuata"
   },
   "loading": "Inapakia orodha ya washindi...",
-  "loadingGeneric": "Inapakia...",
   "emptyLeaderboard": "Hakuna wanachama waliokusanya XP bado.",
   "toast": {
     "saved": "Mipangilio ya viwango imehifadhiwa",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}s {{minutes}}d",
     "voiceTimeMinutesOnly": "{{minutes}}d"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Una uhakika unataka kuondoa tuzo hii ya jukumu? Kitendo hiki hakiwezi kutenduliwa.",
+  "confirmRemoveMultiplier": "Una uhakika unataka kuondoa kizidishi hiki cha XP? Kitendo hiki hakiwezi kutenduliwa."
 }

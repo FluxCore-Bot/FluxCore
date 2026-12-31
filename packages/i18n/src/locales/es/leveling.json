@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Posicion",
-    "userId": "ID de usuario",
     "level": "Nivel",
     "xp": "XP",
     "messages": "Mensajes",
@@ -42,44 +41,27 @@
     "announceDestDM": "Mensaje directo",
     "announceMessage": "Mensaje de anuncio",
     "announceMessagePlaceholder": "{user} acaba de alcanzar el **Nivel {level}**!",
-    "announceMessageVars": "Variables: {user}, {level}, {username}",
     "announceDestChannel": "Un canal concreto"
   },
   "roleRewards": {
-    "title": "Recompensas de roles",
     "description": "Asigna roles automaticamente cuando los miembros alcanzan ciertos niveles.",
     "addReward": "Agregar recompensa",
     "addRewardTitle": "Agregar recompensa de rol",
     "level": "Nivel",
     "levelPrefix": "Nivel {{level}}",
-    "roleId": "ID del rol",
     "levelPlaceholder": "ej. 5",
-    "rolePlaceholder": "ej. 123456789",
-    "removeReward": "Eliminar",
     "noRewards": "No hay recompensas de roles configuradas."
   },
   "exclusions": {
     "title": "Exclusiones de XP",
-    "description": "Canales y roles que no ganan XP.",
-    "noXpChannels": "Canales sin XP (IDs separados por comas)",
-    "noXpChannelsPlaceholder": "ej. 123456789, 987654321",
-    "noXpRoles": "Roles sin XP (IDs separados por comas)",
-    "noXpRolesPlaceholder": "ej. 123456789, 987654321",
-    "save": "Guardar exclusiones"
+    "description": "Canales y roles que no ganan XP."
   },
   "multipliers": {
-    "title": "Multiplicadores de XP",
     "description": "Establece multiplicadores de XP por canal o rol. Un multiplicador de 2 duplica la XP ganada.",
-    "channelMultipliers": "Multiplicadores de canal",
-    "roleMultipliers": "Multiplicadores de rol",
-    "channelId": "ID del canal",
-    "roleId": "ID del rol",
     "multiplier": "Multiplicador",
     "type": "Tipo",
     "typeChannel": "Canal",
     "typeRole": "Rol",
-    "id": "ID",
-    "idPlaceholder": "ID de canal o rol",
     "value": "Multiplicador",
     "valuePlaceholder": "ej. 2",
     "add": "Agregar multiplicador",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Anterior",
-    "next": "Siguiente",
-    "pageInfo": "Pagina {{page}} de {{totalPages}} ({{total}} en total)"
+    "next": "Siguiente"
   },
   "loading": "Cargando clasificacion...",
-  "loadingGeneric": "Cargando...",
   "emptyLeaderboard": "Ningun miembro ha ganado XP todavia.",
   "toast": {
     "saved": "Configuracion de niveles guardada",

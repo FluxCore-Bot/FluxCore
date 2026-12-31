@@ -7,28 +7,19 @@
     "executions": "Eksekusi",
     "successRate": "Tingkat Keberhasilan"
   },
-  "errorsInLast24h": "{{count}} kesalahan dalam 24 jam terakhir",
-  "errorsInLast24h_other": "{{count}} kesalahan dalam 24 jam terakhir",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "Aktivitas Terbaru",
+    "viewAllLogs": "Lihat semua log",
+    "empty": "Belum ada aktivitas yang tercatat"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "Kejadian Teratas",
+    "empty": "Belum ada data kejadian"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "Tren Eksekusi",
+    "success": "Berhasil",
+    "errors": "Kesalahan"
   },
   "attention": {
     "title": "Perlu perhatian",

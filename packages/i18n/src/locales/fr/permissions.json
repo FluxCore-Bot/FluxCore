@@ -13,22 +13,14 @@
     "enableTitle": "Activer le système de permissions ?",
     "enableDesc": "Tous, sauf le propriétaire du serveur, n'auront accès qu'à ce que leurs rôles du tableau de bord autorisent. Les personnes sans rôle perdent l'accès jusqu'à ce qu'elles en reçoivent un."
   },
-  "warning": {
-    "disabled": "Le systeme de permissions est desactive. Tous les administrateurs du tableau de bord ont actuellement un acces complet. Activez-le ci-dessus pour appliquer des permissions granulaires."
-  },
   "tabs": {
-    "roles": "Roles",
+    "roles": "Rôles",
     "auditLog": "Journal d'audit"
   },
   "roleList": {
     "title": "Roles du tableau de bord",
     "empty": "Aucun role cree pour l'instant.",
-    "selectHint": "Selectionnez un role a modifier ou creez-en un nouveau.",
     "default": "Par defaut",
-    "name": "Nom",
-    "members": "Membres",
-    "permissions": "Permissions",
-    "edit": "Modifier",
     "delete": "Supprimer"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Role \"{{name}}\" cree"
   },
   "roleEditor": {
-    "memberCount": "{{count}} membre",
-    "memberCount_plural": "{{count}} membres",
     "name": "Nom du role",
     "color": "Couleur",
     "defaultRole": "Role par defaut",
     "permissions": "Permissions",
     "allBadge": "Toutes",
-    "discordRoles": "Roles Discord",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "Impossible de charger la liste des permissions. Essayez d'actualiser la page.",
     "registryEmpty": "Aucune permission n'est encore disponible à attribuer.",
@@ -64,14 +53,6 @@
       "removeAria": "Retirer {{name}} de ce rôle"
     }
   },
-  "roleForm": {
-    "name": "Nom du role",
-    "discordRoles": "Roles Discord",
-    "permissions": "Permissions",
-    "create": "Creer le role",
-    "update": "Mettre a jour le role",
-    "cancel": "Annuler"
-  },
   "createDialog": {
     "title": "Creer un role de tableau de bord",
     "name": "Nom",
@@ -83,7 +64,7 @@
     "actions": "Actions et automatisation",
     "tempvoice": "TempVoice",
     "welcome": "Bienvenue et adieu",
-    "moderation": "Moderation",
+    "moderation": "Modération",
     "logging": "Journalisation",
     "leveling": "Niveaux",
     "roles": "Panneaux de roles",
@@ -151,19 +132,12 @@
   },
   "confirm": {
     "deleteTitle": "Supprimer le role \"{{name}}\" ?",
-    "deleteMessage": "Cela supprimera le role et desassignera tous les membres. Cette action est irreversible.",
-    "deleteRole": "Etes-vous sur de vouloir supprimer ce role ? Les membres perdront les permissions qui leur ont ete attribuees."
-  },
-  "saveButton": {
-    "saving": "Enregistrement...",
-    "save": "Enregistrer les modifications"
+    "deleteMessage": "Cela supprimera le role et desassignera tous les membres. Cette action est irreversible."
   },
   "deleteButton": {
-    "deleting": "Suppression...",
     "delete": "Supprimer"
   },
   "createButton": {
-    "creating": "Creation...",
     "create": "Creer"
   },
   "loading": "Chargement des permissions...",

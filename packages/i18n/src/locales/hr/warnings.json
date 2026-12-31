@@ -3,8 +3,7 @@
   "subtitle": "Pratite i upravljajte upozorenjima clanova s automatskom eskalacijom.",
   "stats": {
     "totalWarnings": "Ukupno upozorenja",
-    "escalationRules": "Pravila eskalacije",
-    "dmOnWarn": "Poruka pri upozorenju"
+    "escalationRules": "Pravila eskalacije"
   },
   "tabs": {
     "warnings": "Zapis upozorenja",
@@ -18,7 +17,6 @@
     "reason": "Razlog",
     "date": "Datum"
   },
-  "filter": {},
   "pagination": {
     "previous": "Prethodna",
     "next": "Sljedeca",
@@ -63,9 +61,8 @@
     "requireReason": "Obavezan razlog",
     "requireReasonDesc": "Moderatori moraju navesti razlog prilikom izdavanja upozorenja."
   },
-  "noWarningsDesc": "No warnings have been issued yet",
-  "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "noWarningsDesc": "Još nije izdano nijedno upozorenje",
+  "confirmDelete": "Jeste li sigurni da želite obrisati ovu stavku? Ova radnja se ne može poništiti.",
   "deleteTitle": "Izbrisati upozorenje #{{id}}?",
   "deleteAll": "Izbriši sva upozorenja ({{total}})",
   "deleteAllTitle": "Izbrisati sva upozorenja člana {{name}} ({{total}})?",

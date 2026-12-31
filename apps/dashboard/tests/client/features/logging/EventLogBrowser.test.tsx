@@ -94,7 +94,7 @@ describe("EventLogBrowser", () => {
   it("renders the browser and its category filter without throwing", () => {
     render(<EventLogBrowser />);
     expect(screen.getByText("events.title")).toBeInTheDocument();
-    expect(screen.getByText("memberJoin")).toBeInTheDocument();
+    expect(screen.getByText(/^events\.types\.memberJoin/)).toBeInTheDocument();
   });
 
   it("shows who it happened to and what was said or changed", () => {
@@ -107,8 +107,8 @@ describe("EventLogBrowser", () => {
 
   it("opens an event beside the list", async () => {
     render(<EventLogBrowser />);
-    await userEvent.click(screen.getByRole("button", { name: "messageUpdate" }));
-    const panel = screen.getByRole("dialog", { name: "messageUpdate" });
+    await userEvent.click(screen.getByRole("button", { name: /^events\.types\.messageUpdate/ }));
+    const panel = screen.getByRole("dialog", { name: /^events\.types\.messageUpdate/ });
     for (const text of ["#general", "helo", "hello"]) expect(within(panel).getByText(text)).toBeInTheDocument();
   });
 

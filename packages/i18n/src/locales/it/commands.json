@@ -37,9 +37,7 @@
     "response": "Risposta",
     "message": "Messaggio",
     "embedTitle": "Titolo dell'embed",
-    "embedDescription": "Descrizione dell'embed",
-    "color": "Colore",
-    "footer": "Pie di pagina"
+    "embedDescription": "Descrizione dell'embed"
   },
   "options": {
     "cooldown": "Tempo di attesa (secondi)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Restrizioni",
     "allowedChannels": "Canali consentiti (vuoto = tutti)",
-    "allowedRoles": "Ruoli consentiti (vuoto = tutti)",
-    "addChannel": "Aggiungi canale",
-    "addRole": "Aggiungi ruolo"
+    "allowedRoles": "Ruoli consentiti (vuoto = tutti)"
   },
   "actions": {
     "create": "Crea",
@@ -66,12 +62,9 @@
     "removeRole": "Rimuovi ruolo"
   },
   "actionsSection": {
-    "title": "Azioni ({{count}}/5)",
-    "noActions": "Nessuna azione configurata. Aggiungi un'azione per definire cosa fa questo comando.",
-    "maxActions": "Massimo 5 azioni per comando"
+    "title": "Azioni ({{count}}/5)"
   },
   "variables": {
-    "title": "Variabili del modello",
     "description": "Usa queste variabili nelle risposte dei tuoi comandi. Verranno sostituite con i valori reali quando il comando viene attivato.",
     "table": {
       "variable": "Variabile",
@@ -101,8 +94,6 @@
   "empty": "Nessun comando personalizzato creato ancora.",
   "loading": "Caricamento comandi...",
   "badge": {
-    "active": "Attivo",
-    "disabled": "Disattivato",
     "text": "Testo",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Il nome del comando e obbligatorio"
   },
   "triggerPrefix": "Attivatore: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Sei sicuro di voler eliminare questo comando? Questa azione non può essere annullata."
 }

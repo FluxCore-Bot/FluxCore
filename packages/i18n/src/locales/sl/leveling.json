@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Uvrstitev",
-    "userId": "ID uporabnika",
     "level": "Raven",
     "xp": "XP",
     "messages": "Sporočila",
@@ -42,44 +41,27 @@
     "announceDestDM": "Neposredno sporočilo",
     "announceMessage": "Sporočilo obvestila",
     "announceMessagePlaceholder": "{user} je pravkar dosegel **Raven {level}**!",
-    "announceMessageVars": "Spremenljivke: {user}, {level}, {username}",
     "announceDestChannel": "Določen kanal"
   },
   "roleRewards": {
-    "title": "Nagrade za vloge",
     "description": "Samodejno dodelite vloge, ko člani dosežejo določene ravni.",
     "addReward": "Dodaj nagrado",
     "addRewardTitle": "Dodaj nagrado za vlogo",
     "level": "Raven",
     "levelPrefix": "Raven {{level}}",
-    "roleId": "ID vloge",
     "levelPlaceholder": "npr. 5",
-    "rolePlaceholder": "npr. 123456789",
-    "removeReward": "Odstrani",
     "noRewards": "Ni konfiguriranih nagrad za vloge."
   },
   "exclusions": {
     "title": "Izjeme XP",
-    "description": "Kanali in vloge, ki ne pridobivajo XP.",
-    "noXpChannels": "Kanali brez XP (ID-ji ločeni z vejico)",
-    "noXpChannelsPlaceholder": "npr. 123456789, 987654321",
-    "noXpRoles": "Vloge brez XP (ID-ji ločeni z vejico)",
-    "noXpRolesPlaceholder": "npr. 123456789, 987654321",
-    "save": "Shrani izjeme"
+    "description": "Kanali in vloge, ki ne pridobivajo XP."
   },
   "multipliers": {
-    "title": "Multiplikatorji XP",
     "description": "Nastavite multiplikatorje XP po kanalih ali vlogah. Multiplikator 2 podvoji pridobljeno XP.",
-    "channelMultipliers": "Multiplikatorji kanalov",
-    "roleMultipliers": "Multiplikatorji vlog",
-    "channelId": "ID kanala",
-    "roleId": "ID vloge",
     "multiplier": "Multiplikator",
     "type": "Vrsta",
     "typeChannel": "Kanal",
     "typeRole": "Vloga",
-    "id": "ID",
-    "idPlaceholder": "ID kanala ali vloge",
     "value": "Multiplikator",
     "valuePlaceholder": "npr. 2",
     "add": "Dodaj multiplikator",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Prejšnja",
-    "next": "Naslednja",
-    "pageInfo": "Stran {{page}} od {{totalPages}} ({{total}} skupaj)"
+    "next": "Naslednja"
   },
   "loading": "Nalaganje lestvice...",
-  "loadingGeneric": "Nalaganje...",
   "emptyLeaderboard": "Še noben član ni pridobil XP.",
   "toast": {
     "saved": "Nastavitve sistema ravni shranjene",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}h {{minutes}}min",
     "voiceTimeMinutesOnly": "{{minutes}}min"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Ali ste prepričani, da želite odstraniti to nagradno vlogo? Tega dejanja ni mogoče razveljaviti.",
+  "confirmRemoveMultiplier": "Ali ste prepričani, da želite odstraniti ta multiplikator XP? Tega dejanja ni mogoče razveljaviti."
 }

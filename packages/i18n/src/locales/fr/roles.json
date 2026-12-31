@@ -14,11 +14,11 @@
     "name": "Nom",
     "type": "Type",
     "mode": "Mode",
-    "roles": "Roles",
+    "roles": "Rôles",
     "status": "Statut"
   },
   "panelTypes": {
-    "reaction": "Reaction",
+    "reaction": "Réaction",
     "button": "Bouton",
     "dropdown": "Menu deroulant"
   },
@@ -40,16 +40,12 @@
     "createPanel": "Creer un panneau",
     "editPanel": "Modifier le panneau"
   },
-  "panelList": {
-    "title": "Tous les panneaux"
-  },
   "form": {
     "name": "Nom",
     "namePlaceholder": "ex. Roles de couleur",
     "type": "Type",
     "mode": "Mode",
     "channel": "Salon",
-    "channelPlaceholder": "Selectionner un salon",
     "minRoles": "Roles minimum",
     "minRolesPlaceholder": "0",
     "maxRoles": "Roles maximum",
@@ -59,18 +55,14 @@
     "embedTitlePlaceholder": "Titre du panneau (par defaut le nom du panneau)",
     "embedDescription": "Description",
     "embedDescriptionPlaceholder": "Texte de description",
-    "rolesCount": "Roles ({{count}}/25)",
+    "rolesCount": "Rôles ({{count}}/25)",
     "addRole": "Ajouter un role"
   },
   "entry": {
-    "role": "Role",
-    "rolePlaceholder": "Selectionner un role",
+    "role": "Rôle",
     "label": "Libelle",
-    "labelPlaceholder": "Libelle du bouton",
     "emoji": "Emoji",
-    "emojiPlaceholder": "ex. star",
     "description": "Description",
-    "descriptionPlaceholder": "Description de l'option",
     "style": "Style"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Apercu en direct",
-    "description": "Previsualisation de l'apparence de vos panneaux dans Discord.",
-    "selectRoles": "Selectionner les roles...",
-    "noPreview": "Aucun panneau a previsualiser."
+    "selectRoles": "Selectionner les roles..."
   },
   "empty": "Aucun panneau de roles cree pour l'instant. Cliquez sur \"Creer un panneau\" pour commencer.",
   "toast": {

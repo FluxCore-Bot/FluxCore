@@ -1,6 +1,6 @@
 {
   "title": "Benutzerdefinierte Befehle",
-  "subtitle": "Erstellen Sie Auto-Responder und Praefix-Befehle, die durch Nachrichten ausgeloest werden.",
+  "subtitle": "Erstellen Sie Auto-Responder und Präfix-Befehle, die durch Nachrichten ausgelöst werden.",
   "stats": {
     "totalCommands": "Befehle gesamt",
     "enabled": "Aktiviert",
@@ -12,18 +12,18 @@
   },
   "table": {
     "name": "Name",
-    "trigger": "Ausloeser",
+    "trigger": "Auslöser",
     "response": "Antwort",
     "cooldown": "Abklingzeit",
     "status": "Status"
   },
   "triggerTypes": {
     "command": "!befehl",
-    "keyword": "Schluesselwort",
+    "keyword": "Schlüsselwort",
     "startsWith": "Beginnt mit",
     "regex": "Regex",
-    "prefixCommand": "Praefix-Befehl (!name)",
-    "keywordContains": "Schluesselwort (enthaelt)"
+    "prefixCommand": "Präfix-Befehl (!name)",
+    "keywordContains": "Schlüsselwort (enthält)"
   },
   "dialog": {
     "createCommand": "Befehl erstellen",
@@ -31,58 +31,51 @@
   },
   "form": {
     "commandName": "Befehlsname",
-    "triggerText": "Ausloesertext",
+    "triggerText": "Auslösertext",
     "regexPattern": "Regex-Muster",
-    "triggerType": "Ausloesertyp",
+    "triggerType": "Auslösertyp",
     "response": "Antwort",
     "message": "Nachricht",
     "embedTitle": "Embed-Titel",
-    "embedDescription": "Embed-Beschreibung",
-    "color": "Farbe",
-    "footer": "Fusszeile"
+    "embedDescription": "Embed-Beschreibung"
   },
   "options": {
     "cooldown": "Abklingzeit (Sekunden)",
     "enabled": "Aktiviert",
     "enabledDesc": "Ob dieser Befehl aktiv ist",
-    "deleteTrigger": "Ausloesernachricht loeschen",
-    "deleteTriggerDesc": "Die Nachricht, die diesen Befehl ausgeloest hat, automatisch loeschen.",
+    "deleteTrigger": "Auslösernachricht löschen",
+    "deleteTriggerDesc": "Die Nachricht, die diesen Befehl ausgelöst hat, automatisch löschen.",
     "dmResponse": "DM-Antwort",
     "dmResponseDesc": "Die Antwort als Direktnachricht statt im Kanal senden."
   },
   "restrictions": {
-    "title": "Einschraenkungen",
-    "allowedChannels": "Erlaubte Kanaele (leer = alle)",
-    "allowedRoles": "Erlaubte Rollen (leer = alle)",
-    "addChannel": "Kanal hinzufuegen",
-    "addRole": "Rolle hinzufuegen"
+    "title": "Einschränkungen",
+    "allowedChannels": "Erlaubte Kanäle (leer = alle)",
+    "allowedRoles": "Erlaubte Rollen (leer = alle)"
   },
   "actions": {
     "create": "Erstellen",
     "update": "Aktualisieren",
     "cancel": "Abbrechen",
-    "addAction": "Aktion hinzufuegen",
-    "addRole": "Rolle hinzufuegen",
+    "addAction": "Aktion hinzufügen",
+    "addRole": "Rolle hinzufügen",
     "removeRole": "Rolle entfernen"
   },
   "actionsSection": {
-    "title": "Aktionen ({{count}}/5)",
-    "noActions": "Keine Aktionen konfiguriert. Fuegen Sie eine Aktion hinzu, um das Verhalten dieses Befehls festzulegen.",
-    "maxActions": "Maximal 5 Aktionen pro Befehl"
+    "title": "Aktionen ({{count}}/5)"
   },
   "variables": {
-    "title": "Vorlagenvariablen",
-    "description": "Verwenden Sie diese Variablen in Ihren Befehlsantworten. Sie werden durch die tatsaechlichen Werte ersetzt, wenn der Befehl ausgeloest wird.",
+    "description": "Verwenden Sie diese Variablen in Ihren Befehlsantworten. Sie werden durch die tatsächlichen Werte ersetzt, wenn der Befehl ausgelöst wird.",
     "table": {
       "variable": "Variable",
       "description": "Beschreibung"
     },
     "entries": {
-      "user": "{user} — Erwaehnt den Benutzer, der den Befehl ausgeloest hat",
+      "user": "{user} — Erwähnt den Benutzer, der den Befehl ausgelöst hat",
       "username": "{username} — Der Anzeigename des Benutzers",
       "userId": "{userId} — Die ID des Benutzers",
       "server": "{server} — Der Servername",
-      "channel": "{channel} — Erwaehnt den aktuellen Kanal",
+      "channel": "{channel} — Erwähnt den aktuellen Kanal",
       "channelName": "{channelName} — Der Kanalname",
       "memberCount": "{memberCount} — Gesamtzahl der Servermitglieder"
     }
@@ -92,8 +85,8 @@
     "createFailed": "Befehl konnte nicht erstellt werden",
     "updated": "Befehl aktualisiert",
     "updateFailed": "Befehl konnte nicht aktualisiert werden",
-    "deleted": "Befehl geloescht",
-    "deleteFailed": "Befehl konnte nicht geloescht werden",
+    "deleted": "Befehl gelöscht",
+    "deleteFailed": "Befehl konnte nicht gelöscht werden",
     "toggleEnabled": "Befehl aktiviert",
     "toggleDisabled": "Befehl deaktiviert",
     "toggleFailed": "Befehl konnte nicht umgeschaltet werden"
@@ -101,14 +94,12 @@
   "empty": "Noch keine benutzerdefinierten Befehle erstellt.",
   "loading": "Befehle werden geladen...",
   "badge": {
-    "active": "Aktiv",
-    "disabled": "Deaktiviert",
     "text": "Text",
     "embed": "Embed"
   },
   "validation": {
     "nameRequired": "Befehlsname ist erforderlich"
   },
-  "triggerPrefix": "Ausloeser: !{{name}}",
+  "triggerPrefix": "Auslöser: !{{name}}",
   "confirmDelete": "Möchtest du diesen Befehl wirklich löschen? Diese Aktion kann nicht rückgängig gemacht werden."
 }

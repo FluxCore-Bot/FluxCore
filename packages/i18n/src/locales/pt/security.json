@@ -6,10 +6,7 @@
     "description": "Ative a detecao e resposta automatica a raids coordenados, contas suspeitas e acoes destrutivas."
   },
   "sections": {
-    "joinRate": "Taxa de entrada",
-    "accountAge": "Idade da conta",
     "antiNuke": "Anti-Nuke",
-    "lockdown": "Bloqueio",
     "events": "Eventos"
   },
   "joinRate": {
@@ -39,33 +36,19 @@
     "title": "Protecao Anti-Nuke",
     "description": "Detetar eliminacoes em massa de canais/cargos e colocar em quarentena o utilizador responsavel removendo todos os seus cargos.",
     "threshold": "Limiar de eliminacao",
-    "thresholdHint": "Numero de eliminacoes em 10 segundos para acionar a quarentena",
-    "channelDeleteThreshold": "Limiar de eliminacao de canais",
-    "roleDeleteThreshold": "Limiar de eliminacao de cargos",
-    "massbanThreshold": "Limiar de bans em massa",
-    "interval": "Intervalo (segundos)",
-    "action": "Acao"
+    "thresholdHint": "Numero de eliminacoes em 10 segundos para acionar a quarentena"
   },
   "lockdown": {
     "title": "Bloqueio automatico em caso de raid",
     "description": "Bloquear automaticamente todos os canais quando um raid e detetado.",
-    "whitelistedRoles": "IDs de cargos na lista branca (separados por virgulas)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "Membros com estes cargos estarao isentos da detecao de raid.",
-    "logChannel": "ID do canal de registo",
-    "logChannelPlaceholder": "ID do canal para registos de raid...",
-    "enableButton": "Ativar bloqueio",
     "disableButton": "Desativar bloqueio",
     "active": "Bloqueio ativo",
-    "inactive": "Bloqueio inativo",
     "liftDesc": "Os membros podem voltar a escrever. Isto repõe Enviar mensagens para @everyone em todos os canais de texto, incluindo os que bloqueou manualmente."
   },
   "events": {
     "title": "Eventos de raid recentes",
-    "description": "Cronologia de raids detetados, bloqueios por idade de conta e eventos de bloqueio.",
     "empty": "Ainda sem eventos de raid registados. Os eventos aparecerao aqui quando a detecao de raid for acionada.",
-    "actionLabel": "Acao: {{action}}",
-    "usersLabel": "Utilizadores: {{count}}",
     "accountAgeLabel": "Idade da conta: {{days}}d",
     "table": {
       "type": "Tipo",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "Bloqueio do servidor ativado",
     "lockdownDisabled": "Bloqueio do servidor desativado",
     "lockdownFailed": "Falha ao alternar o bloqueio"
-  },
-  "saveButton": {
-    "saving": "A guardar...",
-    "save": "Guardar alteracoes"
-  },
-  "labels": {
-    "seconds": "segundos",
-    "minutes": "minutos",
-    "hours": "horas"
   }
 }

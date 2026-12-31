@@ -37,9 +37,7 @@
     "response": "Resposta",
     "message": "Missatge",
     "embedTitle": "Títol de l'embed",
-    "embedDescription": "Descripció de l'embed",
-    "color": "Color",
-    "footer": "Peu de pagina"
+    "embedDescription": "Descripció de l'embed"
   },
   "options": {
     "cooldown": "Temps d'espera (segons)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Restriccions",
     "allowedChannels": "Canals permesos (buit = tots)",
-    "allowedRoles": "Rols permesos (buit = tothom)",
-    "addChannel": "Afegir canal",
-    "addRole": "Afegir rol"
+    "allowedRoles": "Rols permesos (buit = tothom)"
   },
   "actions": {
     "create": "Crear",
@@ -66,12 +62,9 @@
     "removeRole": "Eliminar rol"
   },
   "actionsSection": {
-    "title": "Accions ({{count}}/5)",
-    "noActions": "No hi ha accions configurades. Afegeix una acció per definir que fa aquesta comanda.",
-    "maxActions": "Maxim 5 accions per comanda"
+    "title": "Accions ({{count}}/5)"
   },
   "variables": {
-    "title": "Variables de plantilla",
     "description": "Utilitza aquestes variables a les respostes de les comandes. Se substituiran pels valors reals quan s'activi la comanda.",
     "table": {
       "variable": "Variable",
@@ -101,8 +94,6 @@
   "empty": "Encara no s'han creat comandes personalitzades.",
   "loading": "Carregant comandes...",
   "badge": {
-    "active": "Activa",
-    "disabled": "Desactivada",
     "text": "Text",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "El nom de la comanda es obligatori"
   },
   "triggerPrefix": "Activador: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Segur que vols eliminar aquesta comanda? Aquesta acció no es pot desfer."
 }

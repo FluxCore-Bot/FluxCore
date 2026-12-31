@@ -3,8 +3,7 @@
   "subtitle": "Twórz cyklicznie publikowane wiadomości zgodnie z harmonogramem.",
   "stats": {
     "totalMessages": "Łącznie wiadomości",
-    "active": "Aktywnych",
-    "inactive": "Nieaktywnych"
+    "active": "Aktywnych"
   },
   "table": {
     "name": "Nazwa",

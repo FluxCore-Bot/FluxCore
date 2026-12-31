@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "FluxCore valdymo skydelis"
   },
   "status": {
@@ -17,7 +16,7 @@
     "moderation": "Moderavimas",
     "warnings": "Įspėjimai",
     "rolePanels": "Rolių paneliai",
-    "leveling": "Lygiavimas",
+    "leveling": "Lygiai",
     "scheduled": "Suplanuota",
     "commands": "Komandos",
     "security": "Saugumas",
@@ -34,7 +33,6 @@
     "server": "Serveris"
   },
   "actions": {
-    "undo": "Anuliuoti",
     "save": "Išsaugoti",
     "cancel": "Atšaukti",
     "delete": "Ištrinti",
@@ -58,21 +56,18 @@
     "submit": "Pateikti",
     "loading": "Kraunama...",
     "retry": "Bandyti dar kartą",
+    "undo": "Anuliuoti",
     "openInDiscord": "Atidaryti „Discord“"
   },
   "labels": {
     "enabled": "Įjungta",
     "disabled": "Išjungta",
     "active": "Aktyvus",
-    "inactive": "Neaktyvus",
     "none": "Nėra",
     "all": "Visi",
-    "custom": "Pasirinktinis",
-    "default": "Numatytasis",
     "required": "Privalomas",
     "optional": "Neprivalomas",
     "name": "Pavadinimas",
-    "description": "Aprašymas",
     "type": "Tipas",
     "status": "Būsena",
     "channel": "Kanalas",
@@ -80,35 +75,34 @@
     "role": "Rolė",
     "roles": "Rolės",
     "member": "Narys",
-    "users": "Vartotojai",
-    "conditions": "Sąlygos",
     "duration": "Trukmė",
     "reason": "Priežastis",
     "language": "Kalba",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Parinktys"
   },
   "form": {
     "selectChannel": "Pasirinkite kanalą...",
     "selectRole": "Pasirinkite rolę...",
     "select": "Pasirinkite...",
+    "search": "Ieškoti...",
+    "noResults": "Rezultatų nėra",
     "saving": "Saugoma...",
-    "saveSettings": "Išsaugoti nustatymus",
-    "previous": "Ankstesnis",
-    "next": "Kitas",
     "invalidJson": "Netinkamas JSON — tikimasi teksto reikšmių objekto",
     "fieldRequired": "{{field}} yra privalomas",
+    "removeItem": "Pašalinti: {{label}}",
+    "selectedCount_one": "Pasirinkta: {{count}}",
+    "selectedCount_other": "Pasirinkta: {{count}}",
+    "selectedCount_few": "Pasirinkta: {{count}}",
+    "selectedCount_many": "Pasirinkta: {{count}}",
+    "loading": "Kraunama...",
     "numberRange": "Įveskite skaičių nuo {{min}} iki {{max}}."
   },
   "pagination": {
     "previous": "Ankstesnis",
     "next": "Kitas",
-    "page": "{{page}} puslapis iš {{total}}",
-    "showing": "Rodoma {{from}}–{{to}} iš {{total}} rezultatų",
-    "showingPage": "{{page}} puslapis iš {{total}} (iš viso {{count}})"
+    "page": "{{page}} puslapis iš {{total}}"
   },
   "header": {
-    "settings": "Nustatymai",
     "logout": "Atsijungti",
     "toggleSidebar": "Perjungti šoninę juostą",
     "refreshData": "Atnaujinti Discord duomenis"
@@ -120,64 +114,60 @@
   },
   "empty": {
     "noData": "Nėra duomenų",
-    "noResults": "Rezultatų nerasta",
-    "noItems": "Kol kas nėra elementų"
+    "noResults": "Rezultatų nerasta"
   },
   "time": {
-    "seconds": "sekundės",
     "minutes": "minutės",
     "hours": "valandos",
     "days": "dienos",
-    "ago": "prieš {{time}}",
-    "in": "po {{time}}",
-    "weeks": "weeks"
+    "weeks": "savaitės"
   },
   "confirm": {
-    "title": "Ar esate tikri?",
     "deleteTitle": "Patvirtinkite ištrynimą",
     "deleteMessage": "Šio veiksmo negalima atšaukti.",
     "unsavedChanges": "Turite neišsaugotų pakeitimų. Ar tikrai norite išeiti?"
   },
   "accessibility": {
     "skipToContent": "Pereiti prie pagrindinio turinio",
-    "loading": "Kraunamas turinys",
-    "loaded": "Turinys įkrautas",
     "error": "Įvyko klaida",
-    "menuOpen": "Meniu atidarytas",
-    "menuClosed": "Meniu uždarytas"
+    "notifications": "Pranešimai"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Ieškoti kalbų...",
+    "noResults": "Kalba nerasta"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Įterpti kintamąjį",
+    "search": "Ieškoti kintamųjų…",
+    "noMatches": "Atitikmenų nėra",
+    "unknown": "Nežinomas kintamasis {{token}}.",
+    "didYouMean": "Gal turėjote omenyje {{suggestion}}?",
+    "results_one": "{{count}} galimas kintamasis",
+    "results_other": "{{count}} galimų kintamųjų",
+    "results_few": "{{count}} galimi kintamieji",
+    "results_many": "{{count}} galimo kintamojo",
+    "hintSr": "Įveskite atidarantį riestinį skliaustą, kad pamatytumėte galimus kintamuosius",
+    "errorsLabel": "Kintamųjų klaidos"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Pamini naudotoją",
+    "userTag": "Naudotojo žyma (pvz., vardas#0001)",
+    "userName": "Naudotojo vardas",
+    "userId": "Naudotojo ID",
+    "userAvatar": "Naudotojo avataro URL",
+    "server": "Serverio pavadinimas",
+    "serverId": "Serverio ID",
+    "memberCount": "Serverio narių skaičius",
+    "serverIcon": "Serverio piktogramos URL",
+    "level": "Nario pasiektas lygis",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "Pamini naudotoją, kuris paleido komandą",
+      "username": "Rodomas naudotojo vardas",
+      "userId": "Naudotojo ID",
+      "server": "Serverio pavadinimas",
+      "channel": "Kanalo paminėjimas",
+      "channelName": "Kanalo pavadinimas",
+      "memberCount": "Serverio narių skaičius"
     }
   },
   "palette": {

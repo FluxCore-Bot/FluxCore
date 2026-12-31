@@ -27,11 +27,6 @@
       "success": "Sukses",
       "failed": "Misluk"
     },
-    "pagination": {
-      "showing": "Wys {{from}}–{{to}} van {{total}} resultate",
-      "previous": "Vorige",
-      "next": "Volgende"
-    },
     "empty": {
       "title": "Geen logboeke gevind nie",
       "description": "Reël-uitvoeringslogboeke sal hier verskyn sodra outomatiseringsreëls begin werk."
@@ -41,7 +36,6 @@
     "title": "Gebeurtenislogboek-blaaier",
     "filter": {
       "allCategories": "Alle Kategorieë",
-      "byUserId": "Filtreer op Gebruiker-ID...",
       "entries": "{{count}} inskrywings"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Uitvoerder",
       "details": "Besonderhede"
     },
-    "pagination": {
-      "page": "Bladsy {{page}} van {{total}} ({{count}} totaal)",
-      "previous": "Vorige",
-      "next": "Volgende"
-    },
     "empty": {
       "title": "Geen gebeurtenislogboeke gevind nie",
       "description": "Gebeurtenislogboeke sal hier verskyn sodra logboeke opgestel is en gebeurtenisse begin plaasvind."
     },
     "config": {
-      "selectChannel": "Kies logkanaal",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Kies logkanaal"
     },
     "details": {
       "before": "Voor",
       "after": "Ná",
       "rolesAdded": "Rolle bygevoeg",
       "rolesRemoved": "Rolle verwyder"
+    },
+    "types": {
+      "messageDelete": "Boodskap verwyder",
+      "messageUpdate": "Boodskap gewysig",
+      "messageBulkDelete": "Boodskappe grootmaat verwyder",
+      "messagePin": "Boodskap vasgespeld",
+      "messageUnpin": "Boodskap losgespeld",
+      "memberJoin": "Lid aangesluit",
+      "memberLeave": "Lid vertrek",
+      "memberBan": "Lid verban",
+      "memberUnban": "Lid ontban",
+      "memberKick": "Lid uitgeskop",
+      "memberNicknameChange": "Bynaam verander",
+      "memberRoleChange": "Lid se rolle verander",
+      "voiceJoin": "By stemkanaal aangesluit",
+      "voiceLeave": "Stemkanaal verlaat",
+      "voiceSwitch": "Van stemkanaal gewissel",
+      "voiceMute": "Mikrofoon in stemkanaal gedemp of ontdemp",
+      "voiceDeafen": "Klank in stemkanaal af- of aangeskakel",
+      "channelCreate": "Kanaal geskep",
+      "channelDelete": "Kanaal verwyder",
+      "channelUpdate": "Kanaal verander",
+      "roleCreate": "Rol geskep",
+      "roleDelete": "Rol verwyder",
+      "roleUpdate": "Rol verander",
+      "serverUpdate": "Bedienerinstellings verander",
+      "emojiUpdate": "Emoji verander",
+      "modWarn": "Waarskuwing gegee",
+      "modKick": "Uitgeskop deur 'n moderator",
+      "modBan": "Verban deur 'n moderator",
+      "modTempban": "Tydelik verban deur 'n moderator",
+      "modTimeout": "Tyduit deur 'n moderator",
+      "modSoftban": "Sagte verban deur 'n moderator",
+      "modTempbanLiftFailed": "Tydelike verban kon nie opgehef word nie"
     }
   }
 }

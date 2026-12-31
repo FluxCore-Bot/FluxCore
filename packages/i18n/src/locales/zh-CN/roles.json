@@ -40,16 +40,12 @@
     "createPanel": "创建面板",
     "editPanel": "编辑面板"
   },
-  "panelList": {
-    "title": "所有面板"
-  },
   "form": {
     "name": "名称",
     "namePlaceholder": "例：颜色角色",
     "type": "类型",
     "mode": "模式",
     "channel": "频道",
-    "channelPlaceholder": "选择频道",
     "minRoles": "最少角色数",
     "minRolesPlaceholder": "0",
     "maxRoles": "最多角色数",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "角色",
-    "rolePlaceholder": "选择角色",
     "label": "标签",
-    "labelPlaceholder": "按钮标签",
     "emoji": "表情",
-    "emojiPlaceholder": "例：star",
     "description": "描述",
-    "descriptionPlaceholder": "选项描述",
     "style": "样式"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "实时预览",
-    "description": "预览面板在 Discord 中的显示效果。",
-    "selectRoles": "选择角色...",
-    "noPreview": "没有可预览的面板。"
+    "selectRoles": "选择角色..."
   },
   "empty": "尚未创建角色面板。点击\"创建面板\"开始。",
   "toast": {

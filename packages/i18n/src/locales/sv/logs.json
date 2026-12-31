@@ -27,21 +27,15 @@
       "success": "Lyckades",
       "failed": "Misslyckades"
     },
-    "pagination": {
-      "showing": "Visar {{from}}–{{to}} av {{total}} resultat",
-      "previous": "Föregående",
-      "next": "Nästa"
-    },
     "empty": {
       "title": "Inga loggar hittades",
       "description": "Regelkörningsloggar visas här när automatiseringsreglerna börjar köras."
     }
   },
   "events": {
-    "title": "Händelseloggwebbläsare",
+    "title": "Händelselogg",
     "filter": {
       "allCategories": "Alla kategorier",
-      "byUserId": "Filtrera efter användar-ID...",
       "entries": "{{count}} poster"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Utförare",
       "details": "Detaljer"
     },
-    "pagination": {
-      "page": "Sida {{page}} av {{total}} ({{count}} totalt)",
-      "previous": "Föregående",
-      "next": "Nästa"
-    },
     "empty": {
       "title": "Inga händelseloggar hittades",
       "description": "Händelseloggar visas här när loggning är konfigurerad och händelser börjar inträffa."
     },
     "config": {
-      "selectChannel": "Välj loggkanal",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Välj loggkanal"
     },
     "details": {
       "before": "Före",
       "after": "Efter",
       "rolesAdded": "Roller tillagda",
       "rolesRemoved": "Roller borttagna"
+    },
+    "types": {
+      "messageDelete": "Meddelande borttaget",
+      "messageUpdate": "Meddelande redigerat",
+      "messageBulkDelete": "Flera meddelanden borttagna samtidigt",
+      "messagePin": "Meddelande fäst",
+      "messageUnpin": "Meddelande lossat",
+      "memberJoin": "Medlem gick med",
+      "memberLeave": "Medlem lämnade",
+      "memberBan": "Medlem bannad",
+      "memberUnban": "Banning hävd",
+      "memberKick": "Medlem utsparkad",
+      "memberNicknameChange": "Smeknamn ändrat",
+      "memberRoleChange": "Medlemmens roller ändrade",
+      "voiceJoin": "Gick med i röstkanal",
+      "voiceLeave": "Lämnade röstkanal",
+      "voiceSwitch": "Bytte röstkanal",
+      "voiceMute": "Mikrofon avstängd eller påslagen i röstkanal",
+      "voiceDeafen": "Ljud avstängt eller påslaget i röstkanal",
+      "channelCreate": "Kanal skapad",
+      "channelDelete": "Kanal borttagen",
+      "channelUpdate": "Kanal ändrad",
+      "roleCreate": "Roll skapad",
+      "roleDelete": "Roll borttagen",
+      "roleUpdate": "Roll ändrad",
+      "serverUpdate": "Serverinställningar ändrade",
+      "emojiUpdate": "Emoji ändrad",
+      "modWarn": "Varning utfärdad",
+      "modKick": "Utsparkad av en moderator",
+      "modBan": "Bannad av en moderator",
+      "modTempban": "Tillfälligt bannad av en moderator",
+      "modTimeout": "Timeout från en moderator",
+      "modSoftban": "Mjukbannad av en moderator",
+      "modTempbanLiftFailed": "Tillfällig banning kunde inte hävas"
     }
   }
 }

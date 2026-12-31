@@ -40,16 +40,12 @@
     "createPanel": "Crear Painel",
     "editPanel": "Editar Painel"
   },
-  "panelList": {
-    "title": "Todos os Paneis"
-  },
   "form": {
     "name": "Nome",
     "namePlaceholder": "ex. Roles de Cor",
     "type": "Tipo",
     "mode": "Modo",
     "channel": "Canal",
-    "channelPlaceholder": "Seleccionar canal",
     "minRoles": "Roles Mínimos",
     "minRolesPlaceholder": "0",
     "maxRoles": "Roles Máximos",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Rol",
-    "rolePlaceholder": "Seleccionar rol",
     "label": "Etiqueta",
-    "labelPlaceholder": "Etiqueta do botón",
     "emoji": "Emoji",
-    "emojiPlaceholder": "ex. estrela",
     "description": "Descrición",
-    "descriptionPlaceholder": "Descrición da opción",
     "style": "Estilo"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Vista Previa en Vivo",
-    "description": "Previsualiza como aparecerán os teus paneis en Discord.",
-    "selectRoles": "Seleccionar roles...",
-    "noPreview": "Non hai paneis para previsualizar."
+    "selectRoles": "Seleccionar roles..."
   },
   "empty": "Aínda non se crearon paneis de roles. Fai clic en \"Crear Painel\" para comezar.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Escolle un rol para cada entrada."
   },
   "loading": "Cargando paneis...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Estás seguro de que queres eliminar este panel de roles? Esta acción non se pode desfacer."
 }

@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "Usanidi wa Ubao wa Nyota",
-    "description": "Sanidi wakati na mahali ujumbe wenye nyota unapochapishwa.",
     "channelId": "Chaneli ya Ubao wa Nyota",
     "channelIdDesc": "Chaneli ambapo ujumbe wenye nyota unachapishwa.",
     "starEmoji": "Emoji ya Nyota",
@@ -27,7 +26,7 @@
       "stars": "Nyota",
       "channel": "Chaneli",
       "date": "Tarehe",
-      "author": "Author"
+      "author": "Mwandishi"
     },
     "noMessages": "Hakuna ujumbe wenye nyota bado."
   },

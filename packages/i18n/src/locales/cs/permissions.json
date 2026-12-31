@@ -13,9 +13,6 @@
     "enableTitle": "Zapnout systém oprávnění?",
     "enableDesc": "Všichni kromě vlastníka serveru se dostanou jen k tomu, co dovolí jejich role v panelu. Lidé bez role ztratí přístup, dokud nějakou nedostanou."
   },
-  "warning": {
-    "disabled": "Systém oprávnění je zakázán. Všichni administrátoři panelu mají plný přístup. Povolte ho výše pro vynucení podrobných oprávnění."
-  },
   "tabs": {
     "roles": "Role",
     "auditLog": "Auditní log"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Role panelu",
     "empty": "Zatím nebyly vytvořeny žádné role.",
-    "selectHint": "Vyberte roli k úpravě nebo vytvořte novou.",
     "default": "Výchozí",
-    "name": "Název",
-    "members": "Členové",
-    "permissions": "Oprávnění",
-    "edit": "Upravit",
     "delete": "Smazat"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Vytvořena role \"{{name}}\""
   },
   "roleEditor": {
-    "memberCount": "{{count}} člen",
-    "memberCount_plural": "{{count}} členů",
     "name": "Název role",
     "color": "Barva",
     "defaultRole": "Výchozí role",
     "permissions": "Oprávnění",
     "allBadge": "Vše",
-    "discordRoles": "Discord role",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "Seznam oprávnění se nepodařilo načíst. Zkuste stránku obnovit.",
     "registryEmpty": "Zatím nejsou k dispozici žádná oprávnění k přiřazení.",
@@ -63,14 +52,6 @@
       "assignedBy": "Přidal(a) {{name}} dne {{date}}",
       "removeAria": "Odebrat {{name}} z této role"
     }
-  },
-  "roleForm": {
-    "name": "Název role",
-    "discordRoles": "Discord role",
-    "permissions": "Oprávnění",
-    "create": "Vytvořit roli",
-    "update": "Aktualizovat roli",
-    "cancel": "Zrušit"
   },
   "createDialog": {
     "title": "Vytvořit roli panelu",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "Smazat roli \"{{name}}\"?",
-    "deleteMessage": "Tímto smažete roli a odeberete přiřazení všem členům. Tuto akci nelze vrátit zpět.",
-    "deleteRole": "Opravdu chcete smazat tuto roli? Členové ztratí přidělená oprávnění."
-  },
-  "saveButton": {
-    "saving": "Ukládání...",
-    "save": "Uložit změny"
+    "deleteMessage": "Tímto smažete roli a odeberete přiřazení všem členům. Tuto akci nelze vrátit zpět."
   },
   "deleteButton": {
-    "deleting": "Mazání...",
     "delete": "Smazat"
   },
   "createButton": {
-    "creating": "Vytváření...",
     "create": "Vytvořit"
   },
   "loading": "Načítání oprávnění...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Přístup odepřen",
+    "deniedMessage": "Nemáte oprávnění k modulu <1>{{module}}</1>.",
+    "requiredPermission": "Potřebné oprávnění:",
+    "yourRoles": "Vaše role:",
+    "contactOwner": "O přístup požádejte vlastníka serveru."
   }
 }

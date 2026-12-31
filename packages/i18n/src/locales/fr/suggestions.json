@@ -5,7 +5,6 @@
     "totalSuggestions": "Total des suggestions",
     "systemStatus": "Etat du systeme",
     "channel": {
-      "configured": "Salon configure",
       "notSet": "Salon non defini"
     }
   },
@@ -19,8 +18,7 @@
     "pending": "En attente",
     "approved": "Approuvees",
     "rejected": "Rejetees",
-    "implemented": "Implementees",
-    "considered": "En consideration"
+    "implemented": "Implementees"
   },
   "table": {
     "id": "ID",
@@ -40,8 +38,6 @@
   "settings": {
     "channel": "Salon des suggestions",
     "channelDesc": "Le salon ou les suggestions sont publiees pour le vote.",
-    "voteEmojis": "Emojis de vote",
-    "voteEmojisDesc": "Emojis utilises pour les reactions de vote positif et negatif.",
     "autoThread": "Creation automatique de fil",
     "autoThreadDesc": "Creer automatiquement un fil de discussion pour chaque nouvelle suggestion.",
     "dmOnStatusChange": "MP lors d'un changement de statut",
@@ -67,5 +63,5 @@
     "page": "Page {{page}} sur {{total}}"
   },
   "confirmDelete": "Voulez-vous vraiment supprimer cette suggestion ? Cette action est irréversible.",
-  "details": "Suggestion #{{id}}"
+  "details": "Suggestion n° {{id}}"
 }

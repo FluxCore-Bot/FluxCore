@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "Panel de control de FluxCore"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Servidor"
   },
   "actions": {
-    "undo": "Desfacer",
     "save": "Gardar",
     "cancel": "Cancelar",
     "delete": "Eliminar",
@@ -58,21 +56,18 @@
     "submit": "Enviar",
     "loading": "Cargando...",
     "retry": "Reintentar",
+    "undo": "Desfacer",
     "openInDiscord": "Abrir en Discord"
   },
   "labels": {
     "enabled": "Activado",
     "disabled": "Desactivado",
     "active": "Activo",
-    "inactive": "Inactivo",
     "none": "Ningún",
     "all": "Todos",
-    "custom": "Personalizado",
-    "default": "Predeterminado",
     "required": "Obrigatorio",
     "optional": "Opcional",
     "name": "Nome",
-    "description": "Descrición",
     "type": "Tipo",
     "status": "Estado",
     "channel": "Canal",
@@ -80,35 +75,32 @@
     "role": "Rol",
     "roles": "Roles",
     "member": "Membro",
-    "users": "Usuarios",
-    "conditions": "Condicións",
     "duration": "Duración",
     "reason": "Motivo",
     "language": "Idioma",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Opcións"
   },
   "form": {
     "selectChannel": "Seleccionar canal...",
     "selectRole": "Seleccionar rol...",
     "select": "Seleccionar...",
+    "search": "Buscar...",
+    "noResults": "Sen resultados",
     "saving": "Gardando...",
-    "saveSettings": "Gardar configuración",
-    "previous": "Anterior",
-    "next": "Seguinte",
     "invalidJson": "JSON non válido: espérase un obxecto de valores de texto",
     "fieldRequired": "{{field}} é obrigatorio",
+    "removeItem": "Eliminar {{label}}",
+    "selectedCount_one": "{{count}} seleccionado",
+    "selectedCount_other": "{{count}} seleccionados",
+    "loading": "Cargando...",
     "numberRange": "Introduce un número do {{min}} ao {{max}}."
   },
   "pagination": {
     "previous": "Anterior",
     "next": "Seguinte",
-    "page": "Páxina {{page}} de {{total}}",
-    "showing": "Mostrando {{from}}–{{to}} de {{total}} resultados",
-    "showingPage": "Páxina {{page}} de {{total}} ({{count}} total)"
+    "page": "Páxina {{page}} de {{total}}"
   },
   "header": {
-    "settings": "Configuración",
     "logout": "Pechar sesión",
     "toggleSidebar": "Alternar barra lateral",
     "refreshData": "Actualizar datos de Discord"
@@ -120,64 +112,58 @@
   },
   "empty": {
     "noData": "Non hai datos dispoñibles",
-    "noResults": "Non se atoparon resultados",
-    "noItems": "Aínda non hai elementos"
+    "noResults": "Non se atoparon resultados"
   },
   "time": {
-    "seconds": "segundos",
     "minutes": "minutos",
     "hours": "horas",
     "days": "días",
-    "ago": "hai {{time}}",
-    "in": "en {{time}}",
-    "weeks": "weeks"
+    "weeks": "semanas"
   },
   "confirm": {
-    "title": "Estás seguro?",
     "deleteTitle": "Confirmar eliminación",
     "deleteMessage": "Esta acción non se pode desfacer.",
     "unsavedChanges": "Tes cambios sen gardar. Estás seguro de que queres saír?"
   },
   "accessibility": {
     "skipToContent": "Saltar ao contido principal",
-    "loading": "Cargando contido",
-    "loaded": "Contido cargado",
     "error": "Produciuse un erro",
-    "menuOpen": "O menú está aberto",
-    "menuClosed": "O menú está pechado"
+    "notifications": "Notificacións"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Buscar idiomas...",
+    "noResults": "Non se atopou ningún idioma"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Inserir variable",
+    "search": "Buscar variables…",
+    "noMatches": "Sen coincidencias",
+    "unknown": "Variable descoñecida {{token}}",
+    "didYouMean": "querías dicir {{suggestion}}?",
+    "results_one": "{{count}} variable dispoñible",
+    "results_other": "{{count}} variables dispoñibles",
+    "hintSr": "Escribe unha chave de apertura para ver as variables dispoñibles",
+    "errorsLabel": "Erros nas variables"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Menciona o usuario",
+    "userTag": "A etiqueta do usuario (p. ex., nome#0001)",
+    "userName": "O nome de usuario",
+    "userId": "O ID do usuario",
+    "userAvatar": "O URL do avatar do usuario",
+    "server": "O nome do servidor",
+    "serverId": "O ID do servidor",
+    "memberCount": "O número de membros do servidor",
+    "serverIcon": "O URL da icona do servidor",
+    "level": "O nivel que acadou o membro",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "Menciona o usuario que executou a orde",
+      "username": "Nome visible do usuario",
+      "userId": "ID do usuario",
+      "server": "Nome do servidor",
+      "channel": "Mención do canal",
+      "channelName": "Nome do canal",
+      "memberCount": "Número de membros do servidor"
     }
   },
   "palette": {

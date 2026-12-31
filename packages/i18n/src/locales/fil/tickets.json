@@ -9,7 +9,7 @@
   },
   "tabs": {
     "activeTickets": "Mga Aktibong Tiket",
-    "panelBuilder": "Panel Builder",
+    "panelBuilder": "Tagabuo ng Panel",
     "settings": "Mga Setting"
   },
   "table": {
@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "Pamagat ng Panel",
     "channel": "Channel",
-    "buttonLabel": "Label ng Button",
-    "welcomeMessage": "Mensahe ng Pagbati",
     "category": "Kategorya ng Tiket",
     "create": "Gumawa ng Panel",
-    "edit": "I-edit ang Panel",
     "deploy": "I-deploy ang Panel",
-    "openTicket": "Open Ticket"
+    "openTicket": "Magbukas ng Tiket"
   },
   "settings": {
     "transcriptChannel": "Channel ng Transcript",
     "transcriptChannelDesc": "Channel kung saan sino-save ang mga transcript ng tiket kapag sarado.",
     "maxTicketsPerUser": "Max na Tiket bawat User",
     "maxTicketsPerUserDesc": "Maximum na bilang ng mga bukas na tiket na maaaring mayroon ang isang user.",
-    "dmTranscript": "DM Transcript",
-    "dmTranscriptDesc": "Magpadala ng kopya ng transcript sa lumikhang user ng tiket sa pamamagitan ng DM.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "Mga role ng staff",
+    "namingFormatHint": "Mga variable: {number} (may mga zero sa unahan), {username}",
     "autoClose": "Awtomatikong isara pagkatapos ng (oras)",
     "autoCloseDesc": "Isinasara ang ticket na walang sumulat nang ganito katagal. Pinapatay ito ng 0.",
     "staffRolesDesc": "Makikita at makukuha nila ang mga ticket.",
@@ -79,7 +74,7 @@
     "panels": "Wala pang mga ticket panel na nagawa."
   },
   "loading": "Naglo-load ng mga tiket...",
-  "details": "Ticket #{{id}}",
+  "details": "Tiket #{{id}}",
   "closeTitle": "Isara ang ticket #{{id}}?",
   "closeDesc": "Sine-save ang transcript kung may nakatakdang channel para dito. Pagkatapos, buburahin ang channel."
 }

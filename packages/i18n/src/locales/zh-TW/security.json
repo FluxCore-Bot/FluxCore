@@ -6,10 +6,7 @@
     "description": "啟用對組織性突襲、可疑帳號和破壞性行為的自動偵測和回應。"
   },
   "sections": {
-    "joinRate": "加入速率",
-    "accountAge": "帳號年齡",
     "antiNuke": "防核保護",
-    "lockdown": "鎖定",
     "events": "事件"
   },
   "joinRate": {
@@ -39,33 +36,19 @@
     "title": "防核保護",
     "description": "偵測大規模頻道/角色刪除，並透過移除責任者的所有角色進行隔離。",
     "threshold": "刪除閾值",
-    "thresholdHint": "10 秒內的刪除數量觸發隔離",
-    "channelDeleteThreshold": "頻道刪除閾值",
-    "roleDeleteThreshold": "角色刪除閾值",
-    "massbanThreshold": "大規模封鎖閾值",
-    "interval": "間隔（秒）",
-    "action": "操作"
+    "thresholdHint": "10 秒內的刪除數量觸發隔離"
   },
   "lockdown": {
     "title": "突襲時自動鎖定",
     "description": "偵測到突襲時自動鎖定所有頻道。",
-    "whitelistedRoles": "白名單角色 ID（逗號分隔）",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "擁有這些角色的成員將不受突襲偵測影響。",
-    "logChannel": "日誌頻道 ID",
-    "logChannelPlaceholder": "突襲事件日誌的頻道 ID...",
-    "enableButton": "啟用鎖定",
     "disableButton": "停用鎖定",
     "active": "鎖定已啟用",
-    "inactive": "鎖定未啟用",
     "liftDesc": "成員可以再次發言。這會重設所有文字頻道中 @everyone 的傳送訊息權限，包括您自己鎖定的頻道。"
   },
   "events": {
     "title": "最近突襲事件",
-    "description": "已偵測突襲、帳號年齡攔截和鎖定事件的時間軸。",
     "empty": "尚無記錄的突襲事件。當突襲偵測被觸發時，事件將顯示在這裡。",
-    "actionLabel": "操作：{{action}}",
-    "usersLabel": "使用者：{{count}}",
     "accountAgeLabel": "帳號年齡：{{days}}天",
     "table": {
       "type": "類型",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "伺服器鎖定已啟用",
     "lockdownDisabled": "伺服器鎖定已停用",
     "lockdownFailed": "切換鎖定失敗"
-  },
-  "saveButton": {
-    "saving": "儲存中...",
-    "save": "儲存變更"
-  },
-  "labels": {
-    "seconds": "秒",
-    "minutes": "分鐘",
-    "hours": "小時"
   }
 }

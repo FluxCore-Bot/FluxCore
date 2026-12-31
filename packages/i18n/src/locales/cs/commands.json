@@ -37,9 +37,7 @@
     "response": "Odpověď",
     "message": "Zpráva",
     "embedTitle": "Nadpis embedu",
-    "embedDescription": "Popis embedu",
-    "color": "Barva",
-    "footer": "Zápatí"
+    "embedDescription": "Popis embedu"
   },
   "options": {
     "cooldown": "Cooldown (sekundy)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Omezení",
     "allowedChannels": "Povolené kanály (prázdné = všechny)",
-    "allowedRoles": "Povolené role (prázdné = všichni)",
-    "addChannel": "Přidat kanál",
-    "addRole": "Přidat roli"
+    "allowedRoles": "Povolené role (prázdné = všichni)"
   },
   "actions": {
     "create": "Vytvořit",
@@ -66,12 +62,9 @@
     "removeRole": "Odebrat roli"
   },
   "actionsSection": {
-    "title": "Akce ({{count}}/5)",
-    "noActions": "Žádné akce nejsou nakonfigurovány. Přidejte akci pro definování, co tento příkaz dělá.",
-    "maxActions": "Maximálně 5 akcí na příkaz"
+    "title": "Akce ({{count}}/5)"
   },
   "variables": {
-    "title": "Šablonové proměnné",
     "description": "Použijte tyto proměnné v odpovědích příkazů. Budou nahrazeny skutečnými hodnotami při spuštění příkazu.",
     "table": {
       "variable": "Proměnná",
@@ -101,8 +94,6 @@
   "empty": "Zatím nebyly vytvořeny žádné vlastní příkazy.",
   "loading": "Načítání příkazů...",
   "badge": {
-    "active": "Aktivní",
-    "disabled": "Zakázaný",
     "text": "Text",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Název příkazu je povinný"
   },
   "triggerPrefix": "Spouštěč: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Opravdu chcete smazat tento příkaz? Tuto akci nelze vrátit zpět."
 }

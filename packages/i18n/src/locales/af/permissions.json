@@ -13,9 +13,6 @@
     "enableTitle": "Skakel die toestemmingstelsel aan?",
     "enableDesc": "Almal behalwe die bedienereienaar sal net kan bereik wat hul kontroleskermrolle toelaat. Mense sonder 'n rol verloor toegang totdat hulle een kry."
   },
-  "warning": {
-    "disabled": "Die toestemmingstelsel is gedeaktiveer. Alle kontrolepaneel-administrateurs het tans volle toegang. Aktiveer dit hierbo om gedetailleerde toestemmings af te dwing."
-  },
   "tabs": {
     "roles": "Rolle",
     "auditLog": "Ouditlogboek"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Kontrolepaneelrolle",
     "empty": "Nog geen rolle geskep nie.",
-    "selectHint": "Kies 'n rol om te wysig, of skep 'n nuwe een.",
     "default": "Verstek",
-    "name": "Naam",
-    "members": "Lede",
-    "permissions": "Toestemmings",
-    "edit": "Wysig",
     "delete": "Verwyder"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Rol \"{{name}}\" geskep"
   },
   "roleEditor": {
-    "memberCount": "{{count}} lid",
-    "memberCount_plural": "{{count}} lede",
     "name": "Rolnaam",
     "color": "Kleur",
     "defaultRole": "Verstekrol",
     "permissions": "Toestemmings",
     "allBadge": "Almal",
-    "discordRoles": "Discord-rolle",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "Die toestemminglys kon nie gelaai word nie. Probeer om die bladsy te herlaai.",
     "registryEmpty": "Daar is nog geen toestemmings beskikbaar om toe te ken nie.",
@@ -63,14 +52,6 @@
       "assignedBy": "Bygevoeg deur {{name}} op {{date}}",
       "removeAria": "Verwyder {{name}} uit hierdie rol"
     }
-  },
-  "roleForm": {
-    "name": "Rolnaam",
-    "discordRoles": "Discord-rolle",
-    "permissions": "Toestemmings",
-    "create": "Skep Rol",
-    "update": "Werk Rol By",
-    "cancel": "Kanselleer"
   },
   "createDialog": {
     "title": "Skep Kontrolepaneelrol",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "Verwyder rol \"{{name}}\"?",
-    "deleteMessage": "Dit sal die rol verwyder en alle lede onttoewy. Hierdie aksie kan nie ongedaan gemaak word nie.",
-    "deleteRole": "Is jy seker jy wil hierdie rol verwyder? Lede sal hul toegewysde toestemmings verloor."
-  },
-  "saveButton": {
-    "saving": "Stoor...",
-    "save": "Stoor Veranderinge"
+    "deleteMessage": "Dit sal die rol verwyder en alle lede onttoewy. Hierdie aksie kan nie ongedaan gemaak word nie."
   },
   "deleteButton": {
-    "deleting": "Verwyder...",
     "delete": "Verwyder"
   },
   "createButton": {
-    "creating": "Skep...",
     "create": "Skep"
   },
   "loading": "Laai toestemmings...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Toegang geweier",
+    "deniedMessage": "Jy het nie toestemming om <1>{{module}}</1> oop te maak nie.",
+    "requiredPermission": "Vereiste toestemming:",
+    "yourRoles": "Jou rolle:",
+    "contactOwner": "Vra die bedienereienaar vir toegang."
   }
 }

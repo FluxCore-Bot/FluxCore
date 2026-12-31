@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "Izar Taularen Konfigurazioa",
-    "description": "Konfiguratu noiz eta non argitaratzen diren izardun mezuak.",
     "channelId": "Izar Taularen Kanala",
     "channelIdDesc": "Izardun mezuak argitaratzen diren kanala.",
     "starEmoji": "Izar Emojia",
@@ -27,7 +26,7 @@
       "stars": "Izarrak",
       "channel": "Kanala",
       "date": "Data",
-      "author": "Author"
+      "author": "Egilea"
     },
     "noMessages": "Oraindik ez dago izardun mezurik."
   },

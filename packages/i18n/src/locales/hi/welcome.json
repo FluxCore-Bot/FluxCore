@@ -1,7 +1,6 @@
 {
   "title": "स्वागत और विदाई",
   "subtitle": "स्वागत और विदाई संदेश, इमेज, और ऑटो-रोल कॉन्फ़िगर करें।",
-  "loadingSubtitle": "अपने सर्वर के लिए स्वागत और विदाई संदेश कॉन्फ़िगर करें।",
   "tabs": {
     "welcome": "स्वागत",
     "welcomeImage": "स्वागत इमेज",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "स्वागत संदेश",
     "description": "जब कोई नया सदस्य शामिल हो तो एक कस्टम embed भेजें।",
-    "channelLabel": "स्वागत चैनल ID",
-    "channelPlaceholder": "चैनल ID...",
     "embedBuilder": "Embed बिल्डर"
   },
   "welcomeImage": {
     "title": "स्वागत इमेज",
-    "description": "जब कोई सदस्य शामिल हो तो उनके अवतार के साथ एक कस्टम इमेज कार्ड जनरेट करें।",
-    "disabled": "स्वागत इमेज कॉन्फ़िगर करने के लिए ऊपर टॉगल सक्रिय करें।"
+    "description": "जब कोई सदस्य शामिल हो तो उनके अवतार के साथ एक कस्टम इमेज कार्ड जनरेट करें।"
   },
   "farewell": {
     "title": "विदाई संदेश",
-    "description": "जब कोई सदस्य सर्वर छोड़े तो एक संदेश भेजें।",
-    "channelLabel": "विदाई चैनल ID",
-    "channelPlaceholder": "चैनल ID..."
+    "description": "जब कोई सदस्य सर्वर छोड़े तो एक संदेश भेजें।"
   },
   "farewellImage": {
     "title": "विदाई इमेज",
-    "description": "जब कोई सदस्य जाए तो एक कस्टम विदाई कार्ड जनरेट करें।",
-    "disabled": "विदाई इमेज कॉन्फ़िगर करने के लिए ऊपर टॉगल सक्रिय करें।"
+    "description": "जब कोई सदस्य जाए तो एक कस्टम विदाई कार्ड जनरेट करें।"
   },
   "dm": {
     "title": "स्वागत DM",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "ऑटो-रोल",
-    "description": "नए सदस्यों को शामिल होने पर स्वचालित रूप से रोल असाइन करें। बॉट बाहर रखे गए हैं। बॉट का रोल यहां सूचीबद्ध रोल से ऊपर होना चाहिए।",
-    "label": "रोल ID (कॉमा-सेपरेटेड)",
-    "placeholder": "123456789, 987654321"
+    "description": "नए सदस्यों को शामिल होने पर स्वचालित रूप से रोल असाइन करें। बॉट बाहर रखे गए हैं। बॉट का रोल यहां सूचीबद्ध रोल से ऊपर होना चाहिए।"
   },
   "embed": {
     "title": "शीर्षक",
@@ -51,23 +42,13 @@
     "thumbnail": "थंबनेल URL",
     "image": "इमेज URL",
     "variables": "वेरिएबल:",
-    "titlePlaceholder": "Welcome to {server}!",
-    "descriptionPlaceholder": "Hey {user}, welcome to **{server}**! You are member #{membercount}.",
-    "footerPlaceholder": "Footer text..."
-  },
-  "saveChanges": "परिवर्तन सहेजें",
-  "saving": "सहेजा जा रहा है...",
-  "sendTest": "टेस्ट संदेश भेजें",
-  "sending": "भेजा जा रहा है...",
-  "toast": {
-    "saved": "स्वागत कॉन्फ़िगरेशन सहेजा गया",
-    "saveFailed": "कॉन्फ़िगरेशन सहेजने में विफल",
-    "testSent": "टेस्ट संदेश भेजा गया",
-    "testFailed": "टेस्ट संदेश भेजने में विफल"
+    "titlePlaceholder": "{server} में आपका स्वागत है!",
+    "descriptionPlaceholder": "नमस्ते {user}, **{server}** में आपका स्वागत है! आप सदस्य #{membercount} हैं।",
+    "footerPlaceholder": "फ़ुटर टेक्स्ट..."
   },
   "defaults": {
-    "welcomeSubtitle": "Welcome to {server}!",
-    "farewellSubtitle": "Goodbye, {user.name}!"
+    "welcomeSubtitle": "{server} में आपका स्वागत है!",
+    "farewellSubtitle": "अलविदा, {user.name}!"
   },
   "messageStyle": {
     "label": "संदेश शैली",
@@ -79,79 +60,94 @@
     "contentPlaceholder": "{user}, {server} में आपका स्वागत है!"
   },
   "imageEditor": {
-    "livePreview": "Live Preview",
-    "previewAlt": "{{type}} image preview",
-    "generatingPreview": "Generating preview...",
-    "previewPlaceholder": "Preview will appear here",
-    "template": "Template",
+    "livePreview": "लाइव प्रीव्यू",
+    "generatingPreview": "प्रीव्यू बनाया जा रहा है...",
+    "previewPlaceholder": "प्रीव्यू यहां दिखाई देगा",
+    "previewFailedHint": "प्रीव्यू नहीं दिखाया जा सका। रीफ़्रेश करके या मोड बदलकर देखें।",
+    "clientMode": "तुरंत",
+    "serverMode": "सर्वर",
+    "switchToServer": "सर्वर प्रीव्यू पर जाएं",
+    "switchToClient": "तुरंत प्रीव्यू पर जाएं",
+    "template": "टेम्पलेट",
     "background": {
-      "title": "Background",
-      "solidColor": "Solid Color",
-      "gradient": "Gradient",
-      "customImage": "Custom Image",
-      "colorPicker": "Background color picker",
-      "colorHex": "Background color hex value",
-      "uploadImage": "Upload background image",
-      "upload": "Upload Image",
-      "uploading": "Uploading...",
-      "set": "Background set",
-      "fileHint": "JPG, PNG, or WebP. Max 3 MB."
+      "title": "बैकग्राउंड",
+      "solidColor": "एक ही रंग",
+      "gradient": "ग्रेडिएंट",
+      "customImage": "कस्टम इमेज",
+      "colorPicker": "बैकग्राउंड रंग चयनकर्ता",
+      "colorHex": "बैकग्राउंड रंग का hex मान",
+      "uploadImage": "बैकग्राउंड इमेज अपलोड करें",
+      "upload": "इमेज अपलोड करें",
+      "uploading": "अपलोड हो रहा है...",
+      "set": "बैकग्राउंड सेट है",
+      "fileHint": "JPG, PNG या WebP। अधिकतम 3 MB।"
     },
     "overlay": {
-      "title": "Overlay Darkening",
-      "opacity": "Opacity"
+      "title": "बैकग्राउंड गहरा करें",
+      "opacity": "अपारदर्शिता"
     },
     "avatar": {
-      "title": "Avatar",
-      "shape": "Shape",
-      "shapeCircle": "Circle",
-      "shapeRounded": "Rounded Square",
-      "shapeSquare": "Square",
-      "borderWidth": "Border Width",
-      "borderColor": "Border Color",
-      "borderColorPicker": "Avatar border color picker",
-      "borderColorHex": "Avatar border color hex value",
-      "glowEffect": "Glow Effect",
-      "glowColorPicker": "Avatar glow color picker",
-      "glowColorHex": "Avatar glow color hex value"
+      "title": "अवतार",
+      "shape": "आकार",
+      "shapeCircle": "गोल",
+      "shapeRounded": "गोल कोनों वाला वर्ग",
+      "shapeSquare": "वर्ग",
+      "borderWidth": "बॉर्डर की मोटाई",
+      "borderColor": "बॉर्डर का रंग",
+      "borderColorPicker": "अवतार बॉर्डर रंग चयनकर्ता",
+      "borderColorHex": "अवतार बॉर्डर रंग का hex मान",
+      "glowEffect": "ग्लो इफ़ेक्ट",
+      "glowColorPicker": "अवतार ग्लो रंग चयनकर्ता",
+      "glowColorHex": "अवतार ग्लो रंग का hex मान"
     },
     "typography": {
-      "title": "Typography",
-      "titleSection": "Title (Username)",
-      "subtitleSection": "Subtitle (Custom Text)",
-      "font": "Font",
-      "color": "Color",
-      "size": "Size",
-      "text": "Text",
-      "titleColorPicker": "Title color picker",
-      "titleColorHex": "Title color hex value",
-      "subtitleColorPicker": "Subtitle color picker",
-      "subtitleColorHex": "Subtitle color hex value",
-      "subtitlePlaceholder": "Welcome to {server}!",
-      "subtitleVariables": "Variables: {user.name} {server} {membercount}"
+      "title": "टाइपोग्राफ़ी",
+      "titleSection": "शीर्षक (यूज़रनेम)",
+      "subtitleSection": "उपशीर्षक (कस्टम टेक्स्ट)",
+      "font": "फ़ॉन्ट",
+      "color": "रंग",
+      "size": "साइज़",
+      "text": "टेक्स्ट",
+      "titleColorPicker": "शीर्षक रंग चयनकर्ता",
+      "titleColorHex": "शीर्षक रंग का hex मान",
+      "subtitleColorPicker": "उपशीर्षक रंग चयनकर्ता",
+      "subtitleColorHex": "उपशीर्षक रंग का hex मान",
+      "subtitlePlaceholder": "{server} में आपका स्वागत है!",
+      "subtitleVariables": "वेरिएबल: {user.name} {server} {membercount}"
     },
     "accent": {
-      "title": "Accent Color",
-      "colorPicker": "Accent color picker",
-      "colorHex": "Accent color hex value",
-      "hint": "Used for decorations, borders, and template accents."
+      "title": "एक्सेंट रंग",
+      "colorPicker": "एक्सेंट रंग चयनकर्ता",
+      "colorHex": "एक्सेंट रंग का hex मान",
+      "hint": "सजावट, बॉर्डर और टेम्पलेट के एक्सेंट के लिए इस्तेमाल होता है।"
     },
     "delivery": {
-      "title": "Delivery Mode",
-      "with": "With embed message",
-      "before": "Before embed message",
-      "only": "Image only (no embed)"
+      "title": "भेजने का तरीका",
+      "with": "embed संदेश के साथ",
+      "before": "embed संदेश से पहले",
+      "only": "केवल इमेज (embed नहीं)"
     },
     "toast": {
-      "imageTooLarge": "Background image must be under 3 MB",
-      "uploaded": "Background uploaded",
-      "uploadFailed": "Failed to upload background",
-      "previewFailed": "Failed to generate preview"
+      "imageTooLarge": "बैकग्राउंड इमेज 3 MB से कम होनी चाहिए",
+      "uploaded": "बैकग्राउंड अपलोड किया गया",
+      "uploadFailed": "बैकग्राउंड अपलोड करने में विफल",
+      "previewFailed": "प्रीव्यू बनाने में विफल"
     },
-    "previewFailedHint": "Preview failed to render. Try refreshing or switching modes.",
-    "clientMode": "Instant",
-    "serverMode": "Server",
-    "switchToServer": "Switch to server preview",
-    "switchToClient": "Switch to instant preview"
+    "templates": {
+      "aurora": "हल्की चमक के साथ सपनीले ग्रेडिएंट। अलौकिक और माहौल भरा।",
+      "elegant": "पतले बॉर्डर और हल्की विभाजक रेखाओं वाला सुरुचिपूर्ण लेआउट। प्रीमियम और शालीन।",
+      "horizon": "दो हिस्सों वाला चौड़ा लेआउट, बाईं ओर अवतार और दाईं ओर टेक्स्ट। आधुनिक और संतुलित।",
+      "minimal": "छोटे अवतार और कम टेक्स्ट के साथ बेहद साफ़-सुथरा। बैकग्राउंड को उभरने देता है।",
+      "neon": "साइबरपंक से प्रेरित, नियॉन रंगों और ग्लो इफ़ेक्ट के साथ। गेमिंग सर्वर के लिए बना।",
+      "starter": "बीच में सजा क्लासिक लेआउट। साफ़-सुथरा और हर सर्वर के लिए उपयुक्त।"
+    }
+  },
+  "sendTest": "टेस्ट संदेश भेजें",
+  "sending": "भेजा जा रहा है...",
+  "toast": {
+    "saved": "स्वागत कॉन्फ़िगरेशन सहेजा गया",
+    "saveFailed": "कॉन्फ़िगरेशन सहेजने में विफल",
+    "testSent": "टेस्ट संदेश भेजा गया",
+    "testFailed": "टेस्ट संदेश भेजने में विफल"
   }
 }

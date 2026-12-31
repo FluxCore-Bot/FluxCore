@@ -3,8 +3,7 @@
   "subtitle": "設定可能なスケジュールで定期的に自動投稿されるメッセージを作成します。",
   "stats": {
     "totalMessages": "メッセージ総数",
-    "active": "アクティブ",
-    "inactive": "非アクティブ"
+    "active": "アクティブ"
   },
   "table": {
     "name": "名前",

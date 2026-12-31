@@ -7,28 +7,19 @@
     "executions": "Kørsler",
     "successRate": "Succesrate"
   },
-  "errorsInLast24h": "{{count}} fejl de sidste 24t",
-  "errorsInLast24h_other": "{{count}} fejl de sidste 24t",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "Seneste aktivitet",
+    "viewAllLogs": "Se alle logfiler",
+    "empty": "Ingen aktivitet registreret endnu"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "Hyppigste hændelser",
+    "empty": "Ingen hændelsesdata endnu"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "Kørsler over tid",
+    "success": "Lykkedes",
+    "errors": "Fejl"
   },
   "attention": {
     "title": "Kræver opmærksomhed",

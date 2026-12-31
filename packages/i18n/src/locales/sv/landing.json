@@ -49,7 +49,7 @@
     },
     "welcome": {
       "title": "Välkommen & farväl",
-      "description": "Konfigurera välkomst- och farväl meddelanden, bilder och autoroller."
+      "description": "Konfigurera välkomst- och farvälmeddelanden, bilder och autoroller."
     },
     "roles": {
       "title": "Rollpaneler",
@@ -76,11 +76,7 @@
     "brand": "FluxCore",
     "copyright": "© {{year}} FluxCore",
     "links": {
-      "documentation": "Dokumentation",
-      "support": "Support",
-      "privacy": "Integritetspolicy",
-      "api": "API",
-      "github": "GitHub"
+      "documentation": "Dokumentation"
     }
   }
 }

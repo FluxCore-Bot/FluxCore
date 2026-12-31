@@ -5,7 +5,6 @@
     "totalSuggestions": "提案総数",
     "systemStatus": "システムステータス",
     "channel": {
-      "configured": "チャンネル設定済み",
       "notSet": "チャンネル未設定"
     }
   },
@@ -19,8 +18,7 @@
     "pending": "保留中",
     "approved": "承認済み",
     "rejected": "却下",
-    "implemented": "実装済み",
-    "considered": "検討中"
+    "implemented": "実装済み"
   },
   "table": {
     "id": "ID",
@@ -40,8 +38,6 @@
   "settings": {
     "channel": "提案チャンネル",
     "channelDesc": "提案が投票のために投稿されるチャンネル。",
-    "voteEmojis": "投票絵文字",
-    "voteEmojisDesc": "賛成・反対のリアクションに使用する絵文字。",
     "autoThread": "自動スレッド作成",
     "autoThreadDesc": "新しい提案ごとに自動的にディスカッションスレッドを作成します。",
     "dmOnStatusChange": "ステータス変更時にDM送信",

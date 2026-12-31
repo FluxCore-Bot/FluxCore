@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "Configurare Starboard",
-    "description": "Configurează când și unde sunt postate mesajele cu stele.",
     "channelId": "Canal Starboard",
     "channelIdDesc": "Canalul unde sunt postate mesajele cu stele.",
     "starEmoji": "Emoji Stea",
@@ -27,7 +26,7 @@
       "stars": "Stele",
       "channel": "Canal",
       "date": "Dată",
-      "author": "Author"
+      "author": "Autor"
     },
     "noMessages": "Nu există mesaje cu stele încă."
   },

@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "Tableau de bord FluxCore"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Serveur"
   },
   "actions": {
-    "undo": "Annuler",
     "save": "Enregistrer",
     "cancel": "Annuler",
     "delete": "Supprimer",
@@ -58,21 +56,18 @@
     "submit": "Soumettre",
     "loading": "Chargement...",
     "retry": "Réessayer",
+    "undo": "Annuler",
     "openInDiscord": "Ouvrir dans Discord"
   },
   "labels": {
     "enabled": "Activé",
     "disabled": "Désactivé",
     "active": "Actif",
-    "inactive": "Inactif",
     "none": "Aucun",
     "all": "Tous",
-    "custom": "Personnalisé",
-    "default": "Par défaut",
     "required": "Requis",
     "optional": "Optionnel",
     "name": "Nom",
-    "description": "Description",
     "type": "Type",
     "status": "Statut",
     "channel": "Salon",
@@ -80,35 +75,33 @@
     "role": "Rôle",
     "roles": "Rôles",
     "member": "Membre",
-    "users": "Utilisateurs",
-    "conditions": "Conditions",
     "duration": "Durée",
     "reason": "Raison",
     "language": "Langue",
-    "limit": "Limite",
     "options": "Options"
   },
   "form": {
     "selectChannel": "Sélectionner un salon...",
     "selectRole": "Sélectionner un rôle...",
     "select": "Sélectionner...",
+    "search": "Rechercher...",
+    "noResults": "Aucun résultat",
     "saving": "Enregistrement...",
-    "saveSettings": "Enregistrer les paramètres",
-    "previous": "Précédent",
-    "next": "Suivant",
     "invalidJson": "JSON non valide — un objet de valeurs texte est attendu",
     "fieldRequired": "{{field}} est obligatoire",
+    "removeItem": "Retirer {{label}}",
+    "selectedCount_one": "{{count}} sélectionné",
+    "selectedCount_other": "{{count}} sélectionnés",
+    "selectedCount_many": "{{count}} sélectionnés",
+    "loading": "Chargement...",
     "numberRange": "Saisissez un nombre de {{min}} à {{max}}."
   },
   "pagination": {
     "previous": "Précédent",
     "next": "Suivant",
-    "page": "Page {{page}} sur {{total}}",
-    "showing": "Affichage de {{from}} à {{to}} sur {{total}} résultats",
-    "showingPage": "Page {{page}} sur {{total}} ({{count}} au total)"
+    "page": "Page {{page}} sur {{total}}"
   },
   "header": {
-    "settings": "Paramètres",
     "logout": "Déconnexion",
     "toggleSidebar": "Afficher/masquer la barre latérale",
     "refreshData": "Actualiser les données Discord"
@@ -120,31 +113,23 @@
   },
   "empty": {
     "noData": "Aucune donnée disponible",
-    "noResults": "Aucun résultat trouvé",
-    "noItems": "Aucun élément pour l'instant"
+    "noResults": "Aucun résultat trouvé"
   },
   "time": {
-    "seconds": "secondes",
     "minutes": "minutes",
     "hours": "heures",
     "days": "jours",
-    "ago": "il y a {{time}}",
-    "in": "dans {{time}}",
     "weeks": "semaines"
   },
   "confirm": {
-    "title": "Êtes-vous sûr ?",
     "deleteTitle": "Confirmer la suppression",
     "deleteMessage": "Cette action est irréversible.",
     "unsavedChanges": "Vous avez des modifications non enregistrées. Êtes-vous sûr de vouloir quitter ?"
   },
   "accessibility": {
     "skipToContent": "Aller au contenu principal",
-    "loading": "Chargement du contenu",
-    "loaded": "Contenu chargé",
     "error": "Une erreur est survenue",
-    "menuOpen": "Le menu est ouvert",
-    "menuClosed": "Le menu est fermé"
+    "notifications": "Notifications"
   },
   "language": {
     "searchPlaceholder": "Rechercher des langues...",
@@ -156,8 +141,11 @@
     "noMatches": "Aucun résultat",
     "unknown": "Variable inconnue {{token}}",
     "didYouMean": "vouliez-vous dire {{suggestion}} ?",
-    "preview": "Aperçu",
-    "notAvailable": "{{token}} n'est pas disponible pour {{event}}"
+    "results_one": "{{count}} variable disponible",
+    "results_other": "{{count}} variables disponibles",
+    "results_many": "{{count}} variables disponibles",
+    "hintSr": "Saisissez une accolade ouvrante pour parcourir les variables disponibles",
+    "errorsLabel": "Erreurs de variables"
   },
   "variables": {
     "user": "Mentionne l'utilisateur",

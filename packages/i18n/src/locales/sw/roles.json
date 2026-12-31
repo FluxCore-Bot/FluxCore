@@ -40,16 +40,12 @@
     "createPanel": "Unda Paneli",
     "editPanel": "Hariri Paneli"
   },
-  "panelList": {
-    "title": "Paneli Zote"
-  },
   "form": {
     "name": "Jina",
     "namePlaceholder": "mf. Majukumu ya Rangi",
     "type": "Aina",
     "mode": "Hali",
     "channel": "Chaneli",
-    "channelPlaceholder": "Chagua chaneli",
     "minRoles": "Majukumu ya Chini",
     "minRolesPlaceholder": "0",
     "maxRoles": "Majukumu ya Juu",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Jukumu",
-    "rolePlaceholder": "Chagua jukumu",
     "label": "Lebo",
-    "labelPlaceholder": "Lebo ya kitufe",
     "emoji": "Emoji",
-    "emojiPlaceholder": "mf. nyota",
     "description": "Maelezo",
-    "descriptionPlaceholder": "Maelezo ya chaguo",
     "style": "Mtindo"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Hakiki ya Moja kwa Moja",
-    "description": "Hakiki jinsi paneli zako zitaonekana kwenye Discord.",
-    "selectRoles": "Chagua majukumu...",
-    "noPreview": "Hakuna paneli za kuhakiki."
+    "selectRoles": "Chagua majukumu..."
   },
   "empty": "Hakuna paneli za majukumu zilizotengenezwa bado. Bofya \"Unda Paneli\" ili kuanza.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Chagua jukumu kwa kila ingizo."
   },
   "loading": "Inapakia paneli...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Una uhakika unataka kufuta paneli hii ya majukumu? Kitendo hiki hakiwezi kutenduliwa."
 }

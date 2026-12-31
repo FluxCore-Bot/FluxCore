@@ -40,16 +40,12 @@
     "createPanel": "Opprett panel",
     "editPanel": "Rediger panel"
   },
-  "panelList": {
-    "title": "Alle paneler"
-  },
   "form": {
     "name": "Navn",
     "namePlaceholder": "f.eks. Fargeroller",
     "type": "Type",
     "mode": "Modus",
     "channel": "Kanal",
-    "channelPlaceholder": "Velg kanal",
     "minRoles": "Minimumsroller",
     "minRolesPlaceholder": "0",
     "maxRoles": "Maksimumsroller",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Rolle",
-    "rolePlaceholder": "Velg rolle",
     "label": "Etikett",
-    "labelPlaceholder": "Knappetikett",
     "emoji": "Emoji",
-    "emojiPlaceholder": "f.eks. star",
     "description": "Beskrivelse",
-    "descriptionPlaceholder": "Alternativbeskrivelse",
     "style": "Stil"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Live forhåndsvisning",
-    "description": "Forhåndsvis hvordan panelene dine vil se ut i Discord.",
-    "selectRoles": "Velg roller...",
-    "noPreview": "Ingen paneler å forhåndsvise."
+    "selectRoles": "Velg roller..."
   },
   "empty": "Ingen rollepaneler opprettet ennå. Klikk \"Opprett panel\" for å komme i gang.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Velg en rolle for hver oppføring."
   },
   "loading": "Laster paneler...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Er du sikker på at du vil slette dette rollepanelet? Denne handlingen kan ikke angres."
 }

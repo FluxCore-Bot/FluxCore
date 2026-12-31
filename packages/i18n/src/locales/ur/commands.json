@@ -18,7 +18,7 @@
     "status": "اسٹیٹس"
   },
   "triggerTypes": {
-    "command": "!command",
+    "command": "!کمانڈ",
     "keyword": "کلیدی لفظ",
     "startsWith": "اس سے شروع ہو",
     "regex": "Regex",
@@ -37,9 +37,7 @@
     "response": "جواب",
     "message": "پیغام",
     "embedTitle": "Embed کا عنوان",
-    "embedDescription": "Embed کی تفصیل",
-    "color": "رنگ",
-    "footer": "فٹر"
+    "embedDescription": "Embed کی تفصیل"
   },
   "options": {
     "cooldown": "کول ڈاؤن (سیکنڈ)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "پابندیاں",
     "allowedChannels": "مجاز چینلز (خالی = تمام)",
-    "allowedRoles": "مجاز رولز (خالی = سب)",
-    "addChannel": "چینل شامل کریں",
-    "addRole": "رول شامل کریں"
+    "allowedRoles": "مجاز رولز (خالی = سب)"
   },
   "actions": {
     "create": "بنائیں",
@@ -66,12 +62,9 @@
     "removeRole": "رول ہٹائیں"
   },
   "actionsSection": {
-    "title": "ایکشنز ({{count}}/5)",
-    "noActions": "کوئی ایکشن ترتیب نہیں دیا گیا۔ یہ کمانڈ کیا کرتی ہے، اس کے لیے ایک ایکشن شامل کریں۔",
-    "maxActions": "فی کمانڈ زیادہ سے زیادہ 5 ایکشنز"
+    "title": "ایکشنز ({{count}}/5)"
   },
   "variables": {
-    "title": "ٹیمپلیٹ ویری ایبلز",
     "description": "ان ویری ایبلز کو اپنے کمانڈ جوابات میں استعمال کریں۔ کمانڈ چلنے پر یہ اصل اقدار سے بدل دیے جائیں گے۔",
     "table": {
       "variable": "ویری ایبل",
@@ -101,8 +94,6 @@
   "empty": "ابھی تک کوئی کسٹم کمانڈ نہیں بنائی گئی۔",
   "loading": "کمانڈز لوڈ ہو رہی ہیں...",
   "badge": {
-    "active": "فعال",
-    "disabled": "غیر فعال",
     "text": "ٹیکسٹ",
     "embed": "Embed"
   },

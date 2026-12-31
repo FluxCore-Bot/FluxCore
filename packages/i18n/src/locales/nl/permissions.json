@@ -1,6 +1,6 @@
 {
   "title": "Rollen & Rechten",
-  "subtitle": "Bepaal wie toegang heeft tot en elk dashboardmodule kan beheren.",
+  "subtitle": "Bepaal wie toegang heeft tot en elke dashboardmodule kan beheren.",
   "actions": {
     "createRole": "Rol aanmaken"
   },
@@ -13,9 +13,6 @@
     "enableTitle": "Het rechtensysteem inschakelen?",
     "enableDesc": "Iedereen behalve de servereigenaar kan dan alleen bereiken wat zijn dashboardrollen toestaan. Mensen zonder rol verliezen toegang totdat ze er een krijgen."
   },
-  "warning": {
-    "disabled": "Het rechtensysteem is uitgeschakeld. Alle dashboardbeheerders hebben momenteel volledige toegang. Schakel het hierboven in om gedetailleerde rechten af te dwingen."
-  },
   "tabs": {
     "roles": "Rollen",
     "auditLog": "Auditlogboek"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Dashboardrollen",
     "empty": "Nog geen rollen aangemaakt.",
-    "selectHint": "Selecteer een rol om te bewerken of maak een nieuwe aan.",
     "default": "Standaard",
-    "name": "Naam",
-    "members": "Leden",
-    "permissions": "Rechten",
-    "edit": "Bewerken",
     "delete": "Verwijderen"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Rol \"{{name}}\" aangemaakt"
   },
   "roleEditor": {
-    "memberCount": "{{count}} lid",
-    "memberCount_plural": "{{count}} leden",
     "name": "Rolnaam",
     "color": "Kleur",
     "defaultRole": "Standaardrol",
     "permissions": "Rechten",
     "allBadge": "Alle",
-    "discordRoles": "Discord-rollen",
     "permissionLabel": "{{resource}} {{action}}",
     "registryError": "De machtigingenlijst kon niet worden geladen. Probeer de pagina te vernieuwen.",
     "registryEmpty": "Er zijn nog geen machtigingen beschikbaar om toe te wijzen.",
@@ -63,14 +52,6 @@
       "assignedBy": "Toegevoegd door {{name}} op {{date}}",
       "removeAria": "Verwijder {{name}} uit deze rol"
     }
-  },
-  "roleForm": {
-    "name": "Rolnaam",
-    "discordRoles": "Discord-rollen",
-    "permissions": "Rechten",
-    "create": "Rol aanmaken",
-    "update": "Rol bijwerken",
-    "cancel": "Annuleren"
   },
   "createDialog": {
     "title": "Dashboardrol aanmaken",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "Rol \"{{name}}\" verwijderen?",
-    "deleteMessage": "Hierdoor wordt de rol verwijderd en alle leden gedeblokkeerd. Deze actie kan niet ongedaan worden gemaakt.",
-    "deleteRole": "Weet je zeker dat je deze rol wilt verwijderen? Leden verliezen hun toegewezen rechten."
-  },
-  "saveButton": {
-    "saving": "Opslaan...",
-    "save": "Wijzigingen opslaan"
+    "deleteMessage": "Hierdoor wordt de rol verwijderd en alle leden gedeblokkeerd. Deze actie kan niet ongedaan worden gemaakt."
   },
   "deleteButton": {
-    "deleting": "Verwijderen...",
     "delete": "Verwijderen"
   },
   "createButton": {
-    "creating": "Aanmaken...",
     "create": "Aanmaken"
   },
   "loading": "Rechten laden...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Geen toegang",
+    "deniedMessage": "Je hebt geen toestemming om <1>{{module}}</1> te openen.",
+    "requiredPermission": "Vereist recht:",
+    "yourRoles": "Jouw rollen:",
+    "contactOwner": "Vraag de servereigenaar om toegang."
   }
 }

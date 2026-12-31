@@ -3,8 +3,7 @@
   "subtitle": "멤버 경고를 추적 및 관리하고 자동 에스컬레이션을 설정합니다.",
   "stats": {
     "totalWarnings": "총 경고",
-    "escalationRules": "에스컬레이션 규칙",
-    "dmOnWarn": "경고 시 DM"
+    "escalationRules": "에스컬레이션 규칙"
   },
   "tabs": {
     "warnings": "경고 로그",
@@ -18,7 +17,6 @@
     "reason": "사유",
     "date": "날짜"
   },
-  "filter": {},
   "pagination": {
     "previous": "이전",
     "next": "다음",
@@ -63,9 +61,8 @@
     "requireReason": "사유 필수",
     "requireReasonDesc": "관리자가 경고 시 사유를 입력하도록 요구합니다."
   },
-  "noWarningsDesc": "No warnings have been issued yet",
-  "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "noWarningsDesc": "아직 부여된 경고가 없습니다",
+  "confirmDelete": "이 항목을 삭제하시겠습니까? 이 작업은 되돌릴 수 없습니다.",
   "deleteTitle": "경고 #{{id}}을(를) 삭제할까요?",
   "deleteAll": "경고 {{total}}개 모두 삭제",
   "deleteAllTitle": "{{name}}의 경고 {{total}}개를 모두 삭제할까요?",

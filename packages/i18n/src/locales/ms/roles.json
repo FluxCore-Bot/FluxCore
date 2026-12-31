@@ -20,10 +20,10 @@
   "panelTypes": {
     "reaction": "Reaksi",
     "button": "Butang",
-    "dropdown": "Dropdown"
+    "dropdown": "Menu Lungsur"
   },
   "panelModes": {
-    "toggle": "Toggle",
+    "toggle": "Togol",
     "unique": "Unik",
     "verify": "Sahkan"
   },
@@ -38,10 +38,7 @@
   },
   "dialog": {
     "createPanel": "Cipta Panel",
-    "editPanel": "Edit Panel"
-  },
-  "panelList": {
-    "title": "Semua Panel"
+    "editPanel": "Sunting Panel"
   },
   "form": {
     "name": "Nama",
@@ -49,7 +46,6 @@
     "type": "Jenis",
     "mode": "Mod",
     "channel": "Saluran",
-    "channelPlaceholder": "Pilih saluran",
     "minRoles": "Min Peranan",
     "minRolesPlaceholder": "0",
     "maxRoles": "Maks Peranan",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Peranan",
-    "rolePlaceholder": "Pilih peranan",
     "label": "Label",
-    "labelPlaceholder": "Label butang",
     "emoji": "Emoji",
-    "emojiPlaceholder": "cth. bintang",
     "description": "Penerangan",
-    "descriptionPlaceholder": "Penerangan pilihan",
     "style": "Gaya"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Pratonton Langsung",
-    "description": "Pratonton bagaimana panel anda akan kelihatan di Discord.",
-    "selectRoles": "Pilih peranan...",
-    "noPreview": "Tiada panel untuk dipratonton."
+    "selectRoles": "Pilih peranan..."
   },
   "empty": "Belum ada panel peranan yang dicipta. Klik \"Cipta Panel\" untuk bermula.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Pilih peranan untuk setiap entri."
   },
   "loading": "Memuatkan panel...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Adakah anda pasti mahu memadam panel peranan ini? Tindakan ini tidak boleh dibuat asal."
 }

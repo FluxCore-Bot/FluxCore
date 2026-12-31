@@ -1,25 +1,16 @@
 {
   "auth": {
     "notAuthenticated": "Autentifikatu gabe",
-    "sessionExpired": "Saioa iraungi da",
-    "missingCode": "Kode-parametroa falta da",
-    "tokenExchangeFailed": "Token-trukaketa huts egin du",
-    "failedToFetchUser": "Ezin izan da erabiltzaile-informazioa eskuratu"
+    "sessionExpired": "Saioa iraungi da"
   },
   "permissions": {
     "noGuildPermission": "Ez duzu baimen hau zerbitzari honetarako",
     "botNotInGuild": "Bot-a ez dago zerbitzari honetan",
     "insufficientPermissions": "Baimen nahikorik ez",
-    "permissionsNotResolved": "Baimenak ez dira ebatzi",
-    "requiresPermission": "Ekintza honek \"{{permission}}\" baimena behar du"
+    "permissionsNotResolved": "Baimenak ez dira ebatzi"
   },
   "validation": {
-    "invalidInput": "Sarrera baliogabea",
-    "missingField": "Beharrezko eremua falta da: {{field}}",
     "invalidFormat": "Formatu baliogabea {{field}} eremurako",
-    "tooLong": "{{field}} gehieneko luzera gainditzen du, {{max}} karaktere",
-    "tooShort": "{{field}} gutxienez {{min}} karaktere izan behar ditu",
-    "outOfRange": "{{field}} {{min}} eta {{max}} artean egon behar du",
     "emptyMessage": "Idatzi zerbait lehenbizi. Ezin da mezu hutsik bidali."
   },
   "resources": {
@@ -31,12 +22,7 @@
     "deleteFailed": "Ezin izan da {{resource}} ezabatu"
   },
   "server": {
-    "internalError": "Zerbitzariaren barne-errorea",
-    "serviceUnavailable": "Zerbitzua aldi baterako ez dago eskuragarri",
     "rateLimited": "Eskaera gehiegi. Mesedez, saiatu beranduago berriro."
-  },
-  "csrf": {
-    "invalidToken": "CSRF token baliogabea edo falta da"
   },
   "bot": {
     "unreachable": "Botak ez du erantzun. Begiratu Discord eta saiatu berriro.",

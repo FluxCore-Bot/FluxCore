@@ -37,9 +37,7 @@
     "response": "Resposta",
     "message": "Mensagem",
     "embedTitle": "Titulo do embed",
-    "embedDescription": "Descricao do embed",
-    "color": "Cor",
-    "footer": "Rodape"
+    "embedDescription": "Descricao do embed"
   },
   "options": {
     "cooldown": "Tempo de espera (segundos)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Restricoes",
     "allowedChannels": "Canais permitidos (vazio = todos)",
-    "allowedRoles": "Cargos permitidos (vazio = todos)",
-    "addChannel": "Adicionar canal",
-    "addRole": "Adicionar cargo"
+    "allowedRoles": "Cargos permitidos (vazio = todos)"
   },
   "actions": {
     "create": "Criar",
@@ -66,12 +62,9 @@
     "removeRole": "Remover cargo"
   },
   "actionsSection": {
-    "title": "Acoes ({{count}}/5)",
-    "noActions": "Nenhuma acao configurada. Adicione uma acao para definir o que este comando faz.",
-    "maxActions": "Maximo de 5 acoes por comando"
+    "title": "Acoes ({{count}}/5)"
   },
   "variables": {
-    "title": "Variaveis de modelo",
     "description": "Use estas variaveis nas respostas dos seus comandos. Elas serao substituidas pelos valores reais quando o comando for acionado.",
     "table": {
       "variable": "Variavel",
@@ -101,8 +94,6 @@
   "empty": "Nenhum comando personalizado criado ainda.",
   "loading": "A carregar comandos...",
   "badge": {
-    "active": "Ativo",
-    "disabled": "Desativado",
     "text": "Texto",
     "embed": "Embed"
   },

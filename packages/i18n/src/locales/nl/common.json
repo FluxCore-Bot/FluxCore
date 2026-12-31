@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "FluxCore Dashboard"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Server"
   },
   "actions": {
-    "undo": "Ongedaan maken",
     "save": "Opslaan",
     "cancel": "Annuleren",
     "delete": "Verwijderen",
@@ -58,21 +56,18 @@
     "submit": "Versturen",
     "loading": "Laden...",
     "retry": "Opnieuw proberen",
+    "undo": "Ongedaan maken",
     "openInDiscord": "Openen in Discord"
   },
   "labels": {
     "enabled": "Ingeschakeld",
     "disabled": "Uitgeschakeld",
     "active": "Actief",
-    "inactive": "Inactief",
     "none": "Geen",
     "all": "Alle",
-    "custom": "Aangepast",
-    "default": "Standaard",
     "required": "Verplicht",
     "optional": "Optioneel",
     "name": "Naam",
-    "description": "Beschrijving",
     "type": "Type",
     "status": "Status",
     "channel": "Kanaal",
@@ -80,35 +75,32 @@
     "role": "Rol",
     "roles": "Rollen",
     "member": "Lid",
-    "users": "Gebruikers",
-    "conditions": "Voorwaarden",
     "duration": "Duur",
     "reason": "Reden",
     "language": "Taal",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Opties"
   },
   "form": {
     "selectChannel": "Kanaal selecteren...",
     "selectRole": "Rol selecteren...",
     "select": "Selecteren...",
+    "search": "Zoeken...",
+    "noResults": "Geen resultaten",
     "saving": "Opslaan...",
-    "saveSettings": "Instellingen opslaan",
-    "previous": "Vorige",
-    "next": "Volgende",
     "invalidJson": "Geen geldige JSON — een object met tekstwaarden wordt verwacht",
     "fieldRequired": "{{field}} is verplicht",
+    "removeItem": "{{label}} verwijderen",
+    "selectedCount_one": "{{count}} geselecteerd",
+    "selectedCount_other": "{{count}} geselecteerd",
+    "loading": "Laden...",
     "numberRange": "Voer een getal van {{min}} tot en met {{max}} in."
   },
   "pagination": {
     "previous": "Vorige",
     "next": "Volgende",
-    "page": "Pagina {{page}} van {{total}}",
-    "showing": "{{from}} tot {{to}} van {{total}} resultaten worden weergegeven",
-    "showingPage": "Pagina {{page}} van {{total}} ({{count}} totaal)"
+    "page": "Pagina {{page}} van {{total}}"
   },
   "header": {
-    "settings": "Instellingen",
     "logout": "Uitloggen",
     "toggleSidebar": "Zijbalk in-/uitschakelen",
     "refreshData": "Discord-gegevens vernieuwen"
@@ -120,64 +112,58 @@
   },
   "empty": {
     "noData": "Geen gegevens beschikbaar",
-    "noResults": "Geen resultaten gevonden",
-    "noItems": "Nog geen items"
+    "noResults": "Geen resultaten gevonden"
   },
   "time": {
-    "seconds": "seconden",
     "minutes": "minuten",
     "hours": "uur",
     "days": "dagen",
-    "ago": "{{time}} geleden",
-    "in": "over {{time}}",
-    "weeks": "weeks"
+    "weeks": "weken"
   },
   "confirm": {
-    "title": "Weet je het zeker?",
     "deleteTitle": "Verwijdering bevestigen",
     "deleteMessage": "Deze actie kan niet ongedaan worden gemaakt.",
     "unsavedChanges": "Je hebt niet-opgeslagen wijzigingen. Weet je zeker dat je wilt verlaten?"
   },
   "accessibility": {
     "skipToContent": "Naar hoofdinhoud",
-    "loading": "Inhoud laden",
-    "loaded": "Inhoud geladen",
     "error": "Er is een fout opgetreden",
-    "menuOpen": "Menu is open",
-    "menuClosed": "Menu is gesloten"
+    "notifications": "Meldingen"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Talen zoeken...",
+    "noResults": "Geen taal gevonden"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Variabele invoegen",
+    "search": "Variabelen zoeken…",
+    "noMatches": "Geen overeenkomsten",
+    "unknown": "Onbekende variabele {{token}}",
+    "didYouMean": "bedoelde je {{suggestion}}?",
+    "results_one": "{{count}} variabele beschikbaar",
+    "results_other": "{{count}} variabelen beschikbaar",
+    "hintSr": "Typ een accolade openen om door de beschikbare variabelen te bladeren",
+    "errorsLabel": "Fouten in variabelen"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Vermeldt de gebruiker",
+    "userTag": "De tag van de gebruiker (bijv. naam#0001)",
+    "userName": "De gebruikersnaam van de gebruiker",
+    "userId": "De ID van de gebruiker",
+    "userAvatar": "De avatar-URL van de gebruiker",
+    "server": "De naam van de server",
+    "serverId": "De ID van de server",
+    "memberCount": "Het aantal leden van de server",
+    "serverIcon": "De URL van het serverpictogram",
+    "level": "Het niveau dat het lid heeft bereikt",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "Vermeldt de gebruiker die het commando heeft geactiveerd",
+      "username": "Weergavenaam van de gebruiker",
+      "userId": "Gebruikers-ID",
+      "server": "Servernaam",
+      "channel": "Kanaalvermelding",
+      "channelName": "Kanaalnaam",
+      "memberCount": "Aantal leden van de server"
     }
   },
   "palette": {

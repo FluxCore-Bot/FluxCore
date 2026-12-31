@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "தரவரிசை",
-    "userId": "பயனர் ID",
     "level": "நிலை",
     "xp": "XP",
     "messages": "செய்திகள்",
@@ -42,44 +41,27 @@
     "announceDestDM": "நேரடி செய்தி",
     "announceMessage": "அறிவிப்பு செய்தி",
     "announceMessagePlaceholder": "{user} **நிலை {level}** ஐ அடைந்தார்!",
-    "announceMessageVars": "மாறிகள்: {user}, {level}, {username}",
     "announceDestChannel": "குறிப்பிட்ட சேனல்"
   },
   "roleRewards": {
-    "title": "பங்கு வெகுமதிகள்",
     "description": "உறுப்பினர்கள் குறிப்பிட்ட நிலைகளை அடையும்போது தானாகவே பங்குகளை ஒதுக்கவும்.",
     "addReward": "வெகுமதி சேர்",
     "addRewardTitle": "பங்கு வெகுமதி சேர்",
     "level": "நிலை",
     "levelPrefix": "நிலை {{level}}",
-    "roleId": "பங்கு ID",
     "levelPlaceholder": "எ.கா. 5",
-    "rolePlaceholder": "எ.கா. 123456789",
-    "removeReward": "நீக்கு",
     "noRewards": "பங்கு வெகுமதிகள் எதுவும் கட்டமைக்கப்படவில்லை."
   },
   "exclusions": {
     "title": "XP விலக்குகள்",
-    "description": "XP சம்பாதிக்காத சேனல்கள் மற்றும் பங்குகள்.",
-    "noXpChannels": "XP இல்லா சேனல்கள் (கமா பிரிக்கப்பட்ட ID)",
-    "noXpChannelsPlaceholder": "எ.கா. 123456789, 987654321",
-    "noXpRoles": "XP இல்லா பங்குகள் (கமா பிரிக்கப்பட்ட ID)",
-    "noXpRolesPlaceholder": "எ.கா. 123456789, 987654321",
-    "save": "விலக்குகளை சேமி"
+    "description": "XP சம்பாதிக்காத சேனல்கள் மற்றும் பங்குகள்."
   },
   "multipliers": {
-    "title": "XP பெருக்கிகள்",
     "description": "ஒரு சேனல் அல்லது பங்குக்கு XP பெருக்கிகளை அமைக்கவும். 2 பெருக்கி சம்பாதித்த XP ஐ இரட்டிப்பாக்குகிறது.",
-    "channelMultipliers": "சேனல் பெருக்கிகள்",
-    "roleMultipliers": "பங்கு பெருக்கிகள்",
-    "channelId": "சேனல் ID",
-    "roleId": "பங்கு ID",
     "multiplier": "பெருக்கி",
     "type": "வகை",
     "typeChannel": "சேனல்",
     "typeRole": "பங்கு",
-    "id": "ID",
-    "idPlaceholder": "சேனல் அல்லது பங்கு ID",
     "value": "பெருக்கி",
     "valuePlaceholder": "எ.கா. 2",
     "add": "பெருக்கி சேர்",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "முந்தைய",
-    "next": "அடுத்து",
-    "pageInfo": "பக்கம் {{page}} / {{totalPages}} (மொத்தம் {{total}})"
+    "next": "அடுத்து"
   },
   "loading": "தலைவர் பட்டியல் ஏற்றப்படுகிறது...",
-  "loadingGeneric": "ஏற்றுகிறது...",
   "emptyLeaderboard": "இதுவரை எந்த உறுப்பினரும் XP சம்பாதிக்கவில்லை.",
   "toast": {
     "saved": "நிலை உயர்வு அமைப்புகள் சேமிக்கப்பட்டன",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}ம {{minutes}}நி",
     "voiceTimeMinutesOnly": "{{minutes}}நி"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "இந்தப் பங்கு வெகுமதியை நிச்சயமாக நீக்க விரும்புகிறீர்களா? இந்தச் செயலை மீட்டெடுக்க முடியாது.",
+  "confirmRemoveMultiplier": "இந்த XP பெருக்கியை நிச்சயமாக நீக்க விரும்புகிறீர்களா? இந்தச் செயலை மீட்டெடுக்க முடியாது."
 }

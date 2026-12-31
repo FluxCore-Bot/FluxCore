@@ -40,16 +40,12 @@
     "createPanel": "Создать панель",
     "editPanel": "Редактировать панель"
   },
-  "panelList": {
-    "title": "Все панели"
-  },
   "form": {
     "name": "Название",
     "namePlaceholder": "напр. Цветные роли",
     "type": "Тип",
     "mode": "Режим",
     "channel": "Канал",
-    "channelPlaceholder": "Выберите канал",
     "minRoles": "Мин. ролей",
     "minRolesPlaceholder": "0",
     "maxRoles": "Макс. ролей",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Роль",
-    "rolePlaceholder": "Выберите роль",
     "label": "Метка",
-    "labelPlaceholder": "Текст кнопки",
     "emoji": "Эмодзи",
-    "emojiPlaceholder": "напр. star",
     "description": "Описание",
-    "descriptionPlaceholder": "Описание варианта",
     "style": "Стиль"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Предпросмотр",
-    "description": "Посмотрите, как ваши панели будут выглядеть в Discord.",
-    "selectRoles": "Выберите роли...",
-    "noPreview": "Нет панелей для предпросмотра."
+    "selectRoles": "Выберите роли..."
   },
   "empty": "Панели ролей ещё не созданы. Нажмите «Создать панель», чтобы начать.",
   "toast": {

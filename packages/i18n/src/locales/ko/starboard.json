@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "스타보드 설정",
-    "description": "스타 메시지가 언제 어디에 게시되는지 설정합니다.",
     "channelId": "스타보드 채널",
     "channelIdDesc": "스타 메시지가 게시되는 채널.",
     "starEmoji": "스타 이모지",
@@ -27,7 +26,7 @@
       "stars": "스타 수",
       "channel": "채널",
       "date": "날짜",
-      "author": "Author"
+      "author": "작성자"
     },
     "noMessages": "아직 스타 메시지가 없습니다."
   },

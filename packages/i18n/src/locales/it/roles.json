@@ -40,16 +40,12 @@
     "createPanel": "Crea pannello",
     "editPanel": "Modifica pannello"
   },
-  "panelList": {
-    "title": "Tutti i pannelli"
-  },
   "form": {
     "name": "Nome",
     "namePlaceholder": "es. Ruoli colore",
     "type": "Tipo",
     "mode": "Modalita",
     "channel": "Canale",
-    "channelPlaceholder": "Seleziona canale",
     "minRoles": "Ruoli minimi",
     "minRolesPlaceholder": "0",
     "maxRoles": "Ruoli massimi",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Ruolo",
-    "rolePlaceholder": "Seleziona ruolo",
     "label": "Etichetta",
-    "labelPlaceholder": "Etichetta del pulsante",
     "emoji": "Emoji",
-    "emojiPlaceholder": "es. star",
     "description": "Descrizione",
-    "descriptionPlaceholder": "Descrizione dell'opzione",
     "style": "Stile"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Anteprima dal vivo",
-    "description": "Anteprima di come appariranno i tuoi pannelli in Discord.",
-    "selectRoles": "Seleziona ruoli...",
-    "noPreview": "Nessun pannello da visualizzare."
+    "selectRoles": "Seleziona ruoli..."
   },
   "empty": "Nessun pannello ruoli creato ancora. Clicca su \"Crea pannello\" per iniziare.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Scegli un ruolo per ogni voce."
   },
   "loading": "Caricamento pannelli...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Sei sicuro di voler eliminare questo pannello ruoli? Questa azione non può essere annullata."
 }

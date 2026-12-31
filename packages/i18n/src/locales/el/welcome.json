@@ -1,7 +1,6 @@
 {
   "title": "Καλωσόρισμα & Αποχαιρετισμός",
   "subtitle": "Ρυθμίστε μηνύματα καλωσορίσματος και αποχαιρετισμού, εικόνες και αυτόματους ρόλους.",
-  "loadingSubtitle": "Ρυθμίστε μηνύματα καλωσορίσματος και αποχαιρετισμού για τον server σας.",
   "tabs": {
     "welcome": "Καλωσόρισμα",
     "welcomeImage": "Εικόνα καλωσορίσματος",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "Μήνυμα καλωσορίσματος",
     "description": "Αποστολή προσαρμοσμένου embed όταν ένα νέο μέλος εντάσσεται.",
-    "channelLabel": "ID καναλιού καλωσορίσματος",
-    "channelPlaceholder": "ID καναλιού...",
     "embedBuilder": "Κατασκευαστής embed"
   },
   "welcomeImage": {
     "title": "Εικόνα καλωσορίσματος",
-    "description": "Δημιουργία προσαρμοσμένης κάρτας εικόνας με το avatar του μέλους κατά την είσοδο.",
-    "disabled": "Ενεργοποιήστε την εναλλαγή παραπάνω για να ρυθμίσετε εικόνες καλωσορίσματος."
+    "description": "Δημιουργία προσαρμοσμένης κάρτας εικόνας με το avatar του μέλους κατά την είσοδο."
   },
   "farewell": {
     "title": "Μήνυμα αποχαιρετισμού",
-    "description": "Αποστολή μηνύματος όταν ένα μέλος φεύγει από τον server.",
-    "channelLabel": "ID καναλιού αποχαιρετισμού",
-    "channelPlaceholder": "ID καναλιού..."
+    "description": "Αποστολή μηνύματος όταν ένα μέλος φεύγει από τον server."
   },
   "farewellImage": {
     "title": "Εικόνα αποχαιρετισμού",
-    "description": "Δημιουργία προσαρμοσμένης κάρτας αποχαιρετισμού όταν ένα μέλος φεύγει.",
-    "disabled": "Ενεργοποιήστε την εναλλαγή παραπάνω για να ρυθμίσετε εικόνες αποχαιρετισμού."
+    "description": "Δημιουργία προσαρμοσμένης κάρτας αποχαιρετισμού όταν ένα μέλος φεύγει."
   },
   "dm": {
     "title": "DM καλωσορίσματος",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "Αυτόματος ρόλος",
-    "description": "Αυτόματη ανάθεση ρόλων σε νέα μέλη κατά την είσοδο. Τα bot εξαιρούνται. Το bot πρέπει να έχει υψηλότερο ρόλο από τους ρόλους που αναφέρονται εδώ.",
-    "label": "ID ρόλων (διαχωρισμένα με κόμμα)",
-    "placeholder": "123456789, 987654321"
+    "description": "Αυτόματη ανάθεση ρόλων σε νέα μέλη κατά την είσοδο. Τα bot εξαιρούνται. Το bot πρέπει να έχει υψηλότερο ρόλο από τους ρόλους που αναφέρονται εδώ."
   },
   "embed": {
     "title": "Τίτλος",
@@ -51,23 +42,13 @@
     "thumbnail": "URL μικρογραφίας",
     "image": "URL εικόνας",
     "variables": "Μεταβλητές:",
-    "titlePlaceholder": "Welcome to {server}!",
-    "descriptionPlaceholder": "Hey {user}, welcome to **{server}**! You are member #{membercount}.",
-    "footerPlaceholder": "Footer text..."
-  },
-  "saveChanges": "Αποθήκευση αλλαγών",
-  "saving": "Αποθήκευση...",
-  "sendTest": "Αποστολή δοκιμαστικού μηνύματος",
-  "sending": "Αποστολή...",
-  "toast": {
-    "saved": "Η ρύθμιση καλωσορίσματος αποθηκεύτηκε",
-    "saveFailed": "Αποτυχία αποθήκευσης ρύθμισης",
-    "testSent": "Το δοκιμαστικό μήνυμα εστάλη",
-    "testFailed": "Αποτυχία αποστολής δοκιμαστικού μηνύματος"
+    "titlePlaceholder": "Καλώς όρισες στο {server}!",
+    "descriptionPlaceholder": "Γεια σου {user}, καλώς όρισες στο **{server}**! Είσαι το μέλος #{membercount}.",
+    "footerPlaceholder": "Κείμενο υποσέλιδου..."
   },
   "defaults": {
-    "welcomeSubtitle": "Welcome to {server}!",
-    "farewellSubtitle": "Goodbye, {user.name}!"
+    "welcomeSubtitle": "Καλώς όρισες στο {server}!",
+    "farewellSubtitle": "Αντίο, {user.name}!"
   },
   "messageStyle": {
     "label": "Στυλ μηνύματος",
@@ -79,79 +60,94 @@
     "contentPlaceholder": "Καλώς όρισες, {user}, στο {server}!"
   },
   "imageEditor": {
-    "livePreview": "Live Preview",
-    "previewAlt": "{{type}} image preview",
-    "generatingPreview": "Generating preview...",
-    "previewPlaceholder": "Preview will appear here",
-    "template": "Template",
+    "livePreview": "Ζωντανή προεπισκόπηση",
+    "generatingPreview": "Δημιουργία προεπισκόπησης...",
+    "previewPlaceholder": "Η προεπισκόπηση θα εμφανιστεί εδώ",
+    "previewFailedHint": "Η προεπισκόπηση απέτυχε. Δοκιμάστε ανανέωση ή αλλαγή λειτουργίας.",
+    "clientMode": "Άμεση",
+    "serverMode": "Διακομιστής",
+    "switchToServer": "Εναλλαγή σε προεπισκόπηση διακομιστή",
+    "switchToClient": "Εναλλαγή σε άμεση προεπισκόπηση",
+    "template": "Πρότυπο",
     "background": {
-      "title": "Background",
-      "solidColor": "Solid Color",
-      "gradient": "Gradient",
-      "customImage": "Custom Image",
-      "colorPicker": "Background color picker",
-      "colorHex": "Background color hex value",
-      "uploadImage": "Upload background image",
-      "upload": "Upload Image",
-      "uploading": "Uploading...",
-      "set": "Background set",
-      "fileHint": "JPG, PNG, or WebP. Max 3 MB."
+      "title": "Φόντο",
+      "solidColor": "Συμπαγές χρώμα",
+      "gradient": "Διαβάθμιση",
+      "customImage": "Προσαρμοσμένη εικόνα",
+      "colorPicker": "Επιλογέας χρώματος φόντου",
+      "colorHex": "Τιμή hex χρώματος φόντου",
+      "uploadImage": "Μεταφόρτωση εικόνας φόντου",
+      "upload": "Μεταφόρτωση εικόνας",
+      "uploading": "Μεταφόρτωση...",
+      "set": "Το φόντο ορίστηκε",
+      "fileHint": "JPG, PNG ή WebP. Έως 3 MB."
     },
     "overlay": {
-      "title": "Overlay Darkening",
-      "opacity": "Opacity"
+      "title": "Σκούρα επικάλυψη",
+      "opacity": "Αδιαφάνεια"
     },
     "avatar": {
-      "title": "Avatar",
-      "shape": "Shape",
-      "shapeCircle": "Circle",
-      "shapeRounded": "Rounded Square",
-      "shapeSquare": "Square",
-      "borderWidth": "Border Width",
-      "borderColor": "Border Color",
-      "borderColorPicker": "Avatar border color picker",
-      "borderColorHex": "Avatar border color hex value",
-      "glowEffect": "Glow Effect",
-      "glowColorPicker": "Avatar glow color picker",
-      "glowColorHex": "Avatar glow color hex value"
+      "title": "Εικόνα προφίλ",
+      "shape": "Σχήμα",
+      "shapeCircle": "Κύκλος",
+      "shapeRounded": "Στρογγυλεμένο τετράγωνο",
+      "shapeSquare": "Τετράγωνο",
+      "borderWidth": "Πάχος περιγράμματος",
+      "borderColor": "Χρώμα περιγράμματος",
+      "borderColorPicker": "Επιλογέας χρώματος περιγράμματος εικόνας προφίλ",
+      "borderColorHex": "Τιμή hex χρώματος περιγράμματος εικόνας προφίλ",
+      "glowEffect": "Εφέ λάμψης",
+      "glowColorPicker": "Επιλογέας χρώματος λάμψης εικόνας προφίλ",
+      "glowColorHex": "Τιμή hex χρώματος λάμψης εικόνας προφίλ"
     },
     "typography": {
-      "title": "Typography",
-      "titleSection": "Title (Username)",
-      "subtitleSection": "Subtitle (Custom Text)",
-      "font": "Font",
-      "color": "Color",
-      "size": "Size",
-      "text": "Text",
-      "titleColorPicker": "Title color picker",
-      "titleColorHex": "Title color hex value",
-      "subtitleColorPicker": "Subtitle color picker",
-      "subtitleColorHex": "Subtitle color hex value",
-      "subtitlePlaceholder": "Welcome to {server}!",
-      "subtitleVariables": "Variables: {user.name} {server} {membercount}"
+      "title": "Τυπογραφία",
+      "titleSection": "Τίτλος (όνομα χρήστη)",
+      "subtitleSection": "Υπότιτλος (προσαρμοσμένο κείμενο)",
+      "font": "Γραμματοσειρά",
+      "color": "Χρώμα",
+      "size": "Μέγεθος",
+      "text": "Κείμενο",
+      "titleColorPicker": "Επιλογέας χρώματος τίτλου",
+      "titleColorHex": "Τιμή hex χρώματος τίτλου",
+      "subtitleColorPicker": "Επιλογέας χρώματος υπότιτλου",
+      "subtitleColorHex": "Τιμή hex χρώματος υπότιτλου",
+      "subtitlePlaceholder": "Καλώς όρισες στο {server}!",
+      "subtitleVariables": "Μεταβλητές: {user.name} {server} {membercount}"
     },
     "accent": {
-      "title": "Accent Color",
-      "colorPicker": "Accent color picker",
-      "colorHex": "Accent color hex value",
-      "hint": "Used for decorations, borders, and template accents."
+      "title": "Χρώμα έμφασης",
+      "colorPicker": "Επιλογέας χρώματος έμφασης",
+      "colorHex": "Τιμή hex χρώματος έμφασης",
+      "hint": "Χρησιμοποιείται για διακοσμητικά, περιγράμματα και τονισμένα στοιχεία του προτύπου."
     },
     "delivery": {
-      "title": "Delivery Mode",
-      "with": "With embed message",
-      "before": "Before embed message",
-      "only": "Image only (no embed)"
+      "title": "Τρόπος αποστολής",
+      "with": "Μαζί με το μήνυμα embed",
+      "before": "Πριν από το μήνυμα embed",
+      "only": "Μόνο εικόνα (χωρίς embed)"
     },
     "toast": {
-      "imageTooLarge": "Background image must be under 3 MB",
-      "uploaded": "Background uploaded",
-      "uploadFailed": "Failed to upload background",
-      "previewFailed": "Failed to generate preview"
+      "imageTooLarge": "Η εικόνα φόντου πρέπει να είναι κάτω από 3 MB",
+      "uploaded": "Το φόντο μεταφορτώθηκε",
+      "uploadFailed": "Αποτυχία μεταφόρτωσης φόντου",
+      "previewFailed": "Αποτυχία δημιουργίας προεπισκόπησης"
     },
-    "previewFailedHint": "Preview failed to render. Try refreshing or switching modes.",
-    "clientMode": "Instant",
-    "serverMode": "Server",
-    "switchToServer": "Switch to server preview",
-    "switchToClient": "Switch to instant preview"
+    "templates": {
+      "aurora": "Ονειρικές διαβαθμίσεις με απαλή λάμψη. Αιθέριο και ατμοσφαιρικό.",
+      "elegant": "Κομψή διάταξη με λεπτά περιγράμματα και διακριτικά διαχωριστικά. Πολυτελές και εκλεπτυσμένο.",
+      "horizon": "Οριζόντια διάταξη με την εικόνα προφίλ αριστερά και το κείμενο δεξιά. Μοντέρνο και ισορροπημένο.",
+      "minimal": "Πολύ λιτό, με μικρή εικόνα προφίλ και σύντομο κείμενο. Αναδεικνύει το φόντο.",
+      "neon": "Εμπνευσμένο από το cyberpunk, με νέον πινελιές και εφέ λάμψης. Ιδανικό για gaming διακομιστές.",
+      "starter": "Κλασική κεντραρισμένη διάταξη. Καθαρή και ευέλικτη, ταιριάζει σε κάθε διακομιστή."
+    }
+  },
+  "sendTest": "Αποστολή δοκιμαστικού μηνύματος",
+  "sending": "Αποστολή...",
+  "toast": {
+    "saved": "Η ρύθμιση καλωσορίσματος αποθηκεύτηκε",
+    "saveFailed": "Αποτυχία αποθήκευσης ρύθμισης",
+    "testSent": "Το δοκιμαστικό μήνυμα εστάλη",
+    "testFailed": "Αποτυχία αποστολής δοκιμαστικού μηνύματος"
   }
 }

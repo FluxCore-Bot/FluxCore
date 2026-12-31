@@ -13,9 +13,6 @@
     "enableTitle": "İzin sistemi açılsın mı?",
     "enableDesc": "Sunucu sahibi dışında herkes yalnızca panel rollerinin izin verdiği yerlere ulaşabilir. Rolü olmayanlar bir rol alana kadar erişimini kaybeder."
   },
-  "warning": {
-    "disabled": "İzin sistemi devre dışı. Tüm kontrol paneli yöneticilerinin şu anda tam erişimi var. Ayrıntılı izinleri uygulamak için yukarıdan etkinleştirin."
-  },
   "tabs": {
     "roles": "Roller",
     "auditLog": "Denetim Günlüğü"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Kontrol Paneli Rolleri",
     "empty": "Henüz rol oluşturulmadı.",
-    "selectHint": "Düzenlemek için bir rol seçin veya yeni bir tane oluşturun.",
     "default": "Varsayılan",
-    "name": "Ad",
-    "members": "Üyeler",
-    "permissions": "İzinler",
-    "edit": "Düzenle",
     "delete": "Sil"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "\"{{name}}\" rolü oluşturuldu"
   },
   "roleEditor": {
-    "memberCount": "{{count}} üye",
-    "memberCount_plural": "{{count}} üye",
     "name": "Rol Adı",
     "color": "Renk",
     "defaultRole": "Varsayılan rol",
     "permissions": "İzinler",
     "allBadge": "Tümü",
-    "discordRoles": "Discord Rolleri",
     "permissionLabel": "{{resource}} {{action}}",
     "registryError": "İzin listesi yüklenemedi. Sayfayı yenilemeyi deneyin.",
     "registryEmpty": "Henüz atanabilecek izin yok.",
@@ -63,14 +52,6 @@
       "assignedBy": "{{name}} tarafından {{date}} tarihinde eklendi",
       "removeAria": "{{name}} kullanıcısını bu rolden kaldır"
     }
-  },
-  "roleForm": {
-    "name": "Rol Adı",
-    "discordRoles": "Discord Rolleri",
-    "permissions": "İzinler",
-    "create": "Rol Oluştur",
-    "update": "Rolü Güncelle",
-    "cancel": "İptal"
   },
   "createDialog": {
     "title": "Kontrol Paneli Rolü Oluştur",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "\"{{name}}\" rolü silinsin mi?",
-    "deleteMessage": "Bu işlem rolü kaldıracak ve tüm üyelerin atamasını kaldıracaktır. Bu işlem geri alınamaz.",
-    "deleteRole": "Bu rolü silmek istediğinizden emin misiniz? Üyeler atanmış izinlerini kaybedecek."
-  },
-  "saveButton": {
-    "saving": "Kaydediliyor...",
-    "save": "Değişiklikleri Kaydet"
+    "deleteMessage": "Bu işlem rolü kaldıracak ve tüm üyelerin atamasını kaldıracaktır. Bu işlem geri alınamaz."
   },
   "deleteButton": {
-    "deleting": "Siliniyor...",
     "delete": "Sil"
   },
   "createButton": {
-    "creating": "Oluşturuluyor...",
     "create": "Oluştur"
   },
   "loading": "İzinler yükleniyor...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "İzin Reddedildi",
+    "deniedMessage": "<1>{{module}}</1> modülüne erişim izniniz yok.",
+    "requiredPermission": "Gerekli izin:",
+    "yourRoles": "Rolleriniz:",
+    "contactOwner": "Erişim istemek için sunucu sahibiyle iletişime geçin."
   }
 }

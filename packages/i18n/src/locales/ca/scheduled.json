@@ -3,8 +3,7 @@
   "subtitle": "Crea missatges recurrents publicats automaticament segons horaris configurables.",
   "stats": {
     "totalMessages": "Total de missatges",
-    "active": "Actius",
-    "inactive": "Inactius"
+    "active": "Actius"
   },
   "table": {
     "name": "Nom",
@@ -72,7 +71,7 @@
     "edit": "Editar",
     "delete": "Eliminar",
     "save": "Desar",
-    "cancel": "Cancel\u00b7lar"
+    "cancel": "Cancel·lar"
   },
   "validation": {
     "nameRequired": "El nom del missatge es obligatori",

@@ -37,9 +37,7 @@
     "response": "Reactie",
     "message": "Bericht",
     "embedTitle": "Embed-titel",
-    "embedDescription": "Embed-beschrijving",
-    "color": "Kleur",
-    "footer": "Voettekst"
+    "embedDescription": "Embed-beschrijving"
   },
   "options": {
     "cooldown": "Cooldown (seconden)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Beperkingen",
     "allowedChannels": "Toegestane kanalen (leeg = alle)",
-    "allowedRoles": "Toegestane rollen (leeg = iedereen)",
-    "addChannel": "Kanaal toevoegen",
-    "addRole": "Rol toevoegen"
+    "allowedRoles": "Toegestane rollen (leeg = iedereen)"
   },
   "actions": {
     "create": "Aanmaken",
@@ -66,12 +62,9 @@
     "removeRole": "Rol verwijderen"
   },
   "actionsSection": {
-    "title": "Acties ({{count}}/5)",
-    "noActions": "Geen acties geconfigureerd. Voeg een actie toe om te bepalen wat dit commando doet.",
-    "maxActions": "Maximaal 5 acties per commando"
+    "title": "Acties ({{count}}/5)"
   },
   "variables": {
-    "title": "Sjabloonvariabelen",
     "description": "Gebruik deze variabelen in je commandoreacties. Ze worden vervangen door de werkelijke waarden wanneer het commando wordt geactiveerd.",
     "table": {
       "variable": "Variabele",
@@ -101,8 +94,6 @@
   "empty": "Nog geen aangepaste commando's aangemaakt.",
   "loading": "Commando's laden...",
   "badge": {
-    "active": "Actief",
-    "disabled": "Uitgeschakeld",
     "text": "Tekst",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Commandonaam is verplicht"
   },
   "triggerPrefix": "Trigger: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Weet je zeker dat je dit commando wilt verwijderen? Deze actie kan niet ongedaan worden gemaakt."
 }

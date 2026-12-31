@@ -3,8 +3,7 @@
   "subtitle": "カスタマイズ可能な期間、参加条件、当選者選定でプレゼント企画を実施します。",
   "stats": {
     "activeGiveaways": "開催中の企画",
-    "pastGiveaways": "過去の企画",
-    "totalEntries": "総エントリー数"
+    "pastGiveaways": "過去の企画"
   },
   "table": {
     "prize": "賞品",
@@ -30,8 +29,7 @@
     "winnersCount": "当選者数",
     "duration": "期間",
     "channel": "チャンネル",
-    "requiredRole": "必要なロール",
-    "description": "説明"
+    "requiredRole": "必要なロール"
   },
   "toast": {
     "created": "プレゼント企画を作成しました",

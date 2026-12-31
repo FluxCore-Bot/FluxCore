@@ -5,7 +5,6 @@
     "totalSuggestions": "建议总数",
     "systemStatus": "系统状态",
     "channel": {
-      "configured": "频道已配置",
       "notSet": "频道未设置"
     }
   },
@@ -19,8 +18,7 @@
     "pending": "待处理",
     "approved": "已批准",
     "rejected": "已拒绝",
-    "implemented": "已实现",
-    "considered": "考虑中"
+    "implemented": "已实现"
   },
   "table": {
     "id": "ID",
@@ -40,8 +38,6 @@
   "settings": {
     "channel": "建议频道",
     "channelDesc": "建议发布供投票的频道。",
-    "voteEmojis": "投票表情",
-    "voteEmojisDesc": "用于赞成和反对反应的表情。",
     "autoThread": "自动创建话题",
     "autoThreadDesc": "每条新建议自动创建讨论话题。",
     "dmOnStatusChange": "状态变更时发送私信",

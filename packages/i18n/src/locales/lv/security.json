@@ -6,10 +6,7 @@
     "description": "Iespejojiet automatisku noteeksanu un reakciju uz koordinetiem uzbrukumiem, aizdomiigiem kontiem un destruktivam darbiibam."
   },
   "sections": {
-    "joinRate": "Pievienosanas atrums",
-    "accountAge": "Konta vecums",
     "antiNuke": "Anti-Nuke",
-    "lockdown": "Blokeesana",
     "events": "Notikumi"
   },
   "joinRate": {
@@ -39,33 +36,19 @@
     "title": "Anti-Nuke aizsardziba",
     "description": "Noteikiet masveida kanalu/lomu dzeesanu un izoliejiet atbildiigo lietotaju, noneemot visas vina lomas.",
     "threshold": "Dzeesanas slieksnis",
-    "thresholdHint": "Dzeesanu skaits 10 sekunzu laika izolacijas aktivizesanai",
-    "channelDeleteThreshold": "Kanalu dzeesanas slieksnis",
-    "roleDeleteThreshold": "Lomu dzeesanas slieksnis",
-    "massbanThreshold": "Masveida aizliegumu slieksnis",
-    "interval": "Intervals (sekundes)",
-    "action": "Darbiba"
+    "thresholdHint": "Dzeesanu skaits 10 sekunzu laika izolacijas aktivizesanai"
   },
   "lockdown": {
     "title": "Automatiska blokeesana uzbrukuma laika",
     "description": "Automatiski blokeejiet visus kanalus, kad tiek noteikts uzbrukums.",
-    "whitelistedRoles": "Privilegeeto lomu ID (atdaliti ar komatiem)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "Dalibnieki ar sam lomam buus izsslegti no uzbrukuma noteeksanas.",
-    "logChannel": "Zurnala kanala ID",
-    "logChannelPlaceholder": "Kanala ID uzbrukuma notikumu zurnalam...",
-    "enableButton": "Iespejot blokeesanu",
     "disableButton": "Atspejot blokeesanu",
     "active": "Blokeesana aktiva",
-    "inactive": "Blokeesana neaktiva",
     "liftDesc": "Dalībnieki atkal varēs rakstīt. Tas atiestata @everyone ziņu sūtīšanas atļauju visos teksta kanālos, arī tajos, kurus slēdzāt pats."
   },
   "events": {
     "title": "Nesenie uzbrukuma notikumi",
-    "description": "Noteikto uzbrukumu, konta vecuma blokesanu un blokeesanas notikumu laikalinja.",
     "empty": "Uzbrukuma notikumi nav registreti. Notikumi paradisies seit, kad uzbrukuma noteeksana tiks aktivizeta.",
-    "actionLabel": "Darbiba: {{action}}",
-    "usersLabel": "Lietotaji: {{count}}",
     "accountAgeLabel": "Konta vecums: {{days}}d",
     "table": {
       "type": "Tips",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "Servera blokeesana iespejota",
     "lockdownDisabled": "Servera blokeesana atspejota",
     "lockdownFailed": "Neizdevas parlikt blokeesanu"
-  },
-  "saveButton": {
-    "saving": "Saglaba...",
-    "save": "Saglabar izmainas"
-  },
-  "labels": {
-    "seconds": "sekundes",
-    "minutes": "minutes",
-    "hours": "stundas"
   }
 }

@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Sijoitus",
-    "userId": "Käyttäjä-ID",
     "level": "Taso",
     "xp": "XP",
     "messages": "Viestit",
@@ -42,44 +41,27 @@
     "announceDestDM": "Yksityisviesti",
     "announceMessage": "Ilmoitusteksti",
     "announceMessagePlaceholder": "{user} saavutti juuri **Tason {level}**!",
-    "announceMessageVars": "Muuttujat: {user}, {level}, {username}",
     "announceDestChannel": "Tietty kanava"
   },
   "roleRewards": {
-    "title": "Roolipalkinnot",
     "description": "Myönnä automaattisesti rooleja kun jäsenet saavuttavat tiettyjä tasoja.",
     "addReward": "Lisää palkinto",
     "addRewardTitle": "Lisää roolipalkinto",
     "level": "Taso",
     "levelPrefix": "Taso {{level}}",
-    "roleId": "Rooli-ID",
     "levelPlaceholder": "esim. 5",
-    "rolePlaceholder": "esim. 123456789",
-    "removeReward": "Poista",
     "noRewards": "Ei roolipalkintoja määritetty."
   },
   "exclusions": {
     "title": "XP-poikkeukset",
-    "description": "Kanavat ja roolit, jotka eivät ansaitse XP:tä.",
-    "noXpChannels": "XP-vapaat kanavat (pilkuilla erotetut ID:t)",
-    "noXpChannelsPlaceholder": "esim. 123456789, 987654321",
-    "noXpRoles": "XP-vapaat roolit (pilkuilla erotetut ID:t)",
-    "noXpRolesPlaceholder": "esim. 123456789, 987654321",
-    "save": "Tallenna poikkeukset"
+    "description": "Kanavat ja roolit, jotka eivät ansaitse XP:tä."
   },
   "multipliers": {
-    "title": "XP-kertoimet",
     "description": "Aseta XP-kertoimet per kanava tai rooli. Kerroin 2 kaksinkertaistaa ansaitun XP:n.",
-    "channelMultipliers": "Kanavakertoimet",
-    "roleMultipliers": "Roolikertoimet",
-    "channelId": "Kanava-ID",
-    "roleId": "Rooli-ID",
     "multiplier": "Kerroin",
     "type": "Tyyppi",
     "typeChannel": "Kanava",
     "typeRole": "Rooli",
-    "id": "ID",
-    "idPlaceholder": "Kanava- tai rooli-ID",
     "value": "Kerroin",
     "valuePlaceholder": "esim. 2",
     "add": "Lisää kerroin",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Edellinen",
-    "next": "Seuraava",
-    "pageInfo": "Sivu {{page}} / {{totalPages}} ({{total}} yhteensä)"
+    "next": "Seuraava"
   },
   "loading": "Ladataan tulostaulukkoa...",
-  "loadingGeneric": "Ladataan...",
   "emptyLeaderboard": "Kukaan ei ole vielä ansainnut XP:tä.",
   "toast": {
     "saved": "Tasoasetukset tallennettu",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}t {{minutes}}m",
     "voiceTimeMinutesOnly": "{{minutes}}m"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Haluatko varmasti poistaa tämän roolipalkinnon? Tätä toimintoa ei voi kumota.",
+  "confirmRemoveMultiplier": "Haluatko varmasti poistaa tämän XP-kertoimen? Tätä toimintoa ei voi kumota."
 }

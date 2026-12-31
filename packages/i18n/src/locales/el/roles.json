@@ -40,16 +40,12 @@
     "createPanel": "Δημιουργία πάνελ",
     "editPanel": "Επεξεργασία πάνελ"
   },
-  "panelList": {
-    "title": "Όλα τα πάνελ"
-  },
   "form": {
     "name": "Όνομα",
     "namePlaceholder": "π.χ. Ρόλοι χρωμάτων",
     "type": "Τύπος",
     "mode": "Λειτουργία",
     "channel": "Κανάλι",
-    "channelPlaceholder": "Επιλογή καναλιού",
     "minRoles": "Ελάχ. ρόλοι",
     "minRolesPlaceholder": "0",
     "maxRoles": "Μέγ. ρόλοι",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Ρόλος",
-    "rolePlaceholder": "Επιλογή ρόλου",
     "label": "Ετικέτα",
-    "labelPlaceholder": "Ετικέτα κουμπιού",
     "emoji": "Emoji",
-    "emojiPlaceholder": "π.χ. star",
     "description": "Περιγραφή",
-    "descriptionPlaceholder": "Περιγραφή επιλογής",
     "style": "Στυλ"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Ζωντανή προεπισκόπηση",
-    "description": "Προεπισκόπηση της εμφάνισης των πάνελ στο Discord.",
-    "selectRoles": "Επιλογή ρόλων...",
-    "noPreview": "Δεν υπάρχουν πάνελ για προεπισκόπηση."
+    "selectRoles": "Επιλογή ρόλων..."
   },
   "empty": "Δεν έχουν δημιουργηθεί πάνελ ρόλων ακόμα. Κάντε κλικ στο «Δημιουργία πάνελ» για να ξεκινήσετε.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Επιλέξτε ρόλο για κάθε καταχώριση."
   },
   "loading": "Φόρτωση πάνελ...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Είστε σίγουροι ότι θέλετε να διαγράψετε αυτό το πάνελ ρόλων; Αυτή η ενέργεια δεν μπορεί να αναιρεθεί."
 }

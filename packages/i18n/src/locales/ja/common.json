@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "FluxCore ダッシュボード"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "サーバー"
   },
   "actions": {
-    "undo": "元に戻す",
     "save": "保存",
     "cancel": "キャンセル",
     "delete": "削除",
@@ -58,21 +56,18 @@
     "submit": "送信",
     "loading": "読み込み中...",
     "retry": "再試行",
+    "undo": "元に戻す",
     "openInDiscord": "Discordで開く"
   },
   "labels": {
     "enabled": "有効",
     "disabled": "無効",
     "active": "アクティブ",
-    "inactive": "非アクティブ",
     "none": "なし",
     "all": "すべて",
-    "custom": "カスタム",
-    "default": "デフォルト",
     "required": "必須",
     "optional": "任意",
     "name": "名前",
-    "description": "説明",
     "type": "タイプ",
     "status": "ステータス",
     "channel": "チャンネル",
@@ -80,35 +75,31 @@
     "role": "ロール",
     "roles": "ロール",
     "member": "メンバー",
-    "users": "ユーザー",
-    "conditions": "条件",
     "duration": "期間",
     "reason": "理由",
     "language": "言語",
-    "limit": "上限",
     "options": "オプション"
   },
   "form": {
     "selectChannel": "チャンネルを選択...",
     "selectRole": "ロールを選択...",
     "select": "選択...",
+    "search": "検索...",
+    "noResults": "結果がありません",
     "saving": "保存中...",
-    "saveSettings": "設定を保存",
-    "previous": "前へ",
-    "next": "次へ",
     "invalidJson": "有効な JSON ではありません — 文字列値のオブジェクトが必要です",
     "fieldRequired": "{{field}} は必須です",
+    "removeItem": "{{label}}を削除",
+    "selectedCount_other": "{{count}}件選択中",
+    "loading": "読み込み中...",
     "numberRange": "{{min}}～{{max}} の数値を入力してください。"
   },
   "pagination": {
     "previous": "前へ",
     "next": "次へ",
-    "page": "{{total}}ページ中{{page}}ページ目",
-    "showing": "{{total}}件中{{from}}〜{{to}}件を表示",
-    "showingPage": "{{total}}ページ中{{page}}ページ目（合計{{count}}件）"
+    "page": "{{total}}ページ中{{page}}ページ目"
   },
   "header": {
-    "settings": "設定",
     "logout": "ログアウト",
     "toggleSidebar": "サイドバーの切り替え",
     "refreshData": "Discordデータを更新"
@@ -120,31 +111,23 @@
   },
   "empty": {
     "noData": "データがありません",
-    "noResults": "結果が見つかりません",
-    "noItems": "アイテムはまだありません"
+    "noResults": "結果が見つかりません"
   },
   "time": {
-    "seconds": "秒",
     "minutes": "分",
     "hours": "時間",
     "days": "日",
-    "ago": "{{time}}前",
-    "in": "{{time}}後",
     "weeks": "週間"
   },
   "confirm": {
-    "title": "よろしいですか？",
     "deleteTitle": "削除の確認",
     "deleteMessage": "この操作は取り消せません。",
     "unsavedChanges": "保存されていない変更があります。ページを離れてもよろしいですか？"
   },
   "accessibility": {
     "skipToContent": "メインコンテンツへスキップ",
-    "loading": "コンテンツを読み込み中",
-    "loaded": "コンテンツが読み込まれました",
     "error": "エラーが発生しました",
-    "menuOpen": "メニューが開いています",
-    "menuClosed": "メニューが閉じています"
+    "notifications": "通知"
   },
   "language": {
     "searchPlaceholder": "言語を検索...",
@@ -156,8 +139,9 @@
     "noMatches": "一致なし",
     "unknown": "不明な変数 {{token}}",
     "didYouMean": "もしかして {{suggestion}} ですか？",
-    "preview": "プレビュー",
-    "notAvailable": "{{token}} は {{event}} では使用できません"
+    "results_other": "使用できる変数: {{count}}件",
+    "hintSr": "左波括弧を入力すると、使用できる変数の一覧が表示されます",
+    "errorsLabel": "変数のエラー"
   },
   "variables": {
     "user": "ユーザーをメンションします",

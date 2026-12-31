@@ -3,8 +3,7 @@
   "subtitle": "स्वचालित एस्केलेशन के साथ सदस्य चेतावनियों को ट्रैक और प्रबंधित करें।",
   "stats": {
     "totalWarnings": "कुल चेतावनियां",
-    "escalationRules": "एस्केलेशन नियम",
-    "dmOnWarn": "चेतावनी पर DM"
+    "escalationRules": "एस्केलेशन नियम"
   },
   "tabs": {
     "warnings": "चेतावनी लॉग",
@@ -18,7 +17,6 @@
     "reason": "कारण",
     "date": "तिथि"
   },
-  "filter": {},
   "pagination": {
     "previous": "पिछला",
     "next": "अगला",
@@ -63,9 +61,8 @@
     "requireReason": "कारण आवश्यक",
     "requireReasonDesc": "चेतावनी देते समय मॉडरेटर को कारण देना आवश्यक है।"
   },
-  "noWarningsDesc": "No warnings have been issued yet",
-  "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "noWarningsDesc": "अभी तक कोई चेतावनी जारी नहीं की गई है",
+  "confirmDelete": "क्या आप सुनिश्चित हैं कि आप इस आइटम को हटाना चाहते हैं? यह कार्रवाई पूर्ववत नहीं की जा सकती।",
   "deleteTitle": "चेतावनी #{{id}} हटाएं?",
   "deleteAll": "सभी {{total}} चेतावनियां हटाएं",
   "deleteAllTitle": "{{name}} की सभी {{total}} चेतावनियां हटाएं?",

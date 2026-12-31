@@ -40,16 +40,12 @@
     "createPanel": "Luo paneeli",
     "editPanel": "Muokkaa paneelia"
   },
-  "panelList": {
-    "title": "Kaikki paneelit"
-  },
   "form": {
     "name": "Nimi",
     "namePlaceholder": "esim. Väriroolit",
     "type": "Tyyppi",
     "mode": "Tila",
     "channel": "Kanava",
-    "channelPlaceholder": "Valitse kanava",
     "minRoles": "Vähimmäisroolit",
     "minRolesPlaceholder": "0",
     "maxRoles": "Enimmäisroolit",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Rooli",
-    "rolePlaceholder": "Valitse rooli",
     "label": "Tunniste",
-    "labelPlaceholder": "Painikkeen tunniste",
     "emoji": "Emoji",
-    "emojiPlaceholder": "esim. star",
     "description": "Kuvaus",
-    "descriptionPlaceholder": "Vaihtoehdon kuvaus",
     "style": "Tyyli"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Live-esikatselu",
-    "description": "Esikatsele miltä paneelit näyttävät Discordissa.",
-    "selectRoles": "Valitse rooleja...",
-    "noPreview": "Ei paneeleita esikatseltavaksi."
+    "selectRoles": "Valitse rooleja..."
   },
   "empty": "Ei roolipaneeleita vielä. Klikkaa \"Luo paneeli\" aloittaaksesi.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Valitse rooli jokaiselle kohdalle."
   },
   "loading": "Ladataan paneeleita...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Haluatko varmasti poistaa tämän roolipaneelin? Tätä toimintoa ei voi kumota."
 }

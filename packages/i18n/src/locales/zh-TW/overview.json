@@ -7,28 +7,19 @@
     "executions": "執行次數",
     "successRate": "成功率"
   },
-  "errorsInLast24h": "最近 24 小時內 {{count}} 個錯誤",
-  "errorsInLast24h_other": "最近 24 小時內 {{count}} 個錯誤",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "近期活動",
+    "viewAllLogs": "檢視所有日誌",
+    "empty": "尚無活動紀錄"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "最常觸發的事件",
+    "empty": "尚無事件資料"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "執行趨勢",
+    "success": "成功",
+    "errors": "錯誤"
   },
   "attention": {
     "title": "需要關注",

@@ -1,25 +1,16 @@
 {
   "auth": {
     "notAuthenticated": "Nicht authentifiziert",
-    "sessionExpired": "Sitzung abgelaufen",
-    "missingCode": "Fehlender Code-Parameter",
-    "tokenExchangeFailed": "Token-Austausch fehlgeschlagen",
-    "failedToFetchUser": "Benutzerinformationen konnten nicht abgerufen werden"
+    "sessionExpired": "Sitzung abgelaufen"
   },
   "permissions": {
-    "noGuildPermission": "Keine Berechtigung fuer diesen Server",
+    "noGuildPermission": "Keine Berechtigung für diesen Server",
     "botNotInGuild": "Bot ist nicht auf diesem Server",
     "insufficientPermissions": "Unzureichende Berechtigungen",
-    "permissionsNotResolved": "Berechtigungen nicht aufgeloest",
-    "requiresPermission": "Diese Aktion erfordert die Berechtigung \"{{permission}}\""
+    "permissionsNotResolved": "Berechtigungen nicht aufgelöst"
   },
   "validation": {
-    "invalidInput": "Ungueltige Eingabe",
-    "missingField": "Pflichtfeld fehlt: {{field}}",
-    "invalidFormat": "Ungueltiges Format fuer {{field}}",
-    "tooLong": "{{field}} ueberschreitet die maximale Laenge von {{max}} Zeichen",
-    "tooShort": "{{field}} muss mindestens {{min}} Zeichen lang sein",
-    "outOfRange": "{{field}} muss zwischen {{min}} und {{max}} liegen",
+    "invalidFormat": "Ungültiges Format für {{field}}",
     "emptyMessage": "Schreiben Sie zuerst etwas. Eine leere Nachricht kann nicht gesendet werden."
   },
   "resources": {
@@ -28,15 +19,10 @@
     "limitReached": "Maximal {{max}} {{resource}} pro Server",
     "createFailed": "{{resource}} konnte nicht erstellt werden",
     "updateFailed": "{{resource}} konnte nicht aktualisiert werden",
-    "deleteFailed": "{{resource}} konnte nicht geloescht werden"
+    "deleteFailed": "{{resource}} konnte nicht gelöscht werden"
   },
   "server": {
-    "internalError": "Interner Serverfehler",
-    "serviceUnavailable": "Dienst voruebergehend nicht verfuegbar",
-    "rateLimited": "Zu viele Anfragen. Bitte versuchen Sie es spaeter erneut."
-  },
-  "csrf": {
-    "invalidToken": "Ungueltiges oder fehlendes CSRF-Token"
+    "rateLimited": "Zu viele Anfragen. Bitte versuchen Sie es später erneut."
   },
   "bot": {
     "unreachable": "Der Bot hat nicht geantwortet. Prüfen Sie Discord und versuchen Sie es dann erneut.",

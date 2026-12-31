@@ -28,11 +28,8 @@
   "panelBuilder": {
     "title": "Titre du panneau",
     "channel": "Salon",
-    "buttonLabel": "Libelle du bouton",
-    "welcomeMessage": "Message de bienvenue",
     "category": "Categorie du ticket",
     "create": "Creer le panneau",
-    "edit": "Modifier le panneau",
     "deploy": "Deployer le panneau",
     "openTicket": "Ouvrir un ticket"
   },
@@ -41,8 +38,6 @@
     "transcriptChannelDesc": "Salon ou les transcriptions de tickets sont enregistrees a la fermeture.",
     "maxTicketsPerUser": "Tickets maximum par utilisateur",
     "maxTicketsPerUserDesc": "Nombre maximum de tickets ouverts qu'un seul utilisateur peut avoir.",
-    "dmTranscript": "Transcription en MP",
-    "dmTranscriptDesc": "Envoyer une copie de la transcription au createur du ticket par MP.",
     "staffRolesPlaceholder": "Rôles du staff",
     "namingFormatHint": "Variables : {number} (complété par des zéros), {username}",
     "autoClose": "Fermeture automatique après (heures)",
@@ -79,7 +74,7 @@
     "panels": "Aucun panneau de tickets cree pour l'instant."
   },
   "loading": "Chargement des tickets...",
-  "details": "Ticket #{{id}}",
+  "details": "Ticket n° {{id}}",
   "closeTitle": "Fermer le ticket #{{id}} ?",
   "closeDesc": "La transcription est enregistrée si un salon de transcription est défini. Le salon est ensuite supprimé."
 }

@@ -40,16 +40,12 @@
     "createPanel": "Panel Oluştur",
     "editPanel": "Paneli Düzenle"
   },
-  "panelList": {
-    "title": "Tüm Paneller"
-  },
   "form": {
     "name": "Ad",
     "namePlaceholder": "örn. Renk Rolleri",
     "type": "Tür",
     "mode": "Mod",
     "channel": "Kanal",
-    "channelPlaceholder": "Kanal seçin",
     "minRoles": "Min Roller",
     "minRolesPlaceholder": "0",
     "maxRoles": "Maks Roller",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Rol",
-    "rolePlaceholder": "Rol seçin",
     "label": "Etiket",
-    "labelPlaceholder": "Buton etiketi",
     "emoji": "Emoji",
-    "emojiPlaceholder": "örn. yıldız",
     "description": "Açıklama",
-    "descriptionPlaceholder": "Seçenek açıklaması",
     "style": "Stil"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Canlı Önizleme",
-    "description": "Panellerinizin Discord'da nasıl görüneceğini önizleyin.",
-    "selectRoles": "Roller seçin...",
-    "noPreview": "Önizlenecek panel yok."
+    "selectRoles": "Roller seçin..."
   },
   "empty": "Henüz rol paneli oluşturulmadı. Başlamak için \"Panel Oluştur\"a tıklayın.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Her giriş için bir rol seçin."
   },
   "loading": "Paneller yükleniyor...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Bu rol panelini silmek istediğinizden emin misiniz? Bu işlem geri alınamaz."
 }

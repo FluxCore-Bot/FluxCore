@@ -3,8 +3,7 @@
   "subtitle": "Gumawa ng mga recurring na auto-posted na mensahe sa mga nako-configure na iskedyul.",
   "stats": {
     "totalMessages": "Kabuuang Mensahe",
-    "active": "Aktibo",
-    "inactive": "Hindi Aktibo"
+    "active": "Aktibo"
   },
   "table": {
     "name": "Pangalan",
@@ -43,8 +42,8 @@
     "description": "Paglalarawan",
     "color": "Kulay (hex)",
     "footer": "Footer",
-    "thumbnail": "Thumbnail URL",
-    "image": "Image URL"
+    "thumbnail": "URL ng Thumbnail",
+    "image": "URL ng Larawan"
   },
   "toast": {
     "created": "Nakatakdang mensahe na nagawa",

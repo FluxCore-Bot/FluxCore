@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "الترتيب",
-    "userId": "معرف المستخدم",
     "level": "المستوى",
     "xp": "XP",
     "messages": "الرسائل",
@@ -42,44 +41,27 @@
     "announceDestDM": "رسالة خاصة",
     "announceMessage": "رسالة الإعلان",
     "announceMessagePlaceholder": "{user} وصل للتو إلى **المستوى {level}**!",
-    "announceMessageVars": "المتغيرات: {user}، {level}، {username}",
     "announceDestChannel": "قناة محددة"
   },
   "roleRewards": {
-    "title": "مكافآت الأدوار",
     "description": "تعيين أدوار تلقائيًا عندما يصل الأعضاء إلى مستويات معينة.",
     "addReward": "إضافة مكافأة",
     "addRewardTitle": "إضافة مكافأة دور",
     "level": "المستوى",
     "levelPrefix": "المستوى {{level}}",
-    "roleId": "معرف الدور",
     "levelPlaceholder": "مثال: 5",
-    "rolePlaceholder": "مثال: 123456789",
-    "removeReward": "إزالة",
     "noRewards": "لا توجد مكافآت أدوار مكونة."
   },
   "exclusions": {
     "title": "استثناءات XP",
-    "description": "القنوات والأدوار التي لا تكسب XP.",
-    "noXpChannels": "قنوات بدون XP (معرفات مفصولة بفاصلة)",
-    "noXpChannelsPlaceholder": "مثال: 123456789, 987654321",
-    "noXpRoles": "أدوار بدون XP (معرفات مفصولة بفاصلة)",
-    "noXpRolesPlaceholder": "مثال: 123456789, 987654321",
-    "save": "حفظ الاستثناءات"
+    "description": "القنوات والأدوار التي لا تكسب XP."
   },
   "multipliers": {
-    "title": "مضاعفات XP",
     "description": "تعيين مضاعفات XP لكل قناة أو دور. المضاعف 2 يضاعف XP المكتسب.",
-    "channelMultipliers": "مضاعفات القنوات",
-    "roleMultipliers": "مضاعفات الأدوار",
-    "channelId": "معرف القناة",
-    "roleId": "معرف الدور",
     "multiplier": "المضاعف",
     "type": "النوع",
     "typeChannel": "قناة",
     "typeRole": "دور",
-    "id": "المعرف",
-    "idPlaceholder": "معرف القناة أو الدور",
     "value": "المضاعف",
     "valuePlaceholder": "مثال: 2",
     "add": "إضافة مضاعف",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "السابق",
-    "next": "التالي",
-    "pageInfo": "صفحة {{page}} من {{totalPages}} ({{total}} إجمالي)"
+    "next": "التالي"
   },
   "loading": "جارٍ تحميل لوحة الصدارة...",
-  "loadingGeneric": "جارٍ التحميل...",
   "emptyLeaderboard": "لم يكسب أي عضو XP بعد.",
   "toast": {
     "saved": "تم حفظ إعدادات المستويات",

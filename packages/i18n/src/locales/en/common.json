@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "FluxCore Dashboard"
   },
   "status": {
@@ -64,15 +63,11 @@
     "enabled": "Enabled",
     "disabled": "Disabled",
     "active": "Active",
-    "inactive": "Inactive",
     "none": "None",
     "all": "All",
-    "custom": "Custom",
-    "default": "Default",
     "required": "Required",
     "optional": "Optional",
     "name": "Name",
-    "description": "Description",
     "type": "Type",
     "status": "Status",
     "channel": "Channel",
@@ -80,12 +75,9 @@
     "role": "Role",
     "roles": "Roles",
     "member": "Member",
-    "users": "Users",
-    "conditions": "Conditions",
     "duration": "Duration",
     "reason": "Reason",
     "language": "Language",
-    "limit": "Limit",
     "options": "Options"
   },
   "form": {
@@ -95,9 +87,6 @@
     "search": "Search...",
     "noResults": "No results",
     "saving": "Saving...",
-    "saveSettings": "Save Settings",
-    "previous": "Previous",
-    "next": "Next",
     "invalidJson": "Not valid JSON — expected an object of text values",
     "fieldRequired": "{{field}} is required",
     "removeItem": "Remove {{label}}",
@@ -109,12 +98,9 @@
   "pagination": {
     "previous": "Previous",
     "next": "Next",
-    "page": "Page {{page}} of {{total}}",
-    "showing": "Showing {{from}} to {{to}} of {{total}} results",
-    "showingPage": "Page {{page}} of {{total}} ({{count}} total)"
+    "page": "Page {{page}} of {{total}}"
   },
   "header": {
-    "settings": "Settings",
     "logout": "Logout",
     "toggleSidebar": "Toggle sidebar",
     "refreshData": "Refresh Discord data"
@@ -126,31 +112,23 @@
   },
   "empty": {
     "noData": "No data available",
-    "noResults": "No results found",
-    "noItems": "No items yet"
+    "noResults": "No results found"
   },
   "time": {
-    "seconds": "seconds",
     "minutes": "minutes",
     "hours": "hours",
     "days": "days",
-    "ago": "{{time}} ago",
-    "in": "in {{time}}",
     "weeks": "weeks"
   },
   "confirm": {
-    "title": "Are you sure?",
     "deleteTitle": "Confirm deletion",
     "deleteMessage": "This action cannot be undone.",
     "unsavedChanges": "You have unsaved changes. Are you sure you want to leave?"
   },
   "accessibility": {
     "skipToContent": "Skip to main content",
-    "loading": "Loading content",
-    "loaded": "Content loaded",
     "error": "An error occurred",
-    "menuOpen": "Menu is open",
-    "menuClosed": "Menu is closed"
+    "notifications": "Notifications"
   },
   "language": {
     "searchPlaceholder": "Search languages...",
@@ -162,8 +140,6 @@
     "noMatches": "No matches",
     "unknown": "Unknown variable {{token}}",
     "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}",
     "results_one": "{{count}} variable available",
     "results_other": "{{count}} variables available",
     "hintSr": "Type an opening brace to browse available variables",

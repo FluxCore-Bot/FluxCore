@@ -1,7 +1,6 @@
 {
   "title": "Boas-vindas e despedida",
   "subtitle": "Configure mensagens de boas-vindas e despedida, imagens e cargos automaticos.",
-  "loadingSubtitle": "Configure as mensagens de boas-vindas e despedida para o seu servidor.",
   "tabs": {
     "welcome": "Boas-vindas",
     "welcomeImage": "Imagem de boas-vindas",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "Mensagem de boas-vindas",
     "description": "Envie um embed personalizado quando um novo membro entra.",
-    "channelLabel": "ID do canal de boas-vindas",
-    "channelPlaceholder": "ID do canal...",
     "embedBuilder": "Editor de embed"
   },
   "welcomeImage": {
     "title": "Imagem de boas-vindas",
-    "description": "Gere um cartao de imagem personalizado com o avatar do membro ao entrar.",
-    "disabled": "Ative o interruptor acima para configurar as imagens de boas-vindas."
+    "description": "Gere um cartao de imagem personalizado com o avatar do membro ao entrar."
   },
   "farewell": {
     "title": "Mensagem de despedida",
-    "description": "Envie uma mensagem quando um membro sai do servidor.",
-    "channelLabel": "ID do canal de despedida",
-    "channelPlaceholder": "ID do canal..."
+    "description": "Envie uma mensagem quando um membro sai do servidor."
   },
   "farewellImage": {
     "title": "Imagem de despedida",
-    "description": "Gere um cartao de despedida personalizado quando um membro sai.",
-    "disabled": "Ative o interruptor acima para configurar as imagens de despedida."
+    "description": "Gere um cartao de despedida personalizado quando um membro sai."
   },
   "dm": {
     "title": "MD de boas-vindas",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "Cargo automatico",
-    "description": "Atribua cargos automaticamente aos novos membros ao entrar. Os bots sao excluidos. O bot deve ter um cargo superior aos cargos listados aqui.",
-    "label": "IDs dos cargos (separados por virgulas)",
-    "placeholder": "123456789, 987654321"
+    "description": "Atribua cargos automaticamente aos novos membros ao entrar. Os bots sao excluidos. O bot deve ter um cargo superior aos cargos listados aqui."
   },
   "embed": {
     "title": "Titulo",
@@ -54,16 +45,6 @@
     "titlePlaceholder": "Bem-vindo(a) ao {server}!",
     "descriptionPlaceholder": "Olá {user}, bem-vindo(a) ao **{server}**! Você é o membro nº {membercount}.",
     "footerPlaceholder": "Texto do rodapé..."
-  },
-  "saveChanges": "Guardar alteracoes",
-  "saving": "A guardar...",
-  "sendTest": "Enviar mensagem de teste",
-  "sending": "A enviar...",
-  "toast": {
-    "saved": "Configuracao de boas-vindas guardada",
-    "saveFailed": "Falha ao guardar a configuracao",
-    "testSent": "Mensagem de teste enviada",
-    "testFailed": "Falha ao enviar a mensagem de teste"
   },
   "defaults": {
     "welcomeSubtitle": "Bem-vindo(a) ao {server}!",
@@ -80,9 +61,13 @@
   },
   "imageEditor": {
     "livePreview": "Prévia ao Vivo",
-    "previewAlt": "Prévia da imagem de {{type}}",
     "generatingPreview": "Gerando prévia...",
     "previewPlaceholder": "A prévia aparecerá aqui",
+    "previewFailedHint": "Falha ao gerar a pré-visualização. Tente atualizar ou trocar de modo.",
+    "clientMode": "Instantânea",
+    "serverMode": "Servidor",
+    "switchToServer": "Mudar para pré-visualização do servidor",
+    "switchToClient": "Mudar para pré-visualização instantânea",
     "template": "Modelo",
     "background": {
       "title": "Plano de Fundo",
@@ -148,10 +133,21 @@
       "uploadFailed": "Falha ao enviar o plano de fundo",
       "previewFailed": "Falha ao gerar a prévia"
     },
-    "previewFailedHint": "Falha ao gerar a pré-visualização. Tente atualizar ou trocar de modo.",
-    "clientMode": "Instantânea",
-    "serverMode": "Servidor",
-    "switchToServer": "Mudar para pré-visualização do servidor",
-    "switchToClient": "Mudar para pré-visualização instantânea"
+    "templates": {
+      "aurora": "Gradientes de sonho com um brilho suave. Etéreo e envolvente.",
+      "elegant": "Composição refinada com contornos finos e separadores discretos. Elegante e sofisticado.",
+      "horizon": "Formato horizontal com o avatar à esquerda e o texto à direita. Moderno e equilibrado.",
+      "minimal": "Muito limpo, com um avatar pequeno e texto compacto. Deixa o fundo sobressair.",
+      "neon": "Inspirado no cyberpunk, com toques de néon e efeitos de brilho. Feito para servidores de jogos.",
+      "starter": "Composição clássica centrada. Limpo e universal, serve para qualquer servidor."
+    }
+  },
+  "sendTest": "Enviar mensagem de teste",
+  "sending": "A enviar...",
+  "toast": {
+    "saved": "Configuracao de boas-vindas guardada",
+    "saveFailed": "Falha ao guardar a configuracao",
+    "testSent": "Mensagem de teste enviada",
+    "testFailed": "Falha ao enviar a mensagem de teste"
   }
 }

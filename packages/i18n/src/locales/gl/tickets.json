@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "Título do Painel",
     "channel": "Canal",
-    "buttonLabel": "Etiqueta do Botón",
-    "welcomeMessage": "Mensaxe de Benvida",
     "category": "Categoría do Ticket",
     "create": "Crear Painel",
-    "edit": "Editar Painel",
     "deploy": "Despregar Painel",
-    "openTicket": "Open Ticket"
+    "openTicket": "Abrir ticket"
   },
   "settings": {
     "transcriptChannel": "Canal de Transcricións",
     "transcriptChannelDesc": "Canal onde se gardan as transcricións dos tickets ao pecharse.",
     "maxTicketsPerUser": "Máx. Tickets por Usuario",
     "maxTicketsPerUserDesc": "Número máximo de tickets abertos que pode ter un único usuario.",
-    "dmTranscript": "Transcrición por DM",
-    "dmTranscriptDesc": "Enviar unha copia da transcrición ao creador do ticket por DM.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "Roles do equipo",
+    "namingFormatHint": "Variables: {number} (con ceros á esquerda), {username}",
     "autoClose": "Peche automático tras (horas)",
     "autoCloseDesc": "Pecha un tícket no que ninguén escribiu durante este tempo. 0 desactívao.",
     "staffRolesDesc": "Poden ver e atender tíckets.",

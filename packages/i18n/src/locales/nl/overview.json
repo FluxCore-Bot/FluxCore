@@ -7,28 +7,19 @@
     "executions": "Uitvoeringen",
     "successRate": "Succespercentage"
   },
-  "errorsInLast24h": "{{count}} fout in de afgelopen 24u",
-  "errorsInLast24h_other": "{{count}} fouten in de afgelopen 24u",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "Recente activiteit",
+    "viewAllLogs": "Alle logboeken bekijken",
+    "empty": "Nog geen activiteit vastgelegd"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "Meest voorkomende gebeurtenissen",
+    "empty": "Nog geen gebeurtenisgegevens"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "Uitvoeringen in de tijd",
+    "success": "Geslaagd",
+    "errors": "Fouten"
   },
   "attention": {
     "title": "Vraagt aandacht",

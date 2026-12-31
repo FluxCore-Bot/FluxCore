@@ -27,11 +27,6 @@
       "success": "Succes",
       "failed": "Eșuat"
     },
-    "pagination": {
-      "showing": "Se afișează {{from}} până la {{to}} din {{total}} rezultate",
-      "previous": "Anterior",
-      "next": "Următor"
-    },
     "empty": {
       "title": "Nu s-au găsit jurnale",
       "description": "Jurnalele de execuție a regulilor vor apărea aici odată ce regulile de automatizare vor începe să ruleze."
@@ -41,7 +36,6 @@
     "title": "Browser Jurnal Evenimente",
     "filter": {
       "allCategories": "Toate Categoriile",
-      "byUserId": "Filtrează după ID Utilizator...",
       "entries": "{{count}} intrări"
     },
     "categories": {
@@ -67,28 +61,55 @@
       "category": "Categorie",
       "event": "Eveniment",
       "target": "Țintă",
-      "executor": "Executor",
+      "executor": "Autor",
       "details": "Detalii"
-    },
-    "pagination": {
-      "page": "Pagina {{page}} din {{total}} ({{count}} total)",
-      "previous": "Anterior",
-      "next": "Următor"
     },
     "empty": {
       "title": "Nu s-au găsit jurnale de evenimente",
       "description": "Jurnalele de evenimente vor apărea aici odată ce jurnalizarea este configurată și evenimentele încep să apară."
     },
     "config": {
-      "selectChannel": "Selectează canal de jurnal",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Selectează canal de jurnal"
     },
     "details": {
       "before": "Înainte",
       "after": "După",
       "rolesAdded": "Roluri adăugate",
       "rolesRemoved": "Roluri eliminate"
+    },
+    "types": {
+      "messageDelete": "Mesaj șters",
+      "messageUpdate": "Mesaj editat",
+      "messageBulkDelete": "Mesaje șterse în masă",
+      "messagePin": "Mesaj fixat",
+      "messageUnpin": "Fixarea mesajului anulată",
+      "memberJoin": "Membru alăturat",
+      "memberLeave": "Membru plecat",
+      "memberBan": "Membru banat",
+      "memberUnban": "Ban ridicat",
+      "memberKick": "Membru expulzat",
+      "memberNicknameChange": "Poreclă schimbată",
+      "memberRoleChange": "Rolurile membrului schimbate",
+      "voiceJoin": "Intrare pe canal vocal",
+      "voiceLeave": "Ieșire de pe canal vocal",
+      "voiceSwitch": "Schimbare de canal vocal",
+      "voiceMute": "Microfon dezactivat sau reactivat pe voce",
+      "voiceDeafen": "Sunet dezactivat sau reactivat pe voce",
+      "channelCreate": "Canal creat",
+      "channelDelete": "Canal șters",
+      "channelUpdate": "Canal modificat",
+      "roleCreate": "Rol creat",
+      "roleDelete": "Rol șters",
+      "roleUpdate": "Rol modificat",
+      "serverUpdate": "Setările serverului modificate",
+      "emojiUpdate": "Emoji modificat",
+      "modWarn": "Avertisment dat",
+      "modKick": "Expulzare de către un moderator",
+      "modBan": "Ban dat de un moderator",
+      "modTempban": "Ban temporar dat de un moderator",
+      "modTimeout": "Timeout dat de un moderator",
+      "modSoftban": "Ban soft dat de un moderator",
+      "modTempbanLiftFailed": "Banul temporar nu a putut fi ridicat"
     }
   }
 }

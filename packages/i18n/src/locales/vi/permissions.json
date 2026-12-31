@@ -13,9 +13,6 @@
     "enableTitle": "Bật hệ thống quyền?",
     "enableDesc": "Mọi người trừ chủ máy chủ chỉ có thể truy cập những gì vai trò trên bảng điều khiển cho phép. Người không có vai trò sẽ mất quyền truy cập cho đến khi được cấp."
   },
-  "warning": {
-    "disabled": "Hệ thống quyền hạn đang tắt. Tất cả quản trị viên bảng điều khiển hiện có toàn quyền truy cập. Bật nó ở trên để áp dụng quyền hạn chi tiết."
-  },
   "tabs": {
     "roles": "Vai Trò",
     "auditLog": "Nhật Ký Kiểm Toán"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Vai Trò Bảng Điều Khiển",
     "empty": "Chưa có vai trò nào được tạo.",
-    "selectHint": "Chọn một vai trò để chỉnh sửa, hoặc tạo mới.",
     "default": "Mặc Định",
-    "name": "Tên",
-    "members": "Thành Viên",
-    "permissions": "Quyền Hạn",
-    "edit": "Chỉnh Sửa",
     "delete": "Xóa"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Đã tạo vai trò \"{{name}}\""
   },
   "roleEditor": {
-    "memberCount": "{{count}} thành viên",
-    "memberCount_plural": "{{count}} thành viên",
     "name": "Tên Vai Trò",
     "color": "Màu Sắc",
     "defaultRole": "Vai trò mặc định",
     "permissions": "Quyền Hạn",
     "allBadge": "Tất Cả",
-    "discordRoles": "Vai Trò Discord",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "Không thể tải danh sách quyền. Hãy thử làm mới trang.",
     "registryEmpty": "Hiện chưa có quyền nào khả dụng để gán.",
@@ -63,14 +52,6 @@
       "assignedBy": "Được thêm bởi {{name}} vào {{date}}",
       "removeAria": "Xóa {{name}} khỏi vai trò này"
     }
-  },
-  "roleForm": {
-    "name": "Tên Vai Trò",
-    "discordRoles": "Vai Trò Discord",
-    "permissions": "Quyền Hạn",
-    "create": "Tạo Vai Trò",
-    "update": "Cập Nhật Vai Trò",
-    "cancel": "Hủy"
   },
   "createDialog": {
     "title": "Tạo Vai Trò Bảng Điều Khiển",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "Xóa vai trò \"{{name}}\"?",
-    "deleteMessage": "Điều này sẽ xóa vai trò và hủy gán tất cả thành viên. Hành động này không thể hoàn tác.",
-    "deleteRole": "Bạn có chắc muốn xóa vai trò này không? Thành viên sẽ mất quyền hạn được gán."
-  },
-  "saveButton": {
-    "saving": "Đang lưu...",
-    "save": "Lưu Thay Đổi"
+    "deleteMessage": "Điều này sẽ xóa vai trò và hủy gán tất cả thành viên. Hành động này không thể hoàn tác."
   },
   "deleteButton": {
-    "deleting": "Đang xóa...",
     "delete": "Xóa"
   },
   "createButton": {
-    "creating": "Đang tạo...",
     "create": "Tạo"
   },
   "loading": "Đang tải quyền hạn...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Không Có Quyền Truy Cập",
+    "deniedMessage": "Bạn không có quyền truy cập <1>{{module}}</1>.",
+    "requiredPermission": "Quyền cần có:",
+    "yourRoles": "Vai trò của bạn:",
+    "contactOwner": "Hãy liên hệ chủ máy chủ để xin quyền truy cập."
   }
 }

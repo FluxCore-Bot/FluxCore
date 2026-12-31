@@ -27,11 +27,6 @@
       "success": "Geslaagd",
       "failed": "Mislukt"
     },
-    "pagination": {
-      "showing": "{{from}} tot {{to}} van {{total}} resultaten worden weergegeven",
-      "previous": "Vorige",
-      "next": "Volgende"
-    },
     "empty": {
       "title": "Geen logboeken gevonden",
       "description": "Regeluitvoeringslogboeken verschijnen hier zodra automatiseringsregels beginnen met uitvoeren."
@@ -41,7 +36,6 @@
     "title": "Gebeurtenislogboekbrowser",
     "filter": {
       "allCategories": "Alle categorieën",
-      "byUserId": "Filteren op gebruikers-ID...",
       "entries": "{{count}} vermeldingen"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Uitvoerder",
       "details": "Details"
     },
-    "pagination": {
-      "page": "Pagina {{page}} van {{total}} ({{count}} totaal)",
-      "previous": "Vorige",
-      "next": "Volgende"
-    },
     "empty": {
       "title": "Geen gebeurtenislogboeken gevonden",
       "description": "Gebeurtenislogboeken verschijnen hier zodra logboekregistratie is geconfigureerd en gebeurtenissen beginnen op te treden."
     },
     "config": {
-      "selectChannel": "Logkanaal selecteren",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Logkanaal selecteren"
     },
     "details": {
       "before": "Voor",
       "after": "Na",
       "rolesAdded": "Toegevoegde rollen",
       "rolesRemoved": "Verwijderde rollen"
+    },
+    "types": {
+      "messageDelete": "Bericht verwijderd",
+      "messageUpdate": "Bericht bewerkt",
+      "messageBulkDelete": "Berichten in bulk verwijderd",
+      "messagePin": "Bericht vastgemaakt",
+      "messageUnpin": "Bericht losgemaakt",
+      "memberJoin": "Lid toegetreden",
+      "memberLeave": "Lid vertrokken",
+      "memberBan": "Lid verbannen",
+      "memberUnban": "Verbanning opgeheven",
+      "memberKick": "Lid van server verwijderd",
+      "memberNicknameChange": "Bijnaam gewijzigd",
+      "memberRoleChange": "Rollen van lid gewijzigd",
+      "voiceJoin": "Spraakkanaal betreden",
+      "voiceLeave": "Spraakkanaal verlaten",
+      "voiceSwitch": "Van spraakkanaal gewisseld",
+      "voiceMute": "Microfoon in spraakkanaal gedempt of weer aan",
+      "voiceDeafen": "Geluid in spraakkanaal uitgezet of weer aan",
+      "channelCreate": "Kanaal aangemaakt",
+      "channelDelete": "Kanaal verwijderd",
+      "channelUpdate": "Kanaal gewijzigd",
+      "roleCreate": "Rol aangemaakt",
+      "roleDelete": "Rol verwijderd",
+      "roleUpdate": "Rol gewijzigd",
+      "serverUpdate": "Serverinstellingen gewijzigd",
+      "emojiUpdate": "Emoji gewijzigd",
+      "modWarn": "Waarschuwing gegeven",
+      "modKick": "Van server verwijderd door een moderator",
+      "modBan": "Verbannen door een moderator",
+      "modTempban": "Tijdelijk verbannen door een moderator",
+      "modTimeout": "Time-out gegeven door een moderator",
+      "modSoftban": "Zacht verbannen door een moderator",
+      "modTempbanLiftFailed": "Tijdelijke verbanning kon niet worden opgeheven"
     }
   }
 }

@@ -37,9 +37,7 @@
     "response": "پاسخ",
     "message": "پیام",
     "embedTitle": "عنوان Embed",
-    "embedDescription": "توضیحات Embed",
-    "color": "رنگ",
-    "footer": "پاورقی"
+    "embedDescription": "توضیحات Embed"
   },
   "options": {
     "cooldown": "زمان انتظار (ثانیه)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "محدودیت‌ها",
     "allowedChannels": "کانال‌های مجاز (خالی = همه)",
-    "allowedRoles": "نقش‌های مجاز (خالی = همه)",
-    "addChannel": "افزودن کانال",
-    "addRole": "افزودن نقش"
+    "allowedRoles": "نقش‌های مجاز (خالی = همه)"
   },
   "actions": {
     "create": "ایجاد",
@@ -66,12 +62,9 @@
     "removeRole": "حذف نقش"
   },
   "actionsSection": {
-    "title": "عملیات‌ها ({{count}}/5)",
-    "noActions": "عملیاتی پیکربندی نشده. عملیاتی اضافه کنید تا عملکرد دستور مشخص شود.",
-    "maxActions": "حداکثر ۵ عملیات برای هر دستور"
+    "title": "عملیات‌ها ({{count}}/5)"
   },
   "variables": {
-    "title": "متغیرهای الگو",
     "description": "از این متغیرها در پاسخ‌های دستورات خود استفاده کنید. هنگام فعال شدن دستور با مقادیر واقعی جایگزین می‌شوند.",
     "table": {
       "variable": "متغیر",
@@ -101,8 +94,6 @@
   "empty": "هنوز دستور سفارشی ایجاد نشده.",
   "loading": "در حال بارگذاری دستورات...",
   "badge": {
-    "active": "فعال",
-    "disabled": "غیرفعال",
     "text": "متن",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "نام دستور الزامی است"
   },
   "triggerPrefix": "تریگر: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "آیا مطمئن هستید که می‌خواهید این دستور را حذف کنید؟ این عمل قابل بازگشت نیست."
 }

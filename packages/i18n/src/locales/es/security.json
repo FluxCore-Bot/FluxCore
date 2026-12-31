@@ -6,10 +6,7 @@
     "description": "Activa la deteccion y respuesta automatica a raids coordinados, cuentas sospechosas y acciones destructivas."
   },
   "sections": {
-    "joinRate": "Tasa de ingreso",
-    "accountAge": "Antiguedad de cuenta",
     "antiNuke": "Anti-Nuke",
-    "lockdown": "Bloqueo",
     "events": "Eventos"
   },
   "joinRate": {
@@ -24,7 +21,7 @@
     "actions": {
       "ban": "Banear",
       "kick": "Expulsar",
-      "timeout": "Timeout",
+      "timeout": "Silenciar",
       "lockdown": "Bloqueo"
     }
   },
@@ -39,33 +36,19 @@
     "title": "Proteccion Anti-Nuke",
     "description": "Detecta eliminaciones masivas de canales/roles y pone en cuarentena al usuario responsable quitandole todos sus roles.",
     "threshold": "Umbral de eliminacion",
-    "thresholdHint": "Numero de eliminaciones en 10 segundos para activar la cuarentena",
-    "channelDeleteThreshold": "Umbral de eliminacion de canales",
-    "roleDeleteThreshold": "Umbral de eliminacion de roles",
-    "massbanThreshold": "Umbral de baneos masivos",
-    "interval": "Intervalo (segundos)",
-    "action": "Accion"
+    "thresholdHint": "Numero de eliminaciones en 10 segundos para activar la cuarentena"
   },
   "lockdown": {
     "title": "Bloqueo automatico en caso de raid",
     "description": "Bloquear automaticamente todos los canales cuando se detecta un raid.",
-    "whitelistedRoles": "IDs de roles en lista blanca (separados por comas)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "Los miembros con estos roles estaran exentos de la deteccion de raid.",
-    "logChannel": "ID del canal de registro",
-    "logChannelPlaceholder": "ID del canal para registros de raid...",
-    "enableButton": "Activar bloqueo",
     "disableButton": "Desactivar bloqueo",
     "active": "Bloqueo activo",
-    "inactive": "Bloqueo inactivo",
     "liftDesc": "Los miembros podrán volver a escribir. Esto restablece Enviar mensajes para @everyone en todos los canales de texto, incluidos los que bloqueaste tú."
   },
   "events": {
     "title": "Eventos de raid recientes",
-    "description": "Linea de tiempo de raids detectados, bloqueos por antiguedad de cuenta y eventos de bloqueo.",
     "empty": "Aun no se han registrado eventos de raid. Los eventos apareceran aqui cuando se active la deteccion de raid.",
-    "actionLabel": "Accion: {{action}}",
-    "usersLabel": "Usuarios: {{count}}",
     "accountAgeLabel": "Antiguedad de cuenta: {{days}}d",
     "table": {
       "type": "Tipo",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "Bloqueo del servidor activado",
     "lockdownDisabled": "Bloqueo del servidor desactivado",
     "lockdownFailed": "Error al cambiar el estado del bloqueo"
-  },
-  "saveButton": {
-    "saving": "Guardando...",
-    "save": "Guardar cambios"
-  },
-  "labels": {
-    "seconds": "segundos",
-    "minutes": "minutos",
-    "hours": "horas"
   }
 }

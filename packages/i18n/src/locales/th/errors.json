@@ -1,25 +1,16 @@
 {
   "auth": {
     "notAuthenticated": "ยังไม่ได้ยืนยันตัวตน",
-    "sessionExpired": "เซสชันหมดอายุ",
-    "missingCode": "ไม่มีพารามิเตอร์ code",
-    "tokenExchangeFailed": "การแลกเปลี่ยนโทเค็นล้มเหลว",
-    "failedToFetchUser": "ไม่สามารถดึงข้อมูลผู้ใช้ได้"
+    "sessionExpired": "เซสชันหมดอายุ"
   },
   "permissions": {
     "noGuildPermission": "ไม่มีสิทธิ์สำหรับเซิร์ฟเวอร์นี้",
     "botNotInGuild": "บอทไม่อยู่ในเซิร์ฟเวอร์นี้",
     "insufficientPermissions": "สิทธิ์ไม่เพียงพอ",
-    "permissionsNotResolved": "ไม่สามารถตรวจสอบสิทธิ์ได้",
-    "requiresPermission": "การดำเนินการนี้ต้องการสิทธิ์ \"{{permission}}\""
+    "permissionsNotResolved": "ไม่สามารถตรวจสอบสิทธิ์ได้"
   },
   "validation": {
-    "invalidInput": "ข้อมูลไม่ถูกต้อง",
-    "missingField": "ขาดฟิลด์ที่จำเป็น: {{field}}",
     "invalidFormat": "รูปแบบ {{field}} ไม่ถูกต้อง",
-    "tooLong": "{{field}} เกินความยาวสูงสุด {{max}} ตัวอักษร",
-    "tooShort": "{{field}} ต้องมีอย่างน้อย {{min}} ตัวอักษร",
-    "outOfRange": "{{field}} ต้องอยู่ระหว่าง {{min}} และ {{max}}",
     "emptyMessage": "เขียนข้อความก่อน ส่งข้อความว่างไม่ได้"
   },
   "resources": {
@@ -31,12 +22,7 @@
     "deleteFailed": "ลบ {{resource}} ล้มเหลว"
   },
   "server": {
-    "internalError": "เกิดข้อผิดพลาดภายในเซิร์ฟเวอร์",
-    "serviceUnavailable": "บริการไม่พร้อมใช้งานชั่วคราว",
     "rateLimited": "คำขอมากเกินไป กรุณาลองอีกครั้งภายหลัง"
-  },
-  "csrf": {
-    "invalidToken": "โทเค็น CSRF ไม่ถูกต้องหรือหายไป"
   },
   "bot": {
     "unreachable": "บอตไม่ตอบกลับ ตรวจสอบใน Discord แล้วลองอีกครั้ง",

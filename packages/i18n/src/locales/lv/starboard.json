@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "Starboard konfiguracija",
-    "description": "Konfigurejiet, kad un kur tiek publiceti atzimeti zinojumi.",
     "channelId": "Starboard kanals",
     "channelIdDesc": "Kanals, kura tiek publiceti atzimeti zinojumi.",
     "starEmoji": "Zvaiagznites emodzijs",
@@ -27,7 +26,7 @@
       "stars": "Zvaiagznites",
       "channel": "Kanals",
       "date": "Datums",
-      "author": "Author"
+      "author": "Autors"
     },
     "noMessages": "Nav atziimetu zinojumu."
   },

@@ -27,11 +27,6 @@
       "success": "Edukas",
       "failed": "Ebaõnnestunud"
     },
-    "pagination": {
-      "showing": "Kuvatakse {{from}}–{{to}} / {{total}} tulemust",
-      "previous": "Eelmine",
-      "next": "Järgmine"
-    },
     "empty": {
       "title": "Logisid ei leitud",
       "description": "Reeglite täitmise logid ilmuvad siia, kui automatiseerimisreeglid hakkavad tööle."
@@ -41,7 +36,6 @@
     "title": "Sündmuselogi brauser",
     "filter": {
       "allCategories": "Kõik kategooriad",
-      "byUserId": "Filtreeri kasutaja ID järgi...",
       "entries": "{{count}} kirjet"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Täitja",
       "details": "Üksikasjad"
     },
-    "pagination": {
-      "page": "Lehekülg {{page}} / {{total}} (kokku {{count}})",
-      "previous": "Eelmine",
-      "next": "Järgmine"
-    },
     "empty": {
       "title": "Sündmuste logisid ei leitud",
       "description": "Sündmuselogid ilmuvad siia, kui logimine on seadistatud ja sündmused hakkavad toimuma."
     },
     "config": {
-      "selectChannel": "Vali logikanal",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Vali logikanal"
     },
     "details": {
       "before": "Enne",
       "after": "Pärast",
       "rolesAdded": "Lisatud rollid",
       "rolesRemoved": "Eemaldatud rollid"
+    },
+    "types": {
+      "messageDelete": "Sõnumi kustutamine",
+      "messageUpdate": "Sõnumi muutmine",
+      "messageBulkDelete": "Sõnumite hulgikustutamine",
+      "messagePin": "Sõnumi kinnitamine",
+      "messageUnpin": "Sõnumi kinnituse eemaldamine",
+      "memberJoin": "Liikme liitumine",
+      "memberLeave": "Liikme lahkumine",
+      "memberBan": "Liikme bannimine",
+      "memberUnban": "Liikme banni eemaldamine",
+      "memberKick": "Liikme väljaviskamine",
+      "memberNicknameChange": "Hüüdnime muutmine",
+      "memberRoleChange": "Liikme rollide muutmine",
+      "voiceJoin": "Häälkanaliga liitumine",
+      "voiceLeave": "Häälkanalist lahkumine",
+      "voiceSwitch": "Häälkanali vahetamine",
+      "voiceMute": "Mikrofoni vaigistamine või lubamine häälkanalis",
+      "voiceDeafen": "Heli väljalülitamine või lubamine häälkanalis",
+      "channelCreate": "Kanali loomine",
+      "channelDelete": "Kanali kustutamine",
+      "channelUpdate": "Kanali muutmine",
+      "roleCreate": "Rolli loomine",
+      "roleDelete": "Rolli kustutamine",
+      "roleUpdate": "Rolli muutmine",
+      "serverUpdate": "Serveri seadete muutmine",
+      "emojiUpdate": "Emojide muutmine",
+      "modWarn": "Hoiatuse andmine",
+      "modKick": "Väljaviskamine moderaatori poolt",
+      "modBan": "Bannimine moderaatori poolt",
+      "modTempban": "Ajutine bannimine moderaatori poolt",
+      "modTimeout": "Vaigistamine moderaatori poolt",
+      "modSoftban": "Pehme bannimine moderaatori poolt",
+      "modTempbanLiftFailed": "Ajutise banni eemaldamise ebaõnnestumine"
     }
   }
 }

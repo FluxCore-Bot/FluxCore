@@ -28,11 +28,8 @@
   "panelBuilder": {
     "title": "Titulo del panel",
     "channel": "Canal",
-    "buttonLabel": "Etiqueta del boton",
-    "welcomeMessage": "Mensaje de bienvenida",
     "category": "Categoria del ticket",
     "create": "Crear panel",
-    "edit": "Editar panel",
     "deploy": "Desplegar panel",
     "openTicket": "Abrir ticket"
   },
@@ -41,8 +38,6 @@
     "transcriptChannelDesc": "Canal donde se guardan las transcripciones de tickets al cerrar.",
     "maxTicketsPerUser": "Tickets maximos por usuario",
     "maxTicketsPerUserDesc": "Numero maximo de tickets abiertos que un usuario puede tener.",
-    "dmTranscript": "Transcripcion por MD",
-    "dmTranscriptDesc": "Enviar una copia de la transcripcion al creador del ticket por MD.",
     "staffRolesPlaceholder": "Roles del staff",
     "namingFormatHint": "Variables: {number} (con ceros), {username}",
     "autoClose": "Cierre automático tras (horas)",
@@ -79,7 +74,7 @@
     "panels": "Aun no se han creado paneles de tickets."
   },
   "loading": "Cargando tickets...",
-  "details": "Ticket #{{id}}",
+  "details": "Ticket n.º {{id}}",
   "closeTitle": "¿Cerrar el ticket #{{id}}?",
   "closeDesc": "La transcripción se guarda si hay un canal de transcripciones configurado. Después se elimina el canal."
 }

@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "رتبه",
-    "userId": "شناسه کاربر",
     "level": "سطح",
     "xp": "XP",
     "messages": "پیام‌ها",
@@ -42,44 +41,27 @@
     "announceDestDM": "پیام خصوصی",
     "announceMessage": "پیام اعلان",
     "announceMessagePlaceholder": "{user} به تازگی به **سطح {level}** رسید!",
-    "announceMessageVars": "متغیرها: {user}, {level}, {username}",
     "announceDestChannel": "یک کانال مشخص"
   },
   "roleRewards": {
-    "title": "پاداش نقش‌ها",
     "description": "اختصاص خودکار نقش‌ها وقتی اعضا به سطوح مشخصی می‌رسند.",
     "addReward": "افزودن پاداش",
     "addRewardTitle": "افزودن پاداش نقش",
     "level": "سطح",
     "levelPrefix": "سطح {{level}}",
-    "roleId": "شناسه نقش",
     "levelPlaceholder": "مثلاً ۵",
-    "rolePlaceholder": "مثلاً 123456789",
-    "removeReward": "حذف",
     "noRewards": "پاداش نقشی پیکربندی نشده."
   },
   "exclusions": {
     "title": "استثناهای XP",
-    "description": "کانال‌ها و نقش‌هایی که XP کسب نمی‌کنند.",
-    "noXpChannels": "کانال‌های بدون XP (شناسه‌ها جداشده با کاما)",
-    "noXpChannelsPlaceholder": "مثلاً 123456789, 987654321",
-    "noXpRoles": "نقش‌های بدون XP (شناسه‌ها جداشده با کاما)",
-    "noXpRolesPlaceholder": "مثلاً 123456789, 987654321",
-    "save": "ذخیره استثناها"
+    "description": "کانال‌ها و نقش‌هایی که XP کسب نمی‌کنند."
   },
   "multipliers": {
-    "title": "ضریب‌های XP",
     "description": "تنظیم ضریب‌های XP برای هر کانال یا نقش. ضریب ۲ مقدار XP کسب‌شده را دو برابر می‌کند.",
-    "channelMultipliers": "ضریب‌های کانال",
-    "roleMultipliers": "ضریب‌های نقش",
-    "channelId": "شناسه کانال",
-    "roleId": "شناسه نقش",
     "multiplier": "ضریب",
     "type": "نوع",
     "typeChannel": "کانال",
     "typeRole": "نقش",
-    "id": "شناسه",
-    "idPlaceholder": "شناسه کانال یا نقش",
     "value": "ضریب",
     "valuePlaceholder": "مثلاً ۲",
     "add": "افزودن ضریب",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "قبلی",
-    "next": "بعدی",
-    "pageInfo": "صفحه {{page}} از {{totalPages}} ({{total}} کل)"
+    "next": "بعدی"
   },
   "loading": "در حال بارگذاری جدول رتبه‌بندی...",
-  "loadingGeneric": "در حال بارگذاری...",
   "emptyLeaderboard": "هنوز هیچ عضوی XP کسب نکرده.",
   "toast": {
     "saved": "تنظیمات سطح‌بندی ذخیره شد",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}} ساعت {{minutes}} دقیقه",
     "voiceTimeMinutesOnly": "{{minutes}} دقیقه"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "آیا مطمئن هستید که می‌خواهید این پاداش نقش را حذف کنید؟ این عمل قابل بازگشت نیست.",
+  "confirmRemoveMultiplier": "آیا مطمئن هستید که می‌خواهید این ضریب XP را حذف کنید؟ این عمل قابل بازگشت نیست."
 }

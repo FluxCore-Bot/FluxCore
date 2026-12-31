@@ -3,8 +3,7 @@
   "subtitle": "Проводьте розіграші з налаштовуваною тривалістю, умовами участі та вибором переможців.",
   "stats": {
     "activeGiveaways": "Активні розіграші",
-    "pastGiveaways": "Минулі розіграші",
-    "totalEntries": "Всього учасників"
+    "pastGiveaways": "Минулі розіграші"
   },
   "table": {
     "prize": "Приз",
@@ -30,8 +29,7 @@
     "winnersCount": "Кількість переможців",
     "duration": "Тривалість",
     "channel": "Канал",
-    "requiredRole": "Необхідна роль",
-    "description": "Опис"
+    "requiredRole": "Необхідна роль"
   },
   "toast": {
     "created": "Розіграш створено",

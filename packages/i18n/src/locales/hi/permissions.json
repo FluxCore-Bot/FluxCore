@@ -13,9 +13,6 @@
     "enableTitle": "अनुमति प्रणाली चालू करें?",
     "enableDesc": "सर्वर के मालिक को छोड़कर सभी केवल वही खोल पाएंगे जिसकी अनुमति उनकी डैशबोर्ड भूमिकाएं देती हैं। बिना भूमिका वाले लोग भूमिका मिलने तक पहुंच खो देंगे।"
   },
-  "warning": {
-    "disabled": "अनुमति सिस्टम निष्क्रिय है। सभी डैशबोर्ड एडमिन के पास वर्तमान में पूर्ण एक्सेस है। विस्तृत अनुमतियां लागू करने के लिए ऊपर सक्रिय करें।"
-  },
   "tabs": {
     "roles": "रोल",
     "auditLog": "ऑडिट लॉग"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "डैशबोर्ड रोल",
     "empty": "अभी तक कोई रोल नहीं बनाया गया।",
-    "selectHint": "संपादित करने के लिए एक रोल चुनें, या नया बनाएं।",
     "default": "डिफ़ॉल्ट",
-    "name": "नाम",
-    "members": "सदस्य",
-    "permissions": "अनुमतियां",
-    "edit": "संपादित करें",
     "delete": "हटाएं"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "\"{{name}}\" रोल बनाया गया"
   },
   "roleEditor": {
-    "memberCount": "{{count}} सदस्य",
-    "memberCount_plural": "{{count}} सदस्य",
     "name": "रोल का नाम",
     "color": "रंग",
     "defaultRole": "डिफ़ॉल्ट रोल",
     "permissions": "अनुमतियां",
     "allBadge": "सभी",
-    "discordRoles": "Discord रोल",
     "permissionLabel": "{{resource}} {{action}}",
     "registryError": "अनुमति सूची लोड नहीं हो सकी। पृष्ठ को रीफ्रेश करने का प्रयास करें।",
     "registryEmpty": "अभी तक असाइन करने के लिए कोई अनुमति उपलब्ध नहीं है।",
@@ -63,14 +52,6 @@
       "assignedBy": "{{name}} द्वारा {{date}} को जोड़ा गया",
       "removeAria": "{{name}} को इस रोल से हटाएं"
     }
-  },
-  "roleForm": {
-    "name": "रोल का नाम",
-    "discordRoles": "Discord रोल",
-    "permissions": "अनुमतियां",
-    "create": "रोल बनाएं",
-    "update": "रोल अपडेट करें",
-    "cancel": "रद्द करें"
   },
   "createDialog": {
     "title": "डैशबोर्ड रोल बनाएं",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "\"{{name}}\" रोल हटाएं?",
-    "deleteMessage": "यह रोल हटा दिया जाएगा और सभी सदस्यों को अनअसाइन कर दिया जाएगा। यह कार्रवाई पूर्ववत नहीं की जा सकती।",
-    "deleteRole": "क्या आप सुनिश्चित हैं कि आप इस रोल को हटाना चाहते हैं? सदस्य अपनी असाइन की गई अनुमतियां खो देंगे।"
-  },
-  "saveButton": {
-    "saving": "सहेजा जा रहा है...",
-    "save": "परिवर्तन सहेजें"
+    "deleteMessage": "यह रोल हटा दिया जाएगा और सभी सदस्यों को अनअसाइन कर दिया जाएगा। यह कार्रवाई पूर्ववत नहीं की जा सकती।"
   },
   "deleteButton": {
-    "deleting": "हटाया जा रहा है...",
     "delete": "हटाएं"
   },
   "createButton": {
-    "creating": "बनाया जा रहा है...",
     "create": "बनाएं"
   },
   "loading": "अनुमतियां लोड हो रही हैं...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "अनुमति नहीं है",
+    "deniedMessage": "आपको <1>{{module}}</1> तक पहुंचने की अनुमति नहीं है।",
+    "requiredPermission": "आवश्यक अनुमति:",
+    "yourRoles": "आपके रोल:",
+    "contactOwner": "एक्सेस का अनुरोध करने के लिए अपने सर्वर के मालिक से संपर्क करें।"
   }
 }

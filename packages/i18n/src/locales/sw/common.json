@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "Dashibodi ya FluxCore"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Seva"
   },
   "actions": {
-    "undo": "Tendua",
     "save": "Hifadhi",
     "cancel": "Ghairi",
     "delete": "Futa",
@@ -58,21 +56,18 @@
     "submit": "Wasilisha",
     "loading": "Inapakia...",
     "retry": "Jaribu Tena",
+    "undo": "Tendua",
     "openInDiscord": "Fungua katika Discord"
   },
   "labels": {
     "enabled": "Imewashwa",
     "disabled": "Imezimwa",
     "active": "Hai",
-    "inactive": "Haifanyi Kazi",
     "none": "Hakuna",
     "all": "Zote",
-    "custom": "Maalum",
-    "default": "Chaguo-msingi",
     "required": "Inahitajika",
     "optional": "Si Lazima",
     "name": "Jina",
-    "description": "Maelezo",
     "type": "Aina",
     "status": "Hali",
     "channel": "Chaneli",
@@ -80,35 +75,32 @@
     "role": "Jukumu",
     "roles": "Majukumu",
     "member": "Mwanachama",
-    "users": "Watumiaji",
-    "conditions": "Masharti",
     "duration": "Muda",
     "reason": "Sababu",
     "language": "Lugha",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Chaguo"
   },
   "form": {
     "selectChannel": "Chagua chaneli...",
     "selectRole": "Chagua jukumu...",
     "select": "Chagua...",
+    "search": "Tafuta...",
+    "noResults": "Hakuna matokeo",
     "saving": "Inahifadhi...",
-    "saveSettings": "Hifadhi Mipangilio",
-    "previous": "Iliyotangulia",
-    "next": "Inayofuata",
     "invalidJson": "Si JSON halali — kitu chenye thamani za maandishi kinatarajiwa",
     "fieldRequired": "{{field}} inahitajika",
+    "removeItem": "Ondoa {{label}}",
+    "selectedCount_one": "Umechagua {{count}}",
+    "selectedCount_other": "Umechagua {{count}}",
+    "loading": "Inapakia...",
     "numberRange": "Weka nambari kutoka {{min}} hadi {{max}}."
   },
   "pagination": {
     "previous": "Iliyotangulia",
     "next": "Inayofuata",
-    "page": "Ukurasa {{page}} kati ya {{total}}",
-    "showing": "Inaonyesha {{from}}–{{to}} kati ya {{total}} matokeo",
-    "showingPage": "Ukurasa {{page}} kati ya {{total}} (jumla {{count}})"
+    "page": "Ukurasa {{page}} kati ya {{total}}"
   },
   "header": {
-    "settings": "Mipangilio",
     "logout": "Ondoka",
     "toggleSidebar": "Badilisha upau wa pembeni",
     "refreshData": "Onyesha upya data ya Discord"
@@ -120,64 +112,58 @@
   },
   "empty": {
     "noData": "Hakuna data inayopatikana",
-    "noResults": "Hakuna matokeo yaliyopatikana",
-    "noItems": "Hakuna vipengee bado"
+    "noResults": "Hakuna matokeo yaliyopatikana"
   },
   "time": {
-    "seconds": "sekunde",
     "minutes": "dakika",
     "hours": "masaa",
     "days": "siku",
-    "ago": "{{time}} iliyopita",
-    "in": "katika {{time}}",
-    "weeks": "weeks"
+    "weeks": "wiki"
   },
   "confirm": {
-    "title": "Una uhakika?",
     "deleteTitle": "Thibitisha kufuta",
-    "deleteMessage": "Kitendo hiki hakiwezi kutendwa upya.",
+    "deleteMessage": "Kitendo hiki hakiwezi kutenduliwa.",
     "unsavedChanges": "Una mabadiliko ambayo hayajahifadhiwa. Una uhakika unataka kuondoka?"
   },
   "accessibility": {
     "skipToContent": "Ruka hadi maudhui makuu",
-    "loading": "Inapakia maudhui",
-    "loaded": "Maudhui yamepakiwa",
     "error": "Hitilafu imetokea",
-    "menuOpen": "Menyu imefunguliwa",
-    "menuClosed": "Menyu imefungwa"
+    "notifications": "Arifa"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Tafuta lugha...",
+    "noResults": "Hakuna lugha iliyopatikana"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Weka kigezo",
+    "search": "Tafuta vigezo…",
+    "noMatches": "Hakuna kinacholingana",
+    "unknown": "Kigezo kisichojulikana {{token}}",
+    "didYouMean": "je, ulimaanisha {{suggestion}}?",
+    "results_one": "Kigezo {{count}} kinapatikana",
+    "results_other": "Vigezo {{count}} vinapatikana",
+    "hintSr": "Andika alama ya { ili kuona vigezo vinavyopatikana",
+    "errorsLabel": "Hitilafu za vigezo"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Humtaja mtumiaji",
+    "userTag": "Lebo ya mtumiaji (k.m. jina#0001)",
+    "userName": "Jina la mtumiaji",
+    "userId": "Kitambulisho cha mtumiaji",
+    "userAvatar": "URL ya picha ya wasifu ya mtumiaji",
+    "server": "Jina la seva",
+    "serverId": "Kitambulisho cha seva",
+    "memberCount": "Idadi ya wanachama wa seva",
+    "serverIcon": "URL ya ikoni ya seva",
+    "level": "Kiwango ambacho mwanachama amefikia",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "Mtaje mtumiaji aliyetumia amri",
+      "username": "Jina la mtumiaji linaloonyeshwa",
+      "userId": "Kitambulisho cha mtumiaji",
+      "server": "Jina la seva",
+      "channel": "Mtajo wa chaneli",
+      "channelName": "Jina la chaneli",
+      "memberCount": "Idadi ya wanachama wa seva"
     }
   },
   "palette": {

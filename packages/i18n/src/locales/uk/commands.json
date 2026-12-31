@@ -37,9 +37,7 @@
     "response": "Відповідь",
     "message": "Повідомлення",
     "embedTitle": "Заголовок ембеду",
-    "embedDescription": "Опис ембеду",
-    "color": "Колір",
-    "footer": "Нижній колонтитул"
+    "embedDescription": "Опис ембеду"
   },
   "options": {
     "cooldown": "Кулдаун (секунди)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Обмеження",
     "allowedChannels": "Дозволені канали (порожньо = всі)",
-    "allowedRoles": "Дозволені ролі (порожньо = всі)",
-    "addChannel": "Додати канал",
-    "addRole": "Додати роль"
+    "allowedRoles": "Дозволені ролі (порожньо = всі)"
   },
   "actions": {
     "create": "Створити",
@@ -66,12 +62,9 @@
     "removeRole": "Видалити роль"
   },
   "actionsSection": {
-    "title": "Дії ({{count}}/5)",
-    "noActions": "Дії не налаштовані. Додайте дію, щоб визначити, що робить ця команда.",
-    "maxActions": "Максимум 5 дій на команду"
+    "title": "Дії ({{count}}/5)"
   },
   "variables": {
-    "title": "Шаблонні змінні",
     "description": "Використовуйте ці змінні у відповідях команд. Вони будуть замінені реальними значеннями при спрацюванні команди.",
     "table": {
       "variable": "Змінна",
@@ -101,8 +94,6 @@
   "empty": "Користувацьких команд ще не створено.",
   "loading": "Завантаження команд...",
   "badge": {
-    "active": "Активна",
-    "disabled": "Вимкнена",
     "text": "Текст",
     "embed": "Ембед"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Назва команди обов'язкова"
   },
   "triggerPrefix": "Тригер: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Ви впевнені, що хочете видалити цю команду? Цю дію не можна скасувати."
 }

@@ -1,71 +1,67 @@
 {
-  "title": "Suggestions",
-  "subtitle": "Let members submit ideas and vote on them. Manage status and feedback.",
+  "title": "Návrhy",
+  "subtitle": "Nechte členy podávat nápady a hlasovat o nich. Spravujte jejich stav a zpětnou vazbu.",
   "stats": {
-    "totalSuggestions": "Total Suggestions",
-    "systemStatus": "System Status",
+    "totalSuggestions": "Celkem návrhů",
+    "systemStatus": "Stav systému",
     "channel": {
-      "configured": "Channel Configured",
-      "notSet": "Channel Not Set"
+      "notSet": "Kanál není nastaven"
     }
   },
   "tabs": {
-    "suggestions": "Suggestions",
-    "settings": "Settings"
+    "suggestions": "Návrhy",
+    "settings": "Nastavení"
   },
   "filter": {
-    "filterByStatus": "Filter by Status",
-    "all": "All",
-    "pending": "Pending",
-    "approved": "Approved",
-    "rejected": "Rejected",
-    "implemented": "Implemented",
-    "considered": "Under Consideration"
+    "filterByStatus": "Filtrovat podle stavu",
+    "all": "Vše",
+    "pending": "Čekající",
+    "approved": "Schválené",
+    "rejected": "Zamítnuté",
+    "implemented": "Realizované"
   },
   "table": {
     "id": "ID",
-    "author": "Author",
-    "content": "Content",
-    "status": "Status",
-    "votes": "Votes",
-    "date": "Date"
+    "author": "Autor",
+    "content": "Obsah",
+    "status": "Stav",
+    "votes": "Hlasy",
+    "date": "Datum"
   },
   "actions": {
-    "approve": "Approve",
-    "reject": "Reject",
-    "implement": "Mark Implemented",
-    "consider": "Consider",
-    "delete": "Delete"
+    "approve": "Schválit",
+    "reject": "Zamítnout",
+    "implement": "Označit jako realizované",
+    "consider": "Zvážit",
+    "delete": "Smazat"
   },
   "settings": {
-    "channel": "Suggestions Channel",
-    "channelDesc": "The channel where suggestions are posted for voting.",
-    "voteEmojis": "Vote Emojis",
-    "voteEmojisDesc": "Emojis used for upvote and downvote reactions.",
-    "autoThread": "Auto-Create Thread",
-    "autoThreadDesc": "Automatically create a discussion thread on each new suggestion.",
-    "dmOnStatusChange": "DM on Status Change",
-    "dmOnStatusChangeDesc": "Notify the author via DM when their suggestion status changes.",
-    "anonymousMode": "Anonymous Mode",
-    "anonymousModeDesc": "Hide the identity of members who submit suggestions."
+    "channel": "Kanál pro návrhy",
+    "channelDesc": "Kanál, kam se návrhy zveřejňují k hlasování.",
+    "autoThread": "Automaticky vytvořit vlákno",
+    "autoThreadDesc": "U každého nového návrhu automaticky vytvořit diskusní vlákno.",
+    "dmOnStatusChange": "Soukromá zpráva při změně stavu",
+    "dmOnStatusChangeDesc": "Upozornit autora soukromou zprávou, když se změní stav jeho návrhu.",
+    "anonymousMode": "Anonymní režim",
+    "anonymousModeDesc": "Skrýt totožnost členů, kteří podávají návrhy."
   },
   "toast": {
-    "approved": "Suggestion approved",
-    "rejected": "Suggestion rejected",
-    "implemented": "Suggestion marked as implemented",
-    "considered": "Suggestion marked as under consideration",
-    "deleted": "Suggestion deleted",
-    "actionFailed": "Failed to update suggestion",
-    "settingsSaved": "Suggestion settings saved",
-    "settingsFailed": "Failed to save suggestion settings"
+    "approved": "Návrh schválen",
+    "rejected": "Návrh zamítnut",
+    "implemented": "Návrh označen jako realizovaný",
+    "considered": "Návrh označen jako zvažovaný",
+    "deleted": "Návrh smazán",
+    "actionFailed": "Nepodařilo se aktualizovat návrh",
+    "settingsSaved": "Nastavení návrhů uloženo",
+    "settingsFailed": "Nepodařilo se uložit nastavení návrhů"
   },
-  "empty": "No suggestions yet.",
-  "loading": "Loading suggestions...",
+  "empty": "Zatím žádné návrhy.",
+  "loading": "Načítání návrhů...",
   "pagination": {
-    "previous": "Previous",
-    "next": "Next",
-    "page": "Page {{page}} of {{total}}"
+    "previous": "Předchozí",
+    "next": "Další",
+    "page": "Strana {{page}} z {{total}}"
   },
-  "confirmDelete": "Are you sure you want to delete this suggestion? This action cannot be undone.",
+  "confirmDelete": "Opravdu chcete smazat tento návrh? Tuto akci nelze vrátit zpět.",
   "details": "Návrh #{{id}}"
 }

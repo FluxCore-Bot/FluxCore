@@ -13,9 +13,6 @@
     "enableTitle": "Kas lülitada õiguste süsteem sisse?",
     "enableDesc": "Kõik peale serveri omaniku pääsevad ainult sinna, kuhu nende töölaua rollid lubavad. Rollita inimesed kaotavad ligipääsu, kuni nad rolli saavad."
   },
-  "warning": {
-    "disabled": "Õigussüsteem on keelatud. Kõigil armatuurlaua administraatoritel on praegu täielik juurdepääs. Luba see ülal, et jõustada täpsemad õigused."
-  },
   "tabs": {
     "roles": "Rollid",
     "auditLog": "Auditilogi"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Armatuurlaua rollid",
     "empty": "Rolle pole veel loodud.",
-    "selectHint": "Vali roll muutmiseks või loo uus.",
     "default": "Vaikimisi",
-    "name": "Nimi",
-    "members": "Liikmed",
-    "permissions": "Õigused",
-    "edit": "Muuda",
     "delete": "Kustuta"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Loodud roll \"{{name}}\""
   },
   "roleEditor": {
-    "memberCount": "{{count}} liige",
-    "memberCount_plural": "{{count}} liiget",
     "name": "Rolli nimi",
     "color": "Värv",
     "defaultRole": "Vaikimisi roll",
     "permissions": "Õigused",
     "allBadge": "Kõik",
-    "discordRoles": "Discord rollid",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "Õiguste loendit ei õnnestunud laadida. Proovi lehte värskendada.",
     "registryEmpty": "Määramiseks pole veel ühtegi õigust saadaval.",
@@ -63,14 +52,6 @@
       "assignedBy": "Lisas {{name}}, {{date}}",
       "removeAria": "Eemalda {{name}} sellelt rollilt"
     }
-  },
-  "roleForm": {
-    "name": "Rolli nimi",
-    "discordRoles": "Discord rollid",
-    "permissions": "Õigused",
-    "create": "Loo roll",
-    "update": "Uuenda rolli",
-    "cancel": "Tühista"
   },
   "createDialog": {
     "title": "Loo armatuurlaua roll",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "Kustuta roll \"{{name}}\"?",
-    "deleteMessage": "See eemaldab rolli ja tühistab kõigi liikmete määrangud. Seda toimingut ei saa tagasi võtta.",
-    "deleteRole": "Kas oled kindel, et soovid selle rolli kustutada? Liikmed kaotavad oma määratud õigused."
-  },
-  "saveButton": {
-    "saving": "Salvestan...",
-    "save": "Salvesta muudatused"
+    "deleteMessage": "See eemaldab rolli ja tühistab kõigi liikmete määrangud. Seda toimingut ei saa tagasi võtta."
   },
   "deleteButton": {
-    "deleting": "Kustutan...",
     "delete": "Kustuta"
   },
   "createButton": {
-    "creating": "Loon...",
     "create": "Loo"
   },
   "loading": "Laadin õiguseid...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Juurdepääs keelatud",
+    "deniedMessage": "Sul pole õigust moodulile <1>{{module}}</1> ligi pääseda.",
+    "requiredPermission": "Vajalik õigus:",
+    "yourRoles": "Sinu rollid:",
+    "contactOwner": "Juurdepääsu saamiseks võta ühendust serveri omanikuga."
   }
 }

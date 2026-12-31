@@ -28,9 +28,9 @@
     "verify": "Verifizieren"
   },
   "panelModeDescriptions": {
-    "toggle": "Umschalten (hinzufuegen/entfernen)",
+    "toggle": "Umschalten (hinzufügen/entfernen)",
     "unique": "Einzigartig (eine zur Zeit)",
-    "verify": "Verifizieren (nur hinzufuegen)"
+    "verify": "Verifizieren (nur hinzufügen)"
   },
   "status": {
     "deployed": "Bereitgestellt",
@@ -40,16 +40,12 @@
     "createPanel": "Panel erstellen",
     "editPanel": "Panel bearbeiten"
   },
-  "panelList": {
-    "title": "Alle Panels"
-  },
   "form": {
     "name": "Name",
     "namePlaceholder": "z.B. Farbrollen",
     "type": "Typ",
     "mode": "Modus",
     "channel": "Kanal",
-    "channelPlaceholder": "Kanal auswaehlen",
     "minRoles": "Min. Rollen",
     "minRolesPlaceholder": "0",
     "maxRoles": "Max. Rollen",
@@ -60,22 +56,18 @@
     "embedDescription": "Beschreibung",
     "embedDescriptionPlaceholder": "Beschreibungstext",
     "rolesCount": "Rollen ({{count}}/25)",
-    "addRole": "Rolle hinzufuegen"
+    "addRole": "Rolle hinzufügen"
   },
   "entry": {
     "role": "Rolle",
-    "rolePlaceholder": "Rolle auswaehlen",
     "label": "Bezeichnung",
-    "labelPlaceholder": "Button-Bezeichnung",
     "emoji": "Emoji",
-    "emojiPlaceholder": "z.B. star",
     "description": "Beschreibung",
-    "descriptionPlaceholder": "Optionsbeschreibung",
     "style": "Stil"
   },
   "buttonStyles": {
-    "primary": "Primaer",
-    "secondary": "Sekundaer",
+    "primary": "Primär",
+    "secondary": "Sekundär",
     "success": "Erfolg",
     "danger": "Gefahr"
   },
@@ -84,15 +76,13 @@
     "update": "Aktualisieren",
     "cancel": "Abbrechen",
     "deploy": "Bereitstellen",
-    "delete": "Loeschen",
-    "addEntry": "Eintrag hinzufuegen",
+    "delete": "Löschen",
+    "addEntry": "Eintrag hinzufügen",
     "removeEntry": "Eintrag entfernen"
   },
   "preview": {
     "title": "Live-Vorschau",
-    "description": "Vorschau, wie Ihre Panels in Discord aussehen werden.",
-    "selectRoles": "Rollen auswaehlen...",
-    "noPreview": "Keine Panels zur Vorschau."
+    "selectRoles": "Rollen auswählen..."
   },
   "empty": "Noch keine Rollenpanels erstellt. Klicken Sie auf \"Panel erstellen\", um loszulegen.",
   "toast": {
@@ -100,8 +90,8 @@
     "createFailed": "Panel konnte nicht erstellt werden",
     "updated": "Panel aktualisiert",
     "updateFailed": "Panel konnte nicht aktualisiert werden",
-    "deleted": "Panel geloescht",
-    "deleteFailed": "Panel konnte nicht geloescht werden",
+    "deleted": "Panel gelöscht",
+    "deleteFailed": "Panel konnte nicht gelöscht werden",
     "deployed": "Rollenpanel im Kanal bereitgestellt",
     "deployFailed": "Panel konnte nicht gesendet werden",
     "nameRequired": "Panel-Name ist erforderlich",

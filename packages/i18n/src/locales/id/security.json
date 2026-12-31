@@ -6,10 +6,7 @@
     "description": "Aktifkan deteksi otomatis dan respons terhadap raid terkoordinasi, akun mencurigakan, dan tindakan destruktif."
   },
   "sections": {
-    "joinRate": "Tingkat Bergabung",
-    "accountAge": "Umur Akun",
     "antiNuke": "Anti-Nuke",
-    "lockdown": "Lockdown",
     "events": "Kejadian"
   },
   "joinRate": {
@@ -39,33 +36,19 @@
     "title": "Perlindungan Anti-Nuke",
     "description": "Deteksi penghapusan massal saluran/peran dan karantina pengguna yang bertanggung jawab dengan menghapus semua peran mereka.",
     "threshold": "Ambang Penghapusan",
-    "thresholdHint": "Jumlah penghapusan dalam 10 detik untuk memicu karantina",
-    "channelDeleteThreshold": "Ambang Hapus Saluran",
-    "roleDeleteThreshold": "Ambang Hapus Peran",
-    "massbanThreshold": "Ambang Ban Massal",
-    "interval": "Interval (detik)",
-    "action": "Aksi"
+    "thresholdHint": "Jumlah penghapusan dalam 10 detik untuk memicu karantina"
   },
   "lockdown": {
     "title": "Lockdown Otomatis saat Raid",
     "description": "Kunci semua saluran secara otomatis ketika raid terdeteksi.",
-    "whitelistedRoles": "ID Peran yang Dikecualikan (dipisahkan koma)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "Anggota dengan peran ini akan dikecualikan dari deteksi raid.",
-    "logChannel": "ID Saluran Log",
-    "logChannelPlaceholder": "ID saluran untuk log kejadian raid...",
-    "enableButton": "Aktifkan Lockdown",
     "disableButton": "Nonaktifkan Lockdown",
     "active": "Lockdown Aktif",
-    "inactive": "Lockdown Tidak Aktif",
     "liftDesc": "Anggota dapat menulis lagi. Ini mengatur ulang Kirim Pesan untuk @everyone di setiap saluran teks, termasuk yang Anda kunci sendiri."
   },
   "events": {
     "title": "Kejadian Raid Terbaru",
-    "description": "Garis waktu raid yang terdeteksi, pemblokiran umur akun, dan kejadian lockdown.",
     "empty": "Belum ada kejadian raid yang tercatat. Kejadian akan muncul di sini ketika deteksi raid terpicu.",
-    "actionLabel": "Aksi: {{action}}",
-    "usersLabel": "Pengguna: {{count}}",
     "accountAgeLabel": "Umur akun: {{days}}h",
     "table": {
       "type": "Tipe",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "Lockdown server diaktifkan",
     "lockdownDisabled": "Lockdown server dinonaktifkan",
     "lockdownFailed": "Gagal mengalihkan lockdown"
-  },
-  "saveButton": {
-    "saving": "Menyimpan...",
-    "save": "Simpan Perubahan"
-  },
-  "labels": {
-    "seconds": "detik",
-    "minutes": "menit",
-    "hours": "jam"
   }
 }

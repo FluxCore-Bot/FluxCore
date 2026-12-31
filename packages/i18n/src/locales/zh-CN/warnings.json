@@ -3,8 +3,7 @@
   "subtitle": "追踪和管理成员警告，设置自动升级处罚。",
   "stats": {
     "totalWarnings": "警告总数",
-    "escalationRules": "升级规则",
-    "dmOnWarn": "警告时私信"
+    "escalationRules": "升级规则"
   },
   "tabs": {
     "warnings": "警告日志",
@@ -65,7 +64,6 @@
   },
   "noWarningsDesc": "尚未发出任何警告",
   "confirmDelete": "确定要删除此项吗？此操作无法撤销。",
-  "confirmRemoveEscalation": "确定要移除此升级规则吗？此操作无法撤销。",
   "deleteTitle": "删除警告 #{{id}}？",
   "deleteAll": "删除全部 {{total}} 条警告",
   "deleteAllTitle": "删除 {{name}} 的全部 {{total}} 条警告？",

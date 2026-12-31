@@ -37,9 +37,7 @@
     "response": "Отговор",
     "message": "Съобщение",
     "embedTitle": "Заглавие на embed",
-    "embedDescription": "Описание на embed",
-    "color": "Цвят",
-    "footer": "Долен колонтитул"
+    "embedDescription": "Описание на embed"
   },
   "options": {
     "cooldown": "Изчакване (секунди)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Ограничения",
     "allowedChannels": "Разрешени канали (празно = всички)",
-    "allowedRoles": "Разрешени роли (празно = всички)",
-    "addChannel": "Добави канал",
-    "addRole": "Добави роля"
+    "allowedRoles": "Разрешени роли (празно = всички)"
   },
   "actions": {
     "create": "Създай",
@@ -66,12 +62,9 @@
     "removeRole": "Премахни роля"
   },
   "actionsSection": {
-    "title": "Действия ({{count}}/5)",
-    "noActions": "Няма конфигурирани действия. Добавете действие, за да определите какво прави тази команда.",
-    "maxActions": "Максимум 5 действия на команда"
+    "title": "Действия ({{count}}/5)"
   },
   "variables": {
-    "title": "Шаблонни променливи",
     "description": "Използвайте тези променливи в отговорите на командите. Те ще бъдат заменени с реалните стойности при задействане на командата.",
     "table": {
       "variable": "Променлива",
@@ -101,14 +94,12 @@
   "empty": "Все още няма създадени персонализирани команди.",
   "loading": "Зареждане на команди...",
   "badge": {
-    "active": "Активна",
-    "disabled": "Неактивна",
     "text": "Текст",
-    "embed": "Embed"
+    "embed": "Ембед"
   },
   "validation": {
     "nameRequired": "Името на командата е задължително"
   },
   "triggerPrefix": "Задействане: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Сигурни ли сте, че искате да изтриете тази команда? Това действие не може да бъде отменено."
 }

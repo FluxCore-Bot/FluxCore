@@ -3,8 +3,7 @@
   "subtitle": "Izveidojiet atkartojosooss automatiski publicetus zinojumus pec konfigurejamiem grafikiem.",
   "stats": {
     "totalMessages": "Kopejie zinojumi",
-    "active": "Aktivi",
-    "inactive": "Neaktivi"
+    "active": "Aktivi"
   },
   "table": {
     "name": "Nosaukums",

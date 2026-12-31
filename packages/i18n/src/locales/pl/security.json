@@ -6,10 +6,7 @@
     "description": "Włącz automatyczne wykrywanie i reagowanie na skoordynowane rajdy, podejrzane konta i destrukcyjne działania."
   },
   "sections": {
-    "joinRate": "Częstotliwość dołączeń",
-    "accountAge": "Wiek konta",
     "antiNuke": "Anti-Nuke",
-    "lockdown": "Blokada",
     "events": "Zdarzenia"
   },
   "joinRate": {
@@ -23,7 +20,7 @@
     "actionHint": "Akcja wobec podejrzanych uczestników rajdu",
     "actions": {
       "ban": "Ban",
-      "kick": "Kick",
+      "kick": "Wyrzucenie",
       "timeout": "Timeout",
       "lockdown": "Blokada"
     }
@@ -39,33 +36,19 @@
     "title": "Ochrona Anti-Nuke",
     "description": "Wykrywaj masowe usuwanie kanałów/ról i poddaj kwarantannie odpowiedzialnego użytkownika, usuwając wszystkie jego role.",
     "threshold": "Próg usunięć",
-    "thresholdHint": "Liczba usunięć w ciągu 10 sekund wyzwalająca kwarantannę",
-    "channelDeleteThreshold": "Próg usuwania kanałów",
-    "roleDeleteThreshold": "Próg usuwania ról",
-    "massbanThreshold": "Próg masowych banów",
-    "interval": "Interwał (sekundy)",
-    "action": "Akcja"
+    "thresholdHint": "Liczba usunięć w ciągu 10 sekund wyzwalająca kwarantannę"
   },
   "lockdown": {
     "title": "Auto-blokada przy rajdzie",
     "description": "Automatycznie zablokuj wszystkie kanały po wykryciu rajdu.",
-    "whitelistedRoles": "ID ról na białej liście (oddzielone przecinkami)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "Członkowie z tymi rolami będą wyłączeni z wykrywania rajdów.",
-    "logChannel": "ID kanału logów",
-    "logChannelPlaceholder": "ID kanału do logów zdarzeń rajdów...",
-    "enableButton": "Włącz blokadę",
     "disableButton": "Wyłącz blokadę",
     "active": "Blokada aktywna",
-    "inactive": "Blokada nieaktywna",
     "liftDesc": "Członkowie znów będą mogli pisać. Resetuje to wysyłanie wiadomości dla @everyone na każdym kanale tekstowym, także na tych zablokowanych przez Ciebie."
   },
   "events": {
     "title": "Ostatnie zdarzenia rajdów",
-    "description": "Chronologia wykrytych rajdów, blokad wieku kont i zdarzeń blokady.",
     "empty": "Brak zarejestrowanych zdarzeń rajdów. Zdarzenia pojawią się tutaj po wyzwoleniu wykrywania.",
-    "actionLabel": "Akcja: {{action}}",
-    "usersLabel": "Użytkownicy: {{count}}",
     "accountAgeLabel": "Wiek konta: {{days}}d",
     "table": {
       "type": "Typ",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "Blokada serwera włączona",
     "lockdownDisabled": "Blokada serwera wyłączona",
     "lockdownFailed": "Nie udało się przełączyć blokady"
-  },
-  "saveButton": {
-    "saving": "Zapisywanie...",
-    "save": "Zapisz zmiany"
-  },
-  "labels": {
-    "seconds": "sekundy",
-    "minutes": "minuty",
-    "hours": "godziny"
   }
 }

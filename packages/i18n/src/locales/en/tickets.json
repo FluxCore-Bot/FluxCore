@@ -28,11 +28,8 @@
   "panelBuilder": {
     "title": "Panel Title",
     "channel": "Channel",
-    "buttonLabel": "Button Label",
-    "welcomeMessage": "Welcome Message",
     "category": "Ticket Category",
     "create": "Create Panel",
-    "edit": "Edit Panel",
     "deploy": "Deploy Panel",
     "openTicket": "Open Ticket"
   },
@@ -41,8 +38,6 @@
     "transcriptChannelDesc": "Channel where ticket transcripts are saved on close.",
     "maxTicketsPerUser": "Max Tickets per User",
     "maxTicketsPerUserDesc": "Maximum number of open tickets a single user can have.",
-    "dmTranscript": "DM Transcript",
-    "dmTranscriptDesc": "Send a copy of the transcript to the ticket creator via DM.",
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Auto-Close After (hours)",

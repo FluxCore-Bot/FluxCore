@@ -27,11 +27,6 @@
       "success": "Erfolgreich",
       "failed": "Fehlgeschlagen"
     },
-    "pagination": {
-      "showing": "{{from}} bis {{to}} von {{total}} Ergebnissen",
-      "previous": "Zurück",
-      "next": "Weiter"
-    },
     "empty": {
       "title": "Keine Protokolle gefunden",
       "description": "Regelausführungsprotokolle erscheinen hier, sobald Automatisierungsregeln ausgeführt werden."
@@ -41,7 +36,6 @@
     "title": "Ereignisprotokoll-Browser",
     "filter": {
       "allCategories": "Alle Kategorien",
-      "byUserId": "Nach Benutzer-ID filtern...",
       "entries": "{{count}} Einträge"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Ausführer",
       "details": "Details"
     },
-    "pagination": {
-      "page": "Seite {{page}} von {{total}} ({{count}} gesamt)",
-      "previous": "Zurück",
-      "next": "Weiter"
-    },
     "empty": {
       "title": "Keine Ereignisprotokolle gefunden",
       "description": "Ereignisprotokolle erscheinen hier, sobald die Protokollierung konfiguriert ist und Ereignisse auftreten."
     },
     "config": {
-      "selectChannel": "Protokollkanal auswählen",
-      "moreEvents_one": "+{{count}} weiterer",
-      "moreEvents_other": "+{{count}} weitere"
+      "selectChannel": "Protokollkanal auswählen"
     },
     "details": {
       "before": "Vorher",
       "after": "Nachher",
       "rolesAdded": "Hinzugefügte Rollen",
       "rolesRemoved": "Entfernte Rollen"
+    },
+    "types": {
+      "messageDelete": "Nachricht gelöscht",
+      "messageUpdate": "Nachricht bearbeitet",
+      "messageBulkDelete": "Mehrere Nachrichten auf einmal gelöscht",
+      "messagePin": "Nachricht angepinnt",
+      "messageUnpin": "Nachricht losgelöst",
+      "memberJoin": "Mitglied beigetreten",
+      "memberLeave": "Mitglied gegangen",
+      "memberBan": "Mitglied gebannt",
+      "memberUnban": "Bann aufgehoben",
+      "memberKick": "Mitglied gekickt",
+      "memberNicknameChange": "Spitzname geändert",
+      "memberRoleChange": "Rollen des Mitglieds geändert",
+      "voiceJoin": "Sprachkanal betreten",
+      "voiceLeave": "Sprachkanal verlassen",
+      "voiceSwitch": "Sprachkanal gewechselt",
+      "voiceMute": "Mikrofon im Sprachkanal stumm- oder freigeschaltet",
+      "voiceDeafen": "Ton im Sprachkanal aus- oder eingeschaltet",
+      "channelCreate": "Kanal erstellt",
+      "channelDelete": "Kanal gelöscht",
+      "channelUpdate": "Kanal geändert",
+      "roleCreate": "Rolle erstellt",
+      "roleDelete": "Rolle gelöscht",
+      "roleUpdate": "Rolle geändert",
+      "serverUpdate": "Servereinstellungen geändert",
+      "emojiUpdate": "Emoji geändert",
+      "modWarn": "Verwarnung ausgesprochen",
+      "modKick": "Von Moderator gekickt",
+      "modBan": "Von Moderator gebannt",
+      "modTempban": "Von Moderator temporär gebannt",
+      "modTimeout": "Timeout durch Moderator",
+      "modSoftban": "Softban durch Moderator",
+      "modTempbanLiftFailed": "Temporärer Bann konnte nicht aufgehoben werden"
     }
   }
 }

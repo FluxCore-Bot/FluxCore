@@ -7,23 +7,14 @@
     "executions": "Executions",
     "successRate": "Success Rate"
   },
-  "errorsInLast24h": "{{count}} error in last 24h",
-  "errorsInLast24h_other": "{{count}} errors in last 24h",
   "recentActivity": {
     "title": "Recent Activity",
     "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "empty": "No activity recorded yet"
   },
   "eventDistribution": {
     "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "empty": "No event data yet"
   },
   "executionChart": {
     "title": "Execution Trend",

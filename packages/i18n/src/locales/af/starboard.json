@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "Sterbord-konfigurasie",
-    "description": "Stel op wanneer en waar gesterde boodskappe geplaas word.",
     "channelId": "Sterbordkanaal",
     "channelIdDesc": "Die kanaal waar gesterde boodskappe geplaas word.",
     "starEmoji": "Ster-emoji",
@@ -27,7 +26,7 @@
       "stars": "Sterre",
       "channel": "Kanaal",
       "date": "Datum",
-      "author": "Author"
+      "author": "Outeur"
     },
     "noMessages": "Nog geen gesterde boodskappe nie."
   },

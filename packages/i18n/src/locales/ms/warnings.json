@@ -3,8 +3,7 @@
   "subtitle": "Jejak dan urus amaran ahli dengan eskalasi automatik.",
   "stats": {
     "totalWarnings": "Jumlah Amaran",
-    "escalationRules": "Peraturan Eskalasi",
-    "dmOnWarn": "DM semasa Diberi Amaran"
+    "escalationRules": "Peraturan Eskalasi"
   },
   "tabs": {
     "warnings": "Log Amaran",
@@ -18,7 +17,6 @@
     "reason": "Sebab",
     "date": "Tarikh"
   },
-  "filter": {},
   "pagination": {
     "previous": "Sebelumnya",
     "next": "Seterusnya",
@@ -50,7 +48,7 @@
     "warnings": "{{count}} amaran",
     "min": "{{count}} min",
     "timeout": "Timeout",
-    "kick": "Kick",
+    "kick": "Tendang",
     "ban": "Ban",
     "durationLabel": "Tempoh (saat)",
     "thresholdPlaceholder": "cth. 3",
@@ -63,9 +61,8 @@
     "requireReason": "Wajibkan Sebab",
     "requireReasonDesc": "Moderator mesti memberikan sebab apabila mengeluarkan amaran."
   },
-  "noWarningsDesc": "No warnings have been issued yet",
-  "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "noWarningsDesc": "Belum ada amaran dikeluarkan",
+  "confirmDelete": "Adakah anda pasti mahu memadam item ini? Tindakan ini tidak boleh dibuat asal.",
   "deleteTitle": "Padam amaran #{{id}}?",
   "deleteAll": "Padam semua {{total}} amaran",
   "deleteAllTitle": "Padam semua {{total}} amaran {{name}}?",

@@ -40,16 +40,12 @@
     "createPanel": "पैनल बनाएं",
     "editPanel": "पैनल संपादित करें"
   },
-  "panelList": {
-    "title": "सभी पैनल"
-  },
   "form": {
     "name": "नाम",
     "namePlaceholder": "जैसे रंग रोल",
     "type": "प्रकार",
     "mode": "मोड",
     "channel": "चैनल",
-    "channelPlaceholder": "चैनल चुनें",
     "minRoles": "न्यूनतम रोल",
     "minRolesPlaceholder": "0",
     "maxRoles": "अधिकतम रोल",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "रोल",
-    "rolePlaceholder": "रोल चुनें",
     "label": "लेबल",
-    "labelPlaceholder": "बटन लेबल",
     "emoji": "इमोजी",
-    "emojiPlaceholder": "जैसे star",
     "description": "विवरण",
-    "descriptionPlaceholder": "विकल्प विवरण",
     "style": "स्टाइल"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "लाइव प्रीव्यू",
-    "description": "देखें कि आपके पैनल Discord में कैसे दिखाई देंगे।",
-    "selectRoles": "रोल चुनें...",
-    "noPreview": "प्रीव्यू के लिए कोई पैनल नहीं।"
+    "selectRoles": "रोल चुनें..."
   },
   "empty": "अभी तक कोई रोल पैनल नहीं बनाया गया। शुरू करने के लिए \"पैनल बनाएं\" पर क्लिक करें।",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "हर प्रविष्टि के लिए एक भूमिका चुनें।"
   },
   "loading": "पैनल लोड हो रहे हैं...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "क्या आप सुनिश्चित हैं कि आप इस रोल पैनल को हटाना चाहते हैं? यह कार्रवाई पूर्ववत नहीं की जा सकती।"
 }

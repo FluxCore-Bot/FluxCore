@@ -27,11 +27,6 @@
       "success": "Uspješno",
       "failed": "Neuspješno"
     },
-    "pagination": {
-      "showing": "Prikazano {{from}}–{{to}} od {{total}} rezultata",
-      "previous": "Prethodna",
-      "next": "Sljedeća"
-    },
     "empty": {
       "title": "Nema zapisa",
       "description": "Zapisi izvršenja pravila pojavit će se ovdje kada automatizacijska pravila počnu raditi."
@@ -41,7 +36,6 @@
     "title": "Preglednik evidencije događaja",
     "filter": {
       "allCategories": "Sve kategorije",
-      "byUserId": "Filtriraj po ID korisnika...",
       "entries": "{{count}} unosa"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Izvršitelj",
       "details": "Pojedinosti"
     },
-    "pagination": {
-      "page": "Stranica {{page}} od {{total}} ({{count}} ukupno)",
-      "previous": "Prethodna",
-      "next": "Sljedeća"
-    },
     "empty": {
       "title": "Nema evidencija događaja",
       "description": "Evidencije događaja pojavit će se ovdje kada se konfigurira zapisivanje i počnu se događati eventi."
     },
     "config": {
-      "selectChannel": "Odaberite kanal za zapise",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Odaberite kanal za zapise"
     },
     "details": {
       "before": "Prije",
       "after": "Poslije",
       "rolesAdded": "Dodane uloge",
       "rolesRemoved": "Uklonjene uloge"
+    },
+    "types": {
+      "messageDelete": "Poruka obrisana",
+      "messageUpdate": "Poruka uređena",
+      "messageBulkDelete": "Poruke masovno obrisane",
+      "messagePin": "Poruka prikvačena",
+      "messageUnpin": "Poruka otkvačena",
+      "memberJoin": "Član se pridružio",
+      "memberLeave": "Član napustio poslužitelj",
+      "memberBan": "Članu izrečena zabrana",
+      "memberUnban": "Članu ukinuta zabrana",
+      "memberKick": "Član izbačen",
+      "memberNicknameChange": "Nadimak promijenjen",
+      "memberRoleChange": "Uloge člana promijenjene",
+      "voiceJoin": "Ulazak u glasovni kanal",
+      "voiceLeave": "Izlazak iz glasovnog kanala",
+      "voiceSwitch": "Prelazak u drugi glasovni kanal",
+      "voiceMute": "Mikrofon isključen ili uključen",
+      "voiceDeafen": "Zvuk isključen ili uključen",
+      "channelCreate": "Kanal stvoren",
+      "channelDelete": "Kanal obrisan",
+      "channelUpdate": "Kanal izmijenjen",
+      "roleCreate": "Uloga stvorena",
+      "roleDelete": "Uloga obrisana",
+      "roleUpdate": "Uloga izmijenjena",
+      "serverUpdate": "Postavke poslužitelja izmijenjene",
+      "emojiUpdate": "Emoji izmijenjen",
+      "modWarn": "Upozorenje izdano",
+      "modKick": "Izbacivanje od strane moderatora",
+      "modBan": "Zabrana od strane moderatora",
+      "modTempban": "Privremena zabrana od strane moderatora",
+      "modTimeout": "Privremeno utišavanje od strane moderatora",
+      "modSoftban": "Meka zabrana od strane moderatora",
+      "modTempbanLiftFailed": "Ukidanje privremene zabrane nije uspjelo"
     }
   }
 }

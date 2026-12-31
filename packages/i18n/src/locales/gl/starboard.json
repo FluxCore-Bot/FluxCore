@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "Configuración do Starboard",
-    "description": "Configura cando e onde se publican as mensaxes destacadas.",
     "channelId": "Canal do Starboard",
     "channelIdDesc": "O canal onde se publican as mensaxes destacadas.",
     "starEmoji": "Emoji de Estrela",
@@ -27,7 +26,7 @@
       "stars": "Estrelas",
       "channel": "Canal",
       "date": "Data",
-      "author": "Author"
+      "author": "Autor"
     },
     "noMessages": "Aínda non hai mensaxes destacadas."
   },

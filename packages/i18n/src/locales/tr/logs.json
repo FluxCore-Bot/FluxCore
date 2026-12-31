@@ -27,11 +27,6 @@
       "success": "Başarılı",
       "failed": "Başarısız"
     },
-    "pagination": {
-      "showing": "{{total}} sonuçtan {{from}} - {{to}} arası gösteriliyor",
-      "previous": "Önceki",
-      "next": "Sonraki"
-    },
     "empty": {
       "title": "Günlük bulunamadı",
       "description": "Otomasyon kuralları çalışmaya başladığında kural yürütme günlükleri burada görünecektir."
@@ -41,7 +36,6 @@
     "title": "Olay Günlüğü Tarayıcısı",
     "filter": {
       "allCategories": "Tüm Kategoriler",
-      "byUserId": "Kullanıcı Kimliğine göre filtrele...",
       "entries": "{{count}} kayıt"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Uygulayan",
       "details": "Ayrıntılar"
     },
-    "pagination": {
-      "page": "{{total}} sayfalık {{page}}. sayfa (toplam {{count}})",
-      "previous": "Önceki",
-      "next": "Sonraki"
-    },
     "empty": {
       "title": "Olay günlüğü bulunamadı",
       "description": "Günlük kaydı yapılandırıldığında ve olaylar gerçekleşmeye başladığında olay günlükleri burada görünecektir."
     },
     "config": {
-      "selectChannel": "Günlük kanalı seçin",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Günlük kanalı seçin"
     },
     "details": {
       "before": "Önce",
       "after": "Sonra",
       "rolesAdded": "Eklenen roller",
       "rolesRemoved": "Kaldırılan roller"
+    },
+    "types": {
+      "messageDelete": "Mesaj silindi",
+      "messageUpdate": "Mesaj düzenlendi",
+      "messageBulkDelete": "Mesajlar toplu silindi",
+      "messagePin": "Mesaj sabitlendi",
+      "messageUnpin": "Mesajın sabitlemesi kaldırıldı",
+      "memberJoin": "Üye katıldı",
+      "memberLeave": "Üye ayrıldı",
+      "memberBan": "Üye yasaklandı",
+      "memberUnban": "Üyenin yasağı kaldırıldı",
+      "memberKick": "Üye atıldı",
+      "memberNicknameChange": "Takma ad değişti",
+      "memberRoleChange": "Üyenin rolleri değişti",
+      "voiceJoin": "Ses kanalına katıldı",
+      "voiceLeave": "Ses kanalından ayrıldı",
+      "voiceSwitch": "Ses kanalını değiştirdi",
+      "voiceMute": "Seste susturuldu veya susturması kaldırıldı",
+      "voiceDeafen": "Seste sağırlaştırıldı veya sağırlaştırması kaldırıldı",
+      "channelCreate": "Kanal oluşturuldu",
+      "channelDelete": "Kanal silindi",
+      "channelUpdate": "Kanal değiştirildi",
+      "roleCreate": "Rol oluşturuldu",
+      "roleDelete": "Rol silindi",
+      "roleUpdate": "Rol değiştirildi",
+      "serverUpdate": "Sunucu ayarları değiştirildi",
+      "emojiUpdate": "Emoji değiştirildi",
+      "modWarn": "Uyarı verildi",
+      "modKick": "Moderatör tarafından atıldı",
+      "modBan": "Moderatör tarafından yasaklandı",
+      "modTempban": "Moderatör tarafından geçici yasaklandı",
+      "modTimeout": "Moderatör tarafından zaman aşımı uygulandı",
+      "modSoftban": "Moderatör tarafından yumuşak yasaklandı",
+      "modTempbanLiftFailed": "Geçici yasak kaldırılamadı"
     }
   }
 }

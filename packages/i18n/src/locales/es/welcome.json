@@ -1,7 +1,6 @@
 {
   "title": "Bienvenida y despedida",
   "subtitle": "Configura mensajes de bienvenida y despedida, imagenes y roles automaticos.",
-  "loadingSubtitle": "Configura los mensajes de bienvenida y despedida para tu servidor.",
   "tabs": {
     "welcome": "Bienvenida",
     "welcomeImage": "Imagen de bienvenida",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "Mensaje de bienvenida",
     "description": "Envia un embed personalizado cuando un nuevo miembro se une.",
-    "channelLabel": "ID del canal de bienvenida",
-    "channelPlaceholder": "ID del canal...",
     "embedBuilder": "Editor de embed"
   },
   "welcomeImage": {
     "title": "Imagen de bienvenida",
-    "description": "Genera una tarjeta de imagen personalizada con el avatar del miembro cuando se une.",
-    "disabled": "Activa el interruptor de arriba para configurar las imagenes de bienvenida."
+    "description": "Genera una tarjeta de imagen personalizada con el avatar del miembro cuando se une."
   },
   "farewell": {
     "title": "Mensaje de despedida",
-    "description": "Envia un mensaje cuando un miembro abandona el servidor.",
-    "channelLabel": "ID del canal de despedida",
-    "channelPlaceholder": "ID del canal..."
+    "description": "Envia un mensaje cuando un miembro abandona el servidor."
   },
   "farewellImage": {
     "title": "Imagen de despedida",
-    "description": "Genera una tarjeta de despedida personalizada cuando un miembro se va.",
-    "disabled": "Activa el interruptor de arriba para configurar las imagenes de despedida."
+    "description": "Genera una tarjeta de despedida personalizada cuando un miembro se va."
   },
   "dm": {
     "title": "MD de bienvenida",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "Rol automatico",
-    "description": "Asigna roles automaticamente a los nuevos miembros cuando se unen. Los bots estan excluidos. El bot debe tener un rol superior a los roles listados aqui.",
-    "label": "IDs de roles (separados por comas)",
-    "placeholder": "123456789, 987654321"
+    "description": "Asigna roles automaticamente a los nuevos miembros cuando se unen. Los bots estan excluidos. El bot debe tener un rol superior a los roles listados aqui."
   },
   "embed": {
     "title": "Titulo",
@@ -54,16 +45,6 @@
     "titlePlaceholder": "¡Bienvenido a {server}!",
     "descriptionPlaceholder": "¡Hola {user}, bienvenido a **{server}**! Eres el miembro #{membercount}.",
     "footerPlaceholder": "Texto del pie..."
-  },
-  "saveChanges": "Guardar cambios",
-  "saving": "Guardando...",
-  "sendTest": "Enviar mensaje de prueba",
-  "sending": "Enviando...",
-  "toast": {
-    "saved": "Configuracion de bienvenida guardada",
-    "saveFailed": "Error al guardar la configuracion",
-    "testSent": "Mensaje de prueba enviado",
-    "testFailed": "Error al enviar el mensaje de prueba"
   },
   "defaults": {
     "welcomeSubtitle": "¡Bienvenido a {server}!",
@@ -80,9 +61,13 @@
   },
   "imageEditor": {
     "livePreview": "Vista previa en vivo",
-    "previewAlt": "Vista previa de la imagen de {{type}}",
     "generatingPreview": "Generando vista previa...",
     "previewPlaceholder": "La vista previa aparecerá aquí",
+    "previewFailedHint": "No se pudo generar la vista previa. Prueba a actualizar o cambiar de modo.",
+    "clientMode": "Instantánea",
+    "serverMode": "Servidor",
+    "switchToServer": "Cambiar a vista previa del servidor",
+    "switchToClient": "Cambiar a vista previa instantánea",
     "template": "Plantilla",
     "background": {
       "title": "Fondo",
@@ -148,10 +133,21 @@
       "uploadFailed": "No se pudo subir el fondo",
       "previewFailed": "No se pudo generar la vista previa"
     },
-    "previewFailedHint": "No se pudo generar la vista previa. Prueba a actualizar o cambiar de modo.",
-    "clientMode": "Instantánea",
-    "serverMode": "Servidor",
-    "switchToServer": "Cambiar a vista previa del servidor",
-    "switchToClient": "Cambiar a vista previa instantánea"
+    "templates": {
+      "aurora": "Degradados de ensueño con un brillo suave. Etérea y envolvente.",
+      "elegant": "Diseño refinado con bordes finos y separadores discretos. Elegante y sofisticada.",
+      "horizon": "Formato horizontal con el avatar a la izquierda y el texto a la derecha. Moderna y equilibrada.",
+      "minimal": "Muy limpia, con un avatar pequeño y texto compacto. Deja lucir el fondo.",
+      "neon": "Inspirada en el ciberpunk, con toques de neón y efectos de brillo. Pensada para servidores de juegos.",
+      "starter": "Diseño clásico centrado. Limpia y universal, sirve para cualquier servidor."
+    }
+  },
+  "sendTest": "Enviar mensaje de prueba",
+  "sending": "Enviando...",
+  "toast": {
+    "saved": "Configuracion de bienvenida guardada",
+    "saveFailed": "Error al guardar la configuracion",
+    "testSent": "Mensaje de prueba enviado",
+    "testFailed": "Error al enviar el mensaje de prueba"
   }
 }

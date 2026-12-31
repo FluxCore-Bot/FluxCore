@@ -21,7 +21,7 @@
     "command": "!komanda",
     "keyword": "Raktazodis",
     "startsWith": "Prasideda nuo",
-    "regex": "Regex",
+    "regex": "Reguliarusis reiškinys",
     "prefixCommand": "Prefikso komanda (!pavadinimas)",
     "keywordContains": "Raktazodis (turi)"
   },
@@ -37,9 +37,7 @@
     "response": "Atsakymas",
     "message": "Zinute",
     "embedTitle": "Embed pavadinimas",
-    "embedDescription": "Embed aprasymas",
-    "color": "Spalva",
-    "footer": "Porastine"
+    "embedDescription": "Embed aprasymas"
   },
   "options": {
     "cooldown": "Atvelsinimas (sekundes)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Apribojimai",
     "allowedChannels": "Leistini kanalai (tuscia = visi)",
-    "allowedRoles": "Leistinos roles (tuscia = visi)",
-    "addChannel": "Prideti kanala",
-    "addRole": "Prideti role"
+    "allowedRoles": "Leistinos roles (tuscia = visi)"
   },
   "actions": {
     "create": "Sukurti",
@@ -66,12 +62,9 @@
     "removeRole": "Pasalinti role"
   },
   "actionsSection": {
-    "title": "Veiksmai ({{count}}/5)",
-    "noActions": "Veiksmu nekonfiguruota. Pridekite veiksma, kad nurodytumete, ka si komanda daro.",
-    "maxActions": "Maksimaliai 5 veiksmai komandai"
+    "title": "Veiksmai ({{count}}/5)"
   },
   "variables": {
-    "title": "Sablono kintamieji",
     "description": "Naudokite siuos kintamuosius savo komandu atsakymuose. Jie bus pakeisti tikrosiomis reikszemis, kai komanda bus paleista.",
     "table": {
       "variable": "Kintamasis",
@@ -101,8 +94,6 @@
   "empty": "Pasirintiniu komandu nesukurta.",
   "loading": "Kraunamos komandos...",
   "badge": {
-    "active": "Aktyvi",
-    "disabled": "Isjungta",
     "text": "Tekstas",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Komandos pavadinimas privalomas"
   },
   "triggerPrefix": "Trigeris: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Ar tikrai norite ištrinti šią komandą? Šio veiksmo negalima atšaukti."
 }

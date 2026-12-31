@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Rank",
-    "userId": "User ID",
     "level": "Level",
     "xp": "XP",
     "messages": "Messages",
@@ -42,44 +41,27 @@
     "announceDestDM": "Direct Message",
     "announceMessage": "Announcement Message",
     "announceMessagePlaceholder": "{user} just reached **Level {level}**!",
-    "announceMessageVars": "Variables: {user}, {level}, {username}",
     "announceDestChannel": "A specific channel"
   },
   "roleRewards": {
-    "title": "Role Rewards",
     "description": "Automatically assign roles when members reach certain levels.",
     "addReward": "Add Reward",
     "addRewardTitle": "Add Role Reward",
     "level": "Level",
     "levelPrefix": "Level {{level}}",
-    "roleId": "Role ID",
     "levelPlaceholder": "e.g. 5",
-    "rolePlaceholder": "e.g. 123456789",
-    "removeReward": "Remove",
     "noRewards": "No role rewards configured."
   },
   "exclusions": {
     "title": "XP Exclusions",
-    "description": "Channels and roles that do not earn XP.",
-    "noXpChannels": "No-XP Channels (comma-separated IDs)",
-    "noXpChannelsPlaceholder": "e.g. 123456789, 987654321",
-    "noXpRoles": "No-XP Roles (comma-separated IDs)",
-    "noXpRolesPlaceholder": "e.g. 123456789, 987654321",
-    "save": "Save Exclusions"
+    "description": "Channels and roles that do not earn XP."
   },
   "multipliers": {
-    "title": "XP Multipliers",
     "description": "Set XP multipliers per channel or role. A multiplier of 2 doubles the XP earned.",
-    "channelMultipliers": "Channel Multipliers",
-    "roleMultipliers": "Role Multipliers",
-    "channelId": "Channel ID",
-    "roleId": "Role ID",
     "multiplier": "Multiplier",
     "type": "Type",
     "typeChannel": "Channel",
     "typeRole": "Role",
-    "id": "ID",
-    "idPlaceholder": "Channel or Role ID",
     "value": "Multiplier",
     "valuePlaceholder": "e.g. 2",
     "add": "Add Multiplier",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Previous",
-    "next": "Next",
-    "pageInfo": "Page {{page}} of {{totalPages}} ({{total}} total)"
+    "next": "Next"
   },
   "loading": "Loading leaderboard...",
-  "loadingGeneric": "Loading...",
   "emptyLeaderboard": "No members have earned XP yet.",
   "toast": {
     "saved": "Leveling settings saved",

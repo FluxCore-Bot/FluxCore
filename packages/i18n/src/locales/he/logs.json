@@ -27,11 +27,6 @@
       "success": "הצלחה",
       "failed": "נכשל"
     },
-    "pagination": {
-      "showing": "מציג {{from}} עד {{to}} מתוך {{total}} תוצאות",
-      "previous": "הקודם",
-      "next": "הבא"
-    },
     "empty": {
       "title": "לא נמצאו יומנים",
       "description": "יומני הרצת כללים יופיעו כאן לאחר שכללי האוטומציה יתחילו לפעול."
@@ -41,7 +36,6 @@
     "title": "דפדפן יומן אירועים",
     "filter": {
       "allCategories": "כל הקטגוריות",
-      "byUserId": "סנן לפי מזהה משתמש...",
       "entries": "{{count}} רשומות"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "מבצע",
       "details": "פרטים"
     },
-    "pagination": {
-      "page": "עמוד {{page}} מתוך {{total}} ({{count}} סה\"כ)",
-      "previous": "הקודם",
-      "next": "הבא"
-    },
     "empty": {
       "title": "לא נמצאו יומני אירועים",
       "description": "יומני אירועים יופיעו כאן לאחר שהרישום יוגדר ואירועים יתחילו להתרחש."
     },
     "config": {
-      "selectChannel": "בחר ערוץ יומן",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "בחר ערוץ יומן"
     },
     "details": {
       "before": "לפני",
       "after": "אחרי",
       "rolesAdded": "תפקידים שנוספו",
       "rolesRemoved": "תפקידים שהוסרו"
+    },
+    "types": {
+      "messageDelete": "מחיקת הודעה",
+      "messageUpdate": "עריכת הודעה",
+      "messageBulkDelete": "מחיקת הודעות מרובות",
+      "messagePin": "הצמדת הודעה",
+      "messageUnpin": "ביטול הצמדת הודעה",
+      "memberJoin": "הצטרפות חבר",
+      "memberLeave": "עזיבת חבר",
+      "memberBan": "חסימת חבר",
+      "memberUnban": "הסרת חסימה של חבר",
+      "memberKick": "הרחקת חבר",
+      "memberNicknameChange": "שינוי כינוי",
+      "memberRoleChange": "שינוי תפקידים של חבר",
+      "voiceJoin": "הצטרפות לערוץ קולי",
+      "voiceLeave": "עזיבת ערוץ קולי",
+      "voiceSwitch": "מעבר בין ערוצים קוליים",
+      "voiceMute": "השתקה או ביטול השתקה בערוץ קולי",
+      "voiceDeafen": "חסימת שמיעה או ביטולה בערוץ קולי",
+      "channelCreate": "יצירת ערוץ",
+      "channelDelete": "מחיקת ערוץ",
+      "channelUpdate": "שינוי ערוץ",
+      "roleCreate": "יצירת תפקיד",
+      "roleDelete": "מחיקת תפקיד",
+      "roleUpdate": "שינוי תפקיד",
+      "serverUpdate": "שינוי הגדרות השרת",
+      "emojiUpdate": "שינוי אימוג'י",
+      "modWarn": "מתן אזהרה",
+      "modKick": "הרחקה על ידי מנהל",
+      "modBan": "חסימה על ידי מנהל",
+      "modTempban": "חסימה זמנית על ידי מנהל",
+      "modTimeout": "השתקה זמנית על ידי מנהל",
+      "modSoftban": "חסימה רכה על ידי מנהל",
+      "modTempbanLiftFailed": "כשל בהסרת חסימה זמנית"
     }
   }
 }

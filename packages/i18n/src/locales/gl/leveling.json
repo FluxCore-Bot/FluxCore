@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Posición",
-    "userId": "ID de Usuario",
     "level": "Nivel",
     "xp": "XP",
     "messages": "Mensaxes",
@@ -42,44 +41,27 @@
     "announceDestDM": "Mensaxe Directa",
     "announceMessage": "Mensaxe de Anuncio",
     "announceMessagePlaceholder": "{user} acaba de alcanzar o **Nivel {level}**!",
-    "announceMessageVars": "Variables: {user}, {level}, {username}",
     "announceDestChannel": "Unha canle concreta"
   },
   "roleRewards": {
-    "title": "Recompensas de Roles",
     "description": "Asignar automaticamente roles cando os membros alcanzan certos niveis.",
     "addReward": "Engadir Recompensa",
     "addRewardTitle": "Engadir Recompensa de Rol",
     "level": "Nivel",
     "levelPrefix": "Nivel {{level}}",
-    "roleId": "ID de Rol",
     "levelPlaceholder": "ex. 5",
-    "rolePlaceholder": "ex. 123456789",
-    "removeReward": "Eliminar",
     "noRewards": "Non hai recompensas de roles configuradas."
   },
   "exclusions": {
     "title": "Exclusións de XP",
-    "description": "Canles e roles que non obteñen XP.",
-    "noXpChannels": "Canles sen XP (IDs separados por comas)",
-    "noXpChannelsPlaceholder": "ex. 123456789, 987654321",
-    "noXpRoles": "Roles sen XP (IDs separados por comas)",
-    "noXpRolesPlaceholder": "ex. 123456789, 987654321",
-    "save": "Gardar Exclusións"
+    "description": "Canles e roles que non obteñen XP."
   },
   "multipliers": {
-    "title": "Multiplicadores de XP",
     "description": "Establece multiplicadores de XP por canal ou rol. Un multiplicador de 2 dobra o XP obtido.",
-    "channelMultipliers": "Multiplicadores de Canal",
-    "roleMultipliers": "Multiplicadores de Rol",
-    "channelId": "ID de Canal",
-    "roleId": "ID de Rol",
     "multiplier": "Multiplicador",
     "type": "Tipo",
     "typeChannel": "Canal",
     "typeRole": "Rol",
-    "id": "ID",
-    "idPlaceholder": "ID de Canal ou Rol",
     "value": "Multiplicador",
     "valuePlaceholder": "ex. 2",
     "add": "Engadir Multiplicador",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Anterior",
-    "next": "Seguinte",
-    "pageInfo": "Páxina {{page}} de {{totalPages}} ({{total}} total)"
+    "next": "Seguinte"
   },
   "loading": "Cargando clasificación...",
-  "loadingGeneric": "Cargando...",
   "emptyLeaderboard": "Aínda ningún membro gañou XP.",
   "toast": {
     "saved": "Configuración de nivelación gardada",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}h {{minutes}}m",
     "voiceTimeMinutesOnly": "{{minutes}}m"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Estás seguro de que queres eliminar esta recompensa de rol? Esta acción non se pode desfacer.",
+  "confirmRemoveMultiplier": "Estás seguro de que queres eliminar este multiplicador de XP? Esta acción non se pode desfacer."
 }

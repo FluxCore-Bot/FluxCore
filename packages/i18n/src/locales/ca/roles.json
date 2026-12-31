@@ -40,16 +40,12 @@
     "createPanel": "Crear panell",
     "editPanel": "Editar panell"
   },
-  "panelList": {
-    "title": "Tots els panells"
-  },
   "form": {
     "name": "Nom",
     "namePlaceholder": "p. ex. Rols de color",
     "type": "Tipus",
     "mode": "Mode",
     "channel": "Canal",
-    "channelPlaceholder": "Selecciona canal",
     "minRoles": "Rols minims",
     "minRolesPlaceholder": "0",
     "maxRoles": "Rols maxims",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Rol",
-    "rolePlaceholder": "Selecciona rol",
     "label": "Etiqueta",
-    "labelPlaceholder": "Etiqueta del botó",
     "emoji": "Emoji",
-    "emojiPlaceholder": "p. ex. estrella",
     "description": "Descripció",
-    "descriptionPlaceholder": "Descripció de l'opció",
     "style": "Estil"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Vista previa en directe",
-    "description": "Previsualitza com apareixeran els teus panells a Discord.",
-    "selectRoles": "Selecciona rols...",
-    "noPreview": "No hi ha panells per previsualitzar."
+    "selectRoles": "Selecciona rols..."
   },
   "empty": "Encara no s'han creat panells de rols. Fes clic a \"Crear panell\" per comencar.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Tria un rol per a cada entrada."
   },
   "loading": "Carregant panells...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Segur que vols eliminar aquest panell de rols? Aquesta acció no es pot desfer."
 }

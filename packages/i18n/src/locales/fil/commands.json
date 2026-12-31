@@ -32,14 +32,12 @@
   "form": {
     "commandName": "Pangalan ng Utos",
     "triggerText": "Trigger na Teksto",
-    "regexPattern": "Regex Pattern",
+    "regexPattern": "Pattern ng Regex",
     "triggerType": "Uri ng Trigger",
     "response": "Tugon",
     "message": "Mensahe",
     "embedTitle": "Pamagat ng Embed",
-    "embedDescription": "Paglalarawan ng Embed",
-    "color": "Kulay",
-    "footer": "Footer"
+    "embedDescription": "Paglalarawan ng Embed"
   },
   "options": {
     "cooldown": "Cooldown (segundo)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Mga Paghihigpit",
     "allowedChannels": "Mga Pinahintulutang Channel (walang laman = lahat)",
-    "allowedRoles": "Mga Pinahintulutang Role (walang laman = lahat)",
-    "addChannel": "Magdagdag ng Channel",
-    "addRole": "Magdagdag ng Role"
+    "allowedRoles": "Mga Pinahintulutang Role (walang laman = lahat)"
   },
   "actions": {
     "create": "Gumawa",
@@ -66,12 +62,9 @@
     "removeRole": "Alisin ang Role"
   },
   "actionsSection": {
-    "title": "Mga Aksyon ({{count}}/5)",
-    "noActions": "Walang mga aksyong naka-configure. Magdagdag ng aksyon upang tukuyin kung ano ang gagawin ng utos na ito.",
-    "maxActions": "Maximum na 5 aksyon bawat utos"
+    "title": "Mga Aksyon ({{count}}/5)"
   },
   "variables": {
-    "title": "Mga Template Variable",
     "description": "Gamitin ang mga variable na ito sa iyong mga tugon ng utos. Papalitan ang mga ito ng aktwal na mga halaga kapag na-trigger ang utos.",
     "table": {
       "variable": "Variable",
@@ -101,8 +94,6 @@
   "empty": "Wala pang mga custom na utos na nagawa.",
   "loading": "Naglo-load ng mga utos...",
   "badge": {
-    "active": "Aktibo",
-    "disabled": "Hindi Pinagana",
     "text": "Teksto",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Kailangan ng pangalan ng utos"
   },
   "triggerPrefix": "Trigger: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Sigurado ka bang gusto mong burahin ang utos na ito? Hindi na ito mababawi."
 }

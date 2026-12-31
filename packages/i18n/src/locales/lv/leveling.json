@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Rangs",
-    "userId": "Lietotaja ID",
     "level": "Limenis",
     "xp": "XP",
     "messages": "Zinojumi",
@@ -42,44 +41,27 @@
     "announceDestDM": "Privatais zinojums",
     "announceMessage": "Pazinojuma zinojums",
     "announceMessagePlaceholder": "{user} tikko sasniedza **limeni {level}**!",
-    "announceMessageVars": "Maingie: {user}, {level}, {username}",
     "announceDestChannel": "Konkrēts kanāls"
   },
   "roleRewards": {
-    "title": "Lomu atlidzibas",
     "description": "Automatiski piesskiriet lomas, kad dalibnieki sasniedz noteiktus limenus.",
     "addReward": "Pievienot atlidzibu",
     "addRewardTitle": "Pievienot lomas atlidzibu",
     "level": "Limenis",
     "levelPrefix": "Limenis {{level}}",
-    "roleId": "Lomas ID",
     "levelPlaceholder": "piem. 5",
-    "rolePlaceholder": "piem. 123456789",
-    "removeReward": "Nonemt",
     "noRewards": "Lomu atlidzibas nav konfiguuetas."
   },
   "exclusions": {
     "title": "XP izsleegsanas",
-    "description": "Kanali un lomas, kas nepelna XP.",
-    "noXpChannels": "Bez-XP kanali (ID atdaliti ar komatiem)",
-    "noXpChannelsPlaceholder": "piem. 123456789, 987654321",
-    "noXpRoles": "Bez-XP lomas (ID atdaliti ar komatiem)",
-    "noXpRolesPlaceholder": "piem. 123456789, 987654321",
-    "save": "Saglabar izsleegsanas"
+    "description": "Kanali un lomas, kas nepelna XP."
   },
   "multipliers": {
-    "title": "XP reizinataaji",
     "description": "Iestatiet XP reizinataajus pa kanalam vai lomam. Reizinatajs 2 dubulto pelniito XP.",
-    "channelMultipliers": "Kanalu reizinataaji",
-    "roleMultipliers": "Lomu reizinataaji",
-    "channelId": "Kanala ID",
-    "roleId": "Lomas ID",
     "multiplier": "Reizinatajs",
     "type": "Tips",
     "typeChannel": "Kanals",
     "typeRole": "Loma",
-    "id": "ID",
-    "idPlaceholder": "Kanala vai lomas ID",
     "value": "Reizinatajs",
     "valuePlaceholder": "piem. 2",
     "add": "Pievienot reizinataaju",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Iepriekssejais",
-    "next": "Nakamais",
-    "pageInfo": "Lapa {{page}} no {{totalPages}} ({{total}} kopaa)"
+    "next": "Nakamais"
   },
   "loading": "Iellade lideru tabulu...",
-  "loadingGeneric": "Ielade...",
   "emptyLeaderboard": "Neviens dalibnieks vel nav pelniijis XP.",
   "toast": {
     "saved": "Limenu iestatijumi saglabati",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}h {{minutes}}m",
     "voiceTimeMinutesOnly": "{{minutes}}m"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Vai tiešām vēlaties noņemt šo lomas atlīdzību? Šo darbību nevar atsaukt.",
+  "confirmRemoveMultiplier": "Vai tiešām vēlaties noņemt šo XP reizinātāju? Šo darbību nevar atsaukt."
 }

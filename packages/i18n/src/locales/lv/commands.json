@@ -21,7 +21,7 @@
     "command": "!komanda",
     "keyword": "Atslegvards",
     "startsWith": "Sacas ar",
-    "regex": "Regex",
+    "regex": "Regulārā izteiksme",
     "prefixCommand": "Prefiksu komanda (!nosaukums)",
     "keywordContains": "Atslegvards (satur)"
   },
@@ -37,9 +37,7 @@
     "response": "Atbilde",
     "message": "Zinojums",
     "embedTitle": "Embed virsraksts",
-    "embedDescription": "Embed apraksts",
-    "color": "Krasa",
-    "footer": "Kajene"
+    "embedDescription": "Embed apraksts"
   },
   "options": {
     "cooldown": "Atdzesesana (sekundes)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Ierobezojumi",
     "allowedChannels": "Atlauti kanali (tukss = visi)",
-    "allowedRoles": "Atlautas lomas (tukss = visi)",
-    "addChannel": "Pievienot kanalu",
-    "addRole": "Pievienot lomu"
+    "allowedRoles": "Atlautas lomas (tukss = visi)"
   },
   "actions": {
     "create": "Izveidot",
@@ -66,12 +62,9 @@
     "removeRole": "Nonemt lomu"
   },
   "actionsSection": {
-    "title": "Darbibas ({{count}}/5)",
-    "noActions": "Darbibas nav konfiguuetas. Pievienojiet darbibu, lai nordiitu, ko si komanda dara.",
-    "maxActions": "Maksimali 5 darbibas vienai komandai"
+    "title": "Darbibas ({{count}}/5)"
   },
   "variables": {
-    "title": "Veidnes maingie",
     "description": "Izmantojiet sos mainigos savu komandu atbildes. Tie tiks aizstatiti ar faktiskajam vertibam, kad komanda tiks aktivizeta.",
     "table": {
       "variable": "Mainigais",
@@ -101,8 +94,6 @@
   "empty": "Pieelagotas komandas nav izveidotas.",
   "loading": "Iellade komandas...",
   "badge": {
-    "active": "Aktiva",
-    "disabled": "Atspejota",
     "text": "Teksts",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Komandas nosaukums ir obligats"
   },
   "triggerPrefix": "Trigeris: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Vai tiešām vēlaties dzēst šo komandu? Šo darbību nevar atsaukt."
 }

@@ -1,49 +1,38 @@
 {
-  "title": "Roles & Permissions",
-  "subtitle": "Control who can access and manage each dashboard module.",
+  "title": "Szerepek és jogosultságok",
+  "subtitle": "Szabályozd, ki érheti el és kezelheti az irányítópult egyes moduljait.",
   "actions": {
-    "createRole": "Create Role"
+    "createRole": "Szerep létrehozása"
   },
   "permissionSystem": {
-    "title": "Permission System",
-    "active": "Active — admins are restricted to their assigned permissions.",
-    "inactive": "Inactive — all admins with MANAGE_GUILD have full access.",
-    "enabledToast": "Permission system enabled",
-    "disabledToast": "Permission system disabled — all admins have full access",
+    "title": "Jogosultsági rendszer",
+    "active": "Aktív: az adminok csak a nekik kiosztott jogosultságokkal rendelkeznek.",
+    "inactive": "Inaktív: minden MANAGE_GUILD jogosultságú admin teljes hozzáféréssel rendelkezik.",
+    "enabledToast": "Jogosultsági rendszer bekapcsolva",
+    "disabledToast": "Jogosultsági rendszer kikapcsolva, minden admin teljes hozzáférést kapott",
     "enableTitle": "Bekapcsolod a jogosultsági rendszert?",
     "enableDesc": "A szerver tulajdonosán kívül mindenki csak azt éri el, amit az irányítópulti rangjai engednek. Akinek nincs rangja, elveszíti a hozzáférést, amíg nem kap egyet."
   },
-  "warning": {
-    "disabled": "The permission system is disabled. All dashboard admins currently have full access. Enable it above to enforce granular permissions."
-  },
   "tabs": {
-    "roles": "Roles",
-    "auditLog": "Audit Log"
+    "roles": "Szerepek",
+    "auditLog": "Auditnapló"
   },
   "roleList": {
-    "title": "Dashboard Roles",
-    "empty": "No roles created yet.",
-    "selectHint": "Select a role to edit, or create a new one.",
-    "default": "Default",
-    "name": "Name",
-    "members": "Members",
-    "permissions": "Permissions",
-    "edit": "Edit",
-    "delete": "Delete"
+    "title": "Irányítópulti szerepek",
+    "empty": "Még nincsenek szerepek.",
+    "default": "Alapértelmezett",
+    "delete": "Törlés"
   },
   "presets": {
-    "title": "Quick Add from Preset",
-    "createdToast": "Created \"{{name}}\" role"
+    "title": "Gyors hozzáadás sablonból",
+    "createdToast": "„{{name}}” szerep létrehozva"
   },
   "roleEditor": {
-    "memberCount": "{{count}} member",
-    "memberCount_plural": "{{count}} members",
-    "name": "Role Name",
-    "color": "Color",
-    "defaultRole": "Default role",
-    "permissions": "Permissions",
-    "allBadge": "All",
-    "discordRoles": "Discord Roles",
+    "name": "Szerep neve",
+    "color": "Szín",
+    "defaultRole": "Alapértelmezett szerep",
+    "permissions": "Jogosultságok",
+    "allBadge": "Összes",
     "permissionLabel": "{{resource}} {{action}}",
     "registryError": "A jogosultságlistát nem sikerült betölteni. Próbáld frissíteni az oldalt.",
     "registryEmpty": "Még nincsenek kiosztható jogosultságok.",
@@ -64,37 +53,29 @@
       "removeAria": "{{name}} eltávolítása ebből a szerepkörből"
     }
   },
-  "roleForm": {
-    "name": "Role Name",
-    "discordRoles": "Discord Roles",
-    "permissions": "Permissions",
-    "create": "Create Role",
-    "update": "Update Role",
-    "cancel": "Cancel"
-  },
   "createDialog": {
-    "title": "Create Dashboard Role",
-    "name": "Name",
-    "namePlaceholder": "e.g. Moderator",
-    "color": "Color"
+    "title": "Irányítópulti szerep létrehozása",
+    "name": "Név",
+    "namePlaceholder": "pl. Moderátor",
+    "color": "Szín"
   },
   "permissionCategories": {
     "dashboard": "Irányítópult",
-    "actions": "Actions & Automation",
+    "actions": "Műveletek és automatizálás",
     "tempvoice": "TempVoice",
-    "welcome": "Welcome & Farewell",
-    "moderation": "Moderation",
-    "logging": "Logging",
-    "leveling": "Leveling",
-    "roles": "Role Panels",
-    "tickets": "Tickets",
-    "suggestions": "Suggestions",
-    "starboard": "Starboard",
-    "giveaways": "Giveaways",
-    "security": "Security",
-    "scheduled": "Scheduled Messages",
-    "commands": "Custom Commands",
-    "settings": "Server Settings"
+    "welcome": "Üdvözlés és búcsú",
+    "moderation": "Moderáció",
+    "logging": "Naplózás",
+    "leveling": "Szintek",
+    "roles": "Szereppanelek",
+    "tickets": "Jegyek",
+    "suggestions": "Javaslatok",
+    "starboard": "Csillagjelző",
+    "giveaways": "Nyereményjátékok",
+    "security": "Biztonság",
+    "scheduled": "Ütemezett üzenetek",
+    "commands": "Egyéni parancsok",
+    "settings": "Szerverbeállítások"
   },
   "resources": {
     "roles": "Szerepek",
@@ -125,53 +106,46 @@
   },
   "audit": {
     "table": {
-      "user": "User",
-      "action": "Action",
-      "target": "Target",
-      "timestamp": "When"
+      "user": "Felhasználó",
+      "action": "Művelet",
+      "target": "Érintett",
+      "timestamp": "Mikor"
     },
-    "noEntries": "No audit log entries yet.",
+    "noEntries": "Az auditnapló még üres.",
     "ownOnly": "Csak a saját műveleteid láthatók. A szerver tulajdonosa mindenkiét látja."
   },
   "pagination": {
-    "previous": "Previous",
-    "next": "Next",
-    "page": "Page {{current}} of {{total}}"
+    "previous": "Előző",
+    "next": "Következő",
+    "page": "{{current}}. oldal / {{total}}"
   },
   "toast": {
-    "roleCreated": "Created role \"{{name}}\"",
-    "roleCreateFailed": "Failed to create role",
-    "roleUpdated": "Role updated",
-    "roleUpdateFailed": "Failed to update role",
-    "roleDeleted": "Role deleted",
-    "roleDeleteFailed": "Failed to delete role",
+    "roleCreated": "„{{name}}” szerep létrehozva",
+    "roleCreateFailed": "A szerepet nem sikerült létrehozni",
+    "roleUpdated": "Szerep frissítve",
+    "roleUpdateFailed": "A szerepet nem sikerült frissíteni",
+    "roleDeleted": "Szerep törölve",
+    "roleDeleteFailed": "A szerepet nem sikerült törölni",
     "memberAdded": "{{name}} hozzáadva a szerepkörhöz",
     "memberRemoved": "{{name}} eltávolítva a szerepkörből",
     "memberRestored": "{{name}} visszaállítva a szerepkörbe"
   },
   "confirm": {
-    "deleteTitle": "Delete role \"{{name}}\"?",
-    "deleteMessage": "This will remove the role and unassign all members. This action cannot be undone.",
-    "deleteRole": "Are you sure you want to delete this role? Members will lose their assigned permissions."
-  },
-  "saveButton": {
-    "saving": "Saving...",
-    "save": "Save Changes"
+    "deleteTitle": "Törlöd ezt a szerepet: „{{name}}”?",
+    "deleteMessage": "Ezzel törlöd a szerepet, és minden tagtól elveszed. Ez a művelet nem vonható vissza."
   },
   "deleteButton": {
-    "deleting": "Deleting...",
-    "delete": "Delete"
+    "delete": "Törlés"
   },
   "createButton": {
-    "creating": "Creating...",
-    "create": "Create"
+    "create": "Létrehozás"
   },
-  "loading": "Loading permissions...",
+  "loading": "Jogosultságok betöltése...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Hozzáférés megtagadva",
+    "deniedMessage": "Nincs jogosultságod ehhez: <1>{{module}}</1>.",
+    "requiredPermission": "Szükséges jogosultság:",
+    "yourRoles": "Szerepeid:",
+    "contactOwner": "Hozzáférésért fordulj a szerver tulajdonosához."
   }
 }

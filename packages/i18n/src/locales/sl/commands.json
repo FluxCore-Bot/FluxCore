@@ -37,9 +37,7 @@
     "response": "Odziv",
     "message": "Sporočilo",
     "embedTitle": "Naslov vdelane vsebine",
-    "embedDescription": "Opis vdelane vsebine",
-    "color": "Barva",
-    "footer": "Noga"
+    "embedDescription": "Opis vdelane vsebine"
   },
   "options": {
     "cooldown": "Čas hlajenja (sekunde)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Omejitve",
     "allowedChannels": "Dovoljeni kanali (prazno = vsi)",
-    "allowedRoles": "Dovoljene vloge (prazno = vsi)",
-    "addChannel": "Dodaj kanal",
-    "addRole": "Dodaj vlogo"
+    "allowedRoles": "Dovoljene vloge (prazno = vsi)"
   },
   "actions": {
     "create": "Ustvari",
@@ -66,12 +62,9 @@
     "removeRole": "Odstrani vlogo"
   },
   "actionsSection": {
-    "title": "Dejanja ({{count}}/5)",
-    "noActions": "Ni konfiguriranih dejanj. Dodajte dejanje, da določite, kaj ta ukaz počne.",
-    "maxActions": "Največ 5 dejanj na ukaz"
+    "title": "Dejanja ({{count}}/5)"
   },
   "variables": {
-    "title": "Spremenljivke predloge",
     "description": "Uporabite te spremenljivke v odzivih ukaza. Zamenjane bodo z dejanskimi vrednostmi, ko se ukaz sproži.",
     "table": {
       "variable": "Spremenljivka",
@@ -101,8 +94,6 @@
   "empty": "Še ni ustvarjenih lastnih ukazov.",
   "loading": "Nalaganje ukazov...",
   "badge": {
-    "active": "Aktivno",
-    "disabled": "Onemogočeno",
     "text": "Besedilo",
     "embed": "Vdelana vsebina"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Ime ukaza je obvezno"
   },
   "triggerPrefix": "Sprožilec: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Ali ste prepričani, da želite izbrisati ta ukaz? Tega dejanja ni mogoče razveljaviti."
 }

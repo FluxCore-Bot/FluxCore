@@ -1,12 +1,11 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "FluxCore Hallintapaneeli"
   },
   "status": {
-    "online": "Online",
-    "offline": "Offline",
+    "online": "Paikalla",
+    "offline": "Poissa",
     "latency": "{{ms}}ms"
   },
   "nav": {
@@ -34,7 +33,6 @@
     "server": "Palvelin"
   },
   "actions": {
-    "undo": "Kumoa",
     "save": "Tallenna",
     "cancel": "Peruuta",
     "delete": "Poista",
@@ -58,21 +56,18 @@
     "submit": "Lähetä",
     "loading": "Ladataan...",
     "retry": "Yritä uudelleen",
+    "undo": "Kumoa",
     "openInDiscord": "Avaa Discordissa"
   },
   "labels": {
     "enabled": "Käytössä",
     "disabled": "Pois käytöstä",
     "active": "Aktiivinen",
-    "inactive": "Epäaktiivinen",
     "none": "Ei mitään",
     "all": "Kaikki",
-    "custom": "Mukautettu",
-    "default": "Oletus",
     "required": "Pakollinen",
     "optional": "Valinnainen",
     "name": "Nimi",
-    "description": "Kuvaus",
     "type": "Tyyppi",
     "status": "Tila",
     "channel": "Kanava",
@@ -80,35 +75,32 @@
     "role": "Rooli",
     "roles": "Roolit",
     "member": "Jäsen",
-    "users": "Käyttäjät",
-    "conditions": "Ehdot",
     "duration": "Kesto",
     "reason": "Syy",
     "language": "Kieli",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Valinnat"
   },
   "form": {
     "selectChannel": "Valitse kanava...",
     "selectRole": "Valitse rooli...",
     "select": "Valitse...",
+    "search": "Hae...",
+    "noResults": "Ei tuloksia",
     "saving": "Tallennetaan...",
-    "saveSettings": "Tallenna asetukset",
-    "previous": "Edellinen",
-    "next": "Seuraava",
     "invalidJson": "Virheellinen JSON — odotettiin objektia, jossa on tekstiarvoja",
     "fieldRequired": "{{field}} on pakollinen",
+    "removeItem": "Poista {{label}}",
+    "selectedCount_one": "{{count}} valittu",
+    "selectedCount_other": "{{count}} valittu",
+    "loading": "Ladataan...",
     "numberRange": "Anna luku väliltä {{min}}–{{max}}."
   },
   "pagination": {
     "previous": "Edellinen",
     "next": "Seuraava",
-    "page": "Sivu {{page}} / {{total}}",
-    "showing": "Näytetään {{from}}–{{to}} / {{total}} tulosta",
-    "showingPage": "Sivu {{page}} / {{total}} ({{count}} yhteensä)"
+    "page": "Sivu {{page}} / {{total}}"
   },
   "header": {
-    "settings": "Asetukset",
     "logout": "Kirjaudu ulos",
     "toggleSidebar": "Vaihda sivupalkkia",
     "refreshData": "Päivitä Discord-tiedot"
@@ -120,64 +112,58 @@
   },
   "empty": {
     "noData": "Ei tietoja saatavilla",
-    "noResults": "Ei tuloksia",
-    "noItems": "Ei kohteita vielä"
+    "noResults": "Ei tuloksia"
   },
   "time": {
-    "seconds": "sekuntia",
     "minutes": "minuuttia",
     "hours": "tuntia",
     "days": "päivää",
-    "ago": "{{time}} sitten",
-    "in": "{{time}} kuluttua",
-    "weeks": "weeks"
+    "weeks": "viikkoa"
   },
   "confirm": {
-    "title": "Oletko varma?",
     "deleteTitle": "Vahvista poistaminen",
     "deleteMessage": "Tätä toimintoa ei voi kumota.",
     "unsavedChanges": "Sinulla on tallentamattomia muutoksia. Haluatko varmasti poistua?"
   },
   "accessibility": {
     "skipToContent": "Siirry pääsisältöön",
-    "loading": "Ladataan sisältöä",
-    "loaded": "Sisältö ladattu",
     "error": "Tapahtui virhe",
-    "menuOpen": "Valikko on auki",
-    "menuClosed": "Valikko on suljettu"
+    "notifications": "Ilmoitukset"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Hae kieliä...",
+    "noResults": "Kieltä ei löytynyt"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Lisää muuttuja",
+    "search": "Hae muuttujia…",
+    "noMatches": "Ei osumia",
+    "unknown": "Tuntematon muuttuja {{token}}.",
+    "didYouMean": "Tarkoititko {{suggestion}}?",
+    "results_one": "{{count}} muuttuja saatavilla",
+    "results_other": "{{count}} muuttujaa saatavilla",
+    "hintSr": "Kirjoita avaava aaltosulje, niin näet käytettävissä olevat muuttujat",
+    "errorsLabel": "Muuttujien virheet"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Mainitsee käyttäjän",
+    "userTag": "Käyttäjän tunniste (esim. nimi#0001)",
+    "userName": "Käyttäjänimi",
+    "userId": "Käyttäjän ID",
+    "userAvatar": "Käyttäjän avatarin URL",
+    "server": "Palvelimen nimi",
+    "serverId": "Palvelimen ID",
+    "memberCount": "Palvelimen jäsenmäärä",
+    "serverIcon": "Palvelimen kuvakkeen URL",
+    "level": "Jäsenen saavuttama taso",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "Mainitsee komentoa käyttäneen käyttäjän",
+      "username": "Käyttäjän näyttönimi",
+      "userId": "Käyttäjän ID",
+      "server": "Palvelimen nimi",
+      "channel": "Kanavan maininta",
+      "channelName": "Kanavan nimi",
+      "memberCount": "Palvelimen jäsenmäärä"
     }
   },
   "palette": {

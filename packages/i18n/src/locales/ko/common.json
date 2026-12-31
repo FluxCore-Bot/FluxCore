@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "FluxCore 대시보드"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "서버"
   },
   "actions": {
-    "undo": "실행 취소",
     "save": "저장",
     "cancel": "취소",
     "delete": "삭제",
@@ -58,21 +56,18 @@
     "submit": "제출",
     "loading": "불러오는 중...",
     "retry": "재시도",
+    "undo": "실행 취소",
     "openInDiscord": "Discord에서 열기"
   },
   "labels": {
     "enabled": "활성화됨",
     "disabled": "비활성화됨",
     "active": "활성",
-    "inactive": "비활성",
     "none": "없음",
     "all": "전체",
-    "custom": "커스텀",
-    "default": "기본값",
     "required": "필수",
     "optional": "선택",
     "name": "이름",
-    "description": "설명",
     "type": "유형",
     "status": "상태",
     "channel": "채널",
@@ -80,35 +75,31 @@
     "role": "역할",
     "roles": "역할",
     "member": "멤버",
-    "users": "사용자",
-    "conditions": "조건",
     "duration": "기간",
     "reason": "사유",
     "language": "언어",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "옵션"
   },
   "form": {
     "selectChannel": "채널 선택...",
     "selectRole": "역할 선택...",
     "select": "선택...",
+    "search": "검색...",
+    "noResults": "결과 없음",
     "saving": "저장 중...",
-    "saveSettings": "설정 저장",
-    "previous": "이전",
-    "next": "다음",
     "invalidJson": "유효한 JSON이 아닙니다 — 문자열 값 객체가 필요합니다",
     "fieldRequired": "{{field}}은(는) 필수입니다",
+    "removeItem": "{{label}} 제거",
+    "selectedCount_other": "{{count}}개 선택됨",
+    "loading": "불러오는 중...",
     "numberRange": "{{min}}에서 {{max}} 사이의 숫자를 입력하세요."
   },
   "pagination": {
     "previous": "이전",
     "next": "다음",
-    "page": "{{total}}페이지 중 {{page}}페이지",
-    "showing": "{{total}}개 중 {{from}}~{{to}} 표시",
-    "showingPage": "{{total}}페이지 중 {{page}}페이지 (총 {{count}}개)"
+    "page": "{{total}}페이지 중 {{page}}페이지"
   },
   "header": {
-    "settings": "설정",
     "logout": "로그아웃",
     "toggleSidebar": "사이드바 전환",
     "refreshData": "Discord 데이터 새로고침"
@@ -120,64 +111,57 @@
   },
   "empty": {
     "noData": "데이터가 없습니다",
-    "noResults": "결과를 찾을 수 없습니다",
-    "noItems": "아직 항목이 없습니다"
+    "noResults": "결과를 찾을 수 없습니다"
   },
   "time": {
-    "seconds": "초",
     "minutes": "분",
     "hours": "시간",
     "days": "일",
-    "ago": "{{time}} 전",
-    "in": "{{time}} 후",
-    "weeks": "weeks"
+    "weeks": "주"
   },
   "confirm": {
-    "title": "정말 진행하시겠습니까?",
     "deleteTitle": "삭제 확인",
     "deleteMessage": "이 작업은 되돌릴 수 없습니다.",
     "unsavedChanges": "저장되지 않은 변경사항이 있습니다. 페이지를 떠나시겠습니까?"
   },
   "accessibility": {
     "skipToContent": "본문으로 건너뛰기",
-    "loading": "콘텐츠 불러오는 중",
-    "loaded": "콘텐츠가 로드되었습니다",
     "error": "오류가 발생했습니다",
-    "menuOpen": "메뉴가 열려 있습니다",
-    "menuClosed": "메뉴가 닫혀 있습니다"
+    "notifications": "알림"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "언어 검색...",
+    "noResults": "언어를 찾을 수 없습니다"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "변수 삽입",
+    "search": "변수 검색…",
+    "noMatches": "일치하는 변수 없음",
+    "unknown": "알 수 없는 변수 {{token}}",
+    "didYouMean": "혹시 이 변수인가요? {{suggestion}}",
+    "results_other": "사용 가능한 변수 {{count}}개",
+    "hintSr": "여는 중괄호를 입력하면 사용 가능한 변수를 볼 수 있습니다",
+    "errorsLabel": "변수 오류"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "사용자를 멘션합니다",
+    "userTag": "사용자의 태그 (예: name#0001)",
+    "userName": "사용자 이름",
+    "userId": "사용자 ID",
+    "userAvatar": "사용자의 아바타 URL",
+    "server": "서버 이름",
+    "serverId": "서버 ID",
+    "memberCount": "서버 멤버 수",
+    "serverIcon": "서버 아이콘 URL",
+    "level": "멤버가 도달한 레벨",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "명령어를 실행한 사용자를 멘션합니다",
+      "username": "사용자의 표시 이름",
+      "userId": "사용자 ID",
+      "server": "서버 이름",
+      "channel": "채널 멘션",
+      "channelName": "채널 이름",
+      "memberCount": "서버 멤버 수"
     }
   },
   "palette": {

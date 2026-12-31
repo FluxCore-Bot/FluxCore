@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "כותרת הלוח",
     "channel": "ערוץ",
-    "buttonLabel": "תווית כפתור",
-    "welcomeMessage": "הודעת ברוכים הבאים",
     "category": "קטגוריית פנייה",
     "create": "צור לוח",
-    "edit": "ערוך לוח",
     "deploy": "פרוס לוח",
-    "openTicket": "Open Ticket"
+    "openTicket": "פתיחת פנייה"
   },
   "settings": {
     "transcriptChannel": "ערוץ תמלילים",
     "transcriptChannelDesc": "הערוץ שבו נשמרים תמלילי הפניות בעת סגירה.",
     "maxTicketsPerUser": "מקסימום פניות למשתמש",
     "maxTicketsPerUserDesc": "מספר מקסימלי של פניות פתוחות שמשתמש יחיד יכול להחזיק.",
-    "dmTranscript": "תמליל בהודעה פרטית",
-    "dmTranscriptDesc": "שלח עותק של התמליל ליוצר הפנייה בהודעה פרטית.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "תפקידי צוות",
+    "namingFormatHint": "משתנים: {number} (עם אפסים מובילים), {username}",
     "autoClose": "סגירה אוטומטית אחרי (שעות)",
     "autoCloseDesc": "סוגר פנייה שאף אחד לא כתב בה במשך הזמן הזה. 0 מכבה זאת.",
     "staffRolesDesc": "יכולים לראות פניות ולקחת אותן לטיפול.",

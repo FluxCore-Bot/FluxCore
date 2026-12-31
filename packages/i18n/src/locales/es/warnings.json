@@ -3,8 +3,7 @@
   "subtitle": "Rastrea y gestiona las advertencias de miembros con escalado automatico.",
   "stats": {
     "totalWarnings": "Total de advertencias",
-    "escalationRules": "Reglas de escalado",
-    "dmOnWarn": "MD al advertir"
+    "escalationRules": "Reglas de escalado"
   },
   "tabs": {
     "warnings": "Registro de advertencias",
@@ -18,7 +17,6 @@
     "reason": "Razon",
     "date": "Fecha"
   },
-  "filter": {},
   "pagination": {
     "previous": "Anterior",
     "next": "Siguiente",
@@ -49,7 +47,7 @@
     "addButton": "Agregar regla",
     "warnings": "{{count}} advertencias",
     "min": "{{count}} min",
-    "timeout": "Timeout",
+    "timeout": "Silencio temporal",
     "kick": "Expulsion",
     "ban": "Baneo",
     "durationLabel": "Duracion (segundos)",
@@ -65,7 +63,6 @@
   },
   "noWarningsDesc": "Aún no se ha emitido ninguna advertencia",
   "confirmDelete": "¿Seguro que quieres eliminar este elemento? Esta acción no se puede deshacer.",
-  "confirmRemoveEscalation": "¿Seguro que quieres quitar esta regla de escalado? Esta acción no se puede deshacer.",
   "deleteTitle": "¿Eliminar la advertencia #{{id}}?",
   "deleteAll": "Eliminar las {{total}} advertencias",
   "deleteAllTitle": "¿Eliminar las {{total}} advertencias de {{name}}?",

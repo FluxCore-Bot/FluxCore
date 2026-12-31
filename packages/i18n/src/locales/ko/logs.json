@@ -27,11 +27,6 @@
       "success": "성공",
       "failed": "실패"
     },
-    "pagination": {
-      "showing": "{{total}}개 중 {{from}}~{{to}} 표시",
-      "previous": "이전",
-      "next": "다음"
-    },
     "empty": {
       "title": "로그가 없습니다",
       "description": "자동화 규칙이 실행되면 규칙 실행 로그가 여기에 표시됩니다."
@@ -41,7 +36,6 @@
     "title": "이벤트 로그 브라우저",
     "filter": {
       "allCategories": "모든 카테고리",
-      "byUserId": "사용자 ID로 필터...",
       "entries": "{{count}}개 항목"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "실행자",
       "details": "세부 정보"
     },
-    "pagination": {
-      "page": "{{total}}페이지 중 {{page}}페이지 (총 {{count}}개)",
-      "previous": "이전",
-      "next": "다음"
-    },
     "empty": {
       "title": "이벤트 로그가 없습니다",
       "description": "로그가 구성되고 이벤트가 발생하면 이벤트 로그가 여기에 표시됩니다."
     },
     "config": {
-      "selectChannel": "로그 채널 선택",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "로그 채널 선택"
     },
     "details": {
       "before": "이전",
       "after": "이후",
       "rolesAdded": "추가된 역할",
       "rolesRemoved": "제거된 역할"
+    },
+    "types": {
+      "messageDelete": "메시지 삭제",
+      "messageUpdate": "메시지 수정",
+      "messageBulkDelete": "메시지 대량 삭제",
+      "messagePin": "메시지 고정",
+      "messageUnpin": "메시지 고정 해제",
+      "memberJoin": "멤버 참여",
+      "memberLeave": "멤버 퇴장",
+      "memberBan": "멤버 차단",
+      "memberUnban": "멤버 차단 해제",
+      "memberKick": "멤버 추방",
+      "memberNicknameChange": "별명 변경",
+      "memberRoleChange": "멤버 역할 변경",
+      "voiceJoin": "음성 채널 참여",
+      "voiceLeave": "음성 채널 퇴장",
+      "voiceSwitch": "음성 채널 이동",
+      "voiceMute": "음성 마이크 음소거 또는 해제",
+      "voiceDeafen": "음성 헤드셋 음소거 또는 해제",
+      "channelCreate": "채널 생성",
+      "channelDelete": "채널 삭제",
+      "channelUpdate": "채널 변경",
+      "roleCreate": "역할 생성",
+      "roleDelete": "역할 삭제",
+      "roleUpdate": "역할 변경",
+      "serverUpdate": "서버 설정 변경",
+      "emojiUpdate": "이모지 변경",
+      "modWarn": "경고 부여",
+      "modKick": "관리자에 의한 추방",
+      "modBan": "관리자에 의한 차단",
+      "modTempban": "관리자에 의한 임시 차단",
+      "modTimeout": "관리자에 의한 타임아웃",
+      "modSoftban": "관리자에 의한 소프트밴",
+      "modTempbanLiftFailed": "임시 차단 해제 실패"
     }
   }
 }

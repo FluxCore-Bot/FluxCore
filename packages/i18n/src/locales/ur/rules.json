@@ -146,8 +146,8 @@
     "memberSearchHint": "اراکین تلاش کرنے کے لیے نام لکھیں"
   },
   "editor": {
-    "backToRules": "رولز",
-    "ruleNamePlaceholder": "رول کا نام...",
+    "backToRules": "قواعد",
+    "ruleNamePlaceholder": "قاعدے کا نام...",
     "priorityTooltip": "ترجیح (0–100)",
     "addAction": "ایکشن",
     "addCondition": "شرط",
@@ -313,7 +313,7 @@
   },
   "validation": {
     "noEntryStep": "ٹرگر کو کسی مرحلے سے جوڑیں — اس ورک فلو کا کوئی نقطۂ آغاز نہیں",
-    "nameRequired": "رول کا نام ضروری ہے",
+    "nameRequired": "قاعدے کا نام ضروری ہے",
     "noEventType": "کوئی ایونٹ قسم منتخب نہیں کی گئی",
     "atLeastOneAction": "کم از کم ایک ایکشن ترتیب دیا جانا چاہیے",
     "actionLabel": "ایکشن {{index}}",

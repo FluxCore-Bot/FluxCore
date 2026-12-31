@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "Paneeli pealkiri",
     "channel": "Kanal",
-    "buttonLabel": "Nupu silt",
-    "welcomeMessage": "Tervitussõnum",
     "category": "Pileti kategooria",
     "create": "Loo paneel",
-    "edit": "Muuda paneeli",
     "deploy": "Juuruta paneel",
-    "openTicket": "Open Ticket"
+    "openTicket": "Ava pilet"
   },
   "settings": {
     "transcriptChannel": "Transkripti kanal",
     "transcriptChannelDesc": "Kanal, kuhu pileti transkriptid sulgemise korral salvestatakse.",
     "maxTicketsPerUser": "Max pileteid kasutaja kohta",
     "maxTicketsPerUserDesc": "Maksimaalne avatud piletite arv, mida ühel kasutajal saab olla.",
-    "dmTranscript": "DM transkript",
-    "dmTranscriptDesc": "Saada transkripti koopia pileti loojale DM-i teel.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "Meeskonna rollid",
+    "namingFormatHint": "Muutujad: {number} (algusnullidega), {username}",
     "autoClose": "Sulge automaatselt pärast (tundi)",
     "autoCloseDesc": "Sulgeb pileti, kuhu keegi pole nii kaua kirjutanud. 0 lülitab selle välja.",
     "staffRolesDesc": "Näevad pileteid ja saavad need enda peale võtta.",

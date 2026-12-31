@@ -6,10 +6,7 @@
     "description": "Aktifkan pengesanan automatik dan respons terhadap serangan raid yang diselaraskan, akaun mencurigakan, dan tindakan merosakkan."
   },
   "sections": {
-    "joinRate": "Kadar Menyertai",
-    "accountAge": "Umur Akaun",
     "antiNuke": "Anti-Nuke",
-    "lockdown": "Lockdown",
     "events": "Peristiwa"
   },
   "joinRate": {
@@ -23,7 +20,7 @@
     "actionHint": "Tindakan yang diambil terhadap ahli yang disyaki raider",
     "actions": {
       "ban": "Ban",
-      "kick": "Kick",
+      "kick": "Tendang",
       "timeout": "Timeout",
       "lockdown": "Lockdown"
     }
@@ -39,33 +36,19 @@
     "title": "Perlindungan Anti-Nuke",
     "description": "Kesan pemadaman saluran/peranan secara besar-besaran dan kuarantin pengguna yang bertanggungjawab dengan membuang semua peranan mereka.",
     "threshold": "Ambang Pemadaman",
-    "thresholdHint": "Bilangan pemadaman dalam 10 saat untuk mencetuskan kuarantin",
-    "channelDeleteThreshold": "Ambang Padam Saluran",
-    "roleDeleteThreshold": "Ambang Padam Peranan",
-    "massbanThreshold": "Ambang Ban Beramai-ramai",
-    "interval": "Selang (saat)",
-    "action": "Tindakan"
+    "thresholdHint": "Bilangan pemadaman dalam 10 saat untuk mencetuskan kuarantin"
   },
   "lockdown": {
     "title": "Lockdown Automatik semasa Raid",
     "description": "Kunci semua saluran secara automatik apabila serangan raid dikesan.",
-    "whitelistedRoles": "ID Peranan Dikecualikan (dipisahkan koma)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "Ahli dengan peranan ini akan dikecualikan daripada pengesanan raid.",
-    "logChannel": "ID Saluran Log",
-    "logChannelPlaceholder": "ID saluran untuk log peristiwa raid...",
-    "enableButton": "Aktifkan Lockdown",
     "disableButton": "Nyahaktifkan Lockdown",
     "active": "Lockdown Aktif",
-    "inactive": "Lockdown Tidak Aktif",
     "liftDesc": "Ahli boleh menulis semula. Ini menetapkan semula Hantar Mesej untuk @everyone dalam setiap saluran teks, termasuk yang anda kunci sendiri."
   },
   "events": {
     "title": "Peristiwa Raid Terbaru",
-    "description": "Garis masa serangan raid yang dikesan, sekatan umur akaun, dan peristiwa lockdown.",
     "empty": "Belum ada peristiwa raid yang direkodkan. Peristiwa akan muncul di sini apabila pengesanan raid dicetuskan.",
-    "actionLabel": "Tindakan: {{action}}",
-    "usersLabel": "Pengguna: {{count}}",
     "accountAgeLabel": "Umur akaun: {{days}}h",
     "table": {
       "type": "Jenis",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "Lockdown pelayan diaktifkan",
     "lockdownDisabled": "Lockdown pelayan dinyahaktifkan",
     "lockdownFailed": "Gagal mengalih lockdown"
-  },
-  "saveButton": {
-    "saving": "Menyimpan...",
-    "save": "Simpan Perubahan"
-  },
-  "labels": {
-    "seconds": "saat",
-    "minutes": "minit",
-    "hours": "jam"
   }
 }

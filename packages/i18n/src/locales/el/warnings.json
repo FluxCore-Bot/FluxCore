@@ -3,8 +3,7 @@
   "subtitle": "Παρακολουθήστε και διαχειριστείτε τις προειδοποιήσεις μελών με αυτόματη κλιμάκωση.",
   "stats": {
     "totalWarnings": "Συνολικές προειδοποιήσεις",
-    "escalationRules": "Κανόνες κλιμάκωσης",
-    "dmOnWarn": "DM κατά προειδοποίηση"
+    "escalationRules": "Κανόνες κλιμάκωσης"
   },
   "tabs": {
     "warnings": "Αρχείο προειδοποιήσεων",
@@ -18,7 +17,6 @@
     "reason": "Αιτιολογία",
     "date": "Ημερομηνία"
   },
-  "filter": {},
   "pagination": {
     "previous": "Προηγούμενη",
     "next": "Επόμενη",
@@ -49,9 +47,9 @@
     "addButton": "Προσθήκη κανόνα",
     "warnings": "{{count}} προειδοποιήσεις",
     "min": "{{count}} λεπ",
-    "timeout": "Timeout",
-    "kick": "Kick",
-    "ban": "Ban",
+    "timeout": "Προσωρινή σίγαση",
+    "kick": "Αποβολή",
+    "ban": "Αποκλεισμός",
     "durationLabel": "Διάρκεια (δευτερόλεπτα)",
     "thresholdPlaceholder": "π.χ. 3",
     "durationPlaceholder": "π.χ. 3600"
@@ -63,9 +61,8 @@
     "requireReason": "Υποχρεωτική αιτιολογία",
     "requireReasonDesc": "Οι συντονιστές πρέπει να παρέχουν αιτιολογία κατά την έκδοση προειδοποίησης."
   },
-  "noWarningsDesc": "No warnings have been issued yet",
-  "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "noWarningsDesc": "Δεν έχουν δοθεί προειδοποιήσεις ακόμα",
+  "confirmDelete": "Είστε σίγουροι ότι θέλετε να διαγράψετε αυτό το στοιχείο; Αυτή η ενέργεια δεν μπορεί να αναιρεθεί.",
   "deleteTitle": "Διαγραφή προειδοποίησης #{{id}};",
   "deleteAll": "Διαγραφή και των {{total}} προειδοποιήσεων",
   "deleteAllTitle": "Διαγραφή και των {{total}} προειδοποιήσεων του μέλους {{name}};",

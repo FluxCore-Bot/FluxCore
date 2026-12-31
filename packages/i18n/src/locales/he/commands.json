@@ -37,9 +37,7 @@
     "response": "תגובה",
     "message": "הודעה",
     "embedTitle": "כותרת Embed",
-    "embedDescription": "תיאור Embed",
-    "color": "צבע",
-    "footer": "כותרת תחתונה"
+    "embedDescription": "תיאור Embed"
   },
   "options": {
     "cooldown": "זמן המתנה (שניות)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "הגבלות",
     "allowedChannels": "ערוצים מותרים (ריק = כולם)",
-    "allowedRoles": "תפקידים מותרים (ריק = כולם)",
-    "addChannel": "הוסף ערוץ",
-    "addRole": "הוסף תפקיד"
+    "allowedRoles": "תפקידים מותרים (ריק = כולם)"
   },
   "actions": {
     "create": "צור",
@@ -66,12 +62,9 @@
     "removeRole": "הסר תפקיד"
   },
   "actionsSection": {
-    "title": "פעולות ({{count}}/5)",
-    "noActions": "לא הוגדרו פעולות. הוסף פעולה כדי להגדיר מה הפקודה עושה.",
-    "maxActions": "מקסימום 5 פעולות לפקודה"
+    "title": "פעולות ({{count}}/5)"
   },
   "variables": {
-    "title": "משתני תבנית",
     "description": "השתמש במשתנים אלו בתגובות הפקודות שלך. הם יוחלפו בערכים בפועל כאשר הפקודה מופעלת.",
     "table": {
       "variable": "משתנה",
@@ -101,8 +94,6 @@
   "empty": "לא נוצרו פקודות מותאמות עדיין.",
   "loading": "טוען פקודות...",
   "badge": {
-    "active": "פעיל",
-    "disabled": "מושבת",
     "text": "טקסט",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "שם הפקודה הוא שדה חובה"
   },
   "triggerPrefix": "טריגר: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "האם אתה בטוח שברצונך למחוק את הפקודה הזו? לא ניתן לבטל פעולה זו."
 }

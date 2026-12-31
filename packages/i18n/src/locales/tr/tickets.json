@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "Panel Başlığı",
     "channel": "Kanal",
-    "buttonLabel": "Buton Etiketi",
-    "welcomeMessage": "Karşılama Mesajı",
     "category": "Talep Kategorisi",
     "create": "Panel Oluştur",
-    "edit": "Paneli Düzenle",
     "deploy": "Paneli Yayınla",
-    "openTicket": "Open Ticket"
+    "openTicket": "Talep Aç"
   },
   "settings": {
     "transcriptChannel": "Transkript Kanalı",
     "transcriptChannelDesc": "Talep transkriptlerinin kapanışta kaydedildiği kanal.",
     "maxTicketsPerUser": "Kullanıcı Başına Maksimum Talep",
     "maxTicketsPerUserDesc": "Tek bir kullanıcının sahip olabileceği maksimum açık talep sayısı.",
-    "dmTranscript": "DM Transkripti",
-    "dmTranscriptDesc": "Talep oluşturucuya DM ile transkript kopyası gönderin.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "Ekip rolleri",
+    "namingFormatHint": "Değişkenler: {number} (başına sıfır eklenir), {username}",
     "autoClose": "Otomatik kapatma süresi (saat)",
     "autoCloseDesc": "Bu süre boyunca kimsenin yazmadığı talebi kapatır. 0 bunu kapatır.",
     "staffRolesDesc": "Talepleri görebilir ve üstlenebilir.",

@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "精華訊息設定",
-    "description": "設定星標訊息的發佈時間和位置。",
     "channelId": "精華頻道",
     "channelIdDesc": "星標訊息發佈的頻道。",
     "starEmoji": "星標表情",
@@ -27,7 +26,7 @@
       "stars": "星標數",
       "channel": "頻道",
       "date": "日期",
-      "author": "Author"
+      "author": "作者"
     },
     "noMessages": "尚無星標訊息。"
   },

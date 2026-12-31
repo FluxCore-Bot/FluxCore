@@ -5,7 +5,6 @@
     "totalSuggestions": "إجمالي الاقتراحات",
     "systemStatus": "حالة النظام",
     "channel": {
-      "configured": "القناة مكونة",
       "notSet": "القناة غير محددة"
     }
   },
@@ -19,8 +18,7 @@
     "pending": "قيد الانتظار",
     "approved": "مقبول",
     "rejected": "مرفوض",
-    "implemented": "تم التنفيذ",
-    "considered": "قيد الدراسة"
+    "implemented": "تم التنفيذ"
   },
   "table": {
     "id": "المعرف",
@@ -40,8 +38,6 @@
   "settings": {
     "channel": "قناة الاقتراحات",
     "channelDesc": "القناة التي يتم فيها نشر الاقتراحات للتصويت.",
-    "voteEmojis": "رموز التصويت",
-    "voteEmojisDesc": "الرموز المستخدمة لتفاعلات التصويت بالإيجاب والسلب.",
     "autoThread": "إنشاء موضوع تلقائي",
     "autoThreadDesc": "إنشاء موضوع نقاش تلقائيًا لكل اقتراح جديد.",
     "dmOnStatusChange": "رسالة خاصة عند تغيير الحالة",

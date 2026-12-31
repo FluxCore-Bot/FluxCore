@@ -3,8 +3,7 @@
   "subtitle": "برگزاری قرعه‌کشی با مدت قابل تنظیم، الزامات ورود و انتخاب برنده.",
   "stats": {
     "activeGiveaways": "قرعه‌کشی‌های فعال",
-    "pastGiveaways": "قرعه‌کشی‌های گذشته",
-    "totalEntries": "کل شرکت‌کنندگان"
+    "pastGiveaways": "قرعه‌کشی‌های گذشته"
   },
   "table": {
     "prize": "جایزه",
@@ -30,8 +29,7 @@
     "winnersCount": "تعداد برندگان",
     "duration": "مدت",
     "channel": "کانال",
-    "requiredRole": "نقش الزامی",
-    "description": "توضیحات"
+    "requiredRole": "نقش الزامی"
   },
   "toast": {
     "created": "قرعه‌کشی ایجاد شد",

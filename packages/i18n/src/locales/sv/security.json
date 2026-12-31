@@ -6,10 +6,7 @@
     "description": "Aktivera automatisk detektering och respons vid koordinerade raider, misstänkta konton och destruktiva åtgärder."
   },
   "sections": {
-    "joinRate": "Anslutningsfrekvens",
-    "accountAge": "Kontoålder",
     "antiNuke": "Anti-nuke",
-    "lockdown": "Lockdown",
     "events": "Händelser"
   },
   "joinRate": {
@@ -39,33 +36,19 @@
     "title": "Anti-nuke-skydd",
     "description": "Detektera massborttagning av kanaler/roller och sätt den ansvariga användaren i karantän genom att ta bort alla deras roller.",
     "threshold": "Borttagningsgräns",
-    "thresholdHint": "Antal borttagningar inom 10 sekunder för att utlösa karantän",
-    "channelDeleteThreshold": "Kanalborttagningsgräns",
-    "roleDeleteThreshold": "Rollborttagningsgräns",
-    "massbanThreshold": "Massbanningsgräns",
-    "interval": "Intervall (sekunder)",
-    "action": "Åtgärd"
+    "thresholdHint": "Antal borttagningar inom 10 sekunder för att utlösa karantän"
   },
   "lockdown": {
     "title": "Automatisk lockdown vid raid",
     "description": "Lås automatiskt alla kanaler när en raid detekteras.",
-    "whitelistedRoles": "Vitlistade roll-ID:n (kommaseparerade)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "Medlemmar med dessa roller är undantagna från raid-detektering.",
-    "logChannel": "Loggkanal-ID",
-    "logChannelPlaceholder": "Kanal-ID för raidhändelseloggar...",
-    "enableButton": "Aktivera lockdown",
     "disableButton": "Inaktivera lockdown",
     "active": "Lockdown aktiv",
-    "inactive": "Lockdown inaktiv",
     "liftDesc": "Medlemmar kan skriva igen. Detta återställer Skicka meddelanden för @everyone i alla textkanaler, även sådana du själv har låst."
   },
   "events": {
     "title": "Senaste raidhändelser",
-    "description": "Tidslinje över detekterade raider, kontoåldersblockningar och lockdownhändelser.",
     "empty": "Inga raidhändelser registrerade ännu. Händelser visas här när raid-detektering utlöses.",
-    "actionLabel": "Åtgärd: {{action}}",
-    "usersLabel": "Användare: {{count}}",
     "accountAgeLabel": "Kontoålder: {{days}}d",
     "table": {
       "type": "Typ",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "Server-lockdown aktiverad",
     "lockdownDisabled": "Server-lockdown inaktiverad",
     "lockdownFailed": "Misslyckades med att växla lockdown"
-  },
-  "saveButton": {
-    "saving": "Sparar...",
-    "save": "Spara ändringar"
-  },
-  "labels": {
-    "seconds": "sekunder",
-    "minutes": "minuter",
-    "hours": "timmar"
   }
 }

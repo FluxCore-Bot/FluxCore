@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Sıra",
-    "userId": "Kullanıcı Kimliği",
     "level": "Seviye",
     "xp": "XP",
     "messages": "Mesajlar",
@@ -41,45 +40,28 @@
     "announceDestSameChannel": "Aynı Kanal",
     "announceDestDM": "Doğrudan Mesaj",
     "announceMessage": "Duyuru Mesajı",
-    "announceMessagePlaceholder": "{user} az önce **Seviye {level}**'e ulaştı!",
-    "announceMessageVars": "Değişkenler: {user}, {level}, {username}",
+    "announceMessagePlaceholder": "{user} seviye atladı: **Seviye {level}**!",
     "announceDestChannel": "Belirli bir kanal"
   },
   "roleRewards": {
-    "title": "Rol Ödülleri",
     "description": "Üyeler belirli seviyelere ulaştığında otomatik olarak roller atayın.",
     "addReward": "Ödül Ekle",
     "addRewardTitle": "Rol Ödülü Ekle",
     "level": "Seviye",
     "levelPrefix": "Seviye {{level}}",
-    "roleId": "Rol Kimliği",
     "levelPlaceholder": "örn. 5",
-    "rolePlaceholder": "örn. 123456789",
-    "removeReward": "Kaldır",
     "noRewards": "Rol ödülü yapılandırılmamış."
   },
   "exclusions": {
     "title": "XP İstisnaları",
-    "description": "XP kazanamayan kanallar ve roller.",
-    "noXpChannels": "XP Kazanamayan Kanallar (virgülle ayrılmış kimlikler)",
-    "noXpChannelsPlaceholder": "örn. 123456789, 987654321",
-    "noXpRoles": "XP Kazanamayan Roller (virgülle ayrılmış kimlikler)",
-    "noXpRolesPlaceholder": "örn. 123456789, 987654321",
-    "save": "İstisnaları Kaydet"
+    "description": "XP kazanamayan kanallar ve roller."
   },
   "multipliers": {
-    "title": "XP Çarpanları",
     "description": "Kanal veya rol başına XP çarpanları ayarlayın. 2'lik bir çarpan kazanılan XP'yi iki katına çıkarır.",
-    "channelMultipliers": "Kanal Çarpanları",
-    "roleMultipliers": "Rol Çarpanları",
-    "channelId": "Kanal Kimliği",
-    "roleId": "Rol Kimliği",
     "multiplier": "Çarpan",
     "type": "Tür",
     "typeChannel": "Kanal",
     "typeRole": "Rol",
-    "id": "Kimlik",
-    "idPlaceholder": "Kanal veya Rol Kimliği",
     "value": "Çarpan",
     "valuePlaceholder": "örn. 2",
     "add": "Çarpan Ekle",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Önceki",
-    "next": "Sonraki",
-    "pageInfo": "Sayfa {{page}} / {{totalPages}} (toplam {{total}})"
+    "next": "Sonraki"
   },
   "loading": "Lider tablosu yükleniyor...",
-  "loadingGeneric": "Yükleniyor...",
   "emptyLeaderboard": "Henüz hiçbir üye XP kazanmadı.",
   "toast": {
     "saved": "Seviye ayarları kaydedildi",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}s {{minutes}}d",
     "voiceTimeMinutesOnly": "{{minutes}}d"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Bu rol ödülünü kaldırmak istediğinizden emin misiniz? Bu işlem geri alınamaz.",
+  "confirmRemoveMultiplier": "Bu XP çarpanını kaldırmak istediğinizden emin misiniz? Bu işlem geri alınamaz."
 }

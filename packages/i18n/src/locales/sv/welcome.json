@@ -1,7 +1,6 @@
 {
   "title": "Välkommen & farväl",
-  "subtitle": "Konfigurera välkomst- och farväl meddelanden, bilder och autoroller.",
-  "loadingSubtitle": "Konfigurera välkomst- och farväl meddelanden för din server.",
+  "subtitle": "Konfigurera välkomst- och farvälmeddelanden, bilder och autoroller.",
   "tabs": {
     "welcome": "Välkommen",
     "welcomeImage": "Välkomstbild",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "Välkomstmeddelande",
     "description": "Skicka en anpassad inbäddning när en ny medlem går med.",
-    "channelLabel": "Välkomstkanal-ID",
-    "channelPlaceholder": "Kanal-ID...",
     "embedBuilder": "Inbäddningsbyggare"
   },
   "welcomeImage": {
     "title": "Välkomstbild",
-    "description": "Generera ett anpassat bildkort med medlemmens avatar när de går med.",
-    "disabled": "Aktivera växlingen ovan för att konfigurera välkomstbilder."
+    "description": "Generera ett anpassat bildkort med medlemmens avatar när de går med."
   },
   "farewell": {
     "title": "Farvälmeddelande",
-    "description": "Skicka ett meddelande när en medlem lämnar servern.",
-    "channelLabel": "Farvälkanal-ID",
-    "channelPlaceholder": "Kanal-ID..."
+    "description": "Skicka ett meddelande när en medlem lämnar servern."
   },
   "farewellImage": {
     "title": "Farvälbild",
-    "description": "Generera ett anpassat farvälkort när en medlem lämnar.",
-    "disabled": "Aktivera växlingen ovan för att konfigurera farvälbilder."
+    "description": "Generera ett anpassat farvälkort när en medlem lämnar."
   },
   "dm": {
     "title": "Välkomst-DM",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "Autoroll",
-    "description": "Tilldela automatiskt roller till nya medlemmar när de går med. Botar undantas. Boten måste ha en roll högre än rollerna som listas här.",
-    "label": "Roll-ID:n (kommaseparerade)",
-    "placeholder": "123456789, 987654321"
+    "description": "Tilldela automatiskt roller till nya medlemmar när de går med. Botar undantas. Boten måste ha en roll högre än rollerna som listas här."
   },
   "embed": {
     "title": "Titel",
@@ -51,23 +42,13 @@
     "thumbnail": "Miniatyrbild-URL",
     "image": "Bild-URL",
     "variables": "Variabler:",
-    "titlePlaceholder": "Welcome to {server}!",
-    "descriptionPlaceholder": "Hey {user}, welcome to **{server}**! You are member #{membercount}.",
-    "footerPlaceholder": "Footer text..."
-  },
-  "saveChanges": "Spara ändringar",
-  "saving": "Sparar...",
-  "sendTest": "Skicka testmeddelande",
-  "sending": "Skickar...",
-  "toast": {
-    "saved": "Välkomstkonfiguration sparad",
-    "saveFailed": "Misslyckades med att spara konfiguration",
-    "testSent": "Testmeddelande skickat",
-    "testFailed": "Misslyckades med att skicka testmeddelande"
+    "titlePlaceholder": "Välkommen till {server}!",
+    "descriptionPlaceholder": "Hej {user}, välkommen till **{server}**! Du är medlem nr {membercount}.",
+    "footerPlaceholder": "Sidfotstext..."
   },
   "defaults": {
-    "welcomeSubtitle": "Welcome to {server}!",
-    "farewellSubtitle": "Goodbye, {user.name}!"
+    "welcomeSubtitle": "Välkommen till {server}!",
+    "farewellSubtitle": "Hej då, {user.name}!"
   },
   "messageStyle": {
     "label": "Meddelandestil",
@@ -79,79 +60,94 @@
     "contentPlaceholder": "Välkommen {user} till {server}!"
   },
   "imageEditor": {
-    "livePreview": "Live Preview",
-    "previewAlt": "{{type}} image preview",
-    "generatingPreview": "Generating preview...",
-    "previewPlaceholder": "Preview will appear here",
-    "template": "Template",
+    "livePreview": "Förhandsgranskning i realtid",
+    "generatingPreview": "Skapar förhandsgranskning...",
+    "previewPlaceholder": "Förhandsgranskningen visas här",
+    "previewFailedHint": "Förhandsgranskningen kunde inte visas. Prova att uppdatera eller byta läge.",
+    "clientMode": "Direkt",
+    "serverMode": "Server",
+    "switchToServer": "Byt till serverförhandsgranskning",
+    "switchToClient": "Byt till direkt förhandsgranskning",
+    "template": "Mall",
     "background": {
-      "title": "Background",
-      "solidColor": "Solid Color",
-      "gradient": "Gradient",
-      "customImage": "Custom Image",
-      "colorPicker": "Background color picker",
-      "colorHex": "Background color hex value",
-      "uploadImage": "Upload background image",
-      "upload": "Upload Image",
-      "uploading": "Uploading...",
-      "set": "Background set",
-      "fileHint": "JPG, PNG, or WebP. Max 3 MB."
+      "title": "Bakgrund",
+      "solidColor": "Enfärgad",
+      "gradient": "Övertoning",
+      "customImage": "Egen bild",
+      "colorPicker": "Färgväljare för bakgrund",
+      "colorHex": "Hex-värde för bakgrundsfärg",
+      "uploadImage": "Ladda upp bakgrundsbild",
+      "upload": "Ladda upp bild",
+      "uploading": "Laddar upp...",
+      "set": "Bakgrund vald",
+      "fileHint": "JPG, PNG eller WebP. Max 3 MB."
     },
     "overlay": {
-      "title": "Overlay Darkening",
-      "opacity": "Opacity"
+      "title": "Mörkare bakgrund",
+      "opacity": "Opacitet"
     },
     "avatar": {
       "title": "Avatar",
-      "shape": "Shape",
-      "shapeCircle": "Circle",
-      "shapeRounded": "Rounded Square",
-      "shapeSquare": "Square",
-      "borderWidth": "Border Width",
-      "borderColor": "Border Color",
-      "borderColorPicker": "Avatar border color picker",
-      "borderColorHex": "Avatar border color hex value",
-      "glowEffect": "Glow Effect",
-      "glowColorPicker": "Avatar glow color picker",
-      "glowColorHex": "Avatar glow color hex value"
+      "shape": "Form",
+      "shapeCircle": "Cirkel",
+      "shapeRounded": "Rundad kvadrat",
+      "shapeSquare": "Kvadrat",
+      "borderWidth": "Kantbredd",
+      "borderColor": "Kantfärg",
+      "borderColorPicker": "Färgväljare för avatarens kant",
+      "borderColorHex": "Hex-värde för avatarens kantfärg",
+      "glowEffect": "Glödeffekt",
+      "glowColorPicker": "Färgväljare för avatarens glöd",
+      "glowColorHex": "Hex-värde för avatarens glödfärg"
     },
     "typography": {
-      "title": "Typography",
-      "titleSection": "Title (Username)",
-      "subtitleSection": "Subtitle (Custom Text)",
-      "font": "Font",
-      "color": "Color",
-      "size": "Size",
+      "title": "Typografi",
+      "titleSection": "Titel (användarnamn)",
+      "subtitleSection": "Underrubrik (egen text)",
+      "font": "Typsnitt",
+      "color": "Färg",
+      "size": "Storlek",
       "text": "Text",
-      "titleColorPicker": "Title color picker",
-      "titleColorHex": "Title color hex value",
-      "subtitleColorPicker": "Subtitle color picker",
-      "subtitleColorHex": "Subtitle color hex value",
-      "subtitlePlaceholder": "Welcome to {server}!",
-      "subtitleVariables": "Variables: {user.name} {server} {membercount}"
+      "titleColorPicker": "Färgväljare för titel",
+      "titleColorHex": "Hex-värde för titelfärg",
+      "subtitleColorPicker": "Färgväljare för underrubrik",
+      "subtitleColorHex": "Hex-värde för underrubrikens färg",
+      "subtitlePlaceholder": "Välkommen till {server}!",
+      "subtitleVariables": "Variabler: {user.name} {server} {membercount}"
     },
     "accent": {
-      "title": "Accent Color",
-      "colorPicker": "Accent color picker",
-      "colorHex": "Accent color hex value",
-      "hint": "Used for decorations, borders, and template accents."
+      "title": "Accentfärg",
+      "colorPicker": "Färgväljare för accentfärg",
+      "colorHex": "Hex-värde för accentfärg",
+      "hint": "Används för dekorationer, kanter och accenter i mallen."
     },
     "delivery": {
-      "title": "Delivery Mode",
-      "with": "With embed message",
-      "before": "Before embed message",
-      "only": "Image only (no embed)"
+      "title": "Bildens placering",
+      "with": "Tillsammans med det inbäddade meddelandet",
+      "before": "Före det inbäddade meddelandet",
+      "only": "Endast bild (ingen inbäddning)"
     },
     "toast": {
-      "imageTooLarge": "Background image must be under 3 MB",
-      "uploaded": "Background uploaded",
-      "uploadFailed": "Failed to upload background",
-      "previewFailed": "Failed to generate preview"
+      "imageTooLarge": "Bakgrundsbilden måste vara mindre än 3 MB",
+      "uploaded": "Bakgrund uppladdad",
+      "uploadFailed": "Det gick inte att ladda upp bakgrunden",
+      "previewFailed": "Det gick inte att skapa förhandsgranskningen"
     },
-    "previewFailedHint": "Preview failed to render. Try refreshing or switching modes.",
-    "clientMode": "Instant",
-    "serverMode": "Server",
-    "switchToServer": "Switch to server preview",
-    "switchToClient": "Switch to instant preview"
+    "templates": {
+      "aurora": "Drömska övertoningar med mjukt sken. Eterisk och stämningsfull.",
+      "elegant": "Förfinad layout med tunna kanter och diskreta avdelare. Exklusiv och sofistikerad.",
+      "horizon": "Bred layout med avatar till vänster och text till höger. Modern och balanserad.",
+      "minimal": "Riktigt avskalad, med liten avatar och kompakt text. Låter bakgrunden ta plats.",
+      "neon": "Cyberpunkinspirerad med neonaccenter och glödeffekter. Gjord för spelservrar.",
+      "starter": "Klassisk centrerad layout. Ren och mångsidig, passar alla servrar."
+    }
+  },
+  "sendTest": "Skicka testmeddelande",
+  "sending": "Skickar...",
+  "toast": {
+    "saved": "Välkomstkonfiguration sparad",
+    "saveFailed": "Misslyckades med att spara konfiguration",
+    "testSent": "Testmeddelande skickat",
+    "testFailed": "Misslyckades med att skicka testmeddelande"
   }
 }

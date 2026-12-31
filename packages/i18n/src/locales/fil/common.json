@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "FluxCore Dashboard"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Server"
   },
   "actions": {
-    "undo": "I-undo",
     "save": "I-save",
     "cancel": "Kanselahin",
     "delete": "Burahin",
@@ -58,21 +56,18 @@
     "submit": "Isumite",
     "loading": "Naglo-load...",
     "retry": "Subukan Muli",
+    "undo": "I-undo",
     "openInDiscord": "Buksan sa Discord"
   },
   "labels": {
     "enabled": "Pinagana",
     "disabled": "Hindi Pinagana",
     "active": "Aktibo",
-    "inactive": "Hindi Aktibo",
     "none": "Wala",
     "all": "Lahat",
-    "custom": "Custom",
-    "default": "Default",
     "required": "Kinakailangan",
     "optional": "Opsyonal",
     "name": "Pangalan",
-    "description": "Paglalarawan",
     "type": "Uri",
     "status": "Status",
     "channel": "Channel",
@@ -80,35 +75,32 @@
     "role": "Role",
     "roles": "Mga Role",
     "member": "Miyembro",
-    "users": "Mga User",
-    "conditions": "Mga Kondisyon",
     "duration": "Tagal",
     "reason": "Dahilan",
     "language": "Wika",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Mga Opsyon"
   },
   "form": {
     "selectChannel": "Pumili ng channel...",
     "selectRole": "Pumili ng role...",
     "select": "Pumili...",
+    "search": "Maghanap...",
+    "noResults": "Walang resulta",
     "saving": "Nag-se-save...",
-    "saveSettings": "I-save ang Mga Setting",
-    "previous": "Nakaraan",
-    "next": "Susunod",
     "invalidJson": "Hindi wastong JSON — inaasahan ang isang object ng mga text value",
     "fieldRequired": "Kailangan ang {{field}}",
+    "removeItem": "Alisin ang {{label}}",
+    "selectedCount_one": "{{count}} ang napili",
+    "selectedCount_other": "{{count}} ang napili",
+    "loading": "Naglo-load...",
     "numberRange": "Maglagay ng numero mula {{min}} hanggang {{max}}."
   },
   "pagination": {
     "previous": "Nakaraan",
     "next": "Susunod",
-    "page": "Pahina {{page}} ng {{total}}",
-    "showing": "Ipinapakita ang {{from}} hanggang {{to}} ng {{total}} na mga resulta",
-    "showingPage": "Pahina {{page}} ng {{total}} ({{count}} kabuuan)"
+    "page": "Pahina {{page}} ng {{total}}"
   },
   "header": {
-    "settings": "Mga Setting",
     "logout": "Mag-logout",
     "toggleSidebar": "I-toggle ang sidebar",
     "refreshData": "I-refresh ang data ng Discord"
@@ -120,64 +112,58 @@
   },
   "empty": {
     "noData": "Walang available na data",
-    "noResults": "Walang nahanap na resulta",
-    "noItems": "Wala pang mga item"
+    "noResults": "Walang nahanap na resulta"
   },
   "time": {
-    "seconds": "segundo",
     "minutes": "minuto",
     "hours": "oras",
     "days": "araw",
-    "ago": "{{time}} ang nakalipas",
-    "in": "sa loob ng {{time}}",
-    "weeks": "weeks"
+    "weeks": "linggo"
   },
   "confirm": {
-    "title": "Sigurado ka ba?",
     "deleteTitle": "Kumpirmahin ang pagbubura",
-    "deleteMessage": "Hindi maaaring baguhin ang aksyong ito.",
+    "deleteMessage": "Hindi na ito mababawi.",
     "unsavedChanges": "Mayroon kang mga hindi na-save na pagbabago. Sigurado ka bang gusto mong umalis?"
   },
   "accessibility": {
     "skipToContent": "Lumaktaw sa pangunahing nilalaman",
-    "loading": "Naglo-load ng nilalaman",
-    "loaded": "Na-load na ang nilalaman",
     "error": "May naganap na error",
-    "menuOpen": "Bukas ang menu",
-    "menuClosed": "Sarado ang menu"
+    "notifications": "Mga Notipikasyon"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Maghanap ng wika...",
+    "noResults": "Walang nahanap na wika"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Maglagay ng variable",
+    "search": "Maghanap ng variable…",
+    "noMatches": "Walang tugma",
+    "unknown": "Hindi kilalang variable na {{token}}",
+    "didYouMean": "{{suggestion}} ba ang ibig mong sabihin?",
+    "results_one": "{{count}} variable ang available",
+    "results_other": "{{count}} variable ang available",
+    "hintSr": "Mag-type ng pambukas na curly brace para makita ang mga available na variable",
+    "errorsLabel": "Mga error sa variable"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Mine-mention ang user",
+    "userTag": "Ang tag ng user (hal. pangalan#0001)",
+    "userName": "Ang username ng user",
+    "userId": "Ang ID ng user",
+    "userAvatar": "Ang URL ng avatar ng user",
+    "server": "Ang pangalan ng server",
+    "serverId": "Ang ID ng server",
+    "memberCount": "Ang bilang ng miyembro ng server",
+    "serverIcon": "Ang URL ng icon ng server",
+    "level": "Ang level na naabot ng miyembro",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "I-mention ang user na nag-trigger ng utos",
+      "username": "Display name ng user",
+      "userId": "ID ng user",
+      "server": "Pangalan ng server",
+      "channel": "Mention ng channel",
+      "channelName": "Pangalan ng channel",
+      "memberCount": "Bilang ng miyembro ng server"
     }
   },
   "palette": {

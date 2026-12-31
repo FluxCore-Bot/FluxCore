@@ -1,25 +1,16 @@
 {
   "auth": {
     "notAuthenticated": "Ikke godkendt",
-    "sessionExpired": "Sessionen er udløbet",
-    "missingCode": "Mangler kodeparameter",
-    "tokenExchangeFailed": "Tokenudveksling mislykkedes",
-    "failedToFetchUser": "Kunne ikke hente brugeroplysninger"
+    "sessionExpired": "Sessionen er udløbet"
   },
   "permissions": {
     "noGuildPermission": "Ingen tilladelse til denne server",
     "botNotInGuild": "Botten er ikke på denne server",
     "insufficientPermissions": "Utilstrækkelige tilladelser",
-    "permissionsNotResolved": "Tilladelser kunne ikke løses",
-    "requiresPermission": "Denne handling kræver tilladelsen \"{{permission}}\""
+    "permissionsNotResolved": "Tilladelser kunne ikke løses"
   },
   "validation": {
-    "invalidInput": "Ugyldigt input",
-    "missingField": "Obligatorisk felt mangler: {{field}}",
     "invalidFormat": "Ugyldigt format for {{field}}",
-    "tooLong": "{{field}} overstiger maksimal længde på {{max}} tegn",
-    "tooShort": "{{field}} skal være mindst {{min}} tegn",
-    "outOfRange": "{{field}} skal være mellem {{min}} og {{max}}",
     "emptyMessage": "Skriv noget først. En tom besked kan ikke sendes."
   },
   "resources": {
@@ -31,12 +22,7 @@
     "deleteFailed": "Kunne ikke slette {{resource}}"
   },
   "server": {
-    "internalError": "Intern serverfejl",
-    "serviceUnavailable": "Tjenesten er midlertidigt utilgængelig",
     "rateLimited": "For mange forespørgsler. Prøv igen senere."
-  },
-  "csrf": {
-    "invalidToken": "Ugyldig eller manglende CSRF-token"
   },
   "bot": {
     "unreachable": "Botten svarede ikke. Tjek Discord, og prøv så igen.",

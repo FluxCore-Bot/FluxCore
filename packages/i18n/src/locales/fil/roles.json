@@ -25,7 +25,7 @@
   "panelModes": {
     "toggle": "Toggle",
     "unique": "Natatangi",
-    "verify": "Verify"
+    "verify": "I-verify"
   },
   "panelModeDescriptions": {
     "toggle": "Toggle (idagdag/alisin)",
@@ -40,16 +40,12 @@
     "createPanel": "Gumawa ng Panel",
     "editPanel": "I-edit ang Panel"
   },
-  "panelList": {
-    "title": "Lahat ng Mga Panel"
-  },
   "form": {
     "name": "Pangalan",
     "namePlaceholder": "hal. Mga Kulay na Role",
     "type": "Uri",
     "mode": "Mode",
     "channel": "Channel",
-    "channelPlaceholder": "Pumili ng channel",
     "minRoles": "Min na Mga Role",
     "minRolesPlaceholder": "0",
     "maxRoles": "Max na Mga Role",
@@ -64,18 +60,14 @@
   },
   "entry": {
     "role": "Role",
-    "rolePlaceholder": "Pumili ng role",
     "label": "Label",
-    "labelPlaceholder": "Label ng button",
     "emoji": "Emoji",
-    "emojiPlaceholder": "hal. bituin",
     "description": "Paglalarawan",
-    "descriptionPlaceholder": "Paglalarawan ng opsyon",
     "style": "Estilo"
   },
   "buttonStyles": {
-    "primary": "Primary",
-    "secondary": "Secondary",
+    "primary": "Pangunahin",
+    "secondary": "Pangalawa",
     "success": "Tagumpay",
     "danger": "Panganib"
   },
@@ -89,10 +81,8 @@
     "removeEntry": "Alisin ang Entry"
   },
   "preview": {
-    "title": "Live Preview",
-    "description": "I-preview kung paano lalabas ang iyong mga panel sa Discord.",
-    "selectRoles": "Pumili ng mga role...",
-    "noPreview": "Walang mga panel na ipapakita."
+    "title": "Live na Preview",
+    "selectRoles": "Pumili ng mga role..."
   },
   "empty": "Wala pang mga role panel na nagawa. I-click ang \"Gumawa ng Panel\" upang magsimula.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Pumili ng role para sa bawat entry."
   },
   "loading": "Naglo-load ng mga panel...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Sigurado ka bang gusto mong burahin ang role panel na ito? Hindi na ito mababawi."
 }

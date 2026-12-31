@@ -3,8 +3,7 @@
   "subtitle": "Özelleştirilebilir süre, katılım gereksinimleri ve kazanan seçimiyle çekilişler düzenleyin.",
   "stats": {
     "activeGiveaways": "Aktif Çekilişler",
-    "pastGiveaways": "Geçmiş Çekilişler",
-    "totalEntries": "Toplam Katılım"
+    "pastGiveaways": "Geçmiş Çekilişler"
   },
   "table": {
     "prize": "Ödül",
@@ -30,8 +29,7 @@
     "winnersCount": "Kazanan Sayısı",
     "duration": "Süre",
     "channel": "Kanal",
-    "requiredRole": "Gerekli Rol",
-    "description": "Açıklama"
+    "requiredRole": "Gerekli Rol"
   },
   "toast": {
     "created": "Çekiliş oluşturuldu",

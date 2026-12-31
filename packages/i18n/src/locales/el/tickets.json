@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "Τίτλος πάνελ",
     "channel": "Κανάλι",
-    "buttonLabel": "Ετικέτα κουμπιού",
-    "welcomeMessage": "Μήνυμα καλωσορίσματος",
     "category": "Κατηγορία εισιτηρίου",
     "create": "Δημιουργία πάνελ",
-    "edit": "Επεξεργασία πάνελ",
     "deploy": "Ανάπτυξη πάνελ",
-    "openTicket": "Open Ticket"
+    "openTicket": "Άνοιγμα εισιτηρίου"
   },
   "settings": {
     "transcriptChannel": "Κανάλι αντιγράφων",
     "transcriptChannelDesc": "Κανάλι όπου αποθηκεύονται τα αντίγραφα εισιτηρίων κατά το κλείσιμο.",
     "maxTicketsPerUser": "Μέγ. εισιτήρια ανά χρήστη",
     "maxTicketsPerUserDesc": "Μέγιστος αριθμός ανοιχτών εισιτηρίων που μπορεί να έχει ένας χρήστης.",
-    "dmTranscript": "DM αντίγραφο",
-    "dmTranscriptDesc": "Αποστολή αντιγράφου του transcript στον δημιουργό εισιτηρίου μέσω DM.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "Ρόλοι προσωπικού",
+    "namingFormatHint": "Μεταβλητές: {number} (με αρχικά μηδενικά), {username}",
     "autoClose": "Αυτόματο κλείσιμο μετά από (ώρες)",
     "autoCloseDesc": "Κλείνει ένα αίτημα στο οποίο δεν έχει γράψει κανείς για τόση ώρα. Το 0 το απενεργοποιεί.",
     "staffRolesDesc": "Μπορούν να βλέπουν και να αναλαμβάνουν αιτήματα.",

@@ -3,8 +3,7 @@
   "subtitle": "Organizza giveaway con durata, requisiti di partecipazione e selezione dei vincitori personalizzabili.",
   "stats": {
     "activeGiveaways": "Giveaway attivi",
-    "pastGiveaways": "Giveaway passati",
-    "totalEntries": "Partecipazioni totali"
+    "pastGiveaways": "Giveaway passati"
   },
   "table": {
     "prize": "Premio",
@@ -30,8 +29,7 @@
     "winnersCount": "Numero di vincitori",
     "duration": "Durata",
     "channel": "Canale",
-    "requiredRole": "Ruolo richiesto",
-    "description": "Descrizione"
+    "requiredRole": "Ruolo richiesto"
   },
   "toast": {
     "created": "Giveaway creato",

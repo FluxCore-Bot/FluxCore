@@ -3,8 +3,7 @@
   "subtitle": "Verwarnungen von Mitgliedern verfolgen und verwalten mit automatischer Eskalation.",
   "stats": {
     "totalWarnings": "Verwarnungen gesamt",
-    "escalationRules": "Eskalationsregeln",
-    "dmOnWarn": "DM bei Verwarnung"
+    "escalationRules": "Eskalationsregeln"
   },
   "tabs": {
     "warnings": "Verwarnungsprotokoll",
@@ -18,9 +17,8 @@
     "reason": "Grund",
     "date": "Datum"
   },
-  "filter": {},
   "pagination": {
-    "previous": "Zurueck",
+    "previous": "Zurück",
     "next": "Weiter",
     "page": "Seite {{page}} von {{total}} ({{count}} gesamt)"
   },
@@ -28,11 +26,11 @@
   "noWarnings": "Keine Verwarnungen gefunden.",
   "toast": {
     "warningRemoved": "Verwarnung entfernt",
-    "warningsFailed": "Verwarnung konnte nicht geloescht werden",
-    "allCleared": "Alle Verwarnungen fuer den Benutzer geloescht",
-    "clearFailed": "Verwarnungen konnten nicht geloescht werden",
-    "thresholdAdded": "Bestrafungsschwelle hinzugefuegt",
-    "thresholdFailed": "Bestrafung konnte nicht hinzugefuegt werden",
+    "warningsFailed": "Verwarnung konnte nicht gelöscht werden",
+    "allCleared": "Alle Verwarnungen für den Benutzer gelöscht",
+    "clearFailed": "Verwarnungen konnten nicht gelöscht werden",
+    "thresholdAdded": "Bestrafungsschwelle hinzugefügt",
+    "thresholdFailed": "Bestrafung konnte nicht hinzugefügt werden",
     "thresholdRemoved": "Bestrafung entfernt",
     "removeFailed": "Bestrafung konnte nicht entfernt werden",
     "settingFailed": "Einstellung konnte nicht aktualisiert werden",
@@ -45,13 +43,13 @@
     "action": "Aktion",
     "duration": "Dauer",
     "noRules": "Keine Eskalationsregeln konfiguriert.",
-    "addRule": "Eskalationsregel hinzufuegen",
-    "addButton": "Regel hinzufuegen",
+    "addRule": "Eskalationsregel hinzufügen",
+    "addButton": "Regel hinzufügen",
     "warnings": "{{count}} Verwarnungen",
     "min": "{{count}} Min.",
     "timeout": "Timeout",
     "kick": "Kick",
-    "ban": "Ban",
+    "ban": "Bann",
     "durationLabel": "Dauer (Sekunden)",
     "thresholdPlaceholder": "z.B. 3",
     "durationPlaceholder": "z.B. 3600"
@@ -59,13 +57,12 @@
   "settings": {
     "title": "Verwarnungseinstellungen",
     "dmOnWarn": "DM bei Verwarnung",
-    "dmOnWarnDesc": "Dem Benutzer eine Direktnachricht senden, wenn er eine Verwarnung erhaelt.",
+    "dmOnWarnDesc": "Dem Benutzer eine Direktnachricht senden, wenn er eine Verwarnung erhält.",
     "requireReason": "Grund erforderlich",
-    "requireReasonDesc": "Moderatoren muessen einen Grund angeben, wenn sie eine Verwarnung aussprechen."
+    "requireReasonDesc": "Moderatoren müssen einen Grund angeben, wenn sie eine Verwarnung aussprechen."
   },
   "noWarningsDesc": "Es wurden noch keine Verwarnungen ausgesprochen",
   "confirmDelete": "Möchtest du dieses Element wirklich löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
-  "confirmRemoveEscalation": "Möchtest du diese Eskalationsregel wirklich entfernen? Diese Aktion kann nicht rückgängig gemacht werden.",
   "deleteTitle": "Verwarnung #{{id}} löschen?",
   "deleteAll": "Alle {{total}} Verwarnungen löschen",
   "deleteAllTitle": "Alle {{total}} Verwarnungen von {{name}} löschen?",

@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "Πίνακας ελέγχου FluxCore"
   },
   "status": {
@@ -31,10 +30,9 @@
   },
   "navGroups": {
     "community": "Κοινότητα",
-    "server": "Server"
+    "server": "Διακομιστής"
   },
   "actions": {
-    "undo": "Αναίρεση",
     "save": "Αποθήκευση",
     "cancel": "Ακύρωση",
     "delete": "Διαγραφή",
@@ -58,21 +56,18 @@
     "submit": "Υποβολή",
     "loading": "Φόρτωση...",
     "retry": "Επανάληψη",
+    "undo": "Αναίρεση",
     "openInDiscord": "Άνοιγμα στο Discord"
   },
   "labels": {
     "enabled": "Ενεργό",
     "disabled": "Ανενεργό",
     "active": "Ενεργός",
-    "inactive": "Ανενεργός",
     "none": "Κανένα",
     "all": "Όλα",
-    "custom": "Προσαρμοσμένο",
-    "default": "Προεπιλογή",
     "required": "Υποχρεωτικό",
     "optional": "Προαιρετικό",
     "name": "Όνομα",
-    "description": "Περιγραφή",
     "type": "Τύπος",
     "status": "Κατάσταση",
     "channel": "Κανάλι",
@@ -80,35 +75,32 @@
     "role": "Ρόλος",
     "roles": "Ρόλοι",
     "member": "Μέλος",
-    "users": "Χρήστες",
-    "conditions": "Συνθήκες",
     "duration": "Διάρκεια",
     "reason": "Αιτιολογία",
     "language": "Γλώσσα",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Επιλογές"
   },
   "form": {
     "selectChannel": "Επιλογή καναλιού...",
     "selectRole": "Επιλογή ρόλου...",
     "select": "Επιλογή...",
+    "search": "Αναζήτηση...",
+    "noResults": "Κανένα αποτέλεσμα",
     "saving": "Αποθήκευση...",
-    "saveSettings": "Αποθήκευση ρυθμίσεων",
-    "previous": "Προηγούμενο",
-    "next": "Επόμενο",
     "invalidJson": "Μη έγκυρο JSON — αναμένεται αντικείμενο με τιμές κειμένου",
     "fieldRequired": "Το πεδίο {{field}} είναι υποχρεωτικό",
+    "removeItem": "Αφαίρεση: {{label}}",
+    "selectedCount_one": "{{count}} επιλεγμένο",
+    "selectedCount_other": "{{count}} επιλεγμένα",
+    "loading": "Φόρτωση...",
     "numberRange": "Εισαγάγετε έναν αριθμό από {{min}} έως {{max}}."
   },
   "pagination": {
     "previous": "Προηγούμενο",
     "next": "Επόμενο",
-    "page": "Σελίδα {{page}} από {{total}}",
-    "showing": "Εμφάνιση {{from}} έως {{to}} από {{total}} αποτελέσματα",
-    "showingPage": "Σελίδα {{page}} από {{total}} ({{count}} συνολικά)"
+    "page": "Σελίδα {{page}} από {{total}}"
   },
   "header": {
-    "settings": "Ρυθμίσεις",
     "logout": "Αποσύνδεση",
     "toggleSidebar": "Εναλλαγή πλαϊνής γραμμής",
     "refreshData": "Ανανέωση δεδομένων Discord"
@@ -120,64 +112,58 @@
   },
   "empty": {
     "noData": "Δεν υπάρχουν διαθέσιμα δεδομένα",
-    "noResults": "Δεν βρέθηκαν αποτελέσματα",
-    "noItems": "Δεν υπάρχουν στοιχεία ακόμα"
+    "noResults": "Δεν βρέθηκαν αποτελέσματα"
   },
   "time": {
-    "seconds": "δευτερόλεπτα",
     "minutes": "λεπτά",
     "hours": "ώρες",
     "days": "ημέρες",
-    "ago": "πριν {{time}}",
-    "in": "σε {{time}}",
-    "weeks": "weeks"
+    "weeks": "εβδομάδες"
   },
   "confirm": {
-    "title": "Είστε σίγουροι;",
     "deleteTitle": "Επιβεβαίωση διαγραφής",
     "deleteMessage": "Αυτή η ενέργεια δεν μπορεί να αναιρεθεί.",
     "unsavedChanges": "Έχετε μη αποθηκευμένες αλλαγές. Είστε σίγουροι ότι θέλετε να φύγετε;"
   },
   "accessibility": {
     "skipToContent": "Μετάβαση στο κύριο περιεχόμενο",
-    "loading": "Φόρτωση περιεχομένου",
-    "loaded": "Το περιεχόμενο φορτώθηκε",
     "error": "Παρουσιάστηκε σφάλμα",
-    "menuOpen": "Το μενού είναι ανοικτό",
-    "menuClosed": "Το μενού είναι κλειστό"
+    "notifications": "Ειδοποιήσεις"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Αναζήτηση γλωσσών...",
+    "noResults": "Δεν βρέθηκε γλώσσα"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Εισαγωγή μεταβλητής",
+    "search": "Αναζήτηση μεταβλητών…",
+    "noMatches": "Καμία αντιστοιχία",
+    "unknown": "Άγνωστη μεταβλητή {{token}}",
+    "didYouMean": "μήπως εννοείτε {{suggestion}};",
+    "results_one": "{{count}} διαθέσιμη μεταβλητή",
+    "results_other": "{{count}} διαθέσιμες μεταβλητές",
+    "hintSr": "Πληκτρολογήστε ένα αριστερό άγκιστρο για να δείτε τις διαθέσιμες μεταβλητές",
+    "errorsLabel": "Σφάλματα μεταβλητών"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Αναφέρει τον χρήστη",
+    "userTag": "Το tag του χρήστη (π.χ. όνομα#0001)",
+    "userName": "Το όνομα χρήστη",
+    "userId": "Το ID του χρήστη",
+    "userAvatar": "Το URL της εικόνας προφίλ του χρήστη",
+    "server": "Το όνομα του διακομιστή",
+    "serverId": "Το ID του διακομιστή",
+    "memberCount": "Ο αριθμός μελών του διακομιστή",
+    "serverIcon": "Το URL του εικονιδίου του διακομιστή",
+    "level": "Το επίπεδο που έφτασε το μέλος",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "Αναφορά του χρήστη που ενεργοποίησε την εντολή",
+      "username": "Εμφανιζόμενο όνομα του χρήστη",
+      "userId": "ID χρήστη",
+      "server": "Όνομα διακομιστή",
+      "channel": "Αναφορά καναλιού",
+      "channelName": "Όνομα καναλιού",
+      "memberCount": "Αριθμός μελών διακομιστή"
     }
   },
   "palette": {

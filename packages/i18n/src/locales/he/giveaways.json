@@ -3,8 +3,7 @@
   "subtitle": "ערוך הגרלות עם משך מותאם אישית, דרישות כניסה ובחירת זוכים.",
   "stats": {
     "activeGiveaways": "הגרלות פעילות",
-    "pastGiveaways": "הגרלות קודמות",
-    "totalEntries": "סה\"כ השתתפויות"
+    "pastGiveaways": "הגרלות קודמות"
   },
   "table": {
     "prize": "פרס",
@@ -30,8 +29,7 @@
     "winnersCount": "מספר זוכים",
     "duration": "משך",
     "channel": "ערוץ",
-    "requiredRole": "תפקיד נדרש",
-    "description": "תיאור"
+    "requiredRole": "תפקיד נדרש"
   },
   "toast": {
     "created": "ההגרלה נוצרה",

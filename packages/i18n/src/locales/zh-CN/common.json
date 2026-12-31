@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "FluxCore 仪表盘"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "服务器"
   },
   "actions": {
-    "undo": "撤销",
     "save": "保存",
     "cancel": "取消",
     "delete": "删除",
@@ -58,21 +56,18 @@
     "submit": "提交",
     "loading": "加载中...",
     "retry": "重试",
+    "undo": "撤销",
     "openInDiscord": "在 Discord 中打开"
   },
   "labels": {
     "enabled": "已启用",
     "disabled": "已禁用",
     "active": "活跃",
-    "inactive": "未激活",
     "none": "无",
     "all": "全部",
-    "custom": "自定义",
-    "default": "默认",
     "required": "必填",
     "optional": "可选",
     "name": "名称",
-    "description": "描述",
     "type": "类型",
     "status": "状态",
     "channel": "频道",
@@ -80,35 +75,31 @@
     "role": "角色",
     "roles": "角色",
     "member": "成员",
-    "users": "用户",
-    "conditions": "条件",
     "duration": "时长",
     "reason": "原因",
     "language": "语言",
-    "limit": "上限",
     "options": "选项"
   },
   "form": {
     "selectChannel": "选择频道...",
     "selectRole": "选择角色...",
     "select": "选择...",
+    "search": "搜索...",
+    "noResults": "无结果",
     "saving": "保存中...",
-    "saveSettings": "保存设置",
-    "previous": "上一步",
-    "next": "下一步",
     "invalidJson": "不是有效的 JSON —— 需要一个文本值对象",
     "fieldRequired": "{{field}} 为必填项",
+    "removeItem": "移除 {{label}}",
+    "selectedCount_other": "已选择 {{count}} 项",
+    "loading": "加载中...",
     "numberRange": "请输入 {{min}} 到 {{max}} 之间的数字。"
   },
   "pagination": {
     "previous": "上一页",
     "next": "下一页",
-    "page": "第 {{page}} 页，共 {{total}} 页",
-    "showing": "显示 {{total}} 中第 {{from}} 到 {{to}} 条结果",
-    "showingPage": "第 {{page}} 页，共 {{total}} 页（共 {{count}} 条）"
+    "page": "第 {{page}} 页，共 {{total}} 页"
   },
   "header": {
-    "settings": "设置",
     "logout": "退出登录",
     "toggleSidebar": "切换侧边栏",
     "refreshData": "刷新 Discord 数据"
@@ -120,31 +111,23 @@
   },
   "empty": {
     "noData": "暂无数据",
-    "noResults": "未找到结果",
-    "noItems": "暂无项目"
+    "noResults": "未找到结果"
   },
   "time": {
-    "seconds": "秒",
     "minutes": "分钟",
     "hours": "小时",
     "days": "天",
-    "ago": "{{time}}前",
-    "in": "{{time}}后",
     "weeks": "周"
   },
   "confirm": {
-    "title": "确定要继续吗？",
     "deleteTitle": "确认删除",
     "deleteMessage": "此操作无法撤销。",
     "unsavedChanges": "您有未保存的更改。确定要离开吗？"
   },
   "accessibility": {
     "skipToContent": "跳转到主要内容",
-    "loading": "正在加载内容",
-    "loaded": "内容已加载",
     "error": "发生错误",
-    "menuOpen": "菜单已打开",
-    "menuClosed": "菜单已关闭"
+    "notifications": "通知"
   },
   "language": {
     "searchPlaceholder": "搜索语言……",
@@ -156,8 +139,9 @@
     "noMatches": "无匹配项",
     "unknown": "未知变量 {{token}}",
     "didYouMean": "你是否想输入 {{suggestion}}？",
-    "preview": "预览",
-    "notAvailable": "{{token}} 不适用于 {{event}}"
+    "results_other": "{{count}} 个可用变量",
+    "hintSr": "输入左花括号即可浏览可用变量",
+    "errorsLabel": "变量错误"
   },
   "variables": {
     "user": "提及该用户",

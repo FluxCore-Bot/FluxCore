@@ -40,16 +40,12 @@
     "createPanel": "패널 만들기",
     "editPanel": "패널 편집"
   },
-  "panelList": {
-    "title": "모든 패널"
-  },
   "form": {
     "name": "이름",
     "namePlaceholder": "예: 색상 역할",
     "type": "유형",
     "mode": "모드",
     "channel": "채널",
-    "channelPlaceholder": "채널 선택",
     "minRoles": "최소 역할",
     "minRolesPlaceholder": "0",
     "maxRoles": "최대 역할",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "역할",
-    "rolePlaceholder": "역할 선택",
     "label": "라벨",
-    "labelPlaceholder": "버튼 라벨",
     "emoji": "이모지",
-    "emojiPlaceholder": "예: star",
     "description": "설명",
-    "descriptionPlaceholder": "옵션 설명",
     "style": "스타일"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "실시간 미리보기",
-    "description": "패널이 Discord에서 어떻게 표시되는지 미리보기합니다.",
-    "selectRoles": "역할 선택...",
-    "noPreview": "미리볼 패널이 없습니다."
+    "selectRoles": "역할 선택..."
   },
   "empty": "아직 역할 패널이 생성되지 않았습니다. \"패널 만들기\"를 클릭하여 시작하세요.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "모든 항목에 역할을 선택하세요."
   },
   "loading": "패널 불러오는 중...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "이 역할 패널을 삭제하시겠습니까? 이 작업은 되돌릴 수 없습니다."
 }

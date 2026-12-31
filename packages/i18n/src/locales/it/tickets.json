@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "Titolo del pannello",
     "channel": "Canale",
-    "buttonLabel": "Etichetta pulsante",
-    "welcomeMessage": "Messaggio di benvenuto",
     "category": "Categoria ticket",
     "create": "Crea pannello",
-    "edit": "Modifica pannello",
     "deploy": "Pubblica pannello",
-    "openTicket": "Open Ticket"
+    "openTicket": "Apri un ticket"
   },
   "settings": {
     "transcriptChannel": "Canale trascrizioni",
     "transcriptChannelDesc": "Canale dove le trascrizioni dei ticket vengono salvate alla chiusura.",
     "maxTicketsPerUser": "Ticket massimi per utente",
     "maxTicketsPerUserDesc": "Numero massimo di ticket aperti che un singolo utente puo avere.",
-    "dmTranscript": "Trascrizione via MD",
-    "dmTranscriptDesc": "Inviare una copia della trascrizione al creatore del ticket via MD.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "Ruoli dello staff",
+    "namingFormatHint": "Variabili: {number} (con zeri iniziali), {username}",
     "autoClose": "Chiusura automatica dopo (ore)",
     "autoCloseDesc": "Chiude un ticket in cui nessuno ha scritto per questo tempo. 0 la disattiva.",
     "staffRolesDesc": "Possono vedere e prendere in carico i ticket.",
@@ -79,7 +74,7 @@
     "panels": "Nessun pannello ticket creato ancora."
   },
   "loading": "Caricamento ticket...",
-  "details": "Ticket #{{id}}",
+  "details": "Ticket n. {{id}}",
   "closeTitle": "Chiudere il ticket #{{id}}?",
   "closeDesc": "La trascrizione viene salvata se è impostato un canale per le trascrizioni. Poi il canale viene eliminato."
 }

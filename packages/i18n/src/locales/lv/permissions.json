@@ -13,9 +13,6 @@
     "enableTitle": "Ieslēgt atļauju sistēmu?",
     "enableDesc": "Visi, izņemot servera īpašnieku, varēs piekļūt tikai tam, ko atļauj viņu paneļa lomas. Cilvēki bez lomas zaudē piekļuvi, līdz to saņem."
   },
-  "warning": {
-    "disabled": "Atlauju sistema ir atspejota. Visi vadibas panela administratori paslaik var pieklut visam. Iespejojiet to augstaka, lai piemeerotu detalizetas atlaujas."
-  },
   "tabs": {
     "roles": "Lomas",
     "auditLog": "Audita zurnals"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Vadibas panela lomas",
     "empty": "Lomas nav izveidotas.",
-    "selectHint": "Izvelieties lomu redigesanai vai izveidojiet jaunu.",
     "default": "Noklusetais",
-    "name": "Nosaukums",
-    "members": "Dalibnieki",
-    "permissions": "Atlaujas",
-    "edit": "Rediget",
     "delete": "Dzest"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Loma \"{{name}}\" izveidota"
   },
   "roleEditor": {
-    "memberCount": "{{count}} dalibnieks",
-    "memberCount_plural": "{{count}} dalibnieki",
     "name": "Lomas nosaukums",
     "color": "Krasa",
     "defaultRole": "Noklusetaa loma",
     "permissions": "Atlaujas",
     "allBadge": "Visas",
-    "discordRoles": "Discord lomas",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "Neizdevās ielādēt atļauju sarakstu. Mēģiniet atsvaidzināt lapu.",
     "registryEmpty": "Pagaidām nav pieejamu atļauju piešķiršanai.",
@@ -63,14 +52,6 @@
       "assignedBy": "Pievienoja {{name}}, {{date}}",
       "removeAria": "Noņemt {{name}} no šīs lomas"
     }
-  },
-  "roleForm": {
-    "name": "Lomas nosaukums",
-    "discordRoles": "Discord lomas",
-    "permissions": "Atlaujas",
-    "create": "Izveidot lomu",
-    "update": "Atjaunot lomu",
-    "cancel": "Atcelt"
   },
   "createDialog": {
     "title": "Izveidot vadibas panela lomu",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "Dzest lomu \"{{name}}\"?",
-    "deleteMessage": "Tas noneems lomu un atcels piesskirssanu visiem dalibniekiem. So darbibu nevar atsaukt.",
-    "deleteRole": "Vai tiessam velaties dzest so lomu? Dalibnieki zaudees piesskirtas atlaujas."
-  },
-  "saveButton": {
-    "saving": "Saglaba...",
-    "save": "Saglabar izmainas"
+    "deleteMessage": "Tas noneems lomu un atcels piesskirssanu visiem dalibniekiem. So darbibu nevar atsaukt."
   },
   "deleteButton": {
-    "deleting": "Dzess...",
     "delete": "Dzest"
   },
   "createButton": {
-    "creating": "Veido...",
     "create": "Izveidot"
   },
   "loading": "Iellade atlaujas...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Piekļuve liegta",
+    "deniedMessage": "Jums nav atļaujas piekļūt modulim <1>{{module}}</1>.",
+    "requiredPermission": "Nepieciešamā atļauja:",
+    "yourRoles": "Jūsu lomas:",
+    "contactOwner": "Lai lūgtu piekļuvi, sazinieties ar servera īpašnieku."
   }
 }

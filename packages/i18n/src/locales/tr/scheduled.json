@@ -3,8 +3,7 @@
   "subtitle": "Yapılandırılabilir zamanlamalarda düzenli olarak gönderilen otomatik mesajlar oluşturun.",
   "stats": {
     "totalMessages": "Toplam Mesaj",
-    "active": "Aktif",
-    "inactive": "Pasif"
+    "active": "Aktif"
   },
   "table": {
     "name": "Ad",

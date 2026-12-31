@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "패널 제목",
     "channel": "채널",
-    "buttonLabel": "버튼 라벨",
-    "welcomeMessage": "환영 메시지",
     "category": "티켓 카테고리",
     "create": "패널 만들기",
-    "edit": "패널 편집",
     "deploy": "패널 배포",
-    "openTicket": "Open Ticket"
+    "openTicket": "티켓 열기"
   },
   "settings": {
     "transcriptChannel": "대화 기록 채널",
     "transcriptChannelDesc": "티켓 닫을 때 대화 기록이 저장되는 채널.",
     "maxTicketsPerUser": "사용자당 최대 티켓",
     "maxTicketsPerUserDesc": "한 사용자가 가질 수 있는 최대 열린 티켓 수.",
-    "dmTranscript": "DM 대화 기록",
-    "dmTranscriptDesc": "티켓 작성자에게 DM으로 대화 기록 사본을 보냅니다.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "스태프 역할",
+    "namingFormatHint": "변수: {number} (앞자리를 0으로 채움), {username}",
     "autoClose": "자동 종료까지의 시간(시간)",
     "autoCloseDesc": "이 시간 동안 아무도 글을 쓰지 않은 티켓을 닫습니다. 0이면 꺼집니다.",
     "staffRolesDesc": "티켓을 보고 담당할 수 있습니다.",

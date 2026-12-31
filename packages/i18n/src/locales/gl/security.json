@@ -6,10 +6,7 @@
     "description": "Activa a detección automática e resposta a raids coordinados, contas sospeitosas e accións destrutivas."
   },
   "sections": {
-    "joinRate": "Taxa de Unión",
-    "accountAge": "Idade da Conta",
     "antiNuke": "Anti-Nuke",
-    "lockdown": "Peche",
     "events": "Eventos"
   },
   "joinRate": {
@@ -39,33 +36,19 @@
     "title": "Protección Anti-Nuke",
     "description": "Detecta eliminacións masivas de canles/roles e pon en corentena ao usuario responsable eliminando todos os seus roles.",
     "threshold": "Limiar de Eliminación",
-    "thresholdHint": "Número de eliminacións en 10 segundos para activar a corentena",
-    "channelDeleteThreshold": "Limiar de Eliminación de Canles",
-    "roleDeleteThreshold": "Limiar de Eliminación de Roles",
-    "massbanThreshold": "Limiar de Bans Masivos",
-    "interval": "Intervalo (segundos)",
-    "action": "Acción"
+    "thresholdHint": "Número de eliminacións en 10 segundos para activar a corentena"
   },
   "lockdown": {
     "title": "Peche Automático por Raid",
     "description": "Bloquear automaticamente todos os canles cando se detecta un raid.",
-    "whitelistedRoles": "IDs de Roles en Lista Branca (separados por comas)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "Os membros con estes roles estarán exentos da detección de raid.",
-    "logChannel": "ID do Canal de Rexistro",
-    "logChannelPlaceholder": "ID do canal para rexistros de eventos de raid...",
-    "enableButton": "Activar Peche",
     "disableButton": "Desactivar Peche",
     "active": "Peche Activo",
-    "inactive": "Peche Inactivo",
     "liftDesc": "Os membros poderán volver escribir. Isto restablece Enviar mensaxes para @everyone en todas as canles de texto, incluídas as que bloqueaches ti."
   },
   "events": {
     "title": "Eventos de Raid Recentes",
-    "description": "Cronoloxía de raids detectados, bloqueos por idade de conta e eventos de peche.",
     "empty": "Aínda non se rexistraron eventos de raid. Os eventos aparecerán aquí cando se active a detección de raid.",
-    "actionLabel": "Acción: {{action}}",
-    "usersLabel": "Usuarios: {{count}}",
     "accountAgeLabel": "Idade da conta: {{days}}d",
     "table": {
       "type": "Tipo",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "Peche do servidor activado",
     "lockdownDisabled": "Peche do servidor desactivado",
     "lockdownFailed": "Non se puido cambiar o estado do peche"
-  },
-  "saveButton": {
-    "saving": "Gardando...",
-    "save": "Gardar Cambios"
-  },
-  "labels": {
-    "seconds": "segundos",
-    "minutes": "minutos",
-    "hours": "horas"
   }
 }

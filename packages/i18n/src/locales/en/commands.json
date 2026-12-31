@@ -37,9 +37,7 @@
     "response": "Response",
     "message": "Message",
     "embedTitle": "Embed Title",
-    "embedDescription": "Embed Description",
-    "color": "Color",
-    "footer": "Footer"
+    "embedDescription": "Embed Description"
   },
   "options": {
     "cooldown": "Cooldown (seconds)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Restrictions",
     "allowedChannels": "Allowed Channels (empty = all)",
-    "allowedRoles": "Allowed Roles (empty = everyone)",
-    "addChannel": "Add Channel",
-    "addRole": "Add Role"
+    "allowedRoles": "Allowed Roles (empty = everyone)"
   },
   "actions": {
     "create": "Create",
@@ -66,12 +62,9 @@
     "removeRole": "Remove Role"
   },
   "actionsSection": {
-    "title": "Actions ({{count}}/5)",
-    "noActions": "No actions configured. Add an action to define what this command does.",
-    "maxActions": "Maximum 5 actions per command"
+    "title": "Actions ({{count}}/5)"
   },
   "variables": {
-    "title": "Template Variables",
     "description": "Use these variables in your command responses. They will be replaced with the actual values when the command is triggered.",
     "table": {
       "variable": "Variable",
@@ -101,8 +94,6 @@
   "empty": "No custom commands created yet.",
   "loading": "Loading commands...",
   "badge": {
-    "active": "Active",
-    "disabled": "Disabled",
     "text": "Text",
     "embed": "Embed"
   },

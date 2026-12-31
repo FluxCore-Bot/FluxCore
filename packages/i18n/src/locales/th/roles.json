@@ -40,16 +40,12 @@
     "createPanel": "สร้างแผง",
     "editPanel": "แก้ไขแผง"
   },
-  "panelList": {
-    "title": "แผงทั้งหมด"
-  },
   "form": {
     "name": "ชื่อ",
     "namePlaceholder": "เช่น บทบาทสี",
     "type": "ประเภท",
     "mode": "โหมด",
     "channel": "แชนเนล",
-    "channelPlaceholder": "เลือกแชนเนล",
     "minRoles": "บทบาทขั้นต่ำ",
     "minRolesPlaceholder": "0",
     "maxRoles": "บทบาทสูงสุด",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "บทบาท",
-    "rolePlaceholder": "เลือกบทบาท",
     "label": "ป้ายกำกับ",
-    "labelPlaceholder": "ป้ายปุ่ม",
     "emoji": "อิโมจิ",
-    "emojiPlaceholder": "เช่น star",
     "description": "คำอธิบาย",
-    "descriptionPlaceholder": "คำอธิบายตัวเลือก",
     "style": "สไตล์"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "ตัวอย่างสด",
-    "description": "ดูตัวอย่างว่าแผงจะแสดงใน Discord อย่างไร",
-    "selectRoles": "เลือกบทบาท...",
-    "noPreview": "ไม่มีแผงให้ดูตัวอย่าง"
+    "selectRoles": "เลือกบทบาท..."
   },
   "empty": "ยังไม่มีแผงบทบาท คลิก \"สร้างแผง\" เพื่อเริ่มต้น",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "เลือกบทบาทให้ทุกรายการ"
   },
   "loading": "กำลังโหลดแผง...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "แน่ใจหรือว่าต้องการลบแผงบทบาทนี้? การดำเนินการนี้ไม่สามารถย้อนกลับได้"
 }

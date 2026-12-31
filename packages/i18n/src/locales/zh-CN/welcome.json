@@ -1,7 +1,6 @@
 {
   "title": "欢迎与告别",
   "subtitle": "配置欢迎消息、告别消息、图片和自动角色。",
-  "loadingSubtitle": "配置服务器的欢迎和告别消息。",
   "tabs": {
     "welcome": "欢迎",
     "welcomeImage": "欢迎图片",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "欢迎消息",
     "description": "当新成员加入时发送自定义嵌入消息。",
-    "channelLabel": "欢迎频道 ID",
-    "channelPlaceholder": "频道 ID...",
     "embedBuilder": "嵌入构建器"
   },
   "welcomeImage": {
     "title": "欢迎图片",
-    "description": "当成员加入时生成带有头像的自定义图片卡。",
-    "disabled": "启用上方的开关以配置欢迎图片。"
+    "description": "当成员加入时生成带有头像的自定义图片卡。"
   },
   "farewell": {
     "title": "告别消息",
-    "description": "当成员离开服务器时发送消息。",
-    "channelLabel": "告别频道 ID",
-    "channelPlaceholder": "频道 ID..."
+    "description": "当成员离开服务器时发送消息。"
   },
   "farewellImage": {
     "title": "告别图片",
-    "description": "当成员离开时生成自定义告别卡。",
-    "disabled": "启用上方的开关以配置告别图片。"
+    "description": "当成员离开时生成自定义告别卡。"
   },
   "dm": {
     "title": "欢迎私信",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "自动角色",
-    "description": "新成员加入时自动分配角色。机器人除外。机器人必须拥有比此处列出的角色更高的角色。",
-    "label": "角色 ID（逗号分隔）",
-    "placeholder": "123456789, 987654321"
+    "description": "新成员加入时自动分配角色。机器人除外。机器人必须拥有比此处列出的角色更高的角色。"
   },
   "embed": {
     "title": "标题",
@@ -55,16 +46,6 @@
     "descriptionPlaceholder": "嘿 {user}，欢迎来到 **{server}**！你是第 #{membercount} 位成员。",
     "footerPlaceholder": "页脚文本……"
   },
-  "saveChanges": "保存更改",
-  "saving": "保存中...",
-  "sendTest": "发送测试消息",
-  "sending": "发送中...",
-  "toast": {
-    "saved": "欢迎配置已保存",
-    "saveFailed": "保存配置失败",
-    "testSent": "测试消息已发送",
-    "testFailed": "发送测试消息失败"
-  },
   "defaults": {
     "welcomeSubtitle": "欢迎来到 {server}！",
     "farewellSubtitle": "再见，{user.name}！"
@@ -73,16 +54,20 @@
     "label": "消息样式",
     "plain": "纯文本消息",
     "embed": "嵌入",
-    "plainHint": "图片将以完整宽度发布,上方可添加可选文字。",
+    "plainHint": "图片将以完整宽度发布，上方可添加可选文字。",
     "embedHint": "图片将显示在嵌入框内。",
     "contentLabel": "消息文本",
     "contentPlaceholder": "欢迎 {user} 加入 {server}!"
   },
   "imageEditor": {
     "livePreview": "实时预览",
-    "previewAlt": "{{type}} 图片预览",
     "generatingPreview": "正在生成预览……",
     "previewPlaceholder": "预览将显示在此处",
+    "previewFailedHint": "预览渲染失败。请尝试刷新或切换模式。",
+    "clientMode": "即时",
+    "serverMode": "服务器",
+    "switchToServer": "切换到服务器预览",
+    "switchToClient": "切换到即时预览",
     "template": "模板",
     "background": {
       "title": "背景",
@@ -148,10 +133,21 @@
       "uploadFailed": "上传背景失败",
       "previewFailed": "生成预览失败"
     },
-    "previewFailedHint": "预览渲染失败。请尝试刷新或切换模式。",
-    "clientMode": "即时",
-    "serverMode": "服务器",
-    "switchToServer": "切换到服务器预览",
-    "switchToClient": "切换到即时预览"
+    "templates": {
+      "aurora": "梦幻渐变搭配柔和光晕，空灵而富有氛围感。",
+      "elegant": "细边框搭配低调的分隔线，布局精致，高级而优雅。",
+      "horizon": "横向分栏，头像在左，文字在右，现代而均衡。",
+      "minimal": "极简风格，小头像搭配紧凑文字，让背景成为主角。",
+      "neon": "赛博朋克风格，霓虹点缀加发光效果，专为游戏服务器打造。",
+      "starter": "经典居中布局，简洁百搭，适合任何服务器。"
+    }
+  },
+  "sendTest": "发送测试消息",
+  "sending": "发送中...",
+  "toast": {
+    "saved": "欢迎配置已保存",
+    "saveFailed": "保存配置失败",
+    "testSent": "测试消息已发送",
+    "testFailed": "发送测试消息失败"
   }
 }

@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "பேனல் தலைப்பு",
     "channel": "சேனல்",
-    "buttonLabel": "பொத்தான் லேபிள்",
-    "welcomeMessage": "வரவேற்பு செய்தி",
     "category": "டிக்கெட் வகை",
     "create": "பேனல் உருவாக்கு",
-    "edit": "பேனல் திருத்து",
     "deploy": "பேனல் வரிசைப்படுத்து",
-    "openTicket": "Open Ticket"
+    "openTicket": "டிக்கெட்டைத் திற"
   },
   "settings": {
     "transcriptChannel": "டிரான்ஸ்கிரிப்ட் சேனல்",
     "transcriptChannelDesc": "டிக்கெட் மூடும்போது டிரான்ஸ்கிரிப்ட்கள் சேமிக்கப்படும் சேனல்.",
     "maxTicketsPerUser": "பயனருக்கு அதிகபட்ச டிக்கெட்கள்",
     "maxTicketsPerUserDesc": "ஒரு பயனர் வைத்திருக்கக்கூடிய திறந்த டிக்கெட்களின் அதிகபட்ச எண்ணிக்கை.",
-    "dmTranscript": "DM டிரான்ஸ்கிரிப்ட்",
-    "dmTranscriptDesc": "டிக்கெட் உருவாக்கியவருக்கு DM மூலம் டிரான்ஸ்கிரிப்டின் நகல் அனுப்பவும்.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "பணியாளர் பங்குகள்",
+    "namingFormatHint": "மாறிகள்: {number} (முன்னால் பூஜ்ஜியங்களுடன்), {username}",
     "autoClose": "தானாக மூடும் நேரம் (மணிநேரம்)",
     "autoCloseDesc": "இவ்வளவு நேரம் யாரும் எழுதாத டிக்கெட்டை மூடும். 0 இதை நிறுத்தும்.",
     "staffRolesDesc": "டிக்கெட்டுகளைப் பார்த்து ஏற்கலாம்.",

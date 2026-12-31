@@ -28,11 +28,8 @@
   "panelBuilder": {
     "title": "پینل کا عنوان",
     "channel": "چینل",
-    "buttonLabel": "بٹن لیبل",
-    "welcomeMessage": "ویلکم پیغام",
     "category": "ٹکٹ کیٹیگری",
     "create": "پینل بنائیں",
-    "edit": "پینل میں ترمیم کریں",
     "deploy": "پینل تعینات کریں",
     "openTicket": "ٹکٹ کھولیں"
   },
@@ -41,8 +38,6 @@
     "transcriptChannelDesc": "وہ چینل جہاں بند ہونے پر ٹکٹ ٹرانسکرپٹس محفوظ ہوتے ہیں۔",
     "maxTicketsPerUser": "فی صارف زیادہ سے زیادہ ٹکٹس",
     "maxTicketsPerUserDesc": "ایک صارف کے پاس کھلے ٹکٹس کی زیادہ سے زیادہ تعداد۔",
-    "dmTranscript": "DM ٹرانسکرپٹ",
-    "dmTranscriptDesc": "ٹکٹ بنانے والے کو ٹرانسکرپٹ کی ایک کاپی DM کے ذریعے بھیجیں۔",
     "staffRolesPlaceholder": "اسٹاف رولز",
     "namingFormatHint": "ویری ایبلز: {number} (صفر سے پُر شدہ)، {username}",
     "autoClose": "خودکار بندش (گھنٹوں بعد)",

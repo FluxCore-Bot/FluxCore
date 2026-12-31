@@ -40,16 +40,12 @@
     "createPanel": "Criar painel",
     "editPanel": "Editar painel"
   },
-  "panelList": {
-    "title": "Todos os paineis"
-  },
   "form": {
     "name": "Nome",
     "namePlaceholder": "ex. Cargos de cor",
     "type": "Tipo",
     "mode": "Modo",
     "channel": "Canal",
-    "channelPlaceholder": "Selecionar canal",
     "minRoles": "Cargos minimos",
     "minRolesPlaceholder": "0",
     "maxRoles": "Cargos maximos",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Cargo",
-    "rolePlaceholder": "Selecionar cargo",
     "label": "Etiqueta",
-    "labelPlaceholder": "Etiqueta do botao",
     "emoji": "Emoji",
-    "emojiPlaceholder": "ex. star",
     "description": "Descricao",
-    "descriptionPlaceholder": "Descricao da opcao",
     "style": "Estilo"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Pre-visualizacao ao vivo",
-    "description": "Pre-visualize como os seus paineis irao aparecer no Discord.",
-    "selectRoles": "Selecionar cargos...",
-    "noPreview": "Nenhum painel para pre-visualizar."
+    "selectRoles": "Selecionar cargos..."
   },
   "empty": "Nenhum painel de cargos criado ainda. Clique em \"Criar painel\" para comecar.",
   "toast": {

@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "Заглавие на панела",
     "channel": "Канал",
-    "buttonLabel": "Надпис на бутона",
-    "welcomeMessage": "Съобщение за добре дошли",
     "category": "Категория за тикети",
     "create": "Създай панел",
-    "edit": "Редактирай панел",
     "deploy": "Разгърни панел",
-    "openTicket": "Open Ticket"
+    "openTicket": "Отвори тикет"
   },
   "settings": {
     "transcriptChannel": "Канал за транскрипти",
     "transcriptChannelDesc": "Каналът, където се запазват транскриптите на тикетите при затваряне.",
     "maxTicketsPerUser": "Макс. тикети на потребител",
     "maxTicketsPerUserDesc": "Максималният брой отворени тикети, които един потребител може да има.",
-    "dmTranscript": "DM транскрипт",
-    "dmTranscriptDesc": "Изпращайте копие на транскрипта на създателя на тикета чрез DM.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "Роли на екипа",
+    "namingFormatHint": "Променливи: {number} (с водещи нули), {username}",
     "autoClose": "Автоматично затваряне след (часове)",
     "autoCloseDesc": "Затваря билет, в който никой не е писал толкова дълго. 0 изключва това.",
     "staffRolesDesc": "Могат да виждат и поемат билети.",

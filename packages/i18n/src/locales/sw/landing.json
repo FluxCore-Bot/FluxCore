@@ -76,11 +76,7 @@
     "brand": "FluxCore",
     "copyright": "© {{year}} FluxCore",
     "links": {
-      "documentation": "Nyaraka",
-      "support": "Msaada",
-      "privacy": "Sera ya Faragha",
-      "api": "API",
-      "github": "GitHub"
+      "documentation": "Nyaraka"
     }
   }
 }

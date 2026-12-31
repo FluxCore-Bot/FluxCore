@@ -1,35 +1,35 @@
 {
-  "title": "Moderation",
-  "subtitle": "View and manage moderation cases, configure punishment settings.",
+  "title": "Moderácia",
+  "subtitle": "Prezerajte a spravujte prípady moderácie a nastavte tresty.",
   "stats": {
-    "totalCases": "Total Cases",
-    "activeTempbans": "Active Tempbans",
-    "last24h": "Last 24h"
+    "totalCases": "Celkom prípadov",
+    "activeTempbans": "Aktívne dočasné bany",
+    "last24h": "Posledných 24 h"
   },
-  "cases": "Cases",
+  "cases": "Prípady",
   "actions": {
     "ban": "Ban",
-    "tempban": "Tempban",
-    "kick": "Kick",
+    "tempban": "Dočasný ban",
+    "kick": "Vyhodenie",
     "timeout": "Timeout",
     "softban": "Softban",
-    "warn": "Warn",
-    "note": "Note"
+    "warn": "Varovanie",
+    "note": "Poznámka"
   },
   "table": {
     "id": "ID",
-    "action": "Action",
-    "target": "Target",
-    "moderator": "Moderator",
-    "reason": "Reason",
-    "date": "Date",
-    "noCases": "No cases found.",
-    "noReason": "No reason",
+    "action": "Akcia",
+    "target": "Cieľ",
+    "moderator": "Moderátor",
+    "reason": "Dôvod",
+    "date": "Dátum",
+    "noCases": "Nenašli sa žiadne prípady.",
+    "noReason": "Bez dôvodu",
     "noCasesDesc": "Filtrom nezodpovedajú žiadne prípady",
     "controls": "Akcie prípadu"
   },
   "filter": {
-    "allActions": "All Actions",
+    "allActions": "Všetky akcie",
     "anyMember": "Všetci členovia",
     "memberHint": "Hľadajte podľa mena alebo vložte ID používateľa, ktorý server opustil.",
     "searchFailed": "Členov sa nepodarilo vyhľadať. Skúste to znova.",
@@ -40,26 +40,26 @@
     "from": "Od"
   },
   "pagination": {
-    "previous": "Previous",
-    "next": "Next",
-    "page": "Page {{page}} of {{total}}"
+    "previous": "Predchádzajúca",
+    "next": "Ďalšia",
+    "page": "Strana {{page}} z {{total}}"
   },
   "editDialog": {
-    "title": "Edit Case #{{id}} Reason",
-    "placeholder": "Enter new reason...",
-    "saving": "Saving...",
+    "title": "Upraviť dôvod prípadu #{{id}}",
+    "placeholder": "Zadajte nový dôvod...",
+    "saving": "Ukladanie...",
     "required": "Zadajte dôvod.",
     "tooLong": "Skráťte dôvod na najviac {{max}} znakov.",
     "restored": "Neuložené zmeny boli obnovené."
   },
-  "editReason": "Edit reason",
-  "deleteCase": "Delete case",
+  "editReason": "Upraviť dôvod",
+  "deleteCase": "Odstrániť prípad",
   "settings": {
-    "title": "Settings",
-    "dmOnPunishment": "DM on Punishment",
+    "title": "Nastavenia",
+    "dmOnPunishment": "DM pri treste",
     "dmOnPunishmentDesc": "Poslať používateľom súkromnú správu pri bane, dočasnom bane, softbane, vyhodení alebo timeoute.",
-    "modLogChannel": "Mod Log Channel",
-    "modLogChannelDesc": "Channel where moderation actions are logged.",
+    "modLogChannel": "Kanál pre log moderácie",
+    "modLogChannelDesc": "Kanál, do ktorého sa zaznamenávajú akcie moderácie.",
     "loadFailed": "Nastavenia sa nepodarilo načítať.",
     "noAccess": "Nemáte oprávnenie zobraziť ani meniť tieto nastavenia.",
     "channelMissing": "Tento kanál už neexistuje. Vyberte iný."

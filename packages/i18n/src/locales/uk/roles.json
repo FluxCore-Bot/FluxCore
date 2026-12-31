@@ -40,16 +40,12 @@
     "createPanel": "Створити панель",
     "editPanel": "Редагувати панель"
   },
-  "panelList": {
-    "title": "Всі панелі"
-  },
   "form": {
     "name": "Назва",
     "namePlaceholder": "напр. Кольорові ролі",
     "type": "Тип",
     "mode": "Режим",
     "channel": "Канал",
-    "channelPlaceholder": "Оберіть канал",
     "minRoles": "Мін. ролей",
     "minRolesPlaceholder": "0",
     "maxRoles": "Макс. ролей",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Роль",
-    "rolePlaceholder": "Оберіть роль",
     "label": "Мітка",
-    "labelPlaceholder": "Текст кнопки",
     "emoji": "Емодзі",
-    "emojiPlaceholder": "напр. star",
     "description": "Опис",
-    "descriptionPlaceholder": "Опис варіанту",
     "style": "Стиль"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Попередній перегляд",
-    "description": "Подивіться, як ваші панелі виглядатимуть у Discord.",
-    "selectRoles": "Оберіть ролі...",
-    "noPreview": "Немає панелей для перегляду."
+    "selectRoles": "Оберіть ролі..."
   },
   "empty": "Панелей ролей ще не створено. Натисніть «Створити панель», щоб розпочати.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Виберіть роль для кожного пункту."
   },
   "loading": "Завантаження панелей...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Ви впевнені, що хочете видалити цю панель ролей? Цю дію не можна скасувати."
 }

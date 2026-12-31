@@ -13,9 +13,6 @@
     "enableTitle": "Włączyć system uprawnień?",
     "enableDesc": "Wszyscy poza właścicielem serwera dostaną się tylko tam, gdzie pozwalają ich role w panelu. Osoby bez roli stracą dostęp, dopóki jej nie otrzymają."
   },
-  "warning": {
-    "disabled": "System uprawnień jest wyłączony. Wszyscy administratorzy panelu mają pełny dostęp. Włącz go powyżej, aby egzekwować szczegółowe uprawnienia."
-  },
   "tabs": {
     "roles": "Role",
     "auditLog": "Dziennik audytu"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Role panelu",
     "empty": "Nie utworzono jeszcze żadnych ról.",
-    "selectHint": "Wybierz rolę do edycji lub utwórz nową.",
     "default": "Domyślna",
-    "name": "Nazwa",
-    "members": "Członkowie",
-    "permissions": "Uprawnienia",
-    "edit": "Edytuj",
     "delete": "Usuń"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Utworzono rolę \"{{name}}\""
   },
   "roleEditor": {
-    "memberCount": "{{count}} członek",
-    "memberCount_plural": "{{count}} członków",
     "name": "Nazwa roli",
     "color": "Kolor",
     "defaultRole": "Rola domyślna",
     "permissions": "Uprawnienia",
     "allBadge": "Wszystkie",
-    "discordRoles": "Role Discord",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "Nie udało się wczytać listy uprawnień. Spróbuj odświeżyć stronę.",
     "registryEmpty": "Nie ma jeszcze żadnych uprawnień do przypisania.",
@@ -63,14 +52,6 @@
       "assignedBy": "Dodano przez {{name}} dnia {{date}}",
       "removeAria": "Usuń {{name}} z tej roli"
     }
-  },
-  "roleForm": {
-    "name": "Nazwa roli",
-    "discordRoles": "Role Discord",
-    "permissions": "Uprawnienia",
-    "create": "Utwórz rolę",
-    "update": "Aktualizuj rolę",
-    "cancel": "Anuluj"
   },
   "createDialog": {
     "title": "Utwórz rolę panelu",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "Usunąć rolę \"{{name}}\"?",
-    "deleteMessage": "Spowoduje to usunięcie roli i odłączenie wszystkich członków. Tej akcji nie można cofnąć.",
-    "deleteRole": "Czy na pewno chcesz usunąć tę rolę? Członkowie stracą przypisane uprawnienia."
-  },
-  "saveButton": {
-    "saving": "Zapisywanie...",
-    "save": "Zapisz zmiany"
+    "deleteMessage": "Spowoduje to usunięcie roli i odłączenie wszystkich członków. Tej akcji nie można cofnąć."
   },
   "deleteButton": {
-    "deleting": "Usuwanie...",
     "delete": "Usuń"
   },
   "createButton": {
-    "creating": "Tworzenie...",
     "create": "Utwórz"
   },
   "loading": "Ładowanie uprawnień...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Brak uprawnień",
+    "deniedMessage": "Nie masz uprawnień dostępu do modułu <1>{{module}}</1>.",
+    "requiredPermission": "Wymagane uprawnienie:",
+    "yourRoles": "Twoje role:",
+    "contactOwner": "Aby uzyskać dostęp, skontaktuj się z właścicielem serwera."
   }
 }

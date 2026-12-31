@@ -5,7 +5,6 @@
     "totalSuggestions": "建議總數",
     "systemStatus": "系統狀態",
     "channel": {
-      "configured": "頻道已設定",
       "notSet": "頻道未設定"
     }
   },
@@ -19,8 +18,7 @@
     "pending": "待處理",
     "approved": "已核准",
     "rejected": "已拒絕",
-    "implemented": "已實現",
-    "considered": "考慮中"
+    "implemented": "已實現"
   },
   "table": {
     "id": "ID",
@@ -40,14 +38,12 @@
   "settings": {
     "channel": "建議頻道",
     "channelDesc": "建議發佈供投票的頻道。",
-    "voteEmojis": "投票表情",
-    "voteEmojisDesc": "用於贊成和反對反應的表情。",
     "autoThread": "自動建立討論串",
     "autoThreadDesc": "每條新建議自動建立討論串。",
     "dmOnStatusChange": "狀態變更時傳送私訊",
     "dmOnStatusChangeDesc": "當建議狀態變更時透過私訊通知作者。",
-    "anonymousMode": "Anonymous Mode",
-    "anonymousModeDesc": "Hide the identity of members who submit suggestions."
+    "anonymousMode": "匿名模式",
+    "anonymousModeDesc": "隱藏提交建議的成員身分。"
   },
   "toast": {
     "approved": "建議已核准",
@@ -66,6 +62,6 @@
     "next": "下一頁",
     "page": "第 {{page}} 頁 / 共 {{total}} 頁"
   },
-  "confirmDelete": "Are you sure you want to delete this suggestion? This action cannot be undone.",
+  "confirmDelete": "確定要刪除此建議嗎？此操作無法復原。",
   "details": "建議 #{{id}}"
 }

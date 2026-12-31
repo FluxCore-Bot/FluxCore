@@ -37,9 +37,7 @@
     "response": "Svar",
     "message": "Besked",
     "embedTitle": "Indlejringstitel",
-    "embedDescription": "Indlejringsbeskrivelse",
-    "color": "Farve",
-    "footer": "Sidefod"
+    "embedDescription": "Indlejringsbeskrivelse"
   },
   "options": {
     "cooldown": "Nedkølingstid (sekunder)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Begrænsninger",
     "allowedChannels": "Tilladte kanaler (tom = alle)",
-    "allowedRoles": "Tilladte roller (tom = alle)",
-    "addChannel": "Tilføj kanal",
-    "addRole": "Tilføj rolle"
+    "allowedRoles": "Tilladte roller (tom = alle)"
   },
   "actions": {
     "create": "Opret",
@@ -66,12 +62,9 @@
     "removeRole": "Fjern rolle"
   },
   "actionsSection": {
-    "title": "Handlinger ({{count}}/5)",
-    "noActions": "Ingen handlinger konfigureret. Tilføj en handling for at definere, hvad denne kommando gør.",
-    "maxActions": "Maksimalt 5 handlinger per kommando"
+    "title": "Handlinger ({{count}}/5)"
   },
   "variables": {
-    "title": "Skabelonvariabler",
     "description": "Brug disse variabler i dine kommandosvar. De erstattes med de faktiske værdier, når kommandoen udløses.",
     "table": {
       "variable": "Variabel",
@@ -101,8 +94,6 @@
   "empty": "Ingen brugerdefinerede kommandoer oprettet endnu.",
   "loading": "Indlæser kommandoer...",
   "badge": {
-    "active": "Aktiv",
-    "disabled": "Deaktiveret",
     "text": "Tekst",
     "embed": "Indlejring"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Kommandonavn er påkrævet"
   },
   "triggerPrefix": "Udløser: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Er du sikker på, at du vil slette denne kommando? Denne handling kan ikke fortrydes."
 }

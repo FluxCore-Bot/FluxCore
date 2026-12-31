@@ -3,8 +3,7 @@
   "subtitle": "Skep herhalende outo-geplaasde boodskappe op instelbare skedules.",
   "stats": {
     "totalMessages": "Totale Boodskappe",
-    "active": "Aktief",
-    "inactive": "Onaktief"
+    "active": "Aktief"
   },
   "table": {
     "name": "Naam",

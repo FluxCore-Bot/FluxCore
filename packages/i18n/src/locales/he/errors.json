@@ -1,25 +1,16 @@
 {
   "auth": {
     "notAuthenticated": "לא מאומת",
-    "sessionExpired": "פג תוקף ההפעלה",
-    "missingCode": "פרמטר הקוד חסר",
-    "tokenExchangeFailed": "החלפת הטוקן נכשלה",
-    "failedToFetchUser": "שליפת פרטי המשתמש נכשלה"
+    "sessionExpired": "פג תוקף ההפעלה"
   },
   "permissions": {
     "noGuildPermission": "אין הרשאה לשרת זה",
     "botNotInGuild": "הבוט אינו בשרת זה",
     "insufficientPermissions": "הרשאות לא מספיקות",
-    "permissionsNotResolved": "ההרשאות לא נקבעו",
-    "requiresPermission": "פעולה זו דורשת את ההרשאה \"{{permission}}\""
+    "permissionsNotResolved": "ההרשאות לא נקבעו"
   },
   "validation": {
-    "invalidInput": "קלט לא תקין",
-    "missingField": "שדה חובה חסר: {{field}}",
     "invalidFormat": "פורמט לא תקין עבור {{field}}",
-    "tooLong": "{{field}} חורג מאורך מרבי של {{max}} תווים",
-    "tooShort": "{{field}} חייב להכיל לפחות {{min}} תווים",
-    "outOfRange": "{{field}} חייב להיות בין {{min}} ל-{{max}}",
     "emptyMessage": "יש לכתוב משהו קודם. לא ניתן לשלוח הודעה ריקה."
   },
   "resources": {
@@ -31,12 +22,7 @@
     "deleteFailed": "מחיקת {{resource}} נכשלה"
   },
   "server": {
-    "internalError": "שגיאת שרת פנימית",
-    "serviceUnavailable": "השירות אינו זמין זמנית",
     "rateLimited": "יותר מדי בקשות. אנא נסה שוב מאוחר יותר."
-  },
-  "csrf": {
-    "invalidToken": "טוקן CSRF לא תקין או חסר"
   },
   "bot": {
     "unreachable": "הבוט לא הגיב. יש לבדוק ב-Discord ואז לנסות שוב.",

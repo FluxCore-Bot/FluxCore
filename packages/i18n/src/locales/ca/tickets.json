@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "Títol del panell",
     "channel": "Canal",
-    "buttonLabel": "Etiqueta del botó",
-    "welcomeMessage": "Missatge de benvinguda",
     "category": "Categoria del tiquet",
     "create": "Crear panell",
-    "edit": "Editar panell",
     "deploy": "Desplegar panell",
-    "openTicket": "Open Ticket"
+    "openTicket": "Obre un tiquet"
   },
   "settings": {
     "transcriptChannel": "Canal de transcripcions",
     "transcriptChannelDesc": "Canal on es desen les transcripcions dels tiquets en tancar-los.",
     "maxTicketsPerUser": "Maxim de tiquets per usuari",
     "maxTicketsPerUserDesc": "Nombre maxim de tiquets oberts que un sol usuari pot tenir.",
-    "dmTranscript": "Transcripció per DM",
-    "dmTranscriptDesc": "Envia una copia de la transcripció al creador del tiquet per DM.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "Rols de l'equip",
+    "namingFormatHint": "Variables: {number} (amb zeros a l'esquerra), {username}",
     "autoClose": "Tancament automàtic després de (hores)",
     "autoCloseDesc": "Tanca un tiquet on ningú ha escrit durant aquest temps. 0 ho desactiva.",
     "staffRolesDesc": "Poden veure i assumir tiquets.",

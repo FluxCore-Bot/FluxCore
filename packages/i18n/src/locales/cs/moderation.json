@@ -10,8 +10,8 @@
   "actions": {
     "ban": "Ban",
     "tempban": "Dočasný ban",
-    "kick": "Kick",
-    "timeout": "Timeout",
+    "kick": "Vyhození",
+    "timeout": "Umlčení",
     "softban": "Softban",
     "warn": "Varování",
     "note": "Poznámka"

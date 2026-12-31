@@ -28,7 +28,7 @@
       "description": "Gestion dynamique des salons vocaux. Creation automatique avec modeles de noms personnalises, permissions et nettoyage."
     },
     "moderation": {
-      "title": "Moderation",
+      "title": "Modération",
       "description": "Consultez et gerez les cas de moderation, configurez les parametres de sanctions."
     },
     "warnings": {
@@ -76,11 +76,7 @@
     "brand": "FluxCore",
     "copyright": "© {{year}} FluxCore",
     "links": {
-      "documentation": "Documentation",
-      "support": "Support",
-      "privacy": "Politique de confidentialite",
-      "api": "API",
-      "github": "GitHub"
+      "documentation": "Documentation"
     }
   }
 }

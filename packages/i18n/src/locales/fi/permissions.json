@@ -13,22 +13,14 @@
     "enableTitle": "Otetaanko käyttöoikeusjärjestelmä käyttöön?",
     "enableDesc": "Kaikki paitsi palvelimen omistaja pääsevät vain siihen, minkä heidän hallintapaneelin roolinsa sallivat. Ilman roolia olevat menettävät pääsyn, kunnes saavat roolin."
   },
-  "warning": {
-    "disabled": "Oikeusjärjestelmä on pois käytöstä. Kaikilla hallintapaneelin ylläpitäjillä on tällä hetkellä täysi pääsy. Ota se käyttöön yläpuolelta hienojakoisten oikeuksien soveltamiseksi."
-  },
   "tabs": {
     "roles": "Roolit",
     "auditLog": "Tarkastusloki"
   },
   "roleList": {
-    "title": "Hallintapaneeliiroolit",
+    "title": "Hallintapaneelin roolit",
     "empty": "Ei rooleja luotu vielä.",
-    "selectHint": "Valitse rooli muokattavaksi tai luo uusi.",
     "default": "Oletus",
-    "name": "Nimi",
-    "members": "Jäsenet",
-    "permissions": "Oikeudet",
-    "edit": "Muokkaa",
     "delete": "Poista"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Luotiin rooli \"{{name}}\""
   },
   "roleEditor": {
-    "memberCount": "{{count}} jäsen",
-    "memberCount_plural": "{{count}} jäsentä",
     "name": "Roolin nimi",
     "color": "Väri",
     "defaultRole": "Oletusrooli",
     "permissions": "Oikeudet",
     "allBadge": "Kaikki",
-    "discordRoles": "Discord-roolit",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "Käyttöoikeusluetteloa ei voitu ladata. Yritä päivittää sivu.",
     "registryEmpty": "Jaettavia käyttöoikeuksia ei ole vielä saatavilla.",
@@ -63,14 +52,6 @@
       "assignedBy": "Lisäsi {{name}}, {{date}}",
       "removeAria": "Poista {{name}} tästä roolista"
     }
-  },
-  "roleForm": {
-    "name": "Roolin nimi",
-    "discordRoles": "Discord-roolit",
-    "permissions": "Oikeudet",
-    "create": "Luo rooli",
-    "update": "Päivitä rooli",
-    "cancel": "Peruuta"
   },
   "createDialog": {
     "title": "Luo hallintapaneelirooli",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "Poista rooli \"{{name}}\"?",
-    "deleteMessage": "Tämä poistaa roolin ja purkaa kaikkien jäsenten määrityksen. Tätä toimintoa ei voi kumota.",
-    "deleteRole": "Haluatko varmasti poistaa tämän roolin? Jäsenet menettävät heille määritetyt oikeudet."
-  },
-  "saveButton": {
-    "saving": "Tallennetaan...",
-    "save": "Tallenna muutokset"
+    "deleteMessage": "Tämä poistaa roolin ja purkaa kaikkien jäsenten määrityksen. Tätä toimintoa ei voi kumota."
   },
   "deleteButton": {
-    "deleting": "Poistetaan...",
     "delete": "Poista"
   },
   "createButton": {
-    "creating": "Luodaan...",
     "create": "Luo"
   },
   "loading": "Ladataan oikeuksia...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Pääsy estetty",
+    "deniedMessage": "Sinulla ei ole oikeutta käyttää moduulia <1>{{module}}</1>.",
+    "requiredPermission": "Vaadittu oikeus:",
+    "yourRoles": "Roolisi:",
+    "contactOwner": "Pyydä käyttöoikeutta palvelimen omistajalta."
   }
 }

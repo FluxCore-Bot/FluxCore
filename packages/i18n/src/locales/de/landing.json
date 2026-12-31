@@ -5,8 +5,8 @@
     "subtitle": "Moderation, Tickets, Level, Automatisierung und mehr. Ein Bot und ein Dashboard für Ihren ganzen Server."
   },
   "cta": {
-    "addToServer": "Zum Server hinzufuegen",
-    "openDashboard": "Dashboard oeffnen",
+    "addToServer": "Zum Server hinzufügen",
+    "openDashboard": "Dashboard öffnen",
     "exploreFeatures": "Funktionen entdecken"
   },
   "stats": {
@@ -18,10 +18,10 @@
   "features": {
     "label": "Funktionen",
     "title": "Alles, was Ihr Server braucht",
-    "subtitle": "Ein modulares Toolkit fuer Communities, die Zuverlaessigkeit, Flexibilitaet und Kontrolle verlangen.",
+    "subtitle": "Ein modulares Toolkit für Communities, die Zuverlässigkeit, Flexibilität und Kontrolle verlangen.",
     "automation": {
       "title": "Automatisierungsregeln",
-      "description": "Erstellen Sie komplexe ereignisgesteuerte Workflows ohne Code. Wenn-dann-Ausloeser mit {{triggers}} Ereignistypen und {{actions}} Aktionstypen."
+      "description": "Erstellen Sie komplexe ereignisgesteuerte Workflows ohne Code. Wenn-dann-Auslöser mit {{triggers}} Ereignistypen und {{actions}} Aktionstypen."
     },
     "tempVoice": {
       "title": "TempVoice",
@@ -29,7 +29,7 @@
     },
     "moderation": {
       "title": "Moderation",
-      "description": "Moderationsfaelle anzeigen und verwalten, Bestrafungseinstellungen konfigurieren."
+      "description": "Moderationsfälle anzeigen und verwalten, Bestrafungseinstellungen konfigurieren."
     },
     "warnings": {
       "title": "Verwarnungen",
@@ -37,7 +37,7 @@
     },
     "tickets": {
       "title": "Ticketsystem",
-      "description": "Erstellen Sie Support-Ticket-Panels und verwalten Sie offene Tickets ueber das Dashboard."
+      "description": "Erstellen Sie Support-Ticket-Panels und verwalten Sie offene Tickets über das Dashboard."
     },
     "security": {
       "title": "Sicherheit",
@@ -57,7 +57,7 @@
     },
     "leveling": {
       "title": "Levelsystem",
-      "description": "Konfigurieren Sie XP-Verdienst, Level-Up-Ankuendigungen, Rollenbelohnungen und Multiplikatoren."
+      "description": "Konfigurieren Sie XP-Verdienst, Level-Up-Ankündigungen, Rollenbelohnungen und Multiplikatoren."
     },
     "giveaways": {
       "title": "Gewinnspiele",
@@ -76,11 +76,7 @@
     "brand": "FluxCore",
     "copyright": "© {{year}} FluxCore",
     "links": {
-      "documentation": "Dokumentation",
-      "support": "Support",
-      "privacy": "Datenschutzerklaerung",
-      "api": "API",
-      "github": "GitHub"
+      "documentation": "Dokumentation"
     }
   }
 }

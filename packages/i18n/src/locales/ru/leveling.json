@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Место",
-    "userId": "ID пользователя",
     "level": "Уровень",
     "xp": "Опыт",
     "messages": "Сообщения",
@@ -42,44 +41,27 @@
     "announceDestDM": "Личное сообщение",
     "announceMessage": "Текст объявления",
     "announceMessagePlaceholder": "{user} достиг **уровня {level}**!",
-    "announceMessageVars": "Переменные: {user}, {level}, {username}",
     "announceDestChannel": "Определённый канал"
   },
   "roleRewards": {
-    "title": "Наградные роли",
     "description": "Автоматически назначайте роли, когда участники достигают определённых уровней.",
     "addReward": "Добавить награду",
     "addRewardTitle": "Добавить наградную роль",
     "level": "Уровень",
     "levelPrefix": "Уровень {{level}}",
-    "roleId": "ID роли",
     "levelPlaceholder": "напр. 5",
-    "rolePlaceholder": "напр. 123456789",
-    "removeReward": "Удалить",
     "noRewards": "Наградные роли не настроены."
   },
   "exclusions": {
     "title": "Исключения из опыта",
-    "description": "Каналы и роли, за которые не начисляется опыт.",
-    "noXpChannels": "Каналы без опыта (ID через запятую)",
-    "noXpChannelsPlaceholder": "напр. 123456789, 987654321",
-    "noXpRoles": "Роли без опыта (ID через запятую)",
-    "noXpRolesPlaceholder": "напр. 123456789, 987654321",
-    "save": "Сохранить исключения"
+    "description": "Каналы и роли, за которые не начисляется опыт."
   },
   "multipliers": {
-    "title": "Множители опыта",
     "description": "Установите множители опыта для каналов или ролей. Множитель 2 удваивает получаемый опыт.",
-    "channelMultipliers": "Множители каналов",
-    "roleMultipliers": "Множители ролей",
-    "channelId": "ID канала",
-    "roleId": "ID роли",
     "multiplier": "Множитель",
     "type": "Тип",
     "typeChannel": "Канал",
     "typeRole": "Роль",
-    "id": "ID",
-    "idPlaceholder": "ID канала или роли",
     "value": "Множитель",
     "valuePlaceholder": "напр. 2",
     "add": "Добавить множитель",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Назад",
-    "next": "Далее",
-    "pageInfo": "Страница {{page}} из {{totalPages}} ({{total}} всего)"
+    "next": "Далее"
   },
   "loading": "Загрузка таблицы лидеров...",
-  "loadingGeneric": "Загрузка...",
   "emptyLeaderboard": "Ни один участник ещё не получил опыт.",
   "toast": {
     "saved": "Настройки уровней сохранены",

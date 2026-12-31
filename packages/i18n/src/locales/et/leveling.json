@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Koht",
-    "userId": "Kasutaja ID",
     "level": "Tase",
     "xp": "XP",
     "messages": "Sõnumeid",
@@ -42,44 +41,27 @@
     "announceDestDM": "Otse-sõnum",
     "announceMessage": "Teate sõnum",
     "announceMessagePlaceholder": "{user} jõudis just **tasemele {level}**!",
-    "announceMessageVars": "Muutujad: {user}, {level}, {username}",
     "announceDestChannel": "Kindel kanal"
   },
   "roleRewards": {
-    "title": "Rolli auhinnad",
     "description": "Määra automaatselt rollid, kui liikmed jõuavad teatud tasemetele.",
     "addReward": "Lisa auhind",
     "addRewardTitle": "Lisa rolli auhind",
     "level": "Tase",
     "levelPrefix": "Tase {{level}}",
-    "roleId": "Rolli ID",
     "levelPlaceholder": "nt 5",
-    "rolePlaceholder": "nt 123456789",
-    "removeReward": "Eemalda",
     "noRewards": "Rolli auhindade pole seadistatud."
   },
   "exclusions": {
     "title": "XP välistused",
-    "description": "Kanalid ja rollid, mis XP-d ei teeni.",
-    "noXpChannels": "XP-ta kanalid (komadega eraldatud ID-d)",
-    "noXpChannelsPlaceholder": "nt 123456789, 987654321",
-    "noXpRoles": "XP-ta rollid (komadega eraldatud ID-d)",
-    "noXpRolesPlaceholder": "nt 123456789, 987654321",
-    "save": "Salvesta välistused"
+    "description": "Kanalid ja rollid, mis XP-d ei teeni."
   },
   "multipliers": {
-    "title": "XP kordajad",
     "description": "Määra XP kordajad kanali või rolli järgi. Kordaja 2 kahekordistab teenitud XP.",
-    "channelMultipliers": "Kanali kordajad",
-    "roleMultipliers": "Rolli kordajad",
-    "channelId": "Kanali ID",
-    "roleId": "Rolli ID",
     "multiplier": "Kordaja",
     "type": "Tüüp",
     "typeChannel": "Kanal",
     "typeRole": "Roll",
-    "id": "ID",
-    "idPlaceholder": "Kanali või rolli ID",
     "value": "Kordaja",
     "valuePlaceholder": "nt 2",
     "add": "Lisa kordaja",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Eelmine",
-    "next": "Järgmine",
-    "pageInfo": "Leht {{page}} / {{totalPages}} ({{total}} kokku)"
+    "next": "Järgmine"
   },
   "loading": "Laadin edetabelit...",
-  "loadingGeneric": "Laadin...",
   "emptyLeaderboard": "Ükski liige pole veel XP-d teeninud.",
   "toast": {
     "saved": "Tasemesüsteemi seaded salvestatud",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}t {{minutes}}min",
     "voiceTimeMinutesOnly": "{{minutes}}min"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Kas soovid selle rolli auhinna kindlasti eemaldada? Seda toimingut ei saa tagasi võtta.",
+  "confirmRemoveMultiplier": "Kas soovid selle XP kordaja kindlasti eemaldada? Seda toimingut ei saa tagasi võtta."
 }

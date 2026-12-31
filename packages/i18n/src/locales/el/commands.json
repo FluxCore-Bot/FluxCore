@@ -14,7 +14,7 @@
     "name": "Όνομα",
     "trigger": "Ενεργοποιητής",
     "response": "Απάντηση",
-    "cooldown": "Cooldown",
+    "cooldown": "Χρόνος αναμονής",
     "status": "Κατάσταση"
   },
   "triggerTypes": {
@@ -37,9 +37,7 @@
     "response": "Απάντηση",
     "message": "Μήνυμα",
     "embedTitle": "Τίτλος embed",
-    "embedDescription": "Περιγραφή embed",
-    "color": "Χρώμα",
-    "footer": "Υποσέλιδο"
+    "embedDescription": "Περιγραφή embed"
   },
   "options": {
     "cooldown": "Cooldown (δευτερόλεπτα)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Περιορισμοί",
     "allowedChannels": "Επιτρεπόμενα κανάλια (κενό = όλα)",
-    "allowedRoles": "Επιτρεπόμενοι ρόλοι (κενό = όλοι)",
-    "addChannel": "Προσθήκη καναλιού",
-    "addRole": "Προσθήκη ρόλου"
+    "allowedRoles": "Επιτρεπόμενοι ρόλοι (κενό = όλοι)"
   },
   "actions": {
     "create": "Δημιουργία",
@@ -66,12 +62,9 @@
     "removeRole": "Αφαίρεση ρόλου"
   },
   "actionsSection": {
-    "title": "Ενέργειες ({{count}}/5)",
-    "noActions": "Δεν έχουν ρυθμιστεί ενέργειες. Προσθέστε μια ενέργεια για να ορίσετε τι κάνει αυτή η εντολή.",
-    "maxActions": "Μέγιστο 5 ενέργειες ανά εντολή"
+    "title": "Ενέργειες ({{count}}/5)"
   },
   "variables": {
-    "title": "Μεταβλητές προτύπου",
     "description": "Χρησιμοποιήστε αυτές τις μεταβλητές στις απαντήσεις εντολών. Θα αντικατασταθούν με τις πραγματικές τιμές όταν ενεργοποιηθεί η εντολή.",
     "table": {
       "variable": "Μεταβλητή",
@@ -101,8 +94,6 @@
   "empty": "Δεν έχουν δημιουργηθεί προσαρμοσμένες εντολές ακόμα.",
   "loading": "Φόρτωση εντολών...",
   "badge": {
-    "active": "Ενεργή",
-    "disabled": "Ανενεργή",
     "text": "Κείμενο",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Το όνομα εντολής είναι υποχρεωτικό"
   },
   "triggerPrefix": "Ενεργοποιητής: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Είστε σίγουροι ότι θέλετε να διαγράψετε αυτήν την εντολή; Αυτή η ενέργεια δεν μπορεί να αναιρεθεί."
 }

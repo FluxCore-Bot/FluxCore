@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "Starboard Configuration",
-    "description": "Configure when and where starred messages are posted.",
     "channelId": "Starboard Channel",
     "channelIdDesc": "The channel where starred messages are posted.",
     "starEmoji": "Star Emoji",

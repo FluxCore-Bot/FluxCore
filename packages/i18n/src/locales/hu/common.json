@@ -1,12 +1,11 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "FluxCore irányítópult"
   },
   "status": {
-    "online": "Online",
-    "offline": "Offline",
+    "online": "Elérhető",
+    "offline": "Nem elérhető",
     "latency": "{{ms}}ms"
   },
   "nav": {
@@ -34,7 +33,6 @@
     "server": "Szerver"
   },
   "actions": {
-    "undo": "Visszavonás",
     "save": "Mentés",
     "cancel": "Mégse",
     "delete": "Törlés",
@@ -58,21 +56,18 @@
     "submit": "Beküldés",
     "loading": "Betöltés...",
     "retry": "Újra",
+    "undo": "Visszavonás",
     "openInDiscord": "Megnyitás a Discordban"
   },
   "labels": {
     "enabled": "Engedélyezett",
     "disabled": "Letiltott",
     "active": "Aktív",
-    "inactive": "Inaktív",
     "none": "Nincs",
     "all": "Összes",
-    "custom": "Egyéni",
-    "default": "Alapértelmezett",
     "required": "Kötelező",
     "optional": "Opcionális",
     "name": "Név",
-    "description": "Leírás",
     "type": "Típus",
     "status": "Állapot",
     "channel": "Csatorna",
@@ -80,35 +75,32 @@
     "role": "Szerep",
     "roles": "Szerepek",
     "member": "Tag",
-    "users": "Felhasználók",
-    "conditions": "Feltételek",
     "duration": "Időtartam",
     "reason": "Ok",
     "language": "Nyelv",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Lehetőségek"
   },
   "form": {
     "selectChannel": "Csatorna kiválasztása...",
     "selectRole": "Szerep kiválasztása...",
     "select": "Kiválasztás...",
+    "search": "Keresés...",
+    "noResults": "Nincs találat",
     "saving": "Mentés...",
-    "saveSettings": "Beállítások mentése",
-    "previous": "Előző",
-    "next": "Következő",
     "invalidJson": "Érvénytelen JSON — szöveges értékekből álló objektum szükséges",
     "fieldRequired": "A(z) {{field}} megadása kötelező",
+    "removeItem": "{{label}} eltávolítása",
+    "selectedCount_one": "{{count}} kiválasztva",
+    "selectedCount_other": "{{count}} kiválasztva",
+    "loading": "Betöltés...",
     "numberRange": "Adj meg egy számot {{min}} és {{max}} között."
   },
   "pagination": {
     "previous": "Előző",
     "next": "Következő",
-    "page": "{{page}}. oldal / {{total}}",
-    "showing": "{{from}}–{{to}} megjelenítve {{total}} eredményből",
-    "showingPage": "{{page}}. oldal / {{total}} (összesen {{count}})"
+    "page": "{{page}}. oldal / {{total}}"
   },
   "header": {
-    "settings": "Beállítások",
     "logout": "Kijelentkezés",
     "toggleSidebar": "Oldalsáv váltása",
     "refreshData": "Discord adatok frissítése"
@@ -120,64 +112,58 @@
   },
   "empty": {
     "noData": "Nincs elérhető adat",
-    "noResults": "Nem található eredmény",
-    "noItems": "Még nincsenek elemek"
+    "noResults": "Nem található eredmény"
   },
   "time": {
-    "seconds": "másodperc",
     "minutes": "perc",
     "hours": "óra",
     "days": "nap",
-    "ago": "{{time}} ezelőtt",
-    "in": "{{time}} múlva",
-    "weeks": "weeks"
+    "weeks": "hét"
   },
   "confirm": {
-    "title": "Biztos benne?",
     "deleteTitle": "Törlés megerősítése",
     "deleteMessage": "Ez a művelet nem vonható vissza.",
     "unsavedChanges": "Mentetlen módosításai vannak. Biztosan el szeretne menni?"
   },
   "accessibility": {
     "skipToContent": "Ugrás a fő tartalomhoz",
-    "loading": "Tartalom betöltése",
-    "loaded": "Tartalom betöltve",
     "error": "Hiba történt",
-    "menuOpen": "A menü nyitva van",
-    "menuClosed": "A menü zárva van"
+    "notifications": "Értesítések"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Nyelvek keresése...",
+    "noResults": "Nem található nyelv"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Változó beszúrása",
+    "search": "Változók keresése…",
+    "noMatches": "Nincs találat",
+    "unknown": "Ismeretlen változó: {{token}}",
+    "didYouMean": "erre gondoltál: {{suggestion}}?",
+    "results_one": "{{count}} elérhető változó",
+    "results_other": "{{count}} elérhető változó",
+    "hintSr": "Írj be egy nyitó kapcsos zárójelet az elérhető változók böngészéséhez",
+    "errorsLabel": "Változóhibák"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Megemlíti a felhasználót",
+    "userTag": "A felhasználó címkéje (pl. név#0001)",
+    "userName": "A felhasználó felhasználóneve",
+    "userId": "A felhasználó azonosítója",
+    "userAvatar": "A felhasználó avatárjának URL-je",
+    "server": "A szerver neve",
+    "serverId": "A szerver azonosítója",
+    "memberCount": "A szerver taglétszáma",
+    "serverIcon": "A szerver ikonjának URL-je",
+    "level": "A tag által elért szint",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "A parancsot elindító felhasználó megemlítése",
+      "username": "A felhasználó megjelenített neve",
+      "userId": "Felhasználó azonosítója",
+      "server": "Szerver neve",
+      "channel": "Csatorna megemlítése",
+      "channelName": "Csatorna neve",
+      "memberCount": "Szerver taglétszáma"
     }
   },
   "palette": {

@@ -13,22 +13,14 @@
     "enableTitle": "Įjungti leidimų sistemą?",
     "enableDesc": "Visi, išskyrus serverio savininką, pasieks tik tai, ką leidžia jų skydelio rolės. Žmonės be rolės praras prieigą, kol ją gaus."
   },
-  "warning": {
-    "disabled": "Leidimu sistema isjungta. Visi valdymo skydelio administratoriai siuo metu turi pilna priega. Ijunkite ja virs, kad primestumete detalius leidimus."
-  },
   "tabs": {
-    "roles": "Roles",
+    "roles": "Rolės",
     "auditLog": "Audito zurnalas"
   },
   "roleList": {
     "title": "Valdymo skydelio roles",
     "empty": "Roliu nesukurta.",
-    "selectHint": "Pasirinkite role redagavimui arba sukurkite nauja.",
     "default": "Numatytoji",
-    "name": "Pavadinimas",
-    "members": "Nariai",
-    "permissions": "Leidimai",
-    "edit": "Redaguoti",
     "delete": "Istrinti"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Role \"{{name}}\" sukurta"
   },
   "roleEditor": {
-    "memberCount": "{{count}} narys",
-    "memberCount_plural": "{{count}} nariu",
     "name": "Roles pavadinimas",
     "color": "Spalva",
     "defaultRole": "Numatytoji role",
     "permissions": "Leidimai",
     "allBadge": "Visi",
-    "discordRoles": "Discord roles",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "Nepavyko įkelti leidimų sąrašo. Pabandykite iš naujo įkelti puslapį.",
     "registryEmpty": "Kol kas nėra priskirtinų leidimų.",
@@ -64,14 +53,6 @@
       "removeAria": "Pašalinti {{name}} iš šio vaidmens"
     }
   },
-  "roleForm": {
-    "name": "Roles pavadinimas",
-    "discordRoles": "Discord roles",
-    "permissions": "Leidimai",
-    "create": "Sukurti role",
-    "update": "Atnaujinti role",
-    "cancel": "Atsaukti"
-  },
   "createDialog": {
     "title": "Sukurti valdymo skydelio role",
     "name": "Pavadinimas",
@@ -85,7 +66,7 @@
     "welcome": "Pasisveikinimas ir atsisveikinimas",
     "moderation": "Moderavimas",
     "logging": "Zurnalavimas",
-    "leveling": "Lygiavimas",
+    "leveling": "Lygiai",
     "roles": "Roliu paneliai",
     "tickets": "Bilietai",
     "suggestions": "Pasiulymai",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "Istrinti role \"{{name}}\"?",
-    "deleteMessage": "Tai pasalins role ir atskyrs visus narius. Sio veiksmo negalima atsiaukti.",
-    "deleteRole": "Ar tikrai norite istrinti sia role? Nariai praras priskirtus leidimus."
-  },
-  "saveButton": {
-    "saving": "Issaugoma...",
-    "save": "Issaugoti pakeitimus"
+    "deleteMessage": "Tai pasalins role ir atskyrs visus narius. Sio veiksmo negalima atsiaukti."
   },
   "deleteButton": {
-    "deleting": "Trinama...",
     "delete": "Istrinti"
   },
   "createButton": {
-    "creating": "Kuriama...",
     "create": "Sukurti"
   },
   "loading": "Kraunami leidimai...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Prieiga uždrausta",
+    "deniedMessage": "Neturite leidimo naudotis moduliu <1>{{module}}</1>.",
+    "requiredPermission": "Reikalingas leidimas:",
+    "yourRoles": "Jūsų rolės:",
+    "contactOwner": "Dėl prieigos kreipkitės į serverio savininką."
   }
 }

@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore انجن",
     "dashboard": "FluxCore ڈیش بورڈ"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "سرور"
   },
   "actions": {
-    "undo": "واپس لیں",
     "save": "محفوظ کریں",
     "cancel": "منسوخ کریں",
     "delete": "حذف کریں",
@@ -58,21 +56,18 @@
     "submit": "جمع کرائیں",
     "loading": "لوڈ ہو رہا ہے...",
     "retry": "دوبارہ کوشش کریں",
+    "undo": "واپس لیں",
     "openInDiscord": "Discord میں کھولیں"
   },
   "labels": {
     "enabled": "فعال",
     "disabled": "غیر فعال",
     "active": "متحرک",
-    "inactive": "غیر متحرک",
     "none": "کوئی نہیں",
     "all": "سب",
-    "custom": "اپنی مرضی",
-    "default": "طے شدہ",
     "required": "ضروری",
     "optional": "اختیاری",
     "name": "نام",
-    "description": "تفصیل",
     "type": "قسم",
     "status": "حالت",
     "channel": "چینل",
@@ -80,35 +75,32 @@
     "role": "کردار",
     "roles": "کردار",
     "member": "ممبر",
-    "users": "صارفین",
-    "conditions": "شرائط",
     "duration": "مدت",
     "reason": "وجہ",
     "language": "زبان",
-    "limit": "حد",
     "options": "اختیارات"
   },
   "form": {
     "selectChannel": "چینل منتخب کریں...",
     "selectRole": "کردار منتخب کریں...",
     "select": "منتخب کریں...",
+    "search": "تلاش کریں...",
+    "noResults": "کوئی نتیجہ نہیں",
     "saving": "محفوظ ہو رہا ہے...",
-    "saveSettings": "ترتیبات محفوظ کریں",
-    "previous": "پچھلا",
-    "next": "اگلا",
     "invalidJson": "درست JSON نہیں — متنی اقدار پر مشتمل آبجیکٹ متوقع ہے",
     "fieldRequired": "{{field}} درکار ہے",
+    "removeItem": "{{label}} ہٹائیں",
+    "selectedCount_one": "{{count}} منتخب",
+    "selectedCount_other": "{{count}} منتخب",
+    "loading": "لوڈ ہو رہا ہے...",
     "numberRange": "{{min}} سے {{max}} تک کوئی عدد درج کریں۔"
   },
   "pagination": {
     "previous": "پچھلا",
     "next": "اگلا",
-    "page": "صفحہ {{page}} از {{total}}",
-    "showing": "{{total}} نتائج میں سے {{from}} تا {{to}} دکھا رہا ہے",
-    "showingPage": "صفحہ {{page}} از {{total}} ({{count}} کل)"
+    "page": "صفحہ {{page}} از {{total}}"
   },
   "header": {
-    "settings": "ترتیبات",
     "logout": "لاگ آؤٹ",
     "toggleSidebar": "سائیڈ بار ٹوگل کریں",
     "refreshData": "Discord ڈیٹا تازہ کریں"
@@ -120,31 +112,23 @@
   },
   "empty": {
     "noData": "کوئی ڈیٹا دستیاب نہیں",
-    "noResults": "کوئی نتائج نہیں ملے",
-    "noItems": "ابھی تک کوئی آئٹمز نہیں"
+    "noResults": "کوئی نتائج نہیں ملے"
   },
   "time": {
-    "seconds": "سیکنڈ",
     "minutes": "منٹ",
     "hours": "گھنٹے",
     "days": "دن",
-    "ago": "{{time}} پہلے",
-    "in": "{{time}} میں",
     "weeks": "ہفتے"
   },
   "confirm": {
-    "title": "کیا آپ یقین رکھتے ہیں؟",
     "deleteTitle": "حذف کی تصدیق",
     "deleteMessage": "یہ عمل واپس نہیں کیا جا سکتا۔",
     "unsavedChanges": "آپ کی غیر محفوظ تبدیلیاں ہیں۔ کیا آپ واقعی چھوڑنا چاہتے ہیں؟"
   },
   "accessibility": {
     "skipToContent": "بنیادی مواد پر جائیں",
-    "loading": "مواد لوڈ ہو رہا ہے",
-    "loaded": "مواد لوڈ ہو گیا",
     "error": "ایک خرابی پیش آئی",
-    "menuOpen": "مینو کھلا ہے",
-    "menuClosed": "مینو بند ہے"
+    "notifications": "اطلاعات"
   },
   "language": {
     "searchPlaceholder": "زبانیں تلاش کریں...",
@@ -156,8 +140,10 @@
     "noMatches": "کوئی مماثلت نہیں",
     "unknown": "نامعلوم متغیر {{token}}",
     "didYouMean": "کیا آپ کا مطلب {{suggestion}} تھا؟",
-    "preview": "پیش نظارہ",
-    "notAvailable": "{{token}} {{event}} کے لیے دستیاب نہیں"
+    "results_one": "{{count}} متغیر دستیاب ہے",
+    "results_other": "{{count}} متغیرات دستیاب ہیں",
+    "hintSr": "دستیاب متغیرات دیکھنے کے لیے کھلنے والا کرلی بریکٹ ٹائپ کریں",
+    "errorsLabel": "متغیرات کی خرابیاں"
   },
   "variables": {
     "user": "صارف کا ذکر کرتا ہے",

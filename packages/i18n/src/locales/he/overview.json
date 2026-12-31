@@ -7,28 +7,19 @@
     "executions": "הרצות",
     "successRate": "אחוז הצלחה"
   },
-  "errorsInLast24h": "{{count}} שגיאה ב-24 השעות האחרונות",
-  "errorsInLast24h_other": "{{count}} שגיאות ב-24 השעות האחרונות",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "פעילות אחרונה",
+    "viewAllLogs": "הצגת כל היומנים",
+    "empty": "עדיין לא נרשמה פעילות"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "האירועים הנפוצים ביותר",
+    "empty": "אין עדיין נתוני אירועים"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "מגמת הרצות",
+    "success": "הצלחות",
+    "errors": "שגיאות"
   },
   "attention": {
     "title": "דורש תשומת לב",

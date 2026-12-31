@@ -27,11 +27,6 @@
       "success": "成功",
       "failed": "失敗"
     },
-    "pagination": {
-      "showing": "{{total}}件中{{from}}〜{{to}}件を表示",
-      "previous": "前へ",
-      "next": "次へ"
-    },
     "empty": {
       "title": "ログが見つかりません",
       "description": "自動化ルールが実行されると、ルール実行ログがここに表示されます。"
@@ -41,7 +36,6 @@
     "title": "イベントログブラウザ",
     "filter": {
       "allCategories": "すべてのカテゴリ",
-      "byUserId": "ユーザーIDでフィルター...",
       "entries": "{{count}}件のエントリ"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "実行者",
       "details": "詳細"
     },
-    "pagination": {
-      "page": "{{total}}ページ中{{page}}ページ目（合計{{count}}件）",
-      "previous": "前へ",
-      "next": "次へ"
-    },
     "empty": {
       "title": "イベントログが見つかりません",
       "description": "ログが設定されてイベントが発生すると、イベントログがここに表示されます。"
     },
     "config": {
-      "selectChannel": "ログチャンネルを選択",
-      "moreEvents_one": "他{{count}}件",
-      "moreEvents_other": "他{{count}}件"
+      "selectChannel": "ログチャンネルを選択"
     },
     "details": {
       "before": "変更前",
       "after": "変更後",
       "rolesAdded": "追加されたロール",
       "rolesRemoved": "削除されたロール"
+    },
+    "types": {
+      "messageDelete": "メッセージ削除",
+      "messageUpdate": "メッセージ編集",
+      "messageBulkDelete": "メッセージの一括削除",
+      "messagePin": "メッセージのピン留め",
+      "messageUnpin": "メッセージのピン留め解除",
+      "memberJoin": "メンバー参加",
+      "memberLeave": "メンバー退出",
+      "memberBan": "メンバーのBAN",
+      "memberUnban": "メンバーのBAN解除",
+      "memberKick": "メンバーのキック",
+      "memberNicknameChange": "ニックネーム変更",
+      "memberRoleChange": "メンバーのロール変更",
+      "voiceJoin": "ボイスチャンネル参加",
+      "voiceLeave": "ボイスチャンネル退出",
+      "voiceSwitch": "ボイスチャンネル移動",
+      "voiceMute": "ボイスでのミュート・解除",
+      "voiceDeafen": "ボイスでのスピーカーミュート・解除",
+      "channelCreate": "チャンネル作成",
+      "channelDelete": "チャンネル削除",
+      "channelUpdate": "チャンネル変更",
+      "roleCreate": "ロール作成",
+      "roleDelete": "ロール削除",
+      "roleUpdate": "ロール変更",
+      "serverUpdate": "サーバー設定の変更",
+      "emojiUpdate": "絵文字の変更",
+      "modWarn": "警告の付与",
+      "modKick": "モデレーターによるキック",
+      "modBan": "モデレーターによるBAN",
+      "modTempban": "モデレーターによる一時BAN",
+      "modTimeout": "モデレーターによるタイムアウト",
+      "modSoftban": "モデレーターによるソフトBAN",
+      "modTempbanLiftFailed": "一時BANの解除失敗"
     }
   }
 }

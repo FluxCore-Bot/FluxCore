@@ -27,11 +27,6 @@
       "success": "Úspěch",
       "failed": "Selhalo"
     },
-    "pagination": {
-      "showing": "Zobrazeno {{from}} až {{to}} z {{total}} výsledků",
-      "previous": "Předchozí",
-      "next": "Další"
-    },
     "empty": {
       "title": "Nenalezeny žádné logy",
       "description": "Logy provádění pravidel se zde zobrazí, jakmile začnou fungovat automatizační pravidla."
@@ -41,7 +36,6 @@
     "title": "Prohlížeč protokolu událostí",
     "filter": {
       "allCategories": "Všechny kategorie",
-      "byUserId": "Filtrovat podle ID uživatele...",
       "entries": "{{count}} záznamů"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Vykonavatel",
       "details": "Podrobnosti"
     },
-    "pagination": {
-      "page": "Strana {{page}} z {{total}} (celkem {{count}})",
-      "previous": "Předchozí",
-      "next": "Další"
-    },
     "empty": {
       "title": "Nenalezeny žádné logy událostí",
       "description": "Logy událostí se zde zobrazí, jakmile bude nakonfigurováno protokolování a začnou nastávat události."
     },
     "config": {
-      "selectChannel": "Vybrat logovací kanál",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Vybrat logovací kanál"
     },
     "details": {
       "before": "Předtím",
       "after": "Potom",
       "rolesAdded": "Přidané role",
       "rolesRemoved": "Odebrané role"
+    },
+    "types": {
+      "messageDelete": "Smazání zprávy",
+      "messageUpdate": "Úprava zprávy",
+      "messageBulkDelete": "Hromadné smazání zpráv",
+      "messagePin": "Připnutí zprávy",
+      "messageUnpin": "Odepnutí zprávy",
+      "memberJoin": "Připojení člena",
+      "memberLeave": "Odchod člena",
+      "memberBan": "Zabanování člena",
+      "memberUnban": "Odbanování člena",
+      "memberKick": "Vyhození člena",
+      "memberNicknameChange": "Změna přezdívky",
+      "memberRoleChange": "Změna rolí člena",
+      "voiceJoin": "Připojení k hlasovému kanálu",
+      "voiceLeave": "Odchod z hlasového kanálu",
+      "voiceSwitch": "Přechod do jiného hlasového kanálu",
+      "voiceMute": "Ztlumení mikrofonu v hlasovém kanálu nebo jeho zrušení",
+      "voiceDeafen": "Ztlumení zvuku v hlasovém kanálu nebo jeho zrušení",
+      "channelCreate": "Vytvoření kanálu",
+      "channelDelete": "Smazání kanálu",
+      "channelUpdate": "Změna kanálu",
+      "roleCreate": "Vytvoření role",
+      "roleDelete": "Smazání role",
+      "roleUpdate": "Změna role",
+      "serverUpdate": "Změna nastavení serveru",
+      "emojiUpdate": "Změna emoji",
+      "modWarn": "Udělení varování",
+      "modKick": "Vyhození moderátorem",
+      "modBan": "Ban od moderátora",
+      "modTempban": "Dočasný ban od moderátora",
+      "modTimeout": "Umlčení moderátorem",
+      "modSoftban": "Softban od moderátora",
+      "modTempbanLiftFailed": "Neúspěšné zrušení dočasného banu"
     }
   }
 }

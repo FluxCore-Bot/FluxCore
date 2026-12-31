@@ -6,10 +6,7 @@
     "description": "Attiva il rilevamento e la risposta automatica a raid coordinati, account sospetti e azioni distruttive."
   },
   "sections": {
-    "joinRate": "Tasso di ingresso",
-    "accountAge": "Eta dell'account",
     "antiNuke": "Anti-Nuke",
-    "lockdown": "Blocco",
     "events": "Eventi"
   },
   "joinRate": {
@@ -39,33 +36,19 @@
     "title": "Protezione Anti-Nuke",
     "description": "Rileva eliminazioni di massa di canali/ruoli e metti in quarantena l'utente responsabile rimuovendo tutti i suoi ruoli.",
     "threshold": "Soglia di eliminazione",
-    "thresholdHint": "Numero di eliminazioni in 10 secondi per attivare la quarantena",
-    "channelDeleteThreshold": "Soglia eliminazione canali",
-    "roleDeleteThreshold": "Soglia eliminazione ruoli",
-    "massbanThreshold": "Soglia ban di massa",
-    "interval": "Intervallo (secondi)",
-    "action": "Azione"
+    "thresholdHint": "Numero di eliminazioni in 10 secondi per attivare la quarantena"
   },
   "lockdown": {
     "title": "Blocco automatico in caso di raid",
     "description": "Blocca automaticamente tutti i canali quando viene rilevato un raid.",
-    "whitelistedRoles": "ID ruoli in whitelist (separati da virgole)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "I membri con questi ruoli saranno esenti dal rilevamento raid.",
-    "logChannel": "ID canale di registro",
-    "logChannelPlaceholder": "ID canale per i registri raid...",
-    "enableButton": "Attiva blocco",
     "disableButton": "Disattiva blocco",
     "active": "Blocco attivo",
-    "inactive": "Blocco inattivo",
     "liftDesc": "I membri potranno scrivere di nuovo. Questo reimposta Invia messaggi per @everyone in tutti i canali testuali, compresi quelli che avevi bloccato tu."
   },
   "events": {
     "title": "Eventi raid recenti",
-    "description": "Cronologia dei raid rilevati, blocchi per eta account e eventi di blocco.",
     "empty": "Ancora nessun evento raid registrato. Gli eventi appariranno qui quando il rilevamento raid si attivera.",
-    "actionLabel": "Azione: {{action}}",
-    "usersLabel": "Utenti: {{count}}",
     "accountAgeLabel": "Eta account: {{days}}g",
     "table": {
       "type": "Tipo",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "Blocco del server attivato",
     "lockdownDisabled": "Blocco del server disattivato",
     "lockdownFailed": "Impossibile cambiare lo stato del blocco"
-  },
-  "saveButton": {
-    "saving": "Salvataggio...",
-    "save": "Salva modifiche"
-  },
-  "labels": {
-    "seconds": "secondi",
-    "minutes": "minuti",
-    "hours": "ore"
   }
 }

@@ -3,8 +3,7 @@
   "subtitle": "Subaybayan at pamahalaan ang mga babala ng miyembro na may awtomatikong escalation.",
   "stats": {
     "totalWarnings": "Kabuuang Mga Babala",
-    "escalationRules": "Mga Panuntunan ng Escalation",
-    "dmOnWarn": "DM sa Babala"
+    "escalationRules": "Mga Panuntunan ng Escalation"
   },
   "tabs": {
     "warnings": "Log ng Babala",
@@ -18,7 +17,6 @@
     "reason": "Dahilan",
     "date": "Petsa"
   },
-  "filter": {},
   "pagination": {
     "previous": "Nakaraan",
     "next": "Susunod",
@@ -63,9 +61,8 @@
     "requireReason": "Mangailangan ng Dahilan",
     "requireReasonDesc": "Kailangang magbigay ng dahilan ang mga moderator kapag nagbibigay ng babala."
   },
-  "noWarningsDesc": "No warnings have been issued yet",
-  "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "noWarningsDesc": "Wala pang ibinibigay na babala",
+  "confirmDelete": "Sigurado ka bang gusto mong burahin ang item na ito? Hindi na ito mababawi.",
   "deleteTitle": "Burahin ang babala #{{id}}?",
   "deleteAll": "Burahin ang lahat ng {{total}} babala",
   "deleteAllTitle": "Burahin ang lahat ng {{total}} babala ni {{name}}?",

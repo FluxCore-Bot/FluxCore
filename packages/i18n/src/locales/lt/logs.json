@@ -27,11 +27,6 @@
       "success": "Sėkminga",
       "failed": "Nesėkminga"
     },
-    "pagination": {
-      "showing": "Rodoma {{from}}–{{to}} iš {{total}} rezultatų",
-      "previous": "Ankstesnis",
-      "next": "Kitas"
-    },
     "empty": {
       "title": "Žurnalo įrašų nerasta",
       "description": "Taisyklių vykdymo žurnalai pasirodys čia, kai automatizavimo taisyklės pradės veikti."
@@ -41,7 +36,6 @@
     "title": "Įvykių žurnalo naršyklė",
     "filter": {
       "allCategories": "Visos kategorijos",
-      "byUserId": "Filtruoti pagal vartotojo ID...",
       "entries": "{{count}} įrašai"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Vykdytojas",
       "details": "Išsami informacija"
     },
-    "pagination": {
-      "page": "{{page}} puslapis iš {{total}} (iš viso {{count}})",
-      "previous": "Ankstesnis",
-      "next": "Kitas"
-    },
     "empty": {
       "title": "Įvykių žurnalo įrašų nerasta",
       "description": "Įvykių žurnalai pasirodys čia, kai bus sukonfigūruotas registravimas ir pradės vykti įvykiai."
     },
     "config": {
-      "selectChannel": "Pasirinkti žurnalo kanalą",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Pasirinkti žurnalo kanalą"
     },
     "details": {
       "before": "Prieš",
       "after": "Po",
       "rolesAdded": "Pridėtos rolės",
       "rolesRemoved": "Pašalintos rolės"
+    },
+    "types": {
+      "messageDelete": "Žinutės ištrynimas",
+      "messageUpdate": "Žinutės redagavimas",
+      "messageBulkDelete": "Masinis žinučių ištrynimas",
+      "messagePin": "Žinutės prisegimas",
+      "messageUnpin": "Žinutės atsegimas",
+      "memberJoin": "Nario prisijungimas",
+      "memberLeave": "Nario išėjimas",
+      "memberBan": "Draudimo nariui skyrimas",
+      "memberUnban": "Nario draudimo panaikinimas",
+      "memberKick": "Nario išmetimas",
+      "memberNicknameChange": "Slapyvardžio pakeitimas",
+      "memberRoleChange": "Nario rolių pakeitimas",
+      "voiceJoin": "Prisijungimas prie balso kanalo",
+      "voiceLeave": "Išėjimas iš balso kanalo",
+      "voiceSwitch": "Perėjimas į kitą balso kanalą",
+      "voiceMute": "Mikrofono išjungimas arba įjungimas balso kanale",
+      "voiceDeafen": "Garso išjungimas arba įjungimas balso kanale",
+      "channelCreate": "Kanalo sukūrimas",
+      "channelDelete": "Kanalo ištrynimas",
+      "channelUpdate": "Kanalo pakeitimas",
+      "roleCreate": "Rolės sukūrimas",
+      "roleDelete": "Rolės ištrynimas",
+      "roleUpdate": "Rolės pakeitimas",
+      "serverUpdate": "Serverio nustatymų pakeitimas",
+      "emojiUpdate": "Jaustukų pakeitimas",
+      "modWarn": "Įspėjimo skyrimas",
+      "modKick": "Moderatoriaus atliktas išmetimas",
+      "modBan": "Moderatoriaus skirtas draudimas",
+      "modTempban": "Moderatoriaus skirtas laikinas draudimas",
+      "modTimeout": "Moderatoriaus skirtas laikinas nutildymas",
+      "modSoftban": "Moderatoriaus skirtas minkštasis draudimas",
+      "modTempbanLiftFailed": "Nepavykęs laikino draudimo panaikinimas"
     }
   }
 }

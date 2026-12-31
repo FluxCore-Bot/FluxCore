@@ -21,7 +21,7 @@
     "command": "!komento",
     "keyword": "Avainsana",
     "startsWith": "Alkaa",
-    "regex": "Regex",
+    "regex": "Säännöllinen lauseke",
     "prefixCommand": "Etuliitekomento (!nimi)",
     "keywordContains": "Avainsana (sisältää)"
   },
@@ -37,9 +37,7 @@
     "response": "Vastaus",
     "message": "Viesti",
     "embedTitle": "Upotuksen otsikko",
-    "embedDescription": "Upotuksen kuvaus",
-    "color": "Väri",
-    "footer": "Alatunniste"
+    "embedDescription": "Upotuksen kuvaus"
   },
   "options": {
     "cooldown": "Jäähdytysaika (sekuntia)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Rajoitukset",
     "allowedChannels": "Sallitut kanavat (tyhjä = kaikki)",
-    "allowedRoles": "Sallitut roolit (tyhjä = kaikki)",
-    "addChannel": "Lisää kanava",
-    "addRole": "Lisää rooli"
+    "allowedRoles": "Sallitut roolit (tyhjä = kaikki)"
   },
   "actions": {
     "create": "Luo",
@@ -66,12 +62,9 @@
     "removeRole": "Poista rooli"
   },
   "actionsSection": {
-    "title": "Toiminnot ({{count}}/5)",
-    "noActions": "Ei toimintoja määritetty. Lisää toiminto määrittääksesi, mitä tämä komento tekee.",
-    "maxActions": "Enintään 5 toimintoa per komento"
+    "title": "Toiminnot ({{count}}/5)"
   },
   "variables": {
-    "title": "Mallimuuttujat",
     "description": "Käytä näitä muuttujia komentovastauksissa. Ne korvataan todellisilla arvoilla, kun komento laukaistaan.",
     "table": {
       "variable": "Muuttuja",
@@ -101,8 +94,6 @@
   "empty": "Ei mukautettuja komentoja vielä.",
   "loading": "Ladataan komentoja...",
   "badge": {
-    "active": "Aktiivinen",
-    "disabled": "Pois käytöstä",
     "text": "Teksti",
     "embed": "Upotus"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Komennon nimi vaaditaan"
   },
   "triggerPrefix": "Laukaisin: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Haluatko varmasti poistaa tämän komennon? Tätä toimintoa ei voi kumota."
 }

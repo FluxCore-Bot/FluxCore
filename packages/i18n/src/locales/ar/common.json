@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "محرك FluxCore",
     "dashboard": "لوحة تحكم FluxCore"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "السيرفر"
   },
   "actions": {
-    "undo": "تراجع",
     "save": "حفظ",
     "cancel": "إلغاء",
     "delete": "حذف",
@@ -58,21 +56,18 @@
     "submit": "إرسال",
     "loading": "جارٍ التحميل...",
     "retry": "إعادة المحاولة",
+    "undo": "تراجع",
     "openInDiscord": "فتح في Discord"
   },
   "labels": {
     "enabled": "مفعّل",
     "disabled": "معطّل",
     "active": "نشط",
-    "inactive": "غير نشط",
     "none": "لا شيء",
     "all": "الكل",
-    "custom": "مخصص",
-    "default": "افتراضي",
     "required": "مطلوب",
     "optional": "اختياري",
     "name": "الاسم",
-    "description": "الوصف",
     "type": "النوع",
     "status": "الحالة",
     "channel": "القناة",
@@ -80,35 +75,36 @@
     "role": "الدور",
     "roles": "الأدوار",
     "member": "العضو",
-    "users": "المستخدمون",
-    "conditions": "الشروط",
     "duration": "المدة",
     "reason": "السبب",
     "language": "اللغة",
-    "limit": "الحد",
     "options": "الخيارات"
   },
   "form": {
     "selectChannel": "اختر قناة...",
     "selectRole": "اختر دورًا...",
     "select": "اختر...",
+    "search": "بحث...",
+    "noResults": "لا توجد نتائج",
     "saving": "جارٍ الحفظ...",
-    "saveSettings": "حفظ الإعدادات",
-    "previous": "السابق",
-    "next": "التالي",
     "invalidJson": "ليست JSON صالحة — المتوقع كائن من القيم النصية",
     "fieldRequired": "{{field}} مطلوب",
+    "removeItem": "إزالة {{label}}",
+    "selectedCount_one": "تم تحديد عنصر واحد",
+    "selectedCount_other": "تم تحديد {{count}} عنصر",
+    "selectedCount_zero": "لم يتم تحديد أي عنصر",
+    "selectedCount_two": "تم تحديد عنصرين",
+    "selectedCount_few": "تم تحديد {{count}} عناصر",
+    "selectedCount_many": "تم تحديد {{count}} عنصرًا",
+    "loading": "جارٍ التحميل...",
     "numberRange": "أدخل رقمًا من {{min}} إلى {{max}}."
   },
   "pagination": {
     "previous": "السابق",
     "next": "التالي",
-    "page": "الصفحة {{page}} من {{total}}",
-    "showing": "عرض {{from}} إلى {{to}} من {{total}} نتيجة",
-    "showingPage": "الصفحة {{page}} من {{total}} ({{count}} إجمالي)"
+    "page": "الصفحة {{page}} من {{total}}"
   },
   "header": {
-    "settings": "الإعدادات",
     "logout": "تسجيل الخروج",
     "toggleSidebar": "تبديل الشريط الجانبي",
     "refreshData": "تحديث بيانات Discord"
@@ -120,31 +116,23 @@
   },
   "empty": {
     "noData": "لا توجد بيانات متاحة",
-    "noResults": "لم يتم العثور على نتائج",
-    "noItems": "لا توجد عناصر بعد"
+    "noResults": "لم يتم العثور على نتائج"
   },
   "time": {
-    "seconds": "ثوانٍ",
     "minutes": "دقائق",
     "hours": "ساعات",
     "days": "أيام",
-    "ago": "منذ {{time}}",
-    "in": "خلال {{time}}",
     "weeks": "أسابيع"
   },
   "confirm": {
-    "title": "هل أنت متأكد؟",
     "deleteTitle": "تأكيد الحذف",
     "deleteMessage": "لا يمكن التراجع عن هذا الإجراء.",
     "unsavedChanges": "لديك تغييرات غير محفوظة. هل أنت متأكد أنك تريد المغادرة؟"
   },
   "accessibility": {
     "skipToContent": "انتقل إلى المحتوى الرئيسي",
-    "loading": "جارٍ تحميل المحتوى",
-    "loaded": "تم تحميل المحتوى",
     "error": "حدث خطأ",
-    "menuOpen": "القائمة مفتوحة",
-    "menuClosed": "القائمة مغلقة"
+    "notifications": "الإشعارات"
   },
   "language": {
     "searchPlaceholder": "ابحث عن اللغات...",
@@ -156,8 +144,14 @@
     "noMatches": "لا توجد نتائج",
     "unknown": "متغيّر غير معروف {{token}}",
     "didYouMean": "هل تقصد {{suggestion}}؟",
-    "preview": "معاينة",
-    "notAvailable": "{{token}} غير متاح لـ {{event}}"
+    "results_one": "متغيّر واحد متاح",
+    "results_other": "{{count}} متغيّر متاح",
+    "results_zero": "لا توجد متغيّرات متاحة",
+    "results_two": "متغيّران متاحان",
+    "results_few": "{{count}} متغيّرات متاحة",
+    "results_many": "{{count}} متغيّرًا متاحًا",
+    "hintSr": "اكتب قوسًا معقوفًا مفتوحًا لتصفّح المتغيّرات المتاحة",
+    "errorsLabel": "أخطاء المتغيّرات"
   },
   "variables": {
     "user": "يُشير إلى المستخدم",

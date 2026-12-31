@@ -1,10 +1,10 @@
 {
   "title": "Ticketsystem",
-  "subtitle": "Erstellen Sie Support-Ticket-Panels und verwalten Sie offene Tickets ueber das Dashboard.",
+  "subtitle": "Erstellen Sie Support-Ticket-Panels und verwalten Sie offene Tickets über das Dashboard.",
   "stats": {
     "totalTickets": "Tickets gesamt",
     "open": "Offen",
-    "claimed": "Uebernommen",
+    "claimed": "Übernommen",
     "panels": "Panels"
   },
   "tabs": {
@@ -22,27 +22,22 @@
   },
   "statuses": {
     "open": "Offen",
-    "claimed": "Uebernommen",
+    "claimed": "Übernommen",
     "closed": "Geschlossen"
   },
   "panelBuilder": {
     "title": "Panel-Titel",
     "channel": "Kanal",
-    "buttonLabel": "Button-Bezeichnung",
-    "welcomeMessage": "Willkommensnachricht",
     "category": "Ticket-Kategorie",
     "create": "Panel erstellen",
-    "edit": "Panel bearbeiten",
     "deploy": "Panel bereitstellen",
     "openTicket": "Ticket öffnen"
   },
   "settings": {
     "transcriptChannel": "Transkript-Kanal",
-    "transcriptChannelDesc": "Kanal, in dem Ticket-Transkripte beim Schliessen gespeichert werden.",
+    "transcriptChannelDesc": "Kanal, in dem Ticket-Transkripte beim Schließen gespeichert werden.",
     "maxTicketsPerUser": "Max. Tickets pro Benutzer",
     "maxTicketsPerUserDesc": "Maximale Anzahl offener Tickets pro Benutzer.",
-    "dmTranscript": "DM-Transkript",
-    "dmTranscriptDesc": "Dem Ticket-Ersteller eine Kopie des Transkripts per DM senden.",
     "staffRolesPlaceholder": "Team-Rollen",
     "namingFormatHint": "Variablen: {number} (mit Nullen aufgefüllt), {username}",
     "autoClose": "Automatisch schließen nach (Stunden)",
@@ -51,10 +46,10 @@
     "namingFormat": "Format des Kanalnamens"
   },
   "actions": {
-    "claim": "Uebernehmen",
-    "close": "Schliessen",
-    "delete": "Loeschen",
-    "reopen": "Wieder oeffnen"
+    "claim": "Übernehmen",
+    "close": "Schließen",
+    "delete": "Löschen",
+    "reopen": "Wieder öffnen"
   },
   "toast": {
     "panelCreated": "Ticket-Panel erstellt",
@@ -63,14 +58,14 @@
     "panelUpdateFailed": "Ticket-Panel konnte nicht aktualisiert werden",
     "panelDeployed": "Ticket-Panel bereitgestellt",
     "panelDeployFailed": "Ticket-Panel konnte nicht bereitgestellt werden",
-    "ticketClaimed": "Ticket uebernommen",
-    "ticketClaimFailed": "Ticket konnte nicht uebernommen werden",
+    "ticketClaimed": "Ticket übernommen",
+    "ticketClaimFailed": "Ticket konnte nicht übernommen werden",
     "ticketClosed": "Ticket geschlossen",
     "ticketCloseFailed": "Ticket konnte nicht geschlossen werden",
-    "ticketReopened": "Ticket wieder geoeffnet",
-    "ticketReopenFailed": "Ticket konnte nicht wieder geoeffnet werden",
-    "ticketDeleted": "Ticket geloescht",
-    "ticketDeleteFailed": "Ticket konnte nicht geloescht werden",
+    "ticketReopened": "Ticket wieder geöffnet",
+    "ticketReopenFailed": "Ticket konnte nicht wieder geöffnet werden",
+    "ticketDeleted": "Ticket gelöscht",
+    "ticketDeleteFailed": "Ticket konnte nicht gelöscht werden",
     "settingsSaved": "Ticket-Einstellungen gespeichert",
     "settingsFailed": "Ticket-Einstellungen konnten nicht gespeichert werden"
   },

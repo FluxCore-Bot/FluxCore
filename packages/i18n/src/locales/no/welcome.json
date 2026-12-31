@@ -1,7 +1,6 @@
 {
   "title": "Velkommen og farvel",
   "subtitle": "Konfigurer velkomst- og farvelmeldinger, bilder og autoroller.",
-  "loadingSubtitle": "Konfigurer velkomst- og farvelmeldinger for serveren din.",
   "tabs": {
     "welcome": "Velkommen",
     "welcomeImage": "Velkomstbilde",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "Velkomstmelding",
     "description": "Send en tilpasset innbygging når et nytt medlem blir med.",
-    "channelLabel": "Velkomstkanal-ID",
-    "channelPlaceholder": "Kanal-ID...",
     "embedBuilder": "Innbyggingsbygger"
   },
   "welcomeImage": {
     "title": "Velkomstbilde",
-    "description": "Generer et tilpasset bildekort med medlemmets avatar når de blir med.",
-    "disabled": "Aktiver bryteren ovenfor for å konfigurere velkomstbilder."
+    "description": "Generer et tilpasset bildekort med medlemmets avatar når de blir med."
   },
   "farewell": {
     "title": "Farvelmelding",
-    "description": "Send en melding når et medlem forlater serveren.",
-    "channelLabel": "Farvelkanal-ID",
-    "channelPlaceholder": "Kanal-ID..."
+    "description": "Send en melding når et medlem forlater serveren."
   },
   "farewellImage": {
     "title": "Farvelbilde",
-    "description": "Generer et tilpasset farvelkort når et medlem forlater.",
-    "disabled": "Aktiver bryteren ovenfor for å konfigurere farvelbilder."
+    "description": "Generer et tilpasset farvelkort når et medlem forlater."
   },
   "dm": {
     "title": "Velkomst-DM",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "Autorolle",
-    "description": "Tildel automatisk roller til nye medlemmer når de blir med. Boter er unntatt. Boten må ha en rolle høyere enn rollene listet her.",
-    "label": "Rolle-ID-er (kommaseparerte)",
-    "placeholder": "123456789, 987654321"
+    "description": "Tildel automatisk roller til nye medlemmer når de blir med. Boter er unntatt. Boten må ha en rolle høyere enn rollene listet her."
   },
   "embed": {
     "title": "Tittel",
@@ -51,23 +42,13 @@
     "thumbnail": "Miniatyrbilde-URL",
     "image": "Bilde-URL",
     "variables": "Variabler:",
-    "titlePlaceholder": "Welcome to {server}!",
-    "descriptionPlaceholder": "Hey {user}, welcome to **{server}**! You are member #{membercount}.",
-    "footerPlaceholder": "Footer text..."
-  },
-  "saveChanges": "Lagre endringer",
-  "saving": "Lagrer...",
-  "sendTest": "Send testmelding",
-  "sending": "Sender...",
-  "toast": {
-    "saved": "Velkomstkonfigurasjon lagret",
-    "saveFailed": "Kunne ikke lagre konfigurasjon",
-    "testSent": "Testmelding sendt",
-    "testFailed": "Kunne ikke sende testmelding"
+    "titlePlaceholder": "Velkommen til {server}!",
+    "descriptionPlaceholder": "Hei {user}, velkommen til **{server}**! Du er medlem nr. {membercount}.",
+    "footerPlaceholder": "Bunntekst..."
   },
   "defaults": {
-    "welcomeSubtitle": "Welcome to {server}!",
-    "farewellSubtitle": "Goodbye, {user.name}!"
+    "welcomeSubtitle": "Velkommen til {server}!",
+    "farewellSubtitle": "Ha det, {user.name}!"
   },
   "messageStyle": {
     "label": "Meldingsstil",
@@ -79,79 +60,94 @@
     "contentPlaceholder": "Velkommen {user} til {server}!"
   },
   "imageEditor": {
-    "livePreview": "Live Preview",
-    "previewAlt": "{{type}} image preview",
-    "generatingPreview": "Generating preview...",
-    "previewPlaceholder": "Preview will appear here",
-    "template": "Template",
+    "livePreview": "Direkte forhåndsvisning",
+    "generatingPreview": "Lager forhåndsvisning...",
+    "previewPlaceholder": "Forhåndsvisningen vises her",
+    "previewFailedHint": "Forhåndsvisningen kunne ikke vises. Prøv å oppdatere eller bytte modus.",
+    "clientMode": "Umiddelbar",
+    "serverMode": "Server",
+    "switchToServer": "Bytt til serverforhåndsvisning",
+    "switchToClient": "Bytt til umiddelbar forhåndsvisning",
+    "template": "Mal",
     "background": {
-      "title": "Background",
-      "solidColor": "Solid Color",
-      "gradient": "Gradient",
-      "customImage": "Custom Image",
-      "colorPicker": "Background color picker",
-      "colorHex": "Background color hex value",
-      "uploadImage": "Upload background image",
-      "upload": "Upload Image",
-      "uploading": "Uploading...",
-      "set": "Background set",
-      "fileHint": "JPG, PNG, or WebP. Max 3 MB."
+      "title": "Bakgrunn",
+      "solidColor": "Ensfarget",
+      "gradient": "Fargeovergang",
+      "customImage": "Eget bilde",
+      "colorPicker": "Fargevelger for bakgrunn",
+      "colorHex": "Hex-verdi for bakgrunnsfarge",
+      "uploadImage": "Last opp bakgrunnsbilde",
+      "upload": "Last opp bilde",
+      "uploading": "Laster opp...",
+      "set": "Bakgrunn valgt",
+      "fileHint": "JPG, PNG eller WebP. Maks. 3 MB."
     },
     "overlay": {
-      "title": "Overlay Darkening",
-      "opacity": "Opacity"
+      "title": "Mørklegging av bakgrunn",
+      "opacity": "Dekkevne"
     },
     "avatar": {
       "title": "Avatar",
-      "shape": "Shape",
-      "shapeCircle": "Circle",
-      "shapeRounded": "Rounded Square",
-      "shapeSquare": "Square",
-      "borderWidth": "Border Width",
-      "borderColor": "Border Color",
-      "borderColorPicker": "Avatar border color picker",
-      "borderColorHex": "Avatar border color hex value",
-      "glowEffect": "Glow Effect",
-      "glowColorPicker": "Avatar glow color picker",
-      "glowColorHex": "Avatar glow color hex value"
+      "shape": "Form",
+      "shapeCircle": "Sirkel",
+      "shapeRounded": "Avrundet kvadrat",
+      "shapeSquare": "Kvadrat",
+      "borderWidth": "Kantbredde",
+      "borderColor": "Kantfarge",
+      "borderColorPicker": "Fargevelger for avatarkant",
+      "borderColorHex": "Hex-verdi for kantfargen til avataren",
+      "glowEffect": "Glødeeffekt",
+      "glowColorPicker": "Fargevelger for avatarglød",
+      "glowColorHex": "Hex-verdi for glødfargen til avataren"
     },
     "typography": {
-      "title": "Typography",
-      "titleSection": "Title (Username)",
-      "subtitleSection": "Subtitle (Custom Text)",
-      "font": "Font",
-      "color": "Color",
-      "size": "Size",
-      "text": "Text",
-      "titleColorPicker": "Title color picker",
-      "titleColorHex": "Title color hex value",
-      "subtitleColorPicker": "Subtitle color picker",
-      "subtitleColorHex": "Subtitle color hex value",
-      "subtitlePlaceholder": "Welcome to {server}!",
-      "subtitleVariables": "Variables: {user.name} {server} {membercount}"
+      "title": "Typografi",
+      "titleSection": "Tittel (brukernavn)",
+      "subtitleSection": "Undertittel (egen tekst)",
+      "font": "Skrifttype",
+      "color": "Farge",
+      "size": "Størrelse",
+      "text": "Tekst",
+      "titleColorPicker": "Fargevelger for tittel",
+      "titleColorHex": "Hex-verdi for tittelfarge",
+      "subtitleColorPicker": "Fargevelger for undertittel",
+      "subtitleColorHex": "Hex-verdi for undertittelfarge",
+      "subtitlePlaceholder": "Velkommen til {server}!",
+      "subtitleVariables": "Variabler: {user.name} {server} {membercount}"
     },
     "accent": {
-      "title": "Accent Color",
-      "colorPicker": "Accent color picker",
-      "colorHex": "Accent color hex value",
-      "hint": "Used for decorations, borders, and template accents."
+      "title": "Aksentfarge",
+      "colorPicker": "Fargevelger for aksentfarge",
+      "colorHex": "Hex-verdi for aksentfarge",
+      "hint": "Brukes til dekorasjoner, kanter og aksenter i malen."
     },
     "delivery": {
-      "title": "Delivery Mode",
-      "with": "With embed message",
-      "before": "Before embed message",
-      "only": "Image only (no embed)"
+      "title": "Plassering av bildet",
+      "with": "Sammen med den innebygde meldingen",
+      "before": "Før den innebygde meldingen",
+      "only": "Bare bilde (ingen innebygging)"
     },
     "toast": {
-      "imageTooLarge": "Background image must be under 3 MB",
-      "uploaded": "Background uploaded",
-      "uploadFailed": "Failed to upload background",
-      "previewFailed": "Failed to generate preview"
+      "imageTooLarge": "Bakgrunnsbildet må være under 3 MB",
+      "uploaded": "Bakgrunn lastet opp",
+      "uploadFailed": "Kunne ikke laste opp bakgrunn",
+      "previewFailed": "Kunne ikke lage forhåndsvisning"
     },
-    "previewFailedHint": "Preview failed to render. Try refreshing or switching modes.",
-    "clientMode": "Instant",
-    "serverMode": "Server",
-    "switchToServer": "Switch to server preview",
-    "switchToClient": "Switch to instant preview"
+    "templates": {
+      "aurora": "Drømmende fargeoverganger med myk glød. Eterisk og stemningsfull.",
+      "elegant": "Raffinert oppsett med tynne kanter og diskré skillelinjer. Eksklusivt og elegant.",
+      "horizon": "Bredt oppsett med avatar til venstre og tekst til høyre. Moderne og balansert.",
+      "minimal": "Helt enkelt, med liten avatar og kompakt tekst. Lar bakgrunnen komme til sin rett.",
+      "neon": "Cyberpunk-inspirert med neonaksenter og glødeeffekter. Laget for spillservere.",
+      "starter": "Klassisk sentrert oppsett. Enkelt og allsidig, passer for alle servere."
+    }
+  },
+  "sendTest": "Send testmelding",
+  "sending": "Sender...",
+  "toast": {
+    "saved": "Velkomstkonfigurasjon lagret",
+    "saveFailed": "Kunne ikke lagre konfigurasjon",
+    "testSent": "Testmelding sendt",
+    "testFailed": "Kunne ikke sende testmelding"
   }
 }

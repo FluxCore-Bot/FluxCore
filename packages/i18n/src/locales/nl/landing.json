@@ -1,7 +1,7 @@
 {
   "hero": {
     "titleLine1": "Het alles-in-één",
-    "titleLine2": "Discord Bot Framework",
+    "titleLine2": "Framework voor Discord-bots",
     "subtitle": "Moderatie, tickets, levels, automatisering en meer. Eén bot en één dashboard voor je hele server."
   },
   "cta": {
@@ -65,7 +65,7 @@
     },
     "permissions": {
       "title": "Rollen & Rechten",
-      "description": "Bepaal wie toegang heeft tot en elk dashboardmodule kan beheren."
+      "description": "Bepaal wie toegang heeft tot en elke dashboardmodule kan beheren."
     }
   },
   "ctaSection": {
@@ -76,11 +76,7 @@
     "brand": "FluxCore",
     "copyright": "© {{year}} FluxCore",
     "links": {
-      "documentation": "Documentatie",
-      "support": "Ondersteuning",
-      "privacy": "Privacybeleid",
-      "api": "API",
-      "github": "GitHub"
+      "documentation": "Documentatie"
     }
   }
 }

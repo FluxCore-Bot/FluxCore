@@ -7,28 +7,19 @@
     "executions": "Izpildes",
     "successRate": "Veiksmibas raditajs"
   },
-  "errorsInLast24h": "{{count}} kluda pedejass 24h",
-  "errorsInLast24h_other": "{{count}} kludas pedejass 24h",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "Nesenās aktivitātes",
+    "viewAllLogs": "Skatīt visu žurnālu",
+    "empty": "Vēl nav reģistrēta neviena aktivitāte"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "Biežākie notikumi",
+    "empty": "Vēl nav notikumu datu"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "Izpilžu tendence",
+    "success": "Veiksmīgas",
+    "errors": "Kļūdas"
   },
   "attention": {
     "title": "Jāpievērš uzmanība",

@@ -37,9 +37,7 @@
     "response": "Resposta",
     "message": "Mensaxe",
     "embedTitle": "Título do Embed",
-    "embedDescription": "Descrición do Embed",
-    "color": "Cor",
-    "footer": "Pé de páxina"
+    "embedDescription": "Descrición do Embed"
   },
   "options": {
     "cooldown": "Tempo de espera (segundos)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Restricións",
     "allowedChannels": "Canles permitidos (baleiro = todos)",
-    "allowedRoles": "Roles permitidos (baleiro = todos)",
-    "addChannel": "Engadir Canal",
-    "addRole": "Engadir Rol"
+    "allowedRoles": "Roles permitidos (baleiro = todos)"
   },
   "actions": {
     "create": "Crear",
@@ -66,12 +62,9 @@
     "removeRole": "Eliminar Rol"
   },
   "actionsSection": {
-    "title": "Accións ({{count}}/5)",
-    "noActions": "Sen accións configuradas. Engade unha acción para definir o que fai esta orde.",
-    "maxActions": "Máximo de 5 accións por orde"
+    "title": "Accións ({{count}}/5)"
   },
   "variables": {
-    "title": "Variables de Modelo",
     "description": "Usa estas variables nas respostas das túas ordes. Serán substituídas polos valores reais cando se active a orde.",
     "table": {
       "variable": "Variable",
@@ -101,8 +94,6 @@
   "empty": "Aínda non se crearon ordes personalizadas.",
   "loading": "Cargando ordes...",
   "badge": {
-    "active": "Activa",
-    "disabled": "Desactivada",
     "text": "Texto",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "O nome da orde é obrigatorio"
   },
   "triggerPrefix": "Disparador: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Estás seguro de que queres eliminar esta orde? Esta acción non se pode desfacer."
 }

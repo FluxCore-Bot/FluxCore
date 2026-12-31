@@ -13,9 +13,6 @@
     "enableTitle": "Attivare il sistema dei permessi?",
     "enableDesc": "Tutti tranne il proprietario del server potranno raggiungere solo ciò che i loro ruoli della dashboard consentono. Chi non ha un ruolo perde l'accesso finché non ne riceve uno."
   },
-  "warning": {
-    "disabled": "Il sistema di permessi e disattivato. Tutti gli amministratori del pannello hanno attualmente accesso completo. Attivalo sopra per applicare permessi granulari."
-  },
   "tabs": {
     "roles": "Ruoli",
     "auditLog": "Registro di audit"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Ruoli del pannello",
     "empty": "Nessun ruolo creato ancora.",
-    "selectHint": "Seleziona un ruolo da modificare o creane uno nuovo.",
     "default": "Predefinito",
-    "name": "Nome",
-    "members": "Membri",
-    "permissions": "Permessi",
-    "edit": "Modifica",
     "delete": "Elimina"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Ruolo \"{{name}}\" creato"
   },
   "roleEditor": {
-    "memberCount": "{{count}} membro",
-    "memberCount_plural": "{{count}} membri",
     "name": "Nome del ruolo",
     "color": "Colore",
     "defaultRole": "Ruolo predefinito",
     "permissions": "Permessi",
     "allBadge": "Tutti",
-    "discordRoles": "Ruoli Discord",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "Impossibile caricare l'elenco dei permessi. Prova ad aggiornare la pagina.",
     "registryEmpty": "Non ci sono ancora permessi disponibili da assegnare.",
@@ -63,14 +52,6 @@
       "assignedBy": "Aggiunto da {{name}} il {{date}}",
       "removeAria": "Rimuovi {{name}} da questo ruolo"
     }
-  },
-  "roleForm": {
-    "name": "Nome del ruolo",
-    "discordRoles": "Ruoli Discord",
-    "permissions": "Permessi",
-    "create": "Crea ruolo",
-    "update": "Aggiorna ruolo",
-    "cancel": "Annulla"
   },
   "createDialog": {
     "title": "Crea ruolo del pannello",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "Eliminare il ruolo \"{{name}}\"?",
-    "deleteMessage": "Questo rimuovera il ruolo e disassegnera tutti i membri. Questa azione non puo essere annullata.",
-    "deleteRole": "Sei sicuro di voler eliminare questo ruolo? I membri perderanno i permessi assegnati."
-  },
-  "saveButton": {
-    "saving": "Salvataggio...",
-    "save": "Salva modifiche"
+    "deleteMessage": "Questo rimuovera il ruolo e disassegnera tutti i membri. Questa azione non puo essere annullata."
   },
   "deleteButton": {
-    "deleting": "Eliminazione...",
     "delete": "Elimina"
   },
   "createButton": {
-    "creating": "Creazione...",
     "create": "Crea"
   },
   "loading": "Caricamento permessi...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Permesso negato",
+    "deniedMessage": "Non hai il permesso di accedere a <1>{{module}}</1>.",
+    "requiredPermission": "Permesso richiesto:",
+    "yourRoles": "I tuoi ruoli:",
+    "contactOwner": "Contatta il proprietario del server per richiedere l'accesso."
   }
 }

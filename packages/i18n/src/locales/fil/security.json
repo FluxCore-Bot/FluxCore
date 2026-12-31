@@ -6,10 +6,7 @@
     "description": "Paganahin ang awtomatikong pagtuklas at tugon sa mga coordinated raid, mga kahina-hinalang account, at mga mapanirang aksyon."
   },
   "sections": {
-    "joinRate": "Rate ng Pagsali",
-    "accountAge": "Edad ng Account",
     "antiNuke": "Anti-Nuke",
-    "lockdown": "Lockdown",
     "events": "Mga Event"
   },
   "joinRate": {
@@ -39,33 +36,19 @@
     "title": "Anti-Nuke na Proteksyon",
     "description": "Tuklasin ang mass deletion ng channel/role at i-quarantine ang responsableng user sa pamamagitan ng pag-alis ng lahat ng kanilang mga role.",
     "threshold": "Threshold ng Deletion",
-    "thresholdHint": "Bilang ng mga deletion sa loob ng 10 segundo upang ma-trigger ang quarantine",
-    "channelDeleteThreshold": "Threshold ng Pagtanggal ng Channel",
-    "roleDeleteThreshold": "Threshold ng Pagtanggal ng Role",
-    "massbanThreshold": "Threshold ng Mass Ban",
-    "interval": "Interval (segundo)",
-    "action": "Aksyon"
+    "thresholdHint": "Bilang ng mga deletion sa loob ng 10 segundo upang ma-trigger ang quarantine"
   },
   "lockdown": {
     "title": "Auto-Lockdown sa Raid",
     "description": "Awtomatikong i-lock ang lahat ng channel kapag natuklas ang raid.",
-    "whitelistedRoles": "Mga Whitelisted na Role ID (comma-separated)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "Ang mga miyembro na may ganitong mga role ay magiging exempt mula sa pagtuklas ng raid.",
-    "logChannel": "Log Channel ID",
-    "logChannelPlaceholder": "Channel ID para sa mga log ng raid event...",
-    "enableButton": "Paganahin ang Lockdown",
     "disableButton": "I-disable ang Lockdown",
     "active": "Aktibo ang Lockdown",
-    "inactive": "Hindi Aktibo ang Lockdown",
     "liftDesc": "Makakasulat muli ang mga miyembro. Nire-reset nito ang Send Messages para sa @everyone sa bawat text channel, pati ang mga ikaw mismo ang nag-lock."
   },
   "events": {
     "title": "Mga Kamakailang Raid Event",
-    "description": "Timeline ng mga natuklas na raid, mga block ng edad ng account, at mga lockdown event.",
     "empty": "Wala pang mga raid event na naitala. Lilitaw dito ang mga event kapag na-trigger ang pagtuklas ng raid.",
-    "actionLabel": "Aksyon: {{action}}",
-    "usersLabel": "Mga User: {{count}}",
     "accountAgeLabel": "Edad ng account: {{days}}d",
     "table": {
       "type": "Uri",
@@ -80,11 +63,11 @@
     "account_age": "Edad ng Account",
     "nuke_attempt": "Pagtatangkang Nuke",
     "lockdown": "Lockdown",
-    "massJoin": "Mass Join",
+    "massJoin": "Maramihang Pagsali",
     "suspiciousAccounts": "Mga Kahina-hinalang Account",
     "channelDeletion": "Pagtanggal ng Channel",
     "roleDeletion": "Pagtanggal ng Role",
-    "massBan": "Mass Ban"
+    "massBan": "Maramihang Pag-ban"
   },
   "pagination": {
     "previous": "Nakaraan",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "Pinagana ang lockdown ng server",
     "lockdownDisabled": "Na-disable ang lockdown ng server",
     "lockdownFailed": "Hindi na-toggle ang lockdown"
-  },
-  "saveButton": {
-    "saving": "Sino-save...",
-    "save": "I-save ang mga Pagbabago"
-  },
-  "labels": {
-    "seconds": "segundo",
-    "minutes": "minuto",
-    "hours": "oras"
   }
 }

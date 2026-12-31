@@ -8,10 +8,10 @@
   },
   "cases": "Περιπτώσεις",
   "actions": {
-    "ban": "Ban",
+    "ban": "Αποκλεισμός",
     "tempban": "Προσωρινό ban",
-    "kick": "Kick",
-    "timeout": "Timeout",
+    "kick": "Αποβολή",
+    "timeout": "Προσωρινή σίγαση",
     "softban": "Ήπιο ban",
     "warn": "Προειδοποίηση",
     "note": "Σημείωση"

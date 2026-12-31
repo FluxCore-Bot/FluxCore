@@ -1,35 +1,35 @@
 {
-  "title": "Moderation",
-  "subtitle": "View and manage moderation cases, configure punishment settings.",
+  "title": "Moderáció",
+  "subtitle": "Tekintsd meg és kezeld a moderációs ügyeket, és állítsd be a büntetéseket.",
   "stats": {
-    "totalCases": "Total Cases",
-    "activeTempbans": "Active Tempbans",
-    "last24h": "Last 24h"
+    "totalCases": "Összes ügy",
+    "activeTempbans": "Aktív ideiglenes kitiltások",
+    "last24h": "Utolsó 24 óra"
   },
-  "cases": "Cases",
+  "cases": "Ügyek",
   "actions": {
-    "ban": "Ban",
-    "tempban": "Tempban",
-    "kick": "Kick",
-    "timeout": "Timeout",
+    "ban": "Kitiltás",
+    "tempban": "Ideiglenes kitiltás",
+    "kick": "Kirúgás",
+    "timeout": "Időkorlátozás",
     "softban": "Softban",
-    "warn": "Warn",
-    "note": "Note"
+    "warn": "Figyelmeztetés",
+    "note": "Megjegyzés"
   },
   "table": {
     "id": "ID",
-    "action": "Action",
-    "target": "Target",
-    "moderator": "Moderator",
-    "reason": "Reason",
-    "date": "Date",
-    "noCases": "No cases found.",
-    "noReason": "No reason",
+    "action": "Művelet",
+    "target": "Érintett",
+    "moderator": "Moderátor",
+    "reason": "Ok",
+    "date": "Dátum",
+    "noCases": "Nem található ügy.",
+    "noReason": "Nincs megadva ok",
     "noCasesDesc": "Egyetlen ügy sem felel meg a szűrőknek",
     "controls": "Ügyműveletek"
   },
   "filter": {
-    "allActions": "All Actions",
+    "allActions": "Összes művelet",
     "anyMember": "Minden tag",
     "memberHint": "Keress név alapján, vagy illessz be egy felhasználói azonosítót, ha valaki már kilépett.",
     "searchFailed": "A tagok keresése nem sikerült. Próbáld újra.",
@@ -40,26 +40,26 @@
     "from": "Ettől"
   },
   "pagination": {
-    "previous": "Previous",
-    "next": "Next",
-    "page": "Page {{page}} of {{total}}"
+    "previous": "Előző",
+    "next": "Következő",
+    "page": "{{page}}. oldal / {{total}}"
   },
   "editDialog": {
-    "title": "Edit Case #{{id}} Reason",
-    "placeholder": "Enter new reason...",
-    "saving": "Saving...",
+    "title": "#{{id}} ügy: ok szerkesztése",
+    "placeholder": "Add meg az új okot...",
+    "saving": "Mentés...",
     "required": "Adj meg egy okot.",
     "tooLong": "Rövidítsd az okot legfeljebb {{max}} karakterre.",
     "restored": "A nem mentett módosításaid visszaálltak."
   },
-  "editReason": "Edit reason",
-  "deleteCase": "Delete case",
+  "editReason": "Ok szerkesztése",
+  "deleteCase": "Ügy törlése",
   "settings": {
-    "title": "Settings",
-    "dmOnPunishment": "DM on Punishment",
+    "title": "Beállítások",
+    "dmOnPunishment": "DM küldése büntetéskor",
     "dmOnPunishmentDesc": "Privát üzenet küldése a felhasználóknak, ha kitiltást, ideiglenes kitiltást, softbant, kirúgást vagy időkorlátozást kapnak.",
-    "modLogChannel": "Mod Log Channel",
-    "modLogChannelDesc": "Channel where moderation actions are logged.",
+    "modLogChannel": "Moderációs napló csatornája",
+    "modLogChannelDesc": "Ebbe a csatornába kerülnek a moderációs műveletek.",
     "loadFailed": "A beállításokat nem sikerült betölteni.",
     "noAccess": "Nincs jogosultságod e beállítások megtekintéséhez vagy módosításához.",
     "channelMissing": "Ez a csatorna már nem létezik. Válassz másikat."

@@ -1,7 +1,6 @@
 {
   "title": "Ongi Etorria eta Agurra",
   "subtitle": "Konfiguratu ongi etorri eta agur mezuak, irudiak eta rol automatikoak.",
-  "loadingSubtitle": "Konfiguratu zure zerbitzarirako ongi etorri eta agur mezuak.",
   "tabs": {
     "welcome": "Ongi Etorria",
     "welcomeImage": "Ongi Etorri Irudia",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "Ongi Etorri Mezua",
     "description": "Bidali txertatze pertsonalizatu bat kide berri bat sartzen denean.",
-    "channelLabel": "Ongi Etorri Kanalaren IDa",
-    "channelPlaceholder": "Kanal IDa...",
     "embedBuilder": "Txertaketa Eraikitzailea"
   },
   "welcomeImage": {
     "title": "Ongi Etorri Irudia",
-    "description": "Sortu irudi txartel pertsonalizatu bat kidearen avatarrekin sartzen direnean.",
-    "disabled": "Gaitu goiko etengailua ongi etorri irudiak konfiguratzeko."
+    "description": "Sortu irudi txartel pertsonalizatu bat kidearen avatarrekin sartzen direnean."
   },
   "farewell": {
     "title": "Agur Mezua",
-    "description": "Bidali mezu bat kide bat zerbitzaria uzten duenean.",
-    "channelLabel": "Agur Kanalaren IDa",
-    "channelPlaceholder": "Kanal IDa..."
+    "description": "Bidali mezu bat kide bat zerbitzaria uzten duenean."
   },
   "farewellImage": {
     "title": "Agur Irudia",
-    "description": "Sortu agur txartel pertsonalizatu bat kide bat uzten denean.",
-    "disabled": "Gaitu goiko etengailua agur irudiak konfiguratzeko."
+    "description": "Sortu agur txartel pertsonalizatu bat kide bat uzten denean."
   },
   "dm": {
     "title": "Ongi Etorri DM",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "Rol Automatikoa",
-    "description": "Automatikoki esleitu rolak kide berriei sartzen direnean. Botak baztertuta daude. Botak hemen zerrendatutako rolak baino rol altuagoa eduki behar du.",
-    "label": "Rol IDak (komaz bereizita)",
-    "placeholder": "123456789, 987654321"
+    "description": "Automatikoki esleitu rolak kide berriei sartzen direnean. Botak baztertuta daude. Botak hemen zerrendatutako rolak baino rol altuagoa eduki behar du."
   },
   "embed": {
     "title": "Izenburua",
@@ -51,23 +42,13 @@
     "thumbnail": "Miniatura URL",
     "image": "Irudi URL",
     "variables": "Aldagaiak:",
-    "titlePlaceholder": "Welcome to {server}!",
-    "descriptionPlaceholder": "Hey {user}, welcome to **{server}**! You are member #{membercount}.",
-    "footerPlaceholder": "Footer text..."
-  },
-  "saveChanges": "Aldaketak Gorde",
-  "saving": "Gordetzen...",
-  "sendTest": "Proba Mezua Bidali",
-  "sending": "Bidaltzen...",
-  "toast": {
-    "saved": "Ongi etorriaren konfigurazioa gordeta",
-    "saveFailed": "Ezin izan da konfigurazioa gorde",
-    "testSent": "Proba mezua bidalia",
-    "testFailed": "Ezin izan da proba mezua bidali"
+    "titlePlaceholder": "Ongi etorri {server} zerbitzarira!",
+    "descriptionPlaceholder": "Kaixo, {user}! Ongi etorri **{server}** zerbitzarira! {membercount}. kidea zara.",
+    "footerPlaceholder": "Oinaren testua..."
   },
   "defaults": {
-    "welcomeSubtitle": "Welcome to {server}!",
-    "farewellSubtitle": "Goodbye, {user.name}!"
+    "welcomeSubtitle": "Ongi etorri {server} zerbitzarira!",
+    "farewellSubtitle": "Agur, {user.name}!"
   },
   "messageStyle": {
     "label": "Mezu estiloa",
@@ -79,79 +60,94 @@
     "contentPlaceholder": "Ongi etorri {user}, {server} zerbitzarira!"
   },
   "imageEditor": {
-    "livePreview": "Live Preview",
-    "previewAlt": "{{type}} image preview",
-    "generatingPreview": "Generating preview...",
-    "previewPlaceholder": "Preview will appear here",
-    "template": "Template",
+    "livePreview": "Zuzeneko aurrebista",
+    "generatingPreview": "Aurrebista sortzen...",
+    "previewPlaceholder": "Aurrebista hemen agertuko da",
+    "previewFailedHint": "Ezin izan da aurrebista erakutsi. Saiatu freskatzen edo modua aldatzen.",
+    "clientMode": "Berehalakoa",
+    "serverMode": "Zerbitzarikoa",
+    "switchToServer": "Aldatu zerbitzariko aurrebistara",
+    "switchToClient": "Aldatu berehalako aurrebistara",
+    "template": "Txantiloia",
     "background": {
-      "title": "Background",
-      "solidColor": "Solid Color",
-      "gradient": "Gradient",
-      "customImage": "Custom Image",
-      "colorPicker": "Background color picker",
-      "colorHex": "Background color hex value",
-      "uploadImage": "Upload background image",
-      "upload": "Upload Image",
-      "uploading": "Uploading...",
-      "set": "Background set",
-      "fileHint": "JPG, PNG, or WebP. Max 3 MB."
+      "title": "Atzeko planoa",
+      "solidColor": "Kolore solidoa",
+      "gradient": "Gradientea",
+      "customImage": "Irudi pertsonalizatua",
+      "colorPicker": "Atzeko planoaren kolore-hautatzailea",
+      "colorHex": "Atzeko planoaren kolorearen hex balioa",
+      "uploadImage": "Igo atzeko planoko irudia",
+      "upload": "Igo irudia",
+      "uploading": "Igotzen...",
+      "set": "Atzeko planoa ezarrita",
+      "fileHint": "JPG, PNG edo WebP. Gehienez 3 MB."
     },
     "overlay": {
-      "title": "Overlay Darkening",
-      "opacity": "Opacity"
+      "title": "Atzeko planoa iluntzea",
+      "opacity": "Opakutasuna"
     },
     "avatar": {
-      "title": "Avatar",
-      "shape": "Shape",
-      "shapeCircle": "Circle",
-      "shapeRounded": "Rounded Square",
-      "shapeSquare": "Square",
-      "borderWidth": "Border Width",
-      "borderColor": "Border Color",
-      "borderColorPicker": "Avatar border color picker",
-      "borderColorHex": "Avatar border color hex value",
-      "glowEffect": "Glow Effect",
-      "glowColorPicker": "Avatar glow color picker",
-      "glowColorHex": "Avatar glow color hex value"
+      "title": "Avatarra",
+      "shape": "Forma",
+      "shapeCircle": "Zirkulua",
+      "shapeRounded": "Karratu biribildua",
+      "shapeSquare": "Karratua",
+      "borderWidth": "Ertzaren zabalera",
+      "borderColor": "Ertzaren kolorea",
+      "borderColorPicker": "Avatarraren ertzaren kolore-hautatzailea",
+      "borderColorHex": "Avatarraren ertzaren kolorearen hex balioa",
+      "glowEffect": "Distira-efektua",
+      "glowColorPicker": "Avatarraren distiraren kolore-hautatzailea",
+      "glowColorHex": "Avatarraren distiraren kolorearen hex balioa"
     },
     "typography": {
-      "title": "Typography",
-      "titleSection": "Title (Username)",
-      "subtitleSection": "Subtitle (Custom Text)",
-      "font": "Font",
-      "color": "Color",
-      "size": "Size",
-      "text": "Text",
-      "titleColorPicker": "Title color picker",
-      "titleColorHex": "Title color hex value",
-      "subtitleColorPicker": "Subtitle color picker",
-      "subtitleColorHex": "Subtitle color hex value",
-      "subtitlePlaceholder": "Welcome to {server}!",
-      "subtitleVariables": "Variables: {user.name} {server} {membercount}"
+      "title": "Tipografia",
+      "titleSection": "Izenburua (erabiltzaile-izena)",
+      "subtitleSection": "Azpititulua (testu pertsonalizatua)",
+      "font": "Letra-tipoa",
+      "color": "Kolorea",
+      "size": "Tamaina",
+      "text": "Testua",
+      "titleColorPicker": "Izenburuaren kolore-hautatzailea",
+      "titleColorHex": "Izenburuaren kolorearen hex balioa",
+      "subtitleColorPicker": "Azpitituluaren kolore-hautatzailea",
+      "subtitleColorHex": "Azpitituluaren kolorearen hex balioa",
+      "subtitlePlaceholder": "Ongi etorri {server} zerbitzarira!",
+      "subtitleVariables": "Aldagaiak: {user.name} {server} {membercount}"
     },
     "accent": {
-      "title": "Accent Color",
-      "colorPicker": "Accent color picker",
-      "colorHex": "Accent color hex value",
-      "hint": "Used for decorations, borders, and template accents."
+      "title": "Nabarmentze-kolorea",
+      "colorPicker": "Nabarmentze-kolorearen hautatzailea",
+      "colorHex": "Nabarmentze-kolorearen hex balioa",
+      "hint": "Apaingarrietan, ertzetan eta txantiloiaren xehetasunetan erabiltzen da."
     },
     "delivery": {
-      "title": "Delivery Mode",
-      "with": "With embed message",
-      "before": "Before embed message",
-      "only": "Image only (no embed)"
+      "title": "Bidaltzeko modua",
+      "with": "Txertaketarekin batera",
+      "before": "Txertaketaren aurretik",
+      "only": "Irudia bakarrik (txertaketarik gabe)"
     },
     "toast": {
-      "imageTooLarge": "Background image must be under 3 MB",
-      "uploaded": "Background uploaded",
-      "uploadFailed": "Failed to upload background",
-      "previewFailed": "Failed to generate preview"
+      "imageTooLarge": "Atzeko planoko irudiak 3 MB baino txikiagoa izan behar du",
+      "uploaded": "Atzeko planoa igota",
+      "uploadFailed": "Ezin izan da atzeko planoa igo",
+      "previewFailed": "Ezin izan da aurrebista sortu"
     },
-    "previewFailedHint": "Preview failed to render. Try refreshing or switching modes.",
-    "clientMode": "Instant",
-    "serverMode": "Server",
-    "switchToServer": "Switch to server preview",
-    "switchToClient": "Switch to instant preview"
+    "templates": {
+      "aurora": "Ametsezko gradienteak distira leunarekin. Eterikoa eta giro berezikoa.",
+      "elegant": "Diseinu findua, ertz meheekin eta bereizle finekin. Dotorea eta goi-mailakoa.",
+      "horizon": "Diseinu horizontala, avatarra ezkerrean eta testua eskuinean. Modernoa eta orekatua.",
+      "minimal": "Oso garbia, avatar txikiarekin eta testu laburrarekin. Atzeko planoari distira egiten uzten dio.",
+      "neon": "Cyberpunkean inspiratua, neoi-ukituekin eta distira-efektuekin. Joko-zerbitzarietarako egina.",
+      "starter": "Diseinu klasiko zentratua. Garbia eta unibertsala, edozein zerbitzaritarako balio du."
+    }
+  },
+  "sendTest": "Proba Mezua Bidali",
+  "sending": "Bidaltzen...",
+  "toast": {
+    "saved": "Ongi etorriaren konfigurazioa gordeta",
+    "saveFailed": "Ezin izan da konfigurazioa gorde",
+    "testSent": "Proba mezua bidalia",
+    "testFailed": "Ezin izan da proba mezua bidali"
   }
 }

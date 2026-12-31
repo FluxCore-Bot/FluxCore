@@ -1,7 +1,6 @@
 {
   "title": "ברוכים הבאים ופרידה",
   "subtitle": "הגדר הודעות ברוכים הבאים ופרידה, תמונות ותפקידים אוטומטיים.",
-  "loadingSubtitle": "הגדר הודעות ברוכים הבאים ופרידה עבור השרת שלך.",
   "tabs": {
     "welcome": "ברוכים הבאים",
     "welcomeImage": "תמונת ברוכים הבאים",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "הודעת ברוכים הבאים",
     "description": "שלח Embed מותאם אישית כאשר חבר חדש מצטרף.",
-    "channelLabel": "מזהה ערוץ ברוכים הבאים",
-    "channelPlaceholder": "מזהה ערוץ...",
     "embedBuilder": "בונה Embed"
   },
   "welcomeImage": {
     "title": "תמונת ברוכים הבאים",
-    "description": "צור כרטיס תמונה מותאם אישית עם תמונת הפרופיל של החבר כאשר הוא מצטרף.",
-    "disabled": "הפעל את המתג למעלה כדי להגדיר תמונות ברוכים הבאים."
+    "description": "צור כרטיס תמונה מותאם אישית עם תמונת הפרופיל של החבר כאשר הוא מצטרף."
   },
   "farewell": {
     "title": "הודעת פרידה",
-    "description": "שלח הודעה כאשר חבר עוזב את השרת.",
-    "channelLabel": "מזהה ערוץ פרידה",
-    "channelPlaceholder": "מזהה ערוץ..."
+    "description": "שלח הודעה כאשר חבר עוזב את השרת."
   },
   "farewellImage": {
     "title": "תמונת פרידה",
-    "description": "צור כרטיס פרידה מותאם אישית כאשר חבר עוזב.",
-    "disabled": "הפעל את המתג למעלה כדי להגדיר תמונות פרידה."
+    "description": "צור כרטיס פרידה מותאם אישית כאשר חבר עוזב."
   },
   "dm": {
     "title": "הודעה פרטית של ברוכים הבאים",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "תפקיד אוטומטי",
-    "description": "הקצה תפקידים אוטומטית לחברים חדשים כאשר הם מצטרפים. בוטים מוחרגים. לבוט חייב להיות תפקיד גבוה יותר מהתפקידים המפורטים כאן.",
-    "label": "מזהי תפקידים (מופרדים בפסיק)",
-    "placeholder": "123456789, 987654321"
+    "description": "הקצה תפקידים אוטומטית לחברים חדשים כאשר הם מצטרפים. בוטים מוחרגים. לבוט חייב להיות תפקיד גבוה יותר מהתפקידים המפורטים כאן."
   },
   "embed": {
     "title": "כותרת",
@@ -51,23 +42,13 @@
     "thumbnail": "כתובת תמונה ממוזערת",
     "image": "כתובת תמונה",
     "variables": "משתנים:",
-    "titlePlaceholder": "Welcome to {server}!",
-    "descriptionPlaceholder": "Hey {user}, welcome to **{server}**! You are member #{membercount}.",
-    "footerPlaceholder": "Footer text..."
-  },
-  "saveChanges": "שמור שינויים",
-  "saving": "שומר...",
-  "sendTest": "שלח הודעת בדיקה",
-  "sending": "שולח...",
-  "toast": {
-    "saved": "הגדרות ברוכים הבאים נשמרו",
-    "saveFailed": "שמירת ההגדרות נכשלה",
-    "testSent": "הודעת הבדיקה נשלחה",
-    "testFailed": "שליחת הודעת הבדיקה נכשלה"
+    "titlePlaceholder": "ברוכים הבאים אל {server}!",
+    "descriptionPlaceholder": "היי {user}, ברוכים הבאים אל **{server}**! מספר החבר שלך הוא #{membercount}.",
+    "footerPlaceholder": "טקסט הכותרת התחתונה..."
   },
   "defaults": {
-    "welcomeSubtitle": "Welcome to {server}!",
-    "farewellSubtitle": "Goodbye, {user.name}!"
+    "welcomeSubtitle": "ברוכים הבאים אל {server}!",
+    "farewellSubtitle": "להתראות, {user.name}!"
   },
   "messageStyle": {
     "label": "סגנון הודעה",
@@ -79,79 +60,94 @@
     "contentPlaceholder": "ברוכים הבאים {user} אל {server}!"
   },
   "imageEditor": {
-    "livePreview": "Live Preview",
-    "previewAlt": "{{type}} image preview",
-    "generatingPreview": "Generating preview...",
-    "previewPlaceholder": "Preview will appear here",
-    "template": "Template",
+    "livePreview": "תצוגה מקדימה חיה",
+    "generatingPreview": "יוצר תצוגה מקדימה...",
+    "previewPlaceholder": "התצוגה המקדימה תופיע כאן",
+    "previewFailedHint": "לא ניתן היה להציג את התצוגה המקדימה. נסה לרענן או להחליף מצב.",
+    "clientMode": "מיידית",
+    "serverMode": "שרת",
+    "switchToServer": "מעבר לתצוגה מקדימה מהשרת",
+    "switchToClient": "מעבר לתצוגה מקדימה מיידית",
+    "template": "תבנית",
     "background": {
-      "title": "Background",
-      "solidColor": "Solid Color",
-      "gradient": "Gradient",
-      "customImage": "Custom Image",
-      "colorPicker": "Background color picker",
-      "colorHex": "Background color hex value",
-      "uploadImage": "Upload background image",
-      "upload": "Upload Image",
-      "uploading": "Uploading...",
-      "set": "Background set",
-      "fileHint": "JPG, PNG, or WebP. Max 3 MB."
+      "title": "רקע",
+      "solidColor": "צבע אחיד",
+      "gradient": "מעבר צבעים",
+      "customImage": "תמונה מותאמת אישית",
+      "colorPicker": "בורר צבע הרקע",
+      "colorHex": "ערך hex של צבע הרקע",
+      "uploadImage": "העלאת תמונת רקע",
+      "upload": "העלאת תמונה",
+      "uploading": "מעלה...",
+      "set": "הרקע הוגדר",
+      "fileHint": "JPG, PNG או WebP. עד 3 MB."
     },
     "overlay": {
-      "title": "Overlay Darkening",
-      "opacity": "Opacity"
+      "title": "הכהיית הרקע",
+      "opacity": "אטימות"
     },
     "avatar": {
-      "title": "Avatar",
-      "shape": "Shape",
-      "shapeCircle": "Circle",
-      "shapeRounded": "Rounded Square",
-      "shapeSquare": "Square",
-      "borderWidth": "Border Width",
-      "borderColor": "Border Color",
-      "borderColorPicker": "Avatar border color picker",
-      "borderColorHex": "Avatar border color hex value",
-      "glowEffect": "Glow Effect",
-      "glowColorPicker": "Avatar glow color picker",
-      "glowColorHex": "Avatar glow color hex value"
+      "title": "תמונת פרופיל",
+      "shape": "צורה",
+      "shapeCircle": "עיגול",
+      "shapeRounded": "ריבוע מעוגל",
+      "shapeSquare": "ריבוע",
+      "borderWidth": "עובי המסגרת",
+      "borderColor": "צבע המסגרת",
+      "borderColorPicker": "בורר צבע המסגרת של תמונת הפרופיל",
+      "borderColorHex": "ערך hex של צבע המסגרת של תמונת הפרופיל",
+      "glowEffect": "אפקט זוהר",
+      "glowColorPicker": "בורר צבע הזוהר של תמונת הפרופיל",
+      "glowColorHex": "ערך hex של צבע הזוהר של תמונת הפרופיל"
     },
     "typography": {
-      "title": "Typography",
-      "titleSection": "Title (Username)",
-      "subtitleSection": "Subtitle (Custom Text)",
-      "font": "Font",
-      "color": "Color",
-      "size": "Size",
-      "text": "Text",
-      "titleColorPicker": "Title color picker",
-      "titleColorHex": "Title color hex value",
-      "subtitleColorPicker": "Subtitle color picker",
-      "subtitleColorHex": "Subtitle color hex value",
-      "subtitlePlaceholder": "Welcome to {server}!",
-      "subtitleVariables": "Variables: {user.name} {server} {membercount}"
+      "title": "טיפוגרפיה",
+      "titleSection": "כותרת (שם משתמש)",
+      "subtitleSection": "כותרת משנה (טקסט מותאם אישית)",
+      "font": "גופן",
+      "color": "צבע",
+      "size": "גודל",
+      "text": "טקסט",
+      "titleColorPicker": "בורר צבע הכותרת",
+      "titleColorHex": "ערך hex של צבע הכותרת",
+      "subtitleColorPicker": "בורר צבע כותרת המשנה",
+      "subtitleColorHex": "ערך hex של צבע כותרת המשנה",
+      "subtitlePlaceholder": "ברוכים הבאים אל {server}!",
+      "subtitleVariables": "משתנים: {user.name} {server} {membercount}"
     },
     "accent": {
-      "title": "Accent Color",
-      "colorPicker": "Accent color picker",
-      "colorHex": "Accent color hex value",
-      "hint": "Used for decorations, borders, and template accents."
+      "title": "צבע הדגשה",
+      "colorPicker": "בורר צבע ההדגשה",
+      "colorHex": "ערך hex של צבע ההדגשה",
+      "hint": "משמש לקישוטים, למסגרות ולהדגשות בתבנית."
     },
     "delivery": {
-      "title": "Delivery Mode",
-      "with": "With embed message",
-      "before": "Before embed message",
-      "only": "Image only (no embed)"
+      "title": "אופן השליחה",
+      "with": "עם הודעת ה-Embed",
+      "before": "לפני הודעת ה-Embed",
+      "only": "תמונה בלבד (ללא Embed)"
     },
     "toast": {
-      "imageTooLarge": "Background image must be under 3 MB",
-      "uploaded": "Background uploaded",
-      "uploadFailed": "Failed to upload background",
-      "previewFailed": "Failed to generate preview"
+      "imageTooLarge": "תמונת הרקע חייבת להיות קטנה מ-3 MB",
+      "uploaded": "הרקע הועלה",
+      "uploadFailed": "העלאת הרקע נכשלה",
+      "previewFailed": "יצירת התצוגה המקדימה נכשלה"
     },
-    "previewFailedHint": "Preview failed to render. Try refreshing or switching modes.",
-    "clientMode": "Instant",
-    "serverMode": "Server",
-    "switchToServer": "Switch to server preview",
-    "switchToClient": "Switch to instant preview"
+    "templates": {
+      "aurora": "מעברי צבע חלומיים עם זוהר רך. אווירה קסומה ומרחפת.",
+      "elegant": "פריסה מעודנת עם מסגרות דקות וקווי הפרדה עדינים. יוקרתית ומתוחכמת.",
+      "horizon": "פריסה רוחבית מחולקת, תמונת הפרופיל משמאל והטקסט מימין. מודרנית ומאוזנת.",
+      "minimal": "נקייה במיוחד, עם תמונת פרופיל קטנה וטקסט קומפקטי. נותנת לרקע לבלוט.",
+      "neon": "בהשראת סייברפאנק, עם נגיעות ניאון ואפקטי זוהר. נוצרה לשרתי גיימינג.",
+      "starter": "פריסה קלאסית וממורכזת. נקייה ומתאימה לכל שרת."
+    }
+  },
+  "sendTest": "שלח הודעת בדיקה",
+  "sending": "שולח...",
+  "toast": {
+    "saved": "הגדרות ברוכים הבאים נשמרו",
+    "saveFailed": "שמירת ההגדרות נכשלה",
+    "testSent": "הודעת הבדיקה נשלחה",
+    "testFailed": "שליחת הודעת הבדיקה נכשלה"
   }
 }

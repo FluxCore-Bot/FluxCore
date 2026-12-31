@@ -27,11 +27,6 @@
       "success": "Matagumpay",
       "failed": "Nabigo"
     },
-    "pagination": {
-      "showing": "Ipinapakita ang {{from}} hanggang {{to}} ng {{total}} na mga resulta",
-      "previous": "Nakaraan",
-      "next": "Susunod"
-    },
     "empty": {
       "title": "Walang nahanap na mga log",
       "description": "Ang mga log ng pagpapatupad ng panuntunan ay lilitaw dito kapag nagsimulang tumakbo ang mga automation rule."
@@ -41,7 +36,6 @@
     "title": "Browser ng Mga Log ng Event",
     "filter": {
       "allCategories": "Lahat ng Kategorya",
-      "byUserId": "I-filter ayon sa User ID...",
       "entries": "{{count}} na mga entry"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Tagapatupad",
       "details": "Mga detalye"
     },
-    "pagination": {
-      "page": "Pahina {{page}} ng {{total}} ({{count}} kabuuan)",
-      "previous": "Nakaraan",
-      "next": "Susunod"
-    },
     "empty": {
       "title": "Walang nahanap na mga log ng event",
       "description": "Ang mga log ng event ay lilitaw dito kapag na-configure na ang pag-log at nagsimulang magkaroon ng mga event."
     },
     "config": {
-      "selectChannel": "Pumili ng log channel",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Pumili ng log channel"
     },
     "details": {
       "before": "Bago",
       "after": "Pagkatapos",
       "rolesAdded": "Mga idinagdag na role",
       "rolesRemoved": "Mga inalis na role"
+    },
+    "types": {
+      "messageDelete": "Binura ang mensahe",
+      "messageUpdate": "In-edit ang mensahe",
+      "messageBulkDelete": "Maramihang binura ang mga mensahe",
+      "messagePin": "Na-pin ang mensahe",
+      "messageUnpin": "Na-unpin ang mensahe",
+      "memberJoin": "Sumali ang miyembro",
+      "memberLeave": "Umalis ang miyembro",
+      "memberBan": "Na-ban ang miyembro",
+      "memberUnban": "Na-unban ang miyembro",
+      "memberKick": "Na-kick ang miyembro",
+      "memberNicknameChange": "Binago ang palayaw",
+      "memberRoleChange": "Binago ang mga role ng miyembro",
+      "voiceJoin": "Sumali sa voice channel",
+      "voiceLeave": "Umalis sa voice channel",
+      "voiceSwitch": "Lumipat ng voice channel",
+      "voiceMute": "Na-mute o na-unmute sa voice",
+      "voiceDeafen": "Na-deafen o na-undeafen sa voice",
+      "channelCreate": "Ginawa ang channel",
+      "channelDelete": "Binura ang channel",
+      "channelUpdate": "Binago ang channel",
+      "roleCreate": "Ginawa ang role",
+      "roleDelete": "Binura ang role",
+      "roleUpdate": "Binago ang role",
+      "serverUpdate": "Binago ang mga setting ng server",
+      "emojiUpdate": "Binago ang emoji",
+      "modWarn": "Nagbigay ng babala",
+      "modKick": "Pag-kick ng moderator",
+      "modBan": "Pag-ban ng moderator",
+      "modTempban": "Pag-tempban ng moderator",
+      "modTimeout": "Pag-timeout ng moderator",
+      "modSoftban": "Pag-softban ng moderator",
+      "modTempbanLiftFailed": "Hindi naalis ang tempban"
     }
   }
 }

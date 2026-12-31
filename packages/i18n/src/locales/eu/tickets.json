@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "Panelaren Izenburua",
     "channel": "Kanala",
-    "buttonLabel": "Botoiaren Etiketa",
-    "welcomeMessage": "Ongi Etorri Mezua",
     "category": "Txartelaren Kategoria",
     "create": "Panel Sortu",
-    "edit": "Panel Editatu",
     "deploy": "Panel Zabaldu",
-    "openTicket": "Open Ticket"
+    "openTicket": "Ireki tiketa"
   },
   "settings": {
     "transcriptChannel": "Transkripzio Kanala",
     "transcriptChannelDesc": "Txartelak ixten direnean transkripzioak gordetzen diren kanala.",
     "maxTicketsPerUser": "Erabiltzaileko Gehienezko Txartelak",
     "maxTicketsPerUserDesc": "Erabiltzaile bakar batek eduki dezakeen irekitako txartel kopuru maximoa.",
-    "dmTranscript": "DM Transkripzioa",
-    "dmTranscriptDesc": "Bidali transkripzioaren kopia txartel sortzaileari DM bidez.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "Taldearen rolak",
+    "namingFormatHint": "Aldagaiak: {number} (hasierako zeroekin), {username}",
     "autoClose": "Itxi automatikoki (ordu) ondoren",
     "autoCloseDesc": "Hainbeste denboran inork idatzi ez duen tiketa ixten du. 0k desaktibatzen du.",
     "staffRolesDesc": "Tiketak ikusi eta har ditzakete.",

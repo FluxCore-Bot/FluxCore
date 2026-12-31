@@ -13,9 +13,6 @@
     "enableTitle": "অনুমতি ব্যবস্থা চালু করবেন?",
     "enableDesc": "সার্ভারের মালিক ছাড়া সবাই শুধু তাদের ড্যাশবোর্ড রোল যা অনুমোদন করে তাই খুলতে পারবেন। যাদের রোল নেই তারা রোল না পাওয়া পর্যন্ত অ্যাক্সেস হারাবেন।"
   },
-  "warning": {
-    "disabled": "অনুমতি সিস্টেম নিষ্ক্রিয়। সব ড্যাশবোর্ড অ্যাডমিনের বর্তমানে পূর্ণ অ্যাক্সেস আছে। বিশদ অনুমতি প্রয়োগ করতে উপরে সক্রিয় করুন।"
-  },
   "tabs": {
     "roles": "রোল",
     "auditLog": "অডিট লগ"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "ড্যাশবোর্ড রোল",
     "empty": "এখনো কোনো রোল তৈরি হয়নি।",
-    "selectHint": "সম্পাদনা করতে একটি রোল নির্বাচন করুন, অথবা নতুন তৈরি করুন।",
     "default": "ডিফল্ট",
-    "name": "নাম",
-    "members": "সদস্য",
-    "permissions": "অনুমতি",
-    "edit": "সম্পাদনা",
     "delete": "মুছুন"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "\"{{name}}\" রোল তৈরি হয়েছে"
   },
   "roleEditor": {
-    "memberCount": "{{count}} সদস্য",
-    "memberCount_plural": "{{count}} সদস্য",
     "name": "রোলের নাম",
     "color": "রঙ",
     "defaultRole": "ডিফল্ট রোল",
     "permissions": "অনুমতি",
     "allBadge": "সব",
-    "discordRoles": "Discord রোল",
     "permissionLabel": "{{resource}} {{action}}",
     "registryError": "অনুমতির তালিকা লোড করা যায়নি। পৃষ্ঠাটি রিফ্রেশ করার চেষ্টা করুন।",
     "registryEmpty": "এখনও বরাদ্দ করার জন্য কোনো অনুমতি উপলব্ধ নেই।",
@@ -63,14 +52,6 @@
       "assignedBy": "{{name}} দ্বারা {{date}} তারিখে যোগ করা হয়েছে",
       "removeAria": "{{name}}-কে এই রোল থেকে সরান"
     }
-  },
-  "roleForm": {
-    "name": "রোলের নাম",
-    "discordRoles": "Discord রোল",
-    "permissions": "অনুমতি",
-    "create": "রোল তৈরি করুন",
-    "update": "রোল আপডেট করুন",
-    "cancel": "বাতিল"
   },
   "createDialog": {
     "title": "ড্যাশবোর্ড রোল তৈরি করুন",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "\"{{name}}\" রোল মুছবেন?",
-    "deleteMessage": "এটি রোল মুছে ফেলবে এবং সব সদস্যকে আনঅ্যাসাইন করবে। এই কাজটি পূর্বাবস্থায় ফেরানো যাবে না।",
-    "deleteRole": "আপনি কি নিশ্চিত যে আপনি এই রোলটি মুছতে চান? সদস্যরা তাদের অ্যাসাইনকৃত অনুমতি হারাবে।"
-  },
-  "saveButton": {
-    "saving": "সংরক্ষণ হচ্ছে...",
-    "save": "পরিবর্তন সংরক্ষণ করুন"
+    "deleteMessage": "এটি রোল মুছে ফেলবে এবং সব সদস্যকে আনঅ্যাসাইন করবে। এই কাজটি পূর্বাবস্থায় ফেরানো যাবে না।"
   },
   "deleteButton": {
-    "deleting": "মুছে ফেলা হচ্ছে...",
     "delete": "মুছুন"
   },
   "createButton": {
-    "creating": "তৈরি হচ্ছে...",
     "create": "তৈরি করুন"
   },
   "loading": "অনুমতি লোড হচ্ছে...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "অনুমতি নেই",
+    "deniedMessage": "আপনার <1>{{module}}</1> অ্যাক্সেস করার অনুমতি নেই।",
+    "requiredPermission": "প্রয়োজনীয় অনুমতি:",
+    "yourRoles": "আপনার রোল:",
+    "contactOwner": "অ্যাক্সেসের অনুরোধ জানাতে আপনার সার্ভারের মালিকের সঙ্গে যোগাযোগ করুন।"
   }
 }

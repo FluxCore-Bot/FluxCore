@@ -3,8 +3,7 @@
   "subtitle": "Maak terugkerende auto-geplaatste berichten aan op configureerbare schema's.",
   "stats": {
     "totalMessages": "Totaal berichten",
-    "active": "Actief",
-    "inactive": "Inactief"
+    "active": "Actief"
   },
   "table": {
     "name": "Naam",

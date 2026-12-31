@@ -3,8 +3,7 @@
   "subtitle": "Opprett gjentakende automatisk publiserte meldinger på konfigurerbare tidsplaner.",
   "stats": {
     "totalMessages": "Totalt antall meldinger",
-    "active": "Aktive",
-    "inactive": "Inaktive"
+    "active": "Aktive"
   },
   "table": {
     "name": "Navn",

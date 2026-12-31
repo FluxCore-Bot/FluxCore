@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "Panel de FluxCore"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Servidor"
   },
   "actions": {
-    "undo": "Deshacer",
     "save": "Guardar",
     "cancel": "Cancelar",
     "delete": "Eliminar",
@@ -58,21 +56,18 @@
     "submit": "Enviar",
     "loading": "Cargando...",
     "retry": "Reintentar",
+    "undo": "Deshacer",
     "openInDiscord": "Abrir en Discord"
   },
   "labels": {
     "enabled": "Habilitado",
     "disabled": "Deshabilitado",
     "active": "Activo",
-    "inactive": "Inactivo",
     "none": "Ninguno",
     "all": "Todos",
-    "custom": "Personalizado",
-    "default": "Predeterminado",
     "required": "Obligatorio",
     "optional": "Opcional",
     "name": "Nombre",
-    "description": "Descripción",
     "type": "Tipo",
     "status": "Estado",
     "channel": "Canal",
@@ -80,35 +75,33 @@
     "role": "Rol",
     "roles": "Roles",
     "member": "Miembro",
-    "users": "Usuarios",
-    "conditions": "Condiciones",
     "duration": "Duración",
     "reason": "Razón",
     "language": "Idioma",
-    "limit": "Límite",
     "options": "Opciones"
   },
   "form": {
     "selectChannel": "Seleccionar canal...",
     "selectRole": "Seleccionar rol...",
     "select": "Seleccionar...",
+    "search": "Buscar...",
+    "noResults": "Sin resultados",
     "saving": "Guardando...",
-    "saveSettings": "Guardar ajustes",
-    "previous": "Anterior",
-    "next": "Siguiente",
     "invalidJson": "JSON no válido: se espera un objeto de valores de texto",
     "fieldRequired": "{{field}} es obligatorio",
+    "removeItem": "Quitar {{label}}",
+    "selectedCount_one": "{{count}} seleccionado",
+    "selectedCount_other": "{{count}} seleccionados",
+    "selectedCount_many": "{{count}} seleccionados",
+    "loading": "Cargando...",
     "numberRange": "Introduce un número del {{min}} al {{max}}."
   },
   "pagination": {
     "previous": "Anterior",
     "next": "Siguiente",
-    "page": "Página {{page}} de {{total}}",
-    "showing": "Mostrando {{from}} a {{to}} de {{total}} resultados",
-    "showingPage": "Página {{page}} de {{total}} ({{count}} en total)"
+    "page": "Página {{page}} de {{total}}"
   },
   "header": {
-    "settings": "Configuración",
     "logout": "Cerrar sesión",
     "toggleSidebar": "Alternar barra lateral",
     "refreshData": "Actualizar datos de Discord"
@@ -120,31 +113,23 @@
   },
   "empty": {
     "noData": "No hay datos disponibles",
-    "noResults": "No se encontraron resultados",
-    "noItems": "Aún no hay elementos"
+    "noResults": "No se encontraron resultados"
   },
   "time": {
-    "seconds": "segundos",
     "minutes": "minutos",
     "hours": "horas",
     "days": "días",
-    "ago": "hace {{time}}",
-    "in": "en {{time}}",
     "weeks": "semanas"
   },
   "confirm": {
-    "title": "¿Está seguro?",
     "deleteTitle": "Confirmar eliminación",
     "deleteMessage": "Esta acción no se puede deshacer.",
     "unsavedChanges": "Tiene cambios sin guardar. ¿Está seguro de que desea salir?"
   },
   "accessibility": {
     "skipToContent": "Ir al contenido principal",
-    "loading": "Cargando contenido",
-    "loaded": "Contenido cargado",
     "error": "Se produjo un error",
-    "menuOpen": "Menú abierto",
-    "menuClosed": "Menú cerrado"
+    "notifications": "Notificaciones"
   },
   "language": {
     "searchPlaceholder": "Buscar idiomas...",
@@ -156,8 +141,11 @@
     "noMatches": "Sin coincidencias",
     "unknown": "Variable desconocida {{token}}",
     "didYouMean": "¿quisiste decir {{suggestion}}?",
-    "preview": "Vista previa",
-    "notAvailable": "{{token}} no está disponible para {{event}}"
+    "results_one": "{{count}} variable disponible",
+    "results_other": "{{count}} variables disponibles",
+    "results_many": "{{count}} variables disponibles",
+    "hintSr": "Escribe una llave de apertura para ver las variables disponibles",
+    "errorsLabel": "Errores en las variables"
   },
   "variables": {
     "user": "Menciona al usuario",

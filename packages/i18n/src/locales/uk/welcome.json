@@ -1,7 +1,6 @@
 {
   "title": "Привітання та прощання",
   "subtitle": "Налаштуйте привітальні та прощальні повідомлення, зображення та авто-ролі.",
-  "loadingSubtitle": "Налаштування привітальних та прощальних повідомлень для вашого сервера.",
   "tabs": {
     "welcome": "Привітання",
     "welcomeImage": "Привітальне зображення",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "Привітальне повідомлення",
     "description": "Надсилайте користувацький ембед, коли новий учасник приєднується.",
-    "channelLabel": "ID каналу привітань",
-    "channelPlaceholder": "ID каналу...",
     "embedBuilder": "Конструктор ембеду"
   },
   "welcomeImage": {
     "title": "Привітальне зображення",
-    "description": "Генеруйте користувацьку картку з аватаром учасника при вступі.",
-    "disabled": "Увімкніть перемикач вище, щоб налаштувати привітальні зображення."
+    "description": "Генеруйте користувацьку картку з аватаром учасника при вступі."
   },
   "farewell": {
     "title": "Прощальне повідомлення",
-    "description": "Надсилайте повідомлення, коли учасник залишає сервер.",
-    "channelLabel": "ID каналу прощань",
-    "channelPlaceholder": "ID каналу..."
+    "description": "Надсилайте повідомлення, коли учасник залишає сервер."
   },
   "farewellImage": {
     "title": "Прощальне зображення",
-    "description": "Генеруйте користувацьку прощальну картку, коли учасник йде.",
-    "disabled": "Увімкніть перемикач вище, щоб налаштувати прощальні зображення."
+    "description": "Генеруйте користувацьку прощальну картку, коли учасник йде."
   },
   "dm": {
     "title": "Привітальне ОП",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "Авто-роль",
-    "description": "Автоматично призначайте ролі новим учасникам при вступі. Боти виключені. Бот повинен мати роль вищу за перелічені тут.",
-    "label": "ID ролей (через кому)",
-    "placeholder": "123456789, 987654321"
+    "description": "Автоматично призначайте ролі новим учасникам при вступі. Боти виключені. Бот повинен мати роль вищу за перелічені тут."
   },
   "embed": {
     "title": "Заголовок",
@@ -51,23 +42,13 @@
     "thumbnail": "URL мініатюри",
     "image": "URL зображення",
     "variables": "Змінні:",
-    "titlePlaceholder": "Welcome to {server}!",
-    "descriptionPlaceholder": "Hey {user}, welcome to **{server}**! You are member #{membercount}.",
-    "footerPlaceholder": "Footer text..."
-  },
-  "saveChanges": "Зберегти зміни",
-  "saving": "Збереження...",
-  "sendTest": "Надіслати тестове повідомлення",
-  "sending": "Надсилання...",
-  "toast": {
-    "saved": "Конфігурацію привітань збережено",
-    "saveFailed": "Не вдалося зберегти конфігурацію",
-    "testSent": "Тестове повідомлення надіслано",
-    "testFailed": "Не вдалося надіслати тестове повідомлення"
+    "titlePlaceholder": "Ласкаво просимо на {server}!",
+    "descriptionPlaceholder": "Привіт, {user}! Ласкаво просимо на **{server}**! Ви наш учасник №{membercount}.",
+    "footerPlaceholder": "Текст нижнього колонтитула..."
   },
   "defaults": {
-    "welcomeSubtitle": "Welcome to {server}!",
-    "farewellSubtitle": "Goodbye, {user.name}!"
+    "welcomeSubtitle": "Ласкаво просимо на {server}!",
+    "farewellSubtitle": "До побачення, {user.name}!"
   },
   "messageStyle": {
     "label": "Стиль повідомлення",
@@ -79,79 +60,94 @@
     "contentPlaceholder": "Ласкаво просимо, {user}, на {server}!"
   },
   "imageEditor": {
-    "livePreview": "Live Preview",
-    "previewAlt": "{{type}} image preview",
-    "generatingPreview": "Generating preview...",
-    "previewPlaceholder": "Preview will appear here",
-    "template": "Template",
+    "livePreview": "Попередній перегляд наживо",
+    "generatingPreview": "Створення попереднього перегляду...",
+    "previewPlaceholder": "Тут з'явиться попередній перегляд",
+    "previewFailedHint": "Не вдалося показати попередній перегляд. Спробуйте оновити його або змінити режим.",
+    "clientMode": "Миттєвий",
+    "serverMode": "Серверний",
+    "switchToServer": "Перейти на серверний перегляд",
+    "switchToClient": "Перейти на миттєвий перегляд",
+    "template": "Шаблон",
     "background": {
-      "title": "Background",
-      "solidColor": "Solid Color",
-      "gradient": "Gradient",
-      "customImage": "Custom Image",
-      "colorPicker": "Background color picker",
-      "colorHex": "Background color hex value",
-      "uploadImage": "Upload background image",
-      "upload": "Upload Image",
-      "uploading": "Uploading...",
-      "set": "Background set",
-      "fileHint": "JPG, PNG, or WebP. Max 3 MB."
+      "title": "Фон",
+      "solidColor": "Суцільний колір",
+      "gradient": "Градієнт",
+      "customImage": "Власне зображення",
+      "colorPicker": "Вибір кольору фону",
+      "colorHex": "Hex-код кольору фону",
+      "uploadImage": "Завантажити фонове зображення",
+      "upload": "Завантажити зображення",
+      "uploading": "Завантаження...",
+      "set": "Фон встановлено",
+      "fileHint": "JPG, PNG або WebP. Не більше 3 МБ."
     },
     "overlay": {
-      "title": "Overlay Darkening",
-      "opacity": "Opacity"
+      "title": "Затемнення фону",
+      "opacity": "Непрозорість"
     },
     "avatar": {
-      "title": "Avatar",
-      "shape": "Shape",
-      "shapeCircle": "Circle",
-      "shapeRounded": "Rounded Square",
-      "shapeSquare": "Square",
-      "borderWidth": "Border Width",
-      "borderColor": "Border Color",
-      "borderColorPicker": "Avatar border color picker",
-      "borderColorHex": "Avatar border color hex value",
-      "glowEffect": "Glow Effect",
-      "glowColorPicker": "Avatar glow color picker",
-      "glowColorHex": "Avatar glow color hex value"
+      "title": "Аватар",
+      "shape": "Форма",
+      "shapeCircle": "Коло",
+      "shapeRounded": "Заокруглений квадрат",
+      "shapeSquare": "Квадрат",
+      "borderWidth": "Товщина рамки",
+      "borderColor": "Колір рамки",
+      "borderColorPicker": "Вибір кольору рамки аватара",
+      "borderColorHex": "Hex-код кольору рамки аватара",
+      "glowEffect": "Ефект сяйва",
+      "glowColorPicker": "Вибір кольору сяйва аватара",
+      "glowColorHex": "Hex-код кольору сяйва аватара"
     },
     "typography": {
-      "title": "Typography",
-      "titleSection": "Title (Username)",
-      "subtitleSection": "Subtitle (Custom Text)",
-      "font": "Font",
-      "color": "Color",
-      "size": "Size",
-      "text": "Text",
-      "titleColorPicker": "Title color picker",
-      "titleColorHex": "Title color hex value",
-      "subtitleColorPicker": "Subtitle color picker",
-      "subtitleColorHex": "Subtitle color hex value",
-      "subtitlePlaceholder": "Welcome to {server}!",
-      "subtitleVariables": "Variables: {user.name} {server} {membercount}"
+      "title": "Типографіка",
+      "titleSection": "Заголовок (ім'я користувача)",
+      "subtitleSection": "Підзаголовок (власний текст)",
+      "font": "Шрифт",
+      "color": "Колір",
+      "size": "Розмір",
+      "text": "Текст",
+      "titleColorPicker": "Вибір кольору заголовка",
+      "titleColorHex": "Hex-код кольору заголовка",
+      "subtitleColorPicker": "Вибір кольору підзаголовка",
+      "subtitleColorHex": "Hex-код кольору підзаголовка",
+      "subtitlePlaceholder": "Ласкаво просимо на {server}!",
+      "subtitleVariables": "Змінні: {user.name} {server} {membercount}"
     },
     "accent": {
-      "title": "Accent Color",
-      "colorPicker": "Accent color picker",
-      "colorHex": "Accent color hex value",
-      "hint": "Used for decorations, borders, and template accents."
+      "title": "Акцентний колір",
+      "colorPicker": "Вибір акцентного кольору",
+      "colorHex": "Hex-код акцентного кольору",
+      "hint": "Використовується для прикрас, рамок та акцентів шаблону."
     },
     "delivery": {
-      "title": "Delivery Mode",
-      "with": "With embed message",
-      "before": "Before embed message",
-      "only": "Image only (no embed)"
+      "title": "Спосіб надсилання",
+      "with": "Разом із вбудованим повідомленням",
+      "before": "Перед вбудованим повідомленням",
+      "only": "Лише зображення (без вбудованого повідомлення)"
     },
     "toast": {
-      "imageTooLarge": "Background image must be under 3 MB",
-      "uploaded": "Background uploaded",
-      "uploadFailed": "Failed to upload background",
-      "previewFailed": "Failed to generate preview"
+      "imageTooLarge": "Фонове зображення має бути меншим за 3 МБ",
+      "uploaded": "Фон завантажено",
+      "uploadFailed": "Не вдалося завантажити фон",
+      "previewFailed": "Не вдалося створити попередній перегляд"
     },
-    "previewFailedHint": "Preview failed to render. Try refreshing or switching modes.",
-    "clientMode": "Instant",
-    "serverMode": "Server",
-    "switchToServer": "Switch to server preview",
-    "switchToClient": "Switch to instant preview"
+    "templates": {
+      "aurora": "Мрійливі градієнти з м'яким сяйвом. Легко й атмосферно.",
+      "elegant": "Вишуканий макет із тонкими рамками та ледь помітними розділювачами. Дорого й елегантно.",
+      "horizon": "Горизонтальний макет: аватар ліворуч, текст праворуч. Сучасно та збалансовано.",
+      "minimal": "Максимально лаконічно: невеликий аватар і компактний текст. Уся увага фону.",
+      "neon": "У дусі кіберпанку, з неоновими акцентами та сяйвом. Створено для ігрових серверів.",
+      "starter": "Класичний макет по центру. Охайний та універсальний, пасує будь-якому серверу."
+    }
+  },
+  "sendTest": "Надіслати тестове повідомлення",
+  "sending": "Надсилання...",
+  "toast": {
+    "saved": "Конфігурацію привітань збережено",
+    "saveFailed": "Не вдалося зберегти конфігурацію",
+    "testSent": "Тестове повідомлення надіслано",
+    "testFailed": "Не вдалося надіслати тестове повідомлення"
   }
 }

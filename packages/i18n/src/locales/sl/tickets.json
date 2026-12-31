@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "Naslov plošče",
     "channel": "Kanal",
-    "buttonLabel": "Oznaka gumba",
-    "welcomeMessage": "Sporočilo dobrodošlice",
     "category": "Kategorija vstopnice",
     "create": "Ustvari ploščo",
-    "edit": "Uredi ploščo",
     "deploy": "Namesti ploščo",
-    "openTicket": "Open Ticket"
+    "openTicket": "Odpri zahtevek"
   },
   "settings": {
     "transcriptChannel": "Kanal prepisov",
     "transcriptChannelDesc": "Kanal, kjer so shranjeni prepisi vstopnic ob zaprtju.",
     "maxTicketsPerUser": "Maks vstopnic na uporabnika",
     "maxTicketsPerUserDesc": "Največje število odprtih vstopnic, ki jih ima lahko en uporabnik.",
-    "dmTranscript": "DM prepis",
-    "dmTranscriptDesc": "Pošljite kopijo prepisa ustvarjalcu vstopnice prek DM.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "Vloge osebja",
+    "namingFormatHint": "Spremenljivki: {number} (z vodilnimi ničlami), {username}",
     "autoClose": "Samodejno zapri po (urah)",
     "autoCloseDesc": "Zapre zahtevek, v katerega tako dolgo ni nihče pisal. 0 to izklopi.",
     "staffRolesDesc": "Lahko vidijo in prevzamejo zahtevke.",

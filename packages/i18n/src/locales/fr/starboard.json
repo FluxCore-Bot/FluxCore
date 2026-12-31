@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "Configuration du Starboard",
-    "description": "Configurez quand et ou les messages etoiles sont publies.",
     "channelId": "Salon Starboard",
     "channelIdDesc": "Le salon ou les messages etoiles sont publies.",
     "starEmoji": "Emoji etoile",

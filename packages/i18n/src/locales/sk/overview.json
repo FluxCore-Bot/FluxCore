@@ -1,34 +1,25 @@
 {
-  "title": "Overview",
+  "title": "Prehľad",
   "subtitle": "Čo potrebuje pozornosť vášho tímu a ako sa darí automatizácii.",
   "stats": {
-    "actionRules": "Action Rules",
-    "activeNow": "Active Now",
-    "executions": "Executions",
-    "successRate": "Success Rate"
+    "actionRules": "Pravidlá akcií",
+    "activeNow": "Práve aktívne",
+    "executions": "Spustenia",
+    "successRate": "Miera úspešnosti"
   },
-  "errorsInLast24h": "{{count}} error in last 24h",
-  "errorsInLast24h_other": "{{count}} errors in last 24h",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "Nedávna aktivita",
+    "viewAllLogs": "Zobraziť všetky logy",
+    "empty": "Zatiaľ žiadna zaznamenaná aktivita"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "Najčastejšie udalosti",
+    "empty": "Zatiaľ žiadne údaje o udalostiach"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "Vývoj spustení",
+    "success": "Úspešné",
+    "errors": "Chyby"
   },
   "attention": {
     "title": "Vyžaduje pozornosť",

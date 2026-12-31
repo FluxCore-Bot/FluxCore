@@ -21,7 +21,7 @@
     "command": "!komandoa",
     "keyword": "Gako-hitza",
     "startsWith": "Honekin hasten da",
-    "regex": "Regex",
+    "regex": "Adierazpen erregularra",
     "prefixCommand": "Aurrizki-komandoa (!izena)",
     "keywordContains": "Gako-hitza (dauka)"
   },
@@ -37,9 +37,7 @@
     "response": "Erantzuna",
     "message": "Mezua",
     "embedTitle": "Embed-aren izenburua",
-    "embedDescription": "Embed-aren deskripzioa",
-    "color": "Kolorea",
-    "footer": "Oin-oharrea"
+    "embedDescription": "Embed-aren deskripzioa"
   },
   "options": {
     "cooldown": "Itxaron-denbora (segundoak)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Murrizketak",
     "allowedChannels": "Baimendutako kanalak (hutsik = denak)",
-    "allowedRoles": "Baimendutako rolak (hutsik = denak)",
-    "addChannel": "Kanala gehitu",
-    "addRole": "Rola gehitu"
+    "allowedRoles": "Baimendutako rolak (hutsik = denak)"
   },
   "actions": {
     "create": "Sortu",
@@ -66,12 +62,9 @@
     "removeRole": "Rola kendu"
   },
   "actionsSection": {
-    "title": "Ekintzak ({{count}}/5)",
-    "noActions": "Ez dago ekintzarik konfiguratuta. Gehitu ekintza bat komando honek zer egiten duen definitzeko.",
-    "maxActions": "Gehienez 5 ekintza komandoko"
+    "title": "Ekintzak ({{count}}/5)"
   },
   "variables": {
-    "title": "Txantiloi aldagaiak",
     "description": "Erabili aldagai hauek zure komando erantzunetan. Benetako balioekin ordezkatuko dira komandoa aktibatzen denean.",
     "table": {
       "variable": "Aldagaia",
@@ -101,8 +94,6 @@
   "empty": "Oraindik ez da komando pertsonalizaturik sortu.",
   "loading": "Komandoak kargatzen...",
   "badge": {
-    "active": "Aktiboa",
-    "disabled": "Desgaituta",
     "text": "Testua",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Komandoaren izena beharrezkoa da"
   },
   "triggerPrefix": "Aktibatzailea: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Ziur zaude komando hau ezabatu nahi duzula? Ekintza hau ezin da desegin."
 }

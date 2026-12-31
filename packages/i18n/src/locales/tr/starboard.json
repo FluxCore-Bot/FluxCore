@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "Yıldız Panosu Yapılandırması",
-    "description": "Yıldızlı mesajların ne zaman ve nereye gönderileceğini yapılandırın.",
     "channelId": "Yıldız Panosu Kanalı",
     "channelIdDesc": "Yıldızlı mesajların gönderildiği kanal.",
     "starEmoji": "Yıldız Emojisi",
@@ -27,7 +26,7 @@
       "stars": "Yıldızlar",
       "channel": "Kanal",
       "date": "Tarih",
-      "author": "Author"
+      "author": "Yazar"
     },
     "noMessages": "Henüz yıldızlı mesaj yok."
   },

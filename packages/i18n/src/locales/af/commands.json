@@ -37,9 +37,7 @@
     "response": "Antwoord",
     "message": "Boodskap",
     "embedTitle": "Embed-titel",
-    "embedDescription": "Embed-beskrywing",
-    "color": "Kleur",
-    "footer": "Voetskrif"
+    "embedDescription": "Embed-beskrywing"
   },
   "options": {
     "cooldown": "Afkoeltyd (sekondes)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Beperkings",
     "allowedChannels": "Toegelate Kanale (leeg = almal)",
-    "allowedRoles": "Toegelate Rolle (leeg = almal)",
-    "addChannel": "Voeg Kanaal By",
-    "addRole": "Voeg Rol By"
+    "allowedRoles": "Toegelate Rolle (leeg = almal)"
   },
   "actions": {
     "create": "Skep",
@@ -66,12 +62,9 @@
     "removeRole": "Verwyder Rol"
   },
   "actionsSection": {
-    "title": "Aksies ({{count}}/5)",
-    "noActions": "Geen aksies opgestel nie. Voeg 'n aksie by om te definieer wat hierdie opdrag doen.",
-    "maxActions": "Maksimum 5 aksies per opdrag"
+    "title": "Aksies ({{count}}/5)"
   },
   "variables": {
-    "title": "Sjabloonveranderlikes",
     "description": "Gebruik hierdie veranderlikes in jou opdragantwoorde. Hulle sal met die werklike waardes vervang word wanneer die opdrag geaktiveer word.",
     "table": {
       "variable": "Veranderlike",
@@ -101,8 +94,6 @@
   "empty": "Nog geen pasgemaakte opdragte geskep nie.",
   "loading": "Laai opdragte...",
   "badge": {
-    "active": "Aktief",
-    "disabled": "Gedeaktiveer",
     "text": "Teks",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Opdragnaam is verpligtend"
   },
   "triggerPrefix": "Sneller: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Is jy seker jy wil hierdie opdrag verwyder? Hierdie aksie kan nie ongedaan gemaak word nie."
 }

@@ -40,16 +40,12 @@
     "createPanel": "إنشاء لوحة",
     "editPanel": "تعديل لوحة"
   },
-  "panelList": {
-    "title": "جميع اللوحات"
-  },
   "form": {
     "name": "الاسم",
     "namePlaceholder": "مثال: أدوار الألوان",
     "type": "النوع",
     "mode": "الوضع",
     "channel": "القناة",
-    "channelPlaceholder": "اختر قناة",
     "minRoles": "الحد الأدنى للأدوار",
     "minRolesPlaceholder": "0",
     "maxRoles": "الحد الأقصى للأدوار",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "الدور",
-    "rolePlaceholder": "اختر دورًا",
     "label": "التسمية",
-    "labelPlaceholder": "نص الزر",
     "emoji": "الرمز",
-    "emojiPlaceholder": "مثال: star",
     "description": "الوصف",
-    "descriptionPlaceholder": "وصف الخيار",
     "style": "النمط"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "معاينة مباشرة",
-    "description": "معاينة كيف ستظهر لوحاتك في Discord.",
-    "selectRoles": "اختر أدوارًا...",
-    "noPreview": "لا توجد لوحات للمعاينة."
+    "selectRoles": "اختر أدوارًا..."
   },
   "empty": "لم يتم إنشاء لوحات أدوار بعد. انقر \"إنشاء لوحة\" للبدء.",
   "toast": {

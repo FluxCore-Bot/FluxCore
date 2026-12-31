@@ -3,8 +3,7 @@
   "subtitle": "স্বয়ংক্রিয় এস্কেলেশন সহ সদস্য সতর্কতা ট্র্যাক ও পরিচালনা করুন।",
   "stats": {
     "totalWarnings": "মোট সতর্কতা",
-    "escalationRules": "এস্কেলেশন নিয়ম",
-    "dmOnWarn": "সতর্কতায় DM"
+    "escalationRules": "এস্কেলেশন নিয়ম"
   },
   "tabs": {
     "warnings": "সতর্কতা লগ",
@@ -18,7 +17,6 @@
     "reason": "কারণ",
     "date": "তারিখ"
   },
-  "filter": {},
   "pagination": {
     "previous": "আগের",
     "next": "পরবর্তী",
@@ -63,9 +61,8 @@
     "requireReason": "কারণ আবশ্যক",
     "requireReasonDesc": "সতর্কতা দেওয়ার সময় মডারেটরদের কারণ দিতে হবে।"
   },
-  "noWarningsDesc": "No warnings have been issued yet",
-  "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "noWarningsDesc": "এখনো কোনো সতর্কতা দেওয়া হয়নি",
+  "confirmDelete": "আপনি কি নিশ্চিত যে আপনি এই আইটেমটি মুছতে চান? এই কাজটি পূর্বাবস্থায় ফেরানো যাবে না।",
   "deleteTitle": "সতর্কতা #{{id}} মুছবেন?",
   "deleteAll": "সব {{total}}টি সতর্কতা মুছুন",
   "deleteAllTitle": "{{name}}-এর সব {{total}}টি সতর্কতা মুছবেন?",

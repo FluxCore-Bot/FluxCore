@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "Bảng Điều Khiển FluxCore"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Máy chủ"
   },
   "actions": {
-    "undo": "Hoàn Tác",
     "save": "Lưu",
     "cancel": "Hủy",
     "delete": "Xóa",
@@ -58,21 +56,18 @@
     "submit": "Gửi",
     "loading": "Đang tải...",
     "retry": "Thử Lại",
+    "undo": "Hoàn Tác",
     "openInDiscord": "Mở trong Discord"
   },
   "labels": {
     "enabled": "Đang Bật",
     "disabled": "Đã Tắt",
     "active": "Hoạt Động",
-    "inactive": "Không Hoạt Động",
     "none": "Không Có",
     "all": "Tất Cả",
-    "custom": "Tùy Chỉnh",
-    "default": "Mặc Định",
     "required": "Bắt Buộc",
     "optional": "Tùy Chọn",
     "name": "Tên",
-    "description": "Mô Tả",
     "type": "Loại",
     "status": "Trạng Thái",
     "channel": "Kênh",
@@ -80,35 +75,31 @@
     "role": "Vai Trò",
     "roles": "Vai Trò",
     "member": "Thành Viên",
-    "users": "Người Dùng",
-    "conditions": "Điều Kiện",
     "duration": "Thời Lượng",
     "reason": "Lý Do",
     "language": "Ngôn Ngữ",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Tùy Chọn"
   },
   "form": {
     "selectChannel": "Chọn kênh...",
     "selectRole": "Chọn vai trò...",
     "select": "Chọn...",
+    "search": "Tìm kiếm...",
+    "noResults": "Không có kết quả",
     "saving": "Đang lưu...",
-    "saveSettings": "Lưu Cài Đặt",
-    "previous": "Trước",
-    "next": "Tiếp",
     "invalidJson": "JSON không hợp lệ — cần một đối tượng gồm các giá trị văn bản",
     "fieldRequired": "{{field}} là bắt buộc",
+    "removeItem": "Bỏ {{label}}",
+    "selectedCount_other": "Đã chọn {{count}}",
+    "loading": "Đang tải...",
     "numberRange": "Nhập một số từ {{min}} đến {{max}}."
   },
   "pagination": {
     "previous": "Trước",
     "next": "Tiếp",
-    "page": "Trang {{page}} / {{total}}",
-    "showing": "Hiển thị {{from}} đến {{to}} trong {{total}} kết quả",
-    "showingPage": "Trang {{page}} / {{total}} (tổng {{count}})"
+    "page": "Trang {{page}} / {{total}}"
   },
   "header": {
-    "settings": "Cài Đặt",
     "logout": "Đăng Xuất",
     "toggleSidebar": "Hiện/ẩn thanh bên",
     "refreshData": "Làm mới dữ liệu Discord"
@@ -120,64 +111,57 @@
   },
   "empty": {
     "noData": "Không có dữ liệu",
-    "noResults": "Không tìm thấy kết quả",
-    "noItems": "Chưa có mục nào"
+    "noResults": "Không tìm thấy kết quả"
   },
   "time": {
-    "seconds": "giây",
     "minutes": "phút",
     "hours": "giờ",
     "days": "ngày",
-    "ago": "{{time}} trước",
-    "in": "trong {{time}}",
-    "weeks": "weeks"
+    "weeks": "tuần"
   },
   "confirm": {
-    "title": "Bạn có chắc không?",
     "deleteTitle": "Xác nhận xóa",
     "deleteMessage": "Hành động này không thể hoàn tác.",
     "unsavedChanges": "Bạn có thay đổi chưa lưu. Bạn có chắc muốn rời đi không?"
   },
   "accessibility": {
     "skipToContent": "Chuyển đến nội dung chính",
-    "loading": "Đang tải nội dung",
-    "loaded": "Đã tải nội dung",
     "error": "Đã xảy ra lỗi",
-    "menuOpen": "Menu đang mở",
-    "menuClosed": "Menu đang đóng"
+    "notifications": "Thông báo"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Tìm ngôn ngữ...",
+    "noResults": "Không tìm thấy ngôn ngữ nào"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Chèn biến",
+    "search": "Tìm biến…",
+    "noMatches": "Không có biến phù hợp",
+    "unknown": "Biến không xác định {{token}}",
+    "didYouMean": "có phải ý bạn là {{suggestion}}?",
+    "results_other": "Có {{count}} biến có thể dùng",
+    "hintSr": "Gõ dấu ngoặc nhọn mở để xem các biến có thể dùng",
+    "errorsLabel": "Lỗi biến"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Nhắc đến người dùng",
+    "userTag": "Tag của người dùng (vd. name#0001)",
+    "userName": "Tên người dùng",
+    "userId": "ID của người dùng",
+    "userAvatar": "URL avatar của người dùng",
+    "server": "Tên máy chủ",
+    "serverId": "ID máy chủ",
+    "memberCount": "Số thành viên của máy chủ",
+    "serverIcon": "URL biểu tượng máy chủ",
+    "level": "Cấp độ thành viên đạt được",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "Nhắc đến người dùng đã kích hoạt lệnh",
+      "username": "Tên hiển thị của người dùng",
+      "userId": "ID người dùng",
+      "server": "Tên máy chủ",
+      "channel": "Nhắc đến kênh",
+      "channelName": "Tên kênh",
+      "memberCount": "Số thành viên máy chủ"
     }
   },
   "palette": {

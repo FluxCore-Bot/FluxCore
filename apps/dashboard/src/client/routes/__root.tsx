@@ -171,7 +171,7 @@ export function RootLayout() {
                 <Outlet />
               </main>
             )}
-            <Toaster position={dir === "rtl" ? "bottom-left" : "bottom-right"} />
+            <Toaster containerAriaLabel={t("common:accessibility.notifications")} position={dir === "rtl" ? "bottom-left" : "bottom-right"} />
           </div>
         </TooltipProvider>
       </CommandPaletteProvider>

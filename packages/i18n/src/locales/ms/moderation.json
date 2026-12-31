@@ -10,7 +10,7 @@
   "actions": {
     "ban": "Ban",
     "tempban": "Tempban",
-    "kick": "Kick",
+    "kick": "Tendang",
     "timeout": "Timeout",
     "softban": "Softban",
     "warn": "Beri Amaran",

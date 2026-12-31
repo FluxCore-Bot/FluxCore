@@ -27,11 +27,6 @@
       "success": "Thành Công",
       "failed": "Thất Bại"
     },
-    "pagination": {
-      "showing": "Hiển thị {{from}} đến {{to}} trong {{total}} kết quả",
-      "previous": "Trước",
-      "next": "Tiếp"
-    },
     "empty": {
       "title": "Không tìm thấy nhật ký",
       "description": "Nhật ký thực thi quy tắc sẽ xuất hiện ở đây khi các quy tắc tự động bắt đầu chạy."
@@ -41,7 +36,6 @@
     "title": "Trình Duyệt Nhật Ký Sự Kiện",
     "filter": {
       "allCategories": "Tất Cả Danh Mục",
-      "byUserId": "Lọc theo ID Người Dùng...",
       "entries": "{{count}} mục"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Người Thực Thi",
       "details": "Chi tiết"
     },
-    "pagination": {
-      "page": "Trang {{page}} / {{total}} (tổng {{count}})",
-      "previous": "Trước",
-      "next": "Tiếp"
-    },
     "empty": {
       "title": "Không tìm thấy nhật ký sự kiện",
       "description": "Nhật ký sự kiện sẽ xuất hiện ở đây khi ghi nhật ký được cấu hình và sự kiện bắt đầu xảy ra."
     },
     "config": {
-      "selectChannel": "Chọn kênh nhật ký",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Chọn kênh nhật ký"
     },
     "details": {
       "before": "Trước",
       "after": "Sau",
       "rolesAdded": "Vai trò đã thêm",
       "rolesRemoved": "Vai trò đã gỡ"
+    },
+    "types": {
+      "messageDelete": "Tin nhắn bị xóa",
+      "messageUpdate": "Tin nhắn được chỉnh sửa",
+      "messageBulkDelete": "Tin nhắn bị xóa hàng loạt",
+      "messagePin": "Tin nhắn được ghim",
+      "messageUnpin": "Tin nhắn được bỏ ghim",
+      "memberJoin": "Thành viên tham gia",
+      "memberLeave": "Thành viên rời đi",
+      "memberBan": "Thành viên bị cấm",
+      "memberUnban": "Thành viên được bỏ cấm",
+      "memberKick": "Thành viên bị đuổi",
+      "memberNicknameChange": "Biệt danh thay đổi",
+      "memberRoleChange": "Vai trò của thành viên thay đổi",
+      "voiceJoin": "Vào kênh thoại",
+      "voiceLeave": "Rời kênh thoại",
+      "voiceSwitch": "Chuyển kênh thoại",
+      "voiceMute": "Tắt hoặc bật lại mic trong kênh thoại",
+      "voiceDeafen": "Tắt hoặc bật lại âm thanh nghe trong kênh thoại",
+      "channelCreate": "Kênh được tạo",
+      "channelDelete": "Kênh bị xóa",
+      "channelUpdate": "Kênh thay đổi",
+      "roleCreate": "Vai trò được tạo",
+      "roleDelete": "Vai trò bị xóa",
+      "roleUpdate": "Vai trò thay đổi",
+      "serverUpdate": "Cài đặt máy chủ thay đổi",
+      "emojiUpdate": "Emoji thay đổi",
+      "modWarn": "Cảnh báo được đưa ra",
+      "modKick": "Điều phối viên đuổi thành viên",
+      "modBan": "Điều phối viên cấm thành viên",
+      "modTempban": "Điều phối viên cấm tạm thời thành viên",
+      "modTimeout": "Điều phối viên timeout thành viên",
+      "modSoftban": "Điều phối viên cấm nhẹ thành viên",
+      "modTempbanLiftFailed": "Không thể gỡ lệnh cấm tạm thời"
     }
   }
 }

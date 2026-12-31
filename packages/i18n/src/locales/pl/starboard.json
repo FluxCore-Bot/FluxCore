@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "Konfiguracja tablicy gwiazd",
-    "description": "Skonfiguruj, kiedy i gdzie publikowane są oznaczone wiadomości.",
     "channelId": "Kanał tablicy gwiazd",
     "channelIdDesc": "Kanał, na którym publikowane są oznaczone wiadomości.",
     "starEmoji": "Emoji gwiazdy",
@@ -27,7 +26,7 @@
       "stars": "Gwiazdy",
       "channel": "Kanał",
       "date": "Data",
-      "author": "Author"
+      "author": "Autor"
     },
     "noMessages": "Brak oznaczonych wiadomości."
   },

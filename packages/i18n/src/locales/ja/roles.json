@@ -40,16 +40,12 @@
     "createPanel": "パネルを作成",
     "editPanel": "パネルを編集"
   },
-  "panelList": {
-    "title": "すべてのパネル"
-  },
   "form": {
     "name": "名前",
     "namePlaceholder": "例: カラーロール",
     "type": "タイプ",
     "mode": "モード",
     "channel": "チャンネル",
-    "channelPlaceholder": "チャンネルを選択",
     "minRoles": "最小ロール数",
     "minRolesPlaceholder": "0",
     "maxRoles": "最大ロール数",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "ロール",
-    "rolePlaceholder": "ロールを選択",
     "label": "ラベル",
-    "labelPlaceholder": "ボタンラベル",
     "emoji": "絵文字",
-    "emojiPlaceholder": "例: star",
     "description": "説明",
-    "descriptionPlaceholder": "オプションの説明",
     "style": "スタイル"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "ライブプレビュー",
-    "description": "パネルがDiscordでどのように表示されるかプレビューします。",
-    "selectRoles": "ロールを選択...",
-    "noPreview": "プレビューするパネルがありません。"
+    "selectRoles": "ロールを選択..."
   },
   "empty": "ロールパネルはまだ作成されていません。「パネルを作成」をクリックして始めましょう。",
   "toast": {

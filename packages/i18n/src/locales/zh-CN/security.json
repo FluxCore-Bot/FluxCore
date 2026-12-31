@@ -6,10 +6,7 @@
     "description": "启用对组织性突袭、可疑账户和破坏性行为的自动检测和响应。"
   },
   "sections": {
-    "joinRate": "加入速率",
-    "accountAge": "账户年龄",
     "antiNuke": "防核保护",
-    "lockdown": "锁定",
     "events": "事件"
   },
   "joinRate": {
@@ -39,33 +36,19 @@
     "title": "防核保护",
     "description": "检测大规模频道/角色删除，并通过移除责任者的所有角色进行隔离。",
     "threshold": "删除阈值",
-    "thresholdHint": "10 秒内的删除数量触发隔离",
-    "channelDeleteThreshold": "频道删除阈值",
-    "roleDeleteThreshold": "角色删除阈值",
-    "massbanThreshold": "大规模封禁阈值",
-    "interval": "间隔（秒）",
-    "action": "操作"
+    "thresholdHint": "10 秒内的删除数量触发隔离"
   },
   "lockdown": {
     "title": "突袭时自动锁定",
     "description": "检测到突袭时自动锁定所有频道。",
-    "whitelistedRoles": "白名单角色 ID（逗号分隔）",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "拥有这些角色的成员将不受突袭检测影响。",
-    "logChannel": "日志频道 ID",
-    "logChannelPlaceholder": "突袭事件日志的频道 ID...",
-    "enableButton": "启用锁定",
     "disableButton": "禁用锁定",
     "active": "锁定已激活",
-    "inactive": "锁定未激活",
     "liftDesc": "成员可以再次发言。这会重置所有文字频道中 @everyone 的发送消息权限，包括您自己锁定的频道。"
   },
   "events": {
     "title": "最近突袭事件",
-    "description": "已检测突袭、账户年龄拦截和锁定事件的时间线。",
     "empty": "尚无记录的突袭事件。当突袭检测被触发时，事件将显示在这里。",
-    "actionLabel": "操作：{{action}}",
-    "usersLabel": "用户：{{count}}",
     "accountAgeLabel": "账户年龄：{{days}}天",
     "table": {
       "type": "类型",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "服务器锁定已启用",
     "lockdownDisabled": "服务器锁定已禁用",
     "lockdownFailed": "切换锁定失败"
-  },
-  "saveButton": {
-    "saving": "保存中...",
-    "save": "保存更改"
-  },
-  "labels": {
-    "seconds": "秒",
-    "minutes": "分钟",
-    "hours": "小时"
   }
 }

@@ -13,9 +13,6 @@
     "enableTitle": "เปิดระบบสิทธิ์หรือไม่",
     "enableDesc": "ทุกคนยกเว้นเจ้าของเซิร์ฟเวอร์จะเข้าถึงได้เฉพาะสิ่งที่บทบาทในแดชบอร์ดอนุญาต คนที่ไม่มีบทบาทจะเข้าไม่ได้จนกว่าจะได้รับ"
   },
-  "warning": {
-    "disabled": "ระบบสิทธิ์ถูกปิดใช้งาน ผู้ดูแลแดชบอร์ดทุกคนมีสิทธิ์เข้าถึงทั้งหมด เปิดใช้งานด้านบนเพื่อบังคับใช้สิทธิ์แบบละเอียด"
-  },
   "tabs": {
     "roles": "บทบาท",
     "auditLog": "บันทึกตรวจสอบ"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "บทบาทแดชบอร์ด",
     "empty": "ยังไม่มีบทบาท",
-    "selectHint": "เลือกบทบาทเพื่อแก้ไข หรือสร้างใหม่",
     "default": "ค่าเริ่มต้น",
-    "name": "ชื่อ",
-    "members": "สมาชิก",
-    "permissions": "สิทธิ์",
-    "edit": "แก้ไข",
     "delete": "ลบ"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "สร้างบทบาท \"{{name}}\" แล้ว"
   },
   "roleEditor": {
-    "memberCount": "{{count}} สมาชิก",
-    "memberCount_plural": "{{count}} สมาชิก",
     "name": "ชื่อบทบาท",
     "color": "สี",
     "defaultRole": "บทบาทเริ่มต้น",
     "permissions": "สิทธิ์",
     "allBadge": "ทั้งหมด",
-    "discordRoles": "บทบาท Discord",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "ไม่สามารถโหลดรายการสิทธิ์ได้ ลองรีเฟรชหน้านี้",
     "registryEmpty": "ยังไม่มีสิทธิ์ที่สามารถกำหนดได้",
@@ -63,14 +52,6 @@
       "assignedBy": "เพิ่มโดย {{name}} เมื่อ {{date}}",
       "removeAria": "นำ {{name}} ออกจากบทบาทนี้"
     }
-  },
-  "roleForm": {
-    "name": "ชื่อบทบาท",
-    "discordRoles": "บทบาท Discord",
-    "permissions": "สิทธิ์",
-    "create": "สร้างบทบาท",
-    "update": "อัปเดตบทบาท",
-    "cancel": "ยกเลิก"
   },
   "createDialog": {
     "title": "สร้างบทบาทแดชบอร์ด",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "ลบบทบาท \"{{name}}\"?",
-    "deleteMessage": "จะลบบทบาทและยกเลิกการกำหนดสมาชิกทั้งหมด การดำเนินการนี้ไม่สามารถย้อนกลับได้",
-    "deleteRole": "แน่ใจหรือว่าต้องการลบบทบาทนี้? สมาชิกจะสูญเสียสิทธิ์ที่กำหนดไว้"
-  },
-  "saveButton": {
-    "saving": "กำลังบันทึก...",
-    "save": "บันทึกการเปลี่ยนแปลง"
+    "deleteMessage": "จะลบบทบาทและยกเลิกการกำหนดสมาชิกทั้งหมด การดำเนินการนี้ไม่สามารถย้อนกลับได้"
   },
   "deleteButton": {
-    "deleting": "กำลังลบ...",
     "delete": "ลบ"
   },
   "createButton": {
-    "creating": "กำลังสร้าง...",
     "create": "สร้าง"
   },
   "loading": "กำลังโหลดสิทธิ์...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "ไม่มีสิทธิ์เข้าถึง",
+    "deniedMessage": "คุณไม่มีสิทธิ์เข้าถึง <1>{{module}}</1>",
+    "requiredPermission": "สิทธิ์ที่ต้องมี:",
+    "yourRoles": "บทบาทของคุณ:",
+    "contactOwner": "ติดต่อเจ้าของเซิร์ฟเวอร์เพื่อขอสิทธิ์เข้าถึง"
   }
 }

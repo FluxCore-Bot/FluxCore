@@ -21,7 +21,7 @@
     "command": "!käsk",
     "keyword": "Märksõna",
     "startsWith": "Algab tähega",
-    "regex": "Regex",
+    "regex": "Regulaaravaldis",
     "prefixCommand": "Prefikskäsk (!nimi)",
     "keywordContains": "Märksõna (sisaldab)"
   },
@@ -37,9 +37,7 @@
     "response": "Vastus",
     "message": "Sõnum",
     "embedTitle": "Manuse pealkiri",
-    "embedDescription": "Manuse kirjeldus",
-    "color": "Värv",
-    "footer": "Jalus"
+    "embedDescription": "Manuse kirjeldus"
   },
   "options": {
     "cooldown": "Ooteaeg (sekundites)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Piirangud",
     "allowedChannels": "Lubatud kanalid (tühi = kõik)",
-    "allowedRoles": "Lubatud rollid (tühi = kõik)",
-    "addChannel": "Lisa kanal",
-    "addRole": "Lisa roll"
+    "allowedRoles": "Lubatud rollid (tühi = kõik)"
   },
   "actions": {
     "create": "Loo",
@@ -66,12 +62,9 @@
     "removeRole": "Eemalda roll"
   },
   "actionsSection": {
-    "title": "Toimingud ({{count}}/5)",
-    "noActions": "Toiminguid pole seadistatud. Lisa toiming, et määratleda, mida see käsk teeb.",
-    "maxActions": "Maksimaalselt 5 toimingut käsu kohta"
+    "title": "Toimingud ({{count}}/5)"
   },
   "variables": {
-    "title": "Malli muutujad",
     "description": "Kasuta neid muutujaid oma käsu vastustes. Need asendatakse tegelike väärtustega, kui käsk käivitatakse.",
     "table": {
       "variable": "Muutuja",
@@ -101,8 +94,6 @@
   "empty": "Kohandatud käske pole veel loodud.",
   "loading": "Laadin käske...",
   "badge": {
-    "active": "Aktiivne",
-    "disabled": "Keelatud",
     "text": "Tekst",
     "embed": "Manus"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Käsu nimi on kohustuslik"
   },
   "triggerPrefix": "Käivitaja: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Kas soovid selle käsu kindlasti kustutada? Seda toimingut ei saa tagasi võtta."
 }

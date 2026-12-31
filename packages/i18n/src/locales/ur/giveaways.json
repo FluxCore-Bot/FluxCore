@@ -3,8 +3,7 @@
   "subtitle": "حسبِ ضرورت دورانیے، شرکت کی شرائط اور فاتح کے انتخاب کے ساتھ گیو ویز چلائیں۔",
   "stats": {
     "activeGiveaways": "فعال گیو ویز",
-    "pastGiveaways": "گزشتہ گیو ویز",
-    "totalEntries": "کل انٹریز"
+    "pastGiveaways": "گزشتہ گیو ویز"
   },
   "table": {
     "prize": "انعام",
@@ -30,8 +29,7 @@
     "winnersCount": "فاتحین کی تعداد",
     "duration": "دورانیہ",
     "channel": "چینل",
-    "requiredRole": "مطلوبہ رول",
-    "description": "تفصیل"
+    "requiredRole": "مطلوبہ رول"
   },
   "toast": {
     "created": "گیو وے بن گیا",

@@ -6,10 +6,7 @@
     "description": "Activez la detection et la reponse automatiques aux raids coordonnes, aux comptes suspects et aux actions destructrices."
   },
   "sections": {
-    "joinRate": "Taux d'arrivees",
-    "accountAge": "Age du compte",
     "antiNuke": "Anti-Nuke",
-    "lockdown": "Verrouillage",
     "events": "Evenements"
   },
   "joinRate": {
@@ -39,33 +36,19 @@
     "title": "Protection Anti-Nuke",
     "description": "Detectez les suppressions massives de salons/roles et mettez en quarantaine l'utilisateur responsable en lui retirant tous ses roles.",
     "threshold": "Seuil de suppression",
-    "thresholdHint": "Nombre de suppressions en 10 secondes pour declencher la quarantaine",
-    "channelDeleteThreshold": "Seuil de suppression de salons",
-    "roleDeleteThreshold": "Seuil de suppression de roles",
-    "massbanThreshold": "Seuil de bannissements massifs",
-    "interval": "Intervalle (secondes)",
-    "action": "Action"
+    "thresholdHint": "Nombre de suppressions en 10 secondes pour declencher la quarantaine"
   },
   "lockdown": {
     "title": "Verrouillage automatique en cas de raid",
     "description": "Verrouiller automatiquement tous les salons lorsqu'un raid est detecte.",
-    "whitelistedRoles": "IDs des roles en liste blanche (separes par des virgules)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "Les membres avec ces roles seront exemptes de la detection de raid.",
-    "logChannel": "ID du salon de journalisation",
-    "logChannelPlaceholder": "ID du salon pour les journaux de raid...",
-    "enableButton": "Activer le verrouillage",
     "disableButton": "Desactiver le verrouillage",
     "active": "Verrouillage actif",
-    "inactive": "Verrouillage inactif",
     "liftDesc": "Les membres pourront de nouveau écrire. Cela réinitialise l'envoi de messages pour @everyone dans tous les salons textuels, y compris ceux que vous avez verrouillés vous-même."
   },
   "events": {
     "title": "Evenements de raid recents",
-    "description": "Chronologie des raids detectes, blocages d'age de compte et evenements de verrouillage.",
     "empty": "Aucun evenement de raid enregistre pour l'instant. Les evenements apparaitront ici lorsque la detection de raid se declenchera.",
-    "actionLabel": "Action : {{action}}",
-    "usersLabel": "Utilisateurs : {{count}}",
     "accountAgeLabel": "Age du compte : {{days}}j",
     "table": {
       "type": "Type",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "Verrouillage du serveur active",
     "lockdownDisabled": "Verrouillage du serveur desactive",
     "lockdownFailed": "Echec du changement d'etat du verrouillage"
-  },
-  "saveButton": {
-    "saving": "Enregistrement...",
-    "save": "Enregistrer les modifications"
-  },
-  "labels": {
-    "seconds": "secondes",
-    "minutes": "minutes",
-    "hours": "heures"
   }
 }

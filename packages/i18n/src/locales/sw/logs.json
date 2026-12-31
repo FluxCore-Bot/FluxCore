@@ -27,11 +27,6 @@
       "success": "Mafanikio",
       "failed": "Kushindwa"
     },
-    "pagination": {
-      "showing": "Inaonyesha {{from}}–{{to}} kati ya {{total}} matokeo",
-      "previous": "Iliyotangulia",
-      "next": "Inayofuata"
-    },
     "empty": {
       "title": "Hakuna kumbukumbu zilizopatikana",
       "description": "Kumbukumbu za utekelezaji wa sheria zitaonekana hapa baada ya sheria za otomatiki kuanza kufanya kazi."
@@ -41,7 +36,6 @@
     "title": "Kivinjari cha Kumbukumbu za Matukio",
     "filter": {
       "allCategories": "Kategoria Zote",
-      "byUserId": "Chuja kwa Kitambulisho cha Mtumiaji...",
       "entries": "Maingizo {{count}}"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Mtekelezaji",
       "details": "Maelezo"
     },
-    "pagination": {
-      "page": "Ukurasa {{page}} kati ya {{total}} (jumla {{count}})",
-      "previous": "Iliyotangulia",
-      "next": "Inayofuata"
-    },
     "empty": {
       "title": "Hakuna kumbukumbu za matukio zilizopatikana",
       "description": "Kumbukumbu za matukio zitaonekana hapa baada ya uwekaji wa kumbukumbu kusanidiwa na matukio kuanza kutokea."
     },
     "config": {
-      "selectChannel": "Chagua chaneli ya kumbukumbu",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Chagua chaneli ya kumbukumbu"
     },
     "details": {
       "before": "Kabla",
       "after": "Baada",
       "rolesAdded": "Majukumu yaliyoongezwa",
       "rolesRemoved": "Majukumu yaliyoondolewa"
+    },
+    "types": {
+      "messageDelete": "Ujumbe umefutwa",
+      "messageUpdate": "Ujumbe umehaririwa",
+      "messageBulkDelete": "Ujumbe mwingi umefutwa kwa pamoja",
+      "messagePin": "Ujumbe umebandikwa",
+      "messageUnpin": "Ujumbe umebanduliwa",
+      "memberJoin": "Mwanachama amejiunga",
+      "memberLeave": "Mwanachama ameondoka",
+      "memberBan": "Mwanachama amezuiwa",
+      "memberUnban": "Mwanachama ameondolewa kizuizi",
+      "memberKick": "Mwanachama amefukuzwa",
+      "memberNicknameChange": "Jina la utani limebadilishwa",
+      "memberRoleChange": "Majukumu ya mwanachama yamebadilishwa",
+      "voiceJoin": "Amejiunga na chaneli ya sauti",
+      "voiceLeave": "Ameondoka kwenye chaneli ya sauti",
+      "voiceSwitch": "Amebadilisha chaneli ya sauti",
+      "voiceMute": "Maikrofoni imezimwa au kuwashwa",
+      "voiceDeafen": "Usikivu umezimwa au kuwashwa",
+      "channelCreate": "Chaneli imeundwa",
+      "channelDelete": "Chaneli imefutwa",
+      "channelUpdate": "Chaneli imebadilishwa",
+      "roleCreate": "Jukumu limeundwa",
+      "roleDelete": "Jukumu limefutwa",
+      "roleUpdate": "Jukumu limebadilishwa",
+      "serverUpdate": "Mipangilio ya seva imebadilishwa",
+      "emojiUpdate": "Emoji imebadilishwa",
+      "modWarn": "Onyo limetolewa",
+      "modKick": "Amefukuzwa na msimamizi",
+      "modBan": "Amezuiwa na msimamizi",
+      "modTempban": "Amezuiwa kwa muda na msimamizi",
+      "modTimeout": "Amesimamishwa kwa muda na msimamizi",
+      "modSoftban": "Amepewa softban na msimamizi",
+      "modTempbanLiftFailed": "Kizuizi cha muda kimeshindwa kuondolewa"
     }
   }
 }
