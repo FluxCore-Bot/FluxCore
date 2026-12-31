@@ -23,7 +23,7 @@ export function SecurityPage() {
   const [lifting, setLifting] = useState(false);
   const canManage = usePermissions(guildId).can("security.config.manage");
 
-  if (!config) return <PageSkeleton stats={0} tabCount={2} content="form" rows={6} />;
+  if (!config) return <PageSkeleton tabCount={2} content="form" rows={6} />;
 
   return (
     <div className="space-y-6">

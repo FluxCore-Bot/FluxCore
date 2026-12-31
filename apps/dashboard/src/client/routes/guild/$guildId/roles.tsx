@@ -30,7 +30,7 @@ export function RolesPage() {
   const [editing, setEditing] = useState<RolePanelItem | "new" | null>(null);
   const [deleting, setDeleting] = useState<RolePanelItem | null>(null);
 
-  if (!panels) return <PageSkeleton stats={0} tabs={false} />;
+  if (!panels) return <PageSkeleton tabs={false} />;
 
   const deploy = (panel: RolePanelItem) =>
     sendPanel.mutate(panel.id, {

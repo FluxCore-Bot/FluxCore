@@ -33,6 +33,7 @@ function makeRule(over: Partial<ActionRule> = {}): ActionRule {
 }
 
 const handlers = {
+  canManage: true,
   onEdit: () => {},
   onDelete: () => {},
   onToggle: () => {},
@@ -40,14 +41,14 @@ const handlers = {
 };
 
 describe("RuleList accessibility", () => {
-  it("labels the enable/disable switch and overflow menu with the rule name", () => {
+  it("labels the enable/disable switch and buttons with the rule name", () => {
     render(<RuleList rules={[makeRule()]} constants={constants} {...handlers} />);
     // Enabled rule → switch offers to disable, named for the rule
     expect(
       screen.getByRole("switch", { name: "ruleList.disableRuleNamed:Welcome" }),
     ).toBeInTheDocument();
     expect(
-      screen.getByRole("button", { name: "ruleList.moreActions:Welcome" }),
+      screen.getByRole("button", { name: "common:actions.delete: Welcome" }),
     ).toBeInTheDocument();
   });
 
@@ -56,15 +57,21 @@ describe("RuleList accessibility", () => {
     expect(screen.getByRole("button", { name: "Welcome" })).toBeInTheDocument();
   });
 
-  it("shows a non-color 'Disabled' indicator for disabled rules", () => {
-    render(
-      <RuleList
-        rules={[makeRule({ enabled: false })]}
-        constants={constants}
-        {...handlers}
-      />,
-    );
-    expect(screen.getByText("ruleList.disabledBadge")).toBeInTheDocument();
+  it("leaves out what someone may not do", () => {
+    render(<RuleList rules={[makeRule()]} constants={constants} {...handlers} canManage={false} />);
+    expect(screen.getByRole("switch")).toBeDisabled();
+    expect(screen.queryByRole("button", { name: /delete|duplicate/ })).not.toBeInTheDocument();
+    expect(screen.queryByRole("checkbox")).not.toBeInTheDocument();
+  });
+
+  it("names the actions of a rule with steps, and counts the rest", () => {
+    const steps = [
+      { id: "a", type: "condition", condition: {} },
+      { id: "b", type: "action", action: { type: "sendMessage" } },
+    ];
+    render(<RuleList rules={[makeRule({ actions: [], steps: steps as never })]} constants={constants} {...handlers} />);
+    expect(screen.getByText("actionTypes.sendMessage.label")).toBeInTheDocument();
+    expect(screen.getByText("ruleList.steps")).toBeInTheDocument();
   });
 
   it("labels the selection checkbox with the rule name when selectable", () => {
@@ -117,6 +124,7 @@ describe("RuleList — incomplete rules are flagged", () => {
       <RuleList
         rules={ruleWith(actions) as never}
         constants={constants as never}
+        canManage
         onEdit={vi.fn()}
         onDelete={vi.fn()}
         onToggle={vi.fn()}

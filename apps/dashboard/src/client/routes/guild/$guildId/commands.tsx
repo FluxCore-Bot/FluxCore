@@ -38,7 +38,7 @@ export function CommandsPage() {
   const [editing, setEditing] = useState<CustomCommandItem | "new" | null>(null);
   const [deleting, setDeleting] = useState<CustomCommandItem | null>(null);
 
-  if (!commands) return <PageSkeleton stats={0} tabCount={2} />;
+  if (!commands) return <PageSkeleton tabCount={2} />;
 
   const failed = (key: string) => (err: Error) => toast.error(err instanceof ApiError ? err.message : t(key));
   const shownName = (command: CustomCommandItem) =>

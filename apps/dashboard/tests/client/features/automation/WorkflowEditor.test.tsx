@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { describe, it, expect, vi, beforeEach } from "vitest";
-import { render, screen, fireEvent, act, waitFor } from "@testing-library/react";
+import { render, screen, fireEvent, act, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { WorkflowEditor, type RuleDraft } from "../../../../src/client/features/automation/workflow/WorkflowEditor";
@@ -601,5 +601,33 @@ describe("WorkflowEditor — validation is reachable", () => {
     const save = await screen.findByRole("button", { name: /form\.create/ });
     expect(save).toBeEnabled();
     expect(save).not.toHaveAttribute("aria-describedby");
+  });
+});
+
+describe("WorkflowEditor for staff who may only look", () => {
+  it("opens a node, but changes and saves nothing", async () => {
+    render(
+      <QueryClientProvider client={new QueryClient()}>
+        <WorkflowEditor draft={threeActions} readOnly onClose={() => {}} />
+      </QueryClientProvider>,
+    );
+    const node = await findActionNode(1);
+    expect(screen.getByLabelText("editor.ruleNamePlaceholder")).toBeDisabled();
+    expect(screen.queryByRole("button", { name: /form\.(create|update)|editor\.add/ })).not.toBeInTheDocument();
+
+    fireEvent.contextMenu(node, { clientX: 10, clientY: 10 });
+    expect(screen.queryByRole("menu")).not.toBeInTheDocument();
+
+    fireEvent.click(node);
+    const panel = await screen.findByRole("dialog");
+    expect(within(panel).getByRole("button", { name: /removeAction/ })).toBeDisabled();
+    expect(within(panel).getByRole("tab", { name: "panel.variables" })).toBeEnabled();
+
+    fireEvent.keyDown(window, { key: "Delete" });
+    fireEvent.keyDown(window, { key: "a" });
+    fireEvent.keyDown(window, { key: "s", ctrlKey: true });
+    expect(await findActionNode(3)).toBeInTheDocument();
+    expect(screen.queryByLabelText(/nodes\.ariaAction:\{"index":4,/)).not.toBeInTheDocument();
+    expect(createMutateAsync).not.toHaveBeenCalled();
   });
 });

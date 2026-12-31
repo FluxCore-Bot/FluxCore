@@ -18,5 +18,7 @@ export function useAnalytics(
       return AnalyticsResponseSchema.parse(data);
     },
     enabled: Boolean(guildId),
+    // Another period keeps the last figures on screen; another server does not.
+    placeholderData: (previous, query) => (query?.queryKey[1] === guildId ? previous : undefined),
   });
 }

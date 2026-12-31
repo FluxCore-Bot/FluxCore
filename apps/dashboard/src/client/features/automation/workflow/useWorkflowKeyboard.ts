@@ -14,6 +14,8 @@ interface UseWorkflowKeyboardOptions {
    * would re-capture a focus origin that is about to unmount.
    */
   contextMenuOpen: boolean;
+  /** Only closing and moving the view are left. */
+  readOnly?: boolean;
   onClose: () => void;
   onDeselectNode: () => void;
   onSubmit: () => void;
@@ -31,6 +33,7 @@ export function useWorkflowKeyboard({
   isStepMode,
   actionsLength,
   contextMenuOpen,
+  readOnly,
   onClose,
   onDeselectNode,
   onSubmit,
@@ -80,6 +83,12 @@ export function useWorkflowKeyboard({
         }
         return;
       }
+      if (e.key === "F" && (e.metaKey || e.ctrlKey) && e.shiftKey) {
+        e.preventDefault();
+        onFitView();
+        return;
+      }
+      if (readOnly) return;
       if (e.key === "ContextMenu" || (e.key === "F10" && e.shiftKey)) {
         e.preventDefault();
         onOpenContextMenu();
@@ -88,11 +97,6 @@ export function useWorkflowKeyboard({
       if (e.key === "s" && (e.metaKey || e.ctrlKey)) {
         e.preventDefault();
         onSubmit();
-        return;
-      }
-      if (e.key === "F" && (e.metaKey || e.ctrlKey) && e.shiftKey) {
-        e.preventDefault();
-        onFitView();
         return;
       }
       // The remaining keys edit the workflow itself, so they only count on the
@@ -129,7 +133,7 @@ export function useWorkflowKeyboard({
         return;
       }
     },
-    [selectedNode, isStepMode, actionsLength, contextMenuOpen, onClose, onDeselectNode, onSubmit, onFitView, onAddAction, onActionRemove, onActionReset, onActionMove, onStepRemove, onOpenContextMenu],
+    [selectedNode, isStepMode, actionsLength, contextMenuOpen, readOnly, onClose, onDeselectNode, onSubmit, onFitView, onAddAction, onActionRemove, onActionReset, onActionMove, onStepRemove, onOpenContextMenu],
   );
 
   useEffect(() => {

@@ -1,4 +1,4 @@
-import { useState, useMemo, useRef, useEffect, useId } from "react";
+import { createContext, useContext, useState, useMemo, useRef, useEffect, useId } from "react";
 import { useTranslation } from "react-i18next";
 import type { TFunction } from "i18next";
 import { MemberFilter } from "../../moderation/components/MemberFilter";
@@ -71,7 +71,21 @@ interface StepPanelProps {
   onClose: () => void;
 }
 
-type NodeDetailPanelProps = TriggerPanelProps | ActionPanelProps | StepPanelProps;
+type NodeDetailPanelProps = (TriggerPanelProps | ActionPanelProps | StepPanelProps) & {
+  /** Greys out the fields. The tabs still work. */
+  readOnly?: boolean;
+};
+
+const ReadOnly = createContext(false);
+
+/** The fields of a panel, without its tabs. */
+function Fields({ children }: { children: React.ReactNode }) {
+  return (
+    <fieldset disabled={useContext(ReadOnly)} className="min-w-0">
+      {children}
+    </fieldset>
+  );
+}
 
 /**
  * Builds the config for a newly chosen action type, carrying over any value
@@ -227,16 +241,29 @@ export function NodeDetailPanel(props: NodeDetailPanelProps) {
       {/* Content */}
       <ScrollArea className="flex-1">
         <div className="p-4">
-          {props.type === "trigger" ? (
-            <TriggerPanel {...props} />
-          ) : props.type === "step" ? (
-            <StepPanel {...props} />
-          ) : (
-            <ActionPanel {...props} />
-          )}
+          <ReadOnly.Provider value={props.readOnly ?? false}>
+            {props.type === "trigger" ? (
+              <TriggerPanel {...props} />
+            ) : props.type === "step" ? (
+              <Step {...props} />
+            ) : (
+              <ActionPanel {...props} />
+            )}
+          </ReadOnly.Provider>
         </div>
       </ScrollArea>
     </div>
+  );
+}
+
+/** Action steps have tabs and grey out what is inside them; the others have none. */
+function Step(props: StepPanelProps) {
+  const isAction = props.steps.find((step) => step.id === props.stepId)?.type === "action";
+  if (isAction) return <StepPanel {...props} />;
+  return (
+    <Fields>
+      <StepPanel {...props} />
+    </Fields>
   );
 }
 
@@ -299,41 +326,45 @@ function TriggerPanel({
       </TabsList>
 
       <TabsContent value="settings">
-        <div className="space-y-4">
-          <div>
-            <Label>
-              {t("panel.eventType")} <span aria-hidden="true" className="text-danger">*</span>
-              <span className="sr-only"> ({t("common:labels.required")})</span>
-            </Label>
-            <SearchableSelect
-              options={eventOptions}
-              value={eventType || null}
-              onValueChange={(v) => v && onEventTypeChange(v)}
-              placeholder={t("panel.selectEvent")}
-              searchPlaceholder={t("panel.searchEvent")}
-              noResultsLabel={t("panel.noEventResults")}
-            />
-          </div>
-          {eventType && constants.eventTypes[eventType] && (
-            <div className="rounded-lg bg-surface-lowest p-3">
-              <p className="text-xs leading-relaxed text-text-muted">
-                {labels.eventDescription(eventType)}
-              </p>
+        <Fields>
+          <div className="space-y-4">
+            <div>
+              <Label>
+                {t("panel.eventType")} <span aria-hidden="true" className="text-danger">*</span>
+                <span className="sr-only"> ({t("common:labels.required")})</span>
+              </Label>
+              <SearchableSelect
+                options={eventOptions}
+                value={eventType || null}
+                onValueChange={(v) => v && onEventTypeChange(v)}
+                placeholder={t("panel.selectEvent")}
+                searchPlaceholder={t("panel.searchEvent")}
+                noResultsLabel={t("panel.noEventResults")}
+              />
             </div>
-          )}
-        </div>
+            {eventType && constants.eventTypes[eventType] && (
+              <div className="rounded-lg bg-surface-lowest p-3">
+                <p className="text-xs leading-relaxed text-text-muted">
+                  {labels.eventDescription(eventType)}
+                </p>
+              </div>
+            )}
+          </div>
+        </Fields>
       </TabsContent>
 
       <TabsContent value="conditions">
-        <ConditionsEditor
-          conditions={conditions}
-          onChange={onConditionsChange}
-          guildId={guildId}
-          // Undefined until a trigger is picked — ConditionsEditor then offers
-          // everything rather than rendering an empty panel.
-          supported={eventType ? constants.eventConditionSupport[eventType] : undefined}
-          alwaysExpanded
-        />
+        <Fields>
+          <ConditionsEditor
+            conditions={conditions}
+            onChange={onConditionsChange}
+            guildId={guildId}
+            // Undefined until a trigger is picked — ConditionsEditor then offers
+            // everything rather than rendering an empty panel.
+            supported={eventType ? constants.eventConditionSupport[eventType] : undefined}
+            alwaysExpanded
+          />
+        </Fields>
       </TabsContent>
 
       <TabsContent value="variables">
@@ -461,7 +492,9 @@ function ActionTabs({
       </TabsList>
 
       <TabsContent value="settings">
-        <div className="space-y-4">{children}</div>
+        <Fields>
+          <div className="space-y-4">{children}</div>
+        </Fields>
       </TabsContent>
 
       <TabsContent value="variables">

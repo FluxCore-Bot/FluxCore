@@ -1,107 +1,77 @@
 import { useState } from "react";
 import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
-import { useAnalytics } from "../../../features/overview/hooks/useAnalytics";
+import { AccessSummary } from "../../../features/overview/components/AccessSummary";
 import { AttentionList } from "../../../features/overview/components/AttentionList";
+import { ExecutionChart } from "../../../features/overview/components/ExecutionChart";
+import { RecentActivity } from "../../../features/overview/components/RecentActivity";
+import { TopEvents } from "../../../features/overview/components/TopEvents";
+import { useAnalytics } from "../../../features/overview/hooks/useAnalytics";
 import { useOverview } from "../../../features/overview/hooks/useOverview";
-import { useConstants } from "../../../shared/hooks/useConstants";
 import { usePermissions } from "../../../features/permissions/hooks/usePermissions";
 import { PageHeader } from "../../../shared/components/PageHeader";
-import { CardGridSkeleton } from "../../../shared/ui/skeletons";
-import { StatsCard } from "../../../shared/components/StatsCard";
-import { ExecutionChart } from "../../../features/overview/components/ExecutionChart";
-import { EventDistributionChart } from "../../../features/overview/components/EventDistributionChart";
-import { RecentActivityFeed } from "../../../features/overview/components/RecentActivityFeed";
-import { AccessSummary } from "../../../features/overview/components/AccessSummary";
+import { StatLine } from "../../../shared/components/StatLine";
+import { formatDays, formatNumber } from "../../../shared/lib/format";
 import { Button } from "../../../shared/ui/button";
-import { Zap, CheckCircle, BarChart3, Target, RefreshCw } from "lucide-react";
-import { formatNumber } from "../../../shared/lib/format";
+import { CardGridSkeleton } from "../../../shared/ui/skeletons";
+
+const PERIODS = [7, 30];
 
 /** How automation is doing. Only for people who may see its analytics. */
 function AutomationSummary({ guildId }: { guildId: string }) {
   const { t } = useTranslation(["overview", "common"]);
-  const [days, setDays] = useState(7);
-  const { data: analytics, isFetching } = useAnalytics(guildId, days);
-  const { data: constants } = useConstants();
+  const [days, setDays] = useState(PERIODS[0]);
+  const { data: analytics, isPlaceholderData } = useAnalytics(guildId, days);
 
   if (!analytics) return <CardGridSkeleton />;
-
   const { summary } = analytics;
 
   return (
-    <section aria-labelledby="automation-title" className="space-y-6">
-      <h2 id="automation-title" className="font-label text-lg font-semibold">
-        {t("common:nav.automation")}
-      </h2>
-
-      <div className="grid grid-cols-2 gap-4 lg:grid-cols-4" data-testid="analytics-stats">
-        <StatsCard
-          label={t("stats.actionRules")}
-          value={summary.totalRules}
-          icon={Zap}
-          accent="primary"
-        />
-        <StatsCard
-          label={t("stats.activeNow")}
-          value={summary.activeRules}
-          icon={CheckCircle}
-          accent="success"
-        />
-        <StatsCard
-          label={t("stats.executions")}
-          value={formatNumber(summary.totalExecutions)}
-          icon={BarChart3}
-          accent="secondary"
-        />
-        <StatsCard
-          label={t("stats.successRate")}
-          value={`${summary.successRate}%`}
-          icon={Target}
-          accent={summary.successRate >= 90 ? "success" : "danger"}
-        />
-      </div>
-
-      <div className="flex items-center gap-1">
-        {[7, 30].map((d) => (
-          <Button
-            key={d}
-            variant={days === d ? "default" : "ghost"}
-            size="sm"
-            onClick={() => setDays(d)}
-          >
-            {d}d
-          </Button>
-        ))}
-        {isFetching && (
-          <span role="status" aria-live="polite" className="ms-2 flex items-center text-text-muted">
-            <RefreshCw size={14} strokeWidth={1.5} className="animate-spin" aria-hidden="true" />
-            <span className="sr-only">{t("common:accessibility.loading")}</span>
-          </span>
-        )}
-        {summary.recentErrors > 0 && (
-          <span className="ms-auto flex items-center gap-1.5 rounded-full bg-danger/10 px-3 py-1 text-xs font-medium text-danger">
-            {t("errorsInLast24h", { count: summary.recentErrors })}
-          </span>
-        )}
-      </div>
-
-      <div className="grid gap-4 lg:grid-cols-3">
-        <div className="lg:col-span-2">
-          <ExecutionChart data={analytics.executionTrend} />
-        </div>
-        <div>
-          <EventDistributionChart
-            data={analytics.eventDistribution}
-            constants={constants}
-          />
+    <section aria-labelledby="automation-title" className="space-y-4">
+      <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
+        <h2 id="automation-title" className="text-base font-semibold">
+          {t("common:nav.automation")}
+        </h2>
+        <div className="flex gap-1">
+          {PERIODS.map((period) => (
+            <Button
+              key={period}
+              variant={days === period ? "secondary" : "ghost"}
+              size="sm"
+              className="pointer-coarse:h-11"
+              aria-pressed={days === period}
+              onClick={() => setDays(period)}
+            >
+              {formatDays(period)}
+            </Button>
+          ))}
         </div>
       </div>
 
-      <RecentActivityFeed
-        data={analytics.recentActivity}
-        guildId={guildId}
-        constants={constants}
-      />
+      {/* The old period stays readable, dimmed, until the new one is here. */}
+      <div aria-busy={isPlaceholderData} className={`space-y-6 transition-opacity ${isPlaceholderData ? "opacity-50" : ""}`}>
+        <div className="space-y-4">
+          <div data-testid="analytics-stats">
+            <StatLine
+              stats={[
+                { label: t("stats.actionRules"), value: formatNumber(summary.totalRules) },
+                { label: t("stats.activeNow"), value: formatNumber(summary.activeRules) },
+                { label: t("stats.executions"), value: formatNumber(summary.totalExecutions) },
+                {
+                  label: t("stats.successRate"),
+                  // Nothing ran, so there is no rate. The server says 100.
+                  value: summary.totalExecutions > 0 ? `${summary.successRate}%` : "\u2014",
+                },
+              ]}
+            />
+          </div>
+          <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
+            <ExecutionChart data={analytics.executionTrend} days={days} />
+            <TopEvents data={analytics.eventDistribution} />
+          </div>
+        </div>
+        <RecentActivity guildId={guildId} data={analytics.recentActivity} />
+      </div>
     </section>
   );
 }
@@ -115,7 +85,7 @@ export function OverviewPage() {
   if (!overview || permissionsLoading) return <CardGridSkeleton />;
 
   return (
-    <div className="space-y-10">
+    <div className="space-y-8">
       <PageHeader title={t("title")} subtitle={t("subtitle")} />
       <AttentionList guildId={guildId} overview={overview} />
       {can("actions.analytics.view") ? (

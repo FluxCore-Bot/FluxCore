@@ -1,8 +1,6 @@
 import { Skeleton } from "../skeleton";
 
 interface PageSkeletonProps {
-  /** Number of stats cards to show (default: 3) */
-  stats?: number;
   /** Whether to show a tab bar (default: true) */
   tabs?: boolean;
   /** Number of tab buttons (default: 3) */
@@ -14,7 +12,6 @@ interface PageSkeletonProps {
 }
 
 export function PageSkeleton({
-  stats = 3,
   tabs = true,
   tabCount = 3,
   content = "table",
@@ -30,49 +27,18 @@ export function PageSkeleton({
         </div>
       </div>
 
-      {/* Stats row */}
-      {stats > 0 && (
-        <div
-          className="grid grid-cols-1 gap-4 sm:grid-cols-(--stat-columns)"
-          style={
-            { "--stat-columns": `repeat(${Math.min(stats, 4)}, minmax(0, 1fr))` } as React.CSSProperties
-          }
-        >
-          {Array.from({ length: stats }).map((_, i) => (
-            <StatsCardSkeleton key={i} />
-          ))}
-        </div>
-      )}
-
       {/* Tabs + content */}
-      {tabs && (
-        <div className="space-y-4">
-          {/* Tab bar */}
+      <div className="space-y-4">
+        {tabs && (
           <div className="flex gap-1 rounded-md bg-surface-low p-1">
             {Array.from({ length: tabCount }).map((_, i) => (
               <Skeleton key={i} className="h-8 w-24 rounded-sm" />
             ))}
           </div>
-
-          {/* Tab content */}
-          {content === "table" && <TableContentSkeleton rows={rows} />}
-          {content === "form" && <FormContentSkeleton rows={rows} />}
-          {content === "cards" && <CardContentSkeleton />}
-        </div>
-      )}
-    </div>
-  );
-}
-
-function StatsCardSkeleton() {
-  return (
-    <div className="relative overflow-hidden rounded-md border border-border/30 bg-surface-low p-4 sm:p-5">
-      <div className="flex items-start justify-between gap-3">
-        <div className="min-w-0">
-          <Skeleton className="h-3 w-20" />
-          <Skeleton className="mt-2.5 h-7 w-16 sm:h-8" />
-        </div>
-        <Skeleton className="h-9 w-9 shrink-0 rounded-md" />
+        )}
+        {content === "table" && <TableContentSkeleton rows={rows} />}
+        {content === "form" && <FormContentSkeleton rows={rows} />}
+        {content === "cards" && <CardContentSkeleton />}
       </div>
     </div>
   );

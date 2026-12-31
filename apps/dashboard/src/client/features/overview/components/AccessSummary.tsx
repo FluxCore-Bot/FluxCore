@@ -1,6 +1,5 @@
 import { Link } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
-import { Card } from "../../../shared/ui/card";
 import { Badge } from "../../../shared/ui/badge";
 import { Icon } from "../../../shared/components/Icon";
 import { navItems } from "../../../shared/lib/navigation";
@@ -20,8 +19,8 @@ export function AccessSummary({ guildId }: { guildId: string }) {
   );
 
   return (
-    <Card className="p-6" data-testid="access-summary">
-      <h2 className="text-lg font-bold tracking-tight">{t("overview:access.title")}</h2>
+    <section aria-labelledby="access-title" data-testid="access-summary">
+      <h2 id="access-title" className="text-base font-semibold">{t("overview:access.title")}</h2>
       <p className="mt-1 text-sm text-text-muted">{t("overview:access.subtitle")}</p>
 
       {roles.length > 0 && (
@@ -35,15 +34,15 @@ export function AccessSummary({ guildId }: { guildId: string }) {
       )}
 
       {available.length === 0 ? (
-        <p className="mt-6 text-sm text-text-muted">{t("overview:access.empty")}</p>
+        <p className="mt-4 text-sm text-text-muted">{t("overview:access.empty")}</p>
       ) : (
-        <ul className="mt-6 grid grid-cols-1 gap-2 sm:grid-cols-2">
+        <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
           {available.map((item) => (
             <li key={item.path}>
               <Link
                 to={item.path}
                 params={{ guildId }}
-                className="flex items-center gap-2 rounded-md px-3 py-2 text-sm hover:bg-surface-high"
+                className="flex items-center gap-3 rounded-lg bg-surface-low px-4 py-3 text-sm text-text transition-colors glass-edge hover:bg-surface-high hover:no-underline"
               >
                 <Icon name={item.icon} size={18} />
                 {t(`common:${item.i18nKey}`)}
@@ -52,6 +51,6 @@ export function AccessSummary({ guildId }: { guildId: string }) {
           ))}
         </ul>
       )}
-    </Card>
+    </section>
   );
 }

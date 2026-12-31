@@ -1,5 +1,4 @@
 import { useNavigate, useParams } from "@tanstack/react-router";
-import { FileText, Gavel, ShieldAlert, TriangleAlert } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import {
   useMemberHistory,
@@ -10,7 +9,7 @@ import { MemberFilter } from "../../../features/moderation/components/MemberFilt
 import { DiscordUser } from "../../../shared/components/DiscordUser";
 import { EmptyState } from "../../../shared/components/EmptyState";
 import { PageHeader } from "../../../shared/components/PageHeader";
-import { StatsCard } from "../../../shared/components/StatsCard";
+import { StatLine } from "../../../shared/components/StatLine";
 import { usePeople } from "../../../shared/hooks/usePeople";
 import { Badge, type BadgeProps } from "../../../shared/ui/badge";
 import { PageSkeleton } from "../../../shared/ui/skeletons";
@@ -20,10 +19,10 @@ import { formatDateTime } from "../../../shared/lib/format";
 const LIMIT = 50;
 
 const KINDS = [
-  { kind: "cases", icon: Gavel, label: "nav.moderation" },
-  { kind: "warnings", icon: TriangleAlert, label: "nav.warnings" },
-  { kind: "logs", icon: FileText, label: "nav.logs" },
-  { kind: "security", icon: ShieldAlert, label: "nav.security" },
+  { kind: "cases", label: "nav.moderation" },
+  { kind: "warnings", label: "nav.warnings" },
+  { kind: "logs", label: "nav.logs" },
+  { kind: "security", label: "nav.security" },
 ] as const;
 
 const BADGES: Record<Exclude<MemberHistoryEntry["kind"], "cases">, BadgeProps["variant"]> = {
@@ -40,7 +39,7 @@ export function MemberPage() {
   const { data, isLoading } = useMemberHistory(guildId, userId);
   const people = usePeople(guildId, [userId, ...(data?.entries ?? []).map((e) => e.moderatorId)]);
 
-  if (isLoading || !data) return <PageSkeleton stats={4} tabs={false} content="table" />;
+  if (isLoading || !data) return <PageSkeleton tabs={false} content="table" />;
 
   const typeLabel = ({ kind, type }: MemberHistoryEntry) => {
     if (kind === "logs") return type;
@@ -50,7 +49,7 @@ export function MemberPage() {
   const totals = Object.values(data.totals);
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-6">
       <PageHeader
         title={t("history.title")}
         actions={
@@ -72,17 +71,7 @@ export function MemberPage() {
 
       <DiscordUser id={userId} user={people.get(userId)} showId />
 
-      <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-        {KINDS.map(({ kind, icon, label }) => (
-          <StatsCard
-            key={kind}
-            label={t(label)}
-            value={data.totals[kind] ?? "\u2014"}
-            icon={icon}
-            accent="neutral"
-          />
-        ))}
-      </div>
+      <StatLine stats={KINDS.map(({ kind, label }) => ({ label: t(label), value: data.totals[kind] ?? "\u2014" }))} />
 
       {totals.includes(null) && <p className="text-sm text-text-muted">{t("history.hidden")}</p>}
 

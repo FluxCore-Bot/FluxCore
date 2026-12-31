@@ -46,25 +46,20 @@ log of the changes made to them.
 1. Open the server in the dashboard and choose **Permissions** in the guild
    sidebar. The page is headed *Roles & Permissions* — "Control who can
    access and manage each dashboard module."
-2. Build at least one role first, from the **Roles** tab. The fastest route
-   is the **Quick Add from Preset** list under the role list on the left,
-   which creates a ready-made role in one click; **Create Role**, top right,
-   makes an empty one you fill in yourself.
-3. Select the role in the list and set its permissions in the role editor on
-   the right, then press **Save Changes**.
+2. Build at least one role first. Press **Create Role** at the top of the
+   page. The fastest route is a button under **Quick Add from Preset**, which
+   creates a ready-made role in one click; or give the role a name, press
+   **Create**, and fill it in yourself.
+3. Select the role in the list and tick its permissions, then press **Save**
+   in the bar that appears at the bottom.
 4. With the roles you want in place, switch on the **Permission System**
    toggle at the top of the page and confirm. The question is there because
-   every admin without a role loses access until they get one. The panel then reads *Active — admins are
-   restricted to their assigned permissions*, a toast confirms *Permission
-   system enabled*, and the banner about the system being disabled
-   disappears.
+   every admin without a role loses access until they get one. The line under
+   the toggle then reads *Active — admins are restricted to their assigned
+   permissions*, and a toast confirms *Permission system enabled*.
 
-While the system is off, that banner sits under the panel and reads: *The
-permission system is disabled. All dashboard admins currently have full
-access. Enable it above to enforce granular permissions.*
-
-A role reaches someone in one of two ways. Adding them under **Members** in
-the role editor gives them that role, whether or not they are an admin in
+A role reaches someone in one of two ways. Adding them on the role's **Members**
+tab gives them that role, whether or not they are an admin in
 Discord. Marking the role **Default role** applies its permissions to every
 admin in the server — being assigned to some other role does not exempt
 anyone from it. A default role never reaches members who are not admins.
@@ -75,8 +70,8 @@ The member does not need Administrator or Manage Server, and the permission
 system does not have to be on.
 
 1. Select or create a role that holds only what they need, and save it.
-2. Under **Members** in the role editor, press **Add a member**, type part of
-   their name, and pick them. This takes effect at once; there is nothing to
+2. On the role's **Members** tab, press **Add a member**, type part of their
+   name, and pick them. This takes effect at once; there is nothing to
    save.
 3. Ask them to sign in to the dashboard. Your server appears in their list
    with a *Delegated access* badge, and their Overview lists the pages they can
@@ -95,7 +90,7 @@ access to every module regardless of the roles that exist.
 ### Permission System panel
 
 - **Permission System toggle** — on means each admin is held to the
-  permissions their roles grant, and the panel reads *Active — admins are
+  permissions their roles grant, and the line under it reads *Active — admins are
   restricted to their assigned permissions*. Off means *Inactive — all
   admins with MANAGE_GUILD have full access*, and switching it off raises a
   toast saying *Permission system disabled — all admins have full access*.
@@ -106,28 +101,33 @@ access to every module regardless of the roles that exist.
 
 ### Roles tab
 
-- **Dashboard Roles list** (left column) — every role in the server, each
-  with its colour dot, its name, and a **Default** badge when it is a default
-  role. Selecting one opens it in the editor. With no roles yet it reads *No
-  roles created yet.*
-- **Quick Add from Preset** — creates a role with a fixed name, colour and
-  permission set in one click. **Moderator** holds every Moderation
-  permission plus View Logs, Manage Config for logging, View and Manage
-  Tickets, Manage Suggestions, and View Events for security. **Content
+- **The list of roles** (left, or on top on a phone) — every role in the server,
+  each with its colour dot, its name, and a **Default** badge when it is a
+  default role. Selecting one opens it. With no roles yet it reads *No roles
+  created yet.*
+- **Create Role** (top of the page) — opens *Create Dashboard Role* at the
+  side. Give the role a **Name** (up to 32 characters) and a **Color** and press
+  **Create**: it has no permissions yet and is selected for you to fill in. A
+  name already used by another role in the server is rejected. A server is
+  capped at 25 dashboard roles; past that, creation fails with *Role limit
+  reached (max 25)*.
+- **Quick Add from Preset** (in the same panel) — creates a role with a fixed
+  name, colour and permission set in one click. **Moderator** holds every
+  Moderation permission plus View Logs, Manage Config for logging, View and
+  Manage Tickets, Manage Suggestions, and View Events for security. **Content
   Manager** holds everything under Welcome, Leveling, Starboard and
   Suggestions, plus all Role Panels, Scheduled Messages and Custom Commands
   permissions. **Full Admin** holds every permission there is. **Viewer**
   holds every view permission across all modules and no manage permissions.
   A preset whose permissions exceed your own is refused. A preset role is
   never created as a default role.
-- **Create Role** (top right) — opens *Create Dashboard Role*, which asks for
-  a **Name** (up to 32 characters) and a **Color**. The role is created with
-  no permissions at all and is selected in the editor for you to fill in. A
-  name already used by another role in the server is rejected. A server is
-  capped at 25 dashboard roles; past that, creation fails with *Role limit
-  reached (max 25)*.
 
-### Role editor
+With **View Roles** but not **Manage Roles** you can read every role, greyed
+out, and see who has it. The buttons that change something are not shown.
+
+### A role
+
+A role has two tabs, **Permissions** and **Members**.
 
 - **Role Name** — up to 32 characters, and unique within the server.
 - **Color** — the dot shown beside the role in the list. Presets come with
@@ -135,30 +135,31 @@ access to every module regardless of the roles that exist.
 - **Default role** — when on, the role's permissions are added to every
   admin in the server, including admins who are already assigned to another
   role. When off, the role reaches only the members added to it.
-- **Permissions** — a scrollable list grouped by module: Dashboard,
+- **The permissions** — one row per module: Dashboard,
   Moderation, Actions, Logging, Welcome, Leveling, Tickets, Giveaways,
   Starboard, Suggestions, Role Panels, Temp Voice, Security, Scheduled
   Messages and Custom Commands. Ticking an individual entry — for example
   *View Cases* — grants that one permission.
-  Ticking the checkbox beside a **module heading** grants the whole module at
-  once, including anything added to it later, and the module gets an **All**
-  badge. Unticking the heading clears the module. Every box shows what the role
+  Ticking the checkbox beside a **module's name** grants the whole module at
+  once, including anything added to it later; unticking it clears the module. A
+  dash in that box means the role has only part of the module. Every box shows what the role
   really grants, so **Full Admin** has them all ticked. Unticking one box of a
   role that holds a whole module, or everything, keeps the rest as individual
   picks.
   A role holds at most 100 entries. Unless you own the server, permissions you
   do not hold yourself are greyed out.
-- **Members** — who holds this role, with who added them and when. **Add a
+- **Members** tab — who holds this role, with who added them and when. **Add a
   member** searches your server by name; the button beside a member takes the
   role away, and the toast that follows offers **Undo**. Both take effect
-  immediately, without **Save Changes**. Unless you own the server, you cannot
+  immediately, without **Save**. Unless you own the server, you cannot
   add yourself, or add anyone to a role that grants more than you hold.
-- **Save Changes** — writes the name, colour, default flag and permission set
-  together. It stays greyed out until you change something, and the new
-  permissions take effect immediately for everyone the role covers, without a
-  sign-out. A failure — a duplicate name, or a permission beyond your own —
-  is reported as a toast and nothing is saved.
-- **Delete** (the bin icon, top right of the editor) — asks *Delete role
+- **Save** and **Discard changes** — appear at the bottom once you change
+  something. Save writes the name, colour, default flag and permissions
+  together, and they take effect immediately for everyone the role covers,
+  without a sign-out. A failure — a duplicate name, or a permission beyond your
+  own — is reported as a toast and nothing is saved. Opening another role with
+  unsaved changes asks first.
+- **Delete** (the bin, beside the role's name) — asks *Delete role
   "&lt;name&gt;"?* and warns that this removes the role and unassigns all
   members. It does exactly that: everyone assigned to the role loses it, and
   each unassignment is recorded in the audit log alongside the deletion.
@@ -168,8 +169,8 @@ access to every module regardless of the roles that exist.
 
 - **The table** — one row per recorded change, with **User** (who made it),
   **Action** (the change, written as a key such as `dashboard.roles.create`),
-  **Target** (what it applied to, shown as a type badge and an ID), and
-  **When**. Role creation, role edits, role deletion, assigning and
+  **Target** (what it applied to: its type, and its name or ID), and **When**.
+  On a phone the target is left out. Role creation, role edits, role deletion, assigning and
   unassigning members, per-member permission changes, dashboard settings
   changes, deleted cases and warnings, and lifted lockdowns are all recorded
   here.
