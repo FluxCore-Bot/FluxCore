@@ -33,7 +33,11 @@
     "anyMember": "所有成员",
     "memberHint": "按名称搜索，或粘贴用户 ID 查找已离开的人。",
     "searchFailed": "无法搜索成员，请重试。",
-    "useId": "使用 ID {{id}}"
+    "useId": "使用 ID {{id}}",
+    "anyModerator": "所有管理员",
+    "to": "至",
+    "clear": "清除筛选",
+    "from": "从"
   },
   "pagination": {
     "previous": "上一页",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "编辑案例 #{{id}} 的原因",
     "placeholder": "输入新原因...",
-    "saving": "保存中..."
+    "saving": "保存中...",
+    "required": "请输入原因。",
+    "tooLong": "请将原因缩短至 {{max}} 个字符以内。",
+    "restored": "已恢复您未保存的更改。"
   },
   "editReason": "编辑原因",
   "deleteCase": "删除案例",
@@ -54,7 +61,8 @@
     "modLogChannel": "管理日志频道",
     "modLogChannelDesc": "记录管理操作的频道。",
     "loadFailed": "无法加载设置。",
-    "noAccess": "您没有查看或更改这些设置的权限。"
+    "noAccess": "您没有查看或更改这些设置的权限。",
+    "channelMissing": "此频道已不存在，请选择其他频道。"
   },
   "toast": {
     "caseDeleted": "案件已删除",
@@ -82,5 +90,17 @@
     "unbanFailed": "自动解封失败"
   },
   "details": "案例 #{{id}} 的详情",
-  "memberWarnings": "该成员的警告：{{total}}"
+  "memberWarnings": "该成员的警告：{{total}}",
+  "empty": {
+    "title": "暂无案例",
+    "desc": "管理团队使用 /ban, /tempban, /softban, /kick, /timeout 或 /note 后，案例会显示在这里。"
+  },
+  "problem": {
+    "gone": "此案例已不存在。",
+    "forbidden": "您没有更改案例的权限。",
+    "retry": "请稍后重试。"
+  },
+  "edited": "由 {{name}} 编辑",
+  "previousReason": "之前的原因",
+  "showCases": "显示 {{name}} 的所有案例"
 }

@@ -26,14 +26,18 @@
     "actions": "Mga Aksyon",
     "noCases": "Walang nahanap na kaso.",
     "noReason": "Walang dahilan",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Walang kasong tumutugma sa iyong mga filter"
   },
   "filter": {
     "allActions": "Lahat ng Aksyon",
     "anyMember": "Lahat ng miyembro",
     "memberHint": "Maghanap ayon sa pangalan, o mag-paste ng user ID para mahanap ang taong umalis na.",
     "searchFailed": "Hindi makapaghanap ng mga miyembro. Subukan muli.",
-    "useId": "Gamitin ang ID {{id}}"
+    "useId": "Gamitin ang ID {{id}}",
+    "anyModerator": "Lahat ng moderator",
+    "to": "Hanggang",
+    "clear": "I-clear ang mga filter",
+    "from": "Mula"
   },
   "pagination": {
     "previous": "Nakaraan",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "I-edit ang Dahilan ng Kaso #{{id}}",
     "placeholder": "Mag-enter ng bagong dahilan...",
-    "saving": "Sino-save..."
+    "saving": "Sino-save...",
+    "required": "Maglagay ng dahilan.",
+    "tooLong": "Paikliin ang dahilan sa {{max}} character o mas kaunti.",
+    "restored": "Naibalik ang mga hindi mo na-save na pagbabago."
   },
   "editReason": "I-edit ang dahilan",
   "deleteCase": "Burahin ang kaso",
@@ -54,13 +61,14 @@
     "modLogChannel": "Channel ng Mod Log",
     "modLogChannelDesc": "Channel kung saan nilo-log ang mga aksyon ng moderasyon.",
     "loadFailed": "Hindi ma-load ang mga setting.",
-    "noAccess": "Wala kang pahintulot na tingnan o baguhin ang mga setting na ito."
+    "noAccess": "Wala kang pahintulot na tingnan o baguhin ang mga setting na ito.",
+    "channelMissing": "Wala na ang channel na ito. Pumili ng iba."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Nabura ang kaso",
+    "caseUpdated": "Na-update ang kaso",
+    "deleteFailed": "Hindi nabura ang kaso",
+    "updateFailed": "Hindi na-update ang kaso",
     "settingFailed": "Hindi na-update ang setting"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Nabigo ang awtomatikong pag-unban"
   },
   "details": "Mga detalye ng kaso #{{id}}",
-  "memberWarnings": "Mga babala para sa miyembrong ito: {{total}}"
+  "memberWarnings": "Mga babala para sa miyembrong ito: {{total}}",
+  "empty": {
+    "title": "Wala pang kaso",
+    "desc": "Lumalabas dito ang mga kaso kapag gumamit ang staff ng /ban, /tempban, /softban, /kick, /timeout o /note."
+  },
+  "problem": {
+    "gone": "Wala na ang kasong ito.",
+    "forbidden": "Wala kang pahintulot na baguhin ang mga kaso.",
+    "retry": "Subukan muli mamaya."
+  },
+  "edited": "In-edit ni {{name}}",
+  "previousReason": "Nakaraang dahilan",
+  "showCases": "Ipakita ang lahat ng kaso ni {{name}}"
 }

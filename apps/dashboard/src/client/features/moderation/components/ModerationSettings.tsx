@@ -6,13 +6,8 @@ import { ApiError } from "../../../shared/lib/client";
 import type { ModSettings } from "../../../shared/lib/schemas";
 import { Alert } from "../../../shared/ui/alert";
 import { Button } from "../../../shared/ui/button";
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from "../../../shared/ui/select";
+import { DiscordSelect } from "../../../shared/ui/discord-select";
+import { Label } from "../../../shared/ui/label";
 import { Skeleton } from "../../../shared/ui/skeleton";
 import { Switch } from "../../../shared/ui/switch";
 import { useModSettings, useUpdateModSettings } from "../hooks/useModeration";
@@ -59,7 +54,11 @@ function SettingsForm({ guildId, settings }: { guildId: string; settings: ModSet
   const { t } = useTranslation("moderation");
   const { data: channels } = useChannels(guildId);
   const updateSettings = useUpdateModSettings(guildId);
-  const textChannels = channels?.filter((c) => c.type === 0) ?? [];
+  // Deleted in Discord since it was picked: nothing can be posted there.
+  const missing =
+    settings.modLogChannelId !== null &&
+    channels !== undefined &&
+    !channels.some((c) => c.id === settings.modLogChannelId);
 
   const save = (change: Partial<Omit<ModSettings, "guildId">>) =>
     updateSettings.mutate(change, {
@@ -87,30 +86,30 @@ function SettingsForm({ guildId, settings }: { guildId: string; settings: ModSet
 
         {/* Mod Log Channel */}
         <div>
-          <p id="mod-log-label" className="mb-2 font-medium">{t("settings.modLogChannel")}</p>
+          <Label htmlFor="mod-log-channel" className="mb-2 font-body text-base font-medium text-text">
+            {t("settings.modLogChannel")}
+          </Label>
           <p id="mod-log-desc" className="mb-3 text-sm text-text-muted">
             {t("settings.modLogChannelDesc")}
           </p>
-          <Select
-            value={settings.modLogChannelId ?? "none"}
-            onValueChange={(value) => save({ modLogChannelId: value === "none" ? null : value })}
-          >
-            <SelectTrigger
-              aria-labelledby="mod-log-label"
-              aria-describedby="mod-log-desc"
-              className="w-full sm:w-64"
-            >
-              <SelectValue placeholder={t("common:labels.none")} />
-            </SelectTrigger>
-            <SelectContent>
-              <SelectItem value="none">{t("common:labels.none")}</SelectItem>
-              {textChannels.map((ch) => (
-                <SelectItem key={ch.id} value={ch.id}>
-                  #{ch.name}
-                </SelectItem>
-              ))}
-            </SelectContent>
-          </Select>
+          <DiscordSelect
+            id="mod-log-channel"
+            guildId={guildId}
+            type="text"
+            value={settings.modLogChannelId}
+            onValueChange={(modLogChannelId) => save({ modLogChannelId })}
+            placeholder={t("common:form.selectChannel")}
+            allowNone
+            noneLabel={t("common:labels.none")}
+            describedBy={missing ? "mod-log-missing" : "mod-log-desc"}
+            invalid={missing}
+            className="sm:w-64"
+          />
+          {missing && (
+            <p id="mod-log-missing" className="mt-2 text-sm text-danger">
+              {t("settings.channelMissing")}
+            </p>
+          )}
         </div>
       </div>
     </div>

@@ -28,6 +28,7 @@ vi.mock("@fluxcore/systems/moderation/dm", () => ({
 
 // Mock constants
 vi.mock("@fluxcore/systems/moderation/constants", () => ({
+  MAX_REASON_LENGTH: 500,
   DURATION_PRESETS: {
     "1h": 3600,
     "6h": 21600,

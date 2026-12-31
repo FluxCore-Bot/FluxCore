@@ -19,6 +19,12 @@ vi.mock("../../../../src/client/shared/hooks/useRoles", () => ({
   useRoles: () => ({ data: [], isLoading: false, isError: false }),
 }));
 
+vi.mock("react-i18next", () => ({
+  useTranslation: () => ({
+    t: (k: string) => ({ "common:actions.search": "Search..." })[k] ?? k,
+  }),
+}));
+
 import { DiscordSelect } from "../../../../src/client/shared/ui/discord-select";
 
 // Radix popover/scroll-area need ResizeObserver, which jsdom lacks.

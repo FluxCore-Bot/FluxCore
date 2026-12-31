@@ -26,14 +26,18 @@
     "actions": "Radnje",
     "noCases": "Nisu pronadeni slucajevi.",
     "noReason": "Bez razloga",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Nijedan slučaj ne odgovara vašim filtrima"
   },
   "filter": {
     "allActions": "Sve radnje",
     "anyMember": "Svi članovi",
     "memberHint": "Pretražite po imenu ili zalijepite ID korisnika da pronađete nekoga tko je otišao.",
     "searchFailed": "Pretraživanje članova nije uspjelo. Pokušajte ponovo.",
-    "useId": "Koristi ID {{id}}"
+    "useId": "Koristi ID {{id}}",
+    "anyModerator": "Svi moderatori",
+    "to": "Do",
+    "clear": "Očisti filtre",
+    "from": "Od"
   },
   "pagination": {
     "previous": "Prethodna",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Uredi razlog slucaja #{{id}}",
     "placeholder": "Unesite novi razlog...",
-    "saving": "Spremanje..."
+    "saving": "Spremanje...",
+    "required": "Unesite razlog.",
+    "tooLong": "Skratite razlog na najviše {{max}} znakova.",
+    "restored": "Vaše nespremljene promjene su vraćene."
   },
   "editReason": "Uredi razlog",
   "deleteCase": "Obrisi slucaj",
@@ -54,13 +61,14 @@
     "modLogChannel": "Kanal za moderacijske zapise",
     "modLogChannelDesc": "Kanal u koji se zapisuju moderacijske radnje.",
     "loadFailed": "Postavke se nisu mogle učitati.",
-    "noAccess": "Nemate dopuštenje za pregled ili promjenu ovih postavki."
+    "noAccess": "Nemate dopuštenje za pregled ili promjenu ovih postavki.",
+    "channelMissing": "Ovaj kanal više ne postoji. Odaberite drugi."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Slučaj obrisan",
+    "caseUpdated": "Slučaj ažuriran",
+    "deleteFailed": "Brisanje slučaja nije uspjelo",
+    "updateFailed": "Ažuriranje slučaja nije uspjelo",
     "settingFailed": "Azuriranje postavke nije uspjelo"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Automatsko ukidanje nije uspjelo"
   },
   "details": "Detalji slučaja #{{id}}",
-  "memberWarnings": "Upozorenja za ovog člana: {{total}}"
+  "memberWarnings": "Upozorenja za ovog člana: {{total}}",
+  "empty": {
+    "title": "Još nema slučajeva",
+    "desc": "Slučajevi se pojavljuju ovdje kada tim koristi /ban, /tempban, /softban, /kick, /timeout ili /note."
+  },
+  "problem": {
+    "gone": "Ovaj slučaj više ne postoji.",
+    "forbidden": "Nemate dopuštenje za promjenu slučajeva.",
+    "retry": "Pokušajte ponovo za trenutak."
+  },
+  "edited": "Uredio/la {{name}}",
+  "previousReason": "Prethodni razlog",
+  "showCases": "Prikaži sve slučajeve: {{name}}"
 }

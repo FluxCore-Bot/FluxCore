@@ -32,6 +32,9 @@
 
   /* ── Accent & Brand ── */
   --color-accent: #a3a6ff;
+  /* The design system's name for the accent. Without it, `border-primary` and
+   * friends silently produce no colour: borders fall back to near-white. */
+  --color-primary: #a3a6ff;
   /*
    * Despite the name, this is the ON-ACCENT foreground — the text/icon colour
    * that sits on a --color-accent fill (6.08:1, AA). It is not a hover state.
@@ -52,6 +55,8 @@
 
   /* ── Semantic ── */
   --color-danger: #ff6e84;
+  /* Text on a --color-danger fill (6.4:1). White is only 2.69:1 there. */
+  --color-on-danger: #3d000f;
   --color-danger-hover: #d73357;
   --color-danger-container: #a70138;
   --color-danger-container-text: #ffb2b9;

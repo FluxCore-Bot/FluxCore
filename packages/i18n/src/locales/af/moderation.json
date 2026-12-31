@@ -26,14 +26,18 @@
     "actions": "Aksies",
     "noCases": "Geen sake gevind nie.",
     "noReason": "Geen rede",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Geen moderasiesake pas by jou filters nie"
   },
   "filter": {
     "allActions": "Alle Aksies",
     "anyMember": "Alle lede",
     "memberHint": "Soek op naam, of plak 'n gebruiker-ID om iemand te vind wat die bediener verlaat het.",
     "searchFailed": "Kon nie lede soek nie. Probeer weer.",
-    "useId": "Gebruik ID {{id}}"
+    "useId": "Gebruik ID {{id}}",
+    "anyModerator": "Alle moderators",
+    "to": "Tot",
+    "clear": "Vee filters uit",
+    "from": "Van"
   },
   "pagination": {
     "previous": "Vorige",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Wysig Saak #{{id}} Rede",
     "placeholder": "Voer nuwe rede in...",
-    "saving": "Stoor..."
+    "saving": "Stoor...",
+    "required": "Voer 'n rede in.",
+    "tooLong": "Verkort die rede tot hoogstens {{max}} karakters.",
+    "restored": "Jou ongestoorde veranderinge is herstel."
   },
   "editReason": "Wysig rede",
   "deleteCase": "Verwyder saak",
@@ -54,13 +61,14 @@
     "modLogChannel": "Moderering-logkanaal",
     "modLogChannelDesc": "Kanaal waar modereringsaksies gelogboek word.",
     "loadFailed": "Instellings kon nie gelaai word nie.",
-    "noAccess": "Jy het nie toestemming om hierdie instellings te sien of te verander nie."
+    "noAccess": "Jy het nie toestemming om hierdie instellings te sien of te verander nie.",
+    "channelMissing": "Hierdie kanaal bestaan nie meer nie. Kies 'n ander een."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Saak verwyder",
+    "caseUpdated": "Saak bygewerk",
+    "deleteFailed": "Kon nie saak verwyder nie",
+    "updateFailed": "Kon nie saak bywerk nie",
     "settingFailed": "Kon nie instelling bywerk nie"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Die outomatiese ontban het misluk"
   },
   "details": "Besonderhede van saak #{{id}}",
-  "memberWarnings": "Waarskuwings vir hierdie lid: {{total}}"
+  "memberWarnings": "Waarskuwings vir hierdie lid: {{total}}",
+  "empty": {
+    "title": "Nog geen sake nie",
+    "desc": "Sake verskyn hier wanneer personeel /ban, /tempban, /softban, /kick, /timeout of /note gebruik."
+  },
+  "problem": {
+    "gone": "Hierdie saak bestaan nie meer nie.",
+    "forbidden": "Jy het nie toestemming om sake te verander nie.",
+    "retry": "Probeer oor 'n oomblik weer."
+  },
+  "edited": "Gewysig deur {{name}}",
+  "previousReason": "Vorige rede",
+  "showCases": "Wys alle sake vir {{name}}"
 }

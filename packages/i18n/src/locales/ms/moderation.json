@@ -26,14 +26,18 @@
     "actions": "Tindakan",
     "noCases": "Tiada kes ditemui.",
     "noReason": "Tiada sebab",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Tiada kes yang sepadan dengan penapis anda"
   },
   "filter": {
     "allActions": "Semua Tindakan",
     "anyMember": "Semua ahli",
     "memberHint": "Cari mengikut nama, atau tampal ID pengguna untuk mencari seseorang yang telah keluar.",
     "searchFailed": "Tidak dapat mencari ahli. Cuba semula.",
-    "useId": "Gunakan ID {{id}}"
+    "useId": "Gunakan ID {{id}}",
+    "anyModerator": "Semua moderator",
+    "to": "Hingga",
+    "clear": "Kosongkan penapis",
+    "from": "Dari"
   },
   "pagination": {
     "previous": "Sebelumnya",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Edit Sebab Kes #{{id}}",
     "placeholder": "Masukkan sebab baru...",
-    "saving": "Menyimpan..."
+    "saving": "Menyimpan...",
+    "required": "Masukkan sebab.",
+    "tooLong": "Pendekkan sebab kepada {{max}} aksara atau kurang.",
+    "restored": "Perubahan anda yang belum disimpan telah dipulihkan."
   },
   "editReason": "Edit sebab",
   "deleteCase": "Padam kes",
@@ -54,13 +61,14 @@
     "modLogChannel": "Saluran Log Moderasi",
     "modLogChannelDesc": "Saluran di mana tindakan moderasi direkodkan.",
     "loadFailed": "Tetapan tidak dapat dimuatkan.",
-    "noAccess": "Anda tidak mempunyai kebenaran untuk melihat atau mengubah tetapan ini."
+    "noAccess": "Anda tidak mempunyai kebenaran untuk melihat atau mengubah tetapan ini.",
+    "channelMissing": "Saluran ini tidak lagi wujud. Pilih yang lain."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Kes dipadam",
+    "caseUpdated": "Kes dikemas kini",
+    "deleteFailed": "Gagal memadam kes",
+    "updateFailed": "Gagal mengemas kini kes",
     "settingFailed": "Gagal mengemaskini tetapan"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Nyahsekat automatik gagal"
   },
   "details": "Butiran kes #{{id}}",
-  "memberWarnings": "Amaran untuk ahli ini: {{total}}"
+  "memberWarnings": "Amaran untuk ahli ini: {{total}}",
+  "empty": {
+    "title": "Belum ada kes",
+    "desc": "Kes muncul di sini apabila staf menggunakan /ban, /tempban, /softban, /kick, /timeout atau /note."
+  },
+  "problem": {
+    "gone": "Kes ini tidak lagi wujud.",
+    "forbidden": "Anda tidak mempunyai kebenaran untuk mengubah kes.",
+    "retry": "Cuba semula sebentar lagi."
+  },
+  "edited": "Disunting oleh {{name}}",
+  "previousReason": "Sebab sebelumnya",
+  "showCases": "Tunjukkan semua kes {{name}}"
 }

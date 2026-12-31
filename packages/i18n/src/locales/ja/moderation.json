@@ -33,7 +33,11 @@
     "anyMember": "すべてのメンバー",
     "memberHint": "名前で検索するか、退出した人を探す場合はユーザーIDを貼り付けてください。",
     "searchFailed": "メンバーを検索できませんでした。もう一度お試しください。",
-    "useId": "ID {{id}} を使用"
+    "useId": "ID {{id}} を使用",
+    "anyModerator": "すべてのモデレーター",
+    "to": "終了日",
+    "clear": "フィルターをクリア",
+    "from": "開始日"
   },
   "pagination": {
     "previous": "前へ",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "ケース #{{id}} の理由を編集",
     "placeholder": "新しい理由を入力...",
-    "saving": "保存中..."
+    "saving": "保存中...",
+    "required": "理由を入力してください。",
+    "tooLong": "理由を{{max}}文字以内に短くしてください。",
+    "restored": "保存していない変更を復元しました。"
   },
   "editReason": "理由を編集",
   "deleteCase": "ケースを削除",
@@ -54,7 +61,8 @@
     "modLogChannel": "モデレーションログチャンネル",
     "modLogChannelDesc": "モデレーションアクションが記録されるチャンネル。",
     "loadFailed": "設定を読み込めませんでした。",
-    "noAccess": "この設定を表示または変更する権限がありません。"
+    "noAccess": "この設定を表示または変更する権限がありません。",
+    "channelMissing": "このチャンネルはもう存在しません。別のチャンネルを選んでください。"
   },
   "toast": {
     "caseDeleted": "ケースを削除しました",
@@ -82,5 +90,17 @@
     "unbanFailed": "自動解除に失敗しました"
   },
   "details": "ケース #{{id}} の詳細",
-  "memberWarnings": "このメンバーの警告：{{total}}"
+  "memberWarnings": "このメンバーの警告：{{total}}",
+  "empty": {
+    "title": "ケースはまだありません",
+    "desc": "スタッフが /ban, /tempban, /softban, /kick, /timeout または /note を使うと、ここにケースが表示されます。"
+  },
+  "problem": {
+    "gone": "このケースはもう存在しません。",
+    "forbidden": "ケースを変更する権限がありません。",
+    "retry": "しばらくしてからもう一度お試しください。"
+  },
+  "edited": "{{name}} が編集",
+  "previousReason": "以前の理由",
+  "showCases": "{{name}} のすべてのケースを表示"
 }

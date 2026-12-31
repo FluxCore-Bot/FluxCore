@@ -26,14 +26,18 @@
     "actions": "কার্যকলাপ",
     "noCases": "কোনো কেস পাওয়া যায়নি।",
     "noReason": "কোনো কারণ নেই",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "আপনার ফিল্টারের সাথে কোনো কেস মেলেনি"
   },
   "filter": {
     "allActions": "সব কার্যকলাপ",
     "anyMember": "সব সদস্য",
     "memberHint": "নাম দিয়ে খুঁজুন, অথবা সার্ভার ছেড়ে যাওয়া কাউকে খুঁজতে ব্যবহারকারীর আইডি পেস্ট করুন।",
     "searchFailed": "সদস্য খোঁজা যায়নি। আবার চেষ্টা করুন।",
-    "useId": "আইডি {{id}} ব্যবহার করুন"
+    "useId": "আইডি {{id}} ব্যবহার করুন",
+    "anyModerator": "সব মডারেটর",
+    "to": "পর্যন্ত",
+    "clear": "ফিল্টার মুছুন",
+    "from": "থেকে"
   },
   "pagination": {
     "previous": "আগের",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "কেস #{{id}} এর কারণ সম্পাদনা করুন",
     "placeholder": "নতুন কারণ লিখুন...",
-    "saving": "সংরক্ষণ হচ্ছে..."
+    "saving": "সংরক্ষণ হচ্ছে...",
+    "required": "একটি কারণ লিখুন।",
+    "tooLong": "কারণটি সর্বোচ্চ {{max}} অক্ষরে সংক্ষিপ্ত করুন।",
+    "restored": "আপনার অসংরক্ষিত পরিবর্তন ফিরিয়ে আনা হয়েছে।"
   },
   "editReason": "কারণ সম্পাদনা করুন",
   "deleteCase": "কেস মুছুন",
@@ -54,13 +61,14 @@
     "modLogChannel": "মড লগ চ্যানেল",
     "modLogChannelDesc": "যে চ্যানেলে মডারেশন কার্যকলাপ লগ করা হয়।",
     "loadFailed": "সেটিংস লোড করা যায়নি।",
-    "noAccess": "আপনার এই সেটিংস দেখার বা পরিবর্তন করার অনুমতি নেই।"
+    "noAccess": "আপনার এই সেটিংস দেখার বা পরিবর্তন করার অনুমতি নেই।",
+    "channelMissing": "এই চ্যানেলটি আর নেই। অন্য একটি বেছে নিন।"
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "কেস মুছে ফেলা হয়েছে",
+    "caseUpdated": "কেস আপডেট হয়েছে",
+    "deleteFailed": "কেস মোছা যায়নি",
+    "updateFailed": "কেস আপডেট করা যায়নি",
     "settingFailed": "সেটিং আপডেট ব্যর্থ"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "স্বয়ংক্রিয়ভাবে নিষেধাজ্ঞা তোলা ব্যর্থ হয়েছে"
   },
   "details": "কেস #{{id}}-এর বিবরণ",
-  "memberWarnings": "এই সদস্যের সতর্কতা: {{total}}"
+  "memberWarnings": "এই সদস্যের সতর্কতা: {{total}}",
+  "empty": {
+    "title": "এখনও কোনো কেস নেই",
+    "desc": "স্টাফ /ban, /tempban, /softban, /kick, /timeout বা /note ব্যবহার করলে কেসগুলো এখানে দেখা যায়।"
+  },
+  "problem": {
+    "gone": "এই কেসটি আর নেই।",
+    "forbidden": "আপনার কেস পরিবর্তন করার অনুমতি নেই।",
+    "retry": "কিছুক্ষণ পরে আবার চেষ্টা করুন।"
+  },
+  "edited": "{{name}} সম্পাদনা করেছেন",
+  "previousReason": "আগের কারণ",
+  "showCases": "{{name}}-এর সব কেস দেখান"
 }

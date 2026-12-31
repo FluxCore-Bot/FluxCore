@@ -8,23 +8,24 @@ import type { ModCase } from "../../../../src/client/shared/lib/schemas";
 
 vi.mock("react-i18next", () => ({
   useTranslation: () => ({
-    t: (k: string, o?: { id?: number | string; total?: number | string }) => {
-      const value = o?.id ?? o?.total;
+    t: (k: string, o?: { id?: number | string; total?: number | string; name?: string }) => {
+      const value = o?.id ?? o?.total ?? o?.name;
       return value === undefined ? k : `${k}#${value}`;
     },
     i18n: { language: "en" },
   }),
 }));
-vi.mock("@tanstack/react-router", () => ({
-  useParams: () => ({ guildId: "g1" }),
-  Link: ({ to, search, children }: { to: string; search: { user: string }; children: React.ReactNode }) => (
-    <a href={`${to}?user=${search.user}`}>{children}</a>
-  ),
-}));
-
 const toast = vi.hoisted(() => ({ success: vi.fn(), error: vi.fn() }));
 vi.mock("sonner", () => ({ toast }));
 
+import {
+  createMemoryHistory,
+  createRootRoute,
+  createRoute,
+  createRouter,
+  RouterProvider,
+} from "@tanstack/react-router";
+import { parseCaseSearch } from "../../../../src/client/features/moderation/lib/caseSearch";
 import { ModerationPage } from "../../../../src/client/routes/guild/$guildId/moderation";
 
 function makeCase(overrides: Partial<ModCase> = {}): ModCase {
@@ -40,6 +41,7 @@ function makeCase(overrides: Partial<ModCase> = {}): ModCase {
     active: true,
     createdAt: "2026-12-30T10:00:00.000Z",
     unbanFailedAt: null,
+    edits: [],
     ...overrides,
   };
 }
@@ -93,13 +95,30 @@ afterEach(() => {
   vi.unstubAllGlobals();
 });
 
-function renderPage() {
+function renderPage(query = "") {
   const client = new QueryClient({ defaultOptions: { queries: { retryDelay: 0 } } });
-  return render(
+  const rootRoute = createRootRoute();
+  const guildRoute = createRoute({ getParentRoute: () => rootRoute, path: "/guild/$guildId" });
+  const router = createRouter({
+    routeTree: rootRoute.addChildren([
+      guildRoute.addChildren([
+        createRoute({
+          getParentRoute: () => guildRoute,
+          path: "/moderation",
+          validateSearch: parseCaseSearch,
+          component: ModerationPage,
+        }),
+        createRoute({ getParentRoute: () => guildRoute, path: "/warnings" }),
+      ]),
+    ]),
+    history: createMemoryHistory({ initialEntries: [`/guild/g1/moderation${query}`] }),
+  });
+  render(
     <QueryClientProvider client={client}>
-      <ModerationPage />
+      <RouterProvider<typeof router> router={router} />
     </QueryClientProvider>,
   );
+  return router;
 }
 
 const statCard = (label: string) => screen.getByText(label).parentElement;
@@ -114,6 +133,7 @@ describe("ModerationPage cases", () => {
 
   it("shows server-wide totals, not counts of the visible page", async () => {
     renderPage();
+    await screen.findByText("stats.activeTempbans");
     await waitFor(() => expect(statCard("stats.activeTempbans")).toHaveTextContent("7"));
     expect(statCard("stats.totalCases")).toHaveTextContent("47");
     expect(statCard("stats.last24h")).toHaveTextContent("5");
@@ -197,20 +217,20 @@ describe("ModerationPage deletion", () => {
 
 describe("ModerationPage settings", () => {
   it("shows the server's real values", async () => {
-    renderPage();
+    renderPage("?tab=settings");
     expect(await screen.findByRole("switch", { name: "settings.dmOnPunishment" })).toBeChecked();
   });
 
   it("shows no invented values when access is refused", async () => {
     replies["GET /mod-settings"] = fail(403);
-    renderPage();
+    renderPage("?tab=settings");
     expect(await screen.findByText("settings.noAccess")).toBeInTheDocument();
     expect(screen.queryByRole("switch")).not.toBeInTheDocument();
   });
 
   it("offers a retry when settings fail to load", async () => {
     replies["GET /mod-settings"] = fail(500);
-    renderPage();
+    renderPage("?tab=settings");
     expect(await screen.findByText("settings.loadFailed")).toBeInTheDocument();
     expect(screen.queryByRole("switch")).not.toBeInTheDocument();
     replies["GET /mod-settings"] = ok({ guildId: "g1", dmOnPunishment: false, modLogChannelId: null });
@@ -220,7 +240,7 @@ describe("ModerationPage settings", () => {
 
   it("says so when a change is not saved", async () => {
     replies["PUT /mod-settings"] = fail(500);
-    renderPage();
+    renderPage("?tab=settings");
     const toggle = await screen.findByRole("switch");
     await userEvent.click(toggle);
     await waitFor(() => expect(toast.error).toHaveBeenCalledWith("toast.settingFailed"));
@@ -290,8 +310,8 @@ describe("ModerationPage member filter", () => {
   const caseRequests = () => requests.filter((r) => r.includes("/cases?"));
   async function openFilter() {
     await screen.findByText("#1281");
-    await userEvent.click(screen.getByRole("button", { name: /^common:labels.member/ }));
-    return screen.findByRole("textbox", { name: "common:form.search" });
+    await userEvent.click(screen.getByRole("button", { name: /^common:labels.member:/ }));
+    return screen.findByRole("textbox", { name: "common:actions.search" });
   }
 
   it("finds a member by name and links to their warnings", async () => {
@@ -307,7 +327,7 @@ describe("ModerationPage member filter", () => {
     await userEvent.click(await screen.findByRole("button", { name: /Ada\s*@ada/ }));
     await waitFor(() => expect(caseRequests().at(-1)).toContain(`userId=${TARGET}`));
     const link = await screen.findByRole("link", { name: "memberWarnings#3" });
-    expect(link).toHaveAttribute("href", expect.stringContaining(`user=${TARGET}`));
+    expect(link).toHaveAttribute("href", expect.stringContaining(TARGET));
   });
 
   it("accepts a pasted id or mention for someone who has left", async () => {
@@ -321,7 +341,7 @@ describe("ModerationPage member filter", () => {
     renderPage();
     await userEvent.type(await openFilter(), `${TARGET}{Enter}`);
     await userEvent.click(await screen.findByRole("button", { name: "common:form.removeItem" }));
-    expect(screen.getByRole("button", { name: /filter.anyMember/ })).toBeInTheDocument();
+    expect(await screen.findByRole("button", { name: /filter.anyMember$/ })).toBeInTheDocument();
     expect(screen.queryByRole("link")).not.toBeInTheDocument();
   });
 
@@ -331,5 +351,172 @@ describe("ModerationPage member filter", () => {
     await userEvent.type(await openFilter(), `${TARGET}{Enter}`);
     await waitFor(() => expect(caseRequests().at(-1)).toContain(`userId=${TARGET}`));
     expect(screen.queryByRole("link")).not.toBeInTheDocument();
+  });
+});
+
+describe("ModerationPage state in the URL", () => {
+  const lastCases = () => requests.filter((r) => r.includes("/cases?")).at(-1) ?? "";
+
+  it("restores filters, order and page from a shared link", async () => {
+    renderPage(`?user=%22${TARGET}%22&moderator=%22${MODERATOR}%22&action=ban&from=2026-12-26&to=2026-12-27&order=asc&page=3`);
+    await screen.findByText("#1281");
+    const query = new URLSearchParams(lastCases().split("?")[1]);
+    expect(Object.fromEntries(query)).toMatchObject({
+      userId: TARGET,
+      moderatorId: MODERATOR,
+      action: "ban",
+      order: "asc",
+      page: "3",
+      from: new Date(2026, 11, 26).toISOString(),
+      to: new Date(2026, 11, 28).toISOString(),
+    });
+  });
+
+  it("keeps the page in the URL, and drops it when a filter changes", async () => {
+    const router = renderPage();
+    await userEvent.click(await screen.findByRole("button", { name: "pagination.next" }));
+    await waitFor(() => expect(router.state.location.search).toMatchObject({ page: 2 }));
+    await userEvent.click(screen.getByRole("button", { name: `showCases#${TARGET}` }));
+    await waitFor(() => expect(router.state.location.search).toMatchObject({ user: TARGET }));
+    expect(router.state.location.search.page).toBeUndefined();
+  });
+
+  it("steps back when the page is past the end of the list", async () => {
+    replies["GET /cases"] = ok({ cases: [], total: 11 });
+    const router = renderPage("?page=5");
+    await waitFor(() => expect(router.state.location.search).toMatchObject({ page: 2 }));
+  });
+
+  it("sorts by date from the column header", async () => {
+    renderPage();
+    const header = await screen.findByRole("columnheader", { name: "table.date" });
+    expect(header).toHaveAttribute("aria-sort", "descending");
+    await userEvent.click(within(header).getByRole("button"));
+    await waitFor(() => expect(lastCases()).toContain("order=asc"));
+  });
+});
+
+describe("ModerationPage empty states", () => {
+  beforeEach(() => {
+    replies["GET /cases"] = ok({ cases: [], total: 0 });
+  });
+
+  it("explains where cases come from on a new server", async () => {
+    renderPage();
+    expect(await screen.findByText("empty.title")).toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "filter.clear" })).not.toBeInTheDocument();
+  });
+
+  it("offers to clear filters that match nothing", async () => {
+    const router = renderPage("?action=ban");
+    expect(await screen.findByText("table.noCasesDesc")).toBeInTheDocument();
+    await userEvent.click(screen.getAllByRole("button", { name: "filter.clear" })[0]);
+    expect(await screen.findByText("empty.title")).toBeInTheDocument();
+    expect(router.state.location.search.action).toBeUndefined();
+  });
+});
+
+describe("ModerationPage editing", () => {
+  const openEdit = async () => {
+    const button = await screen.findByRole("button", { name: "editReason #1281" });
+    await userEvent.click(button);
+    return { button, field: await screen.findByRole("textbox", { name: "table.reason" }) };
+  };
+  const save = () => screen.getByRole("button", { name: "common:actions.save" });
+
+  it("saves a trimmed correction and returns focus to its button", async () => {
+    replies["PUT /cases/1281"] = ok(makeCase());
+    renderPage();
+    const { button, field } = await openEdit();
+    expect(save()).toBeDisabled();
+    await userEvent.type(field, " again ");
+    await userEvent.click(save());
+    await waitFor(() => expect(toast.success).toHaveBeenCalledWith("toast.caseUpdated"));
+    await waitFor(() => expect(button).toHaveFocus());
+  });
+
+  it("explains why an empty or oversized reason cannot be saved", async () => {
+    renderPage();
+    const { field } = await openEdit();
+    await userEvent.clear(field);
+    expect(screen.getByText("editDialog.required")).toBeInTheDocument();
+    expect(save()).toBeDisabled();
+    await userEvent.click(field);
+    await userEvent.paste("x".repeat(501));
+    expect(screen.getByText("editDialog.tooLong")).toBeInTheDocument();
+    expect(save()).toBeDisabled();
+  });
+
+  it("keeps the text after Esc, and discards it on Cancel", async () => {
+    renderPage();
+    const { field } = await openEdit();
+    await userEvent.type(field, "!");
+    await userEvent.keyboard("{Escape}");
+    await waitFor(() => expect(screen.queryByRole("dialog")).not.toBeInTheDocument());
+
+    expect((await openEdit()).field).toHaveValue("Raid account!");
+    expect(screen.getByText("editDialog.restored")).toBeInTheDocument();
+    await userEvent.click(screen.getByRole("button", { name: "common:actions.cancel" }));
+    await waitFor(() => expect(screen.queryByRole("dialog")).not.toBeInTheDocument());
+    expect((await openEdit()).field).toHaveValue("Raid account");
+  });
+
+  it.each([
+    [404, "problem.gone"],
+    [403, "problem.forbidden"],
+    [500, "problem.retry"],
+  ])("explains a %i in the reader's language and keeps the text", async (status, why) => {
+    replies["PUT /cases/1281"] = fail(status);
+    renderPage();
+    const { field } = await openEdit();
+    await userEvent.type(field, "!");
+    await userEvent.click(save());
+    await waitFor(() =>
+      expect(toast.error).toHaveBeenCalledWith("toast.updateFailed", { description: `#1281: ${why}` }),
+    );
+    expect(field).toHaveValue("Raid account!");
+  });
+
+  it("shows who changed a reason and what it said", async () => {
+    replies["GET /members"] = ok([ada, mod]);
+    replies["GET /cases"] = ok({
+      cases: [
+        makeCase({
+          edits: [{ id: 1, editorId: MODERATOR, previousReason: "Typo", createdAt: "2026-12-31T10:00:00.000Z" }],
+        }),
+      ],
+      total: 1,
+    });
+    renderPage();
+    await userEvent.click(await screen.findByRole("button", { name: "details#1281" }));
+    expect(await screen.findByText(/edited#Mo/)).toBeInTheDocument();
+    expect(screen.getByText("Typo")).toBeInTheDocument();
+  });
+});
+
+describe("ModerationPage layout", () => {
+  it("hides the settings tab from staff who cannot manage them", async () => {
+    replies["GET /my-permissions"] = permissions(["moderation.cases.*"]);
+    renderPage();
+    await screen.findByRole("button", { name: "deleteCase #1281" });
+    expect(screen.queryByRole("tab")).not.toBeInTheDocument();
+  });
+
+  it("stacks cases on narrow screens instead of a wide table", async () => {
+    vi.stubGlobal("matchMedia", () => ({
+      matches: true,
+      addEventListener: vi.fn(),
+      removeEventListener: vi.fn(),
+    }));
+    renderPage();
+    expect(await screen.findByRole("button", { name: "details#1281" })).toBeInTheDocument();
+    expect(screen.queryByRole("table")).not.toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "editReason #1281" })).toBeInTheDocument();
+  });
+
+  it("warns that the chosen log channel is gone", async () => {
+    replies["GET /mod-settings"] = ok({ guildId: "g1", dmOnPunishment: true, modLogChannelId: "9" });
+    renderPage("?tab=settings");
+    expect(await screen.findByText("settings.channelMissing")).toBeInTheDocument();
   });
 });

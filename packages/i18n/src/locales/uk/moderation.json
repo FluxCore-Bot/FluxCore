@@ -26,14 +26,18 @@
     "actions": "Дії",
     "noCases": "Випадків не знайдено.",
     "noReason": "Причина не вказана",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Жоден випадок не відповідає фільтрам"
   },
   "filter": {
     "allActions": "Всі дії",
     "anyMember": "Усі учасники",
     "memberHint": "Шукайте за ім'ям або вставте ID користувача, щоб знайти того, хто пішов.",
     "searchFailed": "Не вдалося знайти учасників. Спробуйте ще раз.",
-    "useId": "Використати ID {{id}}"
+    "useId": "Використати ID {{id}}",
+    "anyModerator": "Усі модератори",
+    "to": "До",
+    "clear": "Очистити фільтри",
+    "from": "Від"
   },
   "pagination": {
     "previous": "Назад",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Редагування причини випадку #{{id}}",
     "placeholder": "Введіть нову причину...",
-    "saving": "Збереження..."
+    "saving": "Збереження...",
+    "required": "Вкажіть причину.",
+    "tooLong": "Скоротіть причину до {{max}} символів або менше.",
+    "restored": "Незбережені зміни відновлено."
   },
   "editReason": "Редагувати причину",
   "deleteCase": "Видалити випадок",
@@ -54,13 +61,14 @@
     "modLogChannel": "Канал логу модерації",
     "modLogChannelDesc": "Канал, куди записуються дії модерації.",
     "loadFailed": "Не вдалося завантажити налаштування.",
-    "noAccess": "У вас немає дозволу переглядати або змінювати ці налаштування."
+    "noAccess": "У вас немає дозволу переглядати або змінювати ці налаштування.",
+    "channelMissing": "Цього каналу більше не існує. Виберіть інший."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Випадок видалено",
+    "caseUpdated": "Випадок оновлено",
+    "deleteFailed": "Не вдалося видалити випадок",
+    "updateFailed": "Не вдалося оновити випадок",
     "settingFailed": "Не вдалося оновити налаштування"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Автоматичне зняття не вдалося"
   },
   "details": "Подробиці випадку #{{id}}",
-  "memberWarnings": "Попередження цього учасника: {{total}}"
+  "memberWarnings": "Попередження цього учасника: {{total}}",
+  "empty": {
+    "title": "Випадків ще немає",
+    "desc": "Випадки з'являються тут, коли команда використовує /ban, /tempban, /softban, /kick, /timeout або /note."
+  },
+  "problem": {
+    "gone": "Цього випадку більше не існує.",
+    "forbidden": "У вас немає дозволу змінювати випадки.",
+    "retry": "Спробуйте ще раз трохи згодом."
+  },
+  "edited": "Змінено: {{name}}",
+  "previousReason": "Попередня причина",
+  "showCases": "Показати всі випадки: {{name}}"
 }

@@ -1,146 +1,54 @@
-import { useState } from "react";
-import { useParams } from "@tanstack/react-router";
+import { useEffect, useRef, useState } from "react";
+import { useNavigate, useParams, useSearch } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
+import { Activity, Clock, Shield } from "lucide-react";
 import { CASES_PER_PAGE } from "@fluxcore/systems/moderation/constants";
-import { PageHeader } from "../../../shared/components/PageHeader";
-import { StatsCard } from "../../../shared/components/StatsCard";
-import { TableSkeleton } from "../../../shared/ui/skeletons";
-import { Icon } from "../../../shared/components/Icon";
-import { Alert } from "../../../shared/ui/alert";
-import { Button } from "../../../shared/ui/button";
-import { Textarea } from "../../../shared/ui/textarea";
+import { CaseFilters } from "../../../features/moderation/components/CaseFilters";
+import { CaseList } from "../../../features/moderation/components/CaseList";
+import { DeleteCaseDialog } from "../../../features/moderation/components/DeleteCaseDialog";
+import { EditCaseDialog } from "../../../features/moderation/components/EditCaseDialog";
+import { MemberWarningsLink } from "../../../features/moderation/components/MemberWarningsLink";
+import { ModerationSettings } from "../../../features/moderation/components/ModerationSettings";
 import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from "../../../shared/ui/select";
-import {
-  Table,
-  TableBody,
-  TableCell,
-  TableHead,
-  TableHeader,
-  TableRow,
-} from "../../../shared/ui/table";
-import {
-  Dialog,
-  DialogContent,
-  DialogFooter,
-  DialogHeader,
-  DialogTitle,
-} from "../../../shared/ui/dialog";
-import {
+  useDeleteModCase,
   useModCases,
   useModCaseStats,
-  useDeleteModCase,
   useUpdateModCase,
 } from "../../../features/moderation/hooks/useModeration";
-import { CaseRow } from "../../../features/moderation/components/CaseRow";
-import { MemberFilter } from "../../../features/moderation/components/MemberFilter";
-import { MemberWarningsLink } from "../../../features/moderation/components/MemberWarningsLink";
+import {
+  hasFilters,
+  toApiFilters,
+  type CaseSearch,
+} from "../../../features/moderation/lib/caseSearch";
 import { usePermissions } from "../../../features/permissions/hooks/usePermissions";
+import { PageHeader } from "../../../shared/components/PageHeader";
+import { StatsCard } from "../../../shared/components/StatsCard";
 import { useMembersByIds } from "../../../shared/hooks/useMembers";
-import { DeleteCaseDialog } from "../../../features/moderation/components/DeleteCaseDialog";
-import { ModerationSettings } from "../../../features/moderation/components/ModerationSettings";
 import { ApiError } from "../../../shared/lib/client";
 import type { ModCase } from "../../../shared/lib/schemas";
-import { Shield, Clock, Activity } from "lucide-react";
+import { Alert } from "../../../shared/ui/alert";
+import { Button } from "../../../shared/ui/button";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "../../../shared/ui/tabs";
 
-// No "warn": warnings are kept separately and never become cases.
-const ACTION_KEYS = ["ban", "tempban", "kick", "timeout", "softban", "note"] as const;
+const ROUTE = "/guild/$guildId/moderation";
 
 export function ModerationPage() {
   const { t } = useTranslation("moderation");
-  const { guildId } = useParams({ strict: false }) as { guildId: string };
-  const [page, setPage] = useState(1);
-  const [actionFilter, setActionFilter] = useState("");
-  const [userFilter, setUserFilter] = useState("");
-  const [editingCase, setEditingCase] = useState<ModCase | null>(null);
-  const [editReason, setEditReason] = useState("");
-  const [deletingCase, setDeletingCase] = useState<ModCase | null>(null);
-
-  const {
-    data: casesData,
-    error: casesError,
-    isFetching: casesFetching,
-    isPlaceholderData: casesStale,
-    refetch: refetchCases,
-  } = useModCases(guildId, {
-    page,
-    limit: CASES_PER_PAGE,
-    action: actionFilter || undefined,
-    userId: userFilter || undefined,
-  });
-  const { data: stats, isError: statsFailed } = useModCaseStats(guildId);
-  const deleteMutation = useDeleteModCase(guildId);
-  const updateMutation = useUpdateModCase(guildId);
-
+  const { guildId } = useParams({ from: ROUTE });
+  const { tab } = useSearch({ from: ROUTE });
+  const navigate = useNavigate({ from: ROUTE });
   const { can } = usePermissions(guildId);
-  const canManage = can("moderation.cases.manage");
-  const columns = canManage ? 7 : 6;
-
-  const cases = casesData?.cases ?? [];
-  const { data: people = [] } = useMembersByIds(
-    guildId,
-    cases.flatMap((c) => [c.targetId, c.moderatorId]),
-  );
-  const peopleById = new Map(people.map((person) => [person.id, person]));
-  const totalPages = Math.max(1, Math.ceil((casesData?.total ?? 0) / CASES_PER_PAGE));
-  const casesForbidden = casesError instanceof ApiError && casesError.status === 403;
+  const { data: stats, isError: statsFailed } = useModCaseStats(guildId);
 
   // A total we could not load is unknown, never zero.
   const statValue = (value: number | undefined) => value ?? (statsFailed ? "\u2014" : "...");
-
-  const handleDelete = (caseId: number) => {
-    deleteMutation.mutate(caseId, {
-      onSuccess: () => {
-        toast.success(t("toast.caseDeleted", { defaultValue: "Case deleted" }));
-      },
-      onError: (err) => {
-        if (err instanceof ApiError && err.status === 409) {
-          toast.error(t("deleteDialog.blockedTitle", { id: caseId }), {
-            description: t("deleteDialog.blockedDesc"),
-          });
-          return;
-        }
-        toast.error(err instanceof ApiError ? err.message : t("toast.deleteFailed", { defaultValue: "Failed to delete case" }));
-      },
-    });
-  };
-
-  const handleEditStart = (modCase: ModCase) => {
-    setEditingCase(modCase);
-    setEditReason(modCase.reason ?? "");
-  };
-
-  const handleEditSave = () => {
-    if (editingCase) {
-      updateMutation.mutate(
-        { caseId: editingCase.id, reason: editReason },
-        {
-          onSuccess: () => {
-            setEditingCase(null);
-            toast.success(t("toast.caseUpdated", { defaultValue: "Case updated" }));
-          },
-          onError: (err) => {
-            toast.error(err instanceof ApiError ? err.message : t("toast.updateFailed", { defaultValue: "Failed to update case" }));
-          },
-        },
-      );
-    }
-  };
+  const showTabs = can("moderation.settings.manage") || tab === "settings";
 
   return (
     <div className="space-y-8">
-      <PageHeader
-        title={t("title")}
-        subtitle={t("subtitle")}
-      />
+      <PageHeader title={t("title")} subtitle={t("subtitle")} />
 
-      {/* Stats */}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
         <StatsCard label={t("stats.totalCases")} value={statValue(stats?.total)} icon={Shield} accent="primary" />
         <StatsCard
@@ -157,187 +65,210 @@ export function ModerationPage() {
         />
       </div>
 
-      {/* Cases Table */}
-      <div className="space-y-4">
-        <h2 className="font-label text-lg font-semibold">{t("cases")}</h2>
+      <Tabs
+        value={tab ?? "cases"}
+        onValueChange={(value) =>
+          void navigate({
+            search: (prev) => ({ ...prev, tab: value === "settings" ? "settings" : undefined }),
+          })
+        }
+      >
+        {showTabs && (
+          <TabsList>
+            <TabsTrigger value="cases">{t("cases")}</TabsTrigger>
+            <TabsTrigger value="settings">{t("settings.title")}</TabsTrigger>
+          </TabsList>
+        )}
+        <TabsContent value="cases" className={showTabs ? undefined : "mt-0"}>
+          <h2 className="sr-only">{t("cases")}</h2>
+          <Cases guildId={guildId} />
+        </TabsContent>
+        <TabsContent value="settings">
+          <h2 className="sr-only">{t("settings.title")}</h2>
+          <ModerationSettings guildId={guildId} />
+        </TabsContent>
+      </Tabs>
+    </div>
+  );
+}
 
-        {/* Filters */}
-        <div className="flex flex-wrap gap-3">
-          <MemberFilter
-            guildId={guildId}
-            value={userFilter}
-            onChange={(userId) => {
-              setUserFilter(userId);
-              setPage(1);
-            }}
+function Cases({ guildId }: { guildId: string }) {
+  const { t } = useTranslation("moderation");
+  const search = useSearch({ from: ROUTE });
+  const navigate = useNavigate({ from: ROUTE });
+  const { can } = usePermissions(guildId);
+  const [editingCase, setEditingCase] = useState<ModCase | null>(null);
+  const [deletingCase, setDeletingCase] = useState<ModCase | null>(null);
+  const listRef = useRef<HTMLDivElement>(null);
+
+  const { data, error, isFetching, isPlaceholderData, refetch } = useModCases(
+    guildId,
+    toApiFilters(search, CASES_PER_PAGE),
+  );
+  const deleteMutation = useDeleteModCase(guildId);
+  const updateMutation = useUpdateModCase(guildId);
+
+  const { data: people = [] } = useMembersByIds(
+    guildId,
+    (data?.cases ?? []).flatMap((c) => [
+      c.targetId,
+      c.moderatorId,
+      ...c.edits.map((edit) => edit.editorId),
+    ]),
+  );
+  const peopleById = new Map(people.map((person) => [person.id, person]));
+
+  const page = search.page ?? 1;
+  const totalPages = Math.max(1, Math.ceil((data?.total ?? 0) / CASES_PER_PAGE));
+  const pastTheEnd = data !== undefined && !isPlaceholderData && page > totalPages;
+
+  // Deleting the last case on the last page, or an old link, can leave us past
+  // the end of the list, which would otherwise look like there are no cases.
+  useEffect(() => {
+    if (!pastTheEnd) return;
+    void navigate({
+      search: (prev) => ({ ...prev, page: totalPages > 1 ? totalPages : undefined }),
+      replace: true,
+    });
+  }, [pastTheEnd, totalPages, navigate]);
+
+  const goTo = (nextPage: number) =>
+    void navigate({ search: (prev) => ({ ...prev, page: nextPage > 1 ? nextPage : undefined }) });
+  const update = (change: CaseSearch) =>
+    void navigate({ search: (prev) => ({ ...prev, ...change, page: undefined }) });
+  const clearFilters = () =>
+    void navigate({ search: (prev) => ({ order: prev.order, tab: prev.tab }) });
+
+  /** What went wrong with one case, in words staff can act on. */
+  const reportFailure = (title: string, caseId: number, err: Error) => {
+    const status = err instanceof ApiError ? err.status : undefined;
+    const why =
+      status === 404
+        ? t("problem.gone")
+        : status === 403
+          ? t("problem.forbidden")
+          : t("problem.retry");
+    toast.error(title, { description: `#${caseId}: ${why}` });
+  };
+
+  const handleDelete = (caseId: number) => {
+    deleteMutation.mutate(caseId, {
+      onSuccess: () => toast.success(t("toast.caseDeleted")),
+      onError: (err) => {
+        if (err instanceof ApiError && err.status === 409) {
+          toast.error(t("deleteDialog.blockedTitle", { id: caseId }), {
+            description: t("deleteDialog.blockedDesc"),
+          });
+          return;
+        }
+        reportFailure(t("toast.deleteFailed"), caseId, err);
+      },
+    });
+  };
+
+  const handleSave = async (modCase: ModCase, reason: string): Promise<boolean> => {
+    try {
+      await updateMutation.mutateAsync({ caseId: modCase.id, reason });
+    } catch (err) {
+      reportFailure(
+        t("toast.updateFailed"),
+        modCase.id,
+        err instanceof Error ? err : new Error(String(err)),
+      );
+      return false;
+    }
+    setEditingCase(null);
+    toast.success(t("toast.caseUpdated"));
+    return true;
+  };
+
+  return (
+    <div className="space-y-4">
+      <CaseFilters guildId={guildId} search={search} onChange={update} onClear={clearFilters} />
+
+      {search.user && <MemberWarningsLink guildId={guildId} userId={search.user} />}
+
+      {error && (
+        <Alert variant="destructive" className="flex flex-wrap items-center justify-between gap-3 p-4">
+          {error instanceof ApiError && error.status === 403 ? (
+            <p>{t("loadError.noAccess")}</p>
+          ) : (
+            <>
+              <div>
+                <p className="font-medium">{t("loadError.title")}</p>
+                <p className="mt-1 text-text-muted">{t("loadError.desc")}</p>
+              </div>
+              <Button
+                variant="outline"
+                size="sm"
+                onClick={() => void refetch()}
+                disabled={isFetching}
+              >
+                {t("common:actions.retry")}
+              </Button>
+            </>
+          )}
+        </Alert>
+      )}
+
+      {(data || !error) && (
+        <div ref={listRef} tabIndex={-1} role="group" aria-label={t("cases")} className="focus:outline-none">
+          <CaseList
+            cases={pastTheEnd ? undefined : data?.cases}
+            stale={isPlaceholderData}
+            people={peopleById}
+            canManage={can("moderation.cases.manage")}
+            filtered={hasFilters(search)}
+            filteredUser={search.user}
+            order={search.order ?? "desc"}
+            onOrderChange={(order) => update({ order: order === "asc" ? "asc" : undefined })}
+            onClearFilters={clearFilters}
+            onShowMember={(user) => update({ user })}
+            onEdit={setEditingCase}
+            onDelete={setDeletingCase}
           />
-          <Select
-            value={actionFilter}
-            onValueChange={(value) => {
-              setActionFilter(value === "all" ? "" : value);
-              setPage(1);
-            }}
-          >
-            <SelectTrigger className="w-40">
-              <SelectValue placeholder={t("filter.allActions")} />
-            </SelectTrigger>
-            <SelectContent>
-              <SelectItem value="all">{t("filter.allActions")}</SelectItem>
-              {ACTION_KEYS.map((key) => (
-                <SelectItem key={key} value={key}>
-                  {t(`actions.${key}`)}
-                </SelectItem>
-              ))}
-            </SelectContent>
-          </Select>
         </div>
+      )}
 
-        {userFilter && <MemberWarningsLink guildId={guildId} userId={userFilter} />}
-
-        {casesError && (
-          <Alert variant="destructive" className="flex flex-wrap items-center justify-between gap-3 p-4">
-            {casesForbidden ? (
-              <p>{t("loadError.noAccess")}</p>
-            ) : (
-              <>
-                <div>
-                  <p className="font-medium">{t("loadError.title")}</p>
-                  <p className="mt-1 text-text-muted">{t("loadError.desc")}</p>
-                </div>
-                <Button
-                  variant="outline"
-                  size="sm"
-                  onClick={() => void refetchCases()}
-                  disabled={casesFetching}
-                >
-                  {t("common:actions.retry")}
-                </Button>
-              </>
-            )}
-          </Alert>
-        )}
-
-        {!casesData && !casesError && <TableSkeleton rows={CASES_PER_PAGE} columns={columns} />}
-
-        {/* Table */}
-        {casesData && (
-          <div
-            aria-busy={casesStale}
-            className={`overflow-x-auto rounded-lg border border-border glass-edge transition-opacity ${casesStale ? "opacity-60" : ""}`}
+      {totalPages > 1 && (
+        <div className="flex items-center justify-center gap-4">
+          <Button
+            variant="outline"
+            size="sm"
+            className="max-lg:h-11"
+            onClick={() => goTo(page - 1)}
+            disabled={page <= 1}
           >
-            <Table>
-              <TableHeader>
-                <TableRow>
-                  <TableHead className="px-5">{t("table.id")}</TableHead>
-                  <TableHead className="px-3">{t("table.action")}</TableHead>
-                  <TableHead className="px-3">{t("table.target")}</TableHead>
-                  <TableHead className="px-3">{t("table.moderator")}</TableHead>
-                  <TableHead className="px-3">{t("table.reason")}</TableHead>
-                  <TableHead className="px-3">{t("table.date")}</TableHead>
-                  {canManage && <TableHead className="px-3">{t("table.actions")}</TableHead>}
-                </TableRow>
-              </TableHeader>
-              <TableBody>
-                {cases.length === 0 ? (
-                  <TableRow>
-                    <TableCell colSpan={columns}>
-                      <div className="flex flex-col items-center gap-4 py-12 text-center">
-                        <Icon name="gavel" size={48} className="text-text-muted" />
-                        <div>
-                          <p className="font-medium text-text">{t("table.noCases")}</p>
-                          <p className="mt-1 text-sm text-text-muted">{t("table.noCasesDesc", { defaultValue: "No moderation cases match your filters" })}</p>
-                        </div>
-                      </div>
-                    </TableCell>
-                  </TableRow>
-                ) : (
-                  cases.map((modCase) => (
-                    <CaseRow
-                      key={modCase.id}
-                      modCase={modCase}
-                      people={peopleById}
-                      canManage={canManage}
-                      columns={columns}
-                      onEdit={handleEditStart}
-                      onDelete={setDeletingCase}
-                    />
-                  ))
-                )}
-              </TableBody>
-            </Table>
-          </div>
-        )}
+            {t("pagination.previous")}
+          </Button>
+          <span className="text-sm text-text-muted" aria-live="polite">
+            {t("pagination.page", { page, total: totalPages })}
+          </span>
+          <Button
+            variant="outline"
+            size="sm"
+            className="max-lg:h-11"
+            onClick={() => goTo(page + 1)}
+            disabled={page >= totalPages}
+          >
+            {t("pagination.next")}
+          </Button>
+        </div>
+      )}
 
-        {/* Pagination */}
-        {totalPages > 1 && (
-          <div className="flex items-center justify-center gap-4">
-            <Button
-              variant="outline"
-              size="sm"
-              onClick={() => setPage((p) => Math.max(1, p - 1))}
-              disabled={page <= 1}
-            >
-              {t("pagination.previous")}
-            </Button>
-            <span className="text-sm text-text-muted">
-              {t("pagination.page", { page, total: totalPages })}
-            </span>
-            <Button
-              variant="outline"
-              size="sm"
-              onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
-              disabled={page >= totalPages}
-            >
-              {t("pagination.next")}
-            </Button>
-          </div>
-        )}
-      </div>
-
-      {/* Edit Reason Dialog */}
-      <Dialog open={!!editingCase} onOpenChange={(open) => !open && setEditingCase(null)}>
-        <DialogContent className="max-w-md">
-          <DialogHeader>
-            <DialogTitle>
-              {t("editDialog.title", { id: editingCase?.id })}
-            </DialogTitle>
-          </DialogHeader>
-          <Textarea
-            value={editReason}
-            onChange={(e) => setEditReason(e.target.value)}
-            maxLength={500}
-            rows={3}
-            placeholder={t("editDialog.placeholder")}
-          />
-          <DialogFooter>
-            <Button
-              variant="outline"
-              onClick={() => setEditingCase(null)}
-            >
-              {t("common:actions.cancel")}
-            </Button>
-            <Button
-              onClick={handleEditSave}
-              disabled={updateMutation.isPending}
-            >
-              {updateMutation.isPending ? t("editDialog.saving") : t("common:actions.save")}
-            </Button>
-          </DialogFooter>
-        </DialogContent>
-      </Dialog>
-
+      <EditCaseDialog
+        modCase={editingCase}
+        saving={updateMutation.isPending}
+        onClose={() => setEditingCase(null)}
+        onSave={handleSave}
+      />
       <DeleteCaseDialog
         modCase={deletingCase}
         people={peopleById}
         onClose={() => setDeletingCase(null)}
         onConfirm={handleDelete}
+        returnFocusTo={listRef}
       />
-
-      {/* Settings */}
-      <div className="space-y-4">
-        <h2 className="font-label text-lg font-semibold">{t("settings.title")}</h2>
-        <ModerationSettings guildId={guildId} />
-      </div>
     </div>
   );
 }

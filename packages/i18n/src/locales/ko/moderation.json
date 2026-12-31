@@ -26,14 +26,18 @@
     "actions": "작업",
     "noCases": "케이스를 찾을 수 없습니다.",
     "noReason": "사유 없음",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "필터와 일치하는 케이스가 없습니다"
   },
   "filter": {
     "allActions": "모든 액션",
     "anyMember": "모든 멤버",
     "memberHint": "이름으로 검색하거나, 서버를 나간 사람을 찾으려면 사용자 ID를 붙여넣으세요.",
     "searchFailed": "멤버를 검색하지 못했습니다. 다시 시도하세요.",
-    "useId": "ID {{id}} 사용"
+    "useId": "ID {{id}} 사용",
+    "anyModerator": "모든 관리자",
+    "to": "종료일",
+    "clear": "필터 지우기",
+    "from": "시작일"
   },
   "pagination": {
     "previous": "이전",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "케이스 #{{id}} 사유 편집",
     "placeholder": "새 사유를 입력하세요...",
-    "saving": "저장 중..."
+    "saving": "저장 중...",
+    "required": "사유를 입력하세요.",
+    "tooLong": "사유를 {{max}}자 이하로 줄이세요.",
+    "restored": "저장하지 않은 변경 사항을 복원했습니다."
   },
   "editReason": "사유 편집",
   "deleteCase": "케이스 삭제",
@@ -54,13 +61,14 @@
     "modLogChannel": "관리 로그 채널",
     "modLogChannelDesc": "관리 작업이 기록되는 채널.",
     "loadFailed": "설정을 불러오지 못했습니다.",
-    "noAccess": "이 설정을 보거나 변경할 권한이 없습니다."
+    "noAccess": "이 설정을 보거나 변경할 권한이 없습니다.",
+    "channelMissing": "이 채널은 더 이상 존재하지 않습니다. 다른 채널을 선택하세요."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "케이스가 삭제되었습니다",
+    "caseUpdated": "케이스가 업데이트되었습니다",
+    "deleteFailed": "케이스를 삭제하지 못했습니다",
+    "updateFailed": "케이스를 업데이트하지 못했습니다",
     "settingFailed": "설정 업데이트에 실패했습니다"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "자동 차단 해제에 실패했습니다"
   },
   "details": "케이스 #{{id}} 세부 정보",
-  "memberWarnings": "이 멤버의 경고: {{total}}"
+  "memberWarnings": "이 멤버의 경고: {{total}}",
+  "empty": {
+    "title": "아직 케이스가 없습니다",
+    "desc": "스태프가 /ban, /tempban, /softban, /kick, /timeout 또는 /note를 사용하면 여기에 케이스가 표시됩니다."
+  },
+  "problem": {
+    "gone": "이 케이스는 더 이상 존재하지 않습니다.",
+    "forbidden": "케이스를 변경할 권한이 없습니다.",
+    "retry": "잠시 후 다시 시도하세요."
+  },
+  "edited": "{{name}} 님이 수정함",
+  "previousReason": "이전 사유",
+  "showCases": "{{name}} 님의 모든 케이스 보기"
 }

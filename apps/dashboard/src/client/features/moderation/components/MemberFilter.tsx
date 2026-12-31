@@ -9,6 +9,10 @@ import { Popover, PopoverContent, PopoverTrigger } from "../../../shared/ui/popo
 
 interface MemberFilterProps {
   guildId: string;
+  /** What is being picked, e.g. "Member". */
+  label: string;
+  /** Shown while nobody is picked, e.g. "All members". */
+  anyLabel: string;
   /** Selected user id, or "" for everyone. */
   value: string;
   onChange: (userId: string) => void;
@@ -23,7 +27,7 @@ export function parseUserId(text: string): string | null {
  * Picks one member by name. Discord's search only covers people still in the
  * server, so a pasted id is accepted too: that is how to reach the banned.
  */
-export function MemberFilter({ guildId, value, onChange }: MemberFilterProps) {
+export function MemberFilter({ guildId, label, anyLabel, value, onChange }: MemberFilterProps) {
   const { t } = useTranslation("moderation");
   const [open, setOpen] = useState(false);
   const [search, setSearch] = useState("");
@@ -43,10 +47,10 @@ export function MemberFilter({ guildId, value, onChange }: MemberFilterProps) {
     onChange(userId);
     setOpen(false);
   };
-  const label = value ? (nameOf(value) ?? value) : t("filter.anyMember");
+  const selected = value ? (nameOf(value) ?? value) : anyLabel;
 
   return (
-    <div className="flex w-full items-center gap-1 sm:w-64">
+    <div className="flex w-full items-center gap-1 sm:w-48">
       <Popover
         open={open}
         onOpenChange={(next) => {
@@ -57,11 +61,11 @@ export function MemberFilter({ guildId, value, onChange }: MemberFilterProps) {
         <PopoverTrigger asChild>
           <button
             type="button"
-            aria-label={`${t("common:labels.member")}: ${label}`}
+            aria-label={`${label}: ${selected}`}
             className="flex h-9 min-w-0 flex-1 items-center gap-2 rounded-sm bg-surface-lowest px-3 py-2 text-start text-sm text-text focus:outline-none focus-visible:ring-1 focus-visible:ring-ring"
           >
             <Icon name="search" size={16} className="shrink-0 text-text-muted" />
-            <span className="min-w-0 flex-1 truncate">{label}</span>
+            <span className="min-w-0 flex-1 truncate">{selected}</span>
             <Icon name="expand_more" size={16} className="shrink-0 text-text-muted" />
           </button>
         </PopoverTrigger>
@@ -82,8 +86,8 @@ export function MemberFilter({ guildId, value, onChange }: MemberFilterProps) {
               autoFocus
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              placeholder={t("common:form.search")}
-              aria-label={t("common:form.search")}
+              placeholder={t("common:actions.search")}
+              aria-label={t("common:actions.search")}
             />
           </form>
           <div className="mt-2 max-h-64 overflow-y-auto" aria-live="polite">
@@ -109,10 +113,10 @@ export function MemberFilter({ guildId, value, onChange }: MemberFilterProps) {
               <p className="px-2 py-2 text-sm text-danger">{t("filter.searchFailed")}</p>
             )}
             {!pastedId && query !== "" && settled && !isError && options.length === 0 && (
-              <p className="px-2 pt-2 text-sm text-text">{t("common:form.noResults")}</p>
+              <p className="px-2 pt-2 text-sm text-text">{t("common:empty.noResults")}</p>
             )}
             {!pastedId && search.trim() !== "" && !settled && (
-              <p className="px-2 py-2 text-sm text-text-muted">{t("common:form.loading")}</p>
+              <p className="px-2 py-2 text-sm text-text-muted">{t("common:actions.loading")}</p>
             )}
             {!pastedId && options.length === 0 && (settled || search.trim() === "") && !isError && (
               <p className="px-2 py-2 text-sm text-text-muted">{t("filter.memberHint")}</p>
@@ -125,7 +129,7 @@ export function MemberFilter({ guildId, value, onChange }: MemberFilterProps) {
           variant="ghost"
           size="icon"
           onClick={() => onChange("")}
-          aria-label={t("common:form.removeItem", { label })}
+          aria-label={t("common:form.removeItem", { label: selected })}
         >
           <Icon name="close" size={16} />
         </Button>

@@ -33,7 +33,11 @@
     "anyMember": "Tous les membres",
     "memberHint": "Recherchez par nom, ou collez un ID utilisateur pour retrouver quelqu'un qui est parti.",
     "searchFailed": "Impossible de rechercher des membres. Réessayez.",
-    "useId": "Utiliser l'ID {{id}}"
+    "useId": "Utiliser l'ID {{id}}",
+    "anyModerator": "Tous les modérateurs",
+    "to": "Au",
+    "clear": "Effacer les filtres",
+    "from": "Du"
   },
   "pagination": {
     "previous": "Precedent",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Modifier la raison du cas #{{id}}",
     "placeholder": "Entrez la nouvelle raison...",
-    "saving": "Enregistrement..."
+    "saving": "Enregistrement...",
+    "required": "Saisissez une raison.",
+    "tooLong": "Raccourcissez la raison à {{max}} caractères maximum.",
+    "restored": "Vos modifications non enregistrées ont été restaurées."
   },
   "editReason": "Modifier la raison",
   "deleteCase": "Supprimer le cas",
@@ -54,7 +61,8 @@
     "modLogChannel": "Salon de journal de moderation",
     "modLogChannelDesc": "Salon ou les actions de moderation sont enregistrees.",
     "loadFailed": "Impossible de charger les paramètres.",
-    "noAccess": "Vous n'avez pas l'autorisation de voir ou de modifier ces paramètres."
+    "noAccess": "Vous n'avez pas l'autorisation de voir ou de modifier ces paramètres.",
+    "channelMissing": "Ce salon n'existe plus. Choisissez-en un autre."
   },
   "toast": {
     "caseDeleted": "Dossier supprimé",
@@ -82,5 +90,17 @@
     "unbanFailed": "Le débannissement automatique a échoué"
   },
   "details": "Détails du cas #{{id}}",
-  "memberWarnings": "Avertissements de ce membre : {{total}}"
+  "memberWarnings": "Avertissements de ce membre : {{total}}",
+  "empty": {
+    "title": "Aucun cas pour l'instant",
+    "desc": "Les cas apparaissent ici lorsque l'équipe utilise /ban, /tempban, /softban, /kick, /timeout ou /note."
+  },
+  "problem": {
+    "gone": "Ce cas n'existe plus.",
+    "forbidden": "Vous n'avez pas l'autorisation de modifier les cas.",
+    "retry": "Réessayez dans un instant."
+  },
+  "edited": "Modifié par {{name}}",
+  "previousReason": "Raison précédente",
+  "showCases": "Afficher tous les cas de {{name}}"
 }

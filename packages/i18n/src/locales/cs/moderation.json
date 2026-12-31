@@ -26,14 +26,18 @@
     "actions": "Akce",
     "noCases": "Žádné případy nenalezeny.",
     "noReason": "Bez důvodu",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Filtrům neodpovídají žádné případy"
   },
   "filter": {
     "allActions": "Všechny akce",
     "anyMember": "Všichni členové",
     "memberHint": "Hledejte podle jména, nebo vložte ID uživatele, který server opustil.",
     "searchFailed": "Členy se nepodařilo vyhledat. Zkuste to znovu.",
-    "useId": "Použít ID {{id}}"
+    "useId": "Použít ID {{id}}",
+    "anyModerator": "Všichni moderátoři",
+    "to": "Do",
+    "clear": "Vymazat filtry",
+    "from": "Od"
   },
   "pagination": {
     "previous": "Předchozí",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Upravit důvod případu #{{id}}",
     "placeholder": "Zadejte nový důvod...",
-    "saving": "Ukládání..."
+    "saving": "Ukládání...",
+    "required": "Zadejte důvod.",
+    "tooLong": "Zkraťte důvod na nejvýše {{max}} znaků.",
+    "restored": "Neuložené změny byly obnoveny."
   },
   "editReason": "Upravit důvod",
   "deleteCase": "Smazat případ",
@@ -54,13 +61,14 @@
     "modLogChannel": "Kanál logů moderace",
     "modLogChannelDesc": "Kanál, kam se zaznamenávají akce moderace.",
     "loadFailed": "Nastavení se nepodařilo načíst.",
-    "noAccess": "Nemáte oprávnění zobrazit ani měnit toto nastavení."
+    "noAccess": "Nemáte oprávnění zobrazit ani měnit toto nastavení.",
+    "channelMissing": "Tento kanál už neexistuje. Vyberte jiný."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Případ smazán",
+    "caseUpdated": "Případ aktualizován",
+    "deleteFailed": "Případ se nepodařilo smazat",
+    "updateFailed": "Případ se nepodařilo aktualizovat",
     "settingFailed": "Nastavení se nepodařilo aktualizovat"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Automatické odbanování selhalo"
   },
   "details": "Podrobnosti případu #{{id}}",
-  "memberWarnings": "Varování tohoto člena: {{total}}"
+  "memberWarnings": "Varování tohoto člena: {{total}}",
+  "empty": {
+    "title": "Zatím žádné případy",
+    "desc": "Případy se zde objeví, když tým použije /ban, /tempban, /softban, /kick, /timeout nebo /note."
+  },
+  "problem": {
+    "gone": "Tento případ už neexistuje.",
+    "forbidden": "Nemáte oprávnění měnit případy.",
+    "retry": "Zkuste to za chvíli znovu."
+  },
+  "edited": "Upravil(a) {{name}}",
+  "previousReason": "Předchozí důvod",
+  "showCases": "Zobrazit všechny případy: {{name}}"
 }

@@ -33,7 +33,11 @@
     "anyMember": "Todos los miembros",
     "memberHint": "Busca por nombre o pega un ID de usuario para encontrar a alguien que se ha ido.",
     "searchFailed": "No se pudieron buscar miembros. Inténtalo de nuevo.",
-    "useId": "Usar el ID {{id}}"
+    "useId": "Usar el ID {{id}}",
+    "anyModerator": "Todos los moderadores",
+    "to": "Hasta",
+    "clear": "Borrar filtros",
+    "from": "Desde"
   },
   "pagination": {
     "previous": "Anterior",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Editar razon del caso #{{id}}",
     "placeholder": "Ingresa la nueva razon...",
-    "saving": "Guardando..."
+    "saving": "Guardando...",
+    "required": "Introduce un motivo.",
+    "tooLong": "Acorta el motivo a {{max}} caracteres como máximo.",
+    "restored": "Se restauraron tus cambios sin guardar."
   },
   "editReason": "Editar razon",
   "deleteCase": "Eliminar caso",
@@ -54,7 +61,8 @@
     "modLogChannel": "Canal de registro de moderacion",
     "modLogChannelDesc": "Canal donde se registran las acciones de moderacion.",
     "loadFailed": "No se pudo cargar la configuración.",
-    "noAccess": "No tienes permiso para ver ni cambiar esta configuración."
+    "noAccess": "No tienes permiso para ver ni cambiar esta configuración.",
+    "channelMissing": "Este canal ya no existe. Elige otro."
   },
   "toast": {
     "caseDeleted": "Caso eliminado",
@@ -82,5 +90,17 @@
     "unbanFailed": "Falló el desbaneo automático"
   },
   "details": "Detalles del caso #{{id}}",
-  "memberWarnings": "Advertencias de este miembro: {{total}}"
+  "memberWarnings": "Advertencias de este miembro: {{total}}",
+  "empty": {
+    "title": "Aún no hay casos",
+    "desc": "Los casos aparecen aquí cuando el equipo usa /ban, /tempban, /softban, /kick, /timeout o /note."
+  },
+  "problem": {
+    "gone": "Este caso ya no existe.",
+    "forbidden": "No tienes permiso para cambiar los casos.",
+    "retry": "Inténtalo de nuevo en un momento."
+  },
+  "edited": "Editado por {{name}}",
+  "previousReason": "Motivo anterior",
+  "showCases": "Mostrar todos los casos de {{name}}"
 }

@@ -26,14 +26,18 @@
     "actions": "Accions",
     "noCases": "No s'han trobat casos.",
     "noReason": "Sense motiu",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Cap cas coincideix amb els filtres"
   },
   "filter": {
     "allActions": "Totes les accions",
     "anyMember": "Tots els membres",
     "memberHint": "Cerca per nom o enganxa un ID d'usuari per trobar algú que ha marxat.",
     "searchFailed": "No s'han pogut cercar els membres. Torna-ho a provar.",
-    "useId": "Utilitza l'ID {{id}}"
+    "useId": "Utilitza l'ID {{id}}",
+    "anyModerator": "Tots els moderadors",
+    "to": "Fins a",
+    "clear": "Esborra els filtres",
+    "from": "Des de"
   },
   "pagination": {
     "previous": "Anterior",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Editar motiu del cas #{{id}}",
     "placeholder": "Introdueix el nou motiu...",
-    "saving": "Desant..."
+    "saving": "Desant...",
+    "required": "Introdueix un motiu.",
+    "tooLong": "Escurça el motiu a {{max}} caràcters com a màxim.",
+    "restored": "S'han restaurat els canvis no desats."
   },
   "editReason": "Editar motiu",
   "deleteCase": "Eliminar cas",
@@ -54,13 +61,14 @@
     "modLogChannel": "Canal de registre de moderació",
     "modLogChannelDesc": "Canal on es registren les accions de moderació.",
     "loadFailed": "No s'ha pogut carregar la configuració.",
-    "noAccess": "No tens permís per veure ni canviar aquesta configuració."
+    "noAccess": "No tens permís per veure ni canviar aquesta configuració.",
+    "channelMissing": "Aquest canal ja no existeix. Tria'n un altre."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Cas eliminat",
+    "caseUpdated": "Cas actualitzat",
+    "deleteFailed": "No s'ha pogut eliminar el cas",
+    "updateFailed": "No s'ha pogut actualitzar el cas",
     "settingFailed": "No s'ha pogut actualitzar la configuració"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "El desbaneig automàtic ha fallat"
   },
   "details": "Detalls del cas #{{id}}",
-  "memberWarnings": "Advertències d'aquest membre: {{total}}"
+  "memberWarnings": "Advertències d'aquest membre: {{total}}",
+  "empty": {
+    "title": "Encara no hi ha casos",
+    "desc": "Els casos apareixen aquí quan l'equip fa servir /ban, /tempban, /softban, /kick, /timeout o /note."
+  },
+  "problem": {
+    "gone": "Aquest cas ja no existeix.",
+    "forbidden": "No tens permís per canviar els casos.",
+    "retry": "Torna-ho a provar d'aquí a un moment."
+  },
+  "edited": "Editat per {{name}}",
+  "previousReason": "Motiu anterior",
+  "showCases": "Mostra tots els casos de {{name}}"
 }

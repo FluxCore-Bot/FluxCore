@@ -35,6 +35,8 @@ vi.mock("react-i18next", () => ({
 
 // __root renders <Outlet/>, <Link/>, reads route params, and navigates on
 // command activation - none of which need a real router for this guard test.
+const route = vi.hoisted((): { params: { guildId?: string } } => ({ params: {} }));
+
 vi.mock("@tanstack/react-router", () => ({
   Outlet: () => <div data-testid="outlet" />,
   Link: ({
@@ -49,7 +51,7 @@ vi.mock("@tanstack/react-router", () => ({
       {children}
     </a>
   ),
-  useParams: () => ({}),
+  useParams: () => route.params,
   useNavigate: () => vi.fn(),
 }));
 
@@ -139,5 +141,17 @@ describe("RootLayout - command palette guard", () => {
 
     await user.click(screen.getByRole("button", { name: "palette.open" }));
     expect(screen.getByRole("combobox")).toBeInTheDocument();
+  });
+});
+
+describe("RootLayout - main landmark", () => {
+  it("marks its own main area outside a server, and leaves it to GuildLayout inside one", () => {
+    route.params = {};
+    const view = renderAs(undefined);
+    expect(screen.getAllByRole("main")).toHaveLength(1);
+    route.params = { guildId: "g1" };
+    view.rerender(<RootLayout />);
+    expect(screen.queryByRole("main")).not.toBeInTheDocument();
+    route.params = {};
   });
 });

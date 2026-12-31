@@ -162,12 +162,16 @@ export function RootLayout() {
                   <CommandPaletteTrigger />
                   {params.guildId && <RefreshDataWidget guildId={params.guildId} />}
                   <Separator orientation="vertical" className="mx-1 h-8 hidden sm:block sm:mx-2" />
-                  <LanguageSwitcher />
+                  {/* On phones these two do not fit beside the server controls,
+                      so the sidebar carries them there. */}
+                  <div className={params.guildId ? "hidden sm:block" : ""}>
+                    <LanguageSwitcher />
+                  </div>
                   <Separator orientation="vertical" className="mx-1 h-8 hidden sm:block sm:mx-2" />
                   <span className="hidden text-text-muted sm:inline">{user.username}</span>
                   <a
                     href="/auth/logout"
-                    className="rounded px-2 py-1.5 text-text-muted transition-colors hover:bg-surface-high hover:text-text sm:px-3"
+                    className={`rounded px-2 py-1.5 text-text-muted transition-colors hover:bg-surface-high hover:text-text sm:px-3 ${params.guildId ? "hidden sm:block" : ""}`}
                   >
                     {t("header.logout")}
                   </a>
@@ -175,9 +179,16 @@ export function RootLayout() {
               </nav>
             )}
             {user && <AppCommandPalette guildId={params.guildId} userId={user.userId} />}
-            <main id="main-content" className="flex-1" role="main">
-              <Outlet />
-            </main>
+            {/* Server pages have a sidebar, so GuildLayout marks their main area. */}
+            {params.guildId ? (
+              <div className="flex-1">
+                <Outlet />
+              </div>
+            ) : (
+              <main id="main-content" tabIndex={-1} className="flex-1 focus:outline-none">
+                <Outlet />
+              </main>
+            )}
             <Toaster position={dir === "rtl" ? "bottom-left" : "bottom-right"} />
           </div>
         </TooltipProvider>

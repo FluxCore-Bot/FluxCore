@@ -26,14 +26,18 @@
     "actions": "Handlinger",
     "noCases": "Ingen sager fundet.",
     "noReason": "Ingen årsag",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Ingen sager matcher dine filtre"
   },
   "filter": {
     "allActions": "Alle handlinger",
     "anyMember": "Alle medlemmer",
     "memberHint": "Søg efter navn, eller indsæt et bruger-id for at finde en, der har forladt serveren.",
     "searchFailed": "Kunne ikke søge efter medlemmer. Prøv igen.",
-    "useId": "Brug id {{id}}"
+    "useId": "Brug id {{id}}",
+    "anyModerator": "Alle moderatorer",
+    "to": "Til",
+    "clear": "Ryd filtre",
+    "from": "Fra"
   },
   "pagination": {
     "previous": "Forrige",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Rediger sag #{{id}} årsag",
     "placeholder": "Indtast ny årsag...",
-    "saving": "Gemmer..."
+    "saving": "Gemmer...",
+    "required": "Angiv en årsag.",
+    "tooLong": "Forkort årsagen til højst {{max}} tegn.",
+    "restored": "Dine ikke-gemte ændringer er gendannet."
   },
   "editReason": "Rediger årsag",
   "deleteCase": "Slet sag",
@@ -54,13 +61,14 @@
     "modLogChannel": "Modereringslogkanal",
     "modLogChannelDesc": "Kanal, hvor modereringshandlinger logges.",
     "loadFailed": "Indstillingerne kunne ikke indlæses.",
-    "noAccess": "Du har ikke tilladelse til at se eller ændre disse indstillinger."
+    "noAccess": "Du har ikke tilladelse til at se eller ændre disse indstillinger.",
+    "channelMissing": "Denne kanal findes ikke længere. Vælg en anden."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Sag slettet",
+    "caseUpdated": "Sag opdateret",
+    "deleteFailed": "Sagen kunne ikke slettes",
+    "updateFailed": "Sagen kunne ikke opdateres",
     "settingFailed": "Kunne ikke opdatere indstilling"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Den automatiske ophævelse mislykkedes"
   },
   "details": "Detaljer for sag #{{id}}",
-  "memberWarnings": "Advarsler for dette medlem: {{total}}"
+  "memberWarnings": "Advarsler for dette medlem: {{total}}",
+  "empty": {
+    "title": "Ingen sager endnu",
+    "desc": "Sager vises her, når teamet bruger /ban, /tempban, /softban, /kick, /timeout eller /note."
+  },
+  "problem": {
+    "gone": "Denne sag findes ikke længere.",
+    "forbidden": "Du har ikke tilladelse til at ændre sager.",
+    "retry": "Prøv igen om lidt."
+  },
+  "edited": "Redigeret af {{name}}",
+  "previousReason": "Tidligere årsag",
+  "showCases": "Vis alle sager for {{name}}"
 }

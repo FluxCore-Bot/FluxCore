@@ -26,14 +26,18 @@
     "actions": "Aksi",
     "noCases": "Tidak ada kasus ditemukan.",
     "noReason": "Tidak ada alasan",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Tidak ada kasus yang cocok dengan filter Anda"
   },
   "filter": {
     "allActions": "Semua Aksi",
     "anyMember": "Semua anggota",
     "memberHint": "Cari berdasarkan nama, atau tempel ID pengguna untuk menemukan orang yang sudah keluar.",
     "searchFailed": "Tidak dapat mencari anggota. Coba lagi.",
-    "useId": "Gunakan ID {{id}}"
+    "useId": "Gunakan ID {{id}}",
+    "anyModerator": "Semua moderator",
+    "to": "Sampai",
+    "clear": "Hapus filter",
+    "from": "Dari"
   },
   "pagination": {
     "previous": "Sebelumnya",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Edit Alasan Kasus #{{id}}",
     "placeholder": "Masukkan alasan baru...",
-    "saving": "Menyimpan..."
+    "saving": "Menyimpan...",
+    "required": "Masukkan alasan.",
+    "tooLong": "Persingkat alasan menjadi paling banyak {{max}} karakter.",
+    "restored": "Perubahan Anda yang belum disimpan telah dipulihkan."
   },
   "editReason": "Edit alasan",
   "deleteCase": "Hapus kasus",
@@ -54,13 +61,14 @@
     "modLogChannel": "Saluran Log Moderasi",
     "modLogChannelDesc": "Saluran tempat tindakan moderasi dicatat.",
     "loadFailed": "Pengaturan tidak dapat dimuat.",
-    "noAccess": "Anda tidak memiliki izin untuk melihat atau mengubah pengaturan ini."
+    "noAccess": "Anda tidak memiliki izin untuk melihat atau mengubah pengaturan ini.",
+    "channelMissing": "Channel ini sudah tidak ada. Pilih yang lain."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Kasus dihapus",
+    "caseUpdated": "Kasus diperbarui",
+    "deleteFailed": "Gagal menghapus kasus",
+    "updateFailed": "Gagal memperbarui kasus",
     "settingFailed": "Gagal memperbarui pengaturan"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Unban otomatis gagal"
   },
   "details": "Detail kasus #{{id}}",
-  "memberWarnings": "Peringatan untuk anggota ini: {{total}}"
+  "memberWarnings": "Peringatan untuk anggota ini: {{total}}",
+  "empty": {
+    "title": "Belum ada kasus",
+    "desc": "Kasus muncul di sini saat staf menggunakan /ban, /tempban, /softban, /kick, /timeout atau /note."
+  },
+  "problem": {
+    "gone": "Kasus ini sudah tidak ada.",
+    "forbidden": "Anda tidak memiliki izin untuk mengubah kasus.",
+    "retry": "Coba lagi sebentar lagi."
+  },
+  "edited": "Diedit oleh {{name}}",
+  "previousReason": "Alasan sebelumnya",
+  "showCases": "Tampilkan semua kasus {{name}}"
 }

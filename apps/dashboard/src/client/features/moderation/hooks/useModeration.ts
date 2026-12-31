@@ -10,9 +10,15 @@ import {
   type ModSettings,
 } from "../../../shared/lib/schemas";
 
-interface ModCaseFilters {
+export interface ModCaseFilters {
   userId?: string;
+  moderatorId?: string;
   action?: string;
+  /** ISO time, inclusive. */
+  from?: string;
+  /** ISO time, exclusive. */
+  to?: string;
+  order?: "asc" | "desc";
   page?: number;
   limit?: number;
 }
@@ -28,10 +34,9 @@ export function useModCases(guildId: string, filters?: ModCaseFilters) {
     queryKey: ["guilds", guildId, "mod-cases", filters],
     queryFn: async () => {
       const params = new URLSearchParams();
-      if (filters?.userId) params.set("userId", filters.userId);
-      if (filters?.action) params.set("action", filters.action);
-      if (filters?.page) params.set("page", String(filters.page));
-      if (filters?.limit) params.set("limit", String(filters.limit));
+      for (const [key, value] of Object.entries(filters ?? {})) {
+        if (value !== undefined) params.set(key, String(value));
+      }
       const qs = params.toString();
       const data = await apiFetch<unknown>(
         `/api/guilds/${guildId}/cases${qs ? `?${qs}` : ""}`,

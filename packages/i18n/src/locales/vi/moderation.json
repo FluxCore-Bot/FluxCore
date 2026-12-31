@@ -26,14 +26,18 @@
     "actions": "Hành Động",
     "noCases": "Không tìm thấy trường hợp nào.",
     "noReason": "Không có lý do",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Không có trường hợp nào khớp với bộ lọc"
   },
   "filter": {
     "allActions": "Tất Cả Hành Động",
     "anyMember": "Tất cả thành viên",
     "memberHint": "Tìm theo tên, hoặc dán ID người dùng để tìm người đã rời đi.",
     "searchFailed": "Không thể tìm thành viên. Hãy thử lại.",
-    "useId": "Dùng ID {{id}}"
+    "useId": "Dùng ID {{id}}",
+    "anyModerator": "Tất cả người điều hành",
+    "to": "Đến",
+    "clear": "Xóa bộ lọc",
+    "from": "Từ"
   },
   "pagination": {
     "previous": "Trước",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Chỉnh Sửa Lý Do Trường Hợp #{{id}}",
     "placeholder": "Nhập lý do mới...",
-    "saving": "Đang lưu..."
+    "saving": "Đang lưu...",
+    "required": "Nhập lý do.",
+    "tooLong": "Rút ngắn lý do xuống tối đa {{max}} ký tự.",
+    "restored": "Đã khôi phục các thay đổi chưa lưu của bạn."
   },
   "editReason": "Chỉnh sửa lý do",
   "deleteCase": "Xóa trường hợp",
@@ -54,13 +61,14 @@
     "modLogChannel": "Kênh Nhật Ký Kiểm Duyệt",
     "modLogChannelDesc": "Kênh nơi các hành động kiểm duyệt được ghi lại.",
     "loadFailed": "Không thể tải cài đặt.",
-    "noAccess": "Bạn không có quyền xem hoặc thay đổi các cài đặt này."
+    "noAccess": "Bạn không có quyền xem hoặc thay đổi các cài đặt này.",
+    "channelMissing": "Kênh này không còn tồn tại. Hãy chọn kênh khác."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Đã xóa trường hợp",
+    "caseUpdated": "Đã cập nhật trường hợp",
+    "deleteFailed": "Không thể xóa trường hợp",
+    "updateFailed": "Không thể cập nhật trường hợp",
     "settingFailed": "Cập nhật cài đặt thất bại"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Tự động bỏ cấm thất bại"
   },
   "details": "Chi tiết trường hợp #{{id}}",
-  "memberWarnings": "Cảnh báo của thành viên này: {{total}}"
+  "memberWarnings": "Cảnh báo của thành viên này: {{total}}",
+  "empty": {
+    "title": "Chưa có trường hợp nào",
+    "desc": "Các trường hợp xuất hiện ở đây khi đội ngũ dùng /ban, /tempban, /softban, /kick, /timeout hoặc /note."
+  },
+  "problem": {
+    "gone": "Trường hợp này không còn tồn tại.",
+    "forbidden": "Bạn không có quyền thay đổi các trường hợp.",
+    "retry": "Hãy thử lại sau giây lát."
+  },
+  "edited": "Đã chỉnh sửa bởi {{name}}",
+  "previousReason": "Lý do trước đó",
+  "showCases": "Hiện tất cả trường hợp của {{name}}"
 }

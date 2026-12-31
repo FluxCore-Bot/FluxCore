@@ -26,14 +26,18 @@
     "actions": "การดำเนินการ",
     "noCases": "ไม่พบเคส",
     "noReason": "ไม่มีเหตุผล",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "ไม่มีเคสที่ตรงกับตัวกรองของคุณ"
   },
   "filter": {
     "allActions": "การดำเนินการทั้งหมด",
     "anyMember": "สมาชิกทั้งหมด",
     "memberHint": "ค้นหาด้วยชื่อ หรือวาง ID ผู้ใช้เพื่อค้นหาคนที่ออกไปแล้ว",
     "searchFailed": "ค้นหาสมาชิกไม่สำเร็จ ลองอีกครั้ง",
-    "useId": "ใช้ ID {{id}}"
+    "useId": "ใช้ ID {{id}}",
+    "anyModerator": "ผู้ดูแลทั้งหมด",
+    "to": "ถึง",
+    "clear": "ล้างตัวกรอง",
+    "from": "ตั้งแต่"
   },
   "pagination": {
     "previous": "ก่อนหน้า",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "แก้ไขเหตุผลเคส #{{id}}",
     "placeholder": "ป้อนเหตุผลใหม่...",
-    "saving": "กำลังบันทึก..."
+    "saving": "กำลังบันทึก...",
+    "required": "กรอกเหตุผล",
+    "tooLong": "ย่อเหตุผลให้ไม่เกิน {{max}} อักขระ",
+    "restored": "กู้คืนการเปลี่ยนแปลงที่ยังไม่ได้บันทึกแล้ว"
   },
   "editReason": "แก้ไขเหตุผล",
   "deleteCase": "ลบเคส",
@@ -54,13 +61,14 @@
     "modLogChannel": "แชนเนลบันทึกการจัดการ",
     "modLogChannelDesc": "แชนเนลที่บันทึกการดำเนินการจัดการ",
     "loadFailed": "โหลดการตั้งค่าไม่สำเร็จ",
-    "noAccess": "คุณไม่มีสิทธิ์ดูหรือเปลี่ยนการตั้งค่าเหล่านี้"
+    "noAccess": "คุณไม่มีสิทธิ์ดูหรือเปลี่ยนการตั้งค่าเหล่านี้",
+    "channelMissing": "ไม่มีช่องนี้อีกต่อไป เลือกช่องอื่น"
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "ลบเคสแล้ว",
+    "caseUpdated": "อัปเดตเคสแล้ว",
+    "deleteFailed": "ลบเคสไม่สำเร็จ",
+    "updateFailed": "อัปเดตเคสไม่สำเร็จ",
     "settingFailed": "ไม่สามารถอัปเดตการตั้งค่าได้"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "การปลดแบนอัตโนมัติล้มเหลว"
   },
   "details": "รายละเอียดเคส #{{id}}",
-  "memberWarnings": "คำเตือนของสมาชิกนี้: {{total}}"
+  "memberWarnings": "คำเตือนของสมาชิกนี้: {{total}}",
+  "empty": {
+    "title": "ยังไม่มีเคส",
+    "desc": "เคสจะแสดงที่นี่เมื่อทีมงานใช้ /ban, /tempban, /softban, /kick, /timeout หรือ /note"
+  },
+  "problem": {
+    "gone": "ไม่มีเคสนี้อีกต่อไป",
+    "forbidden": "คุณไม่มีสิทธิ์เปลี่ยนแปลงเคส",
+    "retry": "ลองอีกครั้งในอีกสักครู่"
+  },
+  "edited": "แก้ไขโดย {{name}}",
+  "previousReason": "เหตุผลก่อนหน้า",
+  "showCases": "แสดงเคสทั้งหมดของ {{name}}"
 }

@@ -12,6 +12,7 @@ import { I18nextProvider } from "react-i18next";
 import { DirectionProvider } from "@radix-ui/react-direction";
 import { i18nReady } from "./shared/lib/i18n";
 import { AppDirectionContext, useDirectionState } from "./shared/hooks/useDirection";
+import { parseCaseSearch } from "./features/moderation/lib/caseSearch";
 import { PageSkeleton } from "./shared/ui/skeletons";
 // Shell components load eagerly — they are needed for the first paint.
 import { RootLayout } from "./routes/__root";
@@ -164,6 +165,7 @@ const warningsRoute = createRoute({
 const moderationRoute = createRoute({
   getParentRoute: () => guildRoute,
   path: "/moderation",
+  validateSearch: parseCaseSearch,
   component: ModerationPage,
 });
 

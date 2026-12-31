@@ -26,14 +26,18 @@
     "actions": "İşlemler",
     "noCases": "Vaka bulunamadı.",
     "noReason": "Sebep yok",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Filtrelerinizle eşleşen vaka yok"
   },
   "filter": {
     "allActions": "Tüm İşlemler",
     "anyMember": "Tüm üyeler",
     "memberHint": "Ada göre arayın veya ayrılmış birini bulmak için kullanıcı kimliğini yapıştırın.",
     "searchFailed": "Üyeler aranamadı. Tekrar deneyin.",
-    "useId": "{{id}} kimliğini kullan"
+    "useId": "{{id}} kimliğini kullan",
+    "anyModerator": "Tüm moderatörler",
+    "to": "Bitiş",
+    "clear": "Filtreleri temizle",
+    "from": "Başlangıç"
   },
   "pagination": {
     "previous": "Önceki",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "#{{id}} Vakasının Sebebini Düzenle",
     "placeholder": "Yeni sebep girin...",
-    "saving": "Kaydediliyor..."
+    "saving": "Kaydediliyor...",
+    "required": "Bir sebep girin.",
+    "tooLong": "Sebebi en fazla {{max}} karaktere kısaltın.",
+    "restored": "Kaydedilmemiş değişiklikleriniz geri yüklendi."
   },
   "editReason": "Sebebi düzenle",
   "deleteCase": "Vakayı sil",
@@ -54,13 +61,14 @@
     "modLogChannel": "Moderasyon Günlük Kanalı",
     "modLogChannelDesc": "Moderasyon eylemlerinin günlüğe kaydedildiği kanal.",
     "loadFailed": "Ayarlar yüklenemedi.",
-    "noAccess": "Bu ayarları görüntüleme veya değiştirme izniniz yok."
+    "noAccess": "Bu ayarları görüntüleme veya değiştirme izniniz yok.",
+    "channelMissing": "Bu kanal artık mevcut değil. Başka birini seçin."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Vaka silindi",
+    "caseUpdated": "Vaka güncellendi",
+    "deleteFailed": "Vaka silinemedi",
+    "updateFailed": "Vaka güncellenemedi",
     "settingFailed": "Ayar güncellenemedi"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Otomatik kaldırma başarısız oldu"
   },
   "details": "#{{id}} numaralı vakanın ayrıntıları",
-  "memberWarnings": "Bu üyenin uyarıları: {{total}}"
+  "memberWarnings": "Bu üyenin uyarıları: {{total}}",
+  "empty": {
+    "title": "Henüz vaka yok",
+    "desc": "Ekip /ban, /tempban, /softban, /kick, /timeout veya /note kullandığında vakalar burada görünür."
+  },
+  "problem": {
+    "gone": "Bu vaka artık mevcut değil.",
+    "forbidden": "Vakaları değiştirme izniniz yok.",
+    "retry": "Birazdan tekrar deneyin."
+  },
+  "edited": "Düzenleyen: {{name}}",
+  "previousReason": "Önceki sebep",
+  "showCases": "{{name}} için tüm vakaları göster"
 }

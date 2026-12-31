@@ -26,14 +26,18 @@
     "actions": "Actions",
     "noCases": "No cases found.",
     "noReason": "No reason",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Egyetlen ügy sem felel meg a szűrőknek"
   },
   "filter": {
     "allActions": "All Actions",
     "anyMember": "Minden tag",
     "memberHint": "Keress név alapján, vagy illessz be egy felhasználói azonosítót, ha valaki már kilépett.",
     "searchFailed": "A tagok keresése nem sikerült. Próbáld újra.",
-    "useId": "{{id}} azonosító használata"
+    "useId": "{{id}} azonosító használata",
+    "anyModerator": "Minden moderátor",
+    "to": "Eddig",
+    "clear": "Szűrők törlése",
+    "from": "Ettől"
   },
   "pagination": {
     "previous": "Previous",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Edit Case #{{id}} Reason",
     "placeholder": "Enter new reason...",
-    "saving": "Saving..."
+    "saving": "Saving...",
+    "required": "Adj meg egy okot.",
+    "tooLong": "Rövidítsd az okot legfeljebb {{max}} karakterre.",
+    "restored": "A nem mentett módosításaid visszaálltak."
   },
   "editReason": "Edit reason",
   "deleteCase": "Delete case",
@@ -54,13 +61,14 @@
     "modLogChannel": "Mod Log Channel",
     "modLogChannelDesc": "Channel where moderation actions are logged.",
     "loadFailed": "A beállításokat nem sikerült betölteni.",
-    "noAccess": "Nincs jogosultságod e beállítások megtekintéséhez vagy módosításához."
+    "noAccess": "Nincs jogosultságod e beállítások megtekintéséhez vagy módosításához.",
+    "channelMissing": "Ez a csatorna már nem létezik. Válassz másikat."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Ügy törölve",
+    "caseUpdated": "Ügy frissítve",
+    "deleteFailed": "Az ügyet nem sikerült törölni",
+    "updateFailed": "Az ügyet nem sikerült frissíteni",
     "settingFailed": "A beállítást nem sikerült frissíteni"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Az automatikus feloldás nem sikerült"
   },
   "details": "A(z) #{{id}} ügy részletei",
-  "memberWarnings": "A tag figyelmeztetései: {{total}}"
+  "memberWarnings": "A tag figyelmeztetései: {{total}}",
+  "empty": {
+    "title": "Még nincsenek ügyek",
+    "desc": "Az ügyek itt jelennek meg, amikor a csapat a /ban, /tempban, /softban, /kick, /timeout vagy /note parancsot használja."
+  },
+  "problem": {
+    "gone": "Ez az ügy már nem létezik.",
+    "forbidden": "Nincs jogosultságod az ügyek módosításához.",
+    "retry": "Próbáld újra egy pillanat múlva."
+  },
+  "edited": "Szerkesztette: {{name}}",
+  "previousReason": "Korábbi ok",
+  "showCases": "{{name}} összes ügyének megjelenítése"
 }

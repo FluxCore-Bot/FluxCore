@@ -26,14 +26,18 @@
     "actions": "Akcje",
     "noCases": "Nie znaleziono spraw.",
     "noReason": "Brak powodu",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Żadna sprawa nie pasuje do filtrów"
   },
   "filter": {
     "allActions": "Wszystkie akcje",
     "anyMember": "Wszyscy członkowie",
     "memberHint": "Szukaj po nazwie lub wklej ID użytkownika, aby znaleźć kogoś, kto opuścił serwer.",
     "searchFailed": "Nie udało się wyszukać członków. Spróbuj ponownie.",
-    "useId": "Użyj ID {{id}}"
+    "useId": "Użyj ID {{id}}",
+    "anyModerator": "Wszyscy moderatorzy",
+    "to": "Do",
+    "clear": "Wyczyść filtry",
+    "from": "Od"
   },
   "pagination": {
     "previous": "Poprzednia",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Edytuj powód sprawy #{{id}}",
     "placeholder": "Wpisz nowy powód...",
-    "saving": "Zapisywanie..."
+    "saving": "Zapisywanie...",
+    "required": "Podaj powód.",
+    "tooLong": "Skróć powód do maksymalnie {{max}} znaków.",
+    "restored": "Przywrócono niezapisane zmiany."
   },
   "editReason": "Edytuj powód",
   "deleteCase": "Usuń sprawę",
@@ -54,13 +61,14 @@
     "modLogChannel": "Kanał logów moderacji",
     "modLogChannelDesc": "Kanał, w którym rejestrowane są akcje moderacji.",
     "loadFailed": "Nie udało się wczytać ustawień.",
-    "noAccess": "Nie masz uprawnień do przeglądania ani zmiany tych ustawień."
+    "noAccess": "Nie masz uprawnień do przeglądania ani zmiany tych ustawień.",
+    "channelMissing": "Ten kanał już nie istnieje. Wybierz inny."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Sprawa usunięta",
+    "caseUpdated": "Sprawa zaktualizowana",
+    "deleteFailed": "Nie udało się usunąć sprawy",
+    "updateFailed": "Nie udało się zaktualizować sprawy",
     "settingFailed": "Nie udało się zaktualizować ustawienia"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Automatyczne odbanowanie nie powiodło się"
   },
   "details": "Szczegóły sprawy #{{id}}",
-  "memberWarnings": "Ostrzeżenia tego członka: {{total}}"
+  "memberWarnings": "Ostrzeżenia tego członka: {{total}}",
+  "empty": {
+    "title": "Nie ma jeszcze spraw",
+    "desc": "Sprawy pojawiają się tutaj, gdy ekipa użyje /ban, /tempban, /softban, /kick, /timeout lub /note."
+  },
+  "problem": {
+    "gone": "Ta sprawa już nie istnieje.",
+    "forbidden": "Nie masz uprawnień do zmiany spraw.",
+    "retry": "Spróbuj ponownie za chwilę."
+  },
+  "edited": "Edytowane przez: {{name}}",
+  "previousReason": "Poprzedni powód",
+  "showCases": "Pokaż wszystkie sprawy: {{name}}"
 }

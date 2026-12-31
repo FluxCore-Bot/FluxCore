@@ -1,6 +1,8 @@
 import { getPrisma } from "@fluxcore/database";
 import type {
   ModCase,
+  ModCaseFilters,
+  ModCaseWithEdits,
   ModCaseStats,
   ModGuildSettings,
   CreateModCaseInput,
@@ -27,27 +29,32 @@ export async function createModCase(input: CreateModCaseInput): Promise<ModCase>
 
 export async function getModCases(
   guildId: string,
-  filters?: { targetId?: string; action?: string; page?: number; limit?: number },
-): Promise<{ cases: ModCase[]; total: number }> {
+  filters?: ModCaseFilters,
+): Promise<{ cases: ModCaseWithEdits[]; total: number }> {
   const prisma = getPrisma();
   const page = filters?.page ?? 1;
   const limit = filters?.limit ?? CASES_PER_PAGE;
 
   const where: Record<string, unknown> = { guildId };
   if (filters?.targetId) where.targetId = filters.targetId;
+  if (filters?.moderatorId) where.moderatorId = filters.moderatorId;
   if (filters?.action) where.action = filters.action;
+  if (filters?.from || filters?.to) where.createdAt = { gte: filters.from, lt: filters.to };
+  const order = filters?.order ?? "desc";
 
   const [cases, total] = await Promise.all([
     prisma.modCase.findMany({
       where,
-      orderBy: { createdAt: "desc" },
+      // The id breaks ties, so cases created together cannot swap pages.
+      orderBy: [{ createdAt: order }, { id: order }],
+      include: { edits: { orderBy: { id: "desc" } } },
       skip: (page - 1) * limit,
       take: limit,
     }),
     prisma.modCase.count({ where }),
   ]);
 
-  return { cases: cases as ModCase[], total };
+  return { cases: cases as ModCaseWithEdits[], total };
 }
 
 export async function getModCaseById(id: number, guildId: string): Promise<ModCase | null> {
@@ -56,21 +63,26 @@ export async function getModCaseById(id: number, guildId: string): Promise<ModCa
   return (row as ModCase) ?? null;
 }
 
+/**
+ * Correct a case's reason, keeping what it said before and who changed it.
+ * Returns null if the case is not in this guild.
+ */
 export async function updateModCase(
   id: number,
   guildId: string,
-  data: { reason?: string },
-): Promise<ModCase> {
+  { reason, editorId }: { reason: string; editorId: string },
+): Promise<ModCase | null> {
   const prisma = getPrisma();
-  const row = await prisma.modCase.update({
-    where: { id },
-    data: {
-      ...data,
-      // Ensure we only update cases belonging to this guild
-      guildId,
-    },
+  return prisma.$transaction(async (tx) => {
+    const existing = await tx.modCase.findFirst({ where: { id, guildId } });
+    if (!existing) return null;
+    if (existing.reason === reason) return existing as ModCase;
+
+    await tx.modCaseEdit.create({
+      data: { caseId: id, editorId, previousReason: existing.reason },
+    });
+    return (await tx.modCase.update({ where: { id }, data: { reason } })) as ModCase;
   });
-  return row as ModCase;
 }
 
 /** Guild-wide case totals, independent of any list filter or page. */
