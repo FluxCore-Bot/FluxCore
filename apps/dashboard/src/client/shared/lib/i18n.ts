@@ -1,3 +1,5 @@
+// vite-env.d.ts is gitignored, so ask for these types here.
+/// <reference types="vite/client" />
 import { initClientI18n } from "@fluxcore/i18n/client";
 
 /** Set by vite.config.ts; changes whenever any translation does. */
