@@ -66,7 +66,11 @@ Their options:
   hour, 6 hours, 12 hours, 1 day, 3 days, 7 days, 14 days, 30 days),
   **reason**, **delete-days** (0–7). The bot checks for expired tempbans
   every 60 seconds and unbans the member on the first check after the
-  duration has passed, so an unban can land up to a minute late.
+  duration has passed, so an unban can land up to a minute late. If Discord
+  refuses the unban, the bot tries again after a minute and then at growing
+  intervals, up to 12 attempts over about 20 hours. If every attempt fails
+  the member stays banned and you have to unban them by hand; see
+  [When a tempban cannot be lifted](#when-a-tempban-cannot-be-lifted).
 - `/softban` — **user** (required), **reason**.
 - `/kick` — **user** (required), **reason**.
 - `/timeout` — **user** (required), **duration** (required), **reason**.
@@ -122,7 +126,9 @@ not to "everyone can post". Neither command records a case.
 
 - `/case` — **id** (required, 1 or higher). The reply shows the action,
   target, moderator, reason, whether the case is still active, when it was
-  created, and — for timeouts and tempbans — the duration and expiry.
+  created, and — for timeouts and tempbans — the duration and expiry. A
+  tempban the bot has failed to lift also shows an **Unban** line with the
+  last error, and either the next retry or that the bot gave up.
   A number with no matching case in this server replies *not found*.
 - `/cases` — **user** (required). Results come 10 to a page, with Previous
   and Next buttons when there is more than one page. Only the moderator who
@@ -132,6 +138,21 @@ not to "everyone can post". Neither command records a case.
   characters). The note is stored as a case with the action *note*, and the
   confirmation is visible to you alone. The member is never messaged about
   a note.
+
+### When a tempban cannot be lifted
+
+The usual cause is that the bot has lost the **Ban Members** permission.
+Restore it while the bot is still retrying and the next attempt lifts the
+ban. A member somebody has already unbanned counts as lifted.
+
+After the last failed attempt the bot closes the case and reports it in
+three places:
+
+- a message in the Moderation Events channel from the **Logs** page, if that
+  card is on, and in the **Mod Log Channel** below, if you picked one;
+- a `modTempbanLiftFailed` entry in the event log on the **Logs** page,
+  whether or not any channel is set;
+- the **Unban** line in `/case`.
 
 ### What members are told
 
@@ -156,7 +177,8 @@ Open **Moderation** from the guild sidebar. The page has three parts.
 
 Three cards across the top, each counting your whole server whatever filter
 or page the table is on. **Total Cases** is every recorded case, **Active
-Tempbans** is the tempbans the bot has not lifted yet, and **Last 24h** is the
+Tempbans** is the tempbans the bot has still to lift (one it gave up on is no
+longer counted), and **Last 24h** is the
 cases created in the past day. A card shows a dash when its number could not
 be loaded.
 
@@ -181,7 +203,7 @@ filter offers *Warn*.
 | Control | Effect |
 | --- | --- |
 | **DM on Punishment** | *Send a DM to users when they are punished (ban, kick, timeout).* Switching it off stops `/ban`, `/tempban`, `/softban`, `/kick`, and `/timeout` from messaging the member; the punishment and its case are unaffected. A server that has never opened these settings behaves as though the switch is on. |
-| **Mod Log Channel** | Stores your choice of one text channel, or *None*. The choice is saved and shown again when the page reloads. No moderation case is posted to the channel you pick: nothing in the bot reads this setting today. To have the bot post messages into a channel when something happens in your server, configure the **Logs** page instead. |
+| **Mod Log Channel** | Stores your choice of one text channel, or *None*. The choice is saved and shown again when the page reloads. The bot posts here only when it gives up on lifting a tempban. No moderation case is posted to the channel you pick. To have the bot post messages into a channel when something happens in your server, configure the **Logs** page instead. |
 
 Both settings save the moment you change them — there is no separate save
 button on this section.

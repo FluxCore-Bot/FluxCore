@@ -11,6 +11,19 @@ export interface ModCase {
   expiresAt: Date | null;
   active: boolean;
   createdAt: Date;
+  /** Failed attempts to lift this tempban. */
+  unbanAttempts: number;
+  /** Earliest time of the next attempt, after a failure. */
+  unbanRetryAt: Date | null;
+  /** When the bot gave up lifting this tempban; the member is still banned. */
+  unbanFailedAt: Date | null;
+  unbanError: string | null;
+}
+
+export interface UnbanFailure {
+  error: string;
+  /** When to try again, or null to give up and close the case. */
+  retryAt: Date | null;
 }
 
 export interface ModCaseStats {

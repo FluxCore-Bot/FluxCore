@@ -1,13 +1,25 @@
-import type { EmbedBuilder, Guild, TextChannel } from "discord.js";
+import type { EmbedBuilder } from "discord.js";
 import { ChannelType } from "discord.js";
 import { logger } from "@fluxcore/utils";
+
+/** The parts of a discord.js Guild needed to post a log embed. */
+export interface LogGuild {
+  id: string;
+  channels: {
+    cache: {
+      get(channelId: string):
+        | { type: ChannelType; send?: (payload: { embeds: EmbedBuilder[] }) => Promise<unknown> }
+        | undefined;
+    };
+  };
+}
 
 /**
  * Safely send a log embed to a log channel.
  * Silently handles channel not found, wrong type, or permission errors.
  */
 export async function sendLogEmbed(
-  guild: Guild,
+  guild: LogGuild,
   channelId: string,
   embed: EmbedBuilder,
 ): Promise<void> {
@@ -16,7 +28,7 @@ export async function sendLogEmbed(
     if (!channel) return;
     if (channel.type !== ChannelType.GuildText) return;
 
-    await (channel as TextChannel).send({ embeds: [embed] });
+    await channel.send?.({ embeds: [embed] });
   } catch (error) {
     // Silently ignore permission errors / unknown channels — log at debug level
     logger.debug(

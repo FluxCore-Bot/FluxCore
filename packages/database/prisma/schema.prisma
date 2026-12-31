@@ -234,6 +234,12 @@ model ModCase {
   active      Boolean   @default(true)
   createdAt   DateTime  @default(now())
 
+  // Lifting an expired tempban (see systems/moderation/scheduler.ts)
+  unbanAttempts Int       @default(0) // Failed attempts so far
+  unbanRetryAt  DateTime? // Do not try again before this
+  unbanFailedAt DateTime? // Set when the bot gave up: the member is still banned
+  unbanError    String? // Last failure
+
   @@index([guildId, targetId])
   @@index([guildId, createdAt])
   @@index([guildId, action])

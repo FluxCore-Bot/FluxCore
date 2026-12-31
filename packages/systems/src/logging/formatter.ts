@@ -305,3 +305,25 @@ export function formatGuildUpdate(oldGuild: Guild, newGuild: Guild): EmbedBuilde
   embed.setDescription(changes.length > 0 ? changes.join("\n") : "Settings were updated");
   return embed;
 }
+
+/** Format a notice that the bot gave up lifting an expired tempban. */
+export function formatTempbanLiftFailed(
+  modCase: { id: number; targetId: string },
+  attempts: number,
+  error: string,
+): EmbedBuilder {
+  return new EmbedBuilder()
+    .setColor(LOG_COLORS.moderation)
+    .setTitle("Tempban Could Not Be Lifted")
+    .setDescription(
+      `The tempban on <@${modCase.targetId}> has expired, but every attempt to unban them failed. ` +
+        "They are **still banned** and I will not try again. Unban them by hand in Server Settings.",
+    )
+    .addFields(
+      { name: "Case", value: `#${modCase.id}`, inline: true },
+      { name: "Attempts", value: String(attempts), inline: true },
+      { name: "Last Error", value: error.slice(0, 1024) || "Unknown error" },
+    )
+    .setFooter({ text: `User ID: ${modCase.targetId}` })
+    .setTimestamp();
+}
