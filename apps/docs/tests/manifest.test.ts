@@ -150,11 +150,11 @@ describe("buildScreenshotChecklist", () => {
     expect(checklist).toContain("dark");
   });
 
-  it("emits one row per page for the real manifest's 18 dashboard pages", () => {
+  it("emits one row per page for the real manifest's 19 dashboard pages", () => {
     const pages = scanDashboardPages(repoRoot);
-    expect(pages.length).toBe(18);
+    expect(pages.length).toBe(19);
     const checklist = buildScreenshotChecklist(pages);
     const rowLines = checklist.split("\n").filter((line) => line.startsWith("| `"));
-    expect(rowLines.length).toBe(18);
+    expect(rowLines.length).toBe(19);
   });
 });
