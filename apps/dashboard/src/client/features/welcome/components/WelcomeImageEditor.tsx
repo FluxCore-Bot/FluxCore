@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from "react";
+import { LoadError } from "../../../shared/components/LoadError";
 import {
   Image,
   Palette,
@@ -65,9 +66,9 @@ export function WelcomeImageEditor({
   type,
 }: WelcomeImageEditorProps) {
   const { t } = useTranslation(["welcome", "common", "errors"]);
-  const { data: templateData } = useWelcomeTemplates();
-  const { data: fontData } = useWelcomeFonts();
-  const { data: presetData } = useWelcomePresets();
+  const templateQuery = useWelcomeTemplates();
+  const fontQuery = useWelcomeFonts();
+  const presetQuery = useWelcomePresets();
   const { data: user } = useAuth();
   const serverPreview = useWelcomeImagePreview(guildId);
 
@@ -87,9 +88,9 @@ export function WelcomeImageEditor({
   const clientRender = useLatestOnly();
   const serverRender = useLatestOnly();
 
-  const templates = templateData?.templates ?? [];
-  const fonts = fontData?.fonts ?? [];
-  const presets = presetData?.backgrounds ?? [];
+  const templates = templateQuery.data?.templates ?? [];
+  const fonts = fontQuery.data?.fonts ?? [];
+  const presets = presetQuery.data?.backgrounds ?? [];
 
   const avatarUrl = user?.avatar
     ? `https://cdn.discordapp.com/avatars/${user.userId}/${user.avatar}.png?size=256`
@@ -275,6 +276,18 @@ export function WelcomeImageEditor({
       type: "color",
       imageKey: undefined,
     });
+  }
+
+  // Without its choices the editor would offer empty lists.
+  const failed = [templateQuery, fontQuery, presetQuery].filter((q) => q.isError && !q.data);
+  if (failed.length > 0) {
+    return (
+      <LoadError
+        error={failed[0].error}
+        onRetry={() => failed.forEach((q) => void q.refetch())}
+        isRetrying={failed.some((q) => q.isFetching)}
+      />
+    );
   }
 
   return (

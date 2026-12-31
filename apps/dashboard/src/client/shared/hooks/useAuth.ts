@@ -5,6 +5,7 @@ import { UserSchema, type User } from "../lib/schemas";
 export function useAuth() {
   return useQuery<User | null>({
     queryKey: ["auth", "me"],
+    meta: { errors: "self" },
     queryFn: async () => {
       try {
         const res = await fetch("/auth/me");

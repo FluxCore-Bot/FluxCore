@@ -204,5 +204,15 @@
     "more": "Nog {{total}}",
     "empty": "Geen resultaten voor \"{{query}}\"",
     "resultCount": "{{total}} resultaten"
+  },
+  "load": {
+    "title": "Dit kon niet worden geladen",
+    "desc": "Dit betekent niet dat het leeg is. Controleer je verbinding en probeer het opnieuw.",
+    "noAccess": "Je hebt geen toestemming om dit te bekijken."
+  },
+  "server": {
+    "noBot": "FluxCore zit niet in deze server",
+    "noAccess": "Je kunt deze server niet openen",
+    "permissionsFailed": "Je rechten konden niet worden gecontroleerd, dus sommige pagina's gaan misschien niet open."
   }
 }

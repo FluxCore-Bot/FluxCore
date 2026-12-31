@@ -81,7 +81,8 @@
       "target": "Cilj",
       "timestamp": "Kdaj"
     },
-    "noEntries": "Še ni vnosov v revizijskem dnevniku."
+    "noEntries": "Še ni vnosov v revizijskem dnevniku.",
+    "ownOnly": "Prikazana so samo vaša dejanja. Lastnik strežnika vidi dejanja vseh."
   },
   "pagination": {
     "previous": "Prejšnja",

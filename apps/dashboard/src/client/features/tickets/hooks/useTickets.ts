@@ -53,6 +53,7 @@ export function useCloseTicket(guildId: string) {
 export function useTicketPanels(guildId: string) {
   return useQuery<TicketPanelItem[]>({
     queryKey: ["guilds", guildId, "ticket-panels"],
+    meta: { errors: "section" },
     queryFn: async () => {
       const data = await apiFetch<unknown>(
         `/api/guilds/${guildId}/ticket-panels`,
@@ -141,6 +142,7 @@ export function useSendTicketPanel(guildId: string) {
 export function useTicketSettings(guildId: string) {
   return useQuery<TicketSettingsItem>({
     queryKey: ["guilds", guildId, "ticket-settings"],
+    meta: { errors: "section" },
     queryFn: async () => {
       const data = await apiFetch<unknown>(
         `/api/guilds/${guildId}/ticket-settings`,

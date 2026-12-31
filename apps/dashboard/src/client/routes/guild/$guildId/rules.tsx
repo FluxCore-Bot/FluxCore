@@ -162,7 +162,8 @@ export function RulesPage() {
   const { data: rules = [], isLoading } = useRules(guildId);
   const { data: constants } = useConstants();
   const labels = useAutomationLabels(constants);
-  const { data: analytics } = useAnalytics(guildId, 7);
+  // Only feeds two of the counters above the list, so its failure shows there.
+  const { data: analytics } = useAnalytics(guildId, 7, false);
   const createRule = useCreateRule(guildId);
   const updateRule = useUpdateRule(guildId);
   const deleteRule = useDeleteRule(guildId);
@@ -365,8 +366,8 @@ export function RulesPage() {
   };
 
   const activeRules = rules.filter((r) => r.enabled).length;
-  const executions7d = analytics?.summary.totalExecutions ?? 0;
-  const successRate = analytics?.summary.successRate ?? 100;
+  const executions7d = analytics?.summary.totalExecutions ?? "\u2014";
+  const successRate = analytics?.summary.successRate;
 
   return (
     <div className="space-y-6">
@@ -417,9 +418,9 @@ export function RulesPage() {
             />
             <StatsCard
               label={t("stats.successRate")}
-              value={rules.length > 0 ? `${Math.round(successRate)}%` : "--"}
+              value={rules.length > 0 && successRate !== undefined ? `${Math.round(successRate)}%` : "\u2014"}
               icon={Target}
-              accent={successRate >= 90 ? "success" : "warning"}
+              accent={successRate === undefined ? "neutral" : successRate >= 90 ? "success" : "warning"}
             />
           </div>
 

@@ -81,7 +81,8 @@
       "target": "Merkis",
       "timestamp": "Kad"
     },
-    "noEntries": "Audita zurnala ierakstu nav."
+    "noEntries": "Audita zurnala ierakstu nav.",
+    "ownOnly": "Tiek rādītas tikai jūsu darbības. Servera īpašnieks redz visu darbības."
   },
   "pagination": {
     "previous": "Iepriekssejais",

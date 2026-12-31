@@ -204,5 +204,15 @@
     "more": "還有 {{total}} 項",
     "empty": "沒有符合「{{query}}」的結果",
     "resultCount": "{{total}} 筆結果"
+  },
+  "load": {
+    "title": "無法載入",
+    "desc": "這並不表示內容為空。請檢查網路連線後重試。",
+    "noAccess": "您沒有檢視此內容的權限。"
+  },
+  "server": {
+    "noBot": "FluxCore 不在此伺服器中",
+    "noAccess": "您無法開啟此伺服器",
+    "permissionsFailed": "無法檢查您的權限，因此某些頁面可能打不開。"
   }
 }

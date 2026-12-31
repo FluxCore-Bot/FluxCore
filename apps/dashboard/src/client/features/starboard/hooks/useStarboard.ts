@@ -31,6 +31,7 @@ export interface StarboardEntriesResponse {
 export function useStarboardSettings(guildId: string) {
   return useQuery<StarboardSettings>({
     queryKey: ["guilds", guildId, "starboard-settings"],
+    meta: { errors: "section" },
     queryFn: () => apiFetch<StarboardSettings>(`/api/guilds/${guildId}/starboard-settings`),
   });
 }

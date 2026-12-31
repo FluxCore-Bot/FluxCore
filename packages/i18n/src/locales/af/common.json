@@ -204,5 +204,15 @@
     "more": "Nog {{total}}",
     "empty": "Geen resultate vir \"{{query}}\" nie",
     "resultCount": "{{total}} resultate"
+  },
+  "load": {
+    "title": "Dit kon nie gelaai word nie",
+    "desc": "Dit beteken nie dat dit leeg is nie. Gaan jou verbinding na en probeer weer.",
+    "noAccess": "Jy het nie toestemming om dit te sien nie."
+  },
+  "server": {
+    "noBot": "FluxCore is nie in hierdie bediener nie",
+    "noAccess": "Jy kan nie hierdie bediener oopmaak nie",
+    "permissionsFailed": "Jou toestemmings kon nie nagegaan word nie, so sommige bladsye maak dalk nie oop nie."
   }
 }

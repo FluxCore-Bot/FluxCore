@@ -81,7 +81,8 @@
       "target": "Target",
       "timestamp": "When"
     },
-    "noEntries": "No audit log entries yet."
+    "noEntries": "No audit log entries yet.",
+    "ownOnly": "Zobrazujú sa len vaše akcie. Vlastník servera vidí akcie všetkých."
   },
   "pagination": {
     "previous": "Previous",

@@ -81,7 +81,8 @@
       "target": "Target",
       "timestamp": "Kailan"
     },
-    "noEntries": "Wala pang mga entry sa audit log."
+    "noEntries": "Wala pang mga entry sa audit log.",
+    "ownOnly": "Sarili mong mga aksyon lang ang ipinapakita. Nakikita ng may-ari ng server ang sa lahat."
   },
   "pagination": {
     "previous": "Nakaraan",

@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { useParams } from "@tanstack/react-router";
 import { useLogEntries, type LogFilters } from "../hooks/useLogging";
 import { CATEGORY_ICONS } from "./EventLogConfig";
+import { LoadError } from "../../../shared/components/LoadError";
 import { Icon } from "../../../shared/components/Icon";
 import { Input } from "../../../shared/ui/input";
 import { Button } from "../../../shared/ui/button";
@@ -59,7 +60,7 @@ export function EventLogBrowser() {
   if (category !== ALL_CATEGORIES) filters.category = category;
   if (targetId.trim()) filters.targetId = targetId.trim();
 
-  const { data, isLoading } = useLogEntries(guildId, filters);
+  const { data, isLoading, error, refetch, isFetching } = useLogEntries(guildId, filters);
 
   const totalPages = data ? Math.max(1, Math.ceil(data.total / PAGE_SIZE)) : 1;
 
@@ -120,7 +121,9 @@ export function EventLogBrowser() {
 
       {isLoading ? (
         <TableSkeleton rows={8} />
-      ) : !data || data.entries.length === 0 ? (
+      ) : !data ? (
+        <LoadError error={error} onRetry={() => void refetch()} isRetrying={isFetching} />
+      ) : data.entries.length === 0 ? (
         <EmptyState
           icon="shield"
           title={t("events.empty.title")}

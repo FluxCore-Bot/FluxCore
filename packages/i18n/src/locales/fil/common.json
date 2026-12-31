@@ -204,5 +204,15 @@
     "more": "{{total}} pa",
     "empty": "Walang resulta para sa \"{{query}}\"",
     "resultCount": "{{total}} na resulta"
+  },
+  "load": {
+    "title": "Hindi ito ma-load",
+    "desc": "Hindi ibig sabihin nito na walang laman. Suriin ang iyong koneksyon at subukan muli.",
+    "noAccess": "Wala kang pahintulot na tingnan ito."
+  },
+  "server": {
+    "noBot": "Wala ang FluxCore sa server na ito",
+    "noAccess": "Hindi mo mabubuksan ang server na ito",
+    "permissionsFailed": "Hindi nasuri ang iyong mga pahintulot, kaya maaaring hindi bumukas ang ilang pahina."
   }
 }

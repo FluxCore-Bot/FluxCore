@@ -81,7 +81,8 @@
       "target": "Țintă",
       "timestamp": "Când"
     },
-    "noEntries": "Nu există înregistrări în jurnalul de audit încă."
+    "noEntries": "Nu există înregistrări în jurnalul de audit încă.",
+    "ownOnly": "Sunt afișate doar acțiunile tale. Proprietarul serverului le vede pe ale tuturor."
   },
   "pagination": {
     "previous": "Anterior",

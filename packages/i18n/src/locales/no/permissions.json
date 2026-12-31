@@ -81,7 +81,8 @@
       "target": "Mål",
       "timestamp": "Når"
     },
-    "noEntries": "Ingen revisjonsloggoppføringer ennå."
+    "noEntries": "Ingen revisjonsloggoppføringer ennå.",
+    "ownOnly": "Viser bare dine egne handlinger. Servereieren ser alles."
   },
   "pagination": {
     "previous": "Forrige",

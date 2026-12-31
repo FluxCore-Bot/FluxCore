@@ -81,7 +81,8 @@
       "target": "Teiken",
       "timestamp": "Wanneer"
     },
-    "noEntries": "Nog geen ouditlogboek-inskrywings nie."
+    "noEntries": "Nog geen ouditlogboek-inskrywings nie.",
+    "ownOnly": "Slegs jou eie aksies word gewys. Die bedienereienaar sien almal s'n."
   },
   "pagination": {
     "previous": "Vorige",

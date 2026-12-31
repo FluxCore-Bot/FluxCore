@@ -204,5 +204,15 @@
     "more": "还有 {{total}} 项",
     "empty": "没有与“{{query}}”匹配的结果",
     "resultCount": "{{total}} 条结果"
+  },
+  "load": {
+    "title": "无法加载",
+    "desc": "这并不表示内容为空。请检查网络连接后重试。",
+    "noAccess": "您没有查看此内容的权限。"
+  },
+  "server": {
+    "noBot": "FluxCore 不在此服务器中",
+    "noAccess": "您无法打开此服务器",
+    "permissionsFailed": "无法检查您的权限，因此某些页面可能打不开。"
   }
 }

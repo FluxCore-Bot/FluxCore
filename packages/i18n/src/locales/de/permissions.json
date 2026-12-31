@@ -81,7 +81,8 @@
       "target": "Ziel",
       "timestamp": "Wann"
     },
-    "noEntries": "Noch keine Audit-Protokolleintraege."
+    "noEntries": "Noch keine Audit-Protokolleintraege.",
+    "ownOnly": "Es werden nur Ihre eigenen Aktionen angezeigt. Der Serverbesitzer sieht alle."
   },
   "pagination": {
     "previous": "Zurueck",

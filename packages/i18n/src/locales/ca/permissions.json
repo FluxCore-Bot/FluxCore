@@ -81,7 +81,8 @@
       "target": "Objectiu",
       "timestamp": "Quan"
     },
-    "noEntries": "Encara no hi ha entrades al registre d'auditoria."
+    "noEntries": "Encara no hi ha entrades al registre d'auditoria.",
+    "ownOnly": "Només es mostren les teves accions. El propietari del servidor veu les de tothom."
   },
   "pagination": {
     "previous": "Anterior",

@@ -3,6 +3,7 @@ import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
 import { ApiError } from "../../../shared/lib/client";
+import { LoadError } from "../../../shared/components/LoadError";
 import { PageHeader } from "../../../shared/components/PageHeader";
 import {
   useStarboardSettings,
@@ -40,7 +41,7 @@ import { PageSkeleton, TableSkeleton } from "../../../shared/ui/skeletons";
 export function StarboardPage() {
   const { guildId } = useParams({ from: "/guild/$guildId" });
   const { t } = useTranslation("starboard");
-  const { data: settings, isLoading } = useStarboardSettings(guildId);
+  const { data: settings, isLoading, error: settingsError, refetch: refetchSettings } = useStarboardSettings(guildId);
   const updateSettings = useUpdateStarboardSettings(guildId);
   const [page, setPage] = useState(1);
   const { data: entriesData, isLoading: entriesLoading } = useStarboardEntries(guildId, page);
@@ -107,121 +108,127 @@ export function StarboardPage() {
 
         {/* Settings Tab */}
         <TabsContent value="settings">
-          <Card className="bg-surface-container p-6 glass-edge">
-            <div className="mb-6 flex items-center justify-between">
-              <div>
-                <h3 className="font-label text-lg font-semibold">{t("settings.title")}</h3>
-                <p className="text-sm text-text-muted">
-                  {t("settings.description")}
-                </p>
-              </div>
-              <Switch checked={enabled} onCheckedChange={setEnabled} />
-            </div>
-
-            <Separator className="mb-6" />
-
-            <div className="space-y-6">
-              {/* Channel */}
-              <div>
-                <Label htmlFor="starboard-channel">{t("settings.channelId")}</Label>
-                <DiscordSelect
-                  guildId={guildId}
-                  type="text"
-                  value={channelId}
-                  onValueChange={setChannelId}
-                  placeholder={t("settings.channelId")}
-                  allowNone
-                />
-                <p className="mt-1 text-xs text-text-muted">
-                  {t("settings.channelIdDesc")}
-                </p>
-              </div>
-
-              {/* Emoji & Threshold */}
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                <div>
-                  <Label htmlFor="starboard-emoji">{t("settings.starEmoji")}</Label>
-                  <Input
-                    id="starboard-emoji"
-                    placeholder={"\u2B50"}
-                    value={emoji}
-                    onChange={(e) => setEmoji(e.target.value)}
-                    className="mt-1"
-                  />
-                  <p className="mt-1 text-xs text-text-muted">
-                    {t("settings.starEmojiDesc")}
-                  </p>
+          {settings ? (
+            <>
+              <Card className="bg-surface-container p-6 glass-edge">
+                <div className="mb-6 flex items-center justify-between">
+                  <div>
+                    <h3 className="font-label text-lg font-semibold">{t("settings.title")}</h3>
+                    <p className="text-sm text-text-muted">
+                      {t("settings.description")}
+                    </p>
+                  </div>
+                  <Switch checked={enabled} onCheckedChange={setEnabled} />
                 </div>
-                <div>
-                  <Label htmlFor="starboard-threshold">{t("settings.threshold")}</Label>
-                  <Input
-                    id="starboard-threshold"
-                    type="number"
-                    min={1}
-                    max={100}
-                    value={threshold}
-                    onChange={(e) => {
-                      const val = parseInt(e.target.value, 10);
-                      if (Number.isFinite(val) && val >= 1) setThreshold(val);
-                    }}
-                    className="mt-1"
-                  />
-                  <p className="mt-1 text-xs text-text-muted">
-                    {t("settings.thresholdDesc")}
-                  </p>
+
+                <Separator className="mb-6" />
+
+                <div className="space-y-6">
+                  {/* Channel */}
+                  <div>
+                    <Label htmlFor="starboard-channel">{t("settings.channelId")}</Label>
+                    <DiscordSelect
+                      guildId={guildId}
+                      type="text"
+                      value={channelId}
+                      onValueChange={setChannelId}
+                      placeholder={t("settings.channelId")}
+                      allowNone
+                    />
+                    <p className="mt-1 text-xs text-text-muted">
+                      {t("settings.channelIdDesc")}
+                    </p>
+                  </div>
+
+                  {/* Emoji & Threshold */}
+                  <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                    <div>
+                      <Label htmlFor="starboard-emoji">{t("settings.starEmoji")}</Label>
+                      <Input
+                        id="starboard-emoji"
+                        placeholder={"\u2B50"}
+                        value={emoji}
+                        onChange={(e) => setEmoji(e.target.value)}
+                        className="mt-1"
+                      />
+                      <p className="mt-1 text-xs text-text-muted">
+                        {t("settings.starEmojiDesc")}
+                      </p>
+                    </div>
+                    <div>
+                      <Label htmlFor="starboard-threshold">{t("settings.threshold")}</Label>
+                      <Input
+                        id="starboard-threshold"
+                        type="number"
+                        min={1}
+                        max={100}
+                        value={threshold}
+                        onChange={(e) => {
+                          const val = parseInt(e.target.value, 10);
+                          if (Number.isFinite(val) && val >= 1) setThreshold(val);
+                        }}
+                        className="mt-1"
+                      />
+                      <p className="mt-1 text-xs text-text-muted">
+                        {t("settings.thresholdDesc")}
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Self-star toggle */}
+                  <div className="flex items-center justify-between rounded-lg border border-border p-4">
+                    <div>
+                      <p className="font-medium">{t("settings.selfStar")}</p>
+                      <p className="text-sm text-text-muted">
+                        {t("settings.selfStarDesc")}
+                      </p>
+                    </div>
+                    <Switch checked={selfStar} onCheckedChange={setSelfStar} />
+                  </div>
+
+                  {/* Ignored Channels */}
+                  <div>
+                    <Label htmlFor="starboard-ignored">{t("settings.ignoredChannels")}</Label>
+                    <DiscordMultiSelect
+                      guildId={guildId}
+                      type="text"
+                      selectedIds={ignoredChannels}
+                      onChange={setIgnoredChannels}
+                      placeholder={t("settings.ignoredChannels")}
+                    />
+                    <p className="mt-1 text-xs text-text-muted">
+                      {t("settings.ignoredChannelsDesc")}
+                    </p>
+                  </div>
+
+                  {/* NSFW Handling */}
+                  <div>
+                    <Label>{t("settings.nsfwAllowed")}</Label>
+                    <Select value={nsfwHandling} onValueChange={(v) => setNsfwHandling(v as "ignore" | "separate")}>
+                      <SelectTrigger className="mt-1 w-48">
+                        <SelectValue />
+                      </SelectTrigger>
+                      <SelectContent>
+                        <SelectItem value="ignore">{t("common:actions.disable")}</SelectItem>
+                        <SelectItem value="separate">{t("common:actions.enable")}</SelectItem>
+                      </SelectContent>
+                    </Select>
+                    <p className="mt-1 text-xs text-text-muted">
+                      {t("settings.nsfwAllowedDesc")}
+                    </p>
+                  </div>
                 </div>
-              </div>
+              </Card>
 
-              {/* Self-star toggle */}
-              <div className="flex items-center justify-between rounded-lg border border-border p-4">
-                <div>
-                  <p className="font-medium">{t("settings.selfStar")}</p>
-                  <p className="text-sm text-text-muted">
-                    {t("settings.selfStarDesc")}
-                  </p>
-                </div>
-                <Switch checked={selfStar} onCheckedChange={setSelfStar} />
+              <div className="mt-6 flex gap-3">
+                <Button onClick={handleSave} disabled={updateSettings.isPending}>
+                  {updateSettings.isPending ? t("actions.saving") : t("actions.save")}
+                </Button>
               </div>
-
-              {/* Ignored Channels */}
-              <div>
-                <Label htmlFor="starboard-ignored">{t("settings.ignoredChannels")}</Label>
-                <DiscordMultiSelect
-                  guildId={guildId}
-                  type="text"
-                  selectedIds={ignoredChannels}
-                  onChange={setIgnoredChannels}
-                  placeholder={t("settings.ignoredChannels")}
-                />
-                <p className="mt-1 text-xs text-text-muted">
-                  {t("settings.ignoredChannelsDesc")}
-                </p>
-              </div>
-
-              {/* NSFW Handling */}
-              <div>
-                <Label>{t("settings.nsfwAllowed")}</Label>
-                <Select value={nsfwHandling} onValueChange={(v) => setNsfwHandling(v as "ignore" | "separate")}>
-                  <SelectTrigger className="mt-1 w-48">
-                    <SelectValue />
-                  </SelectTrigger>
-                  <SelectContent>
-                    <SelectItem value="ignore">{t("common:actions.disable")}</SelectItem>
-                    <SelectItem value="separate">{t("common:actions.enable")}</SelectItem>
-                  </SelectContent>
-                </Select>
-                <p className="mt-1 text-xs text-text-muted">
-                  {t("settings.nsfwAllowedDesc")}
-                </p>
-              </div>
-            </div>
-          </Card>
-
-          <div className="mt-6 flex gap-3">
-            <Button onClick={handleSave} disabled={updateSettings.isPending}>
-              {updateSettings.isPending ? t("actions.saving") : t("actions.save")}
-            </Button>
-          </div>
+            </>
+          ) : (
+            <LoadError error={settingsError} onRetry={() => void refetchSettings()} />
+          )}
         </TabsContent>
 
         {/* Starred Messages Tab */}

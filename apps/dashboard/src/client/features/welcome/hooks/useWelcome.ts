@@ -137,6 +137,7 @@ export function useTestWelcome(guildId: string) {
 export function useWelcomeTemplates() {
   return useQuery<{ templates: TemplateInfo[] }>({
     queryKey: ["welcome", "templates"],
+    meta: { errors: "self" },
     queryFn: () => apiFetch("/api/welcome/templates"),
     staleTime: Infinity, // Templates don't change at runtime
   });
@@ -145,6 +146,7 @@ export function useWelcomeTemplates() {
 export function useWelcomeFonts() {
   return useQuery<{ fonts: FontInfo[] }>({
     queryKey: ["welcome", "fonts"],
+    meta: { errors: "self" },
     queryFn: () => apiFetch("/api/welcome/fonts"),
     staleTime: Infinity,
   });
@@ -153,6 +155,7 @@ export function useWelcomeFonts() {
 export function useWelcomePresets() {
   return useQuery<{ backgrounds: string[] }>({
     queryKey: ["welcome", "presets"],
+    meta: { errors: "self" },
     queryFn: () => apiFetch("/api/welcome/presets"),
     staleTime: Infinity,
   });

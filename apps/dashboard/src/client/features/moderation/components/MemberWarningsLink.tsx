@@ -16,7 +16,7 @@ export function MemberWarningsLink({ guildId, userId }: { guildId: string; userI
 
 function WarningCount({ guildId, userId }: { guildId: string; userId: string }) {
   const { t } = useTranslation("moderation");
-  const { data } = useWarnings(guildId, { userId, page: 1, limit: 1 });
+  const { data, isError } = useWarnings(guildId, { userId, page: 1, limit: 1 }, false);
 
   return (
     <Link
@@ -26,7 +26,7 @@ function WarningCount({ guildId, userId }: { guildId: string; userId: string }) 
       className="inline-flex items-center gap-2 text-sm text-accent"
     >
       <Icon name="warning" size={16} />
-      {t("memberWarnings", { total: data?.total ?? "\u2026" })}
+      {t("memberWarnings", { total: data?.total ?? (isError ? "\u2014" : "\u2026") })}
     </Link>
   );
 }

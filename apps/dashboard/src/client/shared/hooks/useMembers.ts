@@ -13,6 +13,7 @@ export function useMemberSearch(guildId: string, query: string) {
   const trimmed = query.trim();
   return useQuery<GuildMember[]>({
     queryKey: ["guilds", guildId, "members", "search", trimmed],
+    meta: { errors: "self" },
     queryFn: async () => {
       const data = await apiFetch<unknown>(
         `/api/guilds/${guildId}/members?q=${encodeURIComponent(trimmed)}`,
@@ -33,6 +34,7 @@ export function useMembersByIds(guildId: string, ids: string[]) {
   const key = [...new Set(ids)].sort().join(",");
   return useQuery<GuildMember[]>({
     queryKey: ["guilds", guildId, "members", "byIds", key],
+    meta: { errors: "self" },
     queryFn: async () => {
       const data = await apiFetch<unknown>(
         `/api/guilds/${guildId}/members?ids=${encodeURIComponent(key)}`,

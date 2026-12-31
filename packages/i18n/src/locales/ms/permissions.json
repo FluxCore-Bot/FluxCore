@@ -81,7 +81,8 @@
       "target": "Sasaran",
       "timestamp": "Bila"
     },
-    "noEntries": "Belum ada entri log audit."
+    "noEntries": "Belum ada entri log audit.",
+    "ownOnly": "Hanya tindakan anda sendiri ditunjukkan. Pemilik pelayan melihat semua orang."
   },
   "pagination": {
     "previous": "Sebelumnya",

@@ -5,6 +5,7 @@ import { ChannelListSchema, type Channel } from "../lib/schemas";
 export function useChannels(guildId: string, options?: { enabled?: boolean }) {
   return useQuery<Channel[]>({
     queryKey: ["guilds", guildId, "channels"],
+    meta: { errors: "self" },
     queryFn: async () => {
       const data = await apiFetch<unknown>(
         `/api/guilds/${guildId}/channels`,

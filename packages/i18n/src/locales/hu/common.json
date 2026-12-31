@@ -204,5 +204,15 @@
     "more": "Még {{total}}",
     "empty": "Nincs találat erre: „{{query}}”",
     "resultCount": "Találatok: {{total}}"
+  },
+  "load": {
+    "title": "Ezt nem sikerült betölteni",
+    "desc": "Ez nem jelenti azt, hogy üres. Ellenőrizd a kapcsolatot, és próbáld újra.",
+    "noAccess": "Nincs jogosultságod ennek megtekintéséhez."
+  },
+  "server": {
+    "noBot": "A FluxCore nincs ezen a szerveren",
+    "noAccess": "Ezt a szervert nem nyithatod meg",
+    "permissionsFailed": "A jogosultságaidat nem sikerült ellenőrizni, ezért előfordulhat, hogy néhány oldal nem nyílik meg."
   }
 }

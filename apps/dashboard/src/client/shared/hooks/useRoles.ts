@@ -5,6 +5,7 @@ import { RoleListSchema, type Role } from "../lib/schemas";
 export function useRoles(guildId: string, options?: { enabled?: boolean }) {
   return useQuery<Role[]>({
     queryKey: ["guilds", guildId, "roles"],
+    meta: { errors: "self" },
     queryFn: async () => {
       const data = await apiFetch<unknown>(`/api/guilds/${guildId}/roles`);
       return RoleListSchema.parse(data);

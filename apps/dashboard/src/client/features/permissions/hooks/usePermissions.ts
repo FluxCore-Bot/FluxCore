@@ -1,14 +1,13 @@
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { useCallback } from "react";
 import { apiFetch } from "../../../shared/lib/client";
+import { isForbidden } from "../../../shared/lib/queryErrors";
 import {
   MyPermissionsSchema,
   DashboardRoleListSchema,
-  DashboardGuildSettingsSchema,
   DashboardAuditResponseSchema,
   type MyPermissions,
   type DashboardRole,
-  type DashboardGuildSettings,
   type DashboardAuditResponse,
   type DashboardRoleMember,
 } from "../../../shared/lib/schemas";
@@ -54,8 +53,9 @@ function wildcardMatch(pattern: string, key: string): boolean {
 // ─── My Permissions ───
 
 export function usePermissions(guildId: string) {
-  const { data, isLoading } = useQuery<MyPermissions>({
+  const { data, isLoading, error, refetch, isFetching } = useQuery<MyPermissions>({
     queryKey: ["guilds", guildId, "my-permissions"],
+    meta: { errors: "self" },
     queryFn: async () => {
       const raw = await apiFetch<unknown>(`/api/guilds/${guildId}/my-permissions`);
       return MyPermissionsSchema.parse(raw);
@@ -64,13 +64,17 @@ export function usePermissions(guildId: string) {
     enabled: Boolean(guildId),
   });
 
+  // Not knowing is different from "no": hiding every page because one request
+  // failed would strand the user. The server still enforces each permission.
+  const checkFailed = !data && error !== null && !isForbidden(error);
+
   const can = useCallback(
     (key: string): boolean => {
-      if (!data) return false;
+      if (!data) return checkFailed;
       if (data.isOwner) return true;
       return matchPermission(new Set(data.permissions), key);
     },
-    [data],
+    [data, checkFailed],
   );
 
   return {
@@ -79,7 +83,13 @@ export function usePermissions(guildId: string) {
     effectivePermissions: data?.effectivePermissions ?? [],
     roles: data?.roles ?? [],
     isOwner: data?.isOwner ?? false,
+    /** Whether role permissions are enforced here; undefined until known. */
+    requirePermissions: data?.requirePermissions,
     isLoading,
+    /** Set only while there is no answer at all. */
+    error: data ? null : error,
+    refetch,
+    isFetching,
   };
 }
 
@@ -198,16 +208,6 @@ export function useRemoveRoleMember(guildId: string) {
 
 // ─── Dashboard Settings ───
 
-export function useDashboardSettings(guildId: string) {
-  return useQuery<DashboardGuildSettings>({
-    queryKey: ["guilds", guildId, "dashboard-settings"],
-    queryFn: async () => {
-      const raw = await apiFetch<unknown>(`/api/guilds/${guildId}/dashboard-settings`);
-      return DashboardGuildSettingsSchema.parse(raw);
-    },
-  });
-}
-
 export function useUpdateDashboardSettings(guildId: string) {
   const queryClient = useQueryClient();
   return useMutation({
@@ -235,6 +235,7 @@ export function useDashboardAuditLog(guildId: string, params?: { page?: number; 
 
   return useQuery<DashboardAuditResponse>({
     queryKey: ["guilds", guildId, "dashboard-audit", params],
+    meta: { errors: "section" },
     queryFn: async () => {
       const raw = await apiFetch<unknown>(`/api/guilds/${guildId}/dashboard-audit?${queryString}`);
       return DashboardAuditResponseSchema.parse(raw);

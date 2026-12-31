@@ -81,7 +81,8 @@
       "target": "Lengo",
       "timestamp": "Wakati"
     },
-    "noEntries": "Hakuna rekodi za ukaguzi bado."
+    "noEntries": "Hakuna rekodi za ukaguzi bado.",
+    "ownOnly": "Inaonyesha vitendo vyako tu. Mmiliki wa seva huona vya kila mtu."
   },
   "pagination": {
     "previous": "Iliyotangulia",

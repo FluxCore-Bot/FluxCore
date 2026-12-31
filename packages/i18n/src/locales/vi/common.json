@@ -204,5 +204,15 @@
     "more": "{{total}} nữa",
     "empty": "Không có kết quả cho \"{{query}}\"",
     "resultCount": "{{total}} kết quả"
+  },
+  "load": {
+    "title": "Không thể tải nội dung này",
+    "desc": "Điều này không có nghĩa là trống. Hãy kiểm tra kết nối và thử lại.",
+    "noAccess": "Bạn không có quyền xem nội dung này."
+  },
+  "server": {
+    "noBot": "FluxCore không có trong máy chủ này",
+    "noAccess": "Bạn không thể mở máy chủ này",
+    "permissionsFailed": "Không thể kiểm tra quyền của bạn nên một số trang có thể không mở được."
   }
 }

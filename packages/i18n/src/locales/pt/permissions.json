@@ -81,7 +81,8 @@
       "target": "Alvo",
       "timestamp": "Quando"
     },
-    "noEntries": "Ainda sem entradas no registo de auditoria."
+    "noEntries": "Ainda sem entradas no registo de auditoria.",
+    "ownOnly": "Só são mostradas as suas ações. O dono do servidor vê as de todos."
   },
   "pagination": {
     "previous": "Anterior",

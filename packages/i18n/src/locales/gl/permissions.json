@@ -81,7 +81,8 @@
       "target": "Obxectivo",
       "timestamp": "Cando"
     },
-    "noEntries": "Aínda non hai entradas no rexistro de auditoría."
+    "noEntries": "Aínda non hai entradas no rexistro de auditoría.",
+    "ownOnly": "Só se mostran as túas accións. O propietario do servidor ve as de todos."
   },
   "pagination": {
     "previous": "Anterior",

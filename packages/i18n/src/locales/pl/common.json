@@ -204,5 +204,15 @@
     "more": "Więcej: {{total}}",
     "empty": "Brak wyników dla „{{query}}”",
     "resultCount": "Wyniki: {{total}}"
+  },
+  "load": {
+    "title": "Nie udało się tego wczytać",
+    "desc": "To nie znaczy, że nic tu nie ma. Sprawdź połączenie i spróbuj ponownie.",
+    "noAccess": "Nie masz uprawnień, aby to zobaczyć."
+  },
+  "server": {
+    "noBot": "FluxCore nie ma na tym serwerze",
+    "noAccess": "Nie możesz otworzyć tego serwera",
+    "permissionsFailed": "Nie udało się sprawdzić Twoich uprawnień, więc niektóre strony mogą się nie otworzyć."
   }
 }

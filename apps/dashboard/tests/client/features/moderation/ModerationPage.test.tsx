@@ -52,7 +52,7 @@ const ok = (body: unknown): Reply => ({ status: 200, body });
 const fail = (status: number): Reply => ({ status, body: { error: "raw server text" } });
 
 const permissions = (granted: string[]) =>
-  ok({ permissions: granted, effectivePermissions: granted, roles: [], isOwner: false });
+  ok({ permissions: granted, effectivePermissions: granted, roles: [], isOwner: false, requirePermissions: true });
 
 /** Replies keyed by "METHOD path", each overridable per test. */
 let replies: Record<string, Reply>;

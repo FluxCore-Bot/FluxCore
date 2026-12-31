@@ -7,12 +7,13 @@ import {
   redirect,
   RouterProvider,
 } from "@tanstack/react-router";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { QueryClientProvider } from "@tanstack/react-query";
 import { I18nextProvider } from "react-i18next";
 import { DirectionProvider } from "@radix-ui/react-direction";
 import { i18nReady } from "./shared/lib/i18n";
 import { AppDirectionContext, useDirectionState } from "./shared/hooks/useDirection";
 import { parseCaseSearch } from "./features/moderation/lib/caseSearch";
+import { createQueryClient } from "./shared/lib/queryClient";
 import { PageError } from "./shared/components/PageError";
 import { PageSkeleton } from "./shared/ui/skeletons";
 // Shell components load eagerly — they are needed for the first paint.
@@ -97,14 +98,7 @@ const PermissionsPage = lazyPage(() =>
   import("./routes/guild/$guildId/permissions").then((m) => ({ default: m.PermissionsPage })),
 );
 
-const queryClient = new QueryClient({
-  defaultOptions: {
-    queries: {
-      staleTime: 30_000,
-      retry: 1,
-    },
-  },
-});
+const queryClient = createQueryClient();
 
 const rootRoute = createRootRoute({ component: RootLayout });
 

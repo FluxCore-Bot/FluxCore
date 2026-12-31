@@ -81,7 +81,8 @@
       "target": "Cíl",
       "timestamp": "Kdy"
     },
-    "noEntries": "Zatím žádné záznamy v auditním logu."
+    "noEntries": "Zatím žádné záznamy v auditním logu.",
+    "ownOnly": "Zobrazují se jen vaše akce. Vlastník serveru vidí akce všech."
   },
   "pagination": {
     "previous": "Předchozí",

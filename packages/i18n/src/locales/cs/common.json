@@ -204,5 +204,15 @@
     "more": "Další: {{total}}",
     "empty": "Žádné výsledky pro „{{query}}“",
     "resultCount": "Výsledky: {{total}}"
+  },
+  "load": {
+    "title": "Nepodařilo se načíst",
+    "desc": "Neznamená to, že je to prázdné. Zkontrolujte připojení a zkuste to znovu.",
+    "noAccess": "Nemáte oprávnění toto zobrazit."
+  },
+  "server": {
+    "noBot": "FluxCore na tomto serveru není",
+    "noAccess": "Tento server nemůžete otevřít",
+    "permissionsFailed": "Vaše oprávnění se nepodařilo ověřit, některé stránky se proto nemusí otevřít."
   }
 }

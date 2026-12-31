@@ -214,5 +214,15 @@
     "more": "{{total}} more",
     "empty": "No results for \"{{query}}\"",
     "resultCount": "{{total}} results"
+  },
+  "load": {
+    "title": "This couldn't be loaded",
+    "desc": "This doesn't mean it's empty. Check your connection and try again.",
+    "noAccess": "You don't have permission to view this."
+  },
+  "server": {
+    "noBot": "FluxCore isn't in this server",
+    "noAccess": "You can't open this server",
+    "permissionsFailed": "Your permissions couldn't be checked, so some pages may not open."
   }
 }

@@ -81,7 +81,8 @@
       "target": "Target",
       "timestamp": "Kapan"
     },
-    "noEntries": "Belum ada entri log audit."
+    "noEntries": "Belum ada entri log audit.",
+    "ownOnly": "Hanya menampilkan tindakan Anda sendiri. Pemilik server melihat milik semua orang."
   },
   "pagination": {
     "previous": "Sebelumnya",

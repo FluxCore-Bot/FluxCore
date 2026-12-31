@@ -81,7 +81,8 @@
       "target": "Mục Tiêu",
       "timestamp": "Thời Gian"
     },
-    "noEntries": "Chưa có mục nhật ký kiểm toán nào."
+    "noEntries": "Chưa có mục nhật ký kiểm toán nào.",
+    "ownOnly": "Chỉ hiển thị hành động của bạn. Chủ máy chủ thấy của mọi người."
   },
   "pagination": {
     "previous": "Trước",

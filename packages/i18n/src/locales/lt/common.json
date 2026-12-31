@@ -204,5 +204,15 @@
     "more": "Dar {{total}}",
     "empty": "Nėra rezultatų pagal „{{query}}“",
     "resultCount": "Rezultatai: {{total}}"
+  },
+  "load": {
+    "title": "Nepavyko įkelti",
+    "desc": "Tai nereiškia, kad čia tuščia. Patikrinkite ryšį ir bandykite dar kartą.",
+    "noAccess": "Neturite leidimo to peržiūrėti."
+  },
+  "server": {
+    "noBot": "FluxCore nėra šiame serveryje",
+    "noAccess": "Negalite atidaryti šio serverio",
+    "permissionsFailed": "Nepavyko patikrinti jūsų leidimų, todėl kai kurie puslapiai gali neatsidaryti."
   }
 }

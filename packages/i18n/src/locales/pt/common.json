@@ -204,5 +204,15 @@
     "more": "Mais {{total}}",
     "empty": "Sem resultados para «{{query}}»",
     "resultCount": "{{total}} resultados"
+  },
+  "load": {
+    "title": "Não foi possível carregar",
+    "desc": "Isto não significa que esteja vazio. Verifique a sua ligação e tente novamente.",
+    "noAccess": "Não tem permissão para ver isto."
+  },
+  "server": {
+    "noBot": "O FluxCore não está neste servidor",
+    "noAccess": "Não pode abrir este servidor",
+    "permissionsFailed": "Não foi possível verificar as suas permissões, por isso algumas páginas podem não abrir."
   }
 }

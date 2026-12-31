@@ -81,7 +81,8 @@
       "target": "Doelwit",
       "timestamp": "Wanneer"
     },
-    "noEntries": "Nog geen auditlogboekentries."
+    "noEntries": "Nog geen auditlogboekentries.",
+    "ownOnly": "Alleen je eigen acties worden getoond. De servereigenaar ziet die van iedereen."
   },
   "pagination": {
     "previous": "Vorige",

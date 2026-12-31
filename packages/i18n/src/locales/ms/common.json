@@ -204,5 +204,15 @@
     "more": "{{total}} lagi",
     "empty": "Tiada hasil untuk \"{{query}}\"",
     "resultCount": "{{total}} hasil"
+  },
+  "load": {
+    "title": "Ini tidak dapat dimuatkan",
+    "desc": "Ini tidak bermakna ia kosong. Semak sambungan anda dan cuba semula.",
+    "noAccess": "Anda tidak mempunyai kebenaran untuk melihat ini."
+  },
+  "server": {
+    "noBot": "FluxCore tiada dalam pelayan ini",
+    "noAccess": "Anda tidak boleh membuka pelayan ini",
+    "permissionsFailed": "Kebenaran anda tidak dapat disemak, jadi sesetengah halaman mungkin tidak dibuka."
   }
 }

@@ -81,7 +81,8 @@
       "target": "Cel",
       "timestamp": "Kiedy"
     },
-    "noEntries": "Brak wpisów w dzienniku audytu."
+    "noEntries": "Brak wpisów w dzienniku audytu.",
+    "ownOnly": "Widoczne są tylko Twoje działania. Właściciel serwera widzi działania wszystkich."
   },
   "pagination": {
     "previous": "Poprzednia",

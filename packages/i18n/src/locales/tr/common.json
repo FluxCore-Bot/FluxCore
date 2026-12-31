@@ -204,5 +204,15 @@
     "more": "{{total}} tane daha",
     "empty": "\"{{query}}\" için sonuç yok",
     "resultCount": "{{total}} sonuç"
+  },
+  "load": {
+    "title": "Bu yüklenemedi",
+    "desc": "Bu, boş olduğu anlamına gelmez. Bağlantınızı kontrol edip tekrar deneyin.",
+    "noAccess": "Bunu görüntüleme izniniz yok."
+  },
+  "server": {
+    "noBot": "FluxCore bu sunucuda değil",
+    "noAccess": "Bu sunucuyu açamazsınız",
+    "permissionsFailed": "İzinleriniz denetlenemedi, bu yüzden bazı sayfalar açılmayabilir."
   }
 }

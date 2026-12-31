@@ -204,5 +204,15 @@
     "more": "Še {{total}}",
     "empty": "Ni rezultatov za »{{query}}«",
     "resultCount": "Rezultati: {{total}}"
+  },
+  "load": {
+    "title": "Tega ni bilo mogoče naložiti",
+    "desc": "To ne pomeni, da je prazno. Preverite povezavo in poskusite znova.",
+    "noAccess": "Nimate dovoljenja za ogled."
+  },
+  "server": {
+    "noBot": "FluxCore ni na tem strežniku",
+    "noAccess": "Tega strežnika ne morete odpreti",
+    "permissionsFailed": "Vaših dovoljenj ni bilo mogoče preveriti, zato se nekatere strani morda ne bodo odprle."
   }
 }

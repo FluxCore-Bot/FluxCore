@@ -204,5 +204,15 @@
     "more": "{{total}} més",
     "empty": "Cap resultat per a «{{query}}»",
     "resultCount": "{{total}} resultats"
+  },
+  "load": {
+    "title": "No s'ha pogut carregar",
+    "desc": "Això no vol dir que estigui buit. Comprova la connexió i torna-ho a provar.",
+    "noAccess": "No tens permís per veure això."
+  },
+  "server": {
+    "noBot": "FluxCore no és en aquest servidor",
+    "noAccess": "No pots obrir aquest servidor",
+    "permissionsFailed": "No s'han pogut comprovar els teus permisos, de manera que algunes pàgines potser no s'obriran."
   }
 }

@@ -204,5 +204,15 @@
     "more": "{{total}} till",
     "empty": "Inga resultat för ”{{query}}”",
     "resultCount": "{{total}} resultat"
+  },
+  "load": {
+    "title": "Det gick inte att läsa in",
+    "desc": "Det betyder inte att det är tomt. Kontrollera anslutningen och försök igen.",
+    "noAccess": "Du har inte behörighet att visa detta."
+  },
+  "server": {
+    "noBot": "FluxCore finns inte på den här servern",
+    "noAccess": "Du kan inte öppna den här servern",
+    "permissionsFailed": "Dina behörigheter kunde inte kontrolleras, så vissa sidor kanske inte öppnas."
   }
 }

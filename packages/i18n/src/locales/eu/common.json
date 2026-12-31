@@ -204,5 +204,15 @@
     "more": "Beste {{total}}",
     "empty": "Ez dago emaitzarik «{{query}}» bilaketarako",
     "resultCount": "{{total}} emaitza"
+  },
+  "load": {
+    "title": "Ezin izan da kargatu",
+    "desc": "Horrek ez du esan nahi hutsik dagoenik. Egiaztatu konexioa eta saiatu berriro.",
+    "noAccess": "Ez duzu hau ikusteko baimenik."
+  },
+  "server": {
+    "noBot": "FluxCore ez dago zerbitzari honetan",
+    "noAccess": "Ezin duzu zerbitzari hau ireki",
+    "permissionsFailed": "Ezin izan dira zure baimenak egiaztatu; beraz, baliteke orri batzuk ez irekitzea."
   }
 }

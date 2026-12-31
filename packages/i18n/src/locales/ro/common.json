@@ -204,5 +204,15 @@
     "more": "Încă {{total}}",
     "empty": "Niciun rezultat pentru „{{query}}”",
     "resultCount": "Rezultate: {{total}}"
+  },
+  "load": {
+    "title": "Nu s-a putut încărca",
+    "desc": "Asta nu înseamnă că este gol. Verifică-ți conexiunea și încearcă din nou.",
+    "noAccess": "Nu ai permisiunea de a vedea asta."
+  },
+  "server": {
+    "noBot": "FluxCore nu este pe acest server",
+    "noAccess": "Nu poți deschide acest server",
+    "permissionsFailed": "Permisiunile tale nu au putut fi verificate, așa că unele pagini s-ar putea să nu se deschidă."
   }
 }

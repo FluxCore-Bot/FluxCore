@@ -1,11 +1,13 @@
 import { Link, useMatchRoute } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
+import { GuildIcon } from "./GuildIcon";
 import { Icon } from "./Icon";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { ScrollArea } from "../ui/scroll-area";
 import { Separator } from "../ui/separator";
 import { Tooltip, TooltipTrigger, TooltipContent } from "../ui/tooltip";
 import { useBotInfo } from "../hooks/useBotInfo";
+import { useGuilds } from "../hooks/useGuilds";
 import { usePermissions } from "../../features/permissions/hooks/usePermissions";
 import { navItems } from "../lib/navigation";
 
@@ -20,6 +22,8 @@ export function Sidebar({ guildId, isOpen, onClose }: SidebarProps) {
   const matchRoute = useMatchRoute();
   const { data: botInfo } = useBotInfo();
   const { can } = usePermissions(guildId);
+  const { data: guilds } = useGuilds();
+  const guild = guilds?.find((g) => g.id === guildId);
 
   const visibleNavItems = navItems.filter(
     (item) => !item.permission || can(item.permission),
@@ -47,28 +51,20 @@ export function Sidebar({ guildId, isOpen, onClose }: SidebarProps) {
         <TooltipContent>{t("sidebar.closeSidebar")}</TooltipContent>
       </Tooltip>
 
-      {/* Brand */}
-      <div className="mb-4 flex items-center gap-3 px-2">
-        <div className="flex h-8 w-8 items-center justify-center rounded bg-accent text-accent-hover">
-          <Icon name="bolt" filled />
-        </div>
-        <div>
-          <p className="font-label font-bold leading-none text-accent">{t("brand.engine")}</p>
-          <div className="mt-1 flex items-center gap-2">
-            <span className="inline-block h-1.5 w-1.5 rounded-full bg-success" aria-hidden="true" />
-            <span className="section-label text-text-muted">{t("status.online")}</span>
-            <span className="section-label text-text-muted/50" aria-hidden="true">|</span>
-            <span className="font-mono text-xs text-text-muted">
-              {t("status.latency", { ms: botInfo?.latency ?? "\u2014" })}
-            </span>
-          </div>
-        </div>
+      {/* The server being managed */}
+      <div className="mb-4 flex min-h-8 items-center gap-3 px-2" data-testid="sidebar-server">
+        {guild && (
+          <>
+            <GuildIcon guild={guild} className="h-8 w-8 rounded text-sm" />
+            <p className="line-clamp-2 min-w-0 font-label font-bold leading-tight [overflow-wrap:anywhere]">{guild.name}</p>
+          </>
+        )}
       </div>
 
       {/* Navigation */}
       {/* type="auto": a list that continues below the fold must say so. */}
       <ScrollArea type="auto" className="min-h-0 flex-1">
-        <nav aria-label={t("brand.engine")} className="px-2">
+        <nav aria-label={guild?.name ?? t("brand.dashboard")} className="px-2">
           <ul className="space-y-0.5" role="list">
             {visibleNavItems.map((item) => {
               const isActive = !!matchRoute({
