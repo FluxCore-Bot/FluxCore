@@ -1,6 +1,6 @@
 {
   "title": "Prezentare Generală",
-  "subtitle": "Monitorizează performanța și activitatea automatizării tale dintr-o privire.",
+  "subtitle": "Ce necesită atenția echipei tale și cum merge automatizarea.",
   "stats": {
     "actionRules": "Reguli de Acțiune",
     "activeNow": "Active Acum",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Necesită atenție",
+    "openTickets": "Tichete deschise",
+    "pendingSuggestions": "Sugestii în așteptare",
+    "recentCases": "Cazuri în 24 h",
+    "recentWarnings": "Avertismente în 24 h",
+    "securityEvents": "Evenimente de securitate în 24 h",
+    "failedRules": "Reguli eșuate în 24 h"
   }
 }

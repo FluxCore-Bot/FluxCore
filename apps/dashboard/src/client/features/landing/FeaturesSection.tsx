@@ -1,12 +1,21 @@
 import { useTranslation } from "react-i18next";
+import { facts } from "./facts";
 import { Icon } from "../../shared/components/Icon";
 
+/** Staff's daily work first: that is what the bot replaces several others for. */
 const featureKeys = [
+  { icon: "shield", key: "moderation" },
+  { icon: "warning", key: "warnings" },
+  { icon: "confirmation_number", key: "tickets" },
   { icon: "bolt", key: "automation" },
-  { icon: "settings_voice", key: "tempVoice" },
+  { icon: "security", key: "security" },
   { icon: "description", key: "logs" },
-  { icon: "webhook", key: "webhooks" },
-  { icon: "dashboard", key: "dashboard" },
+  { icon: "waving_hand", key: "welcome" },
+  { icon: "badge", key: "roles" },
+  { icon: "trending_up", key: "leveling" },
+  { icon: "settings_voice", key: "tempVoice" },
+  { icon: "celebration", key: "giveaways" },
+  { icon: "admin_panel_settings", key: "permissions" },
 ] as const;
 
 export function FeaturesSection() {
@@ -39,7 +48,7 @@ export function FeaturesSection() {
                 {t(`features.${feature.key}.title`)}
               </h3>
               <p className="text-sm leading-relaxed text-text-muted">
-                {t(`features.${feature.key}.description`)}
+                {t(`features.${feature.key}.description`, facts)}
               </p>
             </div>
           ))}

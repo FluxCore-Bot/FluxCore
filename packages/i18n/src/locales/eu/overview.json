@@ -1,6 +1,6 @@
 {
   "title": "Ikuspegi orokorra",
-  "subtitle": "Monitorizatu zure automatizazio-errendimendua eta jarduera begirada batez.",
+  "subtitle": "Zerk behar duen zure taldearen arreta, eta nola doan automatizazioa.",
   "stats": {
     "actionRules": "Ekintza-arauak",
     "activeNow": "Orain aktiboak",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Arreta behar du",
+    "openTickets": "Irekitako tiketak",
+    "pendingSuggestions": "Zain dauden iradokizunak",
+    "recentCases": "Kasuak 24 ordutan",
+    "recentWarnings": "Abisuak 24 ordutan",
+    "securityEvents": "Segurtasun-gertaerak 24 ordutan",
+    "failedRules": "Huts egindako arauak 24 ordutan"
   }
 }

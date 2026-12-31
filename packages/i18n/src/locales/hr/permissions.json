@@ -9,7 +9,9 @@
     "active": "Aktivno — administratori su ograniceni na dodijeljene dozvole.",
     "inactive": "Neaktivno — svi administratori s MANAGE_GUILD imaju puni pristup.",
     "enabledToast": "Sustav dozvola omogucen",
-    "disabledToast": "Sustav dozvola onemogucen — svi administratori imaju puni pristup"
+    "disabledToast": "Sustav dozvola onemogucen — svi administratori imaju puni pristup",
+    "enableTitle": "Uključiti sustav dopuštenja?",
+    "enableDesc": "Svi osim vlasnika poslužitelja moći će pristupiti samo onome što dopuštaju njihove uloge na nadzornoj ploči. Osobe bez uloge gube pristup dok je ne dobiju."
   },
   "warning": {
     "disabled": "Sustav dozvola je onemogucen. Svi administratori nadzorne ploce trenutno imaju puni pristup. Omogucite ga iznad za primjenu detaljnih dozvola."

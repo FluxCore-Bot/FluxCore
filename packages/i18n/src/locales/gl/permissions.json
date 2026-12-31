@@ -9,7 +9,9 @@
     "active": "Activo — os administradores están limitados aos seus permisos asignados.",
     "inactive": "Inactivo — todos os administradores con MANAGE_GUILD teñen acceso completo.",
     "enabledToast": "Sistema de permisos activado",
-    "disabledToast": "Sistema de permisos desactivado — todos os administradores teñen acceso completo"
+    "disabledToast": "Sistema de permisos desactivado — todos os administradores teñen acceso completo",
+    "enableTitle": "Activar o sistema de permisos?",
+    "enableDesc": "Todos agás o propietario do servidor só poderán acceder ao que permitan os seus roles do panel. Quen non teña un rol perderá o acceso ata que reciba un."
   },
   "warning": {
     "disabled": "O sistema de permisos está desactivado. Todos os administradores do panel teñen actualmente acceso completo. Actívao arriba para aplicar permisos detallados."

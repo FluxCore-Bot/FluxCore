@@ -9,7 +9,9 @@
     "active": "Activ — administratorii sunt limitați la permisiunile lor atribuite.",
     "inactive": "Inactiv — toți administratorii cu MANAGE_GUILD au acces complet.",
     "enabledToast": "Sistemul de permisiuni activat",
-    "disabledToast": "Sistemul de permisiuni dezactivat — toți administratorii au acces complet"
+    "disabledToast": "Sistemul de permisiuni dezactivat — toți administratorii au acces complet",
+    "enableTitle": "Activezi sistemul de permisiuni?",
+    "enableDesc": "Toți, în afară de proprietarul serverului, vor avea acces doar la ce permit rolurile lor din panou. Cei fără rol pierd accesul până primesc unul."
   },
   "warning": {
     "disabled": "Sistemul de permisiuni este dezactivat. Toți administratorii dashboard-ului au în prezent acces complet. Activează-l mai sus pentru a impune permisiuni granulare."

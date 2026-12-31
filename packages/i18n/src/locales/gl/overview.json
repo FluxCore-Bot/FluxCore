@@ -1,6 +1,6 @@
 {
   "title": "Resumo",
-  "subtitle": "Monitoriza o rendemento da túa automatización e a actividade dunha ollada.",
+  "subtitle": "Que precisa a atención do teu equipo e como vai a automatización.",
   "stats": {
     "actionRules": "Regras de Acción",
     "activeNow": "Activo Agora",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Require atención",
+    "openTickets": "Tíckets abertos",
+    "pendingSuggestions": "Suxestións pendentes",
+    "recentCases": "Casos en 24 h",
+    "recentWarnings": "Advertencias en 24 h",
+    "securityEvents": "Eventos de seguridade en 24 h",
+    "failedRules": "Regras falidas en 24 h"
   }
 }

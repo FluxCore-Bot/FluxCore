@@ -2,6 +2,10 @@ import { useState } from "react";
 import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { useAnalytics } from "../../../features/overview/hooks/useAnalytics";
+import { AttentionList } from "../../../features/overview/components/AttentionList";
+import { useOverview } from "../../../features/overview/hooks/useOverview";
+import { usePermissions } from "../../../features/permissions/hooks/usePermissions";
+import { EmptyState } from "../../../shared/components/EmptyState";
 import { useConstants } from "../../../shared/hooks/useConstants";
 import { PageHeader } from "../../../shared/components/PageHeader";
 import { CardGridSkeleton } from "../../../shared/ui/skeletons";
@@ -12,23 +16,22 @@ import { RecentActivityFeed } from "../../../features/overview/components/Recent
 import { Button } from "../../../shared/ui/button";
 import { Zap, CheckCircle, BarChart3, Target, RefreshCw } from "lucide-react";
 
-export function OverviewPage() {
+/** How automation is doing. Only for people who may see its analytics. */
+function AutomationSummary({ guildId }: { guildId: string }) {
   const { t } = useTranslation(["overview", "common"]);
-  const { guildId } = useParams({ from: "/guild/$guildId" });
   const [days, setDays] = useState(7);
-  const { data: analytics, isLoading, isFetching } = useAnalytics(guildId, days);
+  const { data: analytics, isFetching } = useAnalytics(guildId, days);
   const { data: constants } = useConstants();
 
-  if (isLoading || !analytics) return <CardGridSkeleton />;
+  if (!analytics) return <CardGridSkeleton />;
 
   const { summary } = analytics;
 
   return (
-    <div className="space-y-8">
-      <PageHeader
-        title={t("title")}
-        subtitle={t("subtitle")}
-      />
+    <section aria-labelledby="automation-title" className="space-y-6">
+      <h2 id="automation-title" className="font-label text-lg font-semibold">
+        {t("common:nav.automation")}
+      </h2>
 
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
         <StatsCard
@@ -98,6 +101,27 @@ export function OverviewPage() {
         guildId={guildId}
         constants={constants}
       />
+    </section>
+  );
+}
+
+export function OverviewPage() {
+  const { t } = useTranslation(["overview", "common"]);
+  const { guildId } = useParams({ from: "/guild/$guildId" });
+  const { data: overview } = useOverview(guildId);
+  const { can, isLoading: permissionsLoading } = usePermissions(guildId);
+
+  if (!overview || permissionsLoading) return <CardGridSkeleton />;
+
+  const seesNothing = Object.values(overview).every((value) => value === null);
+  return (
+    <div className="space-y-10">
+      <PageHeader title={t("title")} subtitle={t("subtitle")} />
+      {seesNothing && (
+        <EmptyState icon="lock" title={t("common:load.noAccess")} />
+      )}
+      <AttentionList guildId={guildId} overview={overview} />
+      {can("actions.analytics.view") && <AutomationSummary guildId={guildId} />}
     </div>
   );
 }

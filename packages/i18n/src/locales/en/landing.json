@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "Now in Public Beta",
-    "tagline": "The Obsidian Engine",
     "titleLine1": "The All-in-One",
     "titleLine2": "Discord Bot Framework",
-    "subtitle": "Deploy a professional-grade Discord presence in minutes. Modular, self-hosted, and built for communities that demand more."
+    "subtitle": "Moderation, tickets, leveling, automation and more. One bot and one dashboard for your whole server."
   },
   "cta": {
     "addToServer": "Add to Server",
@@ -12,14 +10,10 @@
     "exploreFeatures": "Explore Features"
   },
   "stats": {
-    "servers": "Servers",
-    "latency": "Latency",
-    "uptime": "Uptime",
     "modules": "Modules",
-    "serversValue": "1,000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99.9%",
-    "modulesValue": "10+"
+    "languages": "Languages",
+    "triggers": "Automation triggers",
+    "actions": "Automation actions"
   },
   "features": {
     "label": "Capabilities",
@@ -27,32 +21,60 @@
     "subtitle": "A modular toolkit designed for communities that demand reliability, flexibility, and control.",
     "automation": {
       "title": "Automation Rules",
-      "description": "Create complex event-driven workflows without code. If-this-then-that triggers with 23 event types and 10 action types."
+      "description": "Create complex event-driven workflows without code. If-this-then-that triggers with {{triggers}} event types and {{actions}} action types."
     },
     "tempVoice": {
       "title": "TempVoice",
       "description": "Dynamic voice channel management. Auto-creation with custom naming templates, permissions, and cleanup."
     },
+    "moderation": {
+      "title": "Moderation",
+      "description": "View and manage moderation cases, configure punishment settings."
+    },
+    "warnings": {
+      "title": "Warnings",
+      "description": "Track and manage member warnings with automatic escalation."
+    },
+    "tickets": {
+      "title": "Ticket System",
+      "description": "Create support ticket panels and manage open tickets from the dashboard."
+    },
+    "security": {
+      "title": "Security",
+      "description": "Configure anti-raid protection and server security settings."
+    },
     "logs": {
-      "title": "Activity Logs",
-      "description": "Full audit trail of every automation execution. Search, filter, and debug your rules with detailed logs."
+      "title": "Logs",
+      "description": "Monitor rule executions and event logging."
     },
-    "webhooks": {
-      "title": "Webhooks & API",
-      "description": "Send data to external services with HTTP webhooks. Custom headers, body templates, and variable interpolation."
+    "welcome": {
+      "title": "Welcome & Farewell",
+      "description": "Configure welcome and farewell messages, images, and auto-roles."
     },
-    "dashboard": {
-      "title": "Real-time Dashboard",
-      "description": "Manage everything from a sleek web dashboard. Analytics, configuration, and monitoring in one place."
+    "roles": {
+      "title": "Role Panels",
+      "description": "Create self-assignable role panels using buttons, dropdowns, or reactions."
+    },
+    "leveling": {
+      "title": "Leveling System",
+      "description": "Configure XP earning, level-up announcements, role rewards, and multipliers."
+    },
+    "giveaways": {
+      "title": "Giveaways",
+      "description": "Run giveaways with customizable duration, entry requirements, and winner selection."
+    },
+    "permissions": {
+      "title": "Roles & Permissions",
+      "description": "Control who can access and manage each dashboard module."
     }
   },
   "ctaSection": {
     "title": "Ready to upgrade your community?",
-    "subtitle": "Get started in minutes with zero configuration. Self-hosted, open-source, and completely free."
+    "subtitle": "Add the bot, sign in with Discord, and choose what to turn on."
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "© {{year}} FluxCore Technologies. All rights reserved.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "Documentation",
       "support": "Support",

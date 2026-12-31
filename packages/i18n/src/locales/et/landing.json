@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "Nüüd avalikus beetaversioonis",
-    "tagline": "Obsidiani mootor",
     "titleLine1": "Kõik-ühes",
     "titleLine2": "Discord boti raamistik",
-    "subtitle": "Juuruta professionaalne Discord kohalolek minutitega. Modulaarne, ise majutatud ja loodud kogukondadele, kes nõuavad enamat."
+    "subtitle": "Modereerimine, piletid, tasemed, automaatika ja muud. Üks bot ja üks töölaud kogu sinu serverile."
   },
   "cta": {
     "addToServer": "Lisa serverile",
@@ -12,14 +10,10 @@
     "exploreFeatures": "Uuri funktsioone"
   },
   "stats": {
-    "servers": "Servereid",
-    "latency": "Latentsus",
-    "uptime": "Tööaeg",
     "modules": "Mooduleid",
-    "serversValue": "1 000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99,9%",
-    "modulesValue": "10+"
+    "languages": "Keeled",
+    "triggers": "Automaatika päästikud",
+    "actions": "Automaatika toimingud"
   },
   "features": {
     "label": "Võimalused",
@@ -27,32 +21,60 @@
     "subtitle": "Modulaarne tööriistakomplekt, mis on loodud kogukondadele, kes nõuavad töökindlust, paindlikkust ja kontrolli.",
     "automation": {
       "title": "Automatiseerimisreeglid",
-      "description": "Loo keerukaid sündmuspõhiseid töövoogusid ilma koodita. Kui-siis käivitajad 23 sündmusetüübi ja 10 toiminguliigiga."
+      "description": "Loo keerukaid sündmuspõhiseid töövoogusid ilma koodita. Kui-siis käivitajad {{triggers}} sündmusetüübi ja {{actions}} toiminguliigiga."
     },
     "tempVoice": {
       "title": "TempVoice",
       "description": "Dünaamiline häälkanalite haldus. Automaatne loomine kohandatud nimemallide, õiguste ja puhastamisega."
     },
+    "moderation": {
+      "title": "Modereerimine",
+      "description": "Vaata ja halda modereerimise juhtumeid, seadista karistuseseadeid."
+    },
+    "warnings": {
+      "title": "Hoiatused",
+      "description": "Jälgi ja halda liikme hoiatusi automaatse eskaleerumisega."
+    },
+    "tickets": {
+      "title": "Piletisüsteem",
+      "description": "Loo tugipileti paneelid ja halda avatud pileteid armatuurlaualt."
+    },
+    "security": {
+      "title": "Turvalisus",
+      "description": "Seadista reidikaitse ja serveri turvaseaded."
+    },
     "logs": {
-      "title": "Tegevuslogid",
-      "description": "Täielik auditilogi iga automatiseerimise täitmisest. Otsi, filtreeri ja silugi oma reegleid üksikasjalike logidega."
+      "title": "Logid",
+      "description": "Jälgi reeglite täitmisi ja sündmuste logimist."
     },
-    "webhooks": {
-      "title": "Veebikonksud ja API",
-      "description": "Saada andmeid väliste teenuste juurde HTTP veebikonksudega. Kohandatud päised, kehamallid ja muutujate interpolatsioon."
+    "welcome": {
+      "title": "Tervitus ja hüvastijätt",
+      "description": "Seadista tervitus- ja hüvastijätusõnumid, pildid ja automaatsed rollid."
     },
-    "dashboard": {
-      "title": "Reaalajas armatuurlaud",
-      "description": "Halda kõike elegantse veebiarmatuurlaualt. Analüütika, seadistamine ja monitooring ühes kohas."
+    "roles": {
+      "title": "Rollipaneelid",
+      "description": "Loo ise määratavaid rollipaneele nuppude, rippmenüüde või reaktsioonide abil."
+    },
+    "leveling": {
+      "title": "Tasemesüsteem",
+      "description": "Seadista XP teenimine, taseme tõusu teated, rolli auhinnad ja kordajad."
+    },
+    "giveaways": {
+      "title": "Loosimised",
+      "description": "Korraldage loosimisi kohandatava kestuse, osalemistingimuste ja võitjate valikuga."
+    },
+    "permissions": {
+      "title": "Rollid ja õigused",
+      "description": "Kontrolli, kes pääseb ligi ja haldab iga armatuurlaua moodulit."
     }
   },
   "ctaSection": {
     "title": "Valmis oma kogukonda täiustama?",
-    "subtitle": "Alusta minutitega ilma seadistamiseta. Ise majutatud, avatud lähtekoodiga ja täiesti tasuta."
+    "subtitle": "Lisa bot, logi sisse Discordiga ja vali, mida sisse lülitada."
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "© {{year}} FluxCore Technologies. Kõik õigused kaitstud.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "Dokumentatsioon",
       "support": "Tugi",

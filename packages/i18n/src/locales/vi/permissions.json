@@ -9,7 +9,9 @@
     "active": "Đang Hoạt Động — quản trị viên bị giới hạn bởi quyền hạn được gán.",
     "inactive": "Không Hoạt Động — tất cả quản trị viên có MANAGE_GUILD đều có toàn quyền truy cập.",
     "enabledToast": "Hệ thống quyền hạn đã được bật",
-    "disabledToast": "Hệ thống quyền hạn đã tắt — tất cả quản trị viên có toàn quyền truy cập"
+    "disabledToast": "Hệ thống quyền hạn đã tắt — tất cả quản trị viên có toàn quyền truy cập",
+    "enableTitle": "Bật hệ thống quyền?",
+    "enableDesc": "Mọi người trừ chủ máy chủ chỉ có thể truy cập những gì vai trò trên bảng điều khiển cho phép. Người không có vai trò sẽ mất quyền truy cập cho đến khi được cấp."
   },
   "warning": {
     "disabled": "Hệ thống quyền hạn đang tắt. Tất cả quản trị viên bảng điều khiển hiện có toàn quyền truy cập. Bật nó ở trên để áp dụng quyền hạn chi tiết."

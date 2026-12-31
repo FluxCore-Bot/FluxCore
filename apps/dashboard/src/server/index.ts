@@ -23,6 +23,7 @@ import { registerDiscordRoutes } from "./features/discord/routes.js";
 import { registerLoggingRoutes } from "./features/logging/routes.js";
 import { registerWarningRoutes } from "./features/moderation/warnings-routes.js";
 import { registerHistoryRoutes } from "./features/moderation/history-routes.js";
+import { registerOverviewRoutes } from "./features/overview/routes.js";
 import { registerModerationRoutes } from "./features/moderation/routes.js";
 import { registerWelcomeRoutes } from "./features/welcome/routes.js";
 import { registerRolePanelRoutes } from "./features/roles/routes.js";
@@ -170,6 +171,7 @@ export async function createApp(): Promise<FastifyInstance> {
   registerLoggingRoutes(app);
   registerWarningRoutes(app);
   registerModerationRoutes(app);
+  registerOverviewRoutes(app);
   registerHistoryRoutes(app);
   registerWelcomeRoutes(app);
   registerRolePanelRoutes(app);

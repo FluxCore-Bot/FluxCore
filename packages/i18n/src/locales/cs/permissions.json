@@ -9,7 +9,9 @@
     "active": "Aktivní — administrátoři jsou omezeni na přidělená oprávnění.",
     "inactive": "Neaktivní — všichni administrátoři s MANAGE_GUILD mají plný přístup.",
     "enabledToast": "Systém oprávnění povolen",
-    "disabledToast": "Systém oprávnění zakázán — všichni administrátoři mají plný přístup"
+    "disabledToast": "Systém oprávnění zakázán — všichni administrátoři mají plný přístup",
+    "enableTitle": "Zapnout systém oprávnění?",
+    "enableDesc": "Všichni kromě vlastníka serveru se dostanou jen k tomu, co dovolí jejich role v panelu. Lidé bez role ztratí přístup, dokud nějakou nedostanou."
   },
   "warning": {
     "disabled": "Systém oprávnění je zakázán. Všichni administrátoři panelu mají plný přístup. Povolte ho výše pro vynucení podrobných oprávnění."

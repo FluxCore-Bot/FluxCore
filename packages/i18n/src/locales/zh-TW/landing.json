@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "公開測試中",
-    "tagline": "The Obsidian Engine",
     "titleLine1": "一站式",
     "titleLine2": "Discord 機器人框架",
-    "subtitle": "幾分鐘內部署專業級 Discord 服務。模組化、自架設，為追求更多的社群而打造。"
+    "subtitle": "管理、客服單、等級、自動化等。一個機器人和一個儀表板，管好整個伺服器。"
   },
   "cta": {
     "addToServer": "新增至伺服器",
@@ -12,14 +10,10 @@
     "exploreFeatures": "探索功能"
   },
   "stats": {
-    "servers": "伺服器",
-    "latency": "延遲",
-    "uptime": "上線率",
     "modules": "模組",
-    "serversValue": "1,000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99.9%",
-    "modulesValue": "10+"
+    "languages": "種語言",
+    "triggers": "個自動化觸發器",
+    "actions": "個自動化動作"
   },
   "features": {
     "label": "功能",
@@ -27,32 +21,60 @@
     "subtitle": "為追求可靠性、靈活性和控制力的社群設計的模組化工具包。",
     "automation": {
       "title": "自動化規則",
-      "description": "無需程式碼即可建立複雜的事件驅動工作流程。支援 23 種事件類型和 10 種動作類型的觸發器。"
+      "description": "無需程式碼即可建立複雜的事件驅動工作流程。支援 {{triggers}} 種事件類型和 {{actions}} 種動作類型的觸發器。"
     },
     "tempVoice": {
       "title": "臨時語音",
       "description": "動態語音頻道管理。自訂命名範本、權限設定和自動清理。"
     },
+    "moderation": {
+      "title": "管理",
+      "description": "檢視和管理管理案例，設定處罰選項。"
+    },
+    "warnings": {
+      "title": "警告",
+      "description": "追蹤和管理成員警告，設定自動升級處罰。"
+    },
+    "tickets": {
+      "title": "工單系統",
+      "description": "建立支援工單面板，並從儀表板管理已開啟的工單。"
+    },
+    "security": {
+      "title": "安全",
+      "description": "設定防突襲和伺服器安全選項。"
+    },
     "logs": {
-      "title": "活動日誌",
-      "description": "所有自動化執行的完整稽核追蹤。透過詳細日誌搜尋、篩選和除錯。"
+      "title": "日誌",
+      "description": "監控規則執行和事件日誌。"
     },
-    "webhooks": {
-      "title": "Webhook 和 API",
-      "description": "透過 HTTP Webhook 向外部服務傳送資料。自訂標頭、內文範本和變數插值。"
+    "welcome": {
+      "title": "歡迎與告別",
+      "description": "設定歡迎訊息、告別訊息、圖片和自動角色。"
     },
-    "dashboard": {
-      "title": "即時儀表板",
-      "description": "透過精美的 Web 儀表板管理一切。分析、設定和監控集於一處。"
+    "roles": {
+      "title": "角色面板",
+      "description": "使用按鈕、下拉選單或反應建立自助角色指派面板。"
+    },
+    "leveling": {
+      "title": "等級系統",
+      "description": "設定經驗值獲取、升級公告、角色獎勵和倍率。"
+    },
+    "giveaways": {
+      "title": "抽獎",
+      "description": "透過自訂時長、參加條件和中獎者選擇來舉辦抽獎活動。"
+    },
+    "permissions": {
+      "title": "角色與權限",
+      "description": "控制誰可以存取和管理儀表板的各個模組。"
     }
   },
   "ctaSection": {
     "title": "準備好升級您的社群了嗎？",
-    "subtitle": "零設定，幾分鐘內即可開始。自架設、開源，完全免費。"
+    "subtitle": "加入機器人，使用 Discord 登入，然後選擇要啟用的功能。"
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "© {{year}} FluxCore Technologies. All rights reserved.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "文件",
       "support": "支援",

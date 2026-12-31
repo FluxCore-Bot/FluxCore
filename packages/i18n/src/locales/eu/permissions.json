@@ -9,7 +9,9 @@
     "active": "Aktiboa — administratzaileak esleitutako baimenetan mugatuta daude.",
     "inactive": "Inaktiboa — MANAGE_GUILD duten administratzaile guztiek sarbide osoa dute.",
     "enabledToast": "Baimen-sistema gaituta",
-    "disabledToast": "Baimen-sistema desgaituta — administratzaile guztiek sarbide osoa dute"
+    "disabledToast": "Baimen-sistema desgaituta — administratzaile guztiek sarbide osoa dute",
+    "enableTitle": "Baimen-sistema aktibatu?",
+    "enableDesc": "Zerbitzariaren jabeak izan ezik, guztiek aginte-paneleko rolek onartzen dutena baino ez dute atzituko. Rolik gabekoek sarbidea galduko dute bat jaso arte."
   },
   "warning": {
     "disabled": "Baimen-sistema desgaituta dago. Kontrol-paneleko administratzaile guztiek sarbide osoa dute une honetan. Gaitu goian baimen xehatuak betearazteko."

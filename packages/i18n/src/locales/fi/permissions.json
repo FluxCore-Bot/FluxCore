@@ -9,7 +9,9 @@
     "active": "Aktiivinen — ylläpitäjät on rajoitettu heidän määrättyihin oikeuksiin.",
     "inactive": "Epäaktiivinen — kaikilla MANAGE_GUILD-ylläpitäjillä on täysi pääsy.",
     "enabledToast": "Oikeusjärjestelmä käytössä",
-    "disabledToast": "Oikeusjärjestelmä pois käytöstä — kaikilla ylläpitäjillä on täysi pääsy"
+    "disabledToast": "Oikeusjärjestelmä pois käytöstä — kaikilla ylläpitäjillä on täysi pääsy",
+    "enableTitle": "Otetaanko käyttöoikeusjärjestelmä käyttöön?",
+    "enableDesc": "Kaikki paitsi palvelimen omistaja pääsevät vain siihen, minkä heidän hallintapaneelin roolinsa sallivat. Ilman roolia olevat menettävät pääsyn, kunnes saavat roolin."
   },
   "warning": {
     "disabled": "Oikeusjärjestelmä on pois käytöstä. Kaikilla hallintapaneelin ylläpitäjillä on tällä hetkellä täysi pääsy. Ota se käyttöön yläpuolelta hienojakoisten oikeuksien soveltamiseksi."

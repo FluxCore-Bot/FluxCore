@@ -1,6 +1,6 @@
 {
   "title": "Преглед",
-  "subtitle": "Наблюдавайте ефективността на автоматизацията и активността с един поглед.",
+  "subtitle": "Какво изисква вниманието на екипа ви и как върви автоматизацията.",
   "stats": {
     "actionRules": "Правила за действия",
     "activeNow": "Активни сега",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Изисква внимание",
+    "openTickets": "Отворени билети",
+    "pendingSuggestions": "Чакащи предложения",
+    "recentCases": "Случаи за 24 ч",
+    "recentWarnings": "Предупреждения за 24 ч",
+    "securityEvents": "Събития по сигурността за 24 ч",
+    "failedRules": "Неуспешни правила за 24 ч"
   }
 }

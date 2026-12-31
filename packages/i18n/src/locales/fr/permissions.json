@@ -9,7 +9,9 @@
     "active": "Actif — les administrateurs sont limites a leurs permissions attribuees.",
     "inactive": "Inactif — tous les administrateurs avec MANAGE_GUILD ont un acces complet.",
     "enabledToast": "Systeme de permissions active",
-    "disabledToast": "Systeme de permissions desactive — tous les administrateurs ont un acces complet"
+    "disabledToast": "Systeme de permissions desactive — tous les administrateurs ont un acces complet",
+    "enableTitle": "Activer le système de permissions ?",
+    "enableDesc": "Tous, sauf le propriétaire du serveur, n'auront accès qu'à ce que leurs rôles du tableau de bord autorisent. Les personnes sans rôle perdent l'accès jusqu'à ce qu'elles en reçoivent un."
   },
   "warning": {
     "disabled": "Le systeme de permissions est desactive. Tous les administrateurs du tableau de bord ont actuellement un acces complet. Activez-le ci-dessus pour appliquer des permissions granulaires."

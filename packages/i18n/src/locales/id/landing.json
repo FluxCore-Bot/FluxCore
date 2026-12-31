@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "Kini dalam Beta Publik",
-    "tagline": "The Obsidian Engine",
     "titleLine1": "Bot Discord",
     "titleLine2": "All-in-One Framework",
-    "subtitle": "Terapkan kehadiran Discord berkelas profesional dalam hitungan menit. Modular, self-hosted, dan dibangun untuk komunitas yang menuntut lebih."
+    "subtitle": "Moderasi, tiket, level, otomatisasi, dan lainnya. Satu bot dan satu dasbor untuk seluruh server Anda."
   },
   "cta": {
     "addToServer": "Tambahkan ke Server",
@@ -12,14 +10,10 @@
     "exploreFeatures": "Jelajahi Fitur"
   },
   "stats": {
-    "servers": "Server",
-    "latency": "Latensi",
-    "uptime": "Uptime",
     "modules": "Modul",
-    "serversValue": "1.000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99,9%",
-    "modulesValue": "10+"
+    "languages": "Bahasa",
+    "triggers": "Pemicu otomatisasi",
+    "actions": "Tindakan otomatisasi"
   },
   "features": {
     "label": "Kemampuan",
@@ -27,32 +21,60 @@
     "subtitle": "Toolkit modular yang dirancang untuk komunitas yang menuntut keandalan, fleksibilitas, dan kontrol.",
     "automation": {
       "title": "Aturan Otomasi",
-      "description": "Buat alur kerja berbasis kejadian yang kompleks tanpa kode. Pemicu jika-ini-maka-itu dengan 23 jenis kejadian dan 10 jenis aksi."
+      "description": "Buat alur kerja berbasis kejadian yang kompleks tanpa kode. Pemicu jika-ini-maka-itu dengan {{triggers}} jenis kejadian dan {{actions}} jenis aksi."
     },
     "tempVoice": {
       "title": "TempVoice",
       "description": "Manajemen saluran suara dinamis. Pembuatan otomatis dengan template penamaan kustom, izin, dan pembersihan."
     },
+    "moderation": {
+      "title": "Moderasi",
+      "description": "Lihat dan kelola kasus moderasi, konfigurasikan pengaturan hukuman."
+    },
+    "warnings": {
+      "title": "Peringatan",
+      "description": "Lacak dan kelola peringatan anggota dengan eskalasi otomatis."
+    },
+    "tickets": {
+      "title": "Sistem Tiket",
+      "description": "Buat panel tiket dukungan dan kelola tiket yang terbuka dari dashboard."
+    },
+    "security": {
+      "title": "Keamanan",
+      "description": "Konfigurasikan perlindungan anti-raid dan pengaturan keamanan server."
+    },
     "logs": {
-      "title": "Log Aktivitas",
-      "description": "Jejak audit penuh dari setiap eksekusi otomasi. Cari, filter, dan debug aturan Anda dengan log terperinci."
+      "title": "Log",
+      "description": "Pantau eksekusi aturan dan pencatatan kejadian."
     },
-    "webhooks": {
-      "title": "Webhook & API",
-      "description": "Kirim data ke layanan eksternal dengan webhook HTTP. Header kustom, template body, dan interpolasi variabel."
+    "welcome": {
+      "title": "Sambutan & Perpisahan",
+      "description": "Konfigurasikan pesan sambutan dan perpisahan, gambar, dan peran otomatis."
     },
-    "dashboard": {
-      "title": "Dashboard Real-time",
-      "description": "Kelola semua dari dashboard web yang elegan. Analitik, konfigurasi, dan pemantauan dalam satu tempat."
+    "roles": {
+      "title": "Panel Peran",
+      "description": "Buat panel peran yang dapat dipilih sendiri menggunakan tombol, dropdown, atau reaksi."
+    },
+    "leveling": {
+      "title": "Sistem Leveling",
+      "description": "Konfigurasikan perolehan XP, pengumuman naik level, hadiah peran, dan pengali."
+    },
+    "giveaways": {
+      "title": "Giveaway",
+      "description": "Jalankan giveaway dengan durasi, persyaratan peserta, dan pemilihan pemenang yang dapat dikustomisasi."
+    },
+    "permissions": {
+      "title": "Peran & Izin",
+      "description": "Kontrol siapa yang dapat mengakses dan mengelola setiap modul dashboard."
     }
   },
   "ctaSection": {
     "title": "Siap meningkatkan komunitas Anda?",
-    "subtitle": "Mulai dalam hitungan menit tanpa konfigurasi. Self-hosted, open-source, dan sepenuhnya gratis."
+    "subtitle": "Tambahkan bot, masuk dengan Discord, lalu pilih yang ingin diaktifkan."
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "© {{year}} FluxCore Technologies. Semua hak dilindungi.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "Dokumentasi",
       "support": "Dukungan",

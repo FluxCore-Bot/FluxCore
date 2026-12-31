@@ -9,7 +9,9 @@
     "active": "Aktywny — administratorzy są ograniczeni do przypisanych uprawnień.",
     "inactive": "Nieaktywny — wszyscy administratorzy z MANAGE_GUILD mają pełny dostęp.",
     "enabledToast": "System uprawnień włączony",
-    "disabledToast": "System uprawnień wyłączony — wszyscy administratorzy mają pełny dostęp"
+    "disabledToast": "System uprawnień wyłączony — wszyscy administratorzy mają pełny dostęp",
+    "enableTitle": "Włączyć system uprawnień?",
+    "enableDesc": "Wszyscy poza właścicielem serwera dostaną się tylko tam, gdzie pozwalają ich role w panelu. Osoby bez roli stracą dostęp, dopóki jej nie otrzymają."
   },
   "warning": {
     "disabled": "System uprawnień jest wyłączony. Wszyscy administratorzy panelu mają pełny dostęp. Włącz go powyżej, aby egzekwować szczegółowe uprawnienia."

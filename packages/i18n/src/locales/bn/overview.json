@@ -1,6 +1,6 @@
 {
   "title": "সারসংক্ষেপ",
-  "subtitle": "আপনার অটোমেশন কর্মক্ষমতা এবং কার্যকলাপ এক নজরে পর্যবেক্ষণ করুন।",
+  "subtitle": "আপনার স্টাফদের কী দেখা দরকার এবং আপনার অটোমেশন কেমন চলছে।",
   "stats": {
     "actionRules": "অ্যাকশন নিয়ম",
     "activeNow": "এখন সক্রিয়",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "মনোযোগ প্রয়োজন",
+    "openTickets": "খোলা টিকিট",
+    "pendingSuggestions": "অপেক্ষমাণ পরামর্শ",
+    "recentCases": "২৪ ঘণ্টায় কেস",
+    "recentWarnings": "২৪ ঘণ্টায় সতর্কতা",
+    "securityEvents": "২৪ ঘণ্টায় নিরাপত্তা ঘটনা",
+    "failedRules": "২৪ ঘণ্টায় ব্যর্থ নিয়ম"
   }
 }

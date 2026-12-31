@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "Veřejná beta",
-    "tagline": "The Obsidian Engine",
     "titleLine1": "Komplexní",
     "titleLine2": "framework pro Discord boty",
-    "subtitle": "Nasaďte profesionálního Discord bota během minut. Modulární, self-hosted a vytvořený pro komunity, které vyžadují více."
+    "subtitle": "Moderování, tikety, úrovně, automatizace a další. Jeden bot a jeden panel pro celý váš server."
   },
   "cta": {
     "addToServer": "Přidat na server",
@@ -12,14 +10,10 @@
     "exploreFeatures": "Prozkoumat funkce"
   },
   "stats": {
-    "servers": "Servery",
-    "latency": "Latence",
-    "uptime": "Dostupnost",
     "modules": "Moduly",
-    "serversValue": "1 000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99,9 %",
-    "modulesValue": "10+"
+    "languages": "Jazyky",
+    "triggers": "Spouštěče automatizace",
+    "actions": "Akce automatizace"
   },
   "features": {
     "label": "Možnosti",
@@ -27,32 +21,60 @@
     "subtitle": "Modulární sada nástrojů pro komunity, které si cení spolehlivosti, flexibility a kontroly.",
     "automation": {
       "title": "Pravidla automatizace",
-      "description": "Vytvářejte složité pracovní postupy řízené událostmi bez kódu. Spouštěče if-this-then-that s 23 typy událostí a 10 typy akcí."
+      "description": "Vytvářejte složité pracovní postupy řízené událostmi bez kódu. Spouštěče if-this-then-that s {{triggers}} typy událostí a {{actions}} typy akcí."
     },
     "tempVoice": {
       "title": "TempVoice",
       "description": "Dynamická správa hlasových kanálů. Automatické vytváření se šablonami názvů, oprávněními a čištěním."
     },
+    "moderation": {
+      "title": "Moderace",
+      "description": "Prohlížejte a spravujte případy moderace, konfigurujte nastavení trestů."
+    },
+    "warnings": {
+      "title": "Warnings",
+      "description": "Track and manage member warnings with automatic escalation."
+    },
+    "tickets": {
+      "title": "Ticket System",
+      "description": "Create support ticket panels and manage open tickets from the dashboard."
+    },
+    "security": {
+      "title": "Security",
+      "description": "Configure anti-raid protection and server security settings."
+    },
     "logs": {
-      "title": "Logy aktivity",
-      "description": "Kompletní audit každého provedení automatizace. Vyhledávání, filtrování a ladění pravidel s podrobnými logy."
+      "title": "Logy",
+      "description": "Sledujte provádění pravidel a zaznamenávání událostí."
     },
-    "webhooks": {
-      "title": "Webhooky a API",
-      "description": "Odesílejte data do externích služeb přes HTTP webhooky. Vlastní hlavičky, šablony těla a interpolace proměnných."
+    "welcome": {
+      "title": "Welcome & Farewell",
+      "description": "Configure welcome and farewell messages, images, and auto-roles."
     },
-    "dashboard": {
-      "title": "Panel v reálném čase",
-      "description": "Spravujte vše z elegantního webového panelu. Analytika, konfigurace a monitoring na jednom místě."
+    "roles": {
+      "title": "Panely rolí",
+      "description": "Vytvářejte panely pro samopřiřazení rolí pomocí tlačítek, rozbalovacích nabídek nebo reakcí."
+    },
+    "leveling": {
+      "title": "Systém úrovní",
+      "description": "Nakonfigurujte získávání XP, oznámení o postupu, odměny rolí a násobičky."
+    },
+    "giveaways": {
+      "title": "Soutěže",
+      "description": "Pořádejte soutěže s nastavitelnou dobou trvání, podmínkami účasti a výběrem vítězů."
+    },
+    "permissions": {
+      "title": "Role a oprávnění",
+      "description": "Řiďte, kdo má přístup ke správě jednotlivých modulů panelu."
     }
   },
   "ctaSection": {
     "title": "Připraveni vylepšit svou komunitu?",
-    "subtitle": "Začněte během minut bez konfigurace. Self-hosted, open-source a zcela zdarma."
+    "subtitle": "Přidejte bota, přihlaste se přes Discord a vyberte, co zapnout."
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "\u00a9 {{year}} FluxCore Technologies. Všechna práva vyhrazena.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "Dokumentace",
       "support": "Podpora",

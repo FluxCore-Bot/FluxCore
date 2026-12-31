@@ -9,7 +9,9 @@
     "active": "Hai — wasimamizi wamezuiwa kwa ruhusa zao zilizopewa.",
     "inactive": "Haifanyi Kazi — wasimamizi wote wenye MANAGE_GUILD wana ufikiaji kamili.",
     "enabledToast": "Mfumo wa ruhusa umewashwa",
-    "disabledToast": "Mfumo wa ruhusa umezimwa — wasimamizi wote wana ufikiaji kamili"
+    "disabledToast": "Mfumo wa ruhusa umezimwa — wasimamizi wote wana ufikiaji kamili",
+    "enableTitle": "Washa mfumo wa ruhusa?",
+    "enableDesc": "Kila mtu isipokuwa mmiliki wa seva atafikia tu kile majukumu yake ya dashibodi yanaruhusu. Wasio na jukumu hupoteza ufikiaji hadi wapewe."
   },
   "warning": {
     "disabled": "Mfumo wa ruhusa umezimwa. Wasimamizi wote wa dashibodi kwa sasa wana ufikiaji kamili. Uwashe hapo juu ili kutekeleza ruhusa za kina."

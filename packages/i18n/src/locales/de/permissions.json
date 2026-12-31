@@ -9,7 +9,9 @@
     "active": "Aktiv — Administratoren sind auf ihre zugewiesenen Berechtigungen beschraenkt.",
     "inactive": "Inaktiv — alle Administratoren mit MANAGE_GUILD haben vollen Zugriff.",
     "enabledToast": "Berechtigungssystem aktiviert",
-    "disabledToast": "Berechtigungssystem deaktiviert — alle Administratoren haben vollen Zugriff"
+    "disabledToast": "Berechtigungssystem deaktiviert — alle Administratoren haben vollen Zugriff",
+    "enableTitle": "Berechtigungssystem einschalten?",
+    "enableDesc": "Alle außer dem Serverbesitzer erreichen dann nur noch, was ihre Dashboard-Rollen erlauben. Personen ohne Rolle verlieren den Zugriff, bis sie eine erhalten."
   },
   "warning": {
     "disabled": "Das Berechtigungssystem ist deaktiviert. Alle Dashboard-Administratoren haben derzeit vollen Zugriff. Aktivieren Sie es oben, um granulare Berechtigungen durchzusetzen."

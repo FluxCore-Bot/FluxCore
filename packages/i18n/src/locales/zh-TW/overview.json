@@ -1,6 +1,6 @@
 {
   "title": "總覽",
-  "subtitle": "一目瞭然地監控自動化效能和活動。",
+  "subtitle": "需要團隊關注的事項，以及自動化的執行情況。",
   "stats": {
     "actionRules": "動作規則",
     "activeNow": "目前活躍",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "需要關注",
+    "openTickets": "未關閉的客服單",
+    "pendingSuggestions": "待處理的建議",
+    "recentCases": "24 小時內的案例",
+    "recentWarnings": "24 小時內的警告",
+    "securityEvents": "24 小時內的安全事件",
+    "failedRules": "24 小時內失敗的規則"
   }
 }

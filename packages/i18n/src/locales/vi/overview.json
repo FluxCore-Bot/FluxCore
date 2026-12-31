@@ -1,6 +1,6 @@
 {
   "title": "Tổng Quan",
-  "subtitle": "Giám sát hiệu suất tự động hóa và hoạt động của bạn trong nháy mắt.",
+  "subtitle": "Những gì đội ngũ của bạn cần chú ý và tình hình tự động hóa.",
   "stats": {
     "actionRules": "Quy Tắc Hành Động",
     "activeNow": "Đang Hoạt Động",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Cần chú ý",
+    "openTickets": "Phiếu đang mở",
+    "pendingSuggestions": "Đề xuất đang chờ",
+    "recentCases": "Vụ việc trong 24 giờ",
+    "recentWarnings": "Cảnh cáo trong 24 giờ",
+    "securityEvents": "Sự kiện bảo mật trong 24 giờ",
+    "failedRules": "Quy tắc lỗi trong 24 giờ"
   }
 }

@@ -9,7 +9,9 @@
     "active": "Aktief — administrateurs is beperk tot hul toegewysde toestemmings.",
     "inactive": "Onaktief — alle administrateurs met MANAGE_GUILD het volle toegang.",
     "enabledToast": "Toestemmingstelsel geaktiveer",
-    "disabledToast": "Toestemmingstelsel gedeaktiveer — alle administrateurs het volle toegang"
+    "disabledToast": "Toestemmingstelsel gedeaktiveer — alle administrateurs het volle toegang",
+    "enableTitle": "Skakel die toestemmingstelsel aan?",
+    "enableDesc": "Almal behalwe die bedienereienaar sal net kan bereik wat hul kontroleskermrolle toelaat. Mense sonder 'n rol verloor toegang totdat hulle een kry."
   },
   "warning": {
     "disabled": "Die toestemmingstelsel is gedeaktiveer. Alle kontrolepaneel-administrateurs het tans volle toegang. Aktiveer dit hierbo om gedetailleerde toestemmings af te dwing."

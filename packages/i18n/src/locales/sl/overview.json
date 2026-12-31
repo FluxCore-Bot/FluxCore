@@ -1,6 +1,6 @@
 {
   "title": "Pregled",
-  "subtitle": "Na prvi pogled spremljajte zmogljivost avtomatizacije in dejavnost.",
+  "subtitle": "Kaj potrebuje pozornost vaše ekipe in kako deluje avtomatizacija.",
   "stats": {
     "actionRules": "Pravila dejanj",
     "activeNow": "Trenutno aktivno",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Zahteva pozornost",
+    "openTickets": "Odprti zahtevki",
+    "pendingSuggestions": "Čakajoči predlogi",
+    "recentCases": "Primeri v 24 urah",
+    "recentWarnings": "Opozorila v 24 urah",
+    "securityEvents": "Varnostni dogodki v 24 urah",
+    "failedRules": "Neuspela pravila v 24 urah"
   }
 }

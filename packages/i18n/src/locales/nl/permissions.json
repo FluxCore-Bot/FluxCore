@@ -9,7 +9,9 @@
     "active": "Actief — beheerders zijn beperkt tot hun toegewezen rechten.",
     "inactive": "Inactief — alle beheerders met MANAGE_GUILD hebben volledige toegang.",
     "enabledToast": "Rechtensysteem ingeschakeld",
-    "disabledToast": "Rechtensysteem uitgeschakeld — alle beheerders hebben volledige toegang"
+    "disabledToast": "Rechtensysteem uitgeschakeld — alle beheerders hebben volledige toegang",
+    "enableTitle": "Het rechtensysteem inschakelen?",
+    "enableDesc": "Iedereen behalve de servereigenaar kan dan alleen bereiken wat zijn dashboardrollen toestaan. Mensen zonder rol verliezen toegang totdat ze er een krijgen."
   },
   "warning": {
     "disabled": "Het rechtensysteem is uitgeschakeld. Alle dashboardbeheerders hebben momenteel volledige toegang. Schakel het hierboven in om gedetailleerde rechten af te dwingen."

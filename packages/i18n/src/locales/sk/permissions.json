@@ -9,7 +9,9 @@
     "active": "Active — admins are restricted to their assigned permissions.",
     "inactive": "Inactive — all admins with MANAGE_GUILD have full access.",
     "enabledToast": "Permission system enabled",
-    "disabledToast": "Permission system disabled — all admins have full access"
+    "disabledToast": "Permission system disabled — all admins have full access",
+    "enableTitle": "Zapnúť systém oprávnení?",
+    "enableDesc": "Všetci okrem vlastníka servera sa dostanú len k tomu, čo povoľujú ich roly v paneli. Ľudia bez roly stratia prístup, kým nejakú nedostanú."
   },
   "warning": {
     "disabled": "The permission system is disabled. All dashboard admins currently have full access. Enable it above to enforce granular permissions."

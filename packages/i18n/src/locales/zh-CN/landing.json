@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "公开测试中",
-    "tagline": "The Obsidian Engine",
     "titleLine1": "一站式",
     "titleLine2": "Discord 机器人框架",
-    "subtitle": "几分钟内部署专业级 Discord 服务。模块化、自托管，为追求更多的社区而构建。"
+    "subtitle": "管理、工单、等级、自动化等。一个机器人和一个仪表板，管好整个服务器。"
   },
   "cta": {
     "addToServer": "添加到服务器",
@@ -12,14 +10,10 @@
     "exploreFeatures": "探索功能"
   },
   "stats": {
-    "servers": "服务器",
-    "latency": "延迟",
-    "uptime": "在线率",
     "modules": "模块",
-    "serversValue": "1,000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99.9%",
-    "modulesValue": "10+"
+    "languages": "种语言",
+    "triggers": "个自动化触发器",
+    "actions": "个自动化操作"
   },
   "features": {
     "label": "功能",
@@ -27,32 +21,60 @@
     "subtitle": "为追求可靠性、灵活性和控制力的社区而设计的模块化工具包。",
     "automation": {
       "title": "自动化规则",
-      "description": "无需代码即可创建复杂的事件驱动工作流。支持 23 种事件类型和 10 种动作类型的触发器。"
+      "description": "无需代码即可创建复杂的事件驱动工作流。支持 {{triggers}} 种事件类型和 {{actions}} 种动作类型的触发器。"
     },
     "tempVoice": {
       "title": "临时语音",
       "description": "动态语音频道管理。自定义命名模板、权限设置和自动清理。"
     },
+    "moderation": {
+      "title": "管理",
+      "description": "查看和管理管理案例，配置处罚设置。"
+    },
+    "warnings": {
+      "title": "警告",
+      "description": "追踪和管理成员警告，设置自动升级处罚。"
+    },
+    "tickets": {
+      "title": "工单系统",
+      "description": "创建支持工单面板，并从仪表盘管理已开启的工单。"
+    },
+    "security": {
+      "title": "安全",
+      "description": "配置防突袭和服务器安全设置。"
+    },
     "logs": {
-      "title": "活动日志",
-      "description": "所有自动化执行的完整审计跟踪。通过详细日志搜索、筛选和调试。"
+      "title": "日志",
+      "description": "监控规则执行和事件日志。"
     },
-    "webhooks": {
-      "title": "Webhook 和 API",
-      "description": "通过 HTTP Webhook 向外部服务发送数据。自定义头部、正文模板和变量插值。"
+    "welcome": {
+      "title": "欢迎与告别",
+      "description": "配置欢迎消息、告别消息、图片和自动角色。"
     },
-    "dashboard": {
-      "title": "实时仪表盘",
-      "description": "通过精美的 Web 仪表盘管理一切。分析、配置和监控集于一处。"
+    "roles": {
+      "title": "角色面板",
+      "description": "使用按钮、下拉菜单或反应创建自助角色分配面板。"
+    },
+    "leveling": {
+      "title": "等级系统",
+      "description": "配置经验获取、升级公告、角色奖励和倍率。"
+    },
+    "giveaways": {
+      "title": "抽奖",
+      "description": "通过自定义时长、参与条件和中奖者选择来举办抽奖活动。"
+    },
+    "permissions": {
+      "title": "角色与权限",
+      "description": "控制谁可以访问和管理仪表盘的各个模块。"
     }
   },
   "ctaSection": {
     "title": "准备好升级您的社区了吗？",
-    "subtitle": "零配置，几分钟内即可开始。自托管、开源，完全免费。"
+    "subtitle": "添加机器人，使用 Discord 登录，然后选择要启用的功能。"
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "© {{year}} FluxCore Technologies. All rights reserved.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "文档",
       "support": "支持",

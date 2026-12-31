@@ -1,6 +1,6 @@
 {
   "title": "Parskats",
-  "subtitle": "Parveribiiet automatizacijas veikumu un aktivitati vienaa acu uzmetiena.",
+  "subtitle": "Kam jāpievērš jūsu komandas uzmanība un kā veicas automatizācijai.",
   "stats": {
     "actionRules": "Darbibu noteikumi",
     "activeNow": "Paslaik aktivi",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Jāpievērš uzmanība",
+    "openTickets": "Atvērtie pieteikumi",
+    "pendingSuggestions": "Gaidošie ieteikumi",
+    "recentCases": "Lietas 24 stundās",
+    "recentWarnings": "Brīdinājumi 24 stundās",
+    "securityEvents": "Drošības notikumi 24 stundās",
+    "failedRules": "Neizdevušās kārtulas 24 stundās"
   }
 }

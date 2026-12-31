@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "Dabar viesojoje betoje",
-    "tagline": "The Obsidian Engine",
     "titleLine1": "Viskas viename",
     "titleLine2": "Discord botu platforma",
-    "subtitle": "Paleiskite profesionalu Discord buvima per kelias minutes. Moduline, savarankiskai talpinama ir sukurta bendruomenems, kurios reikalauja daugiau."
+    "subtitle": "Moderavimas, užklausos, lygiai, automatizavimas ir dar daugiau. Vienas botas ir vienas skydelis visam jūsų serveriui."
   },
   "cta": {
     "addToServer": "Prideti i serveri",
@@ -12,14 +10,10 @@
     "exploreFeatures": "Suzinokite galimybes"
   },
   "stats": {
-    "servers": "Serveriai",
-    "latency": "Delsa",
-    "uptime": "Veikimo laikas",
     "modules": "Moduliai",
-    "serversValue": "1 000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99,9%",
-    "modulesValue": "10+"
+    "languages": "Kalbos",
+    "triggers": "Automatizavimo paleidikliai",
+    "actions": "Automatizavimo veiksmai"
   },
   "features": {
     "label": "Galimybes",
@@ -27,32 +21,60 @@
     "subtitle": "Modulinis irankiu rinkinys, sukurtas bendruomenems, kurios reikalauja patikimumo, lankstumo ir kontroles.",
     "automation": {
       "title": "Automatizavimo taisykles",
-      "description": "Kurkite sudtingus ivykiais grindziamus darbo eigos procesus be kodo. Jei-si-tai-tai trigeriai su 23 ivykiu tipais ir 10 veiksmu tipu."
+      "description": "Kurkite sudtingus ivykiais grindziamus darbo eigos procesus be kodo. Jei-si-tai-tai trigeriai su {{triggers}} ivykiu tipais ir {{actions}} veiksmu tipu."
     },
     "tempVoice": {
       "title": "TempVoice",
       "description": "Dinaminis balso kanalu valdymas. Automatinis kurimas su pasirinktiniais pavadinimu sablonais, teisemis ir valymu."
     },
+    "moderation": {
+      "title": "Moderavimas",
+      "description": "Perziurekite ir valdykite moderavimo atvejus, konfigurukite bausniu nustatymus."
+    },
+    "warnings": {
+      "title": "Ispejimai",
+      "description": "Sekite ir valdykite nariu ispejimus su automatiniu eskalavimo."
+    },
+    "tickets": {
+      "title": "Bilietu sistema",
+      "description": "Kurkite pagalbos bilietu panelius ir valdykite atvirus bilietus is valdymo skydelio."
+    },
+    "security": {
+      "title": "Saugumas",
+      "description": "Konfigurukite apsauga nuo uzpuolimu ir serverio saugumo nustatymus."
+    },
     "logs": {
-      "title": "Veiklos zurnalas",
-      "description": "Pilnas kiekvieno automatizavimo vykdymo audito pedsaka. Ieskokite, filtruokite ir derinkite taisykles su detaliais zurnalais."
+      "title": "Žurnalas",
+      "description": "Stebėkite taisyklių vykdymą ir įvykių registravimą."
     },
-    "webhooks": {
-      "title": "Webhookai ir API",
-      "description": "Siuskite duomenis isorinemis paslaugoms per HTTP webhook'us. Pasirinktines antrast, kurio sablonai ir kintamuju interpoliacija."
+    "welcome": {
+      "title": "Pasisveikinimas ir atsisveikinimai",
+      "description": "Konfigurukite pasisveikinimo ir atsisveikinimu zinutes, paveikslus ir automatines roles."
     },
-    "dashboard": {
-      "title": "Realaus laiko valdymo skydelis",
-      "description": "Valdykite viska is elegantisko tinklo valdymo skydelio. Analitika, konfiguracija ir stebjimas vienoje vietoje."
+    "roles": {
+      "title": "Roliu paneliai",
+      "description": "Kurkite savitarnaimo roliu panelius naudojant mygtukus, isplesiamuosius sarasus arba reakcijas."
+    },
+    "leveling": {
+      "title": "Lygiavimo sistema",
+      "description": "Konfigurukite XP uzdarbio, lygio pakelimo pranesomu, roliu apdovanojimu ir daugikliu nustatymus."
+    },
+    "giveaways": {
+      "title": "Dovanojimal",
+      "description": "Renkite dovanojimus su pritaikomu trukme, dalyvavimo reikalavimais ir laimetojo parinkimu."
+    },
+    "permissions": {
+      "title": "Roles ir leidimai",
+      "description": "Kontroliukite, kas gali pasiekti ir valdyti kiekviena valdymo skydelio moduli."
     }
   },
   "ctaSection": {
     "title": "Pasiruose atnaujinti savo bendruomene?",
-    "subtitle": "Pradekite per kelias minutes be konfiguracijos. Savarankiskai talpinama, atviro kodo ir vissiiskai nemokama."
+    "subtitle": "Pridėkite botą, prisijunkite per „Discord“ ir pasirinkite, ką įjungti."
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "(c) {{year}} FluxCore Technologies. Visos teises saugomos.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "Dokumentacija",
       "support": "Palaikymas",

@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "Publiczna beta",
-    "tagline": "The Obsidian Engine",
     "titleLine1": "Kompleksowy",
     "titleLine2": "framework bota Discord",
-    "subtitle": "Wdróż profesjonalnego bota Discord w kilka minut. Modułowy, self-hosted i stworzony dla społeczności, które wymagają więcej."
+    "subtitle": "Moderacja, zgłoszenia, poziomy, automatyzacja i więcej. Jeden bot i jeden panel dla całego serwera."
   },
   "cta": {
     "addToServer": "Dodaj do serwera",
@@ -12,14 +10,10 @@
     "exploreFeatures": "Poznaj funkcje"
   },
   "stats": {
-    "servers": "Serwery",
-    "latency": "Opóźnienie",
-    "uptime": "Dostępność",
     "modules": "Moduły",
-    "serversValue": "1000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99,9%",
-    "modulesValue": "10+"
+    "languages": "Języki",
+    "triggers": "Wyzwalacze automatyzacji",
+    "actions": "Akcje automatyzacji"
   },
   "features": {
     "label": "Możliwości",
@@ -27,32 +21,60 @@
     "subtitle": "Modułowy zestaw narzędzi dla społeczności ceniących niezawodność, elastyczność i kontrolę.",
     "automation": {
       "title": "Reguły automatyzacji",
-      "description": "Twórz złożone przepływy pracy oparte na zdarzeniach bez kodu. Wyzwalacze if-this-then-that z 23 typami zdarzeń i 10 typami akcji."
+      "description": "Twórz złożone przepływy pracy oparte na zdarzeniach bez kodu. Wyzwalacze if-this-then-that z {{triggers}} typami zdarzeń i {{actions}} typami akcji."
     },
     "tempVoice": {
       "title": "TempVoice",
       "description": "Dynamiczne zarządzanie kanałami głosowymi. Automatyczne tworzenie z szablonami nazw, uprawnieniami i czyszczeniem."
     },
+    "moderation": {
+      "title": "Moderacja",
+      "description": "Przeglądaj i zarządzaj sprawami moderacji, konfiguruj ustawienia kar."
+    },
+    "warnings": {
+      "title": "Ostrzeżenia",
+      "description": "Śledź i zarządzaj ostrzeżeniami członków z automatyczną eskalacją."
+    },
+    "tickets": {
+      "title": "System tiketów",
+      "description": "Twórz panele tiketów wsparcia i zarządzaj otwartymi tiketami z panelu."
+    },
+    "security": {
+      "title": "Bezpieczeństwo",
+      "description": "Skonfiguruj ochronę przed rajdami i ustawienia bezpieczeństwa serwera."
+    },
     "logs": {
-      "title": "Logi aktywności",
-      "description": "Pełny dziennik audytu każdego wykonania automatyzacji. Wyszukiwanie, filtrowanie i debugowanie reguł z szczegółowymi logami."
+      "title": "Logi",
+      "description": "Monitoruj wykonania reguł i rejestrowanie zdarzeń."
     },
-    "webhooks": {
-      "title": "Webhooki i API",
-      "description": "Wysyłaj dane do zewnętrznych usług przez webhooki HTTP. Niestandardowe nagłówki, szablony treści i interpolacja zmiennych."
+    "welcome": {
+      "title": "Powitanie i pożegnanie",
+      "description": "Skonfiguruj wiadomości powitalne i pożegnalne, obrazy i auto-role."
     },
-    "dashboard": {
-      "title": "Panel w czasie rzeczywistym",
-      "description": "Zarządzaj wszystkim z eleganckiego panelu webowego. Analityka, konfiguracja i monitoring w jednym miejscu."
+    "roles": {
+      "title": "Panele ról",
+      "description": "Twórz panele samoprzypisywania ról za pomocą przycisków, list rozwijanych lub reakcji."
+    },
+    "leveling": {
+      "title": "System poziomów",
+      "description": "Skonfiguruj zdobywanie XP, ogłoszenia o awansach, nagrody w postaci ról i mnożniki."
+    },
+    "giveaways": {
+      "title": "Losowania",
+      "description": "Organizuj losowania z konfigurowalnm czasem trwania, wymaganiami i wyborem zwycięzców."
+    },
+    "permissions": {
+      "title": "Role i uprawnienia",
+      "description": "Kontroluj, kto ma dostęp do poszczególnych modułów panelu i kto może nimi zarządzać."
     }
   },
   "ctaSection": {
     "title": "Gotowy, aby ulepszyć swoją społeczność?",
-    "subtitle": "Zacznij w kilka minut bez konfiguracji. Self-hosted, open-source i całkowicie darmowy."
+    "subtitle": "Dodaj bota, zaloguj się przez Discord i wybierz, co włączyć."
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "\u00a9 {{year}} FluxCore Technologies. Wszelkie prawa zastrzeżone.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "Dokumentacja",
       "support": "Wsparcie",

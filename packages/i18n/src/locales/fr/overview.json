@@ -1,6 +1,6 @@
 {
   "title": "Vue d'ensemble",
-  "subtitle": "Surveillez les performances et l'activite de votre automatisation en un coup d'oeil.",
+  "subtitle": "Ce qui demande l'attention de votre équipe, et l'état de vos automatisations.",
   "stats": {
     "actionRules": "Regles d'action",
     "activeNow": "Actives maintenant",
@@ -29,5 +29,14 @@
     "title": "Tendance des exécutions",
     "success": "Réussite",
     "errors": "Erreurs"
+  },
+  "attention": {
+    "title": "À surveiller",
+    "openTickets": "Tickets ouverts",
+    "pendingSuggestions": "Suggestions en attente",
+    "recentCases": "Cas en 24 h",
+    "recentWarnings": "Avertissements en 24 h",
+    "securityEvents": "Événements de sécurité en 24 h",
+    "failedRules": "Règles en échec en 24 h"
   }
 }

@@ -1,6 +1,6 @@
 {
   "title": "Przegląd",
-  "subtitle": "Monitoruj wydajność automatyzacji i aktywność na bieżąco.",
+  "subtitle": "Co wymaga uwagi Twojego zespołu i jak działa automatyzacja.",
   "stats": {
     "actionRules": "Reguły akcji",
     "activeNow": "Aktywne teraz",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Wymaga uwagi",
+    "openTickets": "Otwarte zgłoszenia",
+    "pendingSuggestions": "Oczekujące sugestie",
+    "recentCases": "Sprawy w 24 godz.",
+    "recentWarnings": "Ostrzeżenia w 24 godz.",
+    "securityEvents": "Zdarzenia bezpieczeństwa w 24 godz.",
+    "failedRules": "Nieudane reguły w 24 godz."
   }
 }

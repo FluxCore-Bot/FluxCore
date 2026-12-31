@@ -51,7 +51,8 @@ log of the changes made to them.
 3. Select the role in the list and set its permissions in the role editor on
    the right, then press **Save Changes**.
 4. With the roles you want in place, switch on the **Permission System**
-   toggle at the top of the page. The panel then reads *Active — admins are
+   toggle at the top of the page and confirm. The question is there because
+   everyone without a role loses access until they get one. The panel then reads *Active — admins are
    restricted to their assigned permissions*, a toast confirms *Permission
    system enabled*, and the banner about the system being disabled
    disappears.
@@ -123,15 +124,11 @@ access to every module regardless of the roles that exist.
   Messages and Custom Commands. Ticking an individual entry — for example
   *View Cases*, "View moderation case history" — grants that one permission.
   Ticking the checkbox beside a **module heading** grants the whole module at
-  once: the module gets an **All** badge, the individual boxes below it are
-  ticked and locked, and any individual permissions you had picked for that
-  module are replaced by the module-wide grant. Unticking a heading that
-  carries the **All** badge drops the module-wide grant and unlocks the
-  individual boxes, which come back empty — the individual picks the grant
-  replaced are not restored, so re-tick the ones you want. A heading with no
-  **All** badge is ticked because every box under it happens to be ticked;
-  clicking it in that state does not clear the module, it swaps those
-  individual grants for the module-wide grant and adds the **All** badge.
+  once, including anything added to it later, and the module gets an **All**
+  badge. Unticking the heading clears the module. Every box shows what the role
+  really grants, so **Full Admin** has them all ticked. Unticking one box of a
+  role that holds a whole module, or everything, keeps the rest as individual
+  picks.
   A role holds at most 100 entries.
 - **Save Changes** — writes the name, colour, default flag and permission set
   together. It stays greyed out until you change something, and the new

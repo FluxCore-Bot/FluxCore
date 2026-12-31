@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "Acum în Beta Public",
-    "tagline": "The Obsidian Engine",
     "titleLine1": "Framework-ul All-in-One",
     "titleLine2": "pentru Boți Discord",
-    "subtitle": "Lansează o prezență Discord de nivel profesional în câteva minute. Modular, auto-găzduit și construit pentru comunitățile care cer mai mult."
+    "subtitle": "Moderare, tichete, niveluri, automatizare și multe altele. Un singur bot și un singur panou pentru tot serverul tău."
   },
   "cta": {
     "addToServer": "Adaugă pe Server",
@@ -12,14 +10,10 @@
     "exploreFeatures": "Explorează Funcțiile"
   },
   "stats": {
-    "servers": "Servere",
-    "latency": "Latență",
-    "uptime": "Disponibilitate",
     "modules": "Module",
-    "serversValue": "1.000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99,9%",
-    "modulesValue": "10+"
+    "languages": "Limbi",
+    "triggers": "Declanșatoare de automatizare",
+    "actions": "Acțiuni de automatizare"
   },
   "features": {
     "label": "Capabilități",
@@ -27,32 +21,60 @@
     "subtitle": "Un set de instrumente modular conceput pentru comunități care cer fiabilitate, flexibilitate și control.",
     "automation": {
       "title": "Reguli de Automatizare",
-      "description": "Creează fluxuri de lucru complexe bazate pe evenimente fără cod. Declanșatoare dacă-asta-atunci-aceea cu 23 tipuri de evenimente și 10 tipuri de acțiuni."
+      "description": "Creează fluxuri de lucru complexe bazate pe evenimente fără cod. Declanșatoare dacă-asta-atunci-aceea cu {{triggers}} tipuri de evenimente și {{actions}} tipuri de acțiuni."
     },
     "tempVoice": {
       "title": "TempVoice",
       "description": "Gestionarea dinamică a canalelor vocale. Auto-creare cu șabloane de denumire personalizate, permisiuni și curățare automată."
     },
+    "moderation": {
+      "title": "Moderare",
+      "description": "Vizualizează și gestionează cazurile de moderare, configurează setările de sancțiuni."
+    },
+    "warnings": {
+      "title": "Avertismente",
+      "description": "Urmărește și gestionează avertismentele membrilor cu escaladare automată."
+    },
+    "tickets": {
+      "title": "Sistem de Tichete",
+      "description": "Creează panouri de tichete de suport și gestionează tichetele deschise din dashboard."
+    },
+    "security": {
+      "title": "Securitate",
+      "description": "Configurează protecția anti-raid și setările de securitate ale serverului."
+    },
     "logs": {
-      "title": "Jurnale de Activitate",
-      "description": "Urmărire completă a fiecărei execuții de automatizare. Caută, filtrează și depanează regulile tale cu jurnale detaliate."
+      "title": "Jurnale",
+      "description": "Monitorizează execuțiile regulilor și înregistrarea evenimentelor."
     },
-    "webhooks": {
-      "title": "Webhookuri & API",
-      "description": "Trimite date către servicii externe prin webhookuri HTTP. Anteturi personalizate, șabloane de corp și interpolare de variabile."
+    "welcome": {
+      "title": "Bun Venit & La Revedere",
+      "description": "Configurează mesajele de bun venit și la revedere, imaginile și rolurile automate."
     },
-    "dashboard": {
-      "title": "Dashboard în Timp Real",
-      "description": "Gestionează totul dintr-un dashboard web elegant. Analize, configurare și monitorizare într-un singur loc."
+    "roles": {
+      "title": "Panouri de Roluri",
+      "description": "Creează panouri de roluri auto-atribuibile folosind butoane, meniuri derulante sau reacții."
+    },
+    "leveling": {
+      "title": "Sistem de Nivelare",
+      "description": "Configurează câștigul de XP, anunțurile de avansare în nivel, recompensele de roluri și multiplicatorii."
+    },
+    "giveaways": {
+      "title": "Tombole",
+      "description": "Organizează tombole cu durată personalizabilă, cerințe de participare și selecție a câștigătorilor."
+    },
+    "permissions": {
+      "title": "Roluri & Permisiuni",
+      "description": "Controlează cine poate accesa și gestiona fiecare modul al dashboard-ului."
     }
   },
   "ctaSection": {
     "title": "Ești gata să îți îmbunătățești comunitatea?",
-    "subtitle": "Începe în câteva minute fără nicio configurare. Auto-găzduit, open-source și complet gratuit."
+    "subtitle": "Adaugă botul, conectează-te cu Discord și alege ce vrei să activezi."
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "© {{year}} FluxCore Technologies. Toate drepturile rezervate.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "Documentație",
       "support": "Suport",

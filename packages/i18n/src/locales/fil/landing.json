@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "Ngayon sa Public Beta",
-    "tagline": "The Obsidian Engine",
     "titleLine1": "Ang All-in-One",
     "titleLine2": "Discord Bot Framework",
-    "subtitle": "Mag-deploy ng propesyonal na Discord presence sa loob ng ilang minuto. Modular, self-hosted, at ginawa para sa mga komunidad na nangangailangan ng higit pa."
+    "subtitle": "Moderasyon, ticket, leveling, automation, at iba pa. Isang bot at isang dashboard para sa buong server mo."
   },
   "cta": {
     "addToServer": "Idagdag sa Server",
@@ -12,14 +10,10 @@
     "exploreFeatures": "I-explore ang mga Feature"
   },
   "stats": {
-    "servers": "Mga Server",
-    "latency": "Latency",
-    "uptime": "Uptime",
     "modules": "Mga Module",
-    "serversValue": "1,000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99.9%",
-    "modulesValue": "10+"
+    "languages": "Mga wika",
+    "triggers": "Mga trigger ng automation",
+    "actions": "Mga aksyon ng automation"
   },
   "features": {
     "label": "Mga Kakayahan",
@@ -27,32 +21,60 @@
     "subtitle": "Isang modular na toolkit na dinisenyo para sa mga komunidad na nangangailangan ng pagiging maaasahan, kakayahang umangkop, at kontrol.",
     "automation": {
       "title": "Mga Panuntunan ng Automation",
-      "description": "Gumawa ng mga kumplikadong event-driven na workflow nang walang code. Mga if-this-then-that trigger na may 23 uri ng event at 10 uri ng aksyon."
+      "description": "Gumawa ng mga kumplikadong event-driven na workflow nang walang code. Mga if-this-then-that trigger na may {{triggers}} uri ng event at {{actions}} uri ng aksyon."
     },
     "tempVoice": {
       "title": "TempVoice",
       "description": "Dynamic na pamamahala ng voice channel. Auto-creation na may mga custom na template ng pangalan, mga pahintulot, at paglilinis."
     },
+    "moderation": {
+      "title": "Moderasyon",
+      "description": "Tingnan at pamahalaan ang mga kaso ng moderasyon, i-configure ang mga setting ng parusa."
+    },
+    "warnings": {
+      "title": "Mga Babala",
+      "description": "Subaybayan at pamahalaan ang mga babala ng miyembro na may awtomatikong escalation."
+    },
+    "tickets": {
+      "title": "Sistema ng Tiket",
+      "description": "Gumawa ng mga support ticket panel at pamahalaan ang mga bukas na tiket mula sa dashboard."
+    },
+    "security": {
+      "title": "Seguridad",
+      "description": "I-configure ang anti-raid na proteksyon at mga setting ng seguridad ng server."
+    },
     "logs": {
-      "title": "Mga Log ng Aktibidad",
-      "description": "Kumpletong audit trail ng bawat pagpapatupad ng automation. Maghanap, mag-filter, at i-debug ang iyong mga panuntunan gamit ang mga detalyadong log."
+      "title": "Mga Log",
+      "description": "Subaybayan ang mga pagpapatupad ng panuntunan at pag-log ng event."
     },
-    "webhooks": {
-      "title": "Mga Webhook at API",
-      "description": "Magpadala ng data sa mga panlabas na serbisyo gamit ang HTTP webhooks. Mga custom na header, template ng body, at variable interpolation."
+    "welcome": {
+      "title": "Maligayang Pagdating at Paalam",
+      "description": "I-configure ang mga mensahe ng maligayang pagdating at paalam, mga larawan, at mga auto-role."
     },
-    "dashboard": {
-      "title": "Real-time Dashboard",
-      "description": "Pamahalaan ang lahat mula sa isang maayos na web dashboard. Analytics, configuration, at monitoring sa iisang lugar."
+    "roles": {
+      "title": "Mga Role Panel",
+      "description": "Gumawa ng mga self-assignable na role panel gamit ang mga button, dropdown, o reaction."
+    },
+    "leveling": {
+      "title": "Sistema ng Leveling",
+      "description": "I-configure ang pagkita ng XP, mga anunsyo ng pag-level up, mga gantimpala ng role, at mga multiplier."
+    },
+    "giveaways": {
+      "title": "Mga Giveaway",
+      "description": "Magsagawa ng mga giveaway na may nako-customize na tagal, mga kinakailangan sa pagpasok, at pagpili ng mga panalo."
+    },
+    "permissions": {
+      "title": "Mga Role at Pahintulot",
+      "description": "Kontrolin kung sino ang makakaakses at makakapamahala ng bawat module ng dashboard."
     }
   },
   "ctaSection": {
     "title": "Handa ka bang i-upgrade ang iyong komunidad?",
-    "subtitle": "Magsimula sa loob ng ilang minuto nang walang configuration. Self-hosted, open-source, at ganap na libre."
+    "subtitle": "Idagdag ang bot, mag-sign in gamit ang Discord, at piliin kung ano ang bubuksan."
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "© {{year}} FluxCore Technologies. Lahat ng karapatan ay nakalaan.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "Dokumentasyon",
       "support": "Suporta",

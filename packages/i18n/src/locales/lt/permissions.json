@@ -9,7 +9,9 @@
     "active": "Aktyvi — administratoriai apriboti priskirtais leidimais.",
     "inactive": "Neaktyvi — visi administratoriai su MANAGE_GUILD turi pilna priega.",
     "enabledToast": "Leidimu sistema ijungta",
-    "disabledToast": "Leidimu sistema isjungta — visi administratoriai turi pilna priega"
+    "disabledToast": "Leidimu sistema isjungta — visi administratoriai turi pilna priega",
+    "enableTitle": "Įjungti leidimų sistemą?",
+    "enableDesc": "Visi, išskyrus serverio savininką, pasieks tik tai, ką leidžia jų skydelio rolės. Žmonės be rolės praras prieigą, kol ją gaus."
   },
   "warning": {
     "disabled": "Leidimu sistema isjungta. Visi valdymo skydelio administratoriai siuo metu turi pilna priega. Ijunkite ja virs, kad primestumete detalius leidimus."

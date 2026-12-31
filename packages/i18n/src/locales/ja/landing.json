@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "パブリックベータ公開中",
-    "tagline": "The Obsidian Engine",
     "titleLine1": "オールインワン",
     "titleLine2": "Discord Botフレームワーク",
-    "subtitle": "プロフェッショナルなDiscordプレゼンスを数分でデプロイ。モジュール式、セルフホスト、そしてより多くを求めるコミュニティのために構築。"
+    "subtitle": "モデレーション、チケット、レベル、自動化など。サーバー全体をひとつのボットとひとつのダッシュボードで。"
   },
   "cta": {
     "addToServer": "サーバーに追加",
@@ -12,14 +10,10 @@
     "exploreFeatures": "機能を見る"
   },
   "stats": {
-    "servers": "サーバー",
-    "latency": "レイテンシー",
-    "uptime": "稼働率",
     "modules": "モジュール",
-    "serversValue": "1,000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99.9%",
-    "modulesValue": "10+"
+    "languages": "言語",
+    "triggers": "自動化のトリガー",
+    "actions": "自動化のアクション"
   },
   "features": {
     "label": "機能",
@@ -27,32 +21,60 @@
     "subtitle": "信頼性、柔軟性、コントロールを求めるコミュニティのために設計されたモジュール式ツールキット。",
     "automation": {
       "title": "自動化ルール",
-      "description": "コード不要で複雑なイベント駆動ワークフローを作成。23のイベントタイプと10のアクションタイプによるトリガー。"
+      "description": "コード不要で複雑なイベント駆動ワークフローを作成。{{triggers}}のイベントタイプと{{actions}}のアクションタイプによるトリガー。"
     },
     "tempVoice": {
       "title": "テンポラリボイス",
       "description": "動的なボイスチャンネル管理。カスタムネーミングテンプレート、権限設定、自動クリーンアップ。"
     },
+    "moderation": {
+      "title": "モデレーション",
+      "description": "モデレーションケースの表示・管理、処罰設定を行います。"
+    },
+    "warnings": {
+      "title": "警告",
+      "description": "メンバーの警告を追跡・管理し、自動エスカレーションを設定します。"
+    },
+    "tickets": {
+      "title": "チケットシステム",
+      "description": "サポートチケットパネルを作成し、ダッシュボードからチケットを管理します。"
+    },
+    "security": {
+      "title": "セキュリティ",
+      "description": "レイド対策とサーバーセキュリティの設定を行います。"
+    },
     "logs": {
-      "title": "アクティビティログ",
-      "description": "すべての自動化実行の完全な監査証跡。詳細なログで検索、フィルター、デバッグが可能。"
+      "title": "ログ",
+      "description": "ルール実行とイベントログを監視します。"
     },
-    "webhooks": {
-      "title": "Webhook & API",
-      "description": "HTTP Webhookで外部サービスにデータを送信。カスタムヘッダー、ボディテンプレート、変数補間。"
+    "welcome": {
+      "title": "ウェルカム＆お別れ",
+      "description": "ウェルカムメッセージ、お別れメッセージ、画像、自動ロールを設定します。"
     },
-    "dashboard": {
-      "title": "リアルタイムダッシュボード",
-      "description": "洗練されたWebダッシュボードですべてを管理。分析、設定、モニタリングを一箇所で。"
+    "roles": {
+      "title": "ロールパネル",
+      "description": "ボタン、ドロップダウン、リアクションを使用した自己割り当てロールパネルを作成します。"
+    },
+    "leveling": {
+      "title": "レベリングシステム",
+      "description": "XP獲得、レベルアップ通知、ロール報酬、乗数を設定します。"
+    },
+    "giveaways": {
+      "title": "プレゼント企画",
+      "description": "カスタマイズ可能な期間、参加条件、当選者選定でプレゼント企画を実施します。"
+    },
+    "permissions": {
+      "title": "ロールと権限",
+      "description": "ダッシュボードの各モジュールへのアクセスと管理権限を制御します。"
     }
   },
   "ctaSection": {
     "title": "コミュニティをアップグレードする準備はできましたか？",
-    "subtitle": "設定不要で数分で開始。セルフホスト、オープンソース、完全無料。"
+    "subtitle": "ボットを追加し、Discordでサインインして、使う機能を選びます。"
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "© {{year}} FluxCore Technologies. All rights reserved.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "ドキュメント",
       "support": "サポート",

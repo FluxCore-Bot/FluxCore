@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "Nu in openbare bèta",
-    "tagline": "De Obsidian Engine",
     "titleLine1": "Het alles-in-één",
     "titleLine2": "Discord Bot Framework",
-    "subtitle": "Zet in minuten een professionele Discord-aanwezigheid op. Modulair, zelf-gehost en gebouwd voor communities die meer eisen."
+    "subtitle": "Moderatie, tickets, levels, automatisering en meer. Eén bot en één dashboard voor je hele server."
   },
   "cta": {
     "addToServer": "Toevoegen aan server",
@@ -12,14 +10,10 @@
     "exploreFeatures": "Functies verkennen"
   },
   "stats": {
-    "servers": "Servers",
-    "latency": "Latentie",
-    "uptime": "Uptime",
     "modules": "Modules",
-    "serversValue": "1.000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99,9%",
-    "modulesValue": "10+"
+    "languages": "Talen",
+    "triggers": "Automatiseringstriggers",
+    "actions": "Automatiseringsacties"
   },
   "features": {
     "label": "Mogelijkheden",
@@ -27,32 +21,60 @@
     "subtitle": "Een modulaire toolkit ontworpen voor communities die betrouwbaarheid, flexibiliteit en controle eisen.",
     "automation": {
       "title": "Automatiseringsregels",
-      "description": "Maak complexe gebeurtenisgestuurde workflows zonder code. Als-dit-dan-dat-triggers met 23 gebeurtenistypen en 10 actietypen."
+      "description": "Maak complexe gebeurtenisgestuurde workflows zonder code. Als-dit-dan-dat-triggers met {{triggers}} gebeurtenistypen en {{actions}} actietypen."
     },
     "tempVoice": {
       "title": "TempVoice",
       "description": "Dynamisch beheer van spraakkanalen. Auto-aanmaak met aangepaste naamsjablonen, rechten en opruiming."
     },
+    "moderation": {
+      "title": "Moderatie",
+      "description": "Bekijk en beheer moderatiezaken, configureer strafinstelling."
+    },
+    "warnings": {
+      "title": "Waarschuwingen",
+      "description": "Volg en beheer lidwaarschuwingen met automatische escalatie."
+    },
+    "tickets": {
+      "title": "Ticketsysteem",
+      "description": "Maak supportticketpanelen aan en beheer open tickets vanuit het dashboard."
+    },
+    "security": {
+      "title": "Beveiliging",
+      "description": "Configureer anti-raidbescherming en serverbeveiligingsinstellingen."
+    },
     "logs": {
-      "title": "Activiteitenlogboeken",
-      "description": "Volledig auditspoor van elke automatiseringsuitvoering. Zoek, filter en debug je regels met gedetailleerde logboeken."
+      "title": "Logboeken",
+      "description": "Bewaak regeluitvoeringen en gebeurtenislogboekregistratie."
     },
-    "webhooks": {
-      "title": "Webhooks & API",
-      "description": "Stuur gegevens naar externe services met HTTP-webhooks. Aangepaste headers, bodysjablonen en variabele-interpolatie."
+    "welcome": {
+      "title": "Welkom & Afscheid",
+      "description": "Configureer welkom- en afscheidberichten, afbeeldingen en automatische rollen."
     },
-    "dashboard": {
-      "title": "Realtime dashboard",
-      "description": "Beheer alles vanuit een strak webdashboard. Analyses, configuratie en monitoring op één plek."
+    "roles": {
+      "title": "Rolpanelen",
+      "description": "Maak zelf-toewijsbare rolpanelen aan met knoppen, dropdowns of reacties."
+    },
+    "leveling": {
+      "title": "Niveausysteem",
+      "description": "Configureer XP-verdienen, niveau-omhoogmeldingen, rolbeloningen en vermenigvuldigers."
+    },
+    "giveaways": {
+      "title": "Weggeefacties",
+      "description": "Organiseer weggeefacties met aanpasbare duur, deelnamevereisten en winnaarselectie."
+    },
+    "permissions": {
+      "title": "Rollen & Rechten",
+      "description": "Bepaal wie toegang heeft tot en elk dashboardmodule kan beheren."
     }
   },
   "ctaSection": {
     "title": "Klaar om je community te upgraden?",
-    "subtitle": "Begin in minuten zonder configuratie. Zelf-gehost, open-source en volledig gratis."
+    "subtitle": "Voeg de bot toe, log in met Discord en kies wat je wilt inschakelen."
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "© {{year}} FluxCore Technologies. Alle rechten voorbehouden.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "Documentatie",
       "support": "Ondersteuning",

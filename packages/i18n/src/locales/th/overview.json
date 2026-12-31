@@ -1,6 +1,6 @@
 {
   "title": "ภาพรวม",
-  "subtitle": "ติดตามประสิทธิภาพและกิจกรรมของระบบอัตโนมัติได้ในมุมมองเดียว",
+  "subtitle": "สิ่งที่ทีมงานของคุณต้องดูแล และสถานะของระบบอัตโนมัติ",
   "stats": {
     "actionRules": "กฎแอ็กชัน",
     "activeNow": "ใช้งานอยู่ตอนนี้",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "ต้องดูแล",
+    "openTickets": "ตั๋วที่เปิดอยู่",
+    "pendingSuggestions": "ข้อเสนอแนะที่รออยู่",
+    "recentCases": "เคสใน 24 ชม.",
+    "recentWarnings": "คำเตือนใน 24 ชม.",
+    "securityEvents": "เหตุการณ์ความปลอดภัยใน 24 ชม.",
+    "failedRules": "กฎที่ล้มเหลวใน 24 ชม."
   }
 }

@@ -1,6 +1,6 @@
 {
   "title": "Yleiskatsaus",
-  "subtitle": "Seuraa automaatiosi suorituskykyä ja toimintaa yhdellä silmäyksellä.",
+  "subtitle": "Mikä vaatii tiimisi huomiota ja miten automaatio toimii.",
   "stats": {
     "actionRules": "Toimintosäännöt",
     "activeNow": "Aktiiviset nyt",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Vaatii huomiota",
+    "openTickets": "Avoimet tiketit",
+    "pendingSuggestions": "Odottavat ehdotukset",
+    "recentCases": "Tapaukset 24 h",
+    "recentWarnings": "Varoitukset 24 h",
+    "securityEvents": "Turvatapahtumat 24 h",
+    "failedRules": "Epäonnistuneet säännöt 24 h"
   }
 }
