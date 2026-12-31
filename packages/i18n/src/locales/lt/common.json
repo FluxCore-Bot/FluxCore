@@ -214,5 +214,12 @@
     "noBot": "FluxCore nėra šiame serveryje",
     "noAccess": "Negalite atidaryti šio serverio",
     "permissionsFailed": "Nepavyko patikrinti jūsų leidimų, todėl kai kurie puslapiai gali neatsidaryti."
+  },
+  "history": {
+    "title": "Nario istorija",
+    "showFor": "Rodyti {{name}} istoriją",
+    "nothing": "Apie šį narį dar nieko neužfiksuota.",
+    "hidden": "Kai kurių šio nario įrašų matyti negalite.",
+    "latest": "Rodoma po {{max}} naujausių kiekvienos rūšies įrašų."
   }
 }

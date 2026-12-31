@@ -18,10 +18,7 @@
     "reason": "Razon",
     "date": "Fecha"
   },
-  "filter": {
-    "userPlaceholder": "Filtrar por ID de usuario...",
-    "clearAll": "Limpiar todo"
-  },
+  "filter": {},
   "pagination": {
     "previous": "Anterior",
     "next": "Siguiente",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "Advertencia eliminada",
     "warningsFailed": "Error al eliminar la advertencia",
-    "enterUserId": "Ingresa un ID de usuario para limpiar todas las advertencias de ese usuario",
     "allCleared": "Todas las advertencias eliminadas para el usuario",
     "clearFailed": "Error al limpiar las advertencias",
     "thresholdAdded": "Umbral de sancion agregado",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "Aún no se ha emitido ninguna advertencia",
   "confirmDelete": "¿Seguro que quieres eliminar este elemento? Esta acción no se puede deshacer.",
-  "confirmRemoveEscalation": "¿Seguro que quieres quitar esta regla de escalado? Esta acción no se puede deshacer."
+  "confirmRemoveEscalation": "¿Seguro que quieres quitar esta regla de escalado? Esta acción no se puede deshacer.",
+  "deleteTitle": "¿Eliminar la advertencia #{{id}}?",
+  "deleteAll": "Eliminar las {{total}} advertencias",
+  "deleteAllTitle": "¿Eliminar las {{total}} advertencias de {{name}}?",
+  "removeRuleTitle": "¿Quitar la regla de {{threshold}} advertencias?"
 }

@@ -57,7 +57,8 @@
     "enableButton": "Gaitu Blokeoa",
     "disableButton": "Desgaitu Blokeoa",
     "active": "Blokeoa Aktibo",
-    "inactive": "Blokeoa Inaktibo"
+    "inactive": "Blokeoa Inaktibo",
+    "liftDesc": "Kideek berriro idatzi ahal izango dute. Honek @everyone-ren mezuak bidaltzeko baimena berrezartzen du testu-kanal guztietan, zuk blokeatutakoetan ere bai."
   },
   "events": {
     "title": "Azken Eraso Gertaerak",
@@ -71,7 +72,8 @@
       "description": "Deskribapena",
       "time": "Ordua",
       "action": "Hartutako Ekintza"
-    }
+    },
+    "failed": "Botak ezin izan du hau egin. Egiaztatu haren rola eta baimenak."
   },
   "raidEventTypes": {
     "join_spike": "Sarrera Gorakada",

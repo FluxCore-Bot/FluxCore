@@ -3,9 +3,15 @@ import { useTranslation } from "react-i18next";
 import { useParams } from "@tanstack/react-router";
 import { useLogEntries, type LogFilters } from "../hooks/useLogging";
 import { CATEGORY_ICONS } from "./EventLogConfig";
+import { MemberFilter } from "../../moderation/components/MemberFilter";
+import { MemberName } from "../../../shared/components/MemberName";
+import { useChannels } from "../../../shared/hooks/useChannels";
+import { usePeople } from "../../../shared/hooks/usePeople";
+import { useRoles } from "../../../shared/hooks/useRoles";
+import type { LogEntryItem } from "../../../shared/lib/schemas";
+import { LogDetails } from "./LogDetails";
 import { LoadError } from "../../../shared/components/LoadError";
 import { Icon } from "../../../shared/components/Icon";
-import { Input } from "../../../shared/ui/input";
 import { Button } from "../../../shared/ui/button";
 import { Badge } from "../../../shared/ui/badge";
 import { EmptyState } from "../../../shared/components/EmptyState";
@@ -36,6 +42,9 @@ const CATEGORY_VALUES = [
   "moderation",
 ];
 
+/** Categories whose events happen to a person; the rest are about channels and roles. */
+const PEOPLE = new Set(["message", "member", "voice", "moderation"]);
+
 const CATEGORY_COLORS: Record<string, string> = {
   message: "text-blue-400",
   member: "text-accent",
@@ -47,7 +56,7 @@ const CATEGORY_COLORS: Record<string, string> = {
 };
 
 export function EventLogBrowser() {
-  const { t } = useTranslation(["logs", "common"]);
+  const { t } = useTranslation(["logs", "common", "moderation"]);
   const { guildId } = useParams({ from: "/guild/$guildId" });
   const [category, setCategory] = useState(ALL_CATEGORIES);
   const [targetId, setTargetId] = useState("");
@@ -58,9 +67,25 @@ export function EventLogBrowser() {
     limit: PAGE_SIZE,
   };
   if (category !== ALL_CATEGORIES) filters.category = category;
-  if (targetId.trim()) filters.targetId = targetId.trim();
+  if (targetId) filters.targetId = targetId;
 
   const { data, isLoading, error, refetch, isFetching } = useLogEntries(guildId, filters);
+
+  const people = usePeople(
+    guildId,
+    (data?.entries ?? []).flatMap((e) => [PEOPLE.has(e.category) ? e.targetId : null, e.executorId]),
+  );
+  const { data: channels } = useChannels(guildId);
+  const { data: roles } = useRoles(guildId);
+
+  /** Who or what an event is about, by the name staff know. */
+  const target = ({ category, targetId: id }: LogEntryItem) => {
+    if (!id) return "\u2014";
+    if (PEOPLE.has(category)) return <MemberName guildId={guildId} id={id} people={people} />;
+    const channel = channels?.find((c) => c.id === id);
+    const name = channel ? `#${channel.name}` : roles?.find((r) => r.id === id)?.name;
+    return name ? <bdi>{name}</bdi> : <span className="font-mono text-xs">{id}</span>;
+  };
 
   const totalPages = data ? Math.max(1, Math.ceil(data.total / PAGE_SIZE)) : 1;
 
@@ -85,7 +110,7 @@ export function EventLogBrowser() {
             setPage(1);
           }}
         >
-          <SelectTrigger className="w-44">
+          <SelectTrigger className="w-44" aria-label={t("events.table.category")}>
             <SelectValue placeholder={t("events.filter.allCategories")} />
           </SelectTrigger>
           <SelectContent>
@@ -99,24 +124,16 @@ export function EventLogBrowser() {
           </SelectContent>
         </Select>
 
-        <div className="relative w-full sm:w-56">
-          <Icon
-            name="search"
-            size={16}
-            className="absolute inset-s-3 top-1/2 -translate-y-1/2 text-text-muted"
-          />
-          <Input
-            type="text"
-            value={targetId}
-            onChange={(e) => {
-              setTargetId(e.target.value);
-              setPage(1);
-            }}
-            placeholder={t("events.filter.byUserId")}
-            aria-label={t("events.filter.byUserId")}
-            className="ps-10 font-mono text-sm"
-          />
-        </div>
+        <MemberFilter
+          guildId={guildId}
+          label={t("events.table.target")}
+          anyLabel={t("moderation:filter.anyMember")}
+          value={targetId}
+          onChange={(id) => {
+            setTargetId(id);
+            setPage(1);
+          }}
+        />
       </div>
 
       {isLoading ? (
@@ -139,6 +156,7 @@ export function EventLogBrowser() {
                   <TableHead>{t("events.table.category")}</TableHead>
                   <TableHead>{t("events.table.event")}</TableHead>
                   <TableHead>{t("events.table.target")}</TableHead>
+                  <TableHead>{t("events.table.details")}</TableHead>
                   <TableHead>{t("events.table.executor")}</TableHead>
                 </TableRow>
               </TableHeader>
@@ -157,17 +175,22 @@ export function EventLogBrowser() {
                           name={CATEGORY_ICONS[entry.category] ?? "circle"}
                           size={12}
                         />
-                        {entry.category}
+                        {t(`events.categories.${entry.category}`, { defaultValue: entry.category })}
                       </Badge>
                     </TableCell>
                     <TableCell className="text-sm font-mono">
                       {entry.eventType}
                     </TableCell>
-                    <TableCell className="text-sm text-text-muted font-mono">
-                      {entry.targetId ?? "\u2014"}
+                    <TableCell className="text-sm">{target(entry)}</TableCell>
+                    <TableCell>
+                      <LogDetails guildId={guildId} entry={entry} />
                     </TableCell>
-                    <TableCell className="text-sm text-text-muted font-mono">
-                      {entry.executorId ?? "\u2014"}
+                    <TableCell className="text-sm">
+                      {entry.executorId ? (
+                        <MemberName guildId={guildId} id={entry.executorId} people={people} />
+                      ) : (
+                        "\u2014"
+                      )}
                     </TableCell>
                   </TableRow>
                 ))}

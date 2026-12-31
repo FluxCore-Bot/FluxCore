@@ -214,5 +214,12 @@
     "noBot": "Wala ang FluxCore sa server na ito",
     "noAccess": "Hindi mo mabubuksan ang server na ito",
     "permissionsFailed": "Hindi nasuri ang iyong mga pahintulot, kaya maaaring hindi bumukas ang ilang pahina."
+  },
+  "history": {
+    "title": "Kasaysayan ng miyembro",
+    "showFor": "Ipakita ang kasaysayan ni {{name}}",
+    "nothing": "Wala pang nakatala para sa miyembrong ito.",
+    "hidden": "Hindi mo makikita ang ilang tala ng miyembrong ito.",
+    "latest": "Ipinapakita ang pinakabagong {{max}} ng bawat uri."
   }
 }

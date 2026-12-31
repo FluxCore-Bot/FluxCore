@@ -10,6 +10,8 @@ import {
   type WarnSettings,
 } from "../../../shared/lib/schemas";
 
+type WarningPage = { warnings: Warning[]; total: number; serverTotal: number };
+
 interface WarningsFilters {
   userId?: string;
   page?: number;
@@ -22,7 +24,7 @@ export function useWarnings(
   filters: WarningsFilters = {},
   throwOnError?: false,
 ) {
-  return useQuery<{ warnings: Warning[]; total: number }>({
+  return useQuery<WarningPage>({
     queryKey: ["guilds", guildId, "warnings", filters],
     throwOnError: throwOnError ?? shouldShowPageError,
     queryFn: async () => {

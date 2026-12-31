@@ -94,6 +94,10 @@ const StarboardPage = lazyPage(() =>
 const CommandsPage = lazyPage(() =>
   import("./routes/guild/$guildId/commands").then((m) => ({ default: m.CommandsPage })),
 );
+const MemberPage = lazyPage(
+  () => import("./routes/guild/$guildId/member").then((m) => ({ default: m.MemberPage })),
+  <PageSkeleton stats={4} tabs={false} content="table" />,
+);
 const PermissionsPage = lazyPage(() =>
   import("./routes/guild/$guildId/permissions").then((m) => ({ default: m.PermissionsPage })),
 );
@@ -228,6 +232,12 @@ const commandsRoute = createRoute({
   component: CommandsPage,
 });
 
+const memberRoute = createRoute({
+  getParentRoute: () => guildRoute,
+  path: "/members/$userId",
+  component: MemberPage,
+});
+
 const permissionsRoute = createRoute({
   getParentRoute: () => guildRoute,
   path: "/permissions",
@@ -254,6 +264,7 @@ const routeTree = rootRoute.addChildren([
     starboardRoute,
     commandsRoute,
     permissionsRoute,
+    memberRoute,
     settingsRoute,
     logsRoute,
   ]),

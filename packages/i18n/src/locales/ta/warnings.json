@@ -18,10 +18,7 @@
     "reason": "காரணம்",
     "date": "தேதி"
   },
-  "filter": {
-    "userPlaceholder": "பயனர் ஐடி மூலம் வடிகட்டவும்...",
-    "clearAll": "அனைத்தையும் அழிக்கவும்"
-  },
+  "filter": {},
   "pagination": {
     "previous": "முந்தையது",
     "next": "அடுத்தது",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "எச்சரிக்கை அகற்றப்பட்டது",
     "warningsFailed": "எச்சரிக்கை நீக்குவதில் தோல்வி",
-    "enterUserId": "அந்த பயனரின் அனைத்து எச்சரிக்கைகளையும் அழிக்க பயனர் ஐடி உள்ளிடவும்",
     "allCleared": "பயனருக்கான அனைத்து எச்சரிக்கைகளும் அழிக்கப்பட்டன",
     "clearFailed": "எச்சரிக்கைகள் அழிப்பதில் தோல்வி",
     "thresholdAdded": "தண்டனை வரம்பு சேர்க்கப்பட்டது",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone."
+  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "deleteTitle": "எச்சரிக்கை #{{id}} ஐ நீக்கவா?",
+  "deleteAll": "அனைத்து {{total}} எச்சரிக்கைகளையும் நீக்கு",
+  "deleteAllTitle": "{{name}} இன் அனைத்து {{total}} எச்சரிக்கைகளையும் நீக்கவா?",
+  "removeRuleTitle": "{{threshold}} எச்சரிக்கைகளுக்கான விதியை அகற்றவா?"
 }

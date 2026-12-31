@@ -43,7 +43,7 @@ const mockCreateRule = vi.fn().mockResolvedValue({ id: 1, name: "test-rule" });
 const mockUpdateRule = vi.fn().mockResolvedValue({ id: 1, name: "test-rule" });
 const mockDeleteRule = vi.fn().mockResolvedValue(true);
 const mockCountRules = vi.fn().mockResolvedValue(0);
-const mockGetRecentLogs = vi.fn().mockResolvedValue([]);
+const mockGetLogPage = vi.fn().mockResolvedValue({ logs: [], total: 0, failed: 0 });
 const mockNotifyCacheInvalidation = vi.fn().mockResolvedValue(undefined);
 const mockGetLastFiredByGuild = vi.fn().mockResolvedValue(new Map());
 const mockGetAnalytics = vi.fn().mockResolvedValue({});
@@ -56,7 +56,7 @@ vi.mock("@fluxcore/systems/actions/persistence", () => ({
   deleteRule: (...args: unknown[]) => mockDeleteRule(...args),
   getRulesByGuild: (...args: unknown[]) => mockGetRulesByGuild(...args),
   countRules: (...args: unknown[]) => mockCountRules(...args),
-  getRecentLogs: (...args: unknown[]) => mockGetRecentLogs(...args),
+  getLogPage: (...args: unknown[]) => mockGetLogPage(...args),
   notifyCacheInvalidation: (...args: unknown[]) => mockNotifyCacheInvalidation(...args),
   getLastFiredByGuild: (...args: unknown[]) => mockGetLastFiredByGuild(...args),
   getAnalytics: (...args: unknown[]) => mockGetAnalytics(...args),
@@ -456,32 +456,29 @@ describe("action routes", () => {
   });
 
   describe("GET /api/guilds/:guildId/actions/logs", () => {
-    it("returns action logs", async () => {
-      mockGetRecentLogs.mockResolvedValueOnce([
-        { ruleName: "test", actionType: "sendMessage", success: true, executedAt: new Date() },
-      ]);
-
-      const res = await app.inject({
+    const get = (query = "") =>
+      app.inject({
         method: "GET",
-        url: "/api/guilds/guild-1/actions/logs",
+        url: `/api/guilds/guild-1/actions/logs${query}`,
         cookies: { session: app.signCookie("valid") },
       });
 
+    it("returns a page of logs with totals for everything that matches", async () => {
+      const page = { logs: [{ ruleName: "Greet", success: true }], total: 154, failed: 26 };
+      mockGetLogPage.mockResolvedValueOnce(page);
+      const res = await get("?ruleName=gre&since=2026-12-24T00:00:00.000Z&page=2&limit=10");
       expect(res.statusCode).toBe(200);
-      expect(res.json()).toHaveLength(1);
+      expect(res.json()).toEqual(page);
+      expect(mockGetLogPage).toHaveBeenCalledWith("guild-1", {
+        rule: "gre",
+        since: new Date("2026-12-24T00:00:00.000Z"),
+        page: 2,
+        limit: 10,
+      });
     });
 
-    it("limits log results to max 50", async () => {
-      await app.inject({
-        method: "GET",
-        url: "/api/guilds/guild-1/actions/logs?limit=100",
-        cookies: { session: app.signCookie("valid") },
-      });
-
-      expect(mockGetRecentLogs).toHaveBeenCalledWith("guild-1", {
-        ruleName: undefined,
-        limit: 50,
-      });
+    it.each(["?limit=100", "?page=0", "?since=yesterday"])("refuses %s", async (query) => {
+      expect((await get(query)).statusCode).toBe(400);
     });
   });
 

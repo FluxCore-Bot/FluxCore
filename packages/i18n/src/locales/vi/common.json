@@ -214,5 +214,12 @@
     "noBot": "FluxCore không có trong máy chủ này",
     "noAccess": "Bạn không thể mở máy chủ này",
     "permissionsFailed": "Không thể kiểm tra quyền của bạn nên một số trang có thể không mở được."
+  },
+  "history": {
+    "title": "Lịch sử thành viên",
+    "showFor": "Xem lịch sử của {{name}}",
+    "nothing": "Chưa có ghi nhận nào về thành viên này.",
+    "hidden": "Bạn không thể xem một số ghi nhận của thành viên này.",
+    "latest": "Đang hiển thị {{max}} mục mới nhất của mỗi loại."
   }
 }

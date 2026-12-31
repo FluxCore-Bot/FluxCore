@@ -57,7 +57,8 @@
     "enableButton": "Activar bloqueig",
     "disableButton": "Desactivar bloqueig",
     "active": "Bloqueig actiu",
-    "inactive": "Bloqueig inactiu"
+    "inactive": "Bloqueig inactiu",
+    "liftDesc": "Els membres podran tornar a escriure. Això restableix el permís d'enviar missatges de @everyone a tots els canals de text, també als que havies bloquejat tu."
   },
   "events": {
     "title": "Esdeveniments de raid recents",
@@ -71,7 +72,8 @@
       "description": "Descripció",
       "time": "Hora",
       "action": "Acció presa"
-    }
+    },
+    "failed": "El bot no ho ha pogut fer. Comprova'n el rol i els permisos."
   },
   "raidEventTypes": {
     "join_spike": "Pic d'unions",

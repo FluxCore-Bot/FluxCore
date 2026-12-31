@@ -214,5 +214,12 @@
     "noBot": "FluxCore nav šajā serverī",
     "noAccess": "Jūs nevarat atvērt šo serveri",
     "permissionsFailed": "Neizdevās pārbaudīt jūsu atļaujas, tāpēc dažas lapas var neatvērties."
+  },
+  "history": {
+    "title": "Dalībnieka vēsture",
+    "showFor": "Rādīt dalībnieka {{name}} vēsturi",
+    "nothing": "Par šo dalībnieku vēl nekas nav reģistrēts.",
+    "hidden": "Dažus šī dalībnieka ierakstus jūs nevarat redzēt.",
+    "latest": "Tiek rādīti jaunākie {{max}} no katra veida."
   }
 }

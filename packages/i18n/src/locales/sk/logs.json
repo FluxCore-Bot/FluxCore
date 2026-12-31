@@ -67,7 +67,8 @@
       "category": "Kategória",
       "event": "Udalosť",
       "target": "Cieľ",
-      "executor": "Vykonávateľ"
+      "executor": "Vykonávateľ",
+      "details": "Podrobnosti"
     },
     "pagination": {
       "page": "Strana {{page}} z {{total}} (celkom {{count}})",
@@ -82,6 +83,12 @@
       "selectChannel": "Vybrať logovací kanál",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "Predtým",
+      "after": "Potom",
+      "rolesAdded": "Pridané roly",
+      "rolesRemoved": "Odobraté roly"
     }
   }
 }

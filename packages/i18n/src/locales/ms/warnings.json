@@ -18,10 +18,7 @@
     "reason": "Sebab",
     "date": "Tarikh"
   },
-  "filter": {
-    "userPlaceholder": "Tapis mengikut ID Pengguna...",
-    "clearAll": "Kosongkan Semua"
-  },
+  "filter": {},
   "pagination": {
     "previous": "Sebelumnya",
     "next": "Seterusnya",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "Amaran dibuang",
     "warningsFailed": "Gagal memadam amaran",
-    "enterUserId": "Masukkan ID pengguna untuk mengosongkan semua amaran pengguna tersebut",
     "allCleared": "Semua amaran dikosongkan untuk pengguna",
     "clearFailed": "Gagal mengosongkan amaran",
     "thresholdAdded": "Ambang hukuman ditambah",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone."
+  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "deleteTitle": "Padam amaran #{{id}}?",
+  "deleteAll": "Padam semua {{total}} amaran",
+  "deleteAllTitle": "Padam semua {{total}} amaran {{name}}?",
+  "removeRuleTitle": "Buang peraturan pada {{threshold}} amaran?"
 }

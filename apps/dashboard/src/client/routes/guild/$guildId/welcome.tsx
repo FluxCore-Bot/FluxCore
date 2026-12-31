@@ -373,14 +373,14 @@ export function WelcomePage() {
                   {t("welcome.description")}
                 </p>
               </div>
-              <Switch checked={welcomeEnabled} onCheckedChange={setWelcomeEnabled} />
+              <Switch aria-label={t("welcome.title")} checked={welcomeEnabled} onCheckedChange={setWelcomeEnabled} />
             </div>
 
             <Separator className="mb-6" />
 
             <div className="mb-6">
               <Label htmlFor="welcome-channel">{t("welcome.channelLabel")}</Label>
-              <DiscordSelect
+              <DiscordSelect id="welcome-channel"
                 guildId={guildId}
                 type="text"
                 value={welcomeChannelId}
@@ -415,7 +415,7 @@ export function WelcomePage() {
                   {t("welcomeImage.description")}
                 </p>
               </div>
-              <Switch
+              <Switch aria-label={t("welcomeImage.title")}
                 checked={welcomeImageEnabled}
                 onCheckedChange={setWelcomeImageEnabled}
               />
@@ -450,14 +450,14 @@ export function WelcomePage() {
                   {t("farewell.description")}
                 </p>
               </div>
-              <Switch checked={farewellEnabled} onCheckedChange={setFarewellEnabled} />
+              <Switch aria-label={t("farewell.title")} checked={farewellEnabled} onCheckedChange={setFarewellEnabled} />
             </div>
 
             <Separator className="mb-6" />
 
             <div className="mb-6">
               <Label htmlFor="farewell-channel">{t("farewell.channelLabel")}</Label>
-              <DiscordSelect
+              <DiscordSelect id="farewell-channel"
                 guildId={guildId}
                 type="text"
                 value={farewellChannelId}
@@ -492,7 +492,7 @@ export function WelcomePage() {
                   {t("farewellImage.description")}
                 </p>
               </div>
-              <Switch
+              <Switch aria-label={t("farewellImage.title")}
                 checked={farewellImageEnabled}
                 onCheckedChange={setFarewellImageEnabled}
               />
@@ -527,7 +527,7 @@ export function WelcomePage() {
                   {t("dm.description")}
                 </p>
               </div>
-              <Switch checked={dmEnabled} onCheckedChange={setDmEnabled} />
+              <Switch aria-label={t("dm.title")} checked={dmEnabled} onCheckedChange={setDmEnabled} />
             </div>
 
             <Separator className="mb-6" />
@@ -549,7 +549,7 @@ export function WelcomePage() {
 
             <div>
               <Label htmlFor="autorole-ids">{t("autorole.label")}</Label>
-              <DiscordMultiSelect
+              <DiscordMultiSelect id="autorole-ids"
                 guildId={guildId}
                 type="role"
                 selectedIds={autoRoleIds}

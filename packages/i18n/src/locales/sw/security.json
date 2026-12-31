@@ -57,7 +57,8 @@
     "enableButton": "Washa Kufunga",
     "disableButton": "Zima Kufunga",
     "active": "Kufunga Kumetumika",
-    "inactive": "Kufunga Hakujatumika"
+    "inactive": "Kufunga Hakujatumika",
+    "liftDesc": "Wanachama wataweza kuandika tena. Hii huweka upya ruhusa ya Kutuma Ujumbe ya @everyone katika kila chaneli ya maandishi, pamoja na ulizofunga mwenyewe."
   },
   "events": {
     "title": "Matukio ya Hivi Karibuni ya Mashambulizi",
@@ -71,7 +72,8 @@
       "description": "Maelezo",
       "time": "Wakati",
       "action": "Kitendo Kilichochukuliwa"
-    }
+    },
+    "failed": "Boti haikuweza kufanya hili. Angalia jukumu na ruhusa zake."
   },
   "raidEventTypes": {
     "join_spike": "Ongezeko la Kujiunga",

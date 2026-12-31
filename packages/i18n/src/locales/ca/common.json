@@ -214,5 +214,12 @@
     "noBot": "FluxCore no és en aquest servidor",
     "noAccess": "No pots obrir aquest servidor",
     "permissionsFailed": "No s'han pogut comprovar els teus permisos, de manera que algunes pàgines potser no s'obriran."
+  },
+  "history": {
+    "title": "Historial del membre",
+    "showFor": "Mostra l'historial de {{name}}",
+    "nothing": "Encara no hi ha res registrat d'aquest membre.",
+    "hidden": "No pots veure alguns registres d'aquest membre.",
+    "latest": "Es mostren els {{max}} més recents de cada tipus."
   }
 }

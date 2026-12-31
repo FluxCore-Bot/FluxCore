@@ -67,7 +67,8 @@
       "category": "Catégorie",
       "event": "Événement",
       "target": "Cible",
-      "executor": "Exécuteur"
+      "executor": "Exécuteur",
+      "details": "Détails"
     },
     "pagination": {
       "page": "Page {{page}} sur {{total}} ({{count}} au total)",
@@ -82,6 +83,12 @@
       "selectChannel": "Sélectionner un salon de journalisation",
       "moreEvents_one": "+{{count}} de plus",
       "moreEvents_other": "+{{count}} de plus"
+    },
+    "details": {
+      "before": "Avant",
+      "after": "Après",
+      "rolesAdded": "Rôles ajoutés",
+      "rolesRemoved": "Rôles retirés"
     }
   }
 }

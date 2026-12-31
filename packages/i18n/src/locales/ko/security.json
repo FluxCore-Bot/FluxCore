@@ -57,7 +57,8 @@
     "enableButton": "잠금 활성화",
     "disableButton": "잠금 비활성화",
     "active": "잠금 활성",
-    "inactive": "잠금 비활성"
+    "inactive": "잠금 비활성",
+    "liftDesc": "멤버가 다시 글을 쓸 수 있습니다. 직접 잠근 채널을 포함해 모든 텍스트 채널에서 @everyone의 메시지 보내기 권한이 초기화됩니다."
   },
   "events": {
     "title": "최근 레이드 이벤트",
@@ -71,7 +72,8 @@
       "description": "설명",
       "time": "시간",
       "action": "실행된 액션"
-    }
+    },
+    "failed": "봇이 이 작업을 할 수 없었습니다. 봇의 역할과 권한을 확인하세요."
   },
   "raidEventTypes": {
     "join_spike": "가입 급증",

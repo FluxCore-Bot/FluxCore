@@ -67,7 +67,8 @@
       "category": "Categorie",
       "event": "Eveniment",
       "target": "Țintă",
-      "executor": "Executor"
+      "executor": "Executor",
+      "details": "Detalii"
     },
     "pagination": {
       "page": "Pagina {{page}} din {{total}} ({{count}} total)",
@@ -82,6 +83,12 @@
       "selectChannel": "Selectează canal de jurnal",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "Înainte",
+      "after": "După",
+      "rolesAdded": "Roluri adăugate",
+      "rolesRemoved": "Roluri eliminate"
     }
   }
 }

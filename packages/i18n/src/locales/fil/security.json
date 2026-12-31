@@ -57,7 +57,8 @@
     "enableButton": "Paganahin ang Lockdown",
     "disableButton": "I-disable ang Lockdown",
     "active": "Aktibo ang Lockdown",
-    "inactive": "Hindi Aktibo ang Lockdown"
+    "inactive": "Hindi Aktibo ang Lockdown",
+    "liftDesc": "Makakasulat muli ang mga miyembro. Nire-reset nito ang Send Messages para sa @everyone sa bawat text channel, pati ang mga ikaw mismo ang nag-lock."
   },
   "events": {
     "title": "Mga Kamakailang Raid Event",
@@ -71,7 +72,8 @@
       "description": "Paglalarawan",
       "time": "Oras",
       "action": "Aksyong Ginawa"
-    }
+    },
+    "failed": "Hindi ito nagawa ng bot. Suriin ang role at mga pahintulot nito."
   },
   "raidEventTypes": {
     "join_spike": "Pagtaas ng Pagsali",

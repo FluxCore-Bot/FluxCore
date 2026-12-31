@@ -214,5 +214,12 @@
     "noBot": "FluxCore nije na ovom poslužitelju",
     "noAccess": "Ne možete otvoriti ovaj poslužitelj",
     "permissionsFailed": "Vaša dopuštenja nije bilo moguće provjeriti pa se neke stranice možda neće otvoriti."
+  },
+  "history": {
+    "title": "Povijest člana",
+    "showFor": "Prikaži povijest člana {{name}}",
+    "nothing": "Za ovog člana još nema zapisa.",
+    "hidden": "Neke zapise ovog člana ne možete vidjeti.",
+    "latest": "Prikazano je zadnjih {{max}} od svake vrste."
   }
 }

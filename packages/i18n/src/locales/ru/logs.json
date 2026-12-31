@@ -67,7 +67,8 @@
       "category": "Категория",
       "event": "Событие",
       "target": "Цель",
-      "executor": "Исполнитель"
+      "executor": "Исполнитель",
+      "details": "Подробности"
     },
     "pagination": {
       "page": "Страница {{page}} из {{total}} (всего {{count}})",
@@ -82,6 +83,12 @@
       "selectChannel": "Выберите канал логов",
       "moreEvents_one": "+{{count}} ещё",
       "moreEvents_other": "+{{count}} ещё"
+    },
+    "details": {
+      "before": "До",
+      "after": "После",
+      "rolesAdded": "Добавленные роли",
+      "rolesRemoved": "Удалённые роли"
     }
   }
 }

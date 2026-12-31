@@ -18,10 +18,7 @@
     "reason": "Razlog",
     "date": "Datum"
   },
-  "filter": {
-    "userPlaceholder": "Filtriraj po ID-ju uporabnika...",
-    "clearAll": "Počisti vse"
-  },
+  "filter": {},
   "pagination": {
     "previous": "Prejšnja",
     "next": "Naslednja",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "Opozorilo odstranjeno",
     "warningsFailed": "Brisanje opozorila ni uspelo",
-    "enterUserId": "Vnesite ID uporabnika za brisanje vseh opozoril tega uporabnika",
     "allCleared": "Vsa opozorila zbrisana za uporabnika",
     "clearFailed": "Brisanje opozoril ni uspelo",
     "thresholdAdded": "Prag kazni dodan",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone."
+  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "deleteTitle": "Izbrisati opozorilo #{{id}}?",
+  "deleteAll": "Izbriši vsa opozorila ({{total}})",
+  "deleteAllTitle": "Izbrisati vsa opozorila člana {{name}} ({{total}})?",
+  "removeRuleTitle": "Odstraniti pravilo pri {{threshold}} opozorilih?"
 }

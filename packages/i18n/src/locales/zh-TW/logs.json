@@ -67,7 +67,8 @@
       "category": "分類",
       "event": "事件",
       "target": "目標",
-      "executor": "執行者"
+      "executor": "執行者",
+      "details": "詳細資料"
     },
     "pagination": {
       "page": "第 {{page}} 頁，共 {{total}} 頁（共 {{count}} 條）",
@@ -82,6 +83,12 @@
       "selectChannel": "選擇日誌頻道",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "之前",
+      "after": "之後",
+      "rolesAdded": "新增的身分組",
+      "rolesRemoved": "移除的身分組"
     }
   }
 }

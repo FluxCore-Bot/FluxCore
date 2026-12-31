@@ -18,10 +18,7 @@
     "reason": "Iemesls",
     "date": "Datums"
   },
-  "filter": {
-    "userPlaceholder": "Filtret pec lietotaja ID...",
-    "clearAll": "Notirit visus"
-  },
+  "filter": {},
   "pagination": {
     "previous": "Iepriekssejais",
     "next": "Nakamais",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "Bridinajums nonems",
     "warningsFailed": "Neizdevas dzest bridinajumu",
-    "enterUserId": "Ievadiet lietotaja ID, lai dzeestu visus bridinajumus sim lietotajam",
     "allCleared": "Visi bridinajumi dzesti lietotajam",
     "clearFailed": "Neizdevas dzest bridinajumus",
     "thresholdAdded": "Soda slieksnis pievienots",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone."
+  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "deleteTitle": "Dzēst brīdinājumu #{{id}}?",
+  "deleteAll": "Dzēst visus brīdinājumus ({{total}})",
+  "deleteAllTitle": "Dzēst visus dalībnieka {{name}} brīdinājumus ({{total}})?",
+  "removeRuleTitle": "Noņemt kārtulu pie {{threshold}} brīdinājumiem?"
 }

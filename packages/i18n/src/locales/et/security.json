@@ -57,7 +57,8 @@
     "enableButton": "Luba lukustus",
     "disableButton": "Keela lukustus",
     "active": "Lukustus aktiivne",
-    "inactive": "Lukustus mitteaktiivne"
+    "inactive": "Lukustus mitteaktiivne",
+    "liftDesc": "Liikmed saavad taas kirjutada. See lähtestab @everyone sõnumite saatmise õiguse igas tekstikanalis, ka nendes, mille ise lukustasid."
   },
   "events": {
     "title": "Hiljutised reidi sündmused",
@@ -71,7 +72,8 @@
       "description": "Kirjeldus",
       "time": "Aeg",
       "action": "Võetud toiming"
-    }
+    },
+    "failed": "Bot ei saanud seda teha. Kontrolli selle rolli ja õigusi."
   },
   "raidEventTypes": {
     "join_spike": "Liitumise tõus",

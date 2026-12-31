@@ -67,7 +67,8 @@
       "category": "زمرہ",
       "event": "واقعہ",
       "target": "ہدف",
-      "executor": "عمل کنندہ"
+      "executor": "عمل کنندہ",
+      "details": "تفصیلات"
     },
     "pagination": {
       "page": "صفحہ {{page}} از {{total}} ({{count}} کل)",
@@ -82,6 +83,12 @@
       "selectChannel": "لاگ چینل منتخب کریں",
       "moreEvents_one": "+{{count}} مزید",
       "moreEvents_other": "+{{count}} مزید"
+    },
+    "details": {
+      "before": "پہلے",
+      "after": "بعد میں",
+      "rolesAdded": "شامل کیے گئے کردار",
+      "rolesRemoved": "ہٹائے گئے کردار"
     }
   }
 }

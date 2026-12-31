@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { useNavigate, useParams, useSearch } from "@tanstack/react-router";
+import { Link, useNavigate, useParams, useSearch } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
 import { Activity, Clock, Shield } from "lucide-react";
@@ -206,7 +206,19 @@ function Cases({ guildId }: { guildId: string }) {
     <div className="space-y-4">
       <CaseFilters guildId={guildId} search={search} onChange={update} onClear={clearFilters} />
 
-      {search.user && <MemberWarningsLink guildId={guildId} userId={search.user} />}
+      {search.user && (
+        <div className="flex flex-wrap gap-x-6 gap-y-2">
+          <MemberWarningsLink guildId={guildId} userId={search.user} />
+          <Link
+            to="/guild/$guildId/members/$userId"
+            params={{ guildId, userId: search.user }}
+            className="inline-flex items-center gap-2 text-sm text-accent"
+          >
+            <Icon name="description" size={16} />
+            {t("common:history.title")}
+          </Link>
+        </div>
+      )}
 
       {error && (
         <Alert variant="destructive" className="flex flex-wrap items-center justify-between gap-3 p-4">

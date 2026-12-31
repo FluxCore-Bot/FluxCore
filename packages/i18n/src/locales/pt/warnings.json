@@ -18,10 +18,7 @@
     "reason": "Motivo",
     "date": "Data"
   },
-  "filter": {
-    "userPlaceholder": "Filtrar por ID de utilizador...",
-    "clearAll": "Limpar tudo"
-  },
+  "filter": {},
   "pagination": {
     "previous": "Anterior",
     "next": "Seguinte",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "Aviso removido",
     "warningsFailed": "Falha ao eliminar o aviso",
-    "enterUserId": "Introduza um ID de utilizador para limpar todos os avisos desse utilizador",
     "allCleared": "Todos os avisos limpos para o utilizador",
     "clearFailed": "Falha ao limpar os avisos",
     "thresholdAdded": "Limiar de punicao adicionado",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "Nenhuma advertência foi emitida ainda",
   "confirmDelete": "Tem certeza de que deseja excluir este item? Esta ação não pode ser desfeita.",
-  "confirmRemoveEscalation": "Tem certeza de que deseja remover esta regra de escalonamento? Esta ação não pode ser desfeita."
+  "confirmRemoveEscalation": "Tem certeza de que deseja remover esta regra de escalonamento? Esta ação não pode ser desfeita.",
+  "deleteTitle": "Eliminar o aviso #{{id}}?",
+  "deleteAll": "Eliminar todos os {{total}} avisos",
+  "deleteAllTitle": "Eliminar todos os {{total}} avisos de {{name}}?",
+  "removeRuleTitle": "Remover a regra dos {{threshold}} avisos?"
 }

@@ -214,5 +214,12 @@
     "noBot": "FluxCore haipo kwenye seva hii",
     "noAccess": "Huwezi kufungua seva hii",
     "permissionsFailed": "Ruhusa zako hazikuweza kukaguliwa, kwa hivyo baadhi ya kurasa huenda zisifunguke."
+  },
+  "history": {
+    "title": "Historia ya mwanachama",
+    "showFor": "Onyesha historia ya {{name}}",
+    "nothing": "Hakuna rekodi yoyote ya mwanachama huyu bado.",
+    "hidden": "Huwezi kuona baadhi ya rekodi za mwanachama huyu.",
+    "latest": "Inaonyesha {{max}} za hivi karibuni za kila aina."
   }
 }

@@ -18,10 +18,7 @@
     "reason": "السبب",
     "date": "التاريخ"
   },
-  "filter": {
-    "userPlaceholder": "تصفية بمعرف المستخدم...",
-    "clearAll": "مسح الكل"
-  },
+  "filter": {},
   "pagination": {
     "previous": "السابق",
     "next": "التالي",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "تم إزالة التحذير",
     "warningsFailed": "فشل في حذف التحذير",
-    "enterUserId": "أدخل معرف المستخدم لمسح جميع تحذيراته",
     "allCleared": "تم مسح جميع التحذيرات للمستخدم",
     "clearFailed": "فشل في مسح التحذيرات",
     "thresholdAdded": "تمت إضافة حد العقوبة",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "لم يتم إصدار أي تحذيرات بعد",
   "confirmDelete": "هل أنت متأكد من رغبتك في حذف هذا العنصر؟ لا يمكن التراجع عن هذا الإجراء.",
-  "confirmRemoveEscalation": "هل أنت متأكد من رغبتك في إزالة قاعدة التصعيد هذه؟ لا يمكن التراجع عن هذا الإجراء."
+  "confirmRemoveEscalation": "هل أنت متأكد من رغبتك في إزالة قاعدة التصعيد هذه؟ لا يمكن التراجع عن هذا الإجراء.",
+  "deleteTitle": "حذف التحذير #{{id}}؟",
+  "deleteAll": "حذف كل التحذيرات ({{total}})",
+  "deleteAllTitle": "حذف كل تحذيرات {{name}} ({{total}})؟",
+  "removeRuleTitle": "إزالة القاعدة عند {{threshold}} تحذيرات؟"
 }

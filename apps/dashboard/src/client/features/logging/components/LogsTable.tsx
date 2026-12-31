@@ -1,8 +1,9 @@
-import { useState, useMemo } from "react";
+import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useParams } from "@tanstack/react-router";
 import { CheckCircle, XCircle, List } from "lucide-react";
 import { useLogs } from "../hooks/useLogs";
+import { useDebounced } from "../../../shared/hooks/useDebounced";
 import { useConstants } from "../../../shared/hooks/useConstants";
 import { LoadError } from "../../../shared/components/LoadError";
 import { Icon } from "../../../shared/components/Icon";
@@ -23,6 +24,7 @@ import {
 import { useAutomationLabels } from "../../automation/lib/labels";
 
 const PAGE_SIZE = 10;
+const RANGE_HOURS: Record<string, number> = { "1h": 1, "24h": 24, "7d": 168 };
 
 export function LogsTable() {
   const { t } = useTranslation("logs");
@@ -32,33 +34,21 @@ export function LogsTable() {
   const [ruleFilter, setRuleFilter] = useState("");
   const [dateRange, setDateRange] = useState("7d");
   const [page, setPage] = useState(1);
-  const { data: logs, isLoading, error, refetch, isFetching } = useLogs(guildId, ruleFilter || undefined);
-
-  const filteredLogs = useMemo(() => {
-    if (!logs) return [];
-    const now = Date.now();
-    const rangeMs: Record<string, number> = {
-      "1h": 3600_000,
-      "24h": 86400_000,
-      "7d": 604800_000,
-    };
-    const cutoff = now - (rangeMs[dateRange] ?? rangeMs["7d"]);
-    return logs.filter((log) => new Date(log.executedAt).getTime() >= cutoff);
-  }, [logs, dateRange]);
-
-  const totalPages = Math.max(1, Math.ceil(filteredLogs.length / PAGE_SIZE));
-  const paginatedLogs = filteredLogs.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
-
-  // Metrics
-  const totalLogs = filteredLogs.length;
-  const successCount = filteredLogs.filter((l) => l.success).length;
-  const failureCount = totalLogs - successCount;
-  const successRate = totalLogs > 0 ? ((successCount / totalLogs) * 100).toFixed(1) : "—";
+  const { data, isLoading, error, refetch, isFetching } = useLogs(guildId, {
+    ruleName: useDebounced(ruleFilter.trim(), 300) || undefined,
+    hours: RANGE_HOURS[dateRange] ?? RANGE_HOURS["7d"],
+    page,
+    limit: PAGE_SIZE,
+  });
 
   if (isLoading) return <TableSkeleton rows={8} />;
-  if (!logs) {
+  if (!data) {
     return <LoadError error={error} onRetry={() => void refetch()} isRetrying={isFetching} />;
   }
+
+  const { logs, total, failed } = data;
+  const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+  const successRate = total > 0 ? `${(((total - failed) / total) * 100).toFixed(1)}%` : "\u2014";
 
   return (
     <div className="space-y-5">
@@ -66,19 +56,19 @@ export function LogsTable() {
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
         <StatsCard
           label={t("activity.stats.executionRate")}
-          value={`${successRate}%`}
+          value={successRate}
           icon={CheckCircle}
           accent="success"
         />
         <StatsCard
           label={t("activity.stats.totalFailures")}
-          value={failureCount}
+          value={failed.toLocaleString()}
           icon={XCircle}
           accent="danger"
         />
         <StatsCard
           label={t("activity.stats.totalEntries")}
-          value={totalLogs.toLocaleString()}
+          value={total.toLocaleString()}
           icon={List}
           accent="primary"
         />
@@ -98,7 +88,7 @@ export function LogsTable() {
           />
         </div>
         <Select value={dateRange} onValueChange={(v) => { setDateRange(v); setPage(1); }}>
-          <SelectTrigger className="w-32">
+          <SelectTrigger className="w-32" aria-label={t("activity.table.timestamp")}>
             <SelectValue />
           </SelectTrigger>
           <SelectContent>
@@ -109,7 +99,7 @@ export function LogsTable() {
         </Select>
       </div>
 
-      {!filteredLogs || filteredLogs.length === 0 ? (
+      {logs.length === 0 ? (
         <EmptyState
           icon="description"
           title={t("activity.empty.title")}
@@ -130,7 +120,7 @@ export function LogsTable() {
                 </TableRow>
               </TableHeader>
               <TableBody>
-                {paginatedLogs.map((log) => (
+                {logs.map((log) => (
                   <TableRow key={log.id}>
                     <TableCell className="text-xs font-mono text-text-muted whitespace-nowrap">
                       {new Date(log.executedAt).toLocaleString()}
@@ -161,8 +151,8 @@ export function LogsTable() {
             <span className="text-xs sm:text-sm">
               {t("activity.pagination.showing", {
                 from: (page - 1) * PAGE_SIZE + 1,
-                to: Math.min(page * PAGE_SIZE, filteredLogs.length),
-                total: filteredLogs.length.toLocaleString(),
+                to: Math.min(page * PAGE_SIZE, total),
+                total: total.toLocaleString(),
               })}
             </span>
             <div className="flex gap-1">

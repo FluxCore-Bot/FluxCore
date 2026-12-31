@@ -675,7 +675,7 @@ function WorkflowEditorInner({ rule, draft, onClose }: WorkflowEditorProps) {
         </TooltipProvider>
 
         <div className="flex items-center gap-2">
-          <Switch checked={enabled} onCheckedChange={setEnabled} />
+          <Switch aria-label={t("common:labels.enabled")} checked={enabled} onCheckedChange={setEnabled} />
           <span className="text-xs text-text-muted">
             {enabled ? t("common:labels.enabled") : t("common:labels.disabled")}
           </span>

@@ -57,7 +57,8 @@
     "enableButton": "Ativar bloqueio",
     "disableButton": "Desativar bloqueio",
     "active": "Bloqueio ativo",
-    "inactive": "Bloqueio inativo"
+    "inactive": "Bloqueio inativo",
+    "liftDesc": "Os membros podem voltar a escrever. Isto repõe Enviar mensagens para @everyone em todos os canais de texto, incluindo os que bloqueou manualmente."
   },
   "events": {
     "title": "Eventos de raid recentes",
@@ -71,7 +72,8 @@
       "description": "Descricao",
       "time": "Hora",
       "action": "Acao tomada"
-    }
+    },
+    "failed": "O bot não conseguiu fazer isto. Verifique o cargo e as permissões dele."
   },
   "raidEventTypes": {
     "join_spike": "Pico de entradas",

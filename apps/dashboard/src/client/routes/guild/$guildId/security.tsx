@@ -3,12 +3,19 @@ import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
 import { ApiError } from "../../../shared/lib/client";
+import { usePermissions } from "../../../features/permissions/hooks/usePermissions";
+import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
+import { MemberName } from "../../../shared/components/MemberName";
+import { usePeople } from "../../../shared/hooks/usePeople";
+import type { GuildMember } from "../../../shared/lib/schemas";
+import { Alert } from "../../../shared/ui/alert";
 import { LoadError } from "../../../shared/components/LoadError";
 import { PageHeader } from "../../../shared/components/PageHeader";
 import {
   useAntiRaidConfig,
   useUpdateAntiRaidConfig,
   useRaidEvents,
+  useLiftLockdown,
   type RaidEventData,
 } from "../../../features/security/hooks/useAntiRaid";
 import { Button } from "../../../shared/ui/button";
@@ -87,38 +94,46 @@ function eventTypeBadgeVariant(
   }
 }
 
-function RaidEventRow({ event, t }: { event: RaidEventData; t: (key: string, opts?: Record<string, unknown>) => string }) {
-  const date = new Date(event.triggeredAt);
+function RaidEventRow({
+  event,
+  guildId,
+  people,
+}: {
+  event: RaidEventData;
+  guildId: string;
+  people: ReadonlyMap<string, GuildMember>;
+}) {
+  const { t, i18n } = useTranslation("security");
+  const { details } = event;
+  const who = [...(details.userIds ?? []), ...(details.executorId ? [details.executorId] : [])];
   return (
-    <div className="flex items-center justify-between rounded-md border border-border bg-surface-high/30 px-4 py-3">
-      <div className="flex items-center gap-3">
-        <Badge variant={eventTypeBadgeVariant(event.eventType)}>
-          {eventTypeLabel(event.eventType, t)}
-        </Badge>
-        <div className="text-sm">
-          {event.details.reason && (
-            <span className="text-text-muted">{event.details.reason}</span>
-          )}
-          {event.details.action && (
-            <span className="ms-2 text-xs text-text-muted">
-              {t("events.actionLabel", { action: event.details.action })}
-            </span>
-          )}
-          {event.details.userIds && event.details.userIds.length > 0 && (
-            <span className="ms-2 text-xs text-text-muted">
-              {t("events.usersLabel", { count: event.details.userIds.length })}
-            </span>
-          )}
-          {event.details.ageDays !== undefined && (
-            <span className="ms-2 text-xs text-text-muted">
-              {t("events.accountAgeLabel", { days: event.details.ageDays })}
-            </span>
-          )}
+    <div className="flex flex-col gap-3 rounded-md border border-border bg-surface-high/30 px-4 py-3 sm:flex-row sm:items-start sm:justify-between">
+      <div className="min-w-0 space-y-2 text-sm">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+          <Badge variant={eventTypeBadgeVariant(event.eventType)}>
+            {eventTypeLabel(event.eventType, t)}
+          </Badge>
+          {who.map((id) => (
+            <MemberName key={id} guildId={guildId} id={id} people={people} />
+          ))}
         </div>
+        <p className="text-text-muted">
+          {[
+            details.action && t("events.actionLabel", { action: details.action }),
+            details.ageDays !== undefined && t("events.accountAgeLabel", { days: details.ageDays }),
+            details.reason,
+          ]
+            .filter(Boolean)
+            .join(" \u00b7 ")}
+        </p>
+        {details.failed && <p className="text-danger">{t("events.failed")}</p>}
       </div>
-      <span className="text-xs text-text-muted">
-        {date.toLocaleDateString()} {date.toLocaleTimeString()}
-      </span>
+      <time dateTime={event.triggeredAt} className="shrink-0 text-xs text-text-muted">
+        {new Date(event.triggeredAt).toLocaleString(i18n.language, {
+          dateStyle: "medium",
+          timeStyle: "short",
+        })}
+      </time>
     </div>
   );
 }
@@ -135,6 +150,14 @@ export function SecurityPage() {
     error: eventsError,
     refetch: refetchEvents,
   } = useRaidEvents(guildId, eventsPage);
+
+  const people = usePeople(
+    guildId,
+    (eventsData?.events ?? []).flatMap(({ details }) => [...(details.userIds ?? []), details.executorId]),
+  );
+  const liftLockdown = useLiftLockdown(guildId);
+  const [lifting, setLifting] = useState(false);
+  const canManage = usePermissions(guildId).can("security.config.manage");
 
   // Local form state
   const [enabled, setEnabled] = useState(false);
@@ -211,9 +234,39 @@ export function SecurityPage() {
               {t("antiRaid.description")}
             </p>
           </div>
-          <Switch checked={enabled} onCheckedChange={setEnabled} />
+          <Switch aria-label={t("antiRaid.title")} checked={enabled} onCheckedChange={setEnabled} />
         </div>
       </Card>
+
+      {config?.lockdownActive && (
+        <Alert variant="destructive" className="flex flex-wrap items-center justify-between gap-3 p-4">
+          <p className="font-medium">{t("lockdown.active")}</p>
+          {canManage && (
+            <Button
+              variant="outline"
+              size="sm"
+              onClick={() => setLifting(true)}
+              disabled={liftLockdown.isPending}
+            >
+              {t("lockdown.disableButton")}
+            </Button>
+          )}
+        </Alert>
+      )}
+      <ConfirmDialog
+        open={lifting}
+        onOpenChange={setLifting}
+        title={t("lockdown.disableButton")}
+        description={t("lockdown.liftDesc")}
+        confirmLabel={t("lockdown.disableButton")}
+        onConfirm={() =>
+          liftLockdown.mutate(undefined, {
+            onSuccess: () => toast.success(t("toast.lockdownDisabled")),
+            onError: (err) =>
+              toast.error(err instanceof ApiError ? err.message : t("toast.lockdownFailed")),
+          })
+        }
+      />
 
       <Tabs defaultValue="join-rate">
         <TabsList>
@@ -332,7 +385,7 @@ export function SecurityPage() {
                   {t("antiNuke.description")}
                 </p>
               </div>
-              <Switch checked={antiNukeEnabled} onCheckedChange={setAntiNukeEnabled} />
+              <Switch aria-label={t("antiNuke.title")} checked={antiNukeEnabled} onCheckedChange={setAntiNukeEnabled} />
             </div>
 
             <Separator className="mb-6" />
@@ -367,7 +420,7 @@ export function SecurityPage() {
                   {t("lockdown.description")}
                 </p>
               </div>
-              <Switch checked={lockdownOnRaid} onCheckedChange={setLockdownOnRaid} />
+              <Switch aria-label={t("lockdown.title")} checked={lockdownOnRaid} onCheckedChange={setLockdownOnRaid} />
             </div>
 
             <Separator className="mb-6" />
@@ -376,6 +429,7 @@ export function SecurityPage() {
               <div>
                 <Label htmlFor="whitelist-roles">{t("lockdown.whitelistedRoles")}</Label>
                 <DiscordMultiSelect
+                  id="whitelist-roles"
                   guildId={guildId}
                   type="role"
                   selectedIds={whitelistedRoleIds}
@@ -390,6 +444,7 @@ export function SecurityPage() {
               <div>
                 <Label htmlFor="log-channel">{t("lockdown.logChannel")}</Label>
                 <DiscordSelect
+                  id="log-channel"
                   guildId={guildId}
                   type="text"
                   value={logChannelId}
@@ -419,7 +474,7 @@ export function SecurityPage() {
             ) : eventsData.events.length > 0 ? (
               <div className="space-y-2">
                 {eventsData.events.map((event) => (
-                  <RaidEventRow key={event.id} event={event} t={t} />
+                  <RaidEventRow key={event.id} event={event} guildId={guildId} people={people} />
                 ))}
 
                 {/* Pagination */}

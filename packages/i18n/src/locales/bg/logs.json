@@ -67,7 +67,8 @@
       "category": "Категория",
       "event": "Събитие",
       "target": "Цел",
-      "executor": "Изпълнител"
+      "executor": "Изпълнител",
+      "details": "Подробности"
     },
     "pagination": {
       "page": "Страница {{page}} от {{total}} (общо {{count}})",
@@ -82,6 +83,12 @@
       "selectChannel": "Изберете журнален канал",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "Преди",
+      "after": "След",
+      "rolesAdded": "Добавени роли",
+      "rolesRemoved": "Премахнати роли"
     }
   }
 }

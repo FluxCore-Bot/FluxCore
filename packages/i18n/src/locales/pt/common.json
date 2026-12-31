@@ -214,5 +214,12 @@
     "noBot": "O FluxCore não está neste servidor",
     "noAccess": "Não pode abrir este servidor",
     "permissionsFailed": "Não foi possível verificar as suas permissões, por isso algumas páginas podem não abrir."
+  },
+  "history": {
+    "title": "Histórico do membro",
+    "showFor": "Mostrar o histórico de {{name}}",
+    "nothing": "Ainda não há nada registado sobre este membro.",
+    "hidden": "Não pode ver alguns registos deste membro.",
+    "latest": "A mostrar os {{max}} mais recentes de cada tipo."
   }
 }

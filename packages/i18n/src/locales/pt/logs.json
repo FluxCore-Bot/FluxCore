@@ -67,7 +67,8 @@
       "category": "Categoria",
       "event": "Evento",
       "target": "Destino",
-      "executor": "Executor"
+      "executor": "Executor",
+      "details": "Detalhes"
     },
     "pagination": {
       "page": "Página {{page}} de {{total}} ({{count}} no total)",
@@ -82,6 +83,12 @@
       "selectChannel": "Selecionar canal de registo",
       "moreEvents_one": "+{{count}} a mais",
       "moreEvents_other": "+{{count}} a mais"
+    },
+    "details": {
+      "before": "Antes",
+      "after": "Depois",
+      "rolesAdded": "Cargos adicionados",
+      "rolesRemoved": "Cargos removidos"
     }
   }
 }

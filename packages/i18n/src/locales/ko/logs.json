@@ -67,7 +67,8 @@
       "category": "카테고리",
       "event": "이벤트",
       "target": "대상",
-      "executor": "실행자"
+      "executor": "실행자",
+      "details": "세부 정보"
     },
     "pagination": {
       "page": "{{total}}페이지 중 {{page}}페이지 (총 {{count}}개)",
@@ -82,6 +83,12 @@
       "selectChannel": "로그 채널 선택",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "이전",
+      "after": "이후",
+      "rolesAdded": "추가된 역할",
+      "rolesRemoved": "제거된 역할"
     }
   }
 }

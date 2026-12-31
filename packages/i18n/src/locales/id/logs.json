@@ -67,7 +67,8 @@
       "category": "Kategori",
       "event": "Kejadian",
       "target": "Target",
-      "executor": "Pelaksana"
+      "executor": "Pelaksana",
+      "details": "Detail"
     },
     "pagination": {
       "page": "Halaman {{page}} dari {{total}} ({{count}} total)",
@@ -82,6 +83,12 @@
       "selectChannel": "Pilih saluran log",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "Sebelum",
+      "after": "Sesudah",
+      "rolesAdded": "Peran ditambahkan",
+      "rolesRemoved": "Peran dihapus"
     }
   }
 }

@@ -57,7 +57,8 @@
     "enableButton": "Lockdown aktivieren",
     "disableButton": "Lockdown deaktivieren",
     "active": "Lockdown aktiv",
-    "inactive": "Lockdown inaktiv"
+    "inactive": "Lockdown inaktiv",
+    "liftDesc": "Mitglieder können wieder schreiben. Dabei wird „Nachrichten senden“ für @everyone in jedem Textkanal zurückgesetzt, auch in Kanälen, die Sie selbst gesperrt haben."
   },
   "events": {
     "title": "Letzte Raid-Ereignisse",
@@ -71,7 +72,8 @@
       "description": "Beschreibung",
       "time": "Zeit",
       "action": "Durchgefuehrte Aktion"
-    }
+    },
+    "failed": "Der Bot konnte das nicht ausführen. Prüfen Sie seine Rolle und Berechtigungen."
   },
   "raidEventTypes": {
     "join_spike": "Beitrittsspitze",

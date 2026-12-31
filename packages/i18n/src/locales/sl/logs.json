@@ -67,7 +67,8 @@
       "category": "Kategorija",
       "event": "Dogodek",
       "target": "Cilj",
-      "executor": "Izvajalec"
+      "executor": "Izvajalec",
+      "details": "Podrobnosti"
     },
     "pagination": {
       "page": "Stran {{page}} od {{total}} (skupaj {{count}})",
@@ -82,6 +83,12 @@
       "selectChannel": "Izberite kanal dnevnika",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "Prej",
+      "after": "Potem",
+      "rolesAdded": "Dodane vloge",
+      "rolesRemoved": "Odstranjene vloge"
     }
   }
 }

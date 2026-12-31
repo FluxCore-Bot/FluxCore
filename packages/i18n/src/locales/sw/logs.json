@@ -67,7 +67,8 @@
       "category": "Kategoria",
       "event": "Tukio",
       "target": "Lengo",
-      "executor": "Mtekelezaji"
+      "executor": "Mtekelezaji",
+      "details": "Maelezo"
     },
     "pagination": {
       "page": "Ukurasa {{page}} kati ya {{total}} (jumla {{count}})",
@@ -82,6 +83,12 @@
       "selectChannel": "Chagua chaneli ya kumbukumbu",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "Kabla",
+      "after": "Baada",
+      "rolesAdded": "Majukumu yaliyoongezwa",
+      "rolesRemoved": "Majukumu yaliyoondolewa"
     }
   }
 }

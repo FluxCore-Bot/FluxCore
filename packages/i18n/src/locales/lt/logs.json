@@ -67,7 +67,8 @@
       "category": "Kategorija",
       "event": "Įvykis",
       "target": "Tikslas",
-      "executor": "Vykdytojas"
+      "executor": "Vykdytojas",
+      "details": "Išsami informacija"
     },
     "pagination": {
       "page": "{{page}} puslapis iš {{total}} (iš viso {{count}})",
@@ -82,6 +83,12 @@
       "selectChannel": "Pasirinkti žurnalo kanalą",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "Prieš",
+      "after": "Po",
+      "rolesAdded": "Pridėtos rolės",
+      "rolesRemoved": "Pašalintos rolės"
     }
   }
 }

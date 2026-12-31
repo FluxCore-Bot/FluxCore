@@ -67,7 +67,8 @@
       "category": "Kategória",
       "event": "Esemény",
       "target": "Cél",
-      "executor": "Végrehajtó"
+      "executor": "Végrehajtó",
+      "details": "Részletek"
     },
     "pagination": {
       "page": "{{page}}. oldal / {{total}} (összesen {{count}})",
@@ -82,6 +83,12 @@
       "selectChannel": "Naplócsatorna kiválasztása",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "Előtte",
+      "after": "Utána",
+      "rolesAdded": "Hozzáadott rangok",
+      "rolesRemoved": "Elvett rangok"
     }
   }
 }

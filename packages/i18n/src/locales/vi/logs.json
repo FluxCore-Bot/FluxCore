@@ -67,7 +67,8 @@
       "category": "Danh Mục",
       "event": "Sự Kiện",
       "target": "Mục Tiêu",
-      "executor": "Người Thực Thi"
+      "executor": "Người Thực Thi",
+      "details": "Chi tiết"
     },
     "pagination": {
       "page": "Trang {{page}} / {{total}} (tổng {{count}})",
@@ -82,6 +83,12 @@
       "selectChannel": "Chọn kênh nhật ký",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "Trước",
+      "after": "Sau",
+      "rolesAdded": "Vai trò đã thêm",
+      "rolesRemoved": "Vai trò đã gỡ"
     }
   }
 }

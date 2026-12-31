@@ -57,7 +57,8 @@
     "enableButton": "Enable Lockdown",
     "disableButton": "Disable Lockdown",
     "active": "Lockdown Active",
-    "inactive": "Lockdown Inactive"
+    "inactive": "Lockdown Inactive",
+    "liftDesc": "Členové budou moci znovu psát. Tím se obnoví odesílání zpráv pro @everyone ve všech textových kanálech, i v těch, které jste zamkli sami."
   },
   "events": {
     "title": "Recent Raid Events",
@@ -71,7 +72,8 @@
       "description": "Description",
       "time": "Time",
       "action": "Action Taken"
-    }
+    },
+    "failed": "Bot to nedokázal provést. Zkontrolujte jeho roli a oprávnění."
   },
   "raidEventTypes": {
     "join_spike": "Join Spike",

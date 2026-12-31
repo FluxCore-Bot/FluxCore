@@ -449,7 +449,7 @@ export function TicketsPage() {
                   </div>
                   <div>
                     <Label htmlFor="panel-channel">{t("panelBuilder.channel")}</Label>
-                    <DiscordSelect
+                    <DiscordSelect id="panel-channel"
                       guildId={guildId}
                       type="text"
                       value={newPanelChannel}
@@ -477,7 +477,7 @@ export function TicketsPage() {
               <div className="space-y-6">
                 <div>
                   <Label htmlFor="staff-roles">{t("common:labels.role")}</Label>
-                  <DiscordMultiSelect
+                  <DiscordMultiSelect id="staff-roles"
                     guildId={guildId}
                     type="role"
                     selectedIds={staffRoles}
@@ -493,7 +493,7 @@ export function TicketsPage() {
 
                 <div>
                   <Label htmlFor="transcript-channel">{t("settings.transcriptChannel")}</Label>
-                  <DiscordSelect
+                  <DiscordSelect id="transcript-channel"
                     guildId={guildId}
                     type="text"
                     value={transcriptChannelId}
@@ -516,6 +516,7 @@ export function TicketsPage() {
                     </p>
                   </div>
                   <Input
+                    aria-label={t("settings.maxTicketsPerUser")}
                     type="number"
                     min={1}
                     max={25}

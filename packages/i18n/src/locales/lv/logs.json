@@ -67,7 +67,8 @@
       "category": "Kategorija",
       "event": "Notikums",
       "target": "Mērķis",
-      "executor": "Izpildītājs"
+      "executor": "Izpildītājs",
+      "details": "Detaļas"
     },
     "pagination": {
       "page": "{{page}}. lappuse no {{total}} (kopā {{count}})",
@@ -82,6 +83,12 @@
       "selectChannel": "Atlasiet žurnāla kanālu",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "Pirms",
+      "after": "Pēc",
+      "rolesAdded": "Pievienotās lomas",
+      "rolesRemoved": "Noņemtās lomas"
     }
   }
 }

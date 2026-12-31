@@ -67,7 +67,8 @@
       "category": "หมวดหมู่",
       "event": "เหตุการณ์",
       "target": "เป้าหมาย",
-      "executor": "ผู้ดำเนินการ"
+      "executor": "ผู้ดำเนินการ",
+      "details": "รายละเอียด"
     },
     "pagination": {
       "page": "หน้า {{page}} จาก {{total}} (รวม {{count}} รายการ)",
@@ -82,6 +83,12 @@
       "selectChannel": "เลือกแชนเนลบันทึก",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "ก่อน",
+      "after": "หลัง",
+      "rolesAdded": "บทบาทที่เพิ่ม",
+      "rolesRemoved": "บทบาทที่ลบ"
     }
   }
 }

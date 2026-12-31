@@ -18,10 +18,7 @@
     "reason": "Sebep",
     "date": "Tarih"
   },
-  "filter": {
-    "userPlaceholder": "Kullanıcı Kimliğine göre filtrele...",
-    "clearAll": "Tümünü Temizle"
-  },
+  "filter": {},
   "pagination": {
     "previous": "Önceki",
     "next": "Sonraki",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "Uyarı kaldırıldı",
     "warningsFailed": "Uyarı silinemedi",
-    "enterUserId": "O kullanıcının tüm uyarılarını temizlemek için bir kullanıcı kimliği girin",
     "allCleared": "Kullanıcı için tüm uyarılar temizlendi",
     "clearFailed": "Uyarılar temizlenemedi",
     "thresholdAdded": "Ceza eşiği eklendi",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone."
+  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "deleteTitle": "#{{id}} numaralı uyarı silinsin mi?",
+  "deleteAll": "{{total}} uyarının tümünü sil",
+  "deleteAllTitle": "{{name}} için {{total}} uyarının tümü silinsin mi?",
+  "removeRuleTitle": "{{threshold}} uyarıdaki kural kaldırılsın mı?"
 }

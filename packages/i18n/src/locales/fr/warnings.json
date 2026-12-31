@@ -18,10 +18,7 @@
     "reason": "Raison",
     "date": "Date"
   },
-  "filter": {
-    "userPlaceholder": "Filtrer par ID utilisateur...",
-    "clearAll": "Tout effacer"
-  },
+  "filter": {},
   "pagination": {
     "previous": "Precedent",
     "next": "Suivant",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "Avertissement supprime",
     "warningsFailed": "Echec de la suppression de l'avertissement",
-    "enterUserId": "Entrez un ID utilisateur pour effacer tous les avertissements de cet utilisateur",
     "allCleared": "Tous les avertissements effaces pour l'utilisateur",
     "clearFailed": "Echec de l'effacement des avertissements",
     "thresholdAdded": "Seuil de sanction ajoute",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "Aucun avertissement n'a encore été émis",
   "confirmDelete": "Voulez-vous vraiment supprimer cet élément ? Cette action est irréversible.",
-  "confirmRemoveEscalation": "Voulez-vous vraiment retirer cette règle d'escalade ? Cette action est irréversible."
+  "confirmRemoveEscalation": "Voulez-vous vraiment retirer cette règle d'escalade ? Cette action est irréversible.",
+  "deleteTitle": "Supprimer l'avertissement #{{id}} ?",
+  "deleteAll": "Supprimer les {{total}} avertissements",
+  "deleteAllTitle": "Supprimer les {{total}} avertissements de {{name}} ?",
+  "removeRuleTitle": "Supprimer la règle à {{threshold}} avertissements ?"
 }

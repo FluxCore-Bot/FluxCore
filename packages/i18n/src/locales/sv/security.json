@@ -57,7 +57,8 @@
     "enableButton": "Aktivera lockdown",
     "disableButton": "Inaktivera lockdown",
     "active": "Lockdown aktiv",
-    "inactive": "Lockdown inaktiv"
+    "inactive": "Lockdown inaktiv",
+    "liftDesc": "Medlemmar kan skriva igen. Detta återställer Skicka meddelanden för @everyone i alla textkanaler, även sådana du själv har låst."
   },
   "events": {
     "title": "Senaste raidhändelser",
@@ -71,7 +72,8 @@
       "description": "Beskrivning",
       "time": "Tid",
       "action": "Vidtagen åtgärd"
-    }
+    },
+    "failed": "Boten kunde inte göra detta. Kontrollera dess roll och behörigheter."
   },
   "raidEventTypes": {
     "join_spike": "Anslutningsökning",

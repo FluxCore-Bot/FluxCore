@@ -67,7 +67,8 @@
       "category": "Kategori",
       "event": "Hændelse",
       "target": "Mål",
-      "executor": "Udfører"
+      "executor": "Udfører",
+      "details": "Detaljer"
     },
     "pagination": {
       "page": "Side {{page}} af {{total}} ({{count}} i alt)",
@@ -82,6 +83,12 @@
       "selectChannel": "Vælg logkanal",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "Før",
+      "after": "Efter",
+      "rolesAdded": "Roller tilføjet",
+      "rolesRemoved": "Roller fjernet"
     }
   }
 }

@@ -17,6 +17,8 @@ export interface DiscordMultiSelectProps {
   onChange: (ids: string[]) => void;
   placeholder?: string;
   label?: string;
+  /** Id for the trigger, so a `<Label htmlFor>` elsewhere can name it. */
+  id?: string;
 }
 
 function channelLabel(name: string, channelType: number): string {
@@ -30,6 +32,7 @@ export function DiscordMultiSelect({
   onChange,
   placeholder,
   label,
+  id,
 }: DiscordMultiSelectProps) {
   const { t } = useTranslation("common");
   const [open, setOpen] = useState(false);
@@ -38,7 +41,8 @@ export function DiscordMultiSelect({
   // The rendered <Label> was never associated with the trigger, so the four
   // include/exclude comboboxes in the trigger-filter panel had no accessible
   // name and were indistinguishable from one another.
-  const triggerId = useId();
+  const generatedId = useId();
+  const triggerId = id ?? generatedId;
 
   const isRole = type === "role";
   const {

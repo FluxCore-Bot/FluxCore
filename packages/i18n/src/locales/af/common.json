@@ -214,5 +214,12 @@
     "noBot": "FluxCore is nie in hierdie bediener nie",
     "noAccess": "Jy kan nie hierdie bediener oopmaak nie",
     "permissionsFailed": "Jou toestemmings kon nie nagegaan word nie, so sommige bladsye maak dalk nie oop nie."
+  },
+  "history": {
+    "title": "Lidgeskiedenis",
+    "showFor": "Wys geskiedenis van {{name}}",
+    "nothing": "Nog niks is oor hierdie lid aangeteken nie.",
+    "hidden": "Jy kan nie al hierdie lid se rekords sien nie.",
+    "latest": "Wys die jongste {{max}} van elke soort."
   }
 }

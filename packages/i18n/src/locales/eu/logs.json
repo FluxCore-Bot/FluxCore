@@ -67,7 +67,8 @@
       "category": "Kategoria",
       "event": "Gertaera",
       "target": "Helburua",
-      "executor": "Exekutagailua"
+      "executor": "Exekutagailua",
+      "details": "Xehetasunak"
     },
     "pagination": {
       "page": "{{page}}. orrialdea {{total}}tik ({{count}} guztira)",
@@ -82,6 +83,12 @@
       "selectChannel": "Hautatu erregistro-kanala",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "Lehen",
+      "after": "Orain",
+      "rolesAdded": "Gehitutako rolak",
+      "rolesRemoved": "Kendutako rolak"
     }
   }
 }
