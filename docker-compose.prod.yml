@@ -42,6 +42,8 @@ services:
       DASHBOARD_CLIENT_SECRET_FILE: /run/secrets/dashboard_client_secret
       DOCS_URL: ${DOCS_URL:-}
       DASHBOARD_SESSION_SECRET_FILE: /run/secrets/dashboard_session_secret
+      # The dashboard asks the bot to post, close and announce things over this.
+      BOT_SYNC_URL: http://bot:3001
       BOT_SYNC_SECRET_FILE: /run/secrets/bot_sync_secret
       POSTGRES_PASSWORD_FILE: /run/secrets/postgres_password
       CLIENT_ID: ${CLIENT_ID:?CLIENT_ID required}
