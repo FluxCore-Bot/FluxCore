@@ -14,6 +14,7 @@ import {
   getModCaseById,
   getModCases,
   getModCaseStats,
+  recordUnbanFailure,
 } from "../../src/moderation/persistence.js";
 import { setupTestDatabase, teardownTestDatabase } from "../helpers/db.js";
 import type { ModAction } from "../../src/moderation/types.js";
@@ -42,6 +43,51 @@ describe("moderation cases", () => {
     await deactivateModCase(ban.id);
     expect(await deleteModCase(ban.id, "g1")).toBe("deleted");
     expect(await getModCaseById(ban.id, "g1")).toBeNull();
+  });
+
+  it("hides a failed tempban until its retry is due, then offers it again", async () => {
+    const ban = await addCase("tempban", "g1", new Date(Date.now() - 1000));
+    const later = new Date(Date.now() + DAY);
+    expect(await recordUnbanFailure(ban, { error: "down", retryAt: later })).toBe(true);
+    expect(await getExpiredTempbans()).toEqual([]);
+    expect(await getModCaseById(ban.id, "g1")).toMatchObject({
+      active: true,
+      unbanAttempts: 1,
+      unbanRetryAt: later,
+      unbanError: "down",
+      unbanFailedAt: null,
+    });
+
+    await getPrisma().modCase.update({
+      where: { id: ban.id },
+      data: { unbanRetryAt: new Date(Date.now() - 1000) },
+    });
+    expect((await getExpiredTempbans()).map((c) => c.id)).toEqual([ban.id]);
+  });
+
+  it("closes the case when giving up, so it can be deleted and is not counted", async () => {
+    const ban = await addCase("tempban", "g1", new Date(Date.now() - 1000));
+    expect(await recordUnbanFailure(ban, { error: "down", retryAt: null })).toBe(true);
+    const closed = await getModCaseById(ban.id, "g1");
+    expect(closed).toMatchObject({ active: false, unbanAttempts: 1, unbanRetryAt: null, unbanError: "down" });
+    expect(closed?.unbanFailedAt).toBeInstanceOf(Date);
+    expect((await getModCaseStats("g1")).activeTempbans).toBe(0);
+    expect(await deleteModCase(ban.id, "g1")).toBe("deleted");
+  });
+
+  it("counts one attempt once when two checks overlap", async () => {
+    const ban = await addCase("tempban", "g1", new Date(Date.now() - 1000));
+    const failure = { error: "down", retryAt: new Date(Date.now() + DAY) };
+    const recorded = await Promise.all([recordUnbanFailure(ban, failure), recordUnbanFailure(ban, failure)]);
+    expect(recorded.sort()).toEqual([false, true]);
+    expect((await getModCaseById(ban.id, "g1"))?.unbanAttempts).toBe(1);
+  });
+
+  it("does not reopen or re-fail a case that has already been closed", async () => {
+    const ban = await addCase("tempban", "g1", new Date(Date.now() - 1000));
+    await deactivateModCase(ban.id);
+    expect(await recordUnbanFailure(ban, { error: "down", retryAt: null })).toBe(false);
+    expect((await getModCaseById(ban.id, "g1"))?.unbanFailedAt).toBeNull();
   });
 
   it("deletes other actions even though their rows are marked active", async () => {

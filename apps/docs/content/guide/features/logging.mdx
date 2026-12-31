@@ -146,11 +146,13 @@ the Event column and on the card badges.
 | Channel Events | `channelCreate`, `channelDelete`, `channelUpdate` | — |
 | Role Events | `roleCreate`, `roleDelete`, `roleUpdate` | — |
 | Server Events | `serverUpdate` | `emojiUpdate` |
-| Moderation Events | — | `modWarn`, `modKick`, `modBan`, `modTempban`, `modTimeout`, `modSoftban`, `modNote`, `modPurge` |
+| Moderation Events | `modTempbanLiftFailed` | `modWarn`, `modKick`, `modBan`, `modTempban`, `modTimeout`, `modSoftban`, `modNote`, `modPurge` |
 
 The Moderation Events card is the one to watch: it saves a channel and
-switches on like the others, and then produces nothing at all, because no
-part of the bot writes moderation entries. A member being banned or unbanned
+switches on like the others, but produces only one kind of entry,
+`modTempbanLiftFailed`, when the bot gives up on lifting an expired tempban
+and the member needs unbanning by hand. That entry is recorded in the event
+log even when the card is off. A member being banned or unbanned
 does reach your logs, as `memberBan` and `memberUnban` under **Member
 Events**, however the ban was carried out. Kicks, timeouts, bans, tempbans,
 softbans, and notes are recorded as numbered moderation cases instead, and

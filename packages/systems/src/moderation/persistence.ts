@@ -5,6 +5,7 @@ import type {
   ModGuildSettings,
   CreateModCaseInput,
   DeleteModCaseResult,
+  UnbanFailure,
 } from "./types.js";
 import { CASES_PER_PAGE } from "./constants.js";
 
@@ -103,13 +104,16 @@ export async function deleteModCase(id: number, guildId: string): Promise<Delete
   return remaining ? "active_tempban" : "not_found";
 }
 
+/** Tempbans that are due to be lifted, leaving out those waiting for a retry. */
 export async function getExpiredTempbans(): Promise<ModCase[]> {
   const prisma = getPrisma();
+  const now = new Date();
   const rows = await prisma.modCase.findMany({
     where: {
       action: "tempban",
       active: true,
-      expiresAt: { lte: new Date() },
+      expiresAt: { lte: now },
+      OR: [{ unbanRetryAt: null }, { unbanRetryAt: { lte: now } }],
     },
   });
   return rows as ModCase[];
@@ -121,6 +125,28 @@ export async function deactivateModCase(id: number): Promise<void> {
     where: { id },
     data: { active: false },
   });
+}
+
+/**
+ * Record a failed attempt to lift a tempban: schedule a retry, or give up and
+ * close the case. Returns false, changing nothing, if this attempt was already
+ * recorded or the case was closed meanwhile (checks can overlap when slow).
+ */
+export async function recordUnbanFailure(
+  modCase: Pick<ModCase, "id" | "unbanAttempts">,
+  { error, retryAt }: UnbanFailure,
+): Promise<boolean> {
+  const prisma = getPrisma();
+  const { count } = await prisma.modCase.updateMany({
+    where: { id: modCase.id, active: true, unbanAttempts: modCase.unbanAttempts },
+    data: {
+      unbanAttempts: modCase.unbanAttempts + 1,
+      unbanError: error,
+      unbanRetryAt: retryAt,
+      ...(retryAt === null && { active: false, unbanFailedAt: new Date() }),
+    },
+  });
+  return count > 0;
 }
 
 export async function getModSettings(guildId: string): Promise<ModGuildSettings> {

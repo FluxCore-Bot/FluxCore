@@ -10,6 +10,46 @@ import {
   checkPermissions,
 } from "@fluxcore/utils";
 import { getModCaseById } from "@fluxcore/systems/moderation/persistence";
+import type { ModCase } from "@fluxcore/systems/moderation/types";
+
+const unixSeconds = (date: Date) => Math.floor(date.getTime() / 1000);
+
+/** What went wrong lifting a tempban, or null if there is nothing to report. */
+function describeUnbanProblem(modCase: ModCase): string | null {
+  const lastError = `Last error: ${modCase.unbanError ?? "unknown"}`.slice(0, 800);
+  if (modCase.unbanFailedAt) {
+    return `The bot gave up <t:${unixSeconds(modCase.unbanFailedAt)}:R>. The member needs unbanning by hand.\n${lastError}`;
+  }
+  if (modCase.active && modCase.unbanRetryAt) {
+    return `Failed attempts: ${modCase.unbanAttempts}. Next try <t:${unixSeconds(modCase.unbanRetryAt)}:R>.\n${lastError}`;
+  }
+  return null;
+}
+
+export function buildCaseEmbed(modCase: ModCase): EmbedBuilder {
+  const embed = new EmbedBuilder()
+    .setTitle(`Case #${modCase.id}`)
+    .setColor(0xa3a6ff)
+    .addFields(
+      { name: "Action", value: modCase.action, inline: true },
+      { name: "Target", value: `<@${modCase.targetId}>`, inline: true },
+      { name: "Moderator", value: `<@${modCase.moderatorId}>`, inline: true },
+      { name: "Reason", value: modCase.reason ?? "No reason provided" },
+      { name: "Active", value: modCase.active ? "Yes" : "No", inline: true },
+      { name: "Created", value: `<t:${unixSeconds(modCase.createdAt)}:f>`, inline: true },
+    );
+
+  if (modCase.duration) {
+    embed.addFields({ name: "Duration", value: `${modCase.duration}s`, inline: true });
+  }
+  if (modCase.expiresAt) {
+    embed.addFields({ name: "Expires", value: `<t:${unixSeconds(modCase.expiresAt)}:R>`, inline: true });
+  }
+  const unbanProblem = describeUnbanProblem(modCase);
+  if (unbanProblem) embed.addFields({ name: "Unban", value: unbanProblem });
+
+  return embed;
+}
 
 const command: Command = {
   data: new SlashCommandBuilder()
@@ -45,26 +85,7 @@ const command: Command = {
       return;
     }
 
-    const embed = new EmbedBuilder()
-      .setTitle(`Case #${modCase.id}`)
-      .setColor(0xa3a6ff)
-      .addFields(
-        { name: "Action", value: modCase.action, inline: true },
-        { name: "Target", value: `<@${modCase.targetId}>`, inline: true },
-        { name: "Moderator", value: `<@${modCase.moderatorId}>`, inline: true },
-        { name: "Reason", value: modCase.reason ?? "No reason provided" },
-        { name: "Active", value: modCase.active ? "Yes" : "No", inline: true },
-        { name: "Created", value: `<t:${Math.floor(modCase.createdAt.getTime() / 1000)}:f>`, inline: true },
-      );
-
-    if (modCase.duration) {
-      embed.addFields({ name: "Duration", value: `${modCase.duration}s`, inline: true });
-    }
-    if (modCase.expiresAt) {
-      embed.addFields({ name: "Expires", value: `<t:${Math.floor(modCase.expiresAt.getTime() / 1000)}:R>`, inline: true });
-    }
-
-    await interaction.reply({ embeds: [embed] });
+    await interaction.reply({ embeds: [buildCaseEmbed(modCase)] });
   },
 };
 
