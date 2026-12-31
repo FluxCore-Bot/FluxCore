@@ -28,6 +28,12 @@ vi.mock("../../../../src/features/automation/system/registry.js", () => ({
   getExecutor: vi.fn((type: string) => (type === "unknownAction" ? null : mockExecutor)),
 }));
 
+const mockReportRuleFailure = vi.fn().mockResolvedValue(undefined);
+vi.mock("../../../../src/features/automation/system/failureReport.js", () => ({
+  // async: a mock marks its own rejected promise as handled, which would hide a missing catch.
+  reportRuleFailure: async (...args: unknown[]) => mockReportRuleFailure(...args),
+}));
+
 const { processEvent } = await import(
   "../../../../src/features/automation/system/executor.js"
 );

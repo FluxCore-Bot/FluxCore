@@ -238,7 +238,9 @@ async function executeSteps(
           logger.error(
             `Action ${step.action.type} failed in rule "${rule.name}": ${err.message}`,
           );
-          void reportRuleFailure(client, rule, step.action.type, err.message);
+          reportRuleFailure(client, rule, step.action.type, err.message).catch((reportErr: unknown) => {
+            logger.warn(`Failed to report a problem with rule "${rule.name}": ${String(reportErr)}`);
+          });
           logExecution(rule, step.action.type, false, err.message).catch(
             () => {},
           );
@@ -339,7 +341,9 @@ export async function processEvent(
         logger.error(
           `Action ${actionConfig.type} failed in rule "${rule.name}": ${err.message}`,
         );
-        void reportRuleFailure(client, rule, actionConfig.type, err.message);
+        reportRuleFailure(client, rule, actionConfig.type, err.message).catch((reportErr: unknown) => {
+          logger.warn(`Failed to report a problem with rule "${rule.name}": ${String(reportErr)}`);
+        });
         logExecution(rule, actionConfig.type, false, err.message).catch(
           (logErr) => {
             logger.warn(`Failed to log action execution error for rule "${rule.name}": ${logErr instanceof Error ? logErr.message : String(logErr)}`);
