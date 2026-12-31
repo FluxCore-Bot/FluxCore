@@ -22,6 +22,7 @@ import {
   SelectValue,
 } from "../../../shared/ui/select";
 import { useAutomationLabels } from "../../automation/lib/labels";
+import { formatDateTime, formatNumber } from "../../../shared/lib/format";
 
 const PAGE_SIZE = 10;
 const RANGE_HOURS: Record<string, number> = { "1h": 1, "24h": 24, "7d": 168 };
@@ -62,13 +63,13 @@ export function LogsTable() {
         />
         <StatsCard
           label={t("activity.stats.totalFailures")}
-          value={failed.toLocaleString()}
+          value={formatNumber(failed)}
           icon={XCircle}
           accent="danger"
         />
         <StatsCard
           label={t("activity.stats.totalEntries")}
-          value={total.toLocaleString()}
+          value={formatNumber(total)}
           icon={List}
           accent="primary"
         />
@@ -123,7 +124,7 @@ export function LogsTable() {
                 {logs.map((log) => (
                   <TableRow key={log.id}>
                     <TableCell className="text-xs font-mono text-text-muted whitespace-nowrap">
-                      {new Date(log.executedAt).toLocaleString()}
+                      {formatDateTime(log.executedAt)}
                     </TableCell>
                     <TableCell className="text-sm font-semibold">{log.ruleName}</TableCell>
                     <TableCell className="text-sm text-text-muted">
@@ -152,7 +153,7 @@ export function LogsTable() {
               {t("activity.pagination.showing", {
                 from: (page - 1) * PAGE_SIZE + 1,
                 to: Math.min(page * PAGE_SIZE, total),
-                total: total.toLocaleString(),
+                total: formatNumber(total),
               })}
             </span>
             <div className="flex gap-1">

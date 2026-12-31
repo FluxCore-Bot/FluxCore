@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { Handle, Position, type NodeProps } from "@xyflow/react";
 import { Icon } from "../../../../shared/components/Icon";
 import type { TriggerNodeData } from "../useWorkflowNodes";
+import { Hint } from "../../../../shared/ui/hint";
 
 function getBorderClass(
   selected: boolean | undefined,
@@ -83,13 +84,12 @@ function TriggerNodeComponent({ data, selected }: NodeProps) {
           </p>
         )}
       </div>
-      <Handle
+      <Hint text={t("nodes.nextStep")}><Handle
         id="source"
         type="source"
         position={Position.Right}
-        title={t("nodes.nextStep")}
         className="h-4! w-4! border-2! border-accent! bg-surface-high! after:absolute after:-inset-3.5 after:rounded-full after:content-['']"
-      />
+      /></Hint>
     </>
   );
 }

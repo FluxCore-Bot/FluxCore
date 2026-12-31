@@ -38,3 +38,7 @@ describe("vite.config server.proxy", () => {
     },
   );
 });
+
+it("keeps fonts as files, since the production policy refuses data: fonts", () => {
+  expect(src).toMatch(/assetsInlineLimit: \(file\) => \(\/\\\.woff2\?\$\/\.test\(file\) \? false : undefined\)/);
+});

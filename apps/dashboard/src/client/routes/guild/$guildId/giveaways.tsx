@@ -42,6 +42,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "../../../shared/ui/tab
 import { StatsCard } from "../../../shared/components/StatsCard";
 import { PageSkeleton, TableSkeleton } from "../../../shared/ui/skeletons";
 import { Gift, Archive, Users } from "lucide-react";
+import { formatDate } from "../../../shared/lib/format";
 
 function formatTimeRemaining(endsAt: string): string {
   const end = new Date(endsAt).getTime();
@@ -347,7 +348,7 @@ export function GiveawaysPage() {
                           </TableCell>
                           <TableCell>{g.entrantIds.length}</TableCell>
                           <TableCell>
-                            {new Date(g.endsAt).toLocaleDateString()}
+                            {formatDate(g.endsAt)}
                           </TableCell>
                           <TableCell>
                             <Button

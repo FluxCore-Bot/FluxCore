@@ -15,6 +15,7 @@ import { RecentActivityFeed } from "../../../features/overview/components/Recent
 import { AccessSummary } from "../../../features/overview/components/AccessSummary";
 import { Button } from "../../../shared/ui/button";
 import { Zap, CheckCircle, BarChart3, Target, RefreshCw } from "lucide-react";
+import { formatNumber } from "../../../shared/lib/format";
 
 /** How automation is doing. Only for people who may see its analytics. */
 function AutomationSummary({ guildId }: { guildId: string }) {
@@ -48,7 +49,7 @@ function AutomationSummary({ guildId }: { guildId: string }) {
         />
         <StatsCard
           label={t("stats.executions")}
-          value={summary.totalExecutions.toLocaleString()}
+          value={formatNumber(summary.totalExecutions)}
           icon={BarChart3}
           accent="secondary"
         />

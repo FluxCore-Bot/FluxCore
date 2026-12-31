@@ -7,6 +7,7 @@ import { Badge, type BadgeProps } from "../../../shared/ui/badge";
 import { Button } from "../../../shared/ui/button";
 import { TableCell, TableRow } from "../../../shared/ui/table";
 import { caseStatus, formatDuration, formatTimeUntil } from "../lib/caseStatus";
+import { formatDate, formatDateTime, formatTime } from "../../../shared/lib/format";
 
 /** By how much the member lost: their place, their access for a while, or nothing. */
 export const ACTION_BADGES: Record<string, BadgeProps["variant"]> = {
@@ -32,7 +33,6 @@ interface CaseProps {
 /** One case as a table row, expandable to its full reason and history. */
 export function CaseRow({ columns, ...props }: CaseProps & { columns: number }) {
   const { modCase, people, canManage } = props;
-  const { i18n } = useTranslation("moderation");
   const [open, setOpen] = useState(false);
   const detailsId = `case-${modCase.id}-details`;
   const created = new Date(modCase.createdAt);
@@ -57,9 +57,9 @@ export function CaseRow({ columns, ...props }: CaseProps & { columns: number }) 
         </TableCell>
         <TableCell className="px-3 py-1.5 whitespace-nowrap text-text-muted">
           <time dateTime={modCase.createdAt}>
-            <span className="block">{created.toLocaleDateString(i18n.language)}</span>
+            <span className="block">{formatDate(created)}</span>
             <span className="block text-xs">
-              {created.toLocaleTimeString(i18n.language, { timeStyle: "short" })}
+              {formatTime(created)}
             </span>
           </time>
         </TableCell>
@@ -83,7 +83,7 @@ export function CaseRow({ columns, ...props }: CaseProps & { columns: number }) 
 /** The same case stacked, for screens too narrow for the table. */
 export function CaseCard(props: CaseProps) {
   const { modCase, people, canManage } = props;
-  const { t, i18n } = useTranslation("moderation");
+  const { t } = useTranslation("moderation");
   const [open, setOpen] = useState(false);
   const detailsId = `case-${modCase.id}-details`;
 
@@ -92,7 +92,7 @@ export function CaseCard(props: CaseProps) {
       <div className="flex items-start justify-between gap-3">
         <Action modCase={modCase} />
         <time dateTime={modCase.createdAt} className="text-end text-xs text-text-muted">
-          {formatDateTime(modCase.createdAt, i18n.language)}
+          {formatDateTime(modCase.createdAt)}
         </time>
       </div>
       <Target {...props} />
@@ -114,10 +114,6 @@ export function CaseCard(props: CaseProps) {
       )}
     </li>
   );
-}
-
-function formatDateTime(iso: string, language: string): string {
-  return new Date(iso).toLocaleString(language, { dateStyle: "medium", timeStyle: "short" });
 }
 
 function Target({ modCase, people, filteredUser, onShowMember }: CaseProps) {
@@ -230,7 +226,7 @@ function CaseDetails({ modCase, people }: Pick<CaseProps, "modCase" | "people">)
           {modCase.reason ?? t("table.noReason")}
         </dd>
         <dt className="text-text-muted">{t("table.date")}</dt>
-        <dd>{formatDateTime(modCase.createdAt, i18n.language)}</dd>
+        <dd>{formatDateTime(modCase.createdAt)}</dd>
         {modCase.duration !== null && (
           <>
             <dt className="text-text-muted">{t("common:labels.duration")}</dt>
@@ -240,7 +236,7 @@ function CaseDetails({ modCase, people }: Pick<CaseProps, "modCase" | "people">)
         {modCase.expiresAt && (
           <>
             <dt className="text-text-muted">{t("deleteDialog.expires")}</dt>
-            <dd>{formatDateTime(modCase.expiresAt, i18n.language)}</dd>
+            <dd>{formatDateTime(modCase.expiresAt)}</dd>
           </>
         )}
       </dl>
@@ -251,7 +247,7 @@ function CaseDetails({ modCase, people }: Pick<CaseProps, "modCase" | "people">)
               <p>
                 {t("edited", { name: people.get(edit.editorId)?.displayName ?? edit.editorId })}
                 <time dateTime={edit.createdAt} className="ms-2 text-text-muted">
-                  {formatDateTime(edit.createdAt, i18n.language)}
+                  {formatDateTime(edit.createdAt)}
                 </time>
               </p>
               <p className="mt-1 text-text-muted">

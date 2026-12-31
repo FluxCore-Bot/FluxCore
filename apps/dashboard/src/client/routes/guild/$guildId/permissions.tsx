@@ -62,6 +62,7 @@ import { useAuth } from "../../../shared/hooks/useAuth";
 import { useMembersByIds } from "../../../shared/hooks/useMembers";
 import type { DashboardRole, GuildMember, PermissionModuleView } from "../../../shared/lib/schemas";
 import { ROLE_PRESETS } from "@fluxcore/types";
+import { formatDate } from "../../../shared/lib/format";
 
 // ─── Main Page ───
 
@@ -477,7 +478,7 @@ function RoleEditor({
         </div>
         <div className="space-y-2">
           <Label>{t("roleEditor.color")}</Label>
-          <ColorPicker value={color} onChange={setColor} />
+          <ColorPicker aria-label={t("roleEditor.color")} value={color} onChange={setColor} />
         </div>
         <div className="flex items-end gap-2 pb-0.5">
           <Switch id="permissions-field-2" checked={isDefault} onCheckedChange={setIsDefault} />
@@ -692,7 +693,7 @@ function RoleEditor({
                       <p className="truncate text-xs text-text-muted">
                         {t("roleEditor.membersSection.assignedBy", {
                           name: assignedByName,
-                          date: new Date(m.createdAt).toLocaleDateString(),
+                          date: formatDate(m.createdAt),
                         })}
                       </p>
                     </div>
@@ -831,7 +832,7 @@ function CreateRoleDialog({
           </div>
           <div className="space-y-2">
             <Label>{t("createDialog.color")}</Label>
-            <ColorPicker value={color} onChange={setColor} />
+            <ColorPicker aria-label={t("createDialog.color")} value={color} onChange={setColor} />
           </div>
         </div>
         <DialogFooter>
@@ -906,7 +907,7 @@ function AuditLogTab({ guildId, ownOnly }: { guildId: string; ownOnly: boolean }
                   {entry.targetId ?? "—"}
                 </TableCell>
                 <TableCell className="whitespace-nowrap text-xs text-text-muted">
-                  {new Date(entry.createdAt).toLocaleDateString()}
+                  {formatDate(entry.createdAt)}
                 </TableCell>
               </TableRow>
             ))}

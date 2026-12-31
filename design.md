@@ -125,6 +125,20 @@ Elevation = surface shift, not shadow.
 - **Focus:** 1px primary border + primary outer glow (4px blur, 10% opacity)
 - **Technical data:** Auto-switch to mono font
 
+### Never browser-native
+Every browser and system draws its own version of these, so use ours from `shared/ui/`. `tests/client/shared/native-controls.test.ts` fails on the native ones.
+
+| Need | Use |
+|------|-----|
+| Number | `Input type="number"` (own step buttons) |
+| Date | `DatePicker` / `Calendar` (react-day-picker) |
+| Color | `ColorPicker` (react-colorful) |
+| Choice | `Select`, `SearchableSelect`, `DiscordSelect` |
+| Hover text | `title` on `Button`, `Hint` around anything else |
+| Date or number as text | `shared/lib/format.ts`, which follows the dashboard language |
+
+Fonts are served by the dashboard (Fontsource), not by Google.
+
 ### Cards & Lists
 - No dividers between list items
 - Use 0.625rem vertical spacing

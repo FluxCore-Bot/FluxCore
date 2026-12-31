@@ -61,7 +61,7 @@ describe("dashboard helmet CSP nonces", () => {
     expect(bodyNonce).toBeTruthy();
     const csp = cspOf(res);
     // The nonce injected into <style> must match the one advertised in the header.
-    expect(csp).toContain(`style-src 'self' https://fonts.googleapis.com 'nonce-${bodyNonce}'`);
+    expect(csp).toContain(`style-src 'self' 'nonce-${bodyNonce}'`);
   });
 
   it("keeps CSP hardened (no unsafe-inline / unsafe-eval)", async () => {

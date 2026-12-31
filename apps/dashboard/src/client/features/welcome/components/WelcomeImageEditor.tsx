@@ -41,6 +41,7 @@ import {
 import { useAuth } from "../../../shared/hooks/useAuth";
 import { ApiError } from "../../../shared/lib/client";
 import { useLatestOnly } from "../image/useLatestOnly";
+import { ColorPicker } from "../../../shared/ui/color-picker";
 
 const PRESET_GRADIENT_COLORS: Record<string, string> = {
   midnight: "from-[#0f0c29] via-[#302b63] to-[#24243e]",
@@ -435,24 +436,12 @@ export function WelcomeImageEditor({
 
         {settings.background.type === "color" && (
           <div className="flex items-center gap-3">
-            <input
-              type="color"
-              aria-label={t("imageEditor.background.colorPicker")}
-              value={settings.background.color}
-              onChange={(e) =>
-                updateNested("background", "color", e.target.value)
-              }
-              className="h-10 w-10 cursor-pointer rounded border border-border/50"
-            />
-            <Input
-              aria-label={t("imageEditor.background.colorHex")}
-              value={settings.background.color}
-              onChange={(e) =>
-                updateNested("background", "color", e.target.value)
-              }
-              className="w-28"
-              placeholder="#1a1a2e"
-            />
+            <ColorPicker
+                swatchLabel={t("imageEditor.background.colorPicker")}
+                aria-label={t("imageEditor.background.colorHex")}
+                value={settings.background.color}
+                onChange={(color) => updateNested("background", "color",color)}
+              />
           </div>
         )}
 
@@ -611,22 +600,11 @@ export function WelcomeImageEditor({
           <div>
             <Label className="text-xs">{t("imageEditor.avatar.borderColor")}</Label>
             <div className="mt-1 flex items-center gap-2">
-              <input
-                type="color"
-                aria-label={t("imageEditor.avatar.borderColorPicker")}
-                value={settings.avatar.borderColor}
-                onChange={(e) =>
-                  updateNested("avatar", "borderColor", e.target.value)
-                }
-                className="h-8 w-8 cursor-pointer rounded"
-              />
-              <Input
+              <ColorPicker
+                swatchLabel={t("imageEditor.avatar.borderColorPicker")}
                 aria-label={t("imageEditor.avatar.borderColorHex")}
                 value={settings.avatar.borderColor}
-                onChange={(e) =>
-                  updateNested("avatar", "borderColor", e.target.value)
-                }
-                className="w-28"
+                onChange={(color) => updateNested("avatar", "borderColor",color)}
               />
             </div>
           </div>
@@ -642,23 +620,12 @@ export function WelcomeImageEditor({
             </div>
             {settings.avatar.glowEnabled && (
               <div className="mt-2 flex items-center gap-2">
-                <input
-                  type="color"
-                  aria-label={t("imageEditor.avatar.glowColorPicker")}
-                  value={settings.avatar.glowColor}
-                  onChange={(e) =>
-                    updateNested("avatar", "glowColor", e.target.value)
-                  }
-                  className="h-8 w-8 cursor-pointer rounded"
-                />
-                <Input
-                  aria-label={t("imageEditor.avatar.glowColorHex")}
-                  value={settings.avatar.glowColor}
-                  onChange={(e) =>
-                    updateNested("avatar", "glowColor", e.target.value)
-                  }
-                  className="w-28"
-                />
+                <ColorPicker
+                swatchLabel={t("imageEditor.avatar.glowColorPicker")}
+                aria-label={t("imageEditor.avatar.glowColorHex")}
+                value={settings.avatar.glowColor}
+                onChange={(color) => updateNested("avatar", "glowColor",color)}
+              />
               </div>
             )}
           </div>
@@ -699,19 +666,12 @@ export function WelcomeImageEditor({
             <div>
               <Label className="text-xs">{t("imageEditor.typography.color")}</Label>
               <div className="mt-1 flex items-center gap-2">
-                <input
-                  type="color"
-                  aria-label={t("imageEditor.typography.titleColorPicker")}
-                  value={settings.title.color}
-                  onChange={(e) => updateNested("title", "color", e.target.value)}
-                  className="h-8 w-8 cursor-pointer rounded"
-                />
-                <Input
-                  aria-label={t("imageEditor.typography.titleColorHex")}
-                  value={settings.title.color}
-                  onChange={(e) => updateNested("title", "color", e.target.value)}
-                  className="w-24"
-                />
+                <ColorPicker
+                swatchLabel={t("imageEditor.typography.titleColorPicker")}
+                aria-label={t("imageEditor.typography.titleColorHex")}
+                value={settings.title.color}
+                onChange={(color) => updateNested("title", "color",color)}
+              />
               </div>
             </div>
             <div>
@@ -767,23 +727,12 @@ export function WelcomeImageEditor({
               <div>
                 <Label className="text-xs">{t("imageEditor.typography.color")}</Label>
                 <div className="mt-1 flex items-center gap-2">
-                  <input
-                    type="color"
-                    aria-label={t("imageEditor.typography.subtitleColorPicker")}
-                    value={settings.subtitle.color}
-                    onChange={(e) =>
-                      updateNested("subtitle", "color", e.target.value)
-                    }
-                    className="h-8 w-8 cursor-pointer rounded"
-                  />
-                  <Input
-                    aria-label={t("imageEditor.typography.subtitleColorHex")}
-                    value={settings.subtitle.color}
-                    onChange={(e) =>
-                      updateNested("subtitle", "color", e.target.value)
-                    }
-                    className="w-24"
-                  />
+                  <ColorPicker
+                swatchLabel={t("imageEditor.typography.subtitleColorPicker")}
+                aria-label={t("imageEditor.typography.subtitleColorHex")}
+                value={settings.subtitle.color}
+                onChange={(color) => updateNested("subtitle", "color",color)}
+              />
                 </div>
               </div>
               <div>
@@ -812,19 +761,12 @@ export function WelcomeImageEditor({
             <Label className="text-sm font-semibold">{t("imageEditor.accent.title")}</Label>
           </div>
           <div className="flex items-center gap-2">
-            <input
-              type="color"
-              aria-label={t("imageEditor.accent.colorPicker")}
-              value={settings.accentColor}
-              onChange={(e) => update("accentColor", e.target.value)}
-              className="h-10 w-10 cursor-pointer rounded border border-border/50"
-            />
-            <Input
-              aria-label={t("imageEditor.accent.colorHex")}
-              value={settings.accentColor}
-              onChange={(e) => update("accentColor", e.target.value)}
-              className="w-28"
-            />
+            <ColorPicker
+                swatchLabel={t("imageEditor.accent.colorPicker")}
+                aria-label={t("imageEditor.accent.colorHex")}
+                value={settings.accentColor}
+                onChange={(color) => update("accentColor",color)}
+              />
           </div>
           <p className="mt-1 text-xs text-text-muted">
             {t("imageEditor.accent.hint")}

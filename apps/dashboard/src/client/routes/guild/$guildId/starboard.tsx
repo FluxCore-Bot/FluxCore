@@ -42,6 +42,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "../../../shared/ui/tab
 import { Badge } from "../../../shared/ui/badge";
 import { Icon } from "../../../shared/components/Icon";
 import { PageSkeleton, TableSkeleton } from "../../../shared/ui/skeletons";
+import { formatDate } from "../../../shared/lib/format";
 
 export function StarboardPage() {
   const { guildId } = useParams({ from: "/guild/$guildId" });
@@ -309,7 +310,7 @@ export function StarboardPage() {
                             </Badge>
                           </TableCell>
                           <TableCell className="text-xs text-text-muted">
-                            {new Date(entry.createdAt).toLocaleDateString()}
+                            {formatDate(entry.createdAt)}
                           </TableCell>
                         </TableRow>
                       ))}

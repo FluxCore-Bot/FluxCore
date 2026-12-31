@@ -48,6 +48,7 @@ import { DiscordMultiSelect } from "../../../shared/ui/discord-multi-select";
 import { PageSkeleton, TableSkeleton, FormSkeleton } from "../../../shared/ui/skeletons";
 import { VariableEditor, VariableBrowser, DiscordMessagePreview, usePreviewContext, levelingVariables } from "../../../shared/ui/variable-field";
 import { Users, Award, Power, Loader2 } from "lucide-react";
+import { formatNumber } from "../../../shared/lib/format";
 
 function formatVoiceTime(minutes: number, t: (key: string, opts?: Record<string, unknown>) => string): string {
   const hours = Math.floor(minutes / 60);
@@ -359,8 +360,8 @@ export function LevelingPage() {
                           </TableCell>
                           <TableCell><MemberName guildId={guildId} id={entry.userId} people={people} /></TableCell>
                           <TableCell className="font-bold">{entry.level}</TableCell>
-                          <TableCell>{entry.xp.toLocaleString()}</TableCell>
-                          <TableCell>{entry.messageCount.toLocaleString()}</TableCell>
+                          <TableCell>{formatNumber(entry.xp)}</TableCell>
+                          <TableCell>{formatNumber(entry.messageCount)}</TableCell>
                           <TableCell>{formatVoiceTime(entry.voiceMinutes, t)}</TableCell>
                         </TableRow>
                       ))}

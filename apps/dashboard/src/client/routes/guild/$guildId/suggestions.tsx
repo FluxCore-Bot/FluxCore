@@ -52,6 +52,7 @@ import {
 import { Textarea } from "../../../shared/ui/textarea";
 import { MessageSquare, Power, Hash } from "lucide-react";
 import { PageSkeleton, TableSkeleton, FormSkeleton } from "../../../shared/ui/skeletons";
+import { formatDate } from "../../../shared/lib/format";
 
 const STATUS_BADGE_VARIANT: Record<string, "default" | "secondary" | "destructive" | "outline"> = {
   pending: "outline",
@@ -62,15 +63,8 @@ const STATUS_BADGE_VARIANT: Record<string, "default" | "secondary" | "destructiv
 
 export function SuggestionsPage() {
   const { guildId } = useParams({ from: "/guild/$guildId" });
-  const { t, i18n } = useTranslation("suggestions");
+  const { t } = useTranslation("suggestions");
 
-  function formatDate(dateStr: string): string {
-    return new Date(dateStr).toLocaleDateString(i18n.language, {
-      month: "short",
-      day: "numeric",
-      year: "numeric",
-    });
-  }
   const [page, setPage] = useState(1);
   const [statusFilter, setStatusFilter] = useState<string>("all");
 

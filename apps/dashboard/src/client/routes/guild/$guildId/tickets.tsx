@@ -43,6 +43,7 @@ import { StatsCard } from "../../../shared/components/StatsCard";
 import { PageSkeleton, TableSkeleton, FormSkeleton } from "../../../shared/ui/skeletons";
 import { DiscordSelect } from "../../../shared/ui/discord-select";
 import { Ticket, FolderOpen, UserCheck, LayoutGrid } from "lucide-react";
+import { formatDate } from "../../../shared/lib/format";
 
 function statusColor(status: string) {
   switch (status) {
@@ -261,7 +262,7 @@ export function TicketsPage() {
                             )}
                           </TableCell>
                           <TableCell className="text-xs">
-                            {new Date(ticket.createdAt).toLocaleDateString()}
+                            {formatDate(ticket.createdAt)}
                           </TableCell>
                           <TableCell>
                             {ticket.status !== "closed" && (

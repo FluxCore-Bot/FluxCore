@@ -48,9 +48,10 @@ import { Icon } from "../../../shared/components/Icon";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "../../../shared/ui/tabs";
 import { AlertTriangle, TrendingUp, MessageSquare } from "lucide-react";
 import { PageSkeleton, TableSkeleton, FormSkeleton } from "../../../shared/ui/skeletons";
+import { formatDate } from "../../../shared/lib/format";
 
 export function WarningsPage() {
-  const { t, i18n } = useTranslation(["warnings", "moderation", "common"]);
+  const { t } = useTranslation(["warnings", "moderation", "common"]);
   const { guildId } = useParams({ from: "/guild/$guildId" });
   const { user } = useSearch({ from: "/guild/$guildId/warnings" });
   const [userFilter, setUserFilter] = useState(user ?? "");
@@ -252,7 +253,7 @@ export function WarningsPage() {
                           <TableCell><DiscordUser id={w.moderatorId} user={people.get(w.moderatorId)} /></TableCell>
                           <TableCell className="min-w-48 max-w-md"><p dir="auto" className="whitespace-pre-wrap wrap-break-word">{w.reason}</p></TableCell>
                           <TableCell className="text-xs text-text-muted">
-                            {new Date(w.createdAt).toLocaleDateString(i18n.language)}
+                            {formatDate(w.createdAt)}
                           </TableCell>
                           <TableCell>
                             {canManage && (

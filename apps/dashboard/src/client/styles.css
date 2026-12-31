@@ -3,6 +3,12 @@
 /* Sonner also injects this itself, as an inline style the production CSP
  * blocks. Without this copy, toasts land unstyled below the end of the page. */
 @import "sonner/dist/styles.css";
+/* Served from here, not from Google: the same letters everywhere, and no
+ * request to a third party. */
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/space-grotesk";
+@import "@fontsource-variable/jetbrains-mono";
+@import "./shared/ui/color-picker.css";
 
 @theme {
   /* ── Surface & Background Colors ── */
@@ -78,9 +84,9 @@
   --color-discord-text: #8b94ff;
 
   /* ── Typography ── */
-  --font-body: "Inter", sans-serif;
-  --font-label: "Space Grotesk", sans-serif;
-  --font-mono: "JetBrains Mono", "Geist Mono", monospace;
+  --font-body: "Inter Variable", sans-serif;
+  --font-label: "Space Grotesk Variable", sans-serif;
+  --font-mono: "JetBrains Mono Variable", monospace;
 
   /* ── Border Radius (aligned to Stitch component library) ── */
   --radius-sm: 0.0625rem;
@@ -89,6 +95,12 @@
   --radius-lg: 0.25rem;
   --radius-xl: 0.5rem;
   --radius-full: 0.75rem;
+}
+
+/* Anything the browser still draws itself (autofill, scroll corners) is dark. */
+:root {
+  color-scheme: dark;
+  accent-color: var(--color-accent);
 }
 
 body {
@@ -166,10 +178,22 @@ body {
     min-height: 3.75rem;
   }
 
-  input[type="color"] {
-    height: 2.375rem;
-    padding: 0.25rem;
-    cursor: pointer;
+  /* Input draws its own step buttons; no browser adds a second pair. */
+  input[type="number"] {
+    appearance: textfield;
+  }
+  input::-webkit-inner-spin-button,
+  input::-webkit-outer-spin-button,
+  input::-webkit-search-decoration,
+  input::-webkit-search-cancel-button {
+    appearance: none;
+    margin: 0;
+  }
+
+  /* Chrome and Safari paint saved values pale blue or yellow. */
+  input:-webkit-autofill {
+    -webkit-text-fill-color: var(--color-text);
+    box-shadow: inset 0 0 0 100px var(--color-surface-lowest);
   }
 }
 
@@ -186,19 +210,30 @@ body {
   outline: 1px solid rgba(72, 71, 74, 0.15);
 }
 
-/* Scrollbar (Stitch: 4px, #262528 thumb) */
+/* Scrollbars, the same in every browser. Firefox only knows the standard
+ * properties; giving them to Chrome would switch the exact ones below off. */
+@supports not selector(::-webkit-scrollbar) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-outline-variant) transparent;
+  }
+}
 ::-webkit-scrollbar {
-  width: 4px;
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-corner {
+  background: transparent;
 }
 ::-webkit-scrollbar-track {
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: #262528;
+  background: var(--color-outline-variant);
   border-radius: 0.25rem;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #2c2c2f;
+  background: var(--color-outline);
 }
 
 /*

@@ -11,6 +11,7 @@ import {
   DialogHeader,
   DialogTitle,
 } from "../../../shared/ui/dialog";
+import { formatDateTime } from "../../../shared/lib/format";
 
 interface TicketDetailsDialogProps {
   guildId: string;
@@ -22,11 +23,9 @@ interface TicketDetailsDialogProps {
 
 /** What the member asked for, and the way to the conversation itself. */
 export function TicketDetailsDialog({ guildId, ticket, people, onClose }: TicketDetailsDialogProps) {
-  const { t, i18n } = useTranslation(["tickets", "common", "moderation"]);
+  const { t } = useTranslation(["tickets", "common", "moderation"]);
   if (!ticket) return null;
 
-  const time = (iso: string) =>
-    new Date(iso).toLocaleString(i18n.language, { dateStyle: "medium", timeStyle: "short" });
   const answers = Object.entries(ticket.formResponses);
   const link = ticket.status === "closed" ? ticket.transcriptUrl : discordLink(guildId, ticket.channelId);
 
@@ -36,7 +35,7 @@ export function TicketDetailsDialog({ guildId, ticket, people, onClose }: Ticket
         <DialogHeader>
           <DialogTitle>{t("details", { id: ticket.id })}</DialogTitle>
           <DialogDescription>
-            {[ticket.categoryName, t(`statuses.${ticket.status}`), time(ticket.createdAt)]
+            {[ticket.categoryName, t(`statuses.${ticket.status}`), formatDateTime(ticket.createdAt)]
               .filter(Boolean)
               .join(" \u00b7 ")}
           </DialogDescription>
@@ -65,7 +64,7 @@ export function TicketDetailsDialog({ guildId, ticket, people, onClose }: Ticket
           {ticket.closedAt && (
             <>
               <dt className="text-text-muted">{t("statuses.closed")}</dt>
-              <dd>{time(ticket.closedAt)}</dd>
+              <dd>{formatDateTime(ticket.closedAt)}</dd>
             </>
           )}
           {ticket.closeReason && (
