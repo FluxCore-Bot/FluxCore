@@ -38,5 +38,10 @@
     "recentWarnings": "Varningar på 24 tim",
     "securityEvents": "Säkerhetshändelser på 24 tim",
     "failedRules": "Misslyckade regler på 24 tim"
+  },
+  "access": {
+    "title": "Din åtkomst",
+    "subtitle": "Du har fått åtkomst till delar av den här serverns instrumentpanel.",
+    "empty": "Du har ännu inte åtkomst till några moduler."
   }
 }

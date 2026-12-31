@@ -38,5 +38,10 @@
     "recentWarnings": "Varovania za 24 h",
     "securityEvents": "Bezpečnostné udalosti za 24 h",
     "failedRules": "Zlyhané pravidlá za 24 h"
+  },
+  "access": {
+    "title": "Váš prístup",
+    "subtitle": "Bol vám udelený prístup k častiam ovládacieho panela tohto servera.",
+    "empty": "Zatiaľ nemáte prístup k žiadnym modulom."
   }
 }

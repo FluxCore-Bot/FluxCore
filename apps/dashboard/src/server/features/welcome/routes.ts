@@ -2,7 +2,7 @@ import type { FastifyInstance } from "fastify";
 import { performBotTask } from "../../shared/botTasks.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
 import { randomUUID } from "node:crypto";
-import { requireAuth, requireGuildAdmin, requirePermission } from "../../shared/middleware.js";
+import { requireAuth, requireGuildAccess, requirePermission } from "../../shared/middleware.js";
 import { logger } from "@fluxcore/utils";
 import { rateLimits } from "../../shared/rateLimit.js";
 import { getWelcomeConfig, upsertWelcomeConfig } from "@fluxcore/systems/welcome/config";
@@ -60,7 +60,7 @@ export function registerWelcomeRoutes(app: FastifyInstance): void {
   app.get(
     "/api/guilds/:guildId/welcome",
     {
-      preHandler: [requireAuth, requireGuildAdmin, requirePermission("welcome.config.view")],
+      preHandler: [requireAuth, requireGuildAccess, requirePermission("welcome.config.view")],
       schema: withDocs({ params: { type: "object", properties: { guildId: { type: "string" } }, required: ["guildId"] } }, { tag: "Welcome", response: { 200: { type: "object", additionalProperties: true } } }),
     },
     async (request, reply) => {
@@ -93,7 +93,7 @@ export function registerWelcomeRoutes(app: FastifyInstance): void {
   app.put(
     "/api/guilds/:guildId/welcome",
     {
-      preHandler: [requireAuth, requireGuildAdmin, requirePermission("welcome.config.manage")],
+      preHandler: [requireAuth, requireGuildAccess, requirePermission("welcome.config.manage")],
       schema: withDocs(
         {
           params: { type: "object", properties: { guildId: { type: "string" } }, required: ["guildId"] },
@@ -201,7 +201,7 @@ export function registerWelcomeRoutes(app: FastifyInstance): void {
   app.post(
     "/api/guilds/:guildId/welcome/test",
     {
-      preHandler: [requireAuth, requireGuildAdmin, requirePermission("welcome.test.execute")],
+      preHandler: [requireAuth, requireGuildAccess, requirePermission("welcome.test.execute")],
       schema: withDocs(
         { params: { type: "object", properties: { guildId: { type: "string" } }, required: ["guildId"] } },
         {
@@ -247,7 +247,7 @@ export function registerWelcomeRoutes(app: FastifyInstance): void {
   app.post(
     "/api/guilds/:guildId/welcome/image/preview",
     {
-      preHandler: [requireAuth, requireGuildAdmin, requirePermission("welcome.config.view")],
+      preHandler: [requireAuth, requireGuildAccess, requirePermission("welcome.config.view")],
       // Full canvas render with a synchronous PNG encode plus a Discord CDN
       // avatar fetch. The editor re-fires this on every settings change behind
       // a 400ms debounce, so the ceiling sits above a slider drag's ~25/min.
@@ -316,7 +316,7 @@ export function registerWelcomeRoutes(app: FastifyInstance): void {
   app.post(
     "/api/guilds/:guildId/welcome/image/background",
     {
-      preHandler: [requireAuth, requireGuildAdmin, requirePermission("welcome.config.manage")],
+      preHandler: [requireAuth, requireGuildAccess, requirePermission("welcome.config.manage")],
       // Decodes up to 3MB of base64 and writes it to storage.
       config: rateLimits.upload,
       bodyLimit: BACKGROUND_BODY_LIMIT,
@@ -396,7 +396,7 @@ export function registerWelcomeRoutes(app: FastifyInstance): void {
   app.delete(
     "/api/guilds/:guildId/welcome/image/background",
     {
-      preHandler: [requireAuth, requireGuildAdmin, requirePermission("welcome.config.manage")],
+      preHandler: [requireAuth, requireGuildAccess, requirePermission("welcome.config.manage")],
       // Storage mutation; pairs with the upload route.
       config: rateLimits.upload,
       schema: withDocs(

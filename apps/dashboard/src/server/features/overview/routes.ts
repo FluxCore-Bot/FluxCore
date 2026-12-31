@@ -1,6 +1,6 @@
 import type { FastifyInstance } from "fastify";
 import { getOverviewCounts } from "@fluxcore/systems/overview";
-import { requireAuth, requireGuildAdmin } from "../../shared/middleware.js";
+import { requireAuth, requireGuildAccess } from "../../shared/middleware.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
 import { hasPermission } from "../../shared/permissions.js";
 
@@ -11,7 +11,7 @@ export function registerOverviewRoutes(app: FastifyInstance): void {
     {
       // Everyone lands here, so nothing is required to open it. Each count is
       // null unless the user may open the page it comes from.
-      preHandler: [requireAuth, requireGuildAdmin],
+      preHandler: [requireAuth, requireGuildAccess],
       schema: withDocs(
         { params: { type: "object", properties: { guildId: { type: "string" } }, required: ["guildId"] } },
         { tag: "Overview", response: { 200: { type: "object", additionalProperties: true } } },

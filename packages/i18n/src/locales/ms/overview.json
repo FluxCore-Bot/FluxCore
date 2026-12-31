@@ -38,5 +38,10 @@
     "recentWarnings": "Amaran dalam 24 jam",
     "securityEvents": "Peristiwa keselamatan dalam 24 jam",
     "failedRules": "Peraturan gagal dalam 24 jam"
+  },
+  "access": {
+    "title": "Akses anda",
+    "subtitle": "Anda telah diberikan akses kepada sebahagian papan pemuka pelayan ini.",
+    "empty": "Anda belum mempunyai akses kepada mana-mana modul."
   }
 }

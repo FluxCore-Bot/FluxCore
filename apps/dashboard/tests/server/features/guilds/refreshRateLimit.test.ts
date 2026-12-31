@@ -25,6 +25,12 @@ vi.mock("../../../../src/server/shared/permissions.js", () => ({
   invalidatePermissionCache: vi.fn(),
   createDashboardAuditLog: vi.fn().mockResolvedValue(undefined),
 }));
+vi.mock("@fluxcore/database", () => ({
+  getPrisma: () => ({
+    dashboardRoleAssignment: { findMany: vi.fn().mockResolvedValue([]) },
+    dashboardUserPermission: { findMany: vi.fn().mockResolvedValue([]) },
+  }),
+}));
 vi.mock("@fluxcore/utils", () => ({
   logger: { debug: vi.fn(), info: vi.fn(), warn: vi.fn(), error: vi.fn() },
 }));

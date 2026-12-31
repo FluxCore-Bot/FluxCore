@@ -65,6 +65,6 @@ it("leads moderators to what needs them, and asks for nothing they may not see",
 
 it("says so when someone may see none of it", async () => {
   open(none, []);
-  expect(await screen.findByText("common:load.noAccess")).toBeInTheDocument();
+  expect(await screen.findByText("overview:access.empty")).toBeInTheDocument();
   expect(screen.queryByText("attention.title")).not.toBeInTheDocument();
 });

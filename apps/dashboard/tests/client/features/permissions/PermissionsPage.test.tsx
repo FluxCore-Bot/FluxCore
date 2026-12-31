@@ -2,7 +2,6 @@
 import { beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { QueryClientProvider } from "@tanstack/react-query";
-import { PERMISSION_REGISTRY } from "@fluxcore/types";
 
 vi.mock("react-i18next", () => {
   const t = (k: string) => k;
@@ -15,9 +14,12 @@ vi.mock("@tanstack/react-router", () => ({
 
 import { createQueryClient } from "../../../../src/client/shared/lib/queryClient";
 import { TooltipProvider } from "../../../../src/client/shared/ui/tooltip";
+import { buildPermissionRegistry } from "../../../../src/server/shared/permissionRegistry";
+import { scanDeclaredPermissionKeys } from "../../../helpers/declaredKeys";
 import { PermissionsPage } from "../../../../src/client/routes/guild/$guildId/permissions";
 
-const ALL = PERMISSION_REGISTRY.flatMap((m) => m.permissions.map((p) => p.key));
+const REGISTRY = buildPermissionRegistry(scanDeclaredPermissionKeys());
+const ALL = REGISTRY.flatMap((m) => m.permissions.map((p) => p.key));
 const VIEW = ALL.filter((key) => key.split(".").length === 3 && key.endsWith(".view"));
 let grants: string[];
 let enabled: boolean;
@@ -38,6 +40,8 @@ beforeEach(() => {
       writes.push({ url, body: JSON.parse(String(init.body)) });
       return new Response("{}");
     }
+    if (url.endsWith("/permission-registry")) return new Response(JSON.stringify(REGISTRY));
+    if (url.endsWith("/members")) return new Response("[]");
     const body = url.endsWith("/my-permissions")
       ? { permissions: ["*"], effectivePermissions: [], roles: [], isOwner: true, requirePermissions: enabled }
       : [
@@ -88,8 +92,8 @@ describe("the role editor", () => {
 
   it("clears a module without touching the others", async () => {
     await open(["*"]);
-    const module = PERMISSION_REGISTRY[1];
-    fireEvent.click(screen.getByRole("checkbox", { name: `${module.label} \u2014 roleEditor.allBadge` }));
+    const module = REGISTRY[1];
+    fireEvent.click(screen.getByRole("checkbox", { name: `${module.labelKey} \u2014 roleEditor.allBadge` }));
     expect([...(await save())].sort()).toEqual(ALL.filter((k) => !k.startsWith(`${module.key}.`)).sort());
   });
 });

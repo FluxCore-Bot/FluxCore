@@ -38,5 +38,10 @@
     "recentWarnings": "Waarskuwings in 24 uur",
     "securityEvents": "Sekuriteitsgebeure in 24 uur",
     "failedRules": "Mislukte reëls in 24 uur"
+  },
+  "access": {
+    "title": "Jou toegang",
+    "subtitle": "Jy is toegang gegee tot dele van hierdie bediener se paneelbord.",
+    "empty": "Jy het nog nie toegang tot enige modules nie."
   }
 }

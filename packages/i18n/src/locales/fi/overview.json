@@ -38,5 +38,10 @@
     "recentWarnings": "Varoitukset 24 h",
     "securityEvents": "Turvatapahtumat 24 h",
     "failedRules": "Epäonnistuneet säännöt 24 h"
+  },
+  "access": {
+    "title": "Käyttöoikeutesi",
+    "subtitle": "Sinulle on myönnetty pääsy osaan tämän palvelimen hallintapaneelia.",
+    "empty": "Sinulla ei ole vielä pääsyä mihinkään moduuliin."
   }
 }

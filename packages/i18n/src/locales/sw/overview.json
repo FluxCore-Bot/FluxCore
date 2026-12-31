@@ -38,5 +38,10 @@
     "recentWarnings": "Maonyo ndani ya saa 24",
     "securityEvents": "Matukio ya usalama ndani ya saa 24",
     "failedRules": "Kanuni zilizoshindwa ndani ya saa 24"
+  },
+  "access": {
+    "title": "Ufikiaji wako",
+    "subtitle": "Umepewa ufikiaji wa sehemu za dashibodi ya seva hii.",
+    "empty": "Bado huna ufikiaji wa moduli yoyote."
   }
 }

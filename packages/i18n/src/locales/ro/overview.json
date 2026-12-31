@@ -38,5 +38,10 @@
     "recentWarnings": "Avertismente în 24 h",
     "securityEvents": "Evenimente de securitate în 24 h",
     "failedRules": "Reguli eșuate în 24 h"
+  },
+  "access": {
+    "title": "Accesul tău",
+    "subtitle": "Ți s-a acordat acces la părți din panoul acestui server.",
+    "empty": "Încă nu ai acces la niciun modul."
   }
 }

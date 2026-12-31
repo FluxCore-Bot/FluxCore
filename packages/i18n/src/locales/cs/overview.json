@@ -38,5 +38,10 @@
     "recentWarnings": "Varování za 24 h",
     "securityEvents": "Bezpečnostní události za 24 h",
     "failedRules": "Neúspěšná pravidla za 24 h"
+  },
+  "access": {
+    "title": "Váš přístup",
+    "subtitle": "Byl vám udělen přístup k částem řídicího panelu tohoto serveru.",
+    "empty": "Zatím nemáte přístup k žádným modulům."
   }
 }

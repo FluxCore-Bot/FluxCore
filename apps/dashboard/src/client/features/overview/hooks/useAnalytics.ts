@@ -17,5 +17,6 @@ export function useAnalytics(
       );
       return AnalyticsResponseSchema.parse(data);
     },
+    enabled: Boolean(guildId),
   });
 }

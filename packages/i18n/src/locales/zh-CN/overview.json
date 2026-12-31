@@ -38,5 +38,10 @@
     "recentWarnings": "24 小时内的警告",
     "securityEvents": "24 小时内的安全事件",
     "failedRules": "24 小时内失败的规则"
+  },
+  "access": {
+    "title": "您的权限",
+    "subtitle": "您已获得此服务器仪表盘部分内容的访问权限。",
+    "empty": "您目前还没有任何模块的访问权限。"
   }
 }
