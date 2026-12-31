@@ -65,14 +65,14 @@ vi.mock("@fluxcore/systems/actions/persistence", () => ({
   bulkDeleteRules: (...args: unknown[]) => mockBulkDeleteRules(...args),
 }));
 
-const mockGetGuildSettingsOrDefault = vi.fn().mockReturnValue({
+const mockFetchGuildSettings = vi.fn().mockResolvedValue({
   maxRules: 25,
   globalEnabled: true,
   logChannelId: null,
 });
 const mockSetGuildSettings = vi.fn().mockResolvedValue(undefined);
 vi.mock("@fluxcore/systems/actions/config", () => ({
-  getGuildSettingsOrDefault: (...args: unknown[]) => mockGetGuildSettingsOrDefault(...args),
+  fetchGuildSettings: (...args: unknown[]) => mockFetchGuildSettings(...args),
   setGuildSettings: (...args: unknown[]) => mockSetGuildSettings(...args),
 }));
 
@@ -398,9 +398,40 @@ describe("action routes", () => {
       expect(res.statusCode).toBe(200);
       expect(res.json().maxRules).toBe(25);
     });
+
+    it("returns what is saved, not the bot's in-memory defaults", async () => {
+      const saved = { maxRules: 60, globalEnabled: false, logChannelId: "chan-1" };
+      mockFetchGuildSettings.mockResolvedValueOnce(saved);
+      const res = await app.inject({
+        method: "GET",
+        url: "/api/guilds/guild-1/actions/settings",
+        cookies: { session: app.signCookie("valid") },
+      });
+      expect(mockFetchGuildSettings).toHaveBeenCalledWith("guild-1");
+      expect(res.json()).toEqual(saved);
+    });
   });
 
   describe("PUT /api/guilds/:guildId/actions/settings", () => {
+    it("keeps saved values the request leaves out", async () => {
+      mockFetchGuildSettings.mockResolvedValueOnce({
+        maxRules: 60,
+        globalEnabled: false,
+        logChannelId: "chan-1",
+      });
+      await app.inject({
+        method: "PUT",
+        url: "/api/guilds/guild-1/actions/settings",
+        cookies: { session: app.signCookie("valid") },
+        payload: { maxRules: 50 },
+      });
+      expect(mockSetGuildSettings).toHaveBeenCalledWith("guild-1", {
+        maxRules: 50,
+        globalEnabled: false,
+        logChannelId: "chan-1",
+      });
+    });
+
     it("updates settings successfully", async () => {
       const res = await app.inject({
         method: "PUT",

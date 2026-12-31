@@ -37,11 +37,18 @@ export function registerDashboardPermissionRoutes(app: FastifyInstance): void {
         include: { role: { select: { id: true, name: true, color: true } } },
       });
 
+      // Read directly: the resolver's cached answer does not carry it.
+      const guildSettings = await prisma.dashboardGuildSettings.findUnique({
+        where: { guildId },
+        select: { requirePermissions: true },
+      });
+
       reply.send({
         permissions: [...resolved.permissions],
         effectivePermissions: resolveEffectivePermissions([...resolved.permissions]),
         roles: assignments.map((a) => a.role),
         isOwner: resolved.isOwner,
+        requirePermissions: guildSettings?.requirePermissions ?? false,
       });
     },
   );

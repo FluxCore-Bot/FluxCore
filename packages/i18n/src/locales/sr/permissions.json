@@ -81,7 +81,8 @@
       "target": "Cilj",
       "timestamp": "Kada"
     },
-    "noEntries": "Nema zapisa revizije."
+    "noEntries": "Nema zapisa revizije.",
+    "ownOnly": "Prikazane su samo vaše radnje. Vlasnik servera vidi svačije."
   },
   "pagination": {
     "previous": "Prethodna",

@@ -204,5 +204,15 @@
     "more": "Nyingine {{total}}",
     "empty": "Hakuna matokeo ya \"{{query}}\"",
     "resultCount": "Matokeo: {{total}}"
+  },
+  "load": {
+    "title": "Hii haikuweza kupakiwa",
+    "desc": "Hii haimaanishi kwamba ni tupu. Angalia muunganisho wako na ujaribu tena.",
+    "noAccess": "Huna ruhusa ya kuona hii."
+  },
+  "server": {
+    "noBot": "FluxCore haipo kwenye seva hii",
+    "noAccess": "Huwezi kufungua seva hii",
+    "permissionsFailed": "Ruhusa zako hazikuweza kukaguliwa, kwa hivyo baadhi ya kurasa huenda zisifunguke."
   }
 }

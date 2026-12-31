@@ -783,15 +783,9 @@ export const MyPermissionsSchema = z.object({
     color: z.string().nullable(),
   })),
   isOwner: z.boolean(),
-});
-export type MyPermissions = z.infer<typeof MyPermissionsSchema>;
-
-export const DashboardGuildSettingsSchema = z.object({
-  guildId: z.string(),
-  auditRetentionDays: z.number(),
   requirePermissions: z.boolean(),
 });
-export type DashboardGuildSettings = z.infer<typeof DashboardGuildSettingsSchema>;
+export type MyPermissions = z.infer<typeof MyPermissionsSchema>;
 
 export const DashboardAuditEntrySchema = z.object({
   id: z.string(),

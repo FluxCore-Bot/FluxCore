@@ -204,5 +204,15 @@
     "more": "Ďalšie: {{total}}",
     "empty": "Žiadne výsledky pre „{{query}}“",
     "resultCount": "Výsledky: {{total}}"
+  },
+  "load": {
+    "title": "Nepodarilo sa načítať",
+    "desc": "Neznamená to, že je to prázdne. Skontrolujte pripojenie a skúste to znova.",
+    "noAccess": "Nemáte oprávnenie toto zobraziť."
+  },
+  "server": {
+    "noBot": "FluxCore na tomto serveri nie je",
+    "noAccess": "Tento server nemôžete otvoriť",
+    "permissionsFailed": "Vaše oprávnenia sa nepodarilo overiť, niektoré stránky sa preto nemusia otvoriť."
   }
 }

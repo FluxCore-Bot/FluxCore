@@ -5,6 +5,7 @@ import { toast } from "sonner";
 import { ApiError } from "../../../shared/lib/client";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
 import { EmptyState } from "../../../shared/components/EmptyState";
+import { LoadError } from "../../../shared/components/LoadError";
 import { PageHeader } from "../../../shared/components/PageHeader";
 import {
   useLeaderboard,
@@ -63,11 +64,11 @@ export function LevelingPage() {
   });
 
   // Settings
-  const { data: settings, isLoading: settingsLoading } = useLevelSettings(guildId);
+  const { data: settings, isLoading: settingsLoading, error: settingsError, refetch: refetchSettings } = useLevelSettings(guildId);
   const updateSettings = useUpdateLevelSettings(guildId);
 
   // Rewards
-  const { data: rewards, isLoading: rewardsLoading } = useLevelRewards(guildId);
+  const { data: rewards, isLoading: rewardsLoading, error: rewardsError, refetch: refetchRewards } = useLevelRewards(guildId);
   const addReward = useAddLevelReward(guildId);
   const removeReward = useRemoveLevelReward(guildId);
 
@@ -278,21 +279,21 @@ export function LevelingPage() {
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
         <StatsCard
           label={t("stats.rankedMembers")}
-          value={leaderboardLoading ? "..." : leaderboardData?.total ?? 0}
+          value={leaderboardLoading ? "..." : leaderboardData?.total ?? "\u2014"}
           icon={Users}
           accent="primary"
         />
         <StatsCard
           label={t("stats.roleRewards")}
-          value={rewardsLoading ? "..." : rewards?.length ?? 0}
+          value={rewardsLoading ? "..." : rewards?.length ?? "\u2014"}
           icon={Award}
           accent="secondary"
         />
         <StatsCard
           label={t("stats.systemStatus")}
-          value={settingsLoading ? "..." : settings?.enabled ? t("stats.enabled") : t("stats.disabled")}
+          value={settingsLoading ? "..." : !settings ? "\u2014" : settings.enabled ? t("stats.enabled") : t("stats.disabled")}
           icon={Power}
-          accent={settings?.enabled ? "success" : "danger"}
+          accent={!settings ? "neutral" : settings.enabled ? "success" : "danger"}
         />
       </div>
 
@@ -537,7 +538,9 @@ export function LevelingPage() {
                   </>
                 )}
               </div>
-            ) : null}
+            ) : (
+              <LoadError error={settingsError} onRetry={() => void refetchSettings()} />
+            )}
           </Card>
         </TabsContent>
 
@@ -551,7 +554,9 @@ export function LevelingPage() {
 
             {rewardsLoading ? (
               <TableSkeleton columns={3} />
-            ) : rewards && rewards.length > 0 ? (
+            ) : !rewards ? (
+              <LoadError error={rewardsError} onRetry={() => void refetchRewards()} />
+            ) : rewards.length > 0 ? (
               <div className="overflow-x-auto">
                 <Table>
                   <TableHeader>
@@ -591,231 +596,243 @@ export function LevelingPage() {
               />
             )}
 
-            <Separator className="my-6" />
+            {rewards && (
+              <>
+                <Separator className="my-6" />
 
-            <h4 className="mb-3 font-label text-sm font-semibold">{t("roleRewards.addRewardTitle")}</h4>
-            <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
-              <div>
-                <Label htmlFor="reward-level">{t("roleRewards.level")}</Label>
-                <Input
-                  id="reward-level"
-                  type="number"
-                  min={1}
-                  max={100}
-                  placeholder={t("roleRewards.levelPlaceholder")}
-                  value={newRewardLevel}
-                  onChange={(e) => setNewRewardLevel(e.target.value)}
-                  className="w-24"
-                />
-              </div>
-              <div>
-                <Label htmlFor="reward-role">{t("roleRewards.roleId")}</Label>
-                <DiscordSelect
-                  guildId={guildId}
-                  type="role"
-                  value={newRewardRole}
-                  onValueChange={setNewRewardRole}
-                  placeholder={t("roleRewards.rolePlaceholder")}
-                  className="w-48"
-                />
-              </div>
-              <Button
-                onClick={handleAddReward}
-                disabled={addReward.isPending}
-              >
-                {addReward.isPending && (
-                  <Loader2 size={16} strokeWidth={1.5} className="me-1 animate-spin" aria-hidden="true" />
-                )}
-                {addReward.isPending ? t("common:actions.loading") : t("roleRewards.addReward")}
-              </Button>
-            </div>
+                <h4 className="mb-3 font-label text-sm font-semibold">{t("roleRewards.addRewardTitle")}</h4>
+                <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
+                  <div>
+                    <Label htmlFor="reward-level">{t("roleRewards.level")}</Label>
+                    <Input
+                      id="reward-level"
+                      type="number"
+                      min={1}
+                      max={100}
+                      placeholder={t("roleRewards.levelPlaceholder")}
+                      value={newRewardLevel}
+                      onChange={(e) => setNewRewardLevel(e.target.value)}
+                      className="w-24"
+                    />
+                  </div>
+                  <div>
+                    <Label htmlFor="reward-role">{t("roleRewards.roleId")}</Label>
+                    <DiscordSelect
+                      guildId={guildId}
+                      type="role"
+                      value={newRewardRole}
+                      onValueChange={setNewRewardRole}
+                      placeholder={t("roleRewards.rolePlaceholder")}
+                      className="w-48"
+                    />
+                  </div>
+                  <Button
+                    onClick={handleAddReward}
+                    disabled={addReward.isPending}
+                  >
+                    {addReward.isPending && (
+                      <Loader2 size={16} strokeWidth={1.5} className="me-1 animate-spin" aria-hidden="true" />
+                    )}
+                    {addReward.isPending ? t("common:actions.loading") : t("roleRewards.addReward")}
+                  </Button>
+                </div>
+              </>
+            )}
           </Card>
         </TabsContent>
 
         {/* Exclusions */}
         <TabsContent value="exclusions">
-          <Card className="bg-surface-container p-6 glass-edge">
-            <h3 className="mb-4 font-label text-lg font-semibold">{t("exclusions.title")}</h3>
-            <p className="mb-4 text-sm text-text-muted">
-              {t("exclusions.description")}
-            </p>
+          {settings ? (
+            <Card className="bg-surface-container p-6 glass-edge">
+              <h3 className="mb-4 font-label text-lg font-semibold">{t("exclusions.title")}</h3>
+              <p className="mb-4 text-sm text-text-muted">
+                {t("exclusions.description")}
+              </p>
 
-            <div className="space-y-4">
-              <div>
-                <Label>{t("exclusions.noXpChannels")}</Label>
-                <DiscordMultiSelect
-                  guildId={guildId}
-                  type="text"
-                  selectedIds={noXpChannels}
-                  onChange={setNoXpChannels}
-                  placeholder={t("exclusions.noXpChannelsPlaceholder")}
-                />
+              <div className="space-y-4">
+                <div>
+                  <Label>{t("exclusions.noXpChannels")}</Label>
+                  <DiscordMultiSelect
+                    guildId={guildId}
+                    type="text"
+                    selectedIds={noXpChannels}
+                    onChange={setNoXpChannels}
+                    placeholder={t("exclusions.noXpChannelsPlaceholder")}
+                  />
+                </div>
+                <div>
+                  <Label>{t("exclusions.noXpRoles")}</Label>
+                  <DiscordMultiSelect
+                    guildId={guildId}
+                    type="role"
+                    selectedIds={noXpRoles}
+                    onChange={setNoXpRoles}
+                    placeholder={t("exclusions.noXpRolesPlaceholder")}
+                  />
+                </div>
+                <Button
+                  onClick={handleSaveExclusions}
+                  disabled={updateSettings.isPending}
+                >
+                  {updateSettings.isPending && (
+                    <Loader2 size={16} strokeWidth={1.5} className="me-1 animate-spin" aria-hidden="true" />
+                  )}
+                  {updateSettings.isPending ? t("common:actions.loading") : t("exclusions.save")}
+                </Button>
               </div>
-              <div>
-                <Label>{t("exclusions.noXpRoles")}</Label>
-                <DiscordMultiSelect
-                  guildId={guildId}
-                  type="role"
-                  selectedIds={noXpRoles}
-                  onChange={setNoXpRoles}
-                  placeholder={t("exclusions.noXpRolesPlaceholder")}
-                />
-              </div>
-              <Button
-                onClick={handleSaveExclusions}
-                disabled={updateSettings.isPending}
-              >
-                {updateSettings.isPending && (
-                  <Loader2 size={16} strokeWidth={1.5} className="me-1 animate-spin" aria-hidden="true" />
-                )}
-                {updateSettings.isPending ? t("common:actions.loading") : t("exclusions.save")}
-              </Button>
-            </div>
-          </Card>
+            </Card>
+          ) : (
+            <LoadError error={settingsError} onRetry={() => void refetchSettings()} />
+          )}
         </TabsContent>
 
         {/* Multipliers */}
         <TabsContent value="multipliers">
-          <Card className="bg-surface-container p-6 glass-edge">
-            <h3 className="mb-4 font-label text-lg font-semibold">{t("multipliers.title")}</h3>
-            <p className="mb-4 text-sm text-text-muted">
-              {t("multipliers.description")}
-            </p>
+          {settings ? (
+            <Card className="bg-surface-container p-6 glass-edge">
+              <h3 className="mb-4 font-label text-lg font-semibold">{t("multipliers.title")}</h3>
+              <p className="mb-4 text-sm text-text-muted">
+                {t("multipliers.description")}
+              </p>
 
-            {/* Current multipliers */}
-            {settings?.xpMultipliers && (
-              <div className="mb-6 space-y-4">
-                {settings.xpMultipliers.channels &&
-                  Object.entries(settings.xpMultipliers.channels).length > 0 && (
-                    <div>
-                      <h4 className="mb-2 font-label text-sm font-semibold">{t("multipliers.channelMultipliers")}</h4>
-                      <div className="overflow-x-auto">
-                        <Table>
-                          <TableHeader>
-                            <TableRow>
-                              <TableHead>{t("multipliers.channelId")}</TableHead>
-                              <TableHead>{t("multipliers.multiplier")}</TableHead>
-                              <TableHead className="w-16" />
-                            </TableRow>
-                          </TableHeader>
-                          <TableBody>
-                            {Object.entries(settings.xpMultipliers.channels).map(
-                              ([id, value]) => (
-                                <TableRow key={id}>
-                                  <TableCell className="font-mono text-xs">{id}</TableCell>
-                                  <TableCell>{t("multipliers.multiplierSuffix", { value })}</TableCell>
-                                  <TableCell>
-                                    <Button
-                                      variant="ghost"
-                                      size="sm"
-                                      onClick={() => handleRemoveMultiplier("channels", id)}
-                                      title={t("common:actions.remove")}
-                                      aria-label={t("common:actions.remove")}
-                                    >
-                                      <Icon name="delete" size={16} className="text-danger" />
-                                    </Button>
-                                  </TableCell>
-                                </TableRow>
-                              ),
-                            )}
-                          </TableBody>
-                        </Table>
+              {/* Current multipliers */}
+              {settings?.xpMultipliers && (
+                <div className="mb-6 space-y-4">
+                  {settings.xpMultipliers.channels &&
+                    Object.entries(settings.xpMultipliers.channels).length > 0 && (
+                      <div>
+                        <h4 className="mb-2 font-label text-sm font-semibold">{t("multipliers.channelMultipliers")}</h4>
+                        <div className="overflow-x-auto">
+                          <Table>
+                            <TableHeader>
+                              <TableRow>
+                                <TableHead>{t("multipliers.channelId")}</TableHead>
+                                <TableHead>{t("multipliers.multiplier")}</TableHead>
+                                <TableHead className="w-16" />
+                              </TableRow>
+                            </TableHeader>
+                            <TableBody>
+                              {Object.entries(settings.xpMultipliers.channels).map(
+                                ([id, value]) => (
+                                  <TableRow key={id}>
+                                    <TableCell className="font-mono text-xs">{id}</TableCell>
+                                    <TableCell>{t("multipliers.multiplierSuffix", { value })}</TableCell>
+                                    <TableCell>
+                                      <Button
+                                        variant="ghost"
+                                        size="sm"
+                                        onClick={() => handleRemoveMultiplier("channels", id)}
+                                        title={t("common:actions.remove")}
+                                        aria-label={t("common:actions.remove")}
+                                      >
+                                        <Icon name="delete" size={16} className="text-danger" />
+                                      </Button>
+                                    </TableCell>
+                                  </TableRow>
+                                ),
+                              )}
+                            </TableBody>
+                          </Table>
+                        </div>
                       </div>
-                    </div>
-                  )}
+                    )}
 
-                {settings.xpMultipliers.roles &&
-                  Object.entries(settings.xpMultipliers.roles).length > 0 && (
-                    <div>
-                      <h4 className="mb-2 font-label text-sm font-semibold">{t("multipliers.roleMultipliers")}</h4>
-                      <div className="overflow-x-auto">
-                        <Table>
-                          <TableHeader>
-                            <TableRow>
-                              <TableHead>{t("multipliers.roleId")}</TableHead>
-                              <TableHead>{t("multipliers.multiplier")}</TableHead>
-                              <TableHead className="w-16" />
-                            </TableRow>
-                          </TableHeader>
-                          <TableBody>
-                            {Object.entries(settings.xpMultipliers.roles).map(
-                              ([id, value]) => (
-                                <TableRow key={id}>
-                                  <TableCell className="font-mono text-xs">{id}</TableCell>
-                                  <TableCell>{t("multipliers.multiplierSuffix", { value })}</TableCell>
-                                  <TableCell>
-                                    <Button
-                                      variant="ghost"
-                                      size="sm"
-                                      onClick={() => handleRemoveMultiplier("roles", id)}
-                                      title={t("common:actions.remove")}
-                                      aria-label={t("common:actions.remove")}
-                                    >
-                                      <Icon name="delete" size={16} className="text-danger" />
-                                    </Button>
-                                  </TableCell>
-                                </TableRow>
-                              ),
-                            )}
-                          </TableBody>
-                        </Table>
+                  {settings.xpMultipliers.roles &&
+                    Object.entries(settings.xpMultipliers.roles).length > 0 && (
+                      <div>
+                        <h4 className="mb-2 font-label text-sm font-semibold">{t("multipliers.roleMultipliers")}</h4>
+                        <div className="overflow-x-auto">
+                          <Table>
+                            <TableHeader>
+                              <TableRow>
+                                <TableHead>{t("multipliers.roleId")}</TableHead>
+                                <TableHead>{t("multipliers.multiplier")}</TableHead>
+                                <TableHead className="w-16" />
+                              </TableRow>
+                            </TableHeader>
+                            <TableBody>
+                              {Object.entries(settings.xpMultipliers.roles).map(
+                                ([id, value]) => (
+                                  <TableRow key={id}>
+                                    <TableCell className="font-mono text-xs">{id}</TableCell>
+                                    <TableCell>{t("multipliers.multiplierSuffix", { value })}</TableCell>
+                                    <TableCell>
+                                      <Button
+                                        variant="ghost"
+                                        size="sm"
+                                        onClick={() => handleRemoveMultiplier("roles", id)}
+                                        title={t("common:actions.remove")}
+                                        aria-label={t("common:actions.remove")}
+                                      >
+                                        <Icon name="delete" size={16} className="text-danger" />
+                                      </Button>
+                                    </TableCell>
+                                  </TableRow>
+                                ),
+                              )}
+                            </TableBody>
+                          </Table>
+                        </div>
                       </div>
-                    </div>
+                    )}
+                </div>
+              )}
+
+              <Separator className="my-6" />
+
+              <h4 className="mb-3 font-label text-sm font-semibold">{t("multipliers.addTitle")}</h4>
+              <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
+                <div>
+                  <Label>{t("multipliers.type")}</Label>
+                  <Select value={multiplierType} onValueChange={(v) => setMultiplierType(v as "channels" | "roles")}>
+                    <SelectTrigger className="w-32">
+                      <SelectValue />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="channels">{t("multipliers.typeChannel")}</SelectItem>
+                      <SelectItem value="roles">{t("multipliers.typeRole")}</SelectItem>
+                    </SelectContent>
+                  </Select>
+                </div>
+                <div>
+                  <Label>{t("multipliers.id")}</Label>
+                  <DiscordSelect
+                    guildId={guildId}
+                    type={multiplierType === "channels" ? "text" : "role"}
+                    value={multiplierId || null}
+                    onValueChange={(v) => setMultiplierId(v ?? "")}
+                    placeholder={t("multipliers.idPlaceholder")}
+                  />
+                </div>
+                <div>
+                  <Label htmlFor="multiplier-value">{t("multipliers.value")}</Label>
+                  <Input
+                    id="multiplier-value"
+                    type="number"
+                    min={0.1}
+                    max={10}
+                    step={0.1}
+                    placeholder={t("multipliers.valuePlaceholder")}
+                    value={multiplierValue}
+                    onChange={(e) => setMultiplierValue(e.target.value)}
+                    className="w-24"
+                  />
+                </div>
+                <Button
+                  onClick={handleAddMultiplier}
+                  disabled={updateSettings.isPending}
+                >
+                  {updateSettings.isPending && (
+                    <Loader2 size={16} strokeWidth={1.5} className="me-1 animate-spin" aria-hidden="true" />
                   )}
+                  {updateSettings.isPending ? t("common:actions.loading") : t("multipliers.add")}
+                </Button>
               </div>
-            )}
-
-            <Separator className="my-6" />
-
-            <h4 className="mb-3 font-label text-sm font-semibold">{t("multipliers.addTitle")}</h4>
-            <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
-              <div>
-                <Label>{t("multipliers.type")}</Label>
-                <Select value={multiplierType} onValueChange={(v) => setMultiplierType(v as "channels" | "roles")}>
-                  <SelectTrigger className="w-32">
-                    <SelectValue />
-                  </SelectTrigger>
-                  <SelectContent>
-                    <SelectItem value="channels">{t("multipliers.typeChannel")}</SelectItem>
-                    <SelectItem value="roles">{t("multipliers.typeRole")}</SelectItem>
-                  </SelectContent>
-                </Select>
-              </div>
-              <div>
-                <Label>{t("multipliers.id")}</Label>
-                <DiscordSelect
-                  guildId={guildId}
-                  type={multiplierType === "channels" ? "text" : "role"}
-                  value={multiplierId || null}
-                  onValueChange={(v) => setMultiplierId(v ?? "")}
-                  placeholder={t("multipliers.idPlaceholder")}
-                />
-              </div>
-              <div>
-                <Label htmlFor="multiplier-value">{t("multipliers.value")}</Label>
-                <Input
-                  id="multiplier-value"
-                  type="number"
-                  min={0.1}
-                  max={10}
-                  step={0.1}
-                  placeholder={t("multipliers.valuePlaceholder")}
-                  value={multiplierValue}
-                  onChange={(e) => setMultiplierValue(e.target.value)}
-                  className="w-24"
-                />
-              </div>
-              <Button
-                onClick={handleAddMultiplier}
-                disabled={updateSettings.isPending}
-              >
-                {updateSettings.isPending && (
-                  <Loader2 size={16} strokeWidth={1.5} className="me-1 animate-spin" aria-hidden="true" />
-                )}
-                {updateSettings.isPending ? t("common:actions.loading") : t("multipliers.add")}
-              </Button>
-            </div>
-          </Card>
+            </Card>
+          ) : (
+            <LoadError error={settingsError} onRetry={() => void refetchSettings()} />
+          )}
         </TabsContent>
       </Tabs>
 

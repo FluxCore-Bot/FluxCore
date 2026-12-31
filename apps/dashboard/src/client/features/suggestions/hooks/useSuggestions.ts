@@ -79,6 +79,7 @@ export function useDeleteSuggestion(guildId: string) {
 export function useSuggestionSettings(guildId: string) {
   return useQuery<SuggestionSettings>({
     queryKey: ["guilds", guildId, "suggestion-settings"],
+    meta: { errors: "section" },
     queryFn: async () => {
       const data = await apiFetch<unknown>(
         `/api/guilds/${guildId}/suggestion-settings`,

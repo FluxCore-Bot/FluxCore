@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { useParams } from "@tanstack/react-router";
 import { useLogConfig, useUpdateLogConfig } from "../hooks/useLogging";
 import { useChannels } from "../../../shared/hooks/useChannels";
+import { LoadError } from "../../../shared/components/LoadError";
 import { Icon } from "../../../shared/components/Icon";
 import { Switch } from "../../../shared/ui/switch";
 import { TableSkeleton } from "../../../shared/ui/skeletons";
@@ -29,12 +30,14 @@ export const CATEGORY_ICONS: Record<string, string> = {
 export function EventLogConfig() {
   const { t } = useTranslation("logs");
   const { guildId } = useParams({ from: "/guild/$guildId" });
-  const { data: logConfigData, isLoading } = useLogConfig(guildId);
+  const { data: logConfigData, isLoading, error, refetch, isFetching } = useLogConfig(guildId);
   const { data: channels } = useChannels(guildId);
   const updateConfig = useUpdateLogConfig(guildId);
 
   if (isLoading) return <TableSkeleton rows={4} />;
-  if (!logConfigData) return null;
+  if (!logConfigData) {
+    return <LoadError error={error} onRetry={() => void refetch()} isRetrying={isFetching} />;
+  }
 
   const { configs, categories, eventTypes } = logConfigData;
 

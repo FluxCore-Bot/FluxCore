@@ -81,7 +81,8 @@
       "target": "Hedef",
       "timestamp": "Ne Zaman"
     },
-    "noEntries": "Henüz denetim günlüğü girişi yok."
+    "noEntries": "Henüz denetim günlüğü girişi yok.",
+    "ownOnly": "Yalnızca kendi işlemleriniz gösteriliyor. Sunucu sahibi herkesinkini görür."
   },
   "pagination": {
     "previous": "Önceki",

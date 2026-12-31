@@ -109,6 +109,7 @@ export function useRuleAnalytics(
 ) {
   return useQuery<RuleAnalytics>({
     queryKey: ["guilds", guildId, "actions", "rules", ruleId, "analytics", { days }],
+    meta: { errors: "self" },
     queryFn: async () => {
       const data = await apiFetch<unknown>(
         `/api/guilds/${guildId}/actions/rules/${ruleId}/analytics?days=${days}`,

@@ -81,7 +81,8 @@
       "target": "Obiettivo",
       "timestamp": "Quando"
     },
-    "noEntries": "Ancora nessuna voce nel registro di audit."
+    "noEntries": "Ancora nessuna voce nel registro di audit.",
+    "ownOnly": "Sono mostrate solo le tue azioni. Il proprietario del server vede quelle di tutti."
   },
   "pagination": {
     "previous": "Precedente",

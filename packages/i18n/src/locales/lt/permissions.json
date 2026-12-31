@@ -81,7 +81,8 @@
       "target": "Tikslas",
       "timestamp": "Kada"
     },
-    "noEntries": "Audito zurnalo irasu nera."
+    "noEntries": "Audito zurnalo irasu nera.",
+    "ownOnly": "Rodomi tik jūsų veiksmai. Serverio savininkas mato visų."
   },
   "pagination": {
     "previous": "Ankstesnis",

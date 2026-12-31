@@ -16,7 +16,7 @@ import {
   notifyCacheInvalidation,
 } from "@fluxcore/systems/actions/persistence";
 import {
-  getGuildSettingsOrDefault,
+  fetchGuildSettings,
   setGuildSettings,
 } from "@fluxcore/systems/actions/config";
 import {
@@ -332,7 +332,7 @@ export function registerActionRoutes(app: FastifyInstance): void {
         return;
       }
 
-      const settings = getGuildSettingsOrDefault(guildId);
+      const settings = await fetchGuildSettings(guildId);
       const count = await countRules(guildId);
       if (count >= settings.maxRules) {
         reply.code(400).send({ error: `Rule limit reached (${settings.maxRules})` });
@@ -586,7 +586,7 @@ export function registerActionRoutes(app: FastifyInstance): void {
     },
     async (request, reply) => {
       const { guildId } = request.params as { guildId: string };
-      reply.send(getGuildSettingsOrDefault(guildId));
+      reply.send(await fetchGuildSettings(guildId));
     },
   );
 
@@ -620,7 +620,7 @@ export function registerActionRoutes(app: FastifyInstance): void {
         logChannelId?: string | null;
       };
 
-      const current = getGuildSettingsOrDefault(guildId);
+      const current = await fetchGuildSettings(guildId);
 
       const maxRules = body.maxRules ?? current.maxRules;
       if (typeof maxRules !== "number" || maxRules < 1 || maxRules > 100) {

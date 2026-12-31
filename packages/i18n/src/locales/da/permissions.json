@@ -81,7 +81,8 @@
       "target": "Mål",
       "timestamp": "Hvornår"
     },
-    "noEntries": "Ingen revisionslogposter endnu."
+    "noEntries": "Ingen revisionslogposter endnu.",
+    "ownOnly": "Kun dine egne handlinger vises. Serverejeren ser alles."
   },
   "pagination": {
     "previous": "Forrige",

@@ -30,12 +30,10 @@ log of the changes made to them.
   in the guild sidebar is shown only to admins holding the **View Roles**
   permission, and the same filter applies to the dashboard's **Search**
   (the command palette), so an admin without it will not find the page by
-  searching for it either. Opening the page's address directly still shows
-  the page, but the role list is refused and reads *No roles created yet.*
-  whether or not roles exist. Creating, editing and deleting roles
+  searching for it either. Opening the page's address directly shows
+  *You don't have permission to view this.* Creating, editing and deleting roles
   additionally need **Manage Roles**; the Audit Log tab needs **View Audit
-  Log**; the Permission System panel reads its state through **Manage
-  Settings**.
+  Log**.
 - **You cannot grant a permission you do not hold.** An admin who is not the
   server owner is stopped with *Cannot grant permissions you don't have* when
   a role they create or edit contains a permission missing from their own
@@ -84,11 +82,8 @@ access to every module regardless of the roles that exist.
   toast saying *Permission system disabled — all admins have full access*.
   The toggle is available to the server owner only.
 
-  Reading this panel needs the **Manage Settings** permission. An admin
-  without it is served an error instead of the setting, and the page falls
-  back to showing *Inactive* along with the disabled-system banner — even on
-  a server where the system is switched on. Treat the panel as authoritative
-  only when you are the owner or hold Manage Settings.
+  Everyone who can open the page sees the real state, whether or not they may
+  change it.
 
 ### Roles tab
 
@@ -161,9 +156,9 @@ access to every module regardless of the roles that exist.
   counter between them reads *Page X of Y*, and the buttons appear only when
   there is more than one page.
 - **Who sees what** — the server owner sees every entry for the server. Any
-  other admin sees only the entries recording their own actions. An admin
-  without the **View Audit Log** permission sees the empty state, *No audit
-  log entries yet.*, whether or not the log has entries.
+  other admin sees only the entries recording their own actions, and a line above
+  the table says so. An admin without the **View Audit Log** permission sees
+  *You don't have permission to view this.*
 
 ## Related pages
 

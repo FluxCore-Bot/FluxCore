@@ -10,19 +10,11 @@ pick what a message has to look like (`!rules`, a keyword anywhere in the
 message, a prefix, or a regular expression), write the text or embed that
 answers it, and add up to five role changes to run alongside the reply.
 
-**Read this before you build anything here.** The commands you create are
-stored and the page shows them back to you, but the bot answers none of them
-in Discord today: nothing in the running bot listens to messages on behalf of
-custom commands, so no message triggers a saved command, no reply is sent, no
-trigger message is deleted, and no role is added or removed. Everything below
-describes the page you configure and the trigger rules your entries store —
-not something members can currently set off in chat.
-
 ## Prerequisites
 
 - **The bot is in your server.** Every request from this page for a server the
-  bot has not joined is refused with *Bot is not in this guild*, and the list
-  never loads.
+  bot has not joined is refused, and the dashboard shows *FluxCore isn't in
+  this server* with an **Add FluxCore** button in place of the page.
 - **You can open the dashboard for the server.** Access goes to the server
   owner and to members whose Discord permissions include **Administrator** or
   **Manage Server**. Your authority is re-checked against Discord itself, so
@@ -39,15 +31,11 @@ not something members can currently set off in chat.
   **Commands** entry is shown only to admins holding View Commands, and it
   disappears from the guild sidebar and from the search box you open with ⌘K or
   Ctrl+K (⌘P and Ctrl+P open the same box) at once. Hiding the entry does not
-  close the page: an admin who reaches it by its address anyway, from a
-  bookmark or a shared link, still gets the full page.
-- **An empty list is not proof there are no commands.** Without View
-  Commands, the page loads and reads *No custom commands created yet.* — the
-  same thing a server with no commands shows — and the three cards across the
-  top read 0, 0, and *0 / 50*. Check your permissions before acting on an
-  empty page. The Create Command button is shown to everyone who can reach the
-  page, and pressing through it without Manage Commands fails with an
-  *Insufficient permissions* message.
+  close its address: an admin without View Commands who follows a bookmark or a
+  shared link sees *You don't have permission to view this.*
+- The Create Command button is shown to everyone who can reach the page, and
+  pressing through it without Manage Commands fails with an *Insufficient
+  permissions* message.
 - While the permission system is switched off, every admin with Manage Server
   has full access to the page.
 
@@ -189,9 +177,6 @@ Your saved commands define these rules, in this order, for each message:
 
 Changes you save here take up to a minute to reach the bot, which keeps its
 own copy of your command list and refreshes it once a minute.
-
-As stated at the top of this page, none of these rules fire in Discord today,
-because the running bot registers no message listener for custom commands.
 
 ## Related features
 

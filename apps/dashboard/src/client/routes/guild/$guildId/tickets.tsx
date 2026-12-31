@@ -5,6 +5,7 @@ import { toast } from "sonner";
 import { ApiError } from "../../../shared/lib/client";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
 import { EmptyState } from "../../../shared/components/EmptyState";
+import { LoadError } from "../../../shared/components/LoadError";
 import { PageHeader } from "../../../shared/components/PageHeader";
 import {
   useTickets,
@@ -66,13 +67,13 @@ export function TicketsPage() {
   const closeTicketMutation = useCloseTicket(guildId);
 
   // Panels
-  const { data: panels, isLoading: panelsLoading } = useTicketPanels(guildId);
+  const { data: panels, isLoading: panelsLoading, error: panelsError, refetch: refetchPanels } = useTicketPanels(guildId);
   const createPanel = useCreateTicketPanel(guildId);
   const deletePanel = useDeleteTicketPanel(guildId);
   const sendPanel = useSendTicketPanel(guildId);
 
   // Settings
-  const { data: settings, isLoading: settingsLoading } = useTicketSettings(guildId);
+  const { data: settings, isLoading: settingsLoading, error: settingsError, refetch: refetchSettings } = useTicketSettings(guildId);
   const updateSettings = useUpdateTicketSettings(guildId);
 
   // Panel form state
@@ -194,7 +195,7 @@ export function TicketsPage() {
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-4">
         <StatsCard
           label={t("stats.totalTickets")}
-          value={ticketsLoading ? "..." : ticketData?.total ?? 0}
+          value={ticketsLoading ? "..." : ticketData?.total ?? "\u2014"}
           icon={Ticket}
           accent="primary"
         />
@@ -212,7 +213,7 @@ export function TicketsPage() {
         />
         <StatsCard
           label={t("stats.panels")}
-          value={panelsLoading ? "..." : panels?.length ?? 0}
+          value={panelsLoading ? "..." : panels?.length ?? "\u2014"}
           icon={LayoutGrid}
           accent="secondary"
         />
@@ -362,7 +363,9 @@ export function TicketsPage() {
 
             {panelsLoading ? (
               <TableSkeleton />
-            ) : panels && panels.length > 0 ? (
+            ) : !panels ? (
+              <LoadError error={panelsError} onRetry={() => void refetchPanels()} />
+            ) : panels.length > 0 ? (
               <div className="overflow-x-auto">
                 <Table>
                   <TableHeader>
@@ -427,34 +430,38 @@ export function TicketsPage() {
               />
             )}
 
-            <Separator className="my-6" />
+            {panels && (
+              <>
+                <Separator className="my-6" />
 
-            <h4 className="mb-3 font-label text-sm font-semibold">{t("panelBuilder.create")}</h4>
-            <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
-              <div>
-                <Label htmlFor="panel-name">{t("panelBuilder.title")}</Label>
-                <Input
-                  id="panel-name"
-                  placeholder={t("panelBuilder.title")}
-                  value={newPanelName}
-                  onChange={(e) => setNewPanelName(e.target.value)}
-                  className="w-48"
-                />
-              </div>
-              <div>
-                <Label htmlFor="panel-channel">{t("panelBuilder.channel")}</Label>
-                <DiscordSelect
-                  guildId={guildId}
-                  type="text"
-                  value={newPanelChannel}
-                  onValueChange={setNewPanelChannel}
-                  placeholder={t("panelBuilder.channel")}
-                />
-              </div>
-              <Button onClick={handleCreatePanel} disabled={createPanel.isPending}>
-                {t("panelBuilder.create")}
-              </Button>
-            </div>
+                <h4 className="mb-3 font-label text-sm font-semibold">{t("panelBuilder.create")}</h4>
+                <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
+                  <div>
+                    <Label htmlFor="panel-name">{t("panelBuilder.title")}</Label>
+                    <Input
+                      id="panel-name"
+                      placeholder={t("panelBuilder.title")}
+                      value={newPanelName}
+                      onChange={(e) => setNewPanelName(e.target.value)}
+                      className="w-48"
+                    />
+                  </div>
+                  <div>
+                    <Label htmlFor="panel-channel">{t("panelBuilder.channel")}</Label>
+                    <DiscordSelect
+                      guildId={guildId}
+                      type="text"
+                      value={newPanelChannel}
+                      onValueChange={setNewPanelChannel}
+                      placeholder={t("panelBuilder.channel")}
+                    />
+                  </div>
+                  <Button onClick={handleCreatePanel} disabled={createPanel.isPending}>
+                    {t("panelBuilder.create")}
+                  </Button>
+                </div>
+              </>
+            )}
           </Card>
         </TabsContent>
 
@@ -557,7 +564,9 @@ export function TicketsPage() {
                   {t("common:actions.save")}
                 </Button>
               </div>
-            ) : null}
+            ) : (
+              <LoadError error={settingsError} onRetry={() => void refetchSettings()} />
+            )}
           </Card>
         </TabsContent>
       </Tabs>

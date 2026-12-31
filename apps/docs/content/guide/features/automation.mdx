@@ -49,17 +49,15 @@ Discord with `/actions`.
   is not listed in the sidebar. The rest are refused at the moment you use
   them rather than hidden — the bulk bar still opens when you tick rows, and
   pressing Enable, Disable or Delete there reports a failure instead of
-  acting. Without View Analytics the two analytics cards do not fail visibly —
-  **Executions (7d)** reads 0 and **Success Rate** reads 100%, exactly as a
-  server with no executions would.
+  acting. Without View Analytics, the
+  **Executions (7d)** and **Success Rate** cards show a dash.
 - **The Action System Settings card is reached through a different
   permission.** It sits on the **Settings** page, whose sidebar entry is gated
   on **Manage Settings** in the **Dashboard** permission group — not on the
-  Actions group. The card itself is drawn for anyone who opens that page: an
-  admin without **Manage Settings** from the **Actions** group still sees a
-  filled-in card, showing the values the card starts with — Max Rules 25,
-  Global Enable on, no log channel — rather than the ones saved for the
-  server, and pressing **Save Settings** is refused.
+  Actions group. Reading
+  or changing the card also needs **Manage Settings** from the **Actions**
+  group; without it the page reads
+  *You don't have permission to view this.*
 
 ## Using automation
 

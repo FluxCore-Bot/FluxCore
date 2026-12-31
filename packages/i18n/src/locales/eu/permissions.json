@@ -81,7 +81,8 @@
       "target": "Helburua",
       "timestamp": "Noiz"
     },
-    "noEntries": "Oraindik ez dago auditoretza-erregistro sarrerarik."
+    "noEntries": "Oraindik ez dago auditoretza-erregistro sarrerarik.",
+    "ownOnly": "Zure ekintzak bakarrik erakusten dira. Zerbitzariaren jabeak guztienak ikusten ditu."
   },
   "pagination": {
     "previous": "Aurrekoa",

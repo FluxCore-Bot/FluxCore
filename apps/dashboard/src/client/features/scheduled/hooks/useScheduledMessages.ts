@@ -120,6 +120,7 @@ export function useTestScheduledMessage(guildId: string) {
 export function useCronPreview(guildId: string, cronExpr: string, timezone: string = "UTC") {
   return useQuery<CronPreviewResponse>({
     queryKey: ["guilds", guildId, "cron-preview", cronExpr, timezone],
+    meta: { errors: "self" },
     queryFn: async () => {
       const params = new URLSearchParams({ cronExpr, timezone });
       const data = await apiFetch<unknown>(

@@ -4,6 +4,7 @@ import { toast } from "sonner";
 import { useTranslation } from "react-i18next";
 import { ApiError } from "../../../shared/lib/client";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
+import { LoadError } from "../../../shared/components/LoadError";
 import { PageHeader } from "../../../shared/components/PageHeader";
 import {
   useWarnings,
@@ -60,12 +61,12 @@ export function WarningsPage() {
   const clearUserWarnings = useClearUserWarnings(guildId);
 
   // Punishments data
-  const { data: punishments, isLoading: punishmentsLoading } = useWarnPunishments(guildId);
+  const { data: punishments, isLoading: punishmentsLoading, error: punishmentsError, refetch: refetchPunishments } = useWarnPunishments(guildId);
   const addPunishment = useAddPunishment(guildId);
   const removePunishment = useRemovePunishment(guildId);
 
   // Settings data
-  const { data: settings, isLoading: settingsLoading } = useWarnSettings(guildId);
+  const { data: settings, isLoading: settingsLoading, error: settingsError, refetch: refetchSettings } = useWarnSettings(guildId);
   const updateSettings = useUpdateWarnSettings(guildId);
 
   const [deleteConfirmId, setDeleteConfirmId] = useState<number | null>(null);
@@ -188,19 +189,19 @@ export function WarningsPage() {
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
         <StatsCard
           label={t("stats.totalWarnings")}
-          value={warningsLoading ? "..." : warningsData?.total ?? 0}
+          value={warningsLoading ? "..." : warningsData?.total ?? "\u2014"}
           icon={AlertTriangle}
           accent="primary"
         />
         <StatsCard
           label={t("stats.escalationRules")}
-          value={punishmentsLoading ? "..." : punishments?.length ?? 0}
+          value={punishmentsLoading ? "..." : punishments?.length ?? "\u2014"}
           icon={TrendingUp}
           accent="warning"
         />
         <StatsCard
           label={t("stats.dmOnWarn")}
-          value={settingsLoading ? "..." : settings?.dmOnWarn ? t("common:labels.enabled") : t("common:labels.disabled")}
+          value={settingsLoading ? "..." : !settings ? "\u2014" : settings.dmOnWarn ? t("common:labels.enabled") : t("common:labels.disabled")}
           icon={MessageSquare}
           accent="success"
         />
@@ -335,7 +336,9 @@ export function WarningsPage() {
 
             {punishmentsLoading ? (
               <TableSkeleton columns={4} />
-            ) : punishments && punishments.length > 0 ? (
+            ) : !punishments ? (
+              <LoadError error={punishmentsError} onRetry={() => void refetchPunishments()} />
+            ) : punishments.length > 0 ? (
               <div className="overflow-x-auto">
                 <Table>
                   <TableHeader>
@@ -376,66 +379,70 @@ export function WarningsPage() {
               <p className="mb-4 text-text-muted">{t("escalation.noRules")}</p>
             )}
 
-            <Separator className="my-6" />
+            {punishments && (
+              <>
+                <Separator className="my-6" />
 
-            <h4 className="mb-3 font-label text-sm font-semibold">{t("escalation.addRule")}</h4>
-            <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
-              <div>
-                <Label htmlFor="threshold">{t("escalation.threshold")}</Label>
-                <Input
-                  id="threshold"
-                  type="number"
-                  min={1}
-                  placeholder={t("escalation.thresholdPlaceholder")}
-                  value={newThreshold}
-                  onChange={(e) => {
-                    setNewThreshold(e.target.value);
-                    if (thresholdError) setThresholdError(null);
-                  }}
-                  className="w-24"
-                  aria-invalid={thresholdError ? true : undefined}
-                  aria-describedby={thresholdError ? "threshold-error" : undefined}
-                />
-                {thresholdError && (
-                  <p id="threshold-error" className="mt-1 text-xs text-danger">
-                    {thresholdError}
-                  </p>
-                )}
-              </div>
-              <div>
-                <Label htmlFor="action">{t("escalation.action")}</Label>
-                <Select value={newAction} onValueChange={setNewAction}>
-                  <SelectTrigger className="w-32">
-                    <SelectValue />
-                  </SelectTrigger>
-                  <SelectContent>
-                    <SelectItem value="timeout">{t("escalation.timeout")}</SelectItem>
-                    <SelectItem value="kick">{t("escalation.kick")}</SelectItem>
-                    <SelectItem value="ban">{t("escalation.ban")}</SelectItem>
-                  </SelectContent>
-                </Select>
-              </div>
-              {newAction === "timeout" && (
-                <div>
-                  <Label htmlFor="duration">{t("escalation.durationLabel")}</Label>
-                  <Input
-                    id="duration"
-                    type="number"
-                    min={1}
-                    placeholder={t("escalation.durationPlaceholder")}
-                    value={newDuration}
-                    onChange={(e) => setNewDuration(e.target.value)}
-                    className="w-32"
-                  />
+                <h4 className="mb-3 font-label text-sm font-semibold">{t("escalation.addRule")}</h4>
+                <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
+                  <div>
+                    <Label htmlFor="threshold">{t("escalation.threshold")}</Label>
+                    <Input
+                      id="threshold"
+                      type="number"
+                      min={1}
+                      placeholder={t("escalation.thresholdPlaceholder")}
+                      value={newThreshold}
+                      onChange={(e) => {
+                        setNewThreshold(e.target.value);
+                        if (thresholdError) setThresholdError(null);
+                      }}
+                      className="w-24"
+                      aria-invalid={thresholdError ? true : undefined}
+                      aria-describedby={thresholdError ? "threshold-error" : undefined}
+                    />
+                    {thresholdError && (
+                      <p id="threshold-error" className="mt-1 text-xs text-danger">
+                        {thresholdError}
+                      </p>
+                    )}
+                  </div>
+                  <div>
+                    <Label htmlFor="action">{t("escalation.action")}</Label>
+                    <Select value={newAction} onValueChange={setNewAction}>
+                      <SelectTrigger className="w-32">
+                        <SelectValue />
+                      </SelectTrigger>
+                      <SelectContent>
+                        <SelectItem value="timeout">{t("escalation.timeout")}</SelectItem>
+                        <SelectItem value="kick">{t("escalation.kick")}</SelectItem>
+                        <SelectItem value="ban">{t("escalation.ban")}</SelectItem>
+                      </SelectContent>
+                    </Select>
+                  </div>
+                  {newAction === "timeout" && (
+                    <div>
+                      <Label htmlFor="duration">{t("escalation.durationLabel")}</Label>
+                      <Input
+                        id="duration"
+                        type="number"
+                        min={1}
+                        placeholder={t("escalation.durationPlaceholder")}
+                        value={newDuration}
+                        onChange={(e) => setNewDuration(e.target.value)}
+                        className="w-32"
+                      />
+                    </div>
+                  )}
+                  <Button
+                    onClick={handleAddPunishment}
+                    disabled={addPunishment.isPending}
+                  >
+                    {t("escalation.addButton")}
+                  </Button>
                 </div>
-              )}
-              <Button
-                onClick={handleAddPunishment}
-                disabled={addPunishment.isPending}
-              >
-                {t("escalation.addButton")}
-              </Button>
-            </div>
+              </>
+            )}
           </Card>
         </TabsContent>
 
@@ -503,7 +510,9 @@ export function WarningsPage() {
                   </div>
                 </div>
               </div>
-            ) : null}
+            ) : (
+              <LoadError error={settingsError} onRetry={() => void refetchSettings()} />
+            )}
           </Card>
         </TabsContent>
       </Tabs>

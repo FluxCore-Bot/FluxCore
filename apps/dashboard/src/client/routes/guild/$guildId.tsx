@@ -1,10 +1,46 @@
 import { useEffect } from "react";
-import { Outlet, useParams, useLocation } from "@tanstack/react-router";
+import { Link, Outlet, useParams, useLocation } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { useGuilds } from "../../shared/hooks/useGuilds";
+import { useBotInfo } from "../../shared/hooks/useBotInfo";
+import { ApiError } from "../../shared/lib/client";
+import { isForbidden } from "../../shared/lib/queryErrors";
 import { navItems } from "../../shared/lib/navigation";
+import { EmptyState } from "../../shared/components/EmptyState";
+import { guildInviteUrl } from "../../shared/components/GuildCard";
+import { Alert } from "../../shared/ui/alert";
+import { Button } from "../../shared/ui/button";
+import { usePermissions } from "../../features/permissions/hooks/usePermissions";
 import { Sidebar } from "../../shared/components/Sidebar";
 import { useMobileSidebar } from "../../shared/hooks/useMobileSidebar";
+
+/** The server itself can't be opened, so no page inside it can load either. */
+function ServerUnavailable({ guildId, error }: { guildId: string; error: Error }) {
+  const { t } = useTranslation(["common", "guilds"]);
+  const { data: botInfo } = useBotInfo();
+  const noBot = error instanceof ApiError && error.errorKey === "errors:permissions.botNotInGuild";
+
+  return (
+    <EmptyState
+      icon={noBot ? "dns" : "lock"}
+      title={t(noBot ? "server.noBot" : "server.noAccess")}
+      action={
+        <div className="flex flex-wrap justify-center gap-3">
+          {noBot && botInfo?.inviteUrl && (
+            <Button asChild>
+              <a href={guildInviteUrl(botInfo.inviteUrl, guildId)} target="_blank" rel="noopener noreferrer">
+                {t("guilds:addBot")}
+              </a>
+            </Button>
+          )}
+          <Button variant="outline" asChild>
+            <Link to="/">{t("sidebar.backToServers")}</Link>
+          </Button>
+        </div>
+      }
+    />
+  );
+}
 
 export function GuildLayout() {
   const { guildId } = useParams({ from: "/guild/$guildId" });
@@ -17,7 +53,7 @@ export function GuildLayout() {
   }, [location.pathname, close]);
 
   // "Moderation · Northwind", so staff can tell their tabs apart.
-  const { t } = useTranslation();
+  const { t } = useTranslation(["common", "guilds"]);
   const { data: guilds } = useGuilds();
   const server = guilds?.find((g) => g.id === guildId)?.name;
   const item = navItems.find((i) => location.pathname.startsWith(i.path.replace("$guildId", guildId)));
@@ -28,6 +64,16 @@ export function GuildLayout() {
       document.title = t("brand.dashboard");
     };
   }, [title, t]);
+
+  const { error: permissionsError, refetch, isFetching } = usePermissions(guildId);
+
+  if (permissionsError && isForbidden(permissionsError)) {
+    return (
+      <main id="main-content" tabIndex={-1} className="mx-auto max-w-2xl p-4 focus:outline-none sm:p-6 lg:p-8">
+        <ServerUnavailable guildId={guildId} error={permissionsError} />
+      </main>
+    );
+  }
 
   return (
     <div className="flex min-h-[calc(100vh-56px)]">
@@ -49,6 +95,14 @@ export function GuildLayout() {
         className="w-full min-h-full min-w-0 focus:outline-none lg:ms-60"
       >
         <div className="mx-auto max-w-6xl p-4 sm:p-6 lg:p-8">
+          {permissionsError && (
+            <Alert variant="warning" className="mb-6 flex flex-wrap items-center justify-between gap-3">
+              <p>{t("server.permissionsFailed")}</p>
+              <Button variant="outline" size="sm" onClick={() => void refetch()} disabled={isFetching}>
+                {t("actions.retry")}
+              </Button>
+            </Alert>
+          )}
           <Outlet />
         </div>
       </main>

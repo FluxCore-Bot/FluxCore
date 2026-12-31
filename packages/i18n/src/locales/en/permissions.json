@@ -81,7 +81,8 @@
       "target": "Target",
       "timestamp": "When"
     },
-    "noEntries": "No audit log entries yet."
+    "noEntries": "No audit log entries yet.",
+    "ownOnly": "Showing only your own actions. The server owner sees everyone's."
   },
   "pagination": {
     "previous": "Previous",

@@ -2,6 +2,7 @@ import { useState, useEffect, useMemo } from "react";
 import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
+import { LoadError } from "../../../shared/components/LoadError";
 import { PageHeader } from "../../../shared/components/PageHeader";
 import { PageSkeleton } from "../../../shared/ui/skeletons";
 import { Icon } from "../../../shared/components/Icon";
@@ -38,7 +39,6 @@ import {
   useUpdateDashboardRole,
   useDeleteDashboardRole,
   useCreateRoleFromPreset,
-  useDashboardSettings,
   useUpdateDashboardSettings,
   useDashboardAuditLog,
 } from "../../../features/permissions/hooks/usePermissions";
@@ -53,9 +53,8 @@ import {
 export function PermissionsPage() {
   const { guildId } = useParams({ from: "/guild/$guildId" });
   const { t } = useTranslation("permissions");
-  const { isOwner, isLoading: permLoading } = usePermissions(guildId);
+  const { isOwner, requirePermissions, isLoading: permLoading } = usePermissions(guildId);
   const { data: roles, isLoading: rolesLoading } = useDashboardRoles(guildId);
-  const { data: settings, isLoading: settingsLoading } = useDashboardSettings(guildId);
   const updateSettings = useUpdateDashboardSettings(guildId);
 
   const [selectedRoleId, setSelectedRoleId] = useState<string | null>(null);
@@ -73,9 +72,7 @@ export function PermissionsPage() {
     }
   }, [roles, selectedRoleId]);
 
-  if (permLoading || rolesLoading || settingsLoading) return <PageSkeleton stats={0} tabCount={3} content="form" />;
-
-  const requirePermissions = settings?.requirePermissions ?? false;
+  if (permLoading || rolesLoading) return <PageSkeleton stats={0} tabCount={3} content="form" />;
 
   return (
     <div className="space-y-8">
@@ -96,14 +93,17 @@ export function PermissionsPage() {
           <div>
             <p className="font-medium">{t("permissionSystem.title")}</p>
             <p className="text-sm text-text-muted">
-              {requirePermissions
+              {requirePermissions === undefined
+                ? "\u2014"
+                : requirePermissions
                 ? t("permissionSystem.active")
                 : t("permissionSystem.inactive")}
             </p>
           </div>
           <Switch
-            checked={requirePermissions}
-            disabled={!isOwner || updateSettings.isPending}
+            aria-label={t("permissionSystem.title")}
+            checked={requirePermissions ?? false}
+            disabled={!isOwner || requirePermissions === undefined || updateSettings.isPending}
             onCheckedChange={(checked) => {
               updateSettings.mutate(
                 { requirePermissions: checked },
@@ -122,7 +122,7 @@ export function PermissionsPage() {
         </CardContent>
       </Card>
 
-      {!requirePermissions && (
+      {requirePermissions === false && (
         <div className="rounded-md border border-warning/30 bg-warning/5 px-4 py-3 text-sm text-warning">
           <Icon name="info" size={16} className="me-2 inline-block align-text-bottom" />
           {t("warning.disabled")}
@@ -193,7 +193,7 @@ export function PermissionsPage() {
         </TabsContent>
 
         <TabsContent value="audit" className="mt-6">
-          <AuditLogTab guildId={guildId} />
+          <AuditLogTab guildId={guildId} ownOnly={!isOwner} />
         </TabsContent>
       </Tabs>
 
@@ -538,23 +538,34 @@ function CreateRoleDialog({
 
 // ─── Audit Log Tab ───
 
-function AuditLogTab({ guildId }: { guildId: string }) {
+function AuditLogTab({ guildId, ownOnly }: { guildId: string; ownOnly: boolean }) {
   const { t } = useTranslation("permissions");
   const [page, setPage] = useState(1);
-  const { data, isLoading } = useDashboardAuditLog(guildId, { page, limit: 25 });
+  const { data, isLoading, error, refetch, isFetching } = useDashboardAuditLog(guildId, { page, limit: 25 });
 
   if (isLoading) return <PageSkeleton stats={0} tabCount={3} content="form" />;
 
-  if (!data?.entries.length) {
+  if (!data) {
+    return <LoadError error={error} onRetry={() => void refetch()} isRetrying={isFetching} />;
+  }
+
+  // The server only returns a non-owner's own entries, so the list must say so.
+  const scopeNote = ownOnly && <p className="text-sm text-text-muted">{t("audit.ownOnly")}</p>;
+
+  if (!data.entries.length) {
     return (
-      <div className="flex h-48 items-center justify-center text-sm text-text-muted">
-        {t("audit.noEntries")}
+      <div className="space-y-4">
+        {scopeNote}
+        <div className="flex h-48 items-center justify-center text-sm text-text-muted">
+          {t("audit.noEntries")}
+        </div>
       </div>
     );
   }
 
   return (
     <div className="space-y-4">
+      {scopeNote}
       <div className="overflow-x-auto rounded-md border border-outline-variant/20">
         <Table className="min-w-lg">
           <TableHeader>

@@ -28,6 +28,7 @@ export function useLogEntries(guildId: string, filters: LogFilters = {}) {
 
   return useQuery<LogEntryListResponse>({
     queryKey: ["guilds", guildId, "log-entries", filters],
+    meta: { errors: "self" },
     queryFn: async () => {
       const data = await apiFetch<unknown>(
         `/api/guilds/${guildId}/logs${queryString ? `?${queryString}` : ""}`,
@@ -40,6 +41,7 @@ export function useLogEntries(guildId: string, filters: LogFilters = {}) {
 export function useLogConfig(guildId: string) {
   return useQuery<LogConfigResponse>({
     queryKey: ["guilds", guildId, "log-config"],
+    meta: { errors: "self" },
     queryFn: async () => {
       const data = await apiFetch<unknown>(
         `/api/guilds/${guildId}/log-config`,

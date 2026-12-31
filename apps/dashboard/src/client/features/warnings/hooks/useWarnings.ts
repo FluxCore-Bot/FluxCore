@@ -1,5 +1,6 @@
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { apiFetch } from "../../../shared/lib/client";
+import { shouldShowPageError } from "../../../shared/lib/queryErrors";
 import {
   WarningListSchema,
   WarnPunishmentListSchema,
@@ -15,9 +16,15 @@ interface WarningsFilters {
   limit?: number;
 }
 
-export function useWarnings(guildId: string, filters: WarningsFilters = {}) {
+/** Pass `throwOnError: false` where a failure must not replace the page. */
+export function useWarnings(
+  guildId: string,
+  filters: WarningsFilters = {},
+  throwOnError?: false,
+) {
   return useQuery<{ warnings: Warning[]; total: number }>({
     queryKey: ["guilds", guildId, "warnings", filters],
+    throwOnError: throwOnError ?? shouldShowPageError,
     queryFn: async () => {
       const params = new URLSearchParams();
       if (filters.userId) params.set("userId", filters.userId);
@@ -84,6 +91,7 @@ export function useClearUserWarnings(guildId: string) {
 export function useWarnPunishments(guildId: string) {
   return useQuery<WarnPunishment[]>({
     queryKey: ["guilds", guildId, "warn-punishments"],
+    meta: { errors: "section" },
     queryFn: async () => {
       const data = await apiFetch<unknown>(
         `/api/guilds/${guildId}/warn-punishments`,
@@ -129,6 +137,7 @@ export function useRemovePunishment(guildId: string) {
 export function useWarnSettings(guildId: string) {
   return useQuery<WarnSettings>({
     queryKey: ["guilds", guildId, "warn-settings"],
+    meta: { errors: "section" },
     queryFn: async () => {
       const data = await apiFetch<unknown>(
         `/api/guilds/${guildId}/warn-settings`,

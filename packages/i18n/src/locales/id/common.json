@@ -204,5 +204,15 @@
     "more": "{{total}} lainnya",
     "empty": "Tidak ada hasil untuk \"{{query}}\"",
     "resultCount": "{{total}} hasil"
+  },
+  "load": {
+    "title": "Ini tidak dapat dimuat",
+    "desc": "Ini tidak berarti kosong. Periksa koneksi Anda dan coba lagi.",
+    "noAccess": "Anda tidak memiliki izin untuk melihat ini."
+  },
+  "server": {
+    "noBot": "FluxCore tidak ada di server ini",
+    "noAccess": "Anda tidak dapat membuka server ini",
+    "permissionsFailed": "Izin Anda tidak dapat diperiksa, jadi beberapa halaman mungkin tidak terbuka."
   }
 }

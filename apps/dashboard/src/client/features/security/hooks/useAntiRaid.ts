@@ -65,6 +65,7 @@ export function useUpdateAntiRaidConfig(guildId: string) {
 export function useRaidEvents(guildId: string, page: number = 1) {
   return useQuery<RaidEventsResponse>({
     queryKey: ["guilds", guildId, "raid-events", page],
+    meta: { errors: "section" },
     queryFn: async () => {
       return apiFetch<RaidEventsResponse>(
         `/api/guilds/${guildId}/raid-events?page=${page}`,

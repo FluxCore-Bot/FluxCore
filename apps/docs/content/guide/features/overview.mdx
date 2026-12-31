@@ -39,12 +39,10 @@ reading of what your automation rules have already done.
   roles they are assigned individually), or through a grant made to that member
   individually. While the switch is off, every admin has full access and this
   permission does not apply.
-- **Without a grant covering View Analytics, the page never finishes loading.**
-  The **Overview**
-  sidebar entry is not gated on any permission, so it is listed for everyone
-  who can open the server — but the request behind it is refused, and the page
-  keeps showing its loading placeholders instead of figures or an error
-  message.
+- **Without a grant covering View Analytics, the page can't be read.** The
+  **Overview** sidebar entry is not gated on any permission, so it is listed for
+  everyone who can open the server, but the page reads
+  *You don't have permission to view this.*
 - **There must be automation rules for the page to have anything to report.**
   On a server with no rules and no execution history, the counts read 0,
   Success Rate reads 100%, the Top Events chart reads *No event data yet*, and

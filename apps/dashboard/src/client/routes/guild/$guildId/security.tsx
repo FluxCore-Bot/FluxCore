@@ -3,6 +3,7 @@ import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
 import { ApiError } from "../../../shared/lib/client";
+import { LoadError } from "../../../shared/components/LoadError";
 import { PageHeader } from "../../../shared/components/PageHeader";
 import {
   useAntiRaidConfig,
@@ -128,7 +129,12 @@ export function SecurityPage() {
   const { data: config, isLoading } = useAntiRaidConfig(guildId);
   const updateConfig = useUpdateAntiRaidConfig(guildId);
   const [eventsPage, setEventsPage] = useState(1);
-  const { data: eventsData, isLoading: eventsLoading } = useRaidEvents(guildId, eventsPage);
+  const {
+    data: eventsData,
+    isLoading: eventsLoading,
+    error: eventsError,
+    refetch: refetchEvents,
+  } = useRaidEvents(guildId, eventsPage);
 
   // Local form state
   const [enabled, setEnabled] = useState(false);
@@ -408,7 +414,9 @@ export function SecurityPage() {
 
             {eventsLoading ? (
               <TableSkeleton columns={2} />
-            ) : eventsData && eventsData.events.length > 0 ? (
+            ) : !eventsData ? (
+              <LoadError error={eventsError} onRetry={() => void refetchEvents()} />
+            ) : eventsData.events.length > 0 ? (
               <div className="space-y-2">
                 {eventsData.events.map((event) => (
                   <RaidEventRow key={event.id} event={event} t={t} />

@@ -81,7 +81,8 @@
       "target": "Target",
       "timestamp": "When"
     },
-    "noEntries": "No audit log entries yet."
+    "noEntries": "No audit log entries yet.",
+    "ownOnly": "Csak a saját műveleteid láthatók. A szerver tulajdonosa mindenkiét látja."
   },
   "pagination": {
     "previous": "Previous",

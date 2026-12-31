@@ -81,7 +81,8 @@
       "target": "对象",
       "timestamp": "时间"
     },
-    "noEntries": "暂无审计日志。"
+    "noEntries": "暂无审计日志。",
+    "ownOnly": "仅显示您自己的操作。服务器所有者可以看到所有人的操作。"
   },
   "pagination": {
     "previous": "上一页",

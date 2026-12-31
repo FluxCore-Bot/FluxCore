@@ -204,5 +204,15 @@
     "more": "Veel {{total}}",
     "empty": "Päringule „{{query}}“ ei leitud tulemusi",
     "resultCount": "Tulemusi: {{total}}"
+  },
+  "load": {
+    "title": "Seda ei õnnestunud laadida",
+    "desc": "See ei tähenda, et see on tühi. Kontrolli ühendust ja proovi uuesti.",
+    "noAccess": "Sul pole õigust seda vaadata."
+  },
+  "server": {
+    "noBot": "FluxCore ei ole selles serveris",
+    "noAccess": "Sa ei saa seda serverit avada",
+    "permissionsFailed": "Sinu õigusi ei õnnestunud kontrollida, seega ei pruugi mõned lehed avaneda."
   }
 }

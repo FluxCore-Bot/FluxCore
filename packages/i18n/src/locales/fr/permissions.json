@@ -81,7 +81,8 @@
       "target": "Cible",
       "timestamp": "Quand"
     },
-    "noEntries": "Aucune entree dans le journal d'audit pour l'instant."
+    "noEntries": "Aucune entree dans le journal d'audit pour l'instant.",
+    "ownOnly": "Seules vos propres actions sont affichées. Le propriétaire du serveur voit celles de tous."
   },
   "pagination": {
     "previous": "Precedent",

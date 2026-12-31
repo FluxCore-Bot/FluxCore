@@ -39,15 +39,9 @@ everyone on a leaderboard readable in Discord and in the dashboard.
   disappears from two places at once: the guild sidebar, and the search box
   you open with ⌘K or Ctrl+K (⌘P and Ctrl+P open the same box). Hiding the
   entry does not close the page, though — an admin who reaches it by its
-  address anyway, from a bookmark or a shared link, still gets the page and
-  its five tabs rather than a refusal. What a
-  missing permission actually produces is an empty tab, not a message
-  saying you lack it: the Leaderboard tab reads *No members have earned XP
-  yet.*, the Role Rewards tab reads *No role rewards configured.*, the
-  Settings tab shows its heading with no controls under it, and the
-  **System Status** card reads *Disabled* whatever your server is really
-  set to. Read an empty tab as "not shown to me," never as "nothing is
-  configured" — and check your permissions before acting on it. Changing
+  address anyway, from a bookmark or a shared link, sees
+  *You don't have permission to view this.* A tab whose permission you lack shows that
+  same message, and its card at the top of the page shows a dash. Changing
   something you lack the permission for fails with an *Insufficient
   permissions* message. While the Permission System panel reads *Inactive —
   all admins with MANAGE_GUILD have full access.*, every admin with Manage
@@ -175,8 +169,7 @@ their record and stays counted. So this number only ever grows, and can sit
 above the number of current members with XP to their name.
 **Role Rewards** counts the rewards configured on the Role Rewards tab.
 **System Status** reads *Enabled* or *Disabled* to match the Enable Leveling
-switch — and, as noted in the Prerequisites, also reads *Disabled* whenever
-the page could not load your settings.
+switch, or a dash when you are not allowed to read the settings.
 
 ### Leaderboard tab
 

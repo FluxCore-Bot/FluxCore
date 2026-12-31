@@ -48,9 +48,9 @@ vi.mock("@fluxcore/systems/actions/persistence", () => ({
 }));
 
 vi.mock("@fluxcore/systems/actions/config", () => ({
-  getGuildSettingsOrDefault: vi
+  fetchGuildSettings: vi
     .fn()
-    .mockReturnValue({ maxRules: 25, globalEnabled: true, logChannelId: null }),
+    .mockResolvedValue({ maxRules: 25, globalEnabled: true, logChannelId: null }),
   setGuildSettings: vi.fn().mockResolvedValue(undefined),
 }));
 

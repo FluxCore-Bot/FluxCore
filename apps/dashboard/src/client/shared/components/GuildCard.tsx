@@ -2,42 +2,16 @@ import { Link } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { Card } from "../ui/card";
 import { Badge } from "../ui/badge";
+import { GuildIcon } from "./GuildIcon";
 import { Icon } from "./Icon";
 import type { Guild } from "../lib/schemas";
-
-function guildIconUrl(guild: Guild): string | null {
-  if (!guild.icon) return null;
-  return `https://cdn.discordapp.com/icons/${guild.id}/${guild.icon}.png?size=128`;
-}
 
 /**
  * Scope the generic bot-invite URL to one guild, so Discord opens with that
  * server already selected instead of making the user find it again.
  */
-function guildInviteUrl(inviteUrl: string, guildId: string): string {
+export function guildInviteUrl(inviteUrl: string, guildId: string): string {
   return `${inviteUrl}&guild_id=${guildId}&disable_guild_select=true`;
-}
-
-function GuildIcon({ guild, dimmed }: { guild: Guild; dimmed: boolean }) {
-  const className = dimmed ? "opacity-50" : "";
-
-  if (guild.icon) {
-    return (
-      <img
-        src={guildIconUrl(guild)!}
-        alt=""
-        className={`h-16 w-16 rounded-xl border border-outline-variant/10 object-cover shadow-lg ${className}`}
-      />
-    );
-  }
-
-  return (
-    <div
-      className={`flex h-16 w-16 items-center justify-center rounded-xl border border-outline-variant/10 bg-surface-hover text-2xl font-bold text-secondary ${className}`}
-    >
-      {guild.name.charAt(0)}
-    </div>
-  );
 }
 
 /**
@@ -57,7 +31,7 @@ function UninstalledGuildCard({
   const body = (
     <Card className="group relative h-full border border-dashed border-outline-variant/25 p-5 transition-all duration-300 hover:border-accent/40">
       <div className="mb-4">
-        <GuildIcon guild={guild} dimmed />
+        <GuildIcon guild={guild} className="h-16 w-16 rounded-xl text-2xl opacity-50 shadow-lg" />
       </div>
       <h3 className="text-lg font-bold tracking-tight text-text-muted transition-colors group-hover:text-accent">
         {guild.name}
@@ -117,7 +91,7 @@ export function GuildCard({
     >
       <Card className="group relative h-full border border-transparent p-5 transition-all duration-300 hover:border-outline-variant/20">
         <div className="mb-4">
-          <GuildIcon guild={guild} dimmed={false} />
+          <GuildIcon guild={guild} className="h-16 w-16 rounded-xl text-2xl shadow-lg" />
         </div>
         <h3 className="text-lg font-bold tracking-tight text-text transition-colors group-hover:text-accent">
           {guild.name}

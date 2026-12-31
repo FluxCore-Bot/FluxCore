@@ -5,6 +5,7 @@ import { GuildListSchema, type Guild } from "../lib/schemas";
 export function useGuilds(enabled = true) {
   return useQuery<Guild[]>({
     queryKey: ["guilds"],
+    meta: { errors: "self" },
     queryFn: async () => {
       const data = await apiFetch<unknown>("/api/guilds");
       return GuildListSchema.parse(data);

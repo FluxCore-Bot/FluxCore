@@ -204,5 +204,15 @@
     "more": "Još {{total}}",
     "empty": "Nema rezultata za „{{query}}”",
     "resultCount": "Rezultati: {{total}}"
+  },
+  "load": {
+    "title": "Ovo se nije moglo učitati",
+    "desc": "To ne znači da je prazno. Provjerite vezu i pokušajte ponovo.",
+    "noAccess": "Nemate dopuštenje za pregled ovoga."
+  },
+  "server": {
+    "noBot": "FluxCore nije na ovom poslužitelju",
+    "noAccess": "Ne možete otvoriti ovaj poslužitelj",
+    "permissionsFailed": "Vaša dopuštenja nije bilo moguće provjeriti pa se neke stranice možda neće otvoriti."
   }
 }

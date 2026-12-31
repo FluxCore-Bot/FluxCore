@@ -204,5 +204,15 @@
     "more": "Vēl {{total}}",
     "empty": "Nav rezultātu vaicājumam “{{query}}”",
     "resultCount": "Rezultāti: {{total}}"
+  },
+  "load": {
+    "title": "Neizdevās ielādēt",
+    "desc": "Tas nenozīmē, ka šeit ir tukšs. Pārbaudiet savienojumu un mēģiniet vēlreiz.",
+    "noAccess": "Jums nav atļaujas to skatīt."
+  },
+  "server": {
+    "noBot": "FluxCore nav šajā serverī",
+    "noAccess": "Jūs nevarat atvērt šo serveri",
+    "permissionsFailed": "Neizdevās pārbaudīt jūsu atļaujas, tāpēc dažas lapas var neatvērties."
   }
 }

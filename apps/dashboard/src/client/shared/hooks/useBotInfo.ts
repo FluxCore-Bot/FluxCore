@@ -11,6 +11,7 @@ interface BotInfo {
 export function useBotInfo() {
   return useQuery<BotInfo>({
     queryKey: ["bot-info"],
+    meta: { errors: "self" },
     queryFn: async () => {
       const res = await fetch("/api/bot-info");
       return res.json();

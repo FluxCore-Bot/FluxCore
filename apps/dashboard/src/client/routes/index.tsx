@@ -6,6 +6,7 @@ import { useBotInfo } from "../shared/hooks/useBotInfo";
 import { GuildCard } from "../shared/components/GuildCard";
 import { GuildSearch, filterGuilds } from "../shared/components/GuildSearch";
 import { EmptyState } from "../shared/components/EmptyState";
+import { LoadError } from "../shared/components/LoadError";
 import { Icon } from "../shared/components/Icon";
 import { LandingPage } from "../features/landing/LandingPage";
 import { CardGridSkeleton } from "../shared/ui/skeletons";
@@ -45,8 +46,20 @@ function RefreshServersButton({
 
 export function IndexPage() {
   const { t } = useTranslation("guilds");
-  const { data: user, isLoading: authLoading } = useAuth();
-  const { data: guilds, isLoading: guildsLoading } = useGuilds(!!user);
+  const {
+    data: user,
+    isLoading: authLoading,
+    error: authError,
+    refetch: refetchAuth,
+    isFetching: authFetching,
+  } = useAuth();
+  const {
+    data: guilds,
+    isLoading: guildsLoading,
+    error: guildsError,
+    refetch: refetchGuilds,
+    isFetching: guildsFetching,
+  } = useGuilds(!!user);
   const refreshGuilds = useRefreshGuilds();
   const { data: botInfo } = useBotInfo();
   const [query, setQuery] = useState("");
@@ -60,6 +73,15 @@ export function IndexPage() {
     return (
       <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12">
         <CardGridSkeleton cards={6} />
+      </div>
+    );
+  }
+
+  // `null` means signed out; `undefined` means we could not find out.
+  if (user === undefined) {
+    return (
+      <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12">
+        <LoadError error={authError} onRetry={() => void refetchAuth()} isRetrying={authFetching} />
       </div>
     );
   }
@@ -78,7 +100,16 @@ export function IndexPage() {
     );
   }
 
-  if (!guilds || guilds.length === 0) {
+  if (!guilds) {
+    return (
+      <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12">
+        <h1 className="mb-8 text-4xl font-semibold tracking-tight">{t("title")}</h1>
+        <LoadError error={guildsError} onRetry={() => void refetchGuilds()} isRetrying={guildsFetching} />
+      </div>
+    );
+  }
+
+  if (guilds.length === 0) {
     return (
       <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12">
         <div className="mb-2 flex items-start justify-between gap-4">

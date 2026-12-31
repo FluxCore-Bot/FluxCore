@@ -81,7 +81,8 @@
       "target": "Sihtmärk",
       "timestamp": "Millal"
     },
-    "noEntries": "Auditilogi kirjeid pole veel."
+    "noEntries": "Auditilogi kirjeid pole veel.",
+    "ownOnly": "Näidatakse ainult sinu tegevusi. Serveri omanik näeb kõigi omi."
   },
   "pagination": {
     "previous": "Eelmine",

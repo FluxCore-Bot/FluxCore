@@ -50,6 +50,7 @@ export function useSetUserXp(guildId: string) {
 export function useLevelSettings(guildId: string) {
   return useQuery<LevelSettings>({
     queryKey: ["guilds", guildId, "level-settings"],
+    meta: { errors: "section" },
     queryFn: async () => {
       const data = await apiFetch<unknown>(
         `/api/guilds/${guildId}/level-settings`,
@@ -79,6 +80,7 @@ export function useUpdateLevelSettings(guildId: string) {
 export function useLevelRewards(guildId: string) {
   return useQuery<LevelReward[]>({
     queryKey: ["guilds", guildId, "level-rewards"],
+    meta: { errors: "section" },
     queryFn: async () => {
       const data = await apiFetch<unknown>(
         `/api/guilds/${guildId}/level-rewards`,

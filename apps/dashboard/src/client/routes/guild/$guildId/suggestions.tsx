@@ -5,6 +5,7 @@ import { toast } from "sonner";
 import { ApiError } from "../../../shared/lib/client";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
 import { EmptyState } from "../../../shared/components/EmptyState";
+import { LoadError } from "../../../shared/components/LoadError";
 import { PageHeader } from "../../../shared/components/PageHeader";
 import {
   useSuggestions,
@@ -78,7 +79,7 @@ export function SuggestionsPage() {
   });
 
   // Settings
-  const { data: settings, isLoading: settingsLoading } = useSuggestionSettings(guildId);
+  const { data: settings, isLoading: settingsLoading, error: settingsError, refetch: refetchSettings } = useSuggestionSettings(guildId);
   const updateSettings = useUpdateSuggestionSettings(guildId);
 
   // Actions
@@ -171,19 +172,19 @@ export function SuggestionsPage() {
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
         <StatsCard
           label={t("stats.totalSuggestions")}
-          value={suggestionsLoading ? "..." : suggestionsData?.total ?? 0}
+          value={suggestionsLoading ? "..." : suggestionsData?.total ?? "\u2014"}
           icon={MessageSquare}
           accent="primary"
         />
         <StatsCard
           label={t("stats.systemStatus")}
-          value={settingsLoading ? "..." : settings?.enabled ? t("common:labels.enabled") : t("common:labels.disabled")}
+          value={settingsLoading ? "..." : !settings ? "\u2014" : settings.enabled ? t("common:labels.enabled") : t("common:labels.disabled")}
           icon={Power}
           accent={settings?.enabled ? "success" : "danger"}
         />
         <StatsCard
           label={t("common:labels.channel")}
-          value={settingsLoading ? "..." : settings?.channelId ? t("stats.channel.configured") : t("stats.channel.notSet")}
+          value={settingsLoading ? "..." : !settings ? "\u2014" : settings.channelId ? t("stats.channel.configured") : t("stats.channel.notSet")}
           icon={Hash}
           accent={settings?.channelId ? "info" : "warning"}
         />
@@ -444,7 +445,9 @@ export function SuggestionsPage() {
                   />
                 </div>
               </div>
-            ) : null}
+            ) : (
+              <LoadError error={settingsError} onRetry={() => void refetchSettings()} />
+            )}
           </Card>
         </TabsContent>
       </Tabs>

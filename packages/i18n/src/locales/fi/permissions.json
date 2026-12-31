@@ -81,7 +81,8 @@
       "target": "Kohde",
       "timestamp": "Milloin"
     },
-    "noEntries": "Ei tarkastuslokimerkintöjä vielä."
+    "noEntries": "Ei tarkastuslokimerkintöjä vielä.",
+    "ownOnly": "Näytetään vain omat toimintosi. Palvelimen omistaja näkee kaikkien."
   },
   "pagination": {
     "previous": "Edellinen",

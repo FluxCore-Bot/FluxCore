@@ -204,5 +204,15 @@
     "more": "{{total}} til",
     "empty": "Ingen resultater for «{{query}}»",
     "resultCount": "{{total}} resultater"
+  },
+  "load": {
+    "title": "Dette kunne ikke lastes inn",
+    "desc": "Det betyr ikke at det er tomt. Sjekk tilkoblingen og prøv igjen.",
+    "noAccess": "Du har ikke tillatelse til å se dette."
+  },
+  "server": {
+    "noBot": "FluxCore er ikke på denne serveren",
+    "noAccess": "Du kan ikke åpne denne serveren",
+    "permissionsFailed": "Tillatelsene dine kunne ikke kontrolleres, så noen sider åpnes kanskje ikke."
   }
 }

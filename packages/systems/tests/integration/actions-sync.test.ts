@@ -8,7 +8,7 @@
 
 import { describe, it, expect, beforeAll, beforeEach, afterAll } from "vitest";
 import { setupTestDatabase, cleanTestData, teardownTestDatabase } from "../helpers/db.js";
-import { createActionRule } from "../helpers/factories.js";
+import { createActionGuildSettings, createActionRule } from "../helpers/factories.js";
 import {
   loadAllRules,
   getRulesForEvent,
@@ -19,6 +19,7 @@ import {
   removeRuleFromCache,
   updateRuleInCache,
 } from "../../src/actions/cache.js";
+import { fetchGuildSettings, getGuildSettingsOrDefault } from "../../src/actions/config.js";
 import { rowToRule, createRule, updateRule, deleteRule } from "../../src/actions/persistence.js";
 
 const GUILD_ID = "test-guild-1";
@@ -241,5 +242,14 @@ describe("Actions sync: dashboard → bot cache", () => {
       expect(cached[0].actions[0].roleId).toBe("role-1");
       expect(cached[0].conditions.roleIds).toEqual(["role-vip"]);
     });
+  });
+
+  it("reads saved settings without the bot's cache, which the dashboard never fills", async () => {
+    const saved = { maxRules: 60, globalEnabled: false, logChannelId: "chan-1" };
+    await createActionGuildSettings({ guildId: GUILD_ID, ...saved });
+
+    expect(getGuildSettingsOrDefault(GUILD_ID).maxRules).not.toBe(60);
+    expect(await fetchGuildSettings(GUILD_ID)).toEqual(saved);
+    expect(await fetchGuildSettings(GUILD_ID_2)).toMatchObject({ globalEnabled: true });
   });
 });

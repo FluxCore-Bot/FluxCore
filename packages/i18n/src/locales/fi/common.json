@@ -204,5 +204,15 @@
     "more": "{{total}} lisää",
     "empty": "Ei tuloksia haulle ”{{query}}”",
     "resultCount": "Tuloksia: {{total}}"
+  },
+  "load": {
+    "title": "Tätä ei voitu ladata",
+    "desc": "Tämä ei tarkoita, että se on tyhjä. Tarkista yhteytesi ja yritä uudelleen.",
+    "noAccess": "Sinulla ei ole oikeutta nähdä tätä."
+  },
+  "server": {
+    "noBot": "FluxCore ei ole tällä palvelimella",
+    "noAccess": "Et voi avata tätä palvelinta",
+    "permissionsFailed": "Oikeuksiasi ei voitu tarkistaa, joten kaikki sivut eivät ehkä avaudu."
   }
 }

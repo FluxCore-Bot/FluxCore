@@ -4,6 +4,7 @@ import { useParams } from "@tanstack/react-router";
 import { CheckCircle, XCircle, List } from "lucide-react";
 import { useLogs } from "../hooks/useLogs";
 import { useConstants } from "../../../shared/hooks/useConstants";
+import { LoadError } from "../../../shared/components/LoadError";
 import { Icon } from "../../../shared/components/Icon";
 import { Input } from "../../../shared/ui/input";
 import { Badge } from "../../../shared/ui/badge";
@@ -31,7 +32,7 @@ export function LogsTable() {
   const [ruleFilter, setRuleFilter] = useState("");
   const [dateRange, setDateRange] = useState("7d");
   const [page, setPage] = useState(1);
-  const { data: logs, isLoading } = useLogs(guildId, ruleFilter || undefined);
+  const { data: logs, isLoading, error, refetch, isFetching } = useLogs(guildId, ruleFilter || undefined);
 
   const filteredLogs = useMemo(() => {
     if (!logs) return [];
@@ -55,6 +56,9 @@ export function LogsTable() {
   const successRate = totalLogs > 0 ? ((successCount / totalLogs) * 100).toFixed(1) : "—";
 
   if (isLoading) return <TableSkeleton rows={8} />;
+  if (!logs) {
+    return <LoadError error={error} onRetry={() => void refetch()} isRetrying={isFetching} />;
+  }
 
   return (
     <div className="space-y-5">

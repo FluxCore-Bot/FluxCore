@@ -27,6 +27,8 @@ vi.mock("../../../../src/client/features/warnings/hooks/useWarnings", () => {
   };
 });
 
+vi.mock("../../../../src/client/shared/components/LoadError", () => ({ LoadError: () => null }));
+
 import { WarningsPage } from "../../../../src/client/routes/guild/$guildId/warnings";
 
 beforeAll(() => {

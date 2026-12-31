@@ -81,7 +81,8 @@
       "target": "對象",
       "timestamp": "時間"
     },
-    "noEntries": "尚無稽核日誌。"
+    "noEntries": "尚無稽核日誌。",
+    "ownOnly": "僅顯示您自己的操作。伺服器擁有者可以看到所有人的操作。"
   },
   "pagination": {
     "previous": "上一頁",

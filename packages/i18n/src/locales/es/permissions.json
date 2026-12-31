@@ -81,7 +81,8 @@
       "target": "Objetivo",
       "timestamp": "Cuando"
     },
-    "noEntries": "Aun no hay entradas en el registro de auditoria."
+    "noEntries": "Aun no hay entradas en el registro de auditoria.",
+    "ownOnly": "Solo se muestran tus acciones. El propietario del servidor ve las de todos."
   },
   "pagination": {
     "previous": "Anterior",
