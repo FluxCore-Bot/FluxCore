@@ -74,9 +74,9 @@ These features are handled well enough by Discord's built-in tools. No bot imple
 
 | Module | Spec | Status | Priority |
 |--------|------|--------|----------|
-| Welcome & Farewell | [welcome-farewell.md](features/welcome-farewell.md) | Not Started | P0 |
-| Reaction/Button/Dropdown Roles | [reaction-roles.md](features/reaction-roles.md) | Not Started | P0 |
-| Leveling / XP System | [leveling.md](features/leveling.md) | Not Started | P1 |
+| Welcome & Farewell | [welcome-farewell.md](features/welcome-farewell.md) | ✅ Done | P0 |
+| Reaction/Button/Dropdown Roles | [reaction-roles.md](features/reaction-roles.md) | ✅ Done | P0 |
+| Leveling / XP System | [leveling.md](features/leveling.md) | ✅ Done | P1 |
 
 **Why second:** Welcome messages are the first impression. Reaction roles let members self-organize. Leveling drives long-term engagement.
 
@@ -87,10 +87,10 @@ These features are handled well enough by Discord's built-in tools. No bot imple
 
 | Module | Spec | Status | Priority |
 |--------|------|--------|----------|
-| Ticket System | [tickets.md](features/tickets.md) | Not Started | P1 |
-| Suggestions | [suggestions.md](features/suggestions.md) | Not Started | P2 |
-| Starboard | [starboard.md](features/starboard.md) | Not Started | P2 |
-| Giveaways | [giveaways.md](features/giveaways.md) | Not Started | P2 |
+| Ticket System | [tickets.md](features/tickets.md) | ✅ Done | P1 |
+| Suggestions | [suggestions.md](features/suggestions.md) | ✅ Done | P2 |
+| Starboard | [starboard.md](features/starboard.md) | ✅ Done | P2 |
+| Giveaways | [giveaways.md](features/giveaways.md) | ✅ Done | P2 |
 
 ### Phase 4 — Automation & Protection
 
@@ -99,9 +99,9 @@ These features are handled well enough by Discord's built-in tools. No bot imple
 
 | Module | Spec | Status | Priority |
 |--------|------|--------|----------|
-| Anti-Raid | [anti-raid.md](features/anti-raid.md) | Not Started | P1 |
-| Custom Commands / Auto-Responder | [custom-commands.md](features/custom-commands.md) | Not Started | P2 |
-| Scheduled Messages | [scheduled-messages.md](features/scheduled-messages.md) | Not Started | P2 |
+| Anti-Raid | [anti-raid.md](features/anti-raid.md) | ✅ Done | P1 |
+| Custom Commands / Auto-Responder | [custom-commands.md](features/custom-commands.md) | ✅ Done | P2 |
+| Scheduled Messages | [scheduled-messages.md](features/scheduled-messages.md) | ✅ Done | P2 |
 
 ### Phase 5 — Economy (Scheduled)
 
@@ -128,13 +128,13 @@ These features are handled well enough by Discord's built-in tools. No bot imple
 ### API Conventions
 
 - Routes: `GET/POST/PUT/DELETE /api/guilds/:guildId/{feature}/{resource}`
-- Middleware: `[requireAuth, requireGuildAdmin]` on all guild routes
+- Middleware: `[requireAuth, requireGuildAccess, requirePermission("{module}.{resource}.{action}")]` on guild routes
 - Validation: helper function returns `string | null`, early return with `reply.code(400)`
 - Response: `reply.send(data)` for 200, `reply.code(201).send(data)` for creates
 
 ### Bot Command Conventions
 
-- One file per command in `apps/bot/src/commands/{category}/`
+- One file per command in `apps/bot/src/features/{feature}/commands/`
 - Export `const command: Command = { data, category, cooldown, execute }`
 - Use `SlashCommandBuilder` with `setDefaultMemberPermissions`
 - Error handling: `try/catch` → `errorEmbed` → `interaction.editReply`
@@ -143,7 +143,7 @@ These features are handled well enough by Discord's built-in tools. No bot imple
 ### Dashboard Page Conventions
 
 - File: `apps/dashboard/src/client/routes/guild/$guildId/{feature}.tsx`
-- Data: TanStack Query hooks in `lib/hooks/use{Feature}.ts`
+- Data: TanStack Query hooks in `apps/dashboard/src/client/features/{feature}/hooks/`
 - State: `useState` for local, `useMemo` for derived
 - Mutations: `useCreate{Resource}`, `useUpdate{Resource}`, `useDelete{Resource}`
 - Notifications: `toast.success()` / `toast.error()` via `sonner`
@@ -180,9 +180,9 @@ These features are handled well enough by Discord's built-in tools. No bot imple
 
 | Phase | Features | Complete | Status |
 |-------|----------|----------|--------|
-| Phase 1 | 3 | 0/3 | Not Started |
-| Phase 2 | 3 | 0/3 | Not Started |
-| Phase 3 | 4 | 0/4 | Not Started |
-| Phase 4 | 3 | 0/3 | Not Started |
+| Phase 1 | 3 | 3/3 | ✅ Done |
+| Phase 2 | 3 | 3/3 | ✅ Done |
+| Phase 3 | 4 | 4/4 | ✅ Done |
+| Phase 4 | 3 | 3/3 | ✅ Done |
 | Phase 5 | 1 | 0/1 | Scheduled |
-| **Total** | **14** | **0/14** | |
+| **Total** | **14** | **13/14** | |

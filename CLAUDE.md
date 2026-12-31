@@ -15,7 +15,7 @@ packages/config/   → Environment & configuration
 packages/types/    → Shared TypeScript interfaces
 packages/utils/    → Logger, embeds, permissions, time helpers
 packages/database/ → Prisma 7 ORM + PostgreSQL 18
-packages/systems/  → Shared stateful systems (actions, tempVoice)
+packages/systems/  → Systems shared by bot and dashboard, one folder per module
 ```
 
 **Orchestration:** Turborepo 2.5 for task running and caching.
@@ -44,11 +44,11 @@ pnpm deploy:commands  # Register Discord slash commands
 
 ## Key Patterns
 
-- **Commands** live in `apps/bot/src/commands/<module>/` — one file per command
+- **Commands** live in `apps/bot/src/features/<module>/commands/` — one file per command
 - **Events** live in `apps/bot/src/events/` — one file per gateway event
-- **Dashboard routes** live in `apps/dashboard/src/server/routes/`
-- **Dashboard pages** live in `apps/dashboard/src/client/pages/`
-- **Systems** (tempVoice, actions) live in `packages/systems/src/`
+- **Dashboard routes** live in `apps/dashboard/src/server/features/<module>/routes.ts`
+- **Dashboard pages** live in `apps/dashboard/src/client/routes/guild/$guildId/<module>.tsx`; their components and hooks in `apps/dashboard/src/client/features/<module>/`
+- **Systems** (shared by bot and dashboard) live in `packages/systems/src/`
 - **Database schema** is at `packages/database/prisma/schema.prisma`
 
 ## Styling (Dashboard)
@@ -58,11 +58,11 @@ pnpm deploy:commands  # Register Discord slash commands
 - Lucide icons at 1.5px stroke
 - Colors: background `#0e0e10`, primary `#a3a6ff`, surfaces are tonal shifts
 - Typography: Inter (body), Space Grotesk (labels), JetBrains Mono (code)
-- **ALWAYS use shadcn/ui components** from `apps/dashboard/src/client/components/ui/` when a matching component exists (button, input, select, dialog, card, table, tabs, badge, checkbox, label, textarea, switch, slider, popover, dropdown-menu, tooltip, alert, separator, skeleton, scroll-area, progress, collapsible, sonner). Never reimplement or use raw HTML/Radix directly when a shadcn wrapper is available.
+- **ALWAYS use shadcn/ui components** from `apps/dashboard/src/client/shared/ui/` when a matching component exists (button, input, select, dialog, card, table, tabs, badge, checkbox, label, textarea, switch, slider, popover, dropdown-menu, tooltip, alert, separator, skeleton, scroll-area, progress, collapsible, sonner). Never reimplement or use raw HTML/Radix directly when a shadcn wrapper is available.
 
 ## Active Modules
 
-Moderation (basic), Utility, TempVoice, Actions/Automation
+Every module in the tables below is built, plus Utility, TempVoice and Actions/Automation. Only the Economy System is still planned.
 
 ## Implementation Plan
 
@@ -71,7 +71,7 @@ Moderation (basic), Utility, TempVoice, Actions/Automation
 
 **IMPORTANT: Always read the relevant feature spec before implementing a module.**
 
-### Phase 1 — Moderation Foundation (current priority)
+### Phase 1 — Moderation Foundation
 
 | Module | Spec | Status |
 |--------|------|--------|
@@ -83,32 +83,32 @@ Moderation (basic), Utility, TempVoice, Actions/Automation
 
 | Module | Spec | Status |
 |--------|------|--------|
-| Welcome & Farewell | `docs/features/welcome-farewell.md` | Not Started |
-| Reaction/Button/Dropdown Roles | `docs/features/reaction-roles.md` | Not Started |
-| Leveling / XP System | `docs/features/leveling.md` | Not Started |
+| Welcome & Farewell | `docs/features/welcome-farewell.md` | ✅ Done |
+| Reaction/Button/Dropdown Roles | `docs/features/reaction-roles.md` | ✅ Done |
+| Leveling / XP System | `docs/features/leveling.md` | ✅ Done |
 
 ### Phase 3 — Community Tools
 
 | Module | Spec | Status |
 |--------|------|--------|
-| Ticket System | `docs/features/tickets.md` | Not Started |
-| Suggestions | `docs/features/suggestions.md` | Not Started |
-| Starboard | `docs/features/starboard.md` | Not Started |
-| Giveaways | `docs/features/giveaways.md` | Not Started |
+| Ticket System | `docs/features/tickets.md` | ✅ Done |
+| Suggestions | `docs/features/suggestions.md` | ✅ Done |
+| Starboard | `docs/features/starboard.md` | ✅ Done |
+| Giveaways | `docs/features/giveaways.md` | ✅ Done |
 
 ### Phase 4 — Automation & Protection
 
 | Module | Spec | Status |
 |--------|------|--------|
-| Anti-Raid | `docs/features/anti-raid.md` | Not Started |
-| Custom Commands | `docs/features/custom-commands.md` | Not Started |
-| Scheduled Messages | `docs/features/scheduled-messages.md` | Not Started |
+| Anti-Raid | `docs/features/anti-raid.md` | ✅ Done |
+| Custom Commands | `docs/features/custom-commands.md` | ✅ Done |
+| Scheduled Messages | `docs/features/scheduled-messages.md` | ✅ Done |
 
 ### Cross-Cutting
 
 | Module                | Spec                                     | Status      |
 |-----------------------|------------------------------------------|-------------|
-| Dashboard Permissions | `docs/features/dashboard-permissions.md` | Not Started |
+| Dashboard Permissions | `docs/features/dashboard-permissions.md` | ✅ Done |
 
 ### Scheduled (Later)
 
@@ -145,8 +145,8 @@ pnpm test:all            # Both unit + integration
 Test files mirror the source structure:
 
 ```
-src/commands/moderation/warn.ts    → tests/commands/moderation/warn.test.ts
-src/server/routes/logging.ts       → tests/server/routes/logging.test.ts
+src/features/moderation/commands/warn.ts → tests/features/moderation/commands/warn.test.ts
+src/server/features/logging/routes.ts    → tests/server/features/logging/logging.test.ts
 packages/systems/src/actions/config.ts → packages/systems/tests/integration/actions-sync.test.ts
 ```
 
@@ -261,16 +261,16 @@ Persistent memory lives at: `~/.claude/projects/-home-abdulkhalek-Projects-FluxC
 
 When implementing a new module from the planned list:
 
-1. **Bot command:** Create `apps/bot/src/commands/<module>/` directory
+1. **Bot command:** Create `apps/bot/src/features/<module>/commands/` directory
 2. **Database:** Add models to `packages/database/prisma/schema.prisma`
 3. **System logic:** Add to `packages/systems/src/<module>/` if shared between bot and dashboard
-4. **Dashboard API:** Add routes in `apps/dashboard/src/server/routes/<module>.ts`
-5. **Dashboard UI:** Add page in `apps/dashboard/src/client/pages/<Module>/`
+4. **Dashboard API:** Add routes in `apps/dashboard/src/server/features/<module>/routes.ts` and register them in `apps/dashboard/src/server/index.ts`
+5. **Dashboard UI:** Add page `apps/dashboard/src/client/routes/guild/$guildId/<module>.tsx`, its route in `apps/dashboard/src/client/main.tsx` and its menu entry in `apps/dashboard/src/client/shared/lib/navigation.ts`
 6. **Guild config:** Add feature toggle to guild settings schema
 7. **Types:** Export shared interfaces from `packages/types/`
 8. **Tests (MANDATORY):**
-   - Unit tests for bot commands in `apps/bot/tests/commands/<module>/`
-   - Unit tests for dashboard routes in `apps/dashboard/tests/server/routes/`
+   - Unit tests for bot commands in `apps/bot/tests/features/<module>/commands/`
+   - Unit tests for dashboard routes in `apps/dashboard/tests/server/features/<module>/`
    - Integration tests for sync flows in `packages/systems/tests/integration/`
 
 ### Git Workflow
