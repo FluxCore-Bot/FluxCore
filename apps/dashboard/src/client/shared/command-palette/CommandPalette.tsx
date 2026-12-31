@@ -100,7 +100,8 @@ export function CommandPalette({
 
   return (
     <Dialog open={isOpen} onOpenChange={(open) => !open && close()}>
-      <DialogContent className="top-[15%] max-w-xl translate-y-0 gap-0 p-0">
+      {/* Opened from the keyboard, many times a day: no waiting for it. */}
+      <DialogContent className="top-[15%] max-w-xl translate-y-0 gap-0 p-0 data-[state=open]:duration-100 data-[state=closed]:duration-75">
         {/* Named for assistive tech; the visible affordance is the input. */}
         <DialogTitle className="sr-only">{t("palette.dialogTitle")}</DialogTitle>
         <DialogDescription className="sr-only">
