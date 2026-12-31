@@ -26,14 +26,18 @@
     "actions": "कार्रवाइयां",
     "noCases": "कोई मामला नहीं मिला।",
     "noReason": "कोई कारण नहीं",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "आपके फ़िल्टर से कोई मामला मेल नहीं खाता"
   },
   "filter": {
     "allActions": "सभी कार्रवाइयां",
     "anyMember": "सभी सदस्य",
     "memberHint": "नाम से खोजें, या सर्वर छोड़ चुके किसी व्यक्ति को खोजने के लिए यूज़र आईडी पेस्ट करें।",
     "searchFailed": "सदस्य खोजे नहीं जा सके। पुनः प्रयास करें।",
-    "useId": "आईडी {{id}} का उपयोग करें"
+    "useId": "आईडी {{id}} का उपयोग करें",
+    "anyModerator": "सभी मॉडरेटर",
+    "to": "तक",
+    "clear": "फ़िल्टर हटाएं",
+    "from": "से"
   },
   "pagination": {
     "previous": "पिछला",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "मामला #{{id}} का कारण संपादित करें",
     "placeholder": "नया कारण दर्ज करें...",
-    "saving": "सहेजा जा रहा है..."
+    "saving": "सहेजा जा रहा है...",
+    "required": "कारण दर्ज करें।",
+    "tooLong": "कारण को अधिकतम {{max}} अक्षरों तक छोटा करें।",
+    "restored": "आपके बिना सहेजे बदलाव वापस लाए गए।"
   },
   "editReason": "कारण संपादित करें",
   "deleteCase": "मामला हटाएं",
@@ -54,13 +61,14 @@
     "modLogChannel": "मॉड लॉग चैनल",
     "modLogChannelDesc": "वह चैनल जहां मॉडरेशन कार्रवाइयां लॉग की जाती हैं।",
     "loadFailed": "सेटिंग्स लोड नहीं हो सकीं।",
-    "noAccess": "आपको ये सेटिंग्स देखने या बदलने की अनुमति नहीं है।"
+    "noAccess": "आपको ये सेटिंग्स देखने या बदलने की अनुमति नहीं है।",
+    "channelMissing": "यह चैनल अब मौजूद नहीं है। कोई दूसरा चुनें।"
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "मामला हटाया गया",
+    "caseUpdated": "मामला अपडेट किया गया",
+    "deleteFailed": "मामला हटाने में विफल",
+    "updateFailed": "मामला अपडेट करने में विफल",
     "settingFailed": "सेटिंग अपडेट करने में विफल"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "प्रतिबंध अपने आप नहीं हट सका"
   },
   "details": "मामला #{{id}} का विवरण",
-  "memberWarnings": "इस सदस्य की चेतावनियां: {{total}}"
+  "memberWarnings": "इस सदस्य की चेतावनियां: {{total}}",
+  "empty": {
+    "title": "अभी तक कोई मामला नहीं",
+    "desc": "जब स्टाफ /ban, /tempban, /softban, /kick, /timeout या /note का उपयोग करता है, तब मामले यहां दिखते हैं।"
+  },
+  "problem": {
+    "gone": "यह मामला अब मौजूद नहीं है।",
+    "forbidden": "आपको मामले बदलने की अनुमति नहीं है।",
+    "retry": "थोड़ी देर में पुनः प्रयास करें।"
+  },
+  "edited": "{{name}} ने संपादित किया",
+  "previousReason": "पिछला कारण",
+  "showCases": "{{name}} के सभी मामले दिखाएं"
 }

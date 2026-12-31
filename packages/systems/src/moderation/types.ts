@@ -20,6 +20,32 @@ export interface ModCase {
   unbanError: string | null;
 }
 
+/** A correction to a case's reason. */
+export interface ModCaseEdit {
+  id: number;
+  editorId: string;
+  previousReason: string | null;
+  createdAt: Date;
+}
+
+export interface ModCaseWithEdits extends ModCase {
+  /** Newest first. */
+  edits: ModCaseEdit[];
+}
+
+export interface ModCaseFilters {
+  targetId?: string;
+  moderatorId?: string;
+  action?: string;
+  /** Inclusive. */
+  from?: Date;
+  /** Exclusive. */
+  to?: Date;
+  order?: "asc" | "desc";
+  page?: number;
+  limit?: number;
+}
+
 export interface UnbanFailure {
   error: string;
   /** When to try again, or null to give up and close the case. */

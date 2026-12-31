@@ -26,14 +26,18 @@
     "actions": "Veiksmai",
     "noCases": "Atveju nerasta.",
     "noReason": "Be priezasties",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Joks atvejis neatitinka filtrų"
   },
   "filter": {
     "allActions": "Visi veiksmai",
     "anyMember": "Visi nariai",
     "memberHint": "Ieškokite pagal vardą arba įklijuokite naudotojo ID, kad rastumėte išėjusį asmenį.",
     "searchFailed": "Nepavyko ieškoti narių. Bandykite dar kartą.",
-    "useId": "Naudoti ID {{id}}"
+    "useId": "Naudoti ID {{id}}",
+    "anyModerator": "Visi moderatoriai",
+    "to": "Iki",
+    "clear": "Išvalyti filtrus",
+    "from": "Nuo"
   },
   "pagination": {
     "previous": "Ankstesnis",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Redaguoti atvejo #{{id}} priezasti",
     "placeholder": "Iveskite nauja priezasti...",
-    "saving": "Issaugoma..."
+    "saving": "Issaugoma...",
+    "required": "Įveskite priežastį.",
+    "tooLong": "Sutrumpinkite priežastį iki {{max}} simbolių.",
+    "restored": "Neišsaugoti pakeitimai atkurti."
   },
   "editReason": "Redaguoti priezasti",
   "deleteCase": "Istrinti atvej",
@@ -54,13 +61,14 @@
     "modLogChannel": "Moderavimo zurnalas",
     "modLogChannelDesc": "Kanalas, kuriame registruojami moderavimo veiksmai.",
     "loadFailed": "Nepavyko įkelti nustatymų.",
-    "noAccess": "Neturite leidimo peržiūrėti ar keisti šių nustatymų."
+    "noAccess": "Neturite leidimo peržiūrėti ar keisti šių nustatymų.",
+    "channelMissing": "Šio kanalo nebėra. Pasirinkite kitą."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Atvejis ištrintas",
+    "caseUpdated": "Atvejis atnaujintas",
+    "deleteFailed": "Nepavyko ištrinti atvejo",
+    "updateFailed": "Nepavyko atnaujinti atvejo",
     "settingFailed": "Nepavyko atnaujinti nustatymo"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Automatinis panaikinimas nepavyko"
   },
   "details": "Atvejo #{{id}} informacija",
-  "memberWarnings": "Šio nario įspėjimai: {{total}}"
+  "memberWarnings": "Šio nario įspėjimai: {{total}}",
+  "empty": {
+    "title": "Atvejų dar nėra",
+    "desc": "Atvejai čia atsiranda, kai komanda naudoja /ban, /tempban, /softban, /kick, /timeout arba /note."
+  },
+  "problem": {
+    "gone": "Šio atvejo nebėra.",
+    "forbidden": "Neturite leidimo keisti atvejų.",
+    "retry": "Netrukus bandykite dar kartą."
+  },
+  "edited": "Redagavo {{name}}",
+  "previousReason": "Ankstesnė priežastis",
+  "showCases": "Rodyti visus {{name}} atvejus"
 }

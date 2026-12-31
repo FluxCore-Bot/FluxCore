@@ -26,14 +26,18 @@
     "actions": "Acties",
     "noCases": "Geen zaken gevonden.",
     "noReason": "Geen reden",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Geen zaken komen overeen met je filters"
   },
   "filter": {
     "allActions": "Alle acties",
     "anyMember": "Alle leden",
     "memberHint": "Zoek op naam, of plak een gebruikers-ID om iemand te vinden die is vertrokken.",
     "searchFailed": "Leden zoeken is mislukt. Probeer het opnieuw.",
-    "useId": "ID {{id}} gebruiken"
+    "useId": "ID {{id}} gebruiken",
+    "anyModerator": "Alle moderators",
+    "to": "Tot en met",
+    "clear": "Filters wissen",
+    "from": "Van"
   },
   "pagination": {
     "previous": "Vorige",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Reden van zaak #{{id}} bewerken",
     "placeholder": "Nieuwe reden invoeren...",
-    "saving": "Opslaan..."
+    "saving": "Opslaan...",
+    "required": "Voer een reden in.",
+    "tooLong": "Kort de reden in tot maximaal {{max}} tekens.",
+    "restored": "Je niet-opgeslagen wijzigingen zijn hersteld."
   },
   "editReason": "Reden bewerken",
   "deleteCase": "Zaak verwijderen",
@@ -54,13 +61,14 @@
     "modLogChannel": "Moderatielogkanaal",
     "modLogChannelDesc": "Kanaal waar moderatieacties worden geregistreerd.",
     "loadFailed": "Instellingen konden niet worden geladen.",
-    "noAccess": "Je hebt geen toestemming om deze instellingen te bekijken of te wijzigen."
+    "noAccess": "Je hebt geen toestemming om deze instellingen te bekijken of te wijzigen.",
+    "channelMissing": "Dit kanaal bestaat niet meer. Kies een ander."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Zaak verwijderd",
+    "caseUpdated": "Zaak bijgewerkt",
+    "deleteFailed": "Zaak verwijderen mislukt",
+    "updateFailed": "Zaak bijwerken mislukt",
     "settingFailed": "Instelling bijwerken mislukt"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Automatische opheffing is mislukt"
   },
   "details": "Details van zaak #{{id}}",
-  "memberWarnings": "Waarschuwingen voor dit lid: {{total}}"
+  "memberWarnings": "Waarschuwingen voor dit lid: {{total}}",
+  "empty": {
+    "title": "Nog geen zaken",
+    "desc": "Zaken verschijnen hier wanneer het team /ban, /tempban, /softban, /kick, /timeout of /note gebruikt."
+  },
+  "problem": {
+    "gone": "Deze zaak bestaat niet meer.",
+    "forbidden": "Je hebt geen toestemming om zaken te wijzigen.",
+    "retry": "Probeer het zo meteen opnieuw."
+  },
+  "edited": "Bewerkt door {{name}}",
+  "previousReason": "Vorige reden",
+  "showCases": "Alle zaken van {{name}} tonen"
 }

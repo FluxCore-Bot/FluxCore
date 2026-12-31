@@ -33,7 +33,11 @@
     "anyMember": "Alle Mitglieder",
     "memberHint": "Suchen Sie nach dem Namen oder fügen Sie eine Benutzer-ID ein, um jemanden zu finden, der den Server verlassen hat.",
     "searchFailed": "Mitglieder konnten nicht gesucht werden. Versuchen Sie es erneut.",
-    "useId": "ID {{id}} verwenden"
+    "useId": "ID {{id}} verwenden",
+    "anyModerator": "Alle Moderatoren",
+    "to": "Bis",
+    "clear": "Filter löschen",
+    "from": "Von"
   },
   "pagination": {
     "previous": "Zurueck",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Grund fuer Fall #{{id}} bearbeiten",
     "placeholder": "Neuen Grund eingeben...",
-    "saving": "Speichern..."
+    "saving": "Speichern...",
+    "required": "Geben Sie einen Grund ein.",
+    "tooLong": "Kürzen Sie den Grund auf höchstens {{max}} Zeichen.",
+    "restored": "Ihre nicht gespeicherten Änderungen wurden wiederhergestellt."
   },
   "editReason": "Grund bearbeiten",
   "deleteCase": "Fall loeschen",
@@ -54,7 +61,8 @@
     "modLogChannel": "Moderationslog-Kanal",
     "modLogChannelDesc": "Kanal, in dem Moderationsaktionen protokolliert werden.",
     "loadFailed": "Einstellungen konnten nicht geladen werden.",
-    "noAccess": "Sie haben keine Berechtigung, diese Einstellungen anzusehen oder zu ändern."
+    "noAccess": "Sie haben keine Berechtigung, diese Einstellungen anzusehen oder zu ändern.",
+    "channelMissing": "Dieser Kanal existiert nicht mehr. Wählen Sie einen anderen."
   },
   "toast": {
     "caseDeleted": "Fall gelöscht",
@@ -82,5 +90,17 @@
     "unbanFailed": "Automatische Entbannung fehlgeschlagen"
   },
   "details": "Details zu Fall #{{id}}",
-  "memberWarnings": "Verwarnungen für dieses Mitglied: {{total}}"
+  "memberWarnings": "Verwarnungen für dieses Mitglied: {{total}}",
+  "empty": {
+    "title": "Noch keine Fälle",
+    "desc": "Fälle erscheinen hier, wenn das Team /ban, /tempban, /softban, /kick, /timeout oder /note verwendet."
+  },
+  "problem": {
+    "gone": "Dieser Fall existiert nicht mehr.",
+    "forbidden": "Sie haben keine Berechtigung, Fälle zu ändern.",
+    "retry": "Versuchen Sie es gleich noch einmal."
+  },
+  "edited": "Bearbeitet von {{name}}",
+  "previousReason": "Vorheriger Grund",
+  "showCases": "Alle Fälle von {{name}} anzeigen"
 }

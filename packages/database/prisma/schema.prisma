@@ -240,10 +240,24 @@ model ModCase {
   unbanFailedAt DateTime? // Set when the bot gave up: the member is still banned
   unbanError    String? // Last failure
 
+  edits ModCaseEdit[]
+
   @@index([guildId, targetId])
   @@index([guildId, createdAt])
   @@index([guildId, action])
   @@index([expiresAt, active])
+}
+
+/// One correction to a case's reason, keeping what it said before.
+model ModCaseEdit {
+  id             Int      @id @default(autoincrement())
+  caseId         Int
+  case           ModCase  @relation(fields: [caseId], references: [id], onDelete: Cascade)
+  editorId       String
+  previousReason String?
+  createdAt      DateTime @default(now())
+
+  @@index([caseId])
 }
 
 model ModGuildSettings {

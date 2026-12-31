@@ -26,14 +26,18 @@
     "actions": "عملیات‌ها",
     "noCases": "پرونده‌ای یافت نشد.",
     "noReason": "بدون دلیل",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "هیچ پرونده‌ای با فیلترهای شما مطابقت ندارد"
   },
   "filter": {
     "allActions": "همه عملیات‌ها",
     "anyMember": "همهٔ اعضا",
     "memberHint": "با نام جستجو کنید، یا برای یافتن کسی که سرور را ترک کرده شناسهٔ کاربر را جای‌گذاری کنید.",
     "searchFailed": "جستجوی اعضا ممکن نشد. دوباره تلاش کنید.",
-    "useId": "استفاده از شناسهٔ {{id}}"
+    "useId": "استفاده از شناسهٔ {{id}}",
+    "anyModerator": "همهٔ ناظران",
+    "to": "تا",
+    "clear": "پاک کردن فیلترها",
+    "from": "از"
   },
   "pagination": {
     "previous": "قبلی",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "ویرایش دلیل پرونده #{{id}}",
     "placeholder": "دلیل جدید را وارد کنید...",
-    "saving": "در حال ذخیره..."
+    "saving": "در حال ذخیره...",
+    "required": "یک دلیل وارد کنید.",
+    "tooLong": "دلیل را حداکثر به {{max}} نویسه کوتاه کنید.",
+    "restored": "تغییرات ذخیره‌نشدهٔ شما بازیابی شد."
   },
   "editReason": "ویرایش دلیل",
   "deleteCase": "حذف پرونده",
@@ -54,13 +61,14 @@
     "modLogChannel": "کانال گزارش مدیریت",
     "modLogChannelDesc": "کانالی که عملیات‌های مدیریتی در آن ثبت می‌شوند.",
     "loadFailed": "بارگذاری تنظیمات ممکن نشد.",
-    "noAccess": "شما اجازهٔ مشاهده یا تغییر این تنظیمات را ندارید."
+    "noAccess": "شما اجازهٔ مشاهده یا تغییر این تنظیمات را ندارید.",
+    "channelMissing": "این کانال دیگر وجود ندارد. کانال دیگری انتخاب کنید."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "پرونده حذف شد",
+    "caseUpdated": "پرونده به‌روزرسانی شد",
+    "deleteFailed": "حذف پرونده ناموفق بود",
+    "updateFailed": "به‌روزرسانی پرونده ناموفق بود",
     "settingFailed": "به‌روزرسانی تنظیم ناموفق بود"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "رفع خودکار مسدودیت ناموفق بود"
   },
   "details": "جزئیات پروندهٔ #{{id}}",
-  "memberWarnings": "هشدارهای این عضو: {{total}}"
+  "memberWarnings": "هشدارهای این عضو: {{total}}",
+  "empty": {
+    "title": "هنوز پرونده‌ای نیست",
+    "desc": "وقتی کادر از /ban, /tempban, /softban, /kick, /timeout یا /note استفاده کند، پرونده‌ها اینجا نمایش داده می‌شوند."
+  },
+  "problem": {
+    "gone": "این پرونده دیگر وجود ندارد.",
+    "forbidden": "شما اجازهٔ تغییر پرونده‌ها را ندارید.",
+    "retry": "کمی بعد دوباره تلاش کنید."
+  },
+  "edited": "ویرایش توسط {{name}}",
+  "previousReason": "دلیل قبلی",
+  "showCases": "نمایش همهٔ پرونده‌های {{name}}"
 }

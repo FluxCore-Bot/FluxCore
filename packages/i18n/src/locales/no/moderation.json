@@ -26,14 +26,18 @@
     "actions": "Handlinger",
     "noCases": "Ingen saker funnet.",
     "noReason": "Ingen grunn",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Ingen saker samsvarer med filtrene dine"
   },
   "filter": {
     "allActions": "Alle handlinger",
     "anyMember": "Alle medlemmer",
     "memberHint": "Søk etter navn, eller lim inn en bruker-ID for å finne noen som har forlatt serveren.",
     "searchFailed": "Kunne ikke søke etter medlemmer. Prøv igjen.",
-    "useId": "Bruk ID {{id}}"
+    "useId": "Bruk ID {{id}}",
+    "anyModerator": "Alle moderatorer",
+    "to": "Til",
+    "clear": "Tøm filtre",
+    "from": "Fra"
   },
   "pagination": {
     "previous": "Forrige",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Rediger sak #{{id}} grunn",
     "placeholder": "Skriv inn ny grunn...",
-    "saving": "Lagrer..."
+    "saving": "Lagrer...",
+    "required": "Skriv inn en årsak.",
+    "tooLong": "Forkort årsaken til maks {{max}} tegn.",
+    "restored": "De ulagrede endringene dine er gjenopprettet."
   },
   "editReason": "Rediger grunn",
   "deleteCase": "Slett sak",
@@ -54,13 +61,14 @@
     "modLogChannel": "Modereringsloggkanal",
     "modLogChannelDesc": "Kanal der modereringshandlinger logges.",
     "loadFailed": "Innstillingene kunne ikke lastes inn.",
-    "noAccess": "Du har ikke tillatelse til å se eller endre disse innstillingene."
+    "noAccess": "Du har ikke tillatelse til å se eller endre disse innstillingene.",
+    "channelMissing": "Denne kanalen finnes ikke lenger. Velg en annen."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Sak slettet",
+    "caseUpdated": "Sak oppdatert",
+    "deleteFailed": "Kunne ikke slette saken",
+    "updateFailed": "Kunne ikke oppdatere saken",
     "settingFailed": "Kunne ikke oppdatere innstilling"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Den automatiske opphevelsen mislyktes"
   },
   "details": "Detaljer for sak #{{id}}",
-  "memberWarnings": "Advarsler for dette medlemmet: {{total}}"
+  "memberWarnings": "Advarsler for dette medlemmet: {{total}}",
+  "empty": {
+    "title": "Ingen saker ennå",
+    "desc": "Saker vises her når teamet bruker /ban, /tempban, /softban, /kick, /timeout eller /note."
+  },
+  "problem": {
+    "gone": "Denne saken finnes ikke lenger.",
+    "forbidden": "Du har ikke tillatelse til å endre saker.",
+    "retry": "Prøv igjen om litt."
+  },
+  "edited": "Redigert av {{name}}",
+  "previousReason": "Tidligere årsak",
+  "showCases": "Vis alle saker for {{name}}"
 }

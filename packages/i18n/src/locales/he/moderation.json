@@ -26,14 +26,18 @@
     "actions": "פעולות",
     "noCases": "לא נמצאו תיקים.",
     "noReason": "ללא סיבה",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "אין תיקים שתואמים למסננים"
   },
   "filter": {
     "allActions": "כל הפעולות",
     "anyMember": "כל החברים",
     "memberHint": "אפשר לחפש לפי שם, או להדביק מזהה משתמש כדי למצוא מישהו שעזב.",
     "searchFailed": "לא ניתן לחפש חברים. יש לנסות שוב.",
-    "useId": "שימוש במזהה {{id}}"
+    "useId": "שימוש במזהה {{id}}",
+    "anyModerator": "כל המנחים",
+    "to": "עד תאריך",
+    "clear": "ניקוי מסננים",
+    "from": "מתאריך"
   },
   "pagination": {
     "previous": "הקודם",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "עריכת סיבת תיק #{{id}}",
     "placeholder": "הזן סיבה חדשה...",
-    "saving": "שומר..."
+    "saving": "שומר...",
+    "required": "יש להזין סיבה.",
+    "tooLong": "יש לקצר את הסיבה ל-{{max}} תווים לכל היותר.",
+    "restored": "השינויים שלא נשמרו שוחזרו."
   },
   "editReason": "עריכת סיבה",
   "deleteCase": "מחיקת תיק",
@@ -54,13 +61,14 @@
     "modLogChannel": "ערוץ יומן ניהול",
     "modLogChannelDesc": "הערוץ שבו נרשמות פעולות ניהול.",
     "loadFailed": "לא ניתן לטעון את ההגדרות.",
-    "noAccess": "אין לך הרשאה לצפות בהגדרות אלה או לשנות אותן."
+    "noAccess": "אין לך הרשאה לצפות בהגדרות אלה או לשנות אותן.",
+    "channelMissing": "הערוץ הזה כבר לא קיים. יש לבחור ערוץ אחר."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "התיק נמחק",
+    "caseUpdated": "התיק עודכן",
+    "deleteFailed": "מחיקת התיק נכשלה",
+    "updateFailed": "עדכון התיק נכשל",
     "settingFailed": "עדכון ההגדרה נכשל"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "הסרת החסימה האוטומטית נכשלה"
   },
   "details": "פרטי תיק #{{id}}",
-  "memberWarnings": "אזהרות לחבר זה: {{total}}"
+  "memberWarnings": "אזהרות לחבר זה: {{total}}",
+  "empty": {
+    "title": "אין עדיין תיקים",
+    "desc": "תיקים מופיעים כאן כשהצוות משתמש ב-/ban, /tempban, /softban, /kick, /timeout או /note."
+  },
+  "problem": {
+    "gone": "תיק זה כבר לא קיים.",
+    "forbidden": "אין לך הרשאה לשנות תיקים.",
+    "retry": "יש לנסות שוב בעוד רגע."
+  },
+  "edited": "נערך על ידי {{name}}",
+  "previousReason": "סיבה קודמת",
+  "showCases": "הצגת כל התיקים של {{name}}"
 }

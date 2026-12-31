@@ -26,14 +26,18 @@
     "actions": "Vitendo",
     "noCases": "Hakuna kesi zilizopatikana.",
     "noReason": "Hakuna sababu",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Hakuna kesi zinazolingana na vichujio vyako"
   },
   "filter": {
     "allActions": "Vitendo Vyote",
     "anyMember": "Wanachama wote",
     "memberHint": "Tafuta kwa jina, au bandika kitambulisho cha mtumiaji ili kumpata mtu aliyeondoka.",
     "searchFailed": "Imeshindwa kutafuta wanachama. Jaribu tena.",
-    "useId": "Tumia kitambulisho {{id}}"
+    "useId": "Tumia kitambulisho {{id}}",
+    "anyModerator": "Wasimamizi wote",
+    "to": "Hadi",
+    "clear": "Futa vichujio",
+    "from": "Kuanzia"
   },
   "pagination": {
     "previous": "Iliyotangulia",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Hariri Sababu ya Kesi #{{id}}",
     "placeholder": "Ingiza sababu mpya...",
-    "saving": "Inahifadhi..."
+    "saving": "Inahifadhi...",
+    "required": "Weka sababu.",
+    "tooLong": "Fupisha sababu hadi herufi {{max}} au chini.",
+    "restored": "Mabadiliko yako ambayo hayakuhifadhiwa yamerejeshwa."
   },
   "editReason": "Hariri sababu",
   "deleteCase": "Futa kesi",
@@ -54,13 +61,14 @@
     "modLogChannel": "Chaneli ya Kumbukumbu za Usimamizi",
     "modLogChannelDesc": "Chaneli ambapo vitendo vya usimamizi vinarekodiwa.",
     "loadFailed": "Mipangilio haikuweza kupakiwa.",
-    "noAccess": "Huna ruhusa ya kuona au kubadilisha mipangilio hii."
+    "noAccess": "Huna ruhusa ya kuona au kubadilisha mipangilio hii.",
+    "channelMissing": "Kituo hiki hakipo tena. Chagua kingine."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Kesi imefutwa",
+    "caseUpdated": "Kesi imesasishwa",
+    "deleteFailed": "Imeshindwa kufuta kesi",
+    "updateFailed": "Imeshindwa kusasisha kesi",
     "settingFailed": "Imeshindwa kusasisha mpangilio"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Uondoaji wa kiotomatiki umeshindwa"
   },
   "details": "Maelezo ya kesi #{{id}}",
-  "memberWarnings": "Maonyo ya mwanachama huyu: {{total}}"
+  "memberWarnings": "Maonyo ya mwanachama huyu: {{total}}",
+  "empty": {
+    "title": "Hakuna kesi bado",
+    "desc": "Kesi huonekana hapa wafanyakazi wanapotumia /ban, /tempban, /softban, /kick, /timeout au /note."
+  },
+  "problem": {
+    "gone": "Kesi hii haipo tena.",
+    "forbidden": "Huna ruhusa ya kubadilisha kesi.",
+    "retry": "Jaribu tena baada ya muda mfupi."
+  },
+  "edited": "Imehaririwa na {{name}}",
+  "previousReason": "Sababu ya awali",
+  "showCases": "Onyesha kesi zote za {{name}}"
 }

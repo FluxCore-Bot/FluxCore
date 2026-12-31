@@ -26,14 +26,18 @@
     "actions": "Dejanja",
     "noCases": "Ni najdenih primerov.",
     "noReason": "Brez razloga",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Noben primer ne ustreza filtrom"
   },
   "filter": {
     "allActions": "Vsa dejanja",
     "anyMember": "Vsi člani",
     "memberHint": "Iščite po imenu ali prilepite ID uporabnika, da najdete nekoga, ki je odšel.",
     "searchFailed": "Iskanje članov ni uspelo. Poskusite znova.",
-    "useId": "Uporabi ID {{id}}"
+    "useId": "Uporabi ID {{id}}",
+    "anyModerator": "Vsi moderatorji",
+    "to": "Do",
+    "clear": "Počisti filtre",
+    "from": "Od"
   },
   "pagination": {
     "previous": "Prejšnja",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Uredi razlog za primer #{{id}}",
     "placeholder": "Vnesite nov razlog...",
-    "saving": "Shranjevanje..."
+    "saving": "Shranjevanje...",
+    "required": "Vnesite razlog.",
+    "tooLong": "Skrajšajte razlog na največ {{max}} znakov.",
+    "restored": "Vaše neshranjene spremembe so obnovljene."
   },
   "editReason": "Uredi razlog",
   "deleteCase": "Izbriši primer",
@@ -54,13 +61,14 @@
     "modLogChannel": "Kanal dnevnika moderiranja",
     "modLogChannelDesc": "Kanal, kjer so zabeležena dejanja moderiranja.",
     "loadFailed": "Nastavitev ni bilo mogoče naložiti.",
-    "noAccess": "Nimate dovoljenja za ogled ali spreminjanje teh nastavitev."
+    "noAccess": "Nimate dovoljenja za ogled ali spreminjanje teh nastavitev.",
+    "channelMissing": "Ta kanal ne obstaja več. Izberite drugega."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Primer izbrisan",
+    "caseUpdated": "Primer posodobljen",
+    "deleteFailed": "Brisanje primera ni uspelo",
+    "updateFailed": "Posodabljanje primera ni uspelo",
     "settingFailed": "Posodabljanje nastavitve ni uspelo"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Samodejna odprava ni uspela"
   },
   "details": "Podrobnosti primera #{{id}}",
-  "memberWarnings": "Opozorila za tega člana: {{total}}"
+  "memberWarnings": "Opozorila za tega člana: {{total}}",
+  "empty": {
+    "title": "Primerov še ni",
+    "desc": "Primeri se prikažejo tukaj, ko ekipa uporabi /ban, /tempban, /softban, /kick, /timeout ali /note."
+  },
+  "problem": {
+    "gone": "Ta primer ne obstaja več.",
+    "forbidden": "Nimate dovoljenja za spreminjanje primerov.",
+    "retry": "Čez trenutek poskusite znova."
+  },
+  "edited": "Uredil/a {{name}}",
+  "previousReason": "Prejšnji razlog",
+  "showCases": "Prikaži vse primere: {{name}}"
 }

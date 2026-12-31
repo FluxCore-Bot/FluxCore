@@ -13,6 +13,7 @@ import {
   isAboveTarget,
   logger,
 } from "@fluxcore/utils";
+import { MAX_REASON_LENGTH } from "@fluxcore/systems/moderation/constants";
 import { postToModLog } from "@fluxcore/systems/moderation/modLog";
 import { createModCase } from "@fluxcore/systems/moderation/persistence";
 import { getModSettings } from "@fluxcore/systems/moderation/persistence";
@@ -31,7 +32,10 @@ const command: Command = {
         .setRequired(true),
     )
     .addStringOption((option) =>
-      option.setName("reason").setDescription("Reason for the ban"),
+      option
+        .setName("reason")
+        .setDescription("Reason for the ban")
+        .setMaxLength(MAX_REASON_LENGTH),
     )
     .addIntegerOption((option) =>
       option

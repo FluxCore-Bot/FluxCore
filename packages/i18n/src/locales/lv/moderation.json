@@ -26,14 +26,18 @@
     "actions": "Darbibas",
     "noCases": "Gadijumi nav atrasti.",
     "noReason": "Bez iemesla",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Neviens gadījums neatbilst filtriem"
   },
   "filter": {
     "allActions": "Visas darbibas",
     "anyMember": "Visi dalībnieki",
     "memberHint": "Meklējiet pēc vārda vai ielīmējiet lietotāja ID, lai atrastu kādu, kurš ir aizgājis.",
     "searchFailed": "Neizdevās meklēt dalībniekus. Mēģiniet vēlreiz.",
-    "useId": "Izmantot ID {{id}}"
+    "useId": "Izmantot ID {{id}}",
+    "anyModerator": "Visi moderatori",
+    "to": "Līdz",
+    "clear": "Notīrīt filtrus",
+    "from": "No"
   },
   "pagination": {
     "previous": "Iepriekssejais",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Rediget gadijuma #{{id}} iemeslu",
     "placeholder": "Ievadiet jaunu iemeslu...",
-    "saving": "Saglaba..."
+    "saving": "Saglaba...",
+    "required": "Ievadiet iemeslu.",
+    "tooLong": "Saīsiniet iemeslu līdz {{max}} rakstzīmēm.",
+    "restored": "Nesaglabātās izmaiņas ir atjaunotas."
   },
   "editReason": "Rediget iemeslu",
   "deleteCase": "Dzest gadijumu",
@@ -54,13 +61,14 @@
     "modLogChannel": "Moderacijas zurnala kanals",
     "modLogChannelDesc": "Kanals, kura tiek registretas moderacijas darbibas.",
     "loadFailed": "Neizdevās ielādēt iestatījumus.",
-    "noAccess": "Jums nav atļaujas skatīt vai mainīt šos iestatījumus."
+    "noAccess": "Jums nav atļaujas skatīt vai mainīt šos iestatījumus.",
+    "channelMissing": "Šis kanāls vairs nepastāv. Izvēlieties citu."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Gadījums dzēsts",
+    "caseUpdated": "Gadījums atjaunināts",
+    "deleteFailed": "Neizdevās dzēst gadījumu",
+    "updateFailed": "Neizdevās atjaunināt gadījumu",
     "settingFailed": "Neizdevas atjaunot iestatijumu"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Automātiskā atcelšana neizdevās"
   },
   "details": "Gadījuma #{{id}} informācija",
-  "memberWarnings": "Šī dalībnieka brīdinājumi: {{total}}"
+  "memberWarnings": "Šī dalībnieka brīdinājumi: {{total}}",
+  "empty": {
+    "title": "Gadījumu vēl nav",
+    "desc": "Gadījumi šeit parādās, kad komanda izmanto /ban, /tempban, /softban, /kick, /timeout vai /note."
+  },
+  "problem": {
+    "gone": "Šis gadījums vairs nepastāv.",
+    "forbidden": "Jums nav atļaujas mainīt gadījumus.",
+    "retry": "Pēc brīža mēģiniet vēlreiz."
+  },
+  "edited": "Rediģēja {{name}}",
+  "previousReason": "Iepriekšējais iemesls",
+  "showCases": "Rādīt visus {{name}} gadījumus"
 }

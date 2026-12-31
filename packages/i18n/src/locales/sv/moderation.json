@@ -26,14 +26,18 @@
     "actions": "Åtgärder",
     "noCases": "Inga ärenden hittades.",
     "noReason": "Ingen orsak",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Inga ärenden matchar dina filter"
   },
   "filter": {
     "allActions": "Alla åtgärder",
     "anyMember": "Alla medlemmar",
     "memberHint": "Sök efter namn, eller klistra in ett användar-ID för att hitta någon som har lämnat.",
     "searchFailed": "Det gick inte att söka efter medlemmar. Försök igen.",
-    "useId": "Använd ID {{id}}"
+    "useId": "Använd ID {{id}}",
+    "anyModerator": "Alla moderatorer",
+    "to": "Till",
+    "clear": "Rensa filter",
+    "from": "Från"
   },
   "pagination": {
     "previous": "Föregående",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Redigera ärende #{{id}} orsak",
     "placeholder": "Ange ny orsak...",
-    "saving": "Sparar..."
+    "saving": "Sparar...",
+    "required": "Ange en anledning.",
+    "tooLong": "Korta anledningen till högst {{max}} tecken.",
+    "restored": "Dina osparade ändringar har återställts."
   },
   "editReason": "Redigera orsak",
   "deleteCase": "Ta bort ärende",
@@ -54,13 +61,14 @@
     "modLogChannel": "Modereringsloggkanal",
     "modLogChannelDesc": "Kanal där modereringsåtgärder loggas.",
     "loadFailed": "Inställningarna kunde inte läsas in.",
-    "noAccess": "Du har inte behörighet att visa eller ändra de här inställningarna."
+    "noAccess": "Du har inte behörighet att visa eller ändra de här inställningarna.",
+    "channelMissing": "Den här kanalen finns inte längre. Välj en annan."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Ärendet togs bort",
+    "caseUpdated": "Ärendet uppdaterades",
+    "deleteFailed": "Det gick inte att ta bort ärendet",
+    "updateFailed": "Det gick inte att uppdatera ärendet",
     "settingFailed": "Misslyckades med att uppdatera inställning"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Den automatiska avbanningen misslyckades"
   },
   "details": "Detaljer för ärende #{{id}}",
-  "memberWarnings": "Varningar för den här medlemmen: {{total}}"
+  "memberWarnings": "Varningar för den här medlemmen: {{total}}",
+  "empty": {
+    "title": "Inga ärenden än",
+    "desc": "Ärenden visas här när teamet använder /ban, /tempban, /softban, /kick, /timeout eller /note."
+  },
+  "problem": {
+    "gone": "Det här ärendet finns inte längre.",
+    "forbidden": "Du har inte behörighet att ändra ärenden.",
+    "retry": "Försök igen om en stund."
+  },
+  "edited": "Redigerat av {{name}}",
+  "previousReason": "Tidigare anledning",
+  "showCases": "Visa alla ärenden för {{name}}"
 }

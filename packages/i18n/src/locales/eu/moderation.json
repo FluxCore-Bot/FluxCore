@@ -26,14 +26,18 @@
     "actions": "Ekintzak",
     "noCases": "Ez da kasurik aurkitu.",
     "noReason": "Arrazoirik ez",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Ez dago zure iragazkiekin bat datorren kasurik"
   },
   "filter": {
     "allActions": "Ekintza guztiak",
     "anyMember": "Kide guztiak",
     "memberHint": "Bilatu izenaren arabera, edo itsatsi erabiltzaile-ID bat zerbitzaritik joan den norbait aurkitzeko.",
     "searchFailed": "Ezin izan dira kideak bilatu. Saiatu berriro.",
-    "useId": "Erabili {{id}} IDa"
+    "useId": "Erabili {{id}} IDa",
+    "anyModerator": "Moderatzaile guztiak",
+    "to": "Noiz arte",
+    "clear": "Garbitu iragazkiak",
+    "from": "Noiztik"
   },
   "pagination": {
     "previous": "Aurrekoa",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "#{{id}} kasuaren arrazoia editatu",
     "placeholder": "Sartu arrazoi berria...",
-    "saving": "Gordetzen..."
+    "saving": "Gordetzen...",
+    "required": "Idatzi arrazoi bat.",
+    "tooLong": "Laburtu arrazoia gehienez {{max}} karakterera.",
+    "restored": "Gorde gabeko aldaketak berreskuratu dira."
   },
   "editReason": "Arrazoia editatu",
   "deleteCase": "Kasua ezabatu",
@@ -54,13 +61,14 @@
     "modLogChannel": "Moderazio-erregistro kanala",
     "modLogChannelDesc": "Moderazio-ekintzak erregistratzen diren kanala.",
     "loadFailed": "Ezin izan dira ezarpenak kargatu.",
-    "noAccess": "Ez duzu ezarpen hauek ikusteko edo aldatzeko baimenik."
+    "noAccess": "Ez duzu ezarpen hauek ikusteko edo aldatzeko baimenik.",
+    "channelMissing": "Kanal hau ez da existitzen jada. Aukeratu beste bat."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Kasua ezabatuta",
+    "caseUpdated": "Kasua eguneratuta",
+    "deleteFailed": "Ezin izan da kasua ezabatu",
+    "updateFailed": "Ezin izan da kasua eguneratu",
     "settingFailed": "Ezin izan da ezarpena eguneratu"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Debekua automatikoki kentzeak huts egin du"
   },
   "details": "#{{id}} kasuaren xehetasunak",
-  "memberWarnings": "Kide honen abisuak: {{total}}"
+  "memberWarnings": "Kide honen abisuak: {{total}}",
+  "empty": {
+    "title": "Oraindik ez dago kasurik",
+    "desc": "Kasuak hemen agertzen dira taldeak /ban, /tempban, /softban, /kick, /timeout edo /note erabiltzen duenean."
+  },
+  "problem": {
+    "gone": "Kasu hau ez da existitzen jada.",
+    "forbidden": "Ez duzu kasuak aldatzeko baimenik.",
+    "retry": "Saiatu berriro une batean."
+  },
+  "edited": "Editatzailea: {{name}}",
+  "previousReason": "Aurreko arrazoia",
+  "showCases": "Erakutsi {{name}} kidearen kasu guztiak"
 }

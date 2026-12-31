@@ -35,9 +35,8 @@ edit, and delete from the dashboard.
   reads *Active — admins are restricted to their assigned permissions* —
   then reading cases in the dashboard needs the **View Cases** permission,
   editing or deleting them needs **Manage Cases**, and both *reading and*
-  changing the two settings at the bottom of the page need **Manage
-  Settings**. Without Manage Settings, the settings section says you don't
-  have permission to view or change them, and shows no values. While the
+  changing the two settings on the Settings tab need **Manage
+  Settings**. Without Manage Settings, the Settings tab is hidden. While the
   Permission System panel reads *Inactive*, every admin with Manage Server
   has full access.
 
@@ -78,7 +77,7 @@ Their options:
   `1w`. The maximum is 28 days; a longer duration is rejected, and so is a
   duration the bot cannot read.
 
-Leaving **reason** empty records the case with the reason *No reason
+A **reason** can be up to 500 characters. Leaving it empty records the case with the reason *No reason
 provided*.
 
 ### Cleaning up messages
@@ -165,7 +164,9 @@ nothing is reported to you.
 
 ## What each dashboard control does
 
-Open **Moderation** from the guild sidebar. The page has three parts.
+Open **Moderation** from the guild sidebar. Three counters sit above two
+tabs, **Cases** and **Settings**. The Settings tab appears only if you hold
+**Manage Settings**.
 
 <ScreenshotPlaceholder
   src="/screenshots/moderation.png"
@@ -187,17 +188,23 @@ be loaded.
 | Control | Effect |
 | --- | --- |
 | **All members** | Narrows the table to cases about one person, and returns you to page 1. Search by name to find someone in your server, or paste their user ID to find someone who has left or been banned. While a member is picked, a link above the table shows how many warnings they have and opens them on the **Warnings** page. The link needs the **View Warnings** permission. |
+| **All moderators** | Narrows the table to cases by one moderator. It works the same way as the member filter. Pick the bot to see punishments that warnings triggered. |
 | **All Actions** | Narrows the table to one action — Ban, Tempban, Kick, Timeout, Softban, or Note — and returns you to page 1. Choosing *All Actions* clears the filter. |
-| Table columns | ID, Action, Target, Moderator, Reason, Date, Actions. Target and Moderator show the person's name and avatar, even after they leave; if Discord no longer knows the account, the user ID is shown instead. Under a tempban or timeout, the table says when it expires, that it has ended, or that the bot could not lift it. The Actions column appears only if you hold **Manage Cases**. |
-| Case number (arrow) | Opens the case in place, with the full reason, the exact date and time, and the duration and expiry if it has them. |
-| Edit reason (pencil) | Opens *Edit Case #N Reason*, where you rewrite the reason in up to 500 characters. Saving changes what `/case` and `/cases` report for that case; nothing else about the case changes, and the member is not messaged. |
-| Delete case (bin) | Shows which case you are about to delete, then removes it permanently once you confirm. A deleted case stops appearing in the table and in `/case` and `/cases`. An active tempban's case cannot be deleted: the case is what the bot watches to lift the ban, so the dialog explains this and shows when the ban expires. You can delete the case once the ban has ended. |
+| **From** / **To** | Narrows the table to a range of days, both included, in your own time zone. |
+| **Clear filters** | Appears while any filter is on, and removes them all. |
+| Table columns | ID, Action, Target, Moderator, Reason, Date, Actions. Target and Moderator show the person's name and avatar, even after they leave; if Discord no longer knows the account, the user ID is shown instead. Under a tempban or timeout, the table says when it expires, that it has ended, or that the bot could not lift it. Select a member's name to see all their cases, or **Date** to switch between newest and oldest first. The Actions column appears only if you hold **Manage Cases**. On narrower screens each case is a card instead of a row, with the same filters. |
+| Case number (arrow) | Opens the case in place, with the full reason, the exact date and time, and the duration and expiry if it has them. If the reason was ever changed, it also shows who changed it, when, and what it said before. |
+| Edit reason (pencil) | Opens *Edit Case #N Reason*, where you rewrite the reason in up to 500 characters. If you close the dialog with Esc or by clicking outside it, your text is kept until you leave the page; **Cancel** discards it. Saving keeps the old reason in the case's details, and changes what `/case` and `/cases` report for that case; nothing else about the case changes, and the member is not messaged. |
+| Delete case (bin) | Shows which case you are about to delete, then removes it permanently once you confirm. A deleted case stops appearing in the table and in `/case` and `/cases`. An active tempban's case cannot be deleted: the case is what the bot watches to lift the ban, so the dialog explains this and shows when the ban expires. You can delete the case once the ban has ended. The deletion, with the case's details, is recorded in the audit log on the **Permissions** page. |
 | **Previous** / **Next** | Move through the cases 10 at a time. They appear only when there is more than one page. |
 
 Six commands write into this table: `/ban`, `/tempban`, `/softban`, `/kick`,
 `/timeout`, and `/note`. So do the timeouts, kicks, and bans that warnings
 trigger automatically, with the bot as the moderator. Warnings themselves are
 kept in their own records and have their own dashboard page.
+
+Your filters, order, and page are part of the page's address, so you can
+reload it, bookmark it, or send the link to another moderator.
 
 ### Settings
 

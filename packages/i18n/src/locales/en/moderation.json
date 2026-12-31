@@ -33,7 +33,11 @@
     "anyMember": "All members",
     "memberHint": "Search by name, or paste a user ID to find someone who has left.",
     "searchFailed": "Couldn't search members. Try again.",
-    "useId": "Use ID {{id}}"
+    "useId": "Use ID {{id}}",
+    "anyModerator": "All moderators",
+    "to": "To",
+    "clear": "Clear filters",
+    "from": "From"
   },
   "pagination": {
     "previous": "Previous",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Edit Case #{{id}} Reason",
     "placeholder": "Enter new reason...",
-    "saving": "Saving..."
+    "saving": "Saving...",
+    "required": "Enter a reason.",
+    "tooLong": "Shorten the reason to {{max}} characters or fewer.",
+    "restored": "Your unsaved changes were restored."
   },
   "editReason": "Edit reason",
   "deleteCase": "Delete case",
@@ -54,7 +61,8 @@
     "modLogChannel": "Mod Log Channel",
     "modLogChannelDesc": "Channel where moderation actions are logged.",
     "loadFailed": "Settings couldn't be loaded.",
-    "noAccess": "You don't have permission to view or change these settings."
+    "noAccess": "You don't have permission to view or change these settings.",
+    "channelMissing": "This channel no longer exists. Pick another one."
   },
   "toast": {
     "caseDeleted": "Case deleted",
@@ -82,5 +90,17 @@
     "unbanFailed": "The automatic unban failed"
   },
   "details": "Details for case #{{id}}",
-  "memberWarnings": "Warnings for this member: {{total}}"
+  "memberWarnings": "Warnings for this member: {{total}}",
+  "empty": {
+    "title": "No cases yet",
+    "desc": "Cases appear here when staff use /ban, /tempban, /softban, /kick, /timeout or /note."
+  },
+  "problem": {
+    "gone": "This case no longer exists.",
+    "forbidden": "You don't have permission to change cases.",
+    "retry": "Try again in a moment."
+  },
+  "edited": "Edited by {{name}}",
+  "previousReason": "Previous reason",
+  "showCases": "Show all cases for {{name}}"
 }

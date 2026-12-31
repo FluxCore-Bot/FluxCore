@@ -15,6 +15,7 @@ import {
   getModCases,
   getModCaseStats,
   recordUnbanFailure,
+  updateModCase,
 } from "../../src/moderation/persistence.js";
 import { setupTestDatabase, teardownTestDatabase } from "../helpers/db.js";
 import type { ModAction } from "../../src/moderation/types.js";
@@ -118,5 +119,44 @@ describe("moderation cases", () => {
 
   it("reports zeros for a guild with no cases", async () => {
     expect(await getModCaseStats("empty")).toEqual({ total: 0, activeTempbans: 0, last24h: 0 });
+  });
+
+  it("keeps every earlier reason with who changed it", async () => {
+    const kick = await createModCase({ guildId: "g1", targetId: "u1", moderatorId: "m1", action: "kick", reason: "One" });
+    await updateModCase(kick.id, "g1", { reason: "Two", editorId: "e1" });
+    await updateModCase(kick.id, "g1", { reason: "Three", editorId: "e2" });
+    await updateModCase(kick.id, "g1", { reason: "Three", editorId: "e3" });
+
+    const [listed] = (await getModCases("g1")).cases;
+    expect(listed.reason).toBe("Three");
+    expect(listed.edits.map((e) => [e.editorId, e.previousReason])).toEqual([["e2", "Two"], ["e1", "One"]]);
+
+    expect(await deleteModCase(kick.id, "g1")).toBe("deleted");
+    expect(await getPrisma().modCaseEdit.count()).toBe(0);
+  });
+
+  it("does not edit another guild's case", async () => {
+    const kick = await addCase("kick", "g2");
+    expect(await updateModCase(kick.id, "g1", { reason: "Mine now", editorId: "e1" })).toBeNull();
+    expect((await getModCaseById(kick.id, "g2"))?.reason).toBeNull();
+  });
+
+  it("filters by moderator and date, and sorts either way", async () => {
+    const at = async (moderatorId: string, day: string) => {
+      const row = await createModCase({ guildId: "g1", targetId: "u1", moderatorId, action: "ban" });
+      await getPrisma().modCase.update({ where: { id: row.id }, data: { createdAt: new Date(day) } });
+      return row.id;
+    };
+    const friday = await at("m1", "2026-12-25T12:00:00Z");
+    const saturday = await at("m1", "2026-12-26T00:00:00Z");
+    const other = await at("m2", "2026-12-26T12:00:00Z");
+    const monday = await at("m1", "2026-12-28T00:00:00Z");
+    const ids = async (filters: Parameters<typeof getModCases>[1]) =>
+      (await getModCases("g1", filters)).cases.map((c) => c.id);
+
+    expect(await ids({ moderatorId: "m2" })).toEqual([other]);
+    const weekend = { from: new Date("2026-12-26T00:00:00Z"), to: new Date("2026-12-28T00:00:00Z") };
+    expect(await ids(weekend)).toEqual([other, saturday]);
+    expect(await ids({ order: "asc" })).toEqual([friday, saturday, other, monday]);
   });
 });

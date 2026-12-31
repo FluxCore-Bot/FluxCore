@@ -26,14 +26,18 @@
     "actions": "Azioni",
     "noCases": "Nessun caso trovato.",
     "noReason": "Nessun motivo",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Nessun caso corrisponde ai filtri"
   },
   "filter": {
     "allActions": "Tutte le azioni",
     "anyMember": "Tutti i membri",
     "memberHint": "Cerca per nome o incolla un ID utente per trovare qualcuno che è uscito.",
     "searchFailed": "Impossibile cercare i membri. Riprova.",
-    "useId": "Usa l'ID {{id}}"
+    "useId": "Usa l'ID {{id}}",
+    "anyModerator": "Tutti i moderatori",
+    "to": "Al",
+    "clear": "Cancella filtri",
+    "from": "Dal"
   },
   "pagination": {
     "previous": "Precedente",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Modifica motivo del caso #{{id}}",
     "placeholder": "Inserisci il nuovo motivo...",
-    "saving": "Salvataggio..."
+    "saving": "Salvataggio...",
+    "required": "Inserisci un motivo.",
+    "tooLong": "Accorcia il motivo a un massimo di {{max}} caratteri.",
+    "restored": "Le modifiche non salvate sono state ripristinate."
   },
   "editReason": "Modifica motivo",
   "deleteCase": "Elimina caso",
@@ -54,13 +61,14 @@
     "modLogChannel": "Canale registro moderazione",
     "modLogChannelDesc": "Canale dove vengono registrate le azioni di moderazione.",
     "loadFailed": "Impossibile caricare le impostazioni.",
-    "noAccess": "Non hai il permesso di visualizzare o modificare queste impostazioni."
+    "noAccess": "Non hai il permesso di visualizzare o modificare queste impostazioni.",
+    "channelMissing": "Questo canale non esiste più. Scegline un altro."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Caso eliminato",
+    "caseUpdated": "Caso aggiornato",
+    "deleteFailed": "Impossibile eliminare il caso",
+    "updateFailed": "Impossibile aggiornare il caso",
     "settingFailed": "Impossibile aggiornare l'impostazione"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "La revoca automatica non è riuscita"
   },
   "details": "Dettagli del caso #{{id}}",
-  "memberWarnings": "Avvertimenti di questo membro: {{total}}"
+  "memberWarnings": "Avvertimenti di questo membro: {{total}}",
+  "empty": {
+    "title": "Ancora nessun caso",
+    "desc": "I casi compaiono qui quando lo staff usa /ban, /tempban, /softban, /kick, /timeout o /note."
+  },
+  "problem": {
+    "gone": "Questo caso non esiste più.",
+    "forbidden": "Non hai il permesso di modificare i casi.",
+    "retry": "Riprova tra un momento."
+  },
+  "edited": "Modificato da {{name}}",
+  "previousReason": "Motivo precedente",
+  "showCases": "Mostra tutti i casi di {{name}}"
 }

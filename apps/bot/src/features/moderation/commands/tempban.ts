@@ -17,7 +17,7 @@ import { postToModLog } from "@fluxcore/systems/moderation/modLog";
 import { createModCase } from "@fluxcore/systems/moderation/persistence";
 import { getModSettings } from "@fluxcore/systems/moderation/persistence";
 import { dmOnPunishment } from "@fluxcore/systems/moderation/dm";
-import { DURATION_PRESETS } from "@fluxcore/systems/moderation/constants";
+import { DURATION_PRESETS, MAX_REASON_LENGTH } from "@fluxcore/systems/moderation/constants";
 
 const SECONDS_PER_DAY = 86_400;
 
@@ -48,7 +48,10 @@ const command: Command = {
         ),
     )
     .addStringOption((option) =>
-      option.setName("reason").setDescription("Reason for the tempban"),
+      option
+        .setName("reason")
+        .setDescription("Reason for the tempban")
+        .setMaxLength(MAX_REASON_LENGTH),
     )
     .addIntegerOption((option) =>
       option

@@ -33,7 +33,11 @@
     "anyMember": "Todos os membros",
     "memberHint": "Pesquise pelo nome ou cole um ID de utilizador para encontrar alguém que saiu.",
     "searchFailed": "Não foi possível pesquisar membros. Tente novamente.",
-    "useId": "Usar o ID {{id}}"
+    "useId": "Usar o ID {{id}}",
+    "anyModerator": "Todos os moderadores",
+    "to": "Até",
+    "clear": "Limpar filtros",
+    "from": "De"
   },
   "pagination": {
     "previous": "Anterior",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Editar motivo do caso #{{id}}",
     "placeholder": "Introduza o novo motivo...",
-    "saving": "A guardar..."
+    "saving": "A guardar...",
+    "required": "Introduza um motivo.",
+    "tooLong": "Encurte o motivo para {{max}} caracteres no máximo.",
+    "restored": "As suas alterações não guardadas foram restauradas."
   },
   "editReason": "Editar motivo",
   "deleteCase": "Eliminar caso",
@@ -54,7 +61,8 @@
     "modLogChannel": "Canal de registo de moderacao",
     "modLogChannelDesc": "Canal onde as acoes de moderacao sao registadas.",
     "loadFailed": "Não foi possível carregar as definições.",
-    "noAccess": "Não tem permissão para ver ou alterar estas definições."
+    "noAccess": "Não tem permissão para ver ou alterar estas definições.",
+    "channelMissing": "Este canal já não existe. Escolha outro."
   },
   "toast": {
     "caseDeleted": "Caso excluído",
@@ -82,5 +90,17 @@
     "unbanFailed": "A remoção automática falhou"
   },
   "details": "Detalhes do caso #{{id}}",
-  "memberWarnings": "Avisos deste membro: {{total}}"
+  "memberWarnings": "Avisos deste membro: {{total}}",
+  "empty": {
+    "title": "Ainda não há casos",
+    "desc": "Os casos aparecem aqui quando a equipa usa /ban, /tempban, /softban, /kick, /timeout ou /note."
+  },
+  "problem": {
+    "gone": "Este caso já não existe.",
+    "forbidden": "Não tem permissão para alterar casos.",
+    "retry": "Tente novamente dentro de momentos."
+  },
+  "edited": "Editado por {{name}}",
+  "previousReason": "Motivo anterior",
+  "showCases": "Mostrar todos os casos de {{name}}"
 }

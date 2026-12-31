@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useRef, useState, type RefObject } from "react";
 import { useTranslation } from "react-i18next";
 import { Button } from "../../../shared/ui/button";
 import {
@@ -17,6 +17,8 @@ interface DeleteCaseDialogProps {
   modCase: ModCase | null;
   people: ReadonlyMap<string, GuildMember>;
   onClose: () => void;
+  /** Takes focus after a deletion, when the button that opened this is gone. */
+  returnFocusTo: RefObject<HTMLElement | null>;
   onConfirm: (caseId: number) => void;
 }
 
@@ -25,7 +27,13 @@ interface DeleteCaseDialogProps {
  * the bot lifts the ban through the case row, so removing it would make the ban
  * permanent. The server enforces this too; here we explain it.
  */
-export function DeleteCaseDialog({ modCase, people, onClose, onConfirm }: DeleteCaseDialogProps) {
+export function DeleteCaseDialog({
+  modCase,
+  people,
+  onClose,
+  onConfirm,
+  returnFocusTo,
+}: DeleteCaseDialogProps) {
   const { t, i18n } = useTranslation("moderation");
 
   // Keep the last case on screen while the dialog animates out, so its text
@@ -33,13 +41,24 @@ export function DeleteCaseDialog({ modCase, people, onClose, onConfirm }: Delete
   const [shown, setShown] = useState<ModCase | null>(modCase);
   if (modCase && modCase !== shown) setShown(modCase);
 
+  const confirmed = useRef(false);
+
   const blocked = shown?.action === "tempban" && shown.active;
   const formatDate = (iso: string) =>
     new Date(iso).toLocaleString(i18n.language, { dateStyle: "medium", timeStyle: "short" });
 
   return (
     <Dialog open={modCase !== null} onOpenChange={(open) => !open && onClose()}>
-      <DialogContent>
+      <DialogContent
+        onOpenAutoFocus={() => {
+          confirmed.current = false;
+        }}
+        onCloseAutoFocus={(event) => {
+          if (!confirmed.current) return;
+          event.preventDefault();
+          returnFocusTo.current?.focus();
+        }}
+      >
         {shown && (
           <>
             <DialogHeader>
@@ -87,6 +106,7 @@ export function DeleteCaseDialog({ modCase, people, onClose, onConfirm }: Delete
                   <Button
                     variant="destructive"
                     onClick={() => {
+                      confirmed.current = true;
                       onConfirm(shown.id);
                       onClose();
                     }}

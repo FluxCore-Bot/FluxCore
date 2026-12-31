@@ -10,11 +10,19 @@ import {
   upsertModSettings,
 } from "@fluxcore/systems/moderation/persistence";
 import { VALID_MOD_ACTIONS, MAX_REASON_LENGTH, CASES_PER_PAGE } from "@fluxcore/systems/moderation/constants";
+import { createDashboardAuditLog } from "../../shared/permissions.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
 
 function parseIntParam(value: string): number | null {
   const n = parseInt(value, 10);
   return Number.isFinite(n) && n > 0 ? n : null;
+}
+
+/** Undefined if absent, null if it is not a date. */
+function parseDateParam(value: string | undefined): Date | null | undefined {
+  if (!value) return undefined;
+  const date = new Date(value);
+  return Number.isNaN(date.getTime()) ? null : date;
 }
 
 export function registerModerationRoutes(app: FastifyInstance): void {
@@ -24,7 +32,7 @@ export function registerModerationRoutes(app: FastifyInstance): void {
     {
       preHandler: [requireAuth, requireGuildAdmin, requirePermission("moderation.cases.view")],
       schema: withDocs(
-        { params: { type: "object", properties: { guildId: { type: "string" } }, required: ["guildId"] }, querystring: { type: "object", properties: { page: { type: "integer", minimum: 1, default: 1 }, limit: { type: "integer", minimum: 1, maximum: 100, default: CASES_PER_PAGE }, sort: { type: "string" } } } },
+        { params: { type: "object", properties: { guildId: { type: "string" } }, required: ["guildId"] }, querystring: { type: "object", properties: { page: { type: "integer", minimum: 1, default: 1 }, limit: { type: "integer", minimum: 1, maximum: 100, default: CASES_PER_PAGE }, userId: { type: "string" }, moderatorId: { type: "string" }, action: { type: "string" }, from: { type: "string" }, to: { type: "string" }, order: { type: "string", enum: ["asc", "desc"] } } } },
         { tag: "Moderation", response: { 200: { type: "object", additionalProperties: true } } },
       ),
     },
@@ -32,7 +40,11 @@ export function registerModerationRoutes(app: FastifyInstance): void {
       const { guildId } = request.params as { guildId: string };
       const query = request.query as {
         userId?: string;
+        moderatorId?: string;
         action?: string;
+        from?: string;
+        to?: string;
+        order?: "asc" | "desc";
         page?: string;
         limit?: string;
       };
@@ -45,9 +57,20 @@ export function registerModerationRoutes(app: FastifyInstance): void {
         return;
       }
 
+      const from = parseDateParam(query.from);
+      const to = parseDateParam(query.to);
+      if (from === null || to === null) {
+        reply.code(400).send({ error: "Invalid date filter" });
+        return;
+      }
+
       const result = await getModCases(guildId, {
         targetId: query.userId,
+        moderatorId: query.moderatorId,
         action: query.action,
+        from,
+        to,
+        order: query.order,
         page: Number.isFinite(page) && page > 0 ? page : 1,
         limit: Number.isFinite(limit) && limit > 0 && limit <= 50 ? limit : CASES_PER_PAGE,
       });
@@ -130,13 +153,20 @@ export function registerModerationRoutes(app: FastifyInstance): void {
         return;
       }
 
-      const existing = await getModCaseById(caseIdNum, guildId);
-      if (!existing) {
-        reply.code(404).send({ error: "Case not found" });
+      const reason = body.reason.trim();
+      if (!reason) {
+        reply.code(400).send({ error: "A reason is required" });
         return;
       }
 
-      const updated = await updateModCase(caseIdNum, guildId, { reason: body.reason });
+      const updated = await updateModCase(caseIdNum, guildId, {
+        reason,
+        editorId: request.session!.userId,
+      });
+      if (!updated) {
+        reply.code(404).send({ error: "Case not found" });
+        return;
+      }
       reply.send(updated);
     },
   );
@@ -162,6 +192,7 @@ export function registerModerationRoutes(app: FastifyInstance): void {
         return;
       }
 
+      const modCase = await getModCaseById(caseIdNum, guildId);
       const result = await deleteModCase(caseIdNum, guildId);
       if (result === "not_found") {
         reply.code(404).send({ error: "Case not found" });
@@ -173,6 +204,23 @@ export function registerModerationRoutes(app: FastifyInstance): void {
         });
         return;
       }
+
+      // The case and its edit history are gone now, so this is the only record.
+      await createDashboardAuditLog({
+        guildId,
+        userId: request.session!.userId,
+        username: request.session!.username,
+        action: "moderation.case.delete",
+        targetType: "case",
+        targetId: String(caseIdNum),
+        details: {
+          action: modCase?.action,
+          targetId: modCase?.targetId,
+          moderatorId: modCase?.moderatorId,
+          reason: modCase?.reason,
+          createdAt: modCase?.createdAt,
+        },
+      });
 
       reply.send({ success: true });
     },

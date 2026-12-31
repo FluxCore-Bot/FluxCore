@@ -26,14 +26,18 @@
     "actions": "Accións",
     "noCases": "Non se atoparon casos.",
     "noReason": "Sen motivo",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Ningún caso coincide cos teus filtros"
   },
   "filter": {
     "allActions": "Todas as Accións",
     "anyMember": "Todos os membros",
     "memberHint": "Busca por nome ou pega un ID de usuario para atopar a alguén que marchou.",
     "searchFailed": "Non se puideron buscar membros. Téntao de novo.",
-    "useId": "Usar o ID {{id}}"
+    "useId": "Usar o ID {{id}}",
+    "anyModerator": "Todos os moderadores",
+    "to": "Ata",
+    "clear": "Borrar filtros",
+    "from": "Desde"
   },
   "pagination": {
     "previous": "Anterior",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Editar Motivo do Caso #{{id}}",
     "placeholder": "Introduce o novo motivo...",
-    "saving": "Gardando..."
+    "saving": "Gardando...",
+    "required": "Introduce un motivo.",
+    "tooLong": "Acurta o motivo a {{max}} caracteres como máximo.",
+    "restored": "Restauráronse os teus cambios sen gardar."
   },
   "editReason": "Editar motivo",
   "deleteCase": "Eliminar caso",
@@ -54,13 +61,14 @@
     "modLogChannel": "Canal de Rexistro de Moderación",
     "modLogChannelDesc": "Canal onde se rexistran as accións de moderación.",
     "loadFailed": "Non se puido cargar a configuración.",
-    "noAccess": "Non tes permiso para ver nin cambiar esta configuración."
+    "noAccess": "Non tes permiso para ver nin cambiar esta configuración.",
+    "channelMissing": "Esta canle xa non existe. Escolle outra."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Caso eliminado",
+    "caseUpdated": "Caso actualizado",
+    "deleteFailed": "Non se puido eliminar o caso",
+    "updateFailed": "Non se puido actualizar o caso",
     "settingFailed": "Non se puido actualizar a configuración"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Fallou a retirada automática"
   },
   "details": "Detalles do caso #{{id}}",
-  "memberWarnings": "Advertencias deste membro: {{total}}"
+  "memberWarnings": "Advertencias deste membro: {{total}}",
+  "empty": {
+    "title": "Aínda non hai casos",
+    "desc": "Os casos aparecen aquí cando o equipo usa /ban, /tempban, /softban, /kick, /timeout ou /note."
+  },
+  "problem": {
+    "gone": "Este caso xa non existe.",
+    "forbidden": "Non tes permiso para cambiar os casos.",
+    "retry": "Téntao de novo nun momento."
+  },
+  "edited": "Editado por {{name}}",
+  "previousReason": "Motivo anterior",
+  "showCases": "Mostrar todos os casos de {{name}}"
 }

@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import type { GuildMember } from "../lib/schemas";
 
 interface DiscordUserProps {
@@ -6,11 +7,27 @@ interface DiscordUserProps {
   user: GuildMember | undefined;
   /** Show the id under the name, for matching against Discord. */
   showId?: boolean;
+  /** Turns the name into a button. The label must say what it does, and to whom. */
+  action?: { label: string; onClick: () => void };
 }
 
 /** A person as Discord shows them, falling back to the raw id. */
-export function DiscordUser({ id, user, showId = false }: DiscordUserProps) {
-  if (!user) return <span className="font-mono text-xs select-all">{id}</span>;
+export function DiscordUser({ id, user, showId = false, action }: DiscordUserProps) {
+  const clickable = (name: ReactNode) =>
+    action ? (
+      <button
+        type="button"
+        onClick={action.onClick}
+        aria-label={action.label}
+        className="max-w-full truncate rounded-sm text-start underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+      >
+        {name}
+      </button>
+    ) : (
+      name
+    );
+
+  if (!user) return <span className="font-mono text-xs select-all">{clickable(id)}</span>;
 
   const avatar = user.avatar
     ? `https://cdn.discordapp.com/avatars/${user.id}/${user.avatar}.png?size=64`
@@ -27,7 +44,7 @@ export function DiscordUser({ id, user, showId = false }: DiscordUserProps) {
       />
       <span className="min-w-0">
         <span className="block max-w-40 truncate font-medium text-text" title={`@${user.username}`}>
-          <bdi>{user.displayName}</bdi>
+          {clickable(<bdi>{user.displayName}</bdi>)}
         </span>
         {showId && (
           <span className="block font-mono text-xs text-text-muted select-all">{id}</span>

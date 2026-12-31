@@ -416,6 +416,17 @@ export const ModCaseSchema = z.object({
   createdAt: z.string(),
   /** When the bot gave up lifting a tempban. Staff may have unbanned them since. */
   unbanFailedAt: z.string().nullable(),
+  /** Corrections to the reason, newest first. Only the case list carries them. */
+  edits: z
+    .array(
+      z.object({
+        id: z.number(),
+        editorId: z.string(),
+        previousReason: z.string().nullable(),
+        createdAt: z.string(),
+      }),
+    )
+    .default([]),
 });
 export type ModCase = z.infer<typeof ModCaseSchema>;
 export const ModCaseListSchema = z.object({

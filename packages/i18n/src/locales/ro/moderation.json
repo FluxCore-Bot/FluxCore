@@ -26,14 +26,18 @@
     "actions": "Acțiuni",
     "noCases": "Nu s-au găsit cazuri.",
     "noReason": "Niciun motiv",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Niciun caz nu se potrivește filtrelor"
   },
   "filter": {
     "allActions": "Toate Acțiunile",
     "anyMember": "Toți membrii",
     "memberHint": "Caută după nume sau lipește un ID de utilizator pentru a găsi pe cineva care a plecat.",
     "searchFailed": "Nu s-au putut căuta membri. Încearcă din nou.",
-    "useId": "Folosește ID-ul {{id}}"
+    "useId": "Folosește ID-ul {{id}}",
+    "anyModerator": "Toți moderatorii",
+    "to": "Până la",
+    "clear": "Șterge filtrele",
+    "from": "De la"
   },
   "pagination": {
     "previous": "Anterior",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Editează Motivul Cazului #{{id}}",
     "placeholder": "Introdu noul motiv...",
-    "saving": "Se salvează..."
+    "saving": "Se salvează...",
+    "required": "Introdu un motiv.",
+    "tooLong": "Scurtează motivul la cel mult {{max}} caractere.",
+    "restored": "Modificările nesalvate au fost restaurate."
   },
   "editReason": "Editează motivul",
   "deleteCase": "Șterge cazul",
@@ -54,13 +61,14 @@
     "modLogChannel": "Canal Jurnal Moderare",
     "modLogChannelDesc": "Canalul unde sunt înregistrate acțiunile de moderare.",
     "loadFailed": "Setările nu au putut fi încărcate.",
-    "noAccess": "Nu ai permisiunea de a vedea sau modifica aceste setări."
+    "noAccess": "Nu ai permisiunea de a vedea sau modifica aceste setări.",
+    "channelMissing": "Acest canal nu mai există. Alege altul."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Caz șters",
+    "caseUpdated": "Caz actualizat",
+    "deleteFailed": "Cazul nu a putut fi șters",
+    "updateFailed": "Cazul nu a putut fi actualizat",
     "settingFailed": "Actualizarea setării a eșuat"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Ridicarea automată a eșuat"
   },
   "details": "Detaliile cazului #{{id}}",
-  "memberWarnings": "Avertismente pentru acest membru: {{total}}"
+  "memberWarnings": "Avertismente pentru acest membru: {{total}}",
+  "empty": {
+    "title": "Încă nu există cazuri",
+    "desc": "Cazurile apar aici când echipa folosește /ban, /tempban, /softban, /kick, /timeout sau /note."
+  },
+  "problem": {
+    "gone": "Acest caz nu mai există.",
+    "forbidden": "Nu ai permisiunea de a modifica cazurile.",
+    "retry": "Încearcă din nou peste un moment."
+  },
+  "edited": "Editat de {{name}}",
+  "previousReason": "Motivul anterior",
+  "showCases": "Afișează toate cazurile pentru {{name}}"
 }

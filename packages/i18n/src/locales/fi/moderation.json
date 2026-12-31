@@ -26,14 +26,18 @@
     "actions": "Toiminnot",
     "noCases": "Tapauksia ei löytynyt.",
     "noReason": "Ei syytä",
-    "noCasesDesc": "No moderation cases match your filters"
+    "noCasesDesc": "Mikään tapaus ei vastaa suodattimia"
   },
   "filter": {
     "allActions": "Kaikki toiminnot",
     "anyMember": "Kaikki jäsenet",
     "memberHint": "Hae nimellä tai liitä käyttäjätunnus löytääksesi palvelimelta poistuneen henkilön.",
     "searchFailed": "Jäsenten haku epäonnistui. Yritä uudelleen.",
-    "useId": "Käytä tunnusta {{id}}"
+    "useId": "Käytä tunnusta {{id}}",
+    "anyModerator": "Kaikki moderaattorit",
+    "to": "Asti",
+    "clear": "Tyhjennä suodattimet",
+    "from": "Alkaen"
   },
   "pagination": {
     "previous": "Edellinen",
@@ -43,7 +47,10 @@
   "editDialog": {
     "title": "Muokkaa tapauksen #{{id}} syytä",
     "placeholder": "Syötä uusi syy...",
-    "saving": "Tallennetaan..."
+    "saving": "Tallennetaan...",
+    "required": "Anna syy.",
+    "tooLong": "Lyhennä syy enintään {{max}} merkkiin.",
+    "restored": "Tallentamattomat muutoksesi palautettiin."
   },
   "editReason": "Muokkaa syytä",
   "deleteCase": "Poista tapaus",
@@ -54,13 +61,14 @@
     "modLogChannel": "Moderointilokikanava",
     "modLogChannelDesc": "Kanava, johon moderointitoiminnot kirjataan.",
     "loadFailed": "Asetuksia ei voitu ladata.",
-    "noAccess": "Sinulla ei ole oikeutta nähdä tai muuttaa näitä asetuksia."
+    "noAccess": "Sinulla ei ole oikeutta nähdä tai muuttaa näitä asetuksia.",
+    "channelMissing": "Tätä kanavaa ei enää ole. Valitse toinen."
   },
   "toast": {
-    "caseDeleted": "Case deleted",
-    "caseUpdated": "Case updated",
-    "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case",
+    "caseDeleted": "Tapaus poistettu",
+    "caseUpdated": "Tapaus päivitetty",
+    "deleteFailed": "Tapauksen poistaminen epäonnistui",
+    "updateFailed": "Tapauksen päivittäminen epäonnistui",
     "settingFailed": "Asetuksen päivittäminen epäonnistui"
   },
   "loadError": {
@@ -82,5 +90,17 @@
     "unbanFailed": "Automaattinen eston purku epäonnistui"
   },
   "details": "Tapauksen #{{id}} tiedot",
-  "memberWarnings": "Tämän jäsenen varoitukset: {{total}}"
+  "memberWarnings": "Tämän jäsenen varoitukset: {{total}}",
+  "empty": {
+    "title": "Ei vielä tapauksia",
+    "desc": "Tapaukset näkyvät täällä, kun henkilökunta käyttää komentoja /ban, /tempban, /softban, /kick, /timeout tai /note."
+  },
+  "problem": {
+    "gone": "Tätä tapausta ei enää ole.",
+    "forbidden": "Sinulla ei ole oikeutta muuttaa tapauksia.",
+    "retry": "Yritä hetken kuluttua uudelleen."
+  },
+  "edited": "Muokannut {{name}}",
+  "previousReason": "Aiempi syy",
+  "showCases": "Näytä kaikki tapaukset: {{name}}"
 }
