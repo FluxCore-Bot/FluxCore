@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Anuncios de subida de nivel",
     "levelUpAnnouncementsDesc": "Anunciar cuando un miembro sube de nivel.",
     "announceDest": "Destino del anuncio",
-    "announceDestHint": "Tambien puedes ingresar un ID de canal directamente en el campo de arriba.",
     "announceDestSameChannel": "Mismo canal",
     "announceDestDM": "Mensaje directo",
     "announceMessage": "Mensaje de anuncio",
     "announceMessagePlaceholder": "{user} acaba de alcanzar el **Nivel {level}**!",
-    "announceMessageVars": "Variables: {user}, {level}, {username}"
+    "announceMessageVars": "Variables: {user}, {level}, {username}",
+    "announceDestChannel": "Un canal concreto"
   },
   "roleRewards": {
     "title": "Recompensas de roles",

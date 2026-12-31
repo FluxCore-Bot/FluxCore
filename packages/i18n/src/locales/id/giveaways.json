@@ -46,5 +46,7 @@
     "deleteFailed": "Gagal menghapus giveaway"
   },
   "empty": "Belum ada giveaway. Buat satu untuk memulai.",
-  "loading": "Memuat giveaway..."
+  "loading": "Memuat giveaway...",
+  "rerollTitle": "Undi pemenang baru untuk {{prize}}?",
+  "rerollDesc": "Ini menggantikan pemenang saat ini dan mengumumkan yang baru di Discord."
 }

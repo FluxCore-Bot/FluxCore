@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Maila-igoera iragarpenak",
     "levelUpAnnouncementsDesc": "Iragarri kide batek maila igotzen duenean.",
     "announceDest": "Iragarpen-helmuga",
-    "announceDestHint": "Kanal ID bat ere zuzenean sartu dezakezu goiko sarrera-eremuan.",
     "announceDestSameChannel": "Kanal bera",
     "announceDestDM": "Mezu zuzena",
     "announceMessage": "Iragarpen-mezua",
     "announceMessagePlaceholder": "{user} **{level} maila**-ra iritsi da!",
-    "announceMessageVars": "Aldagaiak: {user}, {level}, {username}"
+    "announceMessageVars": "Aldagaiak: {user}, {level}, {username}",
+    "announceDestChannel": "Kanal jakin bat"
   },
   "roleRewards": {
     "title": "Rol-sariak",

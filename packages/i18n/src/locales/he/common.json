@@ -53,7 +53,8 @@
     "import": "ייבוא",
     "submit": "שליחה",
     "loading": "טוען...",
-    "retry": "ניסיון חוזר"
+    "retry": "ניסיון חוזר",
+    "openInDiscord": "פתיחה ב-Discord"
   },
   "labels": {
     "enabled": "מופעל",

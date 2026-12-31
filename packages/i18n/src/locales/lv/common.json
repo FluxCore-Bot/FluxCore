@@ -53,7 +53,8 @@
     "import": "Importēt",
     "submit": "Iesniegt",
     "loading": "Ielādē...",
-    "retry": "Mēģināt vēlreiz"
+    "retry": "Mēģināt vēlreiz",
+    "openInDiscord": "Atvērt Discord"
   },
   "labels": {
     "enabled": "Iespējots",

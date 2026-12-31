@@ -53,7 +53,8 @@
     "import": "Importer",
     "submit": "Indsend",
     "loading": "Indlæser...",
-    "retry": "Prøv igen"
+    "retry": "Prøv igen",
+    "openInDiscord": "Åbn i Discord"
   },
   "labels": {
     "enabled": "Aktiveret",

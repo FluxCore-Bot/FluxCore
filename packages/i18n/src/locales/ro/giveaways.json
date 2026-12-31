@@ -46,5 +46,7 @@
     "deleteFailed": "Ștergerea tombolei a eșuat"
   },
   "empty": "Nu există tombole încă. Creează una pentru a începe.",
-  "loading": "Se încarcă tombolele..."
+  "loading": "Se încarcă tombolele...",
+  "rerollTitle": "Extragi noi câștigători pentru {{prize}}?",
+  "rerollDesc": "Aceasta înlocuiește câștigătorii actuali și îi anunță pe cei noi în Discord."
 }

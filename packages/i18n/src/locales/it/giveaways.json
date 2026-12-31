@@ -46,5 +46,7 @@
     "deleteFailed": "Impossibile eliminare il giveaway"
   },
   "empty": "Ancora nessun giveaway. Creane uno per iniziare.",
-  "loading": "Caricamento giveaway..."
+  "loading": "Caricamento giveaway...",
+  "rerollTitle": "Estrarre nuovi vincitori per {{prize}}?",
+  "rerollDesc": "Questo sostituisce i vincitori attuali e annuncia i nuovi su Discord."
 }

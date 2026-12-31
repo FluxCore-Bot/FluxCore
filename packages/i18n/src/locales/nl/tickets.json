@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Automatisch sluiten na (uren)",
-    "autoCloseDesc": "Sluit een ticket waarin zo lang niemand heeft geschreven. 0 schakelt dit uit."
+    "autoCloseDesc": "Sluit een ticket waarin zo lang niemand heeft geschreven. 0 schakelt dit uit.",
+    "staffRolesDesc": "Kunnen tickets zien en oppakken.",
+    "namingFormat": "Notatie kanaalnaam"
   },
   "actions": {
     "claim": "Claimen",
@@ -76,5 +78,8 @@
     "tickets": "Geen actieve tickets.",
     "panels": "Nog geen ticketpanelen aangemaakt."
   },
-  "loading": "Tickets laden..."
+  "loading": "Tickets laden...",
+  "details": "Ticket #{{id}}",
+  "closeTitle": "Ticket #{{id}} sluiten?",
+  "closeDesc": "Het transcript wordt opgeslagen als er een transcriptkanaal is ingesteld. Daarna wordt het kanaal verwijderd."
 }

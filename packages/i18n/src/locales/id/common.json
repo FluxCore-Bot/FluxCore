@@ -53,7 +53,8 @@
     "import": "Impor",
     "submit": "Kirim",
     "loading": "Memuat...",
-    "retry": "Coba Lagi"
+    "retry": "Coba Lagi",
+    "openInDiscord": "Buka di Discord"
   },
   "labels": {
     "enabled": "Diaktifkan",

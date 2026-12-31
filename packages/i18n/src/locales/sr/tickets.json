@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Automatski zatvori posle (sati)",
-    "autoCloseDesc": "Zatvara tiket u koji niko nije pisao toliko dugo. 0 to isključuje."
+    "autoCloseDesc": "Zatvara tiket u koji niko nije pisao toliko dugo. 0 to isključuje.",
+    "staffRolesDesc": "Mogu da vide i preuzmu tikete.",
+    "namingFormat": "Format imena kanala"
   },
   "actions": {
     "claim": "Preuzmi",
@@ -76,5 +78,8 @@
     "tickets": "Nema aktivnih tiketa.",
     "panels": "Nema kreiranih panela tiketa."
   },
-  "loading": "Ucitavanje tiketa..."
+  "loading": "Ucitavanje tiketa...",
+  "details": "Tiket #{{id}}",
+  "closeTitle": "Zatvoriti tiket #{{id}}?",
+  "closeDesc": "Transkript se čuva ako je podešen kanal za transkripte. Zatim se kanal briše."
 }

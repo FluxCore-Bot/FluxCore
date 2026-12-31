@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Chiusura automatica dopo (ore)",
-    "autoCloseDesc": "Chiude un ticket in cui nessuno ha scritto per questo tempo. 0 la disattiva."
+    "autoCloseDesc": "Chiude un ticket in cui nessuno ha scritto per questo tempo. 0 la disattiva.",
+    "staffRolesDesc": "Possono vedere e prendere in carico i ticket.",
+    "namingFormat": "Formato del nome del canale"
   },
   "actions": {
     "claim": "Rivendica",
@@ -76,5 +78,8 @@
     "tickets": "Nessun ticket attivo.",
     "panels": "Nessun pannello ticket creato ancora."
   },
-  "loading": "Caricamento ticket..."
+  "loading": "Caricamento ticket...",
+  "details": "Ticket #{{id}}",
+  "closeTitle": "Chiudere il ticket #{{id}}?",
+  "closeDesc": "La trascrizione viene salvata se è impostato un canale per le trascrizioni. Poi il canale viene eliminato."
 }

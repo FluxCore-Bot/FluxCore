@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "סגירה אוטומטית אחרי (שעות)",
-    "autoCloseDesc": "סוגר פנייה שאף אחד לא כתב בה במשך הזמן הזה. 0 מכבה זאת."
+    "autoCloseDesc": "סוגר פנייה שאף אחד לא כתב בה במשך הזמן הזה. 0 מכבה זאת.",
+    "staffRolesDesc": "יכולים לראות פניות ולקחת אותן לטיפול.",
+    "namingFormat": "תבנית שם הערוץ"
   },
   "actions": {
     "claim": "תפוס",
@@ -76,5 +78,8 @@
     "tickets": "אין פניות פעילות.",
     "panels": "לא נוצרו לוחות פניות עדיין."
   },
-  "loading": "טוען פניות..."
+  "loading": "טוען פניות...",
+  "details": "פנייה #{{id}}",
+  "closeTitle": "לסגור את פנייה #{{id}}?",
+  "closeDesc": "התמליל נשמר אם הוגדר ערוץ תמלילים. לאחר מכן הערוץ נמחק."
 }

@@ -53,7 +53,8 @@
     "import": "Nhập",
     "submit": "Gửi",
     "loading": "Đang tải...",
-    "retry": "Thử Lại"
+    "retry": "Thử Lại",
+    "openInDiscord": "Mở trong Discord"
   },
   "labels": {
     "enabled": "Đang Bật",

@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "자동 종료까지의 시간(시간)",
-    "autoCloseDesc": "이 시간 동안 아무도 글을 쓰지 않은 티켓을 닫습니다. 0이면 꺼집니다."
+    "autoCloseDesc": "이 시간 동안 아무도 글을 쓰지 않은 티켓을 닫습니다. 0이면 꺼집니다.",
+    "staffRolesDesc": "티켓을 보고 담당할 수 있습니다.",
+    "namingFormat": "채널 이름 형식"
   },
   "actions": {
     "claim": "담당",
@@ -76,5 +78,8 @@
     "tickets": "활성 티켓이 없습니다.",
     "panels": "아직 티켓 패널이 생성되지 않았습니다."
   },
-  "loading": "티켓 불러오는 중..."
+  "loading": "티켓 불러오는 중...",
+  "details": "티켓 #{{id}}",
+  "closeTitle": "티켓 #{{id}}을(를) 닫을까요?",
+  "closeDesc": "기록 채널이 설정되어 있으면 대화 기록이 저장됩니다. 그런 다음 채널이 삭제됩니다."
 }

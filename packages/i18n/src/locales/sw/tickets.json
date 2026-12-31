@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Funga kiotomatiki baada ya (saa)",
-    "autoCloseDesc": "Hufunga tiketi ambayo hakuna aliyeandika kwa muda huu. 0 huzima hili."
+    "autoCloseDesc": "Hufunga tiketi ambayo hakuna aliyeandika kwa muda huu. 0 huzima hili.",
+    "staffRolesDesc": "Wanaweza kuona na kuchukua tiketi.",
+    "namingFormat": "Muundo wa jina la chaneli"
   },
   "actions": {
     "claim": "Chukua",
@@ -76,5 +78,8 @@
     "tickets": "Hakuna tiketi hai.",
     "panels": "Hakuna paneli za tiketi zilizotengenezwa bado."
   },
-  "loading": "Inapakia tiketi..."
+  "loading": "Inapakia tiketi...",
+  "details": "Tiketi #{{id}}",
+  "closeTitle": "Funga tiketi #{{id}}?",
+  "closeDesc": "Nakala huhifadhiwa ikiwa chaneli ya nakala imewekwa. Kisha chaneli hufutwa."
 }

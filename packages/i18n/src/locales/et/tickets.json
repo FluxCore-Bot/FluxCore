@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Sulge automaatselt pärast (tundi)",
-    "autoCloseDesc": "Sulgeb pileti, kuhu keegi pole nii kaua kirjutanud. 0 lülitab selle välja."
+    "autoCloseDesc": "Sulgeb pileti, kuhu keegi pole nii kaua kirjutanud. 0 lülitab selle välja.",
+    "staffRolesDesc": "Näevad pileteid ja saavad need enda peale võtta.",
+    "namingFormat": "Kanali nime vorming"
   },
   "actions": {
     "claim": "Hõiva",
@@ -76,5 +78,8 @@
     "tickets": "Aktiivseid pileteid pole.",
     "panels": "Piletipaneele pole veel loodud."
   },
-  "loading": "Laadin pileteid..."
+  "loading": "Laadin pileteid...",
+  "details": "Pilet #{{id}}",
+  "closeTitle": "Kas sulgeda pilet #{{id}}?",
+  "closeDesc": "Ärakiri salvestatakse, kui ärakirjade kanal on määratud. Seejärel kanal kustutatakse."
 }

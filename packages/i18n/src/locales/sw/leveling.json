@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Matangazo ya Kupanda Kiwango",
     "levelUpAnnouncementsDesc": "Tangazo wakati mwanachama anapanda kiwango.",
     "announceDest": "Mahali pa Tangazo",
-    "announceDestHint": "Unaweza pia kuingiza kitambulisho cha chaneli moja kwa moja kwenye sehemu ya kuingiza hapo juu.",
     "announceDestSameChannel": "Chaneli Ile Ile",
     "announceDestDM": "Ujumbe wa Moja kwa Moja",
     "announceMessage": "Ujumbe wa Tangazo",
     "announceMessagePlaceholder": "{user} amefikia **Kiwango {level}**!",
-    "announceMessageVars": "Vigezo: {user}, {level}, {username}"
+    "announceMessageVars": "Vigezo: {user}, {level}, {username}",
+    "announceDestChannel": "Chaneli mahususi"
   },
   "roleRewards": {
     "title": "Tuzo za Majukumu",

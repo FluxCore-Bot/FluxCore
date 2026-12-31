@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Samodejno zapri po (urah)",
-    "autoCloseDesc": "Zapre zahtevek, v katerega tako dolgo ni nihče pisal. 0 to izklopi."
+    "autoCloseDesc": "Zapre zahtevek, v katerega tako dolgo ni nihče pisal. 0 to izklopi.",
+    "staffRolesDesc": "Lahko vidijo in prevzamejo zahtevke.",
+    "namingFormat": "Oblika imena kanala"
   },
   "actions": {
     "claim": "Prevzemi",
@@ -76,5 +78,8 @@
     "tickets": "Ni aktivnih vstopnic.",
     "panels": "Še ni ustvarjenih plošč vstopnic."
   },
-  "loading": "Nalaganje vstopnic..."
+  "loading": "Nalaganje vstopnic...",
+  "details": "Zahtevek #{{id}}",
+  "closeTitle": "Zapreti zahtevek #{{id}}?",
+  "closeDesc": "Prepis se shrani, če je nastavljen kanal za prepise. Nato se kanal izbriše."
 }

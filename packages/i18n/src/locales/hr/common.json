@@ -53,7 +53,8 @@
     "import": "Uvezi",
     "submit": "Pošalji",
     "loading": "Učitavanje...",
-    "retry": "Pokušaj ponovo"
+    "retry": "Pokušaj ponovo",
+    "openInDiscord": "Otvori u Discordu"
   },
   "labels": {
     "enabled": "Omogućeno",

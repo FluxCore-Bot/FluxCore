@@ -46,5 +46,7 @@
     "deleteFailed": "Kunne ikke slette konkurranse"
   },
   "empty": "Ingen konkurranser ennå. Opprett en for å komme i gang.",
-  "loading": "Laster konkurranser..."
+  "loading": "Laster konkurranser...",
+  "rerollTitle": "Trekke nye vinnere av {{prize}}?",
+  "rerollDesc": "Dette erstatter de nåværende vinnerne og kunngjør de nye i Discord."
 }

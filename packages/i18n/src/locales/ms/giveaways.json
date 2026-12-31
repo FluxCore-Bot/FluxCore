@@ -46,5 +46,7 @@
     "deleteFailed": "Gagal memadam giveaway"
   },
   "empty": "Belum ada giveaway. Cipta satu untuk bermula.",
-  "loading": "Memuatkan giveaway..."
+  "loading": "Memuatkan giveaway...",
+  "rerollTitle": "Cabut pemenang baharu untuk {{prize}}?",
+  "rerollDesc": "Ini menggantikan pemenang semasa dan mengumumkan yang baharu dalam Discord."
 }

@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "自動關閉時間（小時）",
-    "autoCloseDesc": "關閉在此時間內無人發言的客服單。0 表示不啟用。"
+    "autoCloseDesc": "關閉在此時間內無人發言的客服單。0 表示不啟用。",
+    "staffRolesDesc": "可以檢視並接手客服單。",
+    "namingFormat": "頻道名稱格式"
   },
   "actions": {
     "claim": "認領",
@@ -76,5 +78,8 @@
     "tickets": "沒有活躍工單。",
     "panels": "尚未建立工單面板。"
   },
-  "loading": "正在載入工單..."
+  "loading": "正在載入工單...",
+  "details": "客服單 #{{id}}",
+  "closeTitle": "關閉客服單 #{{id}}？",
+  "closeDesc": "如果設定了紀錄頻道，將儲存聊天紀錄。然後頻道會被刪除。"
 }

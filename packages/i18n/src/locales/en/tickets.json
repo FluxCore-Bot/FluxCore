@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Auto-Close After (hours)",
-    "autoCloseDesc": "Closes a ticket nobody has written in for this long. 0 turns this off."
+    "autoCloseDesc": "Closes a ticket nobody has written in for this long. 0 turns this off.",
+    "staffRolesDesc": "Can see and claim tickets.",
+    "namingFormat": "Channel name format"
   },
   "actions": {
     "claim": "Claim",
@@ -76,5 +78,8 @@
     "tickets": "No active tickets.",
     "panels": "No ticket panels created yet."
   },
-  "loading": "Loading tickets..."
+  "loading": "Loading tickets...",
+  "details": "Ticket #{{id}}",
+  "closeTitle": "Close ticket #{{id}}?",
+  "closeDesc": "The transcript is saved if a transcript channel is set. Then the channel is deleted."
 }

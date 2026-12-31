@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Închidere automată după (ore)",
-    "autoCloseDesc": "Închide un tichet în care nu a scris nimeni atât timp. 0 dezactivează opțiunea."
+    "autoCloseDesc": "Închide un tichet în care nu a scris nimeni atât timp. 0 dezactivează opțiunea.",
+    "staffRolesDesc": "Pot vedea și prelua tichete.",
+    "namingFormat": "Formatul numelui canalului"
   },
   "actions": {
     "claim": "Revendică",
@@ -76,5 +78,8 @@
     "tickets": "Nu există tichete active.",
     "panels": "Nu există panouri de tichete create încă."
   },
-  "loading": "Se încarcă tichetele..."
+  "loading": "Se încarcă tichetele...",
+  "details": "Tichetul #{{id}}",
+  "closeTitle": "Închizi tichetul #{{id}}?",
+  "closeDesc": "Transcrierea se salvează dacă este setat un canal pentru transcrieri. Apoi canalul este șters."
 }

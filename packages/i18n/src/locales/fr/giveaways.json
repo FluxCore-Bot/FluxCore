@@ -46,5 +46,7 @@
     "deleteFailed": "Echec de la suppression du concours"
   },
   "empty": "Aucun concours pour l'instant. Creez-en un pour commencer.",
-  "loading": "Chargement des concours..."
+  "loading": "Chargement des concours...",
+  "rerollTitle": "Tirer de nouveaux gagnants pour {{prize}} ?",
+  "rerollDesc": "Cela remplace les gagnants actuels et annonce les nouveaux dans Discord."
 }

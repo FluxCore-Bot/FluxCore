@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Roles del staff",
     "namingFormatHint": "Variables: {number} (con ceros), {username}",
     "autoClose": "Cierre automático tras (horas)",
-    "autoCloseDesc": "Cierra un ticket en el que nadie ha escrito durante este tiempo. 0 lo desactiva."
+    "autoCloseDesc": "Cierra un ticket en el que nadie ha escrito durante este tiempo. 0 lo desactiva.",
+    "staffRolesDesc": "Pueden ver y atender tickets.",
+    "namingFormat": "Formato del nombre del canal"
   },
   "actions": {
     "claim": "Reclamar",
@@ -76,5 +78,8 @@
     "tickets": "No hay tickets activos.",
     "panels": "Aun no se han creado paneles de tickets."
   },
-  "loading": "Cargando tickets..."
+  "loading": "Cargando tickets...",
+  "details": "Ticket #{{id}}",
+  "closeTitle": "¿Cerrar el ticket #{{id}}?",
+  "closeDesc": "La transcripción se guarda si hay un canal de transcripciones configurado. Después se elimina el canal."
 }

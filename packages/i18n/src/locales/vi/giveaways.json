@@ -46,5 +46,7 @@
     "deleteFailed": "Xóa giveaway thất bại"
   },
   "empty": "Chưa có giveaway nào. Tạo một cái để bắt đầu.",
-  "loading": "Đang tải giveaway..."
+  "loading": "Đang tải giveaway...",
+  "rerollTitle": "Rút người thắng mới cho {{prize}}?",
+  "rerollDesc": "Thao tác này thay thế người thắng hiện tại và công bố người thắng mới trên Discord."
 }

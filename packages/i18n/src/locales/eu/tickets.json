@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Itxi automatikoki (ordu) ondoren",
-    "autoCloseDesc": "Hainbeste denboran inork idatzi ez duen tiketa ixten du. 0k desaktibatzen du."
+    "autoCloseDesc": "Hainbeste denboran inork idatzi ez duen tiketa ixten du. 0k desaktibatzen du.",
+    "staffRolesDesc": "Tiketak ikusi eta har ditzakete.",
+    "namingFormat": "Kanalaren izenaren formatua"
   },
   "actions": {
     "claim": "Erreklamatu",
@@ -76,5 +78,8 @@
     "tickets": "Ez dago txartel aktiborik.",
     "panels": "Oraindik ez da txartel panelik sortu."
   },
-  "loading": "Txartelak kargatzen..."
+  "loading": "Txartelak kargatzen...",
+  "details": "#{{id}} tiketa",
+  "closeTitle": "#{{id}} tiketa itxi?",
+  "closeDesc": "Transkripzioa gordetzen da transkripzio-kanala ezarrita badago. Gero kanala ezabatzen da."
 }

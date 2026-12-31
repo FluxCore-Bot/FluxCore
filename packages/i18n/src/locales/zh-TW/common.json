@@ -53,7 +53,8 @@
     "import": "匯入",
     "submit": "提交",
     "loading": "載入中...",
-    "retry": "重試"
+    "retry": "重試",
+    "openInDiscord": "在 Discord 中開啟"
   },
   "labels": {
     "enabled": "已啟用",

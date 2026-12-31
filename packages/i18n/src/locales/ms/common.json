@@ -53,7 +53,8 @@
     "import": "Import",
     "submit": "Hantar",
     "loading": "Memuatkan...",
-    "retry": "Cuba Semula"
+    "retry": "Cuba Semula",
+    "openInDiscord": "Buka dalam Discord"
   },
   "labels": {
     "enabled": "Diaktifkan",

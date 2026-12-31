@@ -150,7 +150,7 @@ describe("a page whose data failed to load", () => {
 describe("staff who can see the list but not the settings", () => {
   const LISTS: Record<string, unknown> = {
     warnings: { warnings: [], total: 4, serverTotal: 4 },
-    tickets: { tickets: [], total: 4 },
+    tickets: { tickets: [], total: 4, counts: { total: 9, open: 3, claimed: 1 } },
     suggestions: { suggestions: [], total: 4 },
     leaderboard: { entries: [], leaderboard: [], users: [], total: 4, page: 1, limit: 25 },
     starboard: { entries: [], total: 4, page: 1 },

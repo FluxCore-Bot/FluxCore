@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Sulje automaattisesti (tunnin) jälkeen",
-    "autoCloseDesc": "Sulkee tiketin, johon kukaan ei ole kirjoittanut näin pitkään aikaan. 0 poistaa tämän käytöstä."
+    "autoCloseDesc": "Sulkee tiketin, johon kukaan ei ole kirjoittanut näin pitkään aikaan. 0 poistaa tämän käytöstä.",
+    "staffRolesDesc": "Voivat nähdä ja ottaa tikettejä.",
+    "namingFormat": "Kanavan nimen muoto"
   },
   "actions": {
     "claim": "Varaa",
@@ -76,5 +78,8 @@
     "tickets": "Ei aktiivisia tikettejä.",
     "panels": "Ei tikettipaneeleita luotu vielä."
   },
-  "loading": "Ladataan tikettejä..."
+  "loading": "Ladataan tikettejä...",
+  "details": "Tiketti #{{id}}",
+  "closeTitle": "Suljetaanko tiketti #{{id}}?",
+  "closeDesc": "Keskustelu tallennetaan, jos tallennekanava on asetettu. Sen jälkeen kanava poistetaan."
 }

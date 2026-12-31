@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Seviye Atlama Duyuruları",
     "levelUpAnnouncementsDesc": "Bir üye seviye atladığında duyur.",
     "announceDest": "Duyuru Hedefi",
-    "announceDestHint": "Yukarıdaki alana doğrudan bir kanal kimliği de girebilirsiniz.",
     "announceDestSameChannel": "Aynı Kanal",
     "announceDestDM": "Doğrudan Mesaj",
     "announceMessage": "Duyuru Mesajı",
     "announceMessagePlaceholder": "{user} az önce **Seviye {level}**'e ulaştı!",
-    "announceMessageVars": "Değişkenler: {user}, {level}, {username}"
+    "announceMessageVars": "Değişkenler: {user}, {level}, {username}",
+    "announceDestChannel": "Belirli bir kanal"
   },
   "roleRewards": {
     "title": "Rol Ödülleri",

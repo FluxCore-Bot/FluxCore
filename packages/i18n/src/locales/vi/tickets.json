@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Tự động đóng sau (giờ)",
-    "autoCloseDesc": "Đóng phiếu không có ai viết trong khoảng thời gian này. 0 để tắt."
+    "autoCloseDesc": "Đóng phiếu không có ai viết trong khoảng thời gian này. 0 để tắt.",
+    "staffRolesDesc": "Có thể xem và nhận phiếu.",
+    "namingFormat": "Định dạng tên kênh"
   },
   "actions": {
     "claim": "Nhận",
@@ -76,5 +78,8 @@
     "tickets": "Không có phiếu đang hoạt động.",
     "panels": "Chưa có bảng phiếu hỗ trợ nào được tạo."
   },
-  "loading": "Đang tải phiếu..."
+  "loading": "Đang tải phiếu...",
+  "details": "Phiếu #{{id}}",
+  "closeTitle": "Đóng phiếu #{{id}}?",
+  "closeDesc": "Bản ghi được lưu nếu đã đặt kênh lưu bản ghi. Sau đó kênh sẽ bị xóa."
 }

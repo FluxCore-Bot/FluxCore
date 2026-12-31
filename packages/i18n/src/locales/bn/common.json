@@ -53,7 +53,8 @@
     "import": "আমদানি",
     "submit": "জমা দিন",
     "loading": "লোড হচ্ছে...",
-    "retry": "পুনরায় চেষ্টা করুন"
+    "retry": "পুনরায় চেষ্টা করুন",
+    "openInDiscord": "Discord-এ খুলুন"
   },
   "labels": {
     "enabled": "সক্রিয়",

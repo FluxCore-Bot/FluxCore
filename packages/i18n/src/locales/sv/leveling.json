@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Nivå-uppmeddelanden",
     "levelUpAnnouncementsDesc": "Meddela när en medlem går upp i nivå.",
     "announceDest": "Meddelandedestination",
-    "announceDestHint": "Du kan även ange ett kanal-ID direkt i inmatningen ovan.",
     "announceDestSameChannel": "Samma kanal",
     "announceDestDM": "Direktmeddelande",
     "announceMessage": "Meddelandetext",
     "announceMessagePlaceholder": "{user} har just nått **Nivå {level}**!",
-    "announceMessageVars": "Variabler: {user}, {level}, {username}"
+    "announceMessageVars": "Variabler: {user}, {level}, {username}",
+    "announceDestChannel": "En viss kanal"
   },
   "roleRewards": {
     "title": "Rollbelöningar",

@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Obavestenja o napredovanju",
     "levelUpAnnouncementsDesc": "Obavestite kada clan napreduje na sledeci nivo.",
     "announceDest": "Odrediste obavestenja",
-    "announceDestHint": "Mozete takode uneti ID kanala direktno u polje iznad.",
     "announceDestSameChannel": "Isti kanal",
     "announceDestDM": "Privatna poruka",
     "announceMessage": "Poruka obavestenja",
     "announceMessagePlaceholder": "{user} je upravo dostigao **nivo {level}**!",
-    "announceMessageVars": "Promenljive: {user}, {level}, {username}"
+    "announceMessageVars": "Promenljive: {user}, {level}, {username}",
+    "announceDestChannel": "Određeni kanal"
   },
   "roleRewards": {
     "title": "Nagrade uloga",

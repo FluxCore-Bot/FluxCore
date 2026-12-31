@@ -46,5 +46,7 @@
     "deleteFailed": "Failed to delete giveaway"
   },
   "empty": "No giveaways yet. Create one to get started.",
-  "loading": "Loading giveaways..."
+  "loading": "Loading giveaways...",
+  "rerollTitle": "Draw new winners for {{prize}}?",
+  "rerollDesc": "This replaces the current winners and announces the new ones in Discord."
 }

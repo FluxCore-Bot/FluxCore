@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Cargos da equipe",
     "namingFormatHint": "Variáveis: {number} (com zeros à esquerda), {username}",
     "autoClose": "Fecho automático após (horas)",
-    "autoCloseDesc": "Fecha um ticket em que ninguém escreveu durante este tempo. 0 desativa."
+    "autoCloseDesc": "Fecha um ticket em que ninguém escreveu durante este tempo. 0 desativa.",
+    "staffRolesDesc": "Podem ver e assumir tickets.",
+    "namingFormat": "Formato do nome do canal"
   },
   "actions": {
     "claim": "Reivindicar",
@@ -76,5 +78,8 @@
     "tickets": "Sem tickets ativos.",
     "panels": "Nenhum painel de tickets criado ainda."
   },
-  "loading": "A carregar tickets..."
+  "loading": "A carregar tickets...",
+  "details": "Ticket #{{id}}",
+  "closeTitle": "Fechar o ticket #{{id}}?",
+  "closeDesc": "A transcrição é guardada se houver um canal de transcrições definido. Depois, o canal é eliminado."
 }

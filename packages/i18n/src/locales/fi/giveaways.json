@@ -46,5 +46,7 @@
     "deleteFailed": "Arvonnan poistaminen epäonnistui"
   },
   "empty": "Ei arvontoja vielä. Luo yksi aloittaaksesi.",
-  "loading": "Ladataan arvontoja..."
+  "loading": "Ladataan arvontoja...",
+  "rerollTitle": "Arvotaanko uudet voittajat palkinnolle {{prize}}?",
+  "rerollDesc": "Tämä korvaa nykyiset voittajat ja ilmoittaa uudet Discordissa."
 }

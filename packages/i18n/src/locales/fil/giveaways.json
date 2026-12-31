@@ -46,5 +46,7 @@
     "deleteFailed": "Hindi nabura ang giveaway"
   },
   "empty": "Wala pang mga giveaway. Gumawa ng isa upang magsimula.",
-  "loading": "Naglo-load ng mga giveaway..."
+  "loading": "Naglo-load ng mga giveaway...",
+  "rerollTitle": "Bumunot ng mga bagong panalo para sa {{prize}}?",
+  "rerollDesc": "Papalitan nito ang mga kasalukuyang nanalo at iaanunsyo ang mga bago sa Discord."
 }

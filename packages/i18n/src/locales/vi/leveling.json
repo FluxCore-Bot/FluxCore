@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Thông Báo Lên Cấp",
     "levelUpAnnouncementsDesc": "Thông báo khi một thành viên lên cấp.",
     "announceDest": "Điểm Đến Thông Báo",
-    "announceDestHint": "Bạn cũng có thể nhập ID kênh trực tiếp vào ô nhập ở trên.",
     "announceDestSameChannel": "Cùng Kênh",
     "announceDestDM": "Tin Nhắn Trực Tiếp",
     "announceMessage": "Tin Nhắn Thông Báo",
     "announceMessagePlaceholder": "{user} vừa đạt **Cấp {level}**!",
-    "announceMessageVars": "Biến: {user}, {level}, {username}"
+    "announceMessageVars": "Biến: {user}, {level}, {username}",
+    "announceDestChannel": "Một kênh cụ thể"
   },
   "roleRewards": {
     "title": "Phần Thưởng Vai Trò",

@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Anunțuri de Avansare în Nivel",
     "levelUpAnnouncementsDesc": "Anunță când un membru avansează în nivel.",
     "announceDest": "Destinația Anunțului",
-    "announceDestHint": "Poți introduce și un ID de canal direct în câmpul de mai sus.",
     "announceDestSameChannel": "Același Canal",
     "announceDestDM": "Mesaj Direct",
     "announceMessage": "Mesajul de Anunț",
     "announceMessagePlaceholder": "{user} tocmai a atins **Nivelul {level}**!",
-    "announceMessageVars": "Variabile: {user}, {level}, {username}"
+    "announceMessageVars": "Variabile: {user}, {level}, {username}",
+    "announceDestChannel": "Un anumit canal"
   },
   "roleRewards": {
     "title": "Recompense de Roluri",

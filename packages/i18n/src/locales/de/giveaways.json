@@ -46,5 +46,7 @@
     "deleteFailed": "Gewinnspiel konnte nicht geloescht werden"
   },
   "empty": "Noch keine Gewinnspiele. Erstellen Sie eines, um loszulegen.",
-  "loading": "Gewinnspiele werden geladen..."
+  "loading": "Gewinnspiele werden geladen...",
+  "rerollTitle": "Neue Gewinner für {{prize}} ziehen?",
+  "rerollDesc": "Das ersetzt die bisherigen Gewinner und gibt die neuen in Discord bekannt."
 }

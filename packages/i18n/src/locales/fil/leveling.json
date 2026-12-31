@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Mga Anunsyo ng Level-up",
     "levelUpAnnouncementsDesc": "Mag-anunsyo kapag nag-level up ang isang miyembro.",
     "announceDest": "Destinasyon ng Anunsyo",
-    "announceDestHint": "Maaari ka ring direktang mag-enter ng channel ID sa input sa itaas.",
     "announceDestSameChannel": "Parehong Channel",
     "announceDestDM": "Direktang Mensahe",
     "announceMessage": "Mensahe ng Anunsyo",
     "announceMessagePlaceholder": "{user} ay umabot na sa **Level {level}**!",
-    "announceMessageVars": "Mga Variable: {user}, {level}, {username}"
+    "announceMessageVars": "Mga Variable: {user}, {level}, {username}",
+    "announceDestChannel": "Isang partikular na channel"
   },
   "roleRewards": {
     "title": "Mga Gantimpala ng Role",

@@ -8,6 +8,7 @@ import {
 } from "@fluxcore/systems/tickets/config";
 import {
   getTickets,
+  countTickets,
   getTicketById,
   getTicketPanels,
   getTicketPanel,
@@ -58,8 +59,8 @@ export function registerTicketRoutes(app: FastifyInstance): void {
         filters.userId = query.userId;
       }
 
-      const result = await getTickets(guildId, filters);
-      reply.send(result);
+      const [result, counts] = await Promise.all([getTickets(guildId, filters), countTickets(guildId)]);
+      reply.send({ ...result, counts });
     },
   );
 

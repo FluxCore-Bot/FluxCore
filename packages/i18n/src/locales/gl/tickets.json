@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Peche automático tras (horas)",
-    "autoCloseDesc": "Pecha un tícket no que ninguén escribiu durante este tempo. 0 desactívao."
+    "autoCloseDesc": "Pecha un tícket no que ninguén escribiu durante este tempo. 0 desactívao.",
+    "staffRolesDesc": "Poden ver e atender tíckets.",
+    "namingFormat": "Formato do nome da canle"
   },
   "actions": {
     "claim": "Reclamar",
@@ -76,5 +78,8 @@
     "tickets": "Non hai tickets activos.",
     "panels": "Aínda non se crearon paneis de tickets."
   },
-  "loading": "Cargando tickets..."
+  "loading": "Cargando tickets...",
+  "details": "Tícket #{{id}}",
+  "closeTitle": "Pechar o tícket #{{id}}?",
+  "closeDesc": "A transcrición gárdase se hai unha canle de transcricións definida. Despois elimínase a canle."
 }

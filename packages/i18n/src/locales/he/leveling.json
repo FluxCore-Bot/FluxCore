@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "הכרזות עליית רמה",
     "levelUpAnnouncementsDesc": "הכרז כאשר חבר עולה רמה.",
     "announceDest": "יעד הכרזה",
-    "announceDestHint": "ניתן גם להזין מזהה ערוץ ישירות בשדה למעלה.",
     "announceDestSameChannel": "אותו ערוץ",
     "announceDestDM": "הודעה פרטית",
     "announceMessage": "הודעת הכרזה",
     "announceMessagePlaceholder": "{user} הגיע ל-**רמה {level}**!",
-    "announceMessageVars": "משתנים: {user}, {level}, {username}"
+    "announceMessageVars": "משתנים: {user}, {level}, {username}",
+    "announceDestChannel": "ערוץ מסוים"
   },
   "roleRewards": {
     "title": "תגמולי תפקידים",

@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Stäng automatiskt efter (timmar)",
-    "autoCloseDesc": "Stänger ett ärende som ingen har skrivit i så länge. 0 stänger av detta."
+    "autoCloseDesc": "Stänger ett ärende som ingen har skrivit i så länge. 0 stänger av detta.",
+    "staffRolesDesc": "Kan se och ta ärenden.",
+    "namingFormat": "Format för kanalnamn"
   },
   "actions": {
     "claim": "Tilldela",
@@ -76,5 +78,8 @@
     "tickets": "Inga aktiva ärenden.",
     "panels": "Inga ärendepaneler skapade ännu."
   },
-  "loading": "Laddar ärenden..."
+  "loading": "Laddar ärenden...",
+  "details": "Ärende #{{id}}",
+  "closeTitle": "Stänga ärende #{{id}}?",
+  "closeDesc": "Utskriften sparas om en utskriftskanal är vald. Sedan tas kanalen bort."
 }

@@ -5,6 +5,9 @@ import { toast } from "sonner";
 import { ApiError } from "../../../shared/lib/client";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
 import { EmptyState } from "../../../shared/components/EmptyState";
+import { ChannelName, RoleName } from "../../../shared/components/ChannelName";
+import { MemberName } from "../../../shared/components/MemberName";
+import { usePeople } from "../../../shared/hooks/usePeople";
 import { LoadError } from "../../../shared/components/LoadError";
 import { PageHeader } from "../../../shared/components/PageHeader";
 import {
@@ -54,7 +57,7 @@ function formatVoiceTime(minutes: number, t: (key: string, opts?: Record<string,
 
 export function LevelingPage() {
   const { guildId } = useParams({ from: "/guild/$guildId" });
-  const { t } = useTranslation(["leveling", "common"]);
+  const { t } = useTranslation(["leveling", "common", "warnings"]);
   const [page, setPage] = useState(1);
 
   // Leaderboard
@@ -134,16 +137,31 @@ export function LevelingPage() {
     );
   }
 
-  function handleAnnounceChannelChange(value: string) {
-    const channel = value === "same" ? null : value === "dm" ? "dm" : value;
+  // Choosing "a specific channel" saves nothing until a channel is picked.
+  const [pickingChannel, setPickingChannel] = useState(false);
+  const saved = settings?.announceChannel ?? null;
+  const announceChannelId = saved && saved !== "dm" ? saved : null;
+  const destination =
+    announceChannelId || pickingChannel ? "channel" : saved === "dm" ? "dm" : "same";
+
+  function saveAnnounceChannel(announceChannel: string | null) {
     updateSettings.mutate(
-      { announceChannel: channel },
+      { announceChannel },
       {
+        onSuccess: () => setPickingChannel(false),
         onError: (err) =>
           toast.error(err instanceof ApiError ? err.message : t("toast.saveFailed")),
       },
     );
   }
+
+  function handleAnnounceChannelChange(value: string) {
+    setPickingChannel(value === "channel");
+    if (value === "same") saveAnnounceChannel(null);
+    if (value === "dm") saveAnnounceChannel("dm");
+  }
+
+  const people = usePeople(guildId, (leaderboardData?.entries ?? []).map((entry) => entry.userId));
 
   function handleAnnounceMessageChange(value: string) {
     updateSettings.mutate(
@@ -318,7 +336,7 @@ export function LevelingPage() {
                     <TableHeader>
                       <TableRow>
                         <TableHead className="w-16">{t("table.rank")}</TableHead>
-                        <TableHead>{t("table.userId")}</TableHead>
+                        <TableHead>{t("warnings:table.user")}</TableHead>
                         <TableHead>{t("table.level")}</TableHead>
                         <TableHead>{t("table.xp")}</TableHead>
                         <TableHead>{t("table.messages")}</TableHead>
@@ -331,7 +349,7 @@ export function LevelingPage() {
                           <TableCell className="font-mono text-xs font-bold">
                             #{(page - 1) * 10 + i + 1}
                           </TableCell>
-                          <TableCell className="font-mono text-xs">{entry.userId}</TableCell>
+                          <TableCell><MemberName guildId={guildId} id={entry.userId} people={people} /></TableCell>
                           <TableCell className="font-bold">{entry.level}</TableCell>
                           <TableCell>{entry.xp.toLocaleString()}</TableCell>
                           <TableCell>{entry.messageCount.toLocaleString()}</TableCell>
@@ -503,7 +521,7 @@ export function LevelingPage() {
                       <div>
                         <Label htmlFor="leveling-field-1">{t("settings.announceDest")}</Label>
                         <Select
-                          value={settings.announceChannel === null ? "same" : settings.announceChannel === "dm" ? "dm" : "channel"}
+                          value={destination}
                           onValueChange={handleAnnounceChannelChange}
                         >
                           <SelectTrigger id="leveling-field-1" className="w-64">
@@ -512,11 +530,21 @@ export function LevelingPage() {
                           <SelectContent>
                             <SelectItem value="same">{t("settings.announceDestSameChannel")}</SelectItem>
                             <SelectItem value="dm">{t("settings.announceDestDM")}</SelectItem>
+                            <SelectItem value="channel">{t("settings.announceDestChannel")}</SelectItem>
                           </SelectContent>
                         </Select>
-                        <p className="mt-1 text-xs text-text-muted">
-                          {t("settings.announceDestHint")}
-                        </p>
+                        {destination === "channel" && (
+                          <div className="mt-3 max-w-sm">
+                            <Label htmlFor="announce-channel">{t("common:labels.channel")}</Label>
+                            <DiscordSelect
+                              id="announce-channel"
+                              guildId={guildId}
+                              type="text"
+                              value={announceChannelId}
+                              onValueChange={(id) => id && saveAnnounceChannel(id)}
+                            />
+                          </div>
+                        )}
                       </div>
                       <div className="space-y-2">
                         <Label>{t("settings.announceMessage")}</Label>
@@ -565,7 +593,7 @@ export function LevelingPage() {
                   <TableHeader>
                     <TableRow>
                       <TableHead>{t("roleRewards.level")}</TableHead>
-                      <TableHead>{t("roleRewards.roleId")}</TableHead>
+                      <TableHead>{t("common:labels.role")}</TableHead>
                       <TableHead className="w-16" />
                     </TableRow>
                   </TableHeader>
@@ -573,7 +601,7 @@ export function LevelingPage() {
                     {rewards.map((r) => (
                       <TableRow key={r.id}>
                         <TableCell className="font-bold">{t("roleRewards.levelPrefix", { level: r.level })}</TableCell>
-                        <TableCell className="font-mono text-xs">{r.roleId}</TableCell>
+                        <TableCell><RoleName guildId={guildId} id={r.roleId} /></TableCell>
                         <TableCell>
                           <Button
                             variant="ghost"
@@ -619,7 +647,7 @@ export function LevelingPage() {
                     />
                   </div>
                   <div>
-                    <Label htmlFor="reward-role">{t("roleRewards.roleId")}</Label>
+                    <Label htmlFor="reward-role">{t("common:labels.role")}</Label>
                     <DiscordSelect id="reward-role"
                       guildId={guildId}
                       type="role"
@@ -710,7 +738,7 @@ export function LevelingPage() {
                           <Table>
                             <TableHeader>
                               <TableRow>
-                                <TableHead>{t("multipliers.channelId")}</TableHead>
+                                <TableHead>{t("common:labels.channel")}</TableHead>
                                 <TableHead>{t("multipliers.multiplier")}</TableHead>
                                 <TableHead className="w-16" />
                               </TableRow>
@@ -719,7 +747,7 @@ export function LevelingPage() {
                               {Object.entries(settings.xpMultipliers.channels).map(
                                 ([id, value]) => (
                                   <TableRow key={id}>
-                                    <TableCell className="font-mono text-xs">{id}</TableCell>
+                                    <TableCell><ChannelName guildId={guildId} id={id} /></TableCell>
                                     <TableCell>{t("multipliers.multiplierSuffix", { value })}</TableCell>
                                     <TableCell>
                                       <Button
@@ -749,7 +777,7 @@ export function LevelingPage() {
                           <Table>
                             <TableHeader>
                               <TableRow>
-                                <TableHead>{t("multipliers.roleId")}</TableHead>
+                                <TableHead>{t("common:labels.role")}</TableHead>
                                 <TableHead>{t("multipliers.multiplier")}</TableHead>
                                 <TableHead className="w-16" />
                               </TableRow>
@@ -758,7 +786,7 @@ export function LevelingPage() {
                               {Object.entries(settings.xpMultipliers.roles).map(
                                 ([id, value]) => (
                                   <TableRow key={id}>
-                                    <TableCell className="font-mono text-xs">{id}</TableCell>
+                                    <TableCell><RoleName guildId={guildId} id={id} /></TableCell>
                                     <TableCell>{t("multipliers.multiplierSuffix", { value })}</TableCell>
                                     <TableCell>
                                       <Button

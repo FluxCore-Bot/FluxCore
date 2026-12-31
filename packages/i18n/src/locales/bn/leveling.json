@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "লেভেল-আপ ঘোষণা",
     "levelUpAnnouncementsDesc": "কোনো সদস্য লেভেল আপ করলে ঘোষণা করুন।",
     "announceDest": "ঘোষণার গন্তব্য",
-    "announceDestHint": "আপনি উপরের ইনপুটে সরাসরি চ্যানেল ID ও দিতে পারেন।",
     "announceDestSameChannel": "একই চ্যানেল",
     "announceDestDM": "ডাইরেক্ট মেসেজ",
     "announceMessage": "ঘোষণার বার্তা",
     "announceMessagePlaceholder": "{user} এইমাত্র **লেভেল {level}** এ পৌঁছেছে!",
-    "announceMessageVars": "ভেরিয়েবল: {user}, {level}, {username}"
+    "announceMessageVars": "ভেরিয়েবল: {user}, {level}, {username}",
+    "announceDestChannel": "নির্দিষ্ট একটি চ্যানেল"
   },
   "roleRewards": {
     "title": "রোল পুরস্কার",

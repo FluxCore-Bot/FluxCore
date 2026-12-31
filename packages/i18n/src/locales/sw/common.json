@@ -53,7 +53,8 @@
     "import": "Ingiza",
     "submit": "Wasilisha",
     "loading": "Inapakia...",
-    "retry": "Jaribu Tena"
+    "retry": "Jaribu Tena",
+    "openInDiscord": "Fungua katika Discord"
   },
   "labels": {
     "enabled": "Imewashwa",

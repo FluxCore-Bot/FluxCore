@@ -46,5 +46,7 @@
     "deleteFailed": "Çekiliş silinemedi"
   },
   "empty": "Henüz çekiliş yok. Başlamak için bir tane oluşturun.",
-  "loading": "Çekilişler yükleniyor..."
+  "loading": "Çekilişler yükleniyor...",
+  "rerollTitle": "{{prize}} için yeni kazananlar çekilsin mi?",
+  "rerollDesc": "Bu, mevcut kazananların yerine geçer ve yenilerini Discord'da duyurur."
 }

@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "اعلان‌های ارتقای سطح",
     "levelUpAnnouncementsDesc": "اعلان هنگام ارتقای سطح عضو.",
     "announceDest": "مقصد اعلان",
-    "announceDestHint": "همچنین می‌توانید شناسه کانال را مستقیماً در فیلد بالا وارد کنید.",
     "announceDestSameChannel": "همان کانال",
     "announceDestDM": "پیام خصوصی",
     "announceMessage": "پیام اعلان",
     "announceMessagePlaceholder": "{user} به تازگی به **سطح {level}** رسید!",
-    "announceMessageVars": "متغیرها: {user}, {level}, {username}"
+    "announceMessageVars": "متغیرها: {user}, {level}, {username}",
+    "announceDestChannel": "یک کانال مشخص"
   },
   "roleRewards": {
     "title": "پاداش نقش‌ها",

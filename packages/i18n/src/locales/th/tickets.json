@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "ปิดอัตโนมัติหลังจาก (ชั่วโมง)",
-    "autoCloseDesc": "ปิดตั๋วที่ไม่มีใครเขียนนานเท่านี้ ใส่ 0 เพื่อปิดการทำงานนี้"
+    "autoCloseDesc": "ปิดตั๋วที่ไม่มีใครเขียนนานเท่านี้ ใส่ 0 เพื่อปิดการทำงานนี้",
+    "staffRolesDesc": "ดูและรับตั๋วได้",
+    "namingFormat": "รูปแบบชื่อช่อง"
   },
   "actions": {
     "claim": "รับ",
@@ -76,5 +78,8 @@
     "tickets": "ไม่มีตั๋วที่ใช้งาน",
     "panels": "ยังไม่มีแผงตั๋ว"
   },
-  "loading": "กำลังโหลดตั๋ว..."
+  "loading": "กำลังโหลดตั๋ว...",
+  "details": "ตั๋ว #{{id}}",
+  "closeTitle": "ปิดตั๋ว #{{id}} หรือไม่",
+  "closeDesc": "ระบบจะบันทึกบทสนทนาหากตั้งช่องบันทึกไว้ จากนั้นจะลบช่องนี้"
 }

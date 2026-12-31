@@ -46,5 +46,7 @@
     "deleteFailed": "Nepodařilo se smazat soutěž"
   },
   "empty": "Zatím žádné soutěže. Vytvořte první a začněte.",
-  "loading": "Načítání soutěží..."
+  "loading": "Načítání soutěží...",
+  "rerollTitle": "Vylosovat nové výherce ceny {{prize}}?",
+  "rerollDesc": "Nahradí to současné výherce a nové oznámí na Discordu."
 }

@@ -46,5 +46,7 @@
     "deleteFailed": "Neizdevas dzest izlozi"
   },
   "empty": "Izlozu nav. Izveidojiet vienu, lai saaktu.",
-  "loading": "Iellade izlozes..."
+  "loading": "Iellade izlozes...",
+  "rerollTitle": "Izlozēt jaunus {{prize}} uzvarētājus?",
+  "rerollDesc": "Tas aizstāj pašreizējos uzvarētājus un paziņo jaunos Discord."
 }

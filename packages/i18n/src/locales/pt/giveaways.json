@@ -46,5 +46,7 @@
     "deleteFailed": "Falha ao eliminar o sorteio"
   },
   "empty": "Ainda sem sorteios. Crie um para comecar.",
-  "loading": "A carregar sorteios..."
+  "loading": "A carregar sorteios...",
+  "rerollTitle": "Sortear novos vencedores de {{prize}}?",
+  "rerollDesc": "Isto substitui os vencedores atuais e anuncia os novos no Discord."
 }

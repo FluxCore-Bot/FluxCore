@@ -46,5 +46,7 @@
     "deleteFailed": "Loosimise kustutamine ebaõnnestus"
   },
   "empty": "Loosimisi pole veel. Loo üks, et alustada.",
-  "loading": "Laadin loosimisi..."
+  "loading": "Laadin loosimisi...",
+  "rerollTitle": "Kas loosida auhinnale {{prize}} uued võitjad?",
+  "rerollDesc": "See asendab praegused võitjad ja teatab uutest Discordis."
 }

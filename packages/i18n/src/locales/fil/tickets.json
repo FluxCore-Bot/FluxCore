@@ -46,7 +46,9 @@
     "staffRolesPlaceholder": "Staff roles",
     "namingFormatHint": "Variables: {number} (zero-padded), {username}",
     "autoClose": "Awtomatikong isara pagkatapos ng (oras)",
-    "autoCloseDesc": "Isinasara ang ticket na walang sumulat nang ganito katagal. Pinapatay ito ng 0."
+    "autoCloseDesc": "Isinasara ang ticket na walang sumulat nang ganito katagal. Pinapatay ito ng 0.",
+    "staffRolesDesc": "Makikita at makukuha nila ang mga ticket.",
+    "namingFormat": "Format ng pangalan ng channel"
   },
   "actions": {
     "claim": "Kunin",
@@ -76,5 +78,8 @@
     "tickets": "Walang mga aktibong tiket.",
     "panels": "Wala pang mga ticket panel na nagawa."
   },
-  "loading": "Naglo-load ng mga tiket..."
+  "loading": "Naglo-load ng mga tiket...",
+  "details": "Ticket #{{id}}",
+  "closeTitle": "Isara ang ticket #{{id}}?",
+  "closeDesc": "Sine-save ang transcript kung may nakatakdang channel para dito. Pagkatapos, buburahin ang channel."
 }

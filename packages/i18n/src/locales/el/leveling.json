@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Ανακοινώσεις ανόδου επιπέδου",
     "levelUpAnnouncementsDesc": "Ανακοίνωση όταν ένα μέλος ανεβαίνει επίπεδο.",
     "announceDest": "Προορισμός ανακοίνωσης",
-    "announceDestHint": "Μπορείτε επίσης να εισάγετε απευθείας ένα ID καναλιού στο πεδίο παραπάνω.",
     "announceDestSameChannel": "Ίδιο κανάλι",
     "announceDestDM": "Προσωπικό μήνυμα",
     "announceMessage": "Μήνυμα ανακοίνωσης",
     "announceMessagePlaceholder": "{user} μόλις έφτασε στο **Επίπεδο {level}**!",
-    "announceMessageVars": "Μεταβλητές: {user}, {level}, {username}"
+    "announceMessageVars": "Μεταβλητές: {user}, {level}, {username}",
+    "announceDestChannel": "Συγκεκριμένο κανάλι"
   },
   "roleRewards": {
     "title": "Ανταμοιβές ρόλων",

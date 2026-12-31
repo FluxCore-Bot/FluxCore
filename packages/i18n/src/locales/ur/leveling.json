@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "لیول اپ اعلانات",
     "levelUpAnnouncementsDesc": "جب کوئی ممبر لیول اپ کرے تو اعلان کریں۔",
     "announceDest": "اعلان کی منزل",
-    "announceDestHint": "آپ اوپر والے ان پٹ میں براہِ راست چینل ID بھی درج کر سکتے ہیں۔",
     "announceDestSameChannel": "وہی چینل",
     "announceDestDM": "براہِ راست پیغام",
     "announceMessage": "اعلان کا پیغام",
     "announceMessagePlaceholder": "{user} نے ابھی **لیول {level}** حاصل کیا!",
-    "announceMessageVars": "ویری ایبلز: {user}، {level}، {username}"
+    "announceMessageVars": "ویری ایبلز: {user}، {level}، {username}",
+    "announceDestChannel": "ایک مخصوص چینل"
   },
   "roleRewards": {
     "title": "رول انعامات",

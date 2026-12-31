@@ -53,7 +53,8 @@
     "import": "Importovať",
     "submit": "Odoslať",
     "loading": "Načítanie...",
-    "retry": "Opakovať"
+    "retry": "Opakovať",
+    "openInDiscord": "Otvoriť v Discorde"
   },
   "labels": {
     "enabled": "Povolené",

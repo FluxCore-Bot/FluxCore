@@ -53,7 +53,8 @@
     "import": "Importálás",
     "submit": "Beküldés",
     "loading": "Betöltés...",
-    "retry": "Újra"
+    "retry": "Újra",
+    "openInDiscord": "Megnyitás a Discordban"
   },
   "labels": {
     "enabled": "Engedélyezett",

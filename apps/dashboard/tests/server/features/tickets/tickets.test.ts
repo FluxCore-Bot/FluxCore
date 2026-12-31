@@ -90,6 +90,7 @@ const mockUpdateTicketPanel = vi.fn().mockResolvedValue({});
 const mockDeleteTicketPanel = vi.fn().mockResolvedValue(undefined);
 vi.mock("@fluxcore/systems/tickets/persistence", () => ({
   getTickets: (...args: unknown[]) => mockGetTickets(...args),
+  countTickets: vi.fn().mockResolvedValue({ total: 18, open: 4, claimed: 3 }),
   getTicketById: (...args: unknown[]) => mockGetTicketById(...args),
   closeTicket: (...args: unknown[]) => mockCloseTicket(...args),
   getTicketPanels: (...args: unknown[]) => mockGetTicketPanels(...args),
@@ -158,6 +159,7 @@ describe("ticket routes", () => {
       const body = res.json();
       expect(body.tickets).toHaveLength(1);
       expect(body.total).toBe(1);
+      expect(body.counts).toEqual({ total: 18, open: 4, claimed: 3 });
     });
 
     it("passes status filter", async () => {

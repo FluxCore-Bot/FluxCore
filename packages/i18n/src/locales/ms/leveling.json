@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Pengumuman Naik Tahap",
     "levelUpAnnouncementsDesc": "Umumkan apabila ahli naik tahap.",
     "announceDest": "Destinasi Pengumuman",
-    "announceDestHint": "Anda juga boleh memasukkan ID saluran terus dalam input di atas.",
     "announceDestSameChannel": "Saluran yang Sama",
     "announceDestDM": "Mesej Terus",
     "announceMessage": "Mesej Pengumuman",
     "announceMessagePlaceholder": "{user} baru sahaja mencapai **Tahap {level}**!",
-    "announceMessageVars": "Pemboleh ubah: {user}, {level}, {username}"
+    "announceMessageVars": "Pemboleh ubah: {user}, {level}, {username}",
+    "announceDestChannel": "Saluran tertentu"
   },
   "roleRewards": {
     "title": "Ganjaran Peranan",

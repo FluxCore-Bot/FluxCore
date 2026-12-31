@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "レベルアップ通知",
     "levelUpAnnouncementsDesc": "メンバーがレベルアップした時に通知します。",
     "announceDest": "通知先",
-    "announceDestHint": "上の入力欄にチャンネルIDを直接入力することもできます。",
     "announceDestSameChannel": "同じチャンネル",
     "announceDestDM": "ダイレクトメッセージ",
     "announceMessage": "通知メッセージ",
     "announceMessagePlaceholder": "{user}が**レベル{level}**に到達しました！",
-    "announceMessageVars": "変数: {user}, {level}, {username}"
+    "announceMessageVars": "変数: {user}, {level}, {username}",
+    "announceDestChannel": "特定のチャンネル"
   },
   "roleRewards": {
     "title": "ロール報酬",

@@ -38,12 +38,12 @@
     "levelUpAnnouncements": "Tasonousuilmoitukset",
     "levelUpAnnouncementsDesc": "Ilmoita kun jäsen nousee tasoa.",
     "announceDest": "Ilmoituksen kohde",
-    "announceDestHint": "Voit myös syöttää kanava-ID:n suoraan yllä olevaan kenttään.",
     "announceDestSameChannel": "Sama kanava",
     "announceDestDM": "Yksityisviesti",
     "announceMessage": "Ilmoitusteksti",
     "announceMessagePlaceholder": "{user} saavutti juuri **Tason {level}**!",
-    "announceMessageVars": "Muuttujat: {user}, {level}, {username}"
+    "announceMessageVars": "Muuttujat: {user}, {level}, {username}",
+    "announceDestChannel": "Tietty kanava"
   },
   "roleRewards": {
     "title": "Roolipalkinnot",
