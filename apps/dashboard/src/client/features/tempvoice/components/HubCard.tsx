@@ -123,7 +123,7 @@ export function HubCard({
       buildTokenValues(tempvoiceVariables, preview),
     );
     return (
-      <div className="rounded-lg border border-border bg-surface p-3">
+      <div className="rounded-lg bg-surface-container p-4 glass-edge">
         <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
           <ChannelChip kind="voice" name={resolveChannelName(config.hubChannelId)} />
           <div className="flex gap-1">

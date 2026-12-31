@@ -97,7 +97,8 @@
     "previous": "Trước",
     "next": "Tiếp",
     "invalidJson": "JSON không hợp lệ — cần một đối tượng gồm các giá trị văn bản",
-    "fieldRequired": "{{field}} là bắt buộc"
+    "fieldRequired": "{{field}} là bắt buộc",
+    "numberRange": "Nhập một số từ {{min}} đến {{max}}."
   },
   "pagination": {
     "previous": "Trước",

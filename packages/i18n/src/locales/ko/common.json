@@ -97,7 +97,8 @@
     "previous": "이전",
     "next": "다음",
     "invalidJson": "유효한 JSON이 아닙니다 — 문자열 값 객체가 필요합니다",
-    "fieldRequired": "{{field}}은(는) 필수입니다"
+    "fieldRequired": "{{field}}은(는) 필수입니다",
+    "numberRange": "{{min}}에서 {{max}} 사이의 숫자를 입력하세요."
   },
   "pagination": {
     "previous": "이전",

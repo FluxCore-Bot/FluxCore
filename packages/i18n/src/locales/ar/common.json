@@ -97,7 +97,8 @@
     "previous": "السابق",
     "next": "التالي",
     "invalidJson": "ليست JSON صالحة — المتوقع كائن من القيم النصية",
-    "fieldRequired": "{{field}} مطلوب"
+    "fieldRequired": "{{field}} مطلوب",
+    "numberRange": "أدخل رقمًا من {{min}} إلى {{max}}."
   },
   "pagination": {
     "previous": "السابق",

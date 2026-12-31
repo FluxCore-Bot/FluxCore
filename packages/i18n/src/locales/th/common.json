@@ -97,7 +97,8 @@
     "previous": "ก่อนหน้า",
     "next": "ถัดไป",
     "invalidJson": "JSON ไม่ถูกต้อง — ต้องเป็นออบเจ็กต์ของค่าข้อความ",
-    "fieldRequired": "ต้องระบุ {{field}}"
+    "fieldRequired": "ต้องระบุ {{field}}",
+    "numberRange": "ป้อนตัวเลขตั้งแต่ {{min}} ถึง {{max}}"
   },
   "pagination": {
     "previous": "ก่อนหน้า",

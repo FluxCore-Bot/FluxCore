@@ -6,7 +6,7 @@ export function TempVoicePage() {
   const { t } = useTranslation("tempvoice");
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-6">
       <PageHeader title={t("title")} subtitle={t("subtitle")} />
       <TempVoiceHubList />
     </div>

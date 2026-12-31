@@ -97,7 +97,8 @@
     "previous": "הקודם",
     "next": "הבא",
     "invalidJson": "JSON לא תקין — נדרש אובייקט של ערכי טקסט",
-    "fieldRequired": "{{field}} הוא שדה חובה"
+    "fieldRequired": "{{field}} הוא שדה חובה",
+    "numberRange": "יש להזין מספר מ-{{min}} עד {{max}}."
   },
   "pagination": {
     "previous": "הקודם",

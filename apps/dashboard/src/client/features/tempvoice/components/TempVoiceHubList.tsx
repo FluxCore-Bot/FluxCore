@@ -6,7 +6,6 @@ import {
   DEFAULT_NAME_TEMPLATE,
   MAX_TEMPVOICE_CONFIGS_PER_GUILD,
 } from "@fluxcore/systems/tempVoice/constants";
-import { Card } from "../../../shared/ui/card";
 import { Button } from "../../../shared/ui/button";
 import { Icon } from "../../../shared/components/Icon";
 import { FormSkeleton } from "../../../shared/ui/skeletons";
@@ -131,18 +130,18 @@ export function TempVoiceHubList() {
   };
 
   return (
-    <Card className="p-6">
-      <div className="mb-6 flex items-center justify-between gap-3">
-        <h3
+    <div>
+      <div className="mb-4 flex items-center justify-between gap-3">
+        <h2
           id="tv-hub-list-heading"
           tabIndex={-1}
-          className="rounded-sm font-label text-lg font-semibold focus:outline-none focus-visible:ring-1 focus-visible:ring-ring"
+          className="rounded-sm text-base font-semibold focus:outline-none focus-visible:ring-1 focus-visible:ring-ring"
         >
           {t("list.heading")}{" "}
           <span className="text-sm font-normal text-text-muted">
             {t("list.counter", { used: configs.length, max: MAX_TEMPVOICE_CONFIGS_PER_GUILD })}
           </span>
-        </h3>
+        </h2>
         {/* Suppressed while the empty-state CTA below is showing (configs.length === 0) —
             the two are mutually exclusive and share the id "tv-add-hub" so collapse()'s
             focus restoration works regardless of which one opened the "new" card. */}
@@ -157,7 +156,7 @@ export function TempVoiceHubList() {
           and every hub gone, `expanded === null` would take the else branch and
           render an empty <div> — no example, no CTA, nothing at all. */}
       {configs.length === 0 && !anyExpanded ? (
-        <div>
+        <div className="rounded-lg bg-surface-container p-5 glass-edge">
           <p className="mb-4 text-sm text-text-muted">{t("empty.exampleCaption")}</p>
           <HubFlow example>
             <HubFlowStep n={1} label={t("flow.step1")}>
@@ -216,6 +215,6 @@ export function TempVoiceHubList() {
           )}
         </div>
       )}
-    </Card>
+    </div>
   );
 }

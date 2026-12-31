@@ -97,7 +97,8 @@
     "previous": "Назад",
     "next": "Далее",
     "invalidJson": "Некорректный JSON — ожидается объект текстовых значений",
-    "fieldRequired": "Поле «{{field}}» обязательно"
+    "fieldRequired": "Поле «{{field}}» обязательно",
+    "numberRange": "Введите число от {{min}} до {{max}}."
   },
   "pagination": {
     "previous": "Назад",

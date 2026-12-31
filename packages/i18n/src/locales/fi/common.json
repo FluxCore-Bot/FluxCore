@@ -97,7 +97,8 @@
     "previous": "Edellinen",
     "next": "Seuraava",
     "invalidJson": "Virheellinen JSON — odotettiin objektia, jossa on tekstiarvoja",
-    "fieldRequired": "{{field}} on pakollinen"
+    "fieldRequired": "{{field}} on pakollinen",
+    "numberRange": "Anna luku väliltä {{min}}–{{max}}."
   },
   "pagination": {
     "previous": "Edellinen",

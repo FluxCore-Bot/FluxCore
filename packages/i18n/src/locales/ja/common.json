@@ -97,7 +97,8 @@
     "previous": "前へ",
     "next": "次へ",
     "invalidJson": "有効な JSON ではありません — 文字列値のオブジェクトが必要です",
-    "fieldRequired": "{{field}} は必須です"
+    "fieldRequired": "{{field}} は必須です",
+    "numberRange": "{{min}}～{{max}} の数値を入力してください。"
   },
   "pagination": {
     "previous": "前へ",

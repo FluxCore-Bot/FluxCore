@@ -145,7 +145,7 @@ Fonts are served by the dashboard (Fontsource), not by Google.
 - **`StatLine`:** key numbers on one line. `StatsCard` is only for pages not moved to this layout yet.
 - **Tables:** `ListTable` with `ListRow` and `OpenButton`, filters above, `Pagination` below. On phones keep what identifies the row and hide the rest; the panel has it.
 - **`DetailPanel`:** details of one row, beside the list, with every action on it. Use a dialog only to confirm or to edit.
-- **`SettingsGroup` / `SettingRow` / `SwitchRow`:** name and explanation on one side, control on the other. A switch or a picker saves at once; a form with typed fields uses `SaveBar`.
+- **`SettingsGroup` / `SettingRow` / `SwitchRow`:** name and explanation on one side, control on the other. A tab of only switches and pickers saves at once. Anything with typed fields is one `SettingsForm` around a `useDraft`, with its save bar; `NumberRow` explains numbers out of range. Titled parts are `SettingsSection`.
 
 ### Cards & Lists
 - No dividers between list items

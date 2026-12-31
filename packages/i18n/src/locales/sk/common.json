@@ -97,7 +97,8 @@
     "previous": "Predchádzajúca",
     "next": "Ďalšia",
     "invalidJson": "Neplatný JSON — očakáva sa objekt textových hodnôt",
-    "fieldRequired": "{{field}} je povinné"
+    "fieldRequired": "{{field}} je povinné",
+    "numberRange": "Zadajte číslo od {{min}} do {{max}}."
   },
   "pagination": {
     "previous": "Predchádzajúca",

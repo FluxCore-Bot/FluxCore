@@ -97,7 +97,8 @@
     "previous": "قبلی",
     "next": "بعدی",
     "invalidJson": "JSON معتبر نیست — یک شیء از مقادیر متنی انتظار می‌رود",
-    "fieldRequired": "{{field}} الزامی است"
+    "fieldRequired": "{{field}} الزامی است",
+    "numberRange": "عددی از {{min}} تا {{max}} وارد کنید."
   },
   "pagination": {
     "previous": "قبلی",

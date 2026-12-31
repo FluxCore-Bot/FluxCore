@@ -57,6 +57,8 @@ const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       <Comp
         className={cn(buttonVariants({ variant, size, className }))}
         ref={ref}
+        // A browser's default is "submit", so any button in a form would save it.
+        {...(asChild ? {} : { type: "button" as const })}
         {...props}
       />
     );

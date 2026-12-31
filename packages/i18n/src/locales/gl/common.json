@@ -97,7 +97,8 @@
     "previous": "Anterior",
     "next": "Seguinte",
     "invalidJson": "JSON non válido: espérase un obxecto de valores de texto",
-    "fieldRequired": "{{field}} é obrigatorio"
+    "fieldRequired": "{{field}} é obrigatorio",
+    "numberRange": "Introduce un número do {{min}} ao {{max}}."
   },
   "pagination": {
     "previous": "Anterior",

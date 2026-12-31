@@ -97,7 +97,8 @@
     "previous": "Eelmine",
     "next": "Järgmine",
     "invalidJson": "Vigane JSON — oodati tekstiväärtuste objekti",
-    "fieldRequired": "{{field}} on kohustuslik"
+    "fieldRequired": "{{field}} on kohustuslik",
+    "numberRange": "Sisesta arv vahemikus {{min}} kuni {{max}}."
   },
   "pagination": {
     "previous": "Eelmine",

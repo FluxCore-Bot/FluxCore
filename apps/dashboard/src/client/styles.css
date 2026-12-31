@@ -85,6 +85,8 @@
 
   /* ── Typography ── */
   --font-body: "Inter Variable", sans-serif;
+  /* Tailwind's own default is the system font, which differs everywhere. */
+  --font-sans: "Inter Variable", sans-serif;
   --font-label: "Space Grotesk Variable", sans-serif;
   --font-mono: "JetBrains Mono Variable", monospace;
 

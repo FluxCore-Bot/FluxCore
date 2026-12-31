@@ -97,7 +97,8 @@
     "previous": "Iliyotangulia",
     "next": "Inayofuata",
     "invalidJson": "Si JSON halali — kitu chenye thamani za maandishi kinatarajiwa",
-    "fieldRequired": "{{field}} inahitajika"
+    "fieldRequired": "{{field}} inahitajika",
+    "numberRange": "Weka nambari kutoka {{min}} hadi {{max}}."
   },
   "pagination": {
     "previous": "Iliyotangulia",

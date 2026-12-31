@@ -97,7 +97,8 @@
     "previous": "पिछला",
     "next": "अगला",
     "invalidJson": "मान्य JSON नहीं — टेक्स्ट मानों वाला ऑब्जेक्ट अपेक्षित",
-    "fieldRequired": "{{field}} आवश्यक है"
+    "fieldRequired": "{{field}} आवश्यक है",
+    "numberRange": "{{min}} से {{max}} तक की कोई संख्या दर्ज करें।"
   },
   "pagination": {
     "previous": "पिछला",
