@@ -45,13 +45,13 @@ Discord with `/actions`.
   **View Rules** to read the rule list, **Manage Rules** to create, edit,
   duplicate or delete one, **Execute Rules** for the bulk
   enable/disable/delete bar, **View Analytics** for the execution figures and
-  logs, and **Manage Settings** for the action system settings. Only View
-  Rules also removes something from sight: without it the **Automation** entry
-  is not listed in the sidebar. The rest are refused at the moment you use
-  them rather than hidden — the bulk bar still opens when you tick rows, and
-  pressing Enable, Disable or Delete there reports a failure instead of
-  acting. Without View Analytics, the
-  **Executions (7d)** and **Success Rate** cards show a dash.
+  logs, and **Manage Settings** for the action system settings. What you may not
+  use is not shown: without View Rules the **Automation** entry is not in the
+  sidebar, without Manage Rules the buttons to create, copy and delete are left
+  out and the switches cannot be moved, and without Execute Rules there are no
+  checkboxes. With only View Rules you can still open a rule to read it, greyed
+  out. Without View Analytics, **Executions (7d)** and **Success Rate** show a
+  dash.
 - **The Action System Settings card is reached through a different
   permission.** It sits on the **Settings** page, whose sidebar entry is gated
   on **Manage Settings** in the **Dashboard** permission group — not on the
@@ -64,10 +64,9 @@ Discord with `/actions`.
 
 ### Where the pages live
 
-Open **Automation** from the guild sidebar (it is the second entry, under
-Overview; the command palette also finds it by the word "rules"). The page is
-headed *Automation Rules* with the subtitle *Configure event-driven triggers
-and automated responses for your guild.*
+Open **Automation** from the guild sidebar; the command palette also finds it
+by the word "rules". The page lists your rules in a table, with four figures
+above it.
 
 The server-wide switches for the whole system live elsewhere: **Settings** in
 the guild sidebar, in the **Action System Settings** card.
@@ -81,8 +80,8 @@ offering six starting points: **Welcome Message**, **Auto Role**, **Log
 Deleted Messages**, **Boost Thank You**, **Ban Logger**, and **Auto Thread**.
 Picking one opens the editor pre-filled with that trigger and action; you
 still have to fill in the channel or role it needs before it can be saved.
-Once you have at least one rule the gallery is replaced by the list, and
-**Browse templates** in the page header brings it back.
+Once you have at least one rule the list takes its place, and **Browse
+templates** at the top of the page opens the same six at the side.
 
 Inside the editor you click the trigger node to choose the event, click an
 action node to choose what it does and fill in its fields, and press **Create
@@ -122,18 +121,18 @@ steps, which matters only for graphs that loop back on themselves.
 
 <ScreenshotPlaceholder
   src="/screenshots/automation.png"
-  alt="The dashboard Automation page: rule statistics, filters, and the rule list"
+  alt="The dashboard Automation page: the four figures, the filters, and the rule list"
   route="/guild/$guildId/rules"
 />
 
-### The four cards
+### The four figures
 
-| Card | What it counts |
+| Figure | What it counts |
 | --- | --- |
 | **Total Rules** | Every rule in the server, enabled or not. |
 | **Active** | Rules whose switch is on. |
-| **Executions (7d)** | Everything written to the execution log over the last 7 days, which is one entry per action that ran **and** one per condition step a workflow rule evaluated — so a rule with condition branches counts higher here than the number of actions it actually performed. Delay steps add nothing. Reads 0 when there are none, and also when the figures could not be loaded. |
-| **Success Rate** | The share of those same entries that succeeded — with condition steps always recorded as successes, so condition branches lift this figure whatever the rule's actions did. Reads `--` while the server has no rules at all, and 100% when there are rules but no figures were loaded. |
+| **Executions (7d)** | Everything written to the execution log over the last 7 days, which is one entry per action that ran **and** one per condition step a workflow rule evaluated — so a rule with condition branches counts higher here than the number of actions it actually performed. Delay steps add nothing. Shows a dash when the figures could not be loaded. |
+| **Success Rate** | The share of those same entries that succeeded — with condition steps always recorded as successes, so condition branches lift this figure whatever the rule's actions did. Shows a dash when nothing ran, or when the figures could not be loaded. |
 
 ### Search, filter, sort
 
@@ -145,30 +144,29 @@ steps, which matters only for graphs that loop back on themselves.
 | Sort by | *Priority* (highest first), *Name* (A–Z), *Last Fired* (most recent first, never-fired rules last), or *Status* (enabled first). |
 | **Clear** | Appears once any of the three is set; resets search, event, and status together. |
 
-When a filter is hiding rules, a line under the bar reads *Showing N of M
+While a filter is set, a line beside it reads *Showing N of M
 rules*.
 
 ### A rule in the list
 
 | Element | Meaning |
 | --- | --- |
-| Rule name | Click it, or anywhere on the row, to open the rule in the editor. |
-| Switch | Enables or disables the rule immediately, without opening it. A disabled rule keeps its configuration and stops firing. |
-| **Disabled** badge | The rule's switch is off. |
+| **Name** | Click it, or anywhere on the row, to open the rule in the editor. |
 | **Incomplete** badge | *An action is missing a required setting, so this rule cannot run. Open it to finish setting it up.* The editor refuses to save a rule in this state, but `/actions create` can produce one, so older rules can carry it. |
-| **Workflow** badge | The rule was saved as connected steps with a designated start step, rather than as a straight list of actions. A step workflow earns the badge whether or not any of its steps is a condition or a delay. |
-| *Fired …* / *Never fired* | When the rule last produced an execution record. |
-| `P` and a number | The rule's priority, shown only when it is above 0. |
-| Trigger and action chips | The rule's flow at a glance; hovering an action chip shows what it is configured to do. |
-| ⋮ menu | **Edit Rule**, **Duplicate**, **Enable**/**Disable**, **Select**, **Delete**. |
+| **Event Type** | What sets the rule off. |
+| **Actions** | The first two things the rule does, in order, and how many steps follow or sit between them, as *+2 steps*. |
+| **Last Fired** | When the rule last produced an execution record, or *Never*. |
+| **Priority** | The rule's priority, shown on wide screens. |
+| **Enabled** switch | Enables or disables the rule immediately, without opening it. A disabled rule keeps its configuration and stops firing. |
+| **Duplicate** | Copies the rule under a new name — *(copy)*, then *(copy 2)* and so on if that name is taken too. |
+| **Delete** (bin) | Asks for confirmation and then offers **Undo** in the toast that follows, which recreates the rule as it was. |
 
-**Duplicate** copies the rule under a new name — *(copy)*, then *(copy 2)* and
-so on if that name is taken too. **Delete** asks for confirmation and then
-offers **Undo** in the toast that follows, which recreates the rule as it was.
+On a phone the table shows only the name, the switch and the bin.
 
 Ticking the checkboxes on one or more rows opens the bulk bar: **Enable**,
 **Disable**, **Delete** (with a confirmation), and **Clear** to drop the
-selection. A single bulk operation covers at most 50 rules.
+selection. Only rules you can see are changed: a ticked rule that a search or
+filter hides is left alone. A single bulk operation covers at most 50 rules.
 
 ### The workflow editor toolbar
 
@@ -184,7 +182,7 @@ selection. A single bulk operation covers at most 50 rules.
 | Issue count | Lists what is blocking or worth checking. Red entries block saving; amber ones do not. |
 | **Create Rule** / **Update Rule** | Saves. Disabled while any blocking issue remains. |
 
-Keyboard shortcuts are listed along the bottom of the editor: `Esc` to close,
+On a computer, keyboard shortcuts are listed along the bottom of the editor: `Esc` to close,
 `Ctrl+S` to save, `Del` to remove the selected node, `A` to add an action, and
 `Ctrl+Shift+F` to fit the canvas to the view. Drag a node handle onto another
 node to connect two steps; select a connection and press `Del` to break it.
