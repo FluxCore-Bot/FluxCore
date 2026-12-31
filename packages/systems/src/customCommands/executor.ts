@@ -1,5 +1,6 @@
 import type { Message } from "discord.js";
 import type { CustomCommand } from "./types.js";
+import { isWebLink } from "../messageBody.js";
 import { replaceVariables } from "./variables.js";
 import { logger } from "@fluxcore/utils";
 
@@ -51,12 +52,12 @@ export async function executeCustomCommand(
       if (cmd.response.embed.footer) {
         embed.setFooter({ text: replaceVariables(cmd.response.embed.footer, context) });
       }
-      if (cmd.response.embed.thumbnail) {
-        embed.setThumbnail(cmd.response.embed.thumbnail);
-      }
-      if (cmd.response.embed.image) {
-        embed.setImage(cmd.response.embed.image);
-      }
+      // discord.js throws on anything but a link, which would lose the reply
+      // and the role changes along with the picture.
+      const thumbnail = replaceVariables(cmd.response.embed.thumbnail ?? "", context);
+      if (isWebLink(thumbnail)) embed.setThumbnail(thumbnail);
+      const image = replaceVariables(cmd.response.embed.image ?? "", context);
+      if (isWebLink(image)) embed.setImage(image);
 
       if (cmd.dmResponse) {
         await message.author.send({ embeds: [embed] }).catch(() => {

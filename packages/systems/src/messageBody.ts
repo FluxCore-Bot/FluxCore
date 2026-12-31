@@ -16,3 +16,8 @@ export function isEmptyMessage({ type, content, embed }: MessageBody): boolean {
     return typeof value === "string" ? value.trim() !== "" : Array.isArray(value) && value.length > 0;
   });
 }
+
+/** Whether Discord takes this as the address of an embed's image. */
+export function isWebLink(text: string): boolean {
+  return /^https?:\/\/\S+$/i.test(text) && URL.canParse(text);
+}
