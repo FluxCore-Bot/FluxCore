@@ -1,7 +1,7 @@
 {
   "hero": {
     "titleLine1": "Το All-in-One",
-    "titleLine2": "Discord Bot Framework",
+    "titleLine2": "Framework για bot του Discord",
     "subtitle": "Εποπτεία, αιτήματα, επίπεδα, αυτοματισμοί και άλλα. Ένα bot και ένας πίνακας ελέγχου για όλο τον διακομιστή σας."
   },
   "cta": {
@@ -76,11 +76,7 @@
     "brand": "FluxCore",
     "copyright": "© {{year}} FluxCore",
     "links": {
-      "documentation": "Τεκμηρίωση",
-      "support": "Υποστήριξη",
-      "privacy": "Πολιτική απορρήτου",
-      "api": "API",
-      "github": "GitHub"
+      "documentation": "Τεκμηρίωση"
     }
   }
 }

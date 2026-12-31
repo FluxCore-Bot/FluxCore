@@ -27,11 +27,6 @@
       "success": "Arrakastatsua",
       "failed": "Hutsegitea"
     },
-    "pagination": {
-      "showing": "{{from}}–{{to}} erakusten {{total}} emaitzatatik",
-      "previous": "Aurrekoa",
-      "next": "Hurrengoa"
-    },
     "empty": {
       "title": "Ez dira erregistroak aurkitu",
       "description": "Arauen exekuzio-erregistroak hemen agertuko dira automatizazio-arauak martxan jartzen direnean."
@@ -41,7 +36,6 @@
     "title": "Gertaera-erregistroen arakatzailea",
     "filter": {
       "allCategories": "Kategoria guztiak",
-      "byUserId": "Erabiltzaile IDaz iragazten...",
       "entries": "{{count}} sarrera"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Exekutagailua",
       "details": "Xehetasunak"
     },
-    "pagination": {
-      "page": "{{page}}. orrialdea {{total}}tik ({{count}} guztira)",
-      "previous": "Aurrekoa",
-      "next": "Hurrengoa"
-    },
     "empty": {
       "title": "Ez dira gertaera-erregistroak aurkitu",
       "description": "Gertaera-erregistroak hemen agertuko dira erregistroa konfiguratuta dagoenean eta gertaerak gertatzen hasten direnean."
     },
     "config": {
-      "selectChannel": "Hautatu erregistro-kanala",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Hautatu erregistro-kanala"
     },
     "details": {
       "before": "Lehen",
       "after": "Orain",
       "rolesAdded": "Gehitutako rolak",
       "rolesRemoved": "Kendutako rolak"
+    },
+    "types": {
+      "messageDelete": "Mezua ezabatu da",
+      "messageUpdate": "Mezua editatu da",
+      "messageBulkDelete": "Mezuak multzoka ezabatu dira",
+      "messagePin": "Mezua finkatu da",
+      "messageUnpin": "Mezua finkatzeari utzi zaio",
+      "memberJoin": "Kidea sartu da",
+      "memberLeave": "Kidea irten da",
+      "memberBan": "Kidea debekatu da",
+      "memberUnban": "Kidearen debekua kendu da",
+      "memberKick": "Kidea kanporatu da",
+      "memberNicknameChange": "Ezizena aldatu da",
+      "memberRoleChange": "Kidearen rolak aldatu dira",
+      "voiceJoin": "Ahots-kanalera sartu da",
+      "voiceLeave": "Ahots-kanaletik irten da",
+      "voiceSwitch": "Ahots-kanalez aldatu da",
+      "voiceMute": "Mikrofonoa isilarazi edo aktibatu da ahots-kanalean",
+      "voiceDeafen": "Audioa kendu edo itzuli da ahots-kanalean",
+      "channelCreate": "Kanala sortu da",
+      "channelDelete": "Kanala ezabatu da",
+      "channelUpdate": "Kanala aldatu da",
+      "roleCreate": "Rola sortu da",
+      "roleDelete": "Rola ezabatu da",
+      "roleUpdate": "Rola aldatu da",
+      "serverUpdate": "Zerbitzariaren ezarpenak aldatu dira",
+      "emojiUpdate": "Emojiak aldatu dira",
+      "modWarn": "Abisua eman da",
+      "modKick": "Moderatzaile batek kanporatu du",
+      "modBan": "Moderatzaile batek debekatu du",
+      "modTempban": "Moderatzaile batek aldi baterako debekatu du",
+      "modTimeout": "Moderatzaile batek isilarazi du",
+      "modSoftban": "Moderatzaile batek debeku biguna ezarri du",
+      "modTempbanLiftFailed": "Ezin izan da aldi baterako debekua kendu"
     }
   }
 }

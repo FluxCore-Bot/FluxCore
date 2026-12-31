@@ -3,8 +3,7 @@
   "subtitle": "Buat pesan yang diposting ulang secara otomatis sesuai jadwal yang dapat dikonfigurasi.",
   "stats": {
     "totalMessages": "Total Pesan",
-    "active": "Aktif",
-    "inactive": "Tidak Aktif"
+    "active": "Aktif"
   },
   "table": {
     "name": "Nama",

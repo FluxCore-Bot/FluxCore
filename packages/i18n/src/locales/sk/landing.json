@@ -1,86 +1,82 @@
 {
   "hero": {
-    "titleLine1": "The All-in-One",
-    "titleLine2": "Discord Bot Framework",
+    "titleLine1": "Všetko v jednom:",
+    "titleLine2": "framework pre Discord boty",
     "subtitle": "Moderovanie, tikety, úrovne, automatizácia a ďalšie. Jeden bot a jeden panel pre celý váš server."
   },
   "cta": {
-    "addToServer": "Add to Server",
-    "openDashboard": "Open Dashboard",
-    "exploreFeatures": "Explore Features"
+    "addToServer": "Pridať na server",
+    "openDashboard": "Otvoriť panel",
+    "exploreFeatures": "Preskúmať funkcie"
   },
   "stats": {
-    "modules": "Modules",
+    "modules": "Moduly",
     "languages": "Jazyky",
     "triggers": "Spúšťače automatizácie",
     "actions": "Akcie automatizácie"
   },
   "features": {
-    "label": "Capabilities",
-    "title": "Everything your server needs",
-    "subtitle": "A modular toolkit designed for communities that demand reliability, flexibility, and control.",
+    "label": "Možnosti",
+    "title": "Všetko, čo váš server potrebuje",
+    "subtitle": "Modulárna sada nástrojov pre komunity, ktoré vyžadujú spoľahlivosť, flexibilitu a kontrolu.",
     "automation": {
-      "title": "Automation Rules",
-      "description": "Create complex event-driven workflows without code. If-this-then-that triggers with {{triggers}} event types and {{actions}} action types."
+      "title": "Pravidlá automatizácie",
+      "description": "Vytvárajte zložité postupy riadené udalosťami bez kódu. Logika „ak toto, potom tamto“, počet typov udalostí: {{triggers}}, počet typov akcií: {{actions}}."
     },
     "tempVoice": {
       "title": "TempVoice",
-      "description": "Dynamic voice channel management. Auto-creation with custom naming templates, permissions, and cleanup."
+      "description": "Dynamická správa hlasových kanálov. Automatické vytváranie s vlastnými šablónami názvov, oprávneniami a upratovaním."
     },
     "moderation": {
-      "title": "Moderation",
-      "description": "View and manage moderation cases, configure punishment settings."
+      "title": "Moderácia",
+      "description": "Prezerajte a spravujte prípady moderácie a nastavte tresty."
     },
     "warnings": {
-      "title": "Warnings",
-      "description": "Track and manage member warnings with automatic escalation."
+      "title": "Varovania",
+      "description": "Sledujte a spravujte varovania členov s automatickým sprísňovaním trestov."
     },
     "tickets": {
-      "title": "Ticket System",
-      "description": "Create support ticket panels and manage open tickets from the dashboard."
+      "title": "Systém tiketov",
+      "description": "Vytvárajte panely tiketov podpory a spravujte otvorené tikety priamo z panela."
     },
     "security": {
-      "title": "Security",
-      "description": "Configure anti-raid protection and server security settings."
+      "title": "Zabezpečenie",
+      "description": "Nastavte ochranu pred raidmi a zabezpečenie servera."
     },
     "logs": {
       "title": "Logy",
       "description": "Sledujte vykonávanie pravidiel a zaznamenávanie udalostí."
     },
     "welcome": {
-      "title": "Welcome & Farewell",
-      "description": "Configure welcome and farewell messages, images, and auto-roles."
+      "title": "Uvítanie a rozlúčka",
+      "description": "Nastavte uvítacie a rozlúčkové správy, obrázky a automatické roly."
     },
     "roles": {
-      "title": "Role Panels",
-      "description": "Create self-assignable role panels using buttons, dropdowns, or reactions."
+      "title": "Panely rolí",
+      "description": "Vytvárajte panely, na ktorých si členovia sami vyberú roly pomocou tlačidiel, rozbaľovacích ponúk alebo reakcií."
     },
     "leveling": {
-      "title": "Leveling System",
-      "description": "Configure XP earning, level-up announcements, role rewards, and multipliers."
+      "title": "Systém úrovní",
+      "description": "Nastavte získavanie XP, oznámenia o nových úrovniach, odmeny v podobe rolí a násobiče."
     },
     "giveaways": {
-      "title": "Giveaways",
-      "description": "Run giveaways with customizable duration, entry requirements, and winner selection."
+      "title": "Súťaže",
+      "description": "Organizujte súťaže s vlastným trvaním, podmienkami účasti a žrebovaním výhercov."
     },
     "permissions": {
-      "title": "Roles & Permissions",
-      "description": "Control who can access and manage each dashboard module."
+      "title": "Roly a oprávnenia",
+      "description": "Určte, kto má prístup k jednotlivým modulom panela a kto ich môže spravovať."
     }
   },
   "ctaSection": {
-    "title": "Ready to upgrade your community?",
+    "title": "Ste pripravení posunúť svoju komunitu na vyššiu úroveň?",
     "subtitle": "Pridajte bota, prihláste sa cez Discord a vyberte, čo zapnúť."
   },
   "footer": {
     "brand": "FluxCore",
     "copyright": "© {{year}} FluxCore",
     "links": {
-      "documentation": "Dokumentácia",
-      "support": "Support",
-      "privacy": "Privacy Policy",
-      "api": "API",
-      "github": "GitHub"
+      "documentation": "Dokumentácia"
     }
   }
 }

@@ -1,7 +1,6 @@
 {
   "title": "স্বাগতম ও বিদায়",
   "subtitle": "স্বাগতম ও বিদায় বার্তা, ইমেজ এবং অটো-রোল কনফিগার করুন।",
-  "loadingSubtitle": "আপনার সার্ভারের জন্য স্বাগতম ও বিদায় বার্তা কনফিগার করুন।",
   "tabs": {
     "welcome": "স্বাগতম",
     "welcomeImage": "স্বাগতম ইমেজ",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "স্বাগতম বার্তা",
     "description": "নতুন সদস্য যোগ দিলে একটি কাস্টম embed পাঠান।",
-    "channelLabel": "স্বাগতম চ্যানেল ID",
-    "channelPlaceholder": "চ্যানেল ID...",
     "embedBuilder": "Embed বিল্ডার"
   },
   "welcomeImage": {
     "title": "স্বাগতম ইমেজ",
-    "description": "সদস্য যোগ দিলে তাদের অবতার সহ একটি কাস্টম ইমেজ কার্ড তৈরি করুন।",
-    "disabled": "স্বাগতম ইমেজ কনফিগার করতে উপরে টগল সক্রিয় করুন।"
+    "description": "সদস্য যোগ দিলে তাদের অবতার সহ একটি কাস্টম ইমেজ কার্ড তৈরি করুন।"
   },
   "farewell": {
     "title": "বিদায় বার্তা",
-    "description": "কোনো সদস্য সার্ভার ছেড়ে গেলে একটি বার্তা পাঠান।",
-    "channelLabel": "বিদায় চ্যানেল ID",
-    "channelPlaceholder": "চ্যানেল ID..."
+    "description": "কোনো সদস্য সার্ভার ছেড়ে গেলে একটি বার্তা পাঠান।"
   },
   "farewellImage": {
     "title": "বিদায় ইমেজ",
-    "description": "কোনো সদস্য চলে গেলে একটি কাস্টম বিদায় কার্ড তৈরি করুন।",
-    "disabled": "বিদায় ইমেজ কনফিগার করতে উপরে টগল সক্রিয় করুন।"
+    "description": "কোনো সদস্য চলে গেলে একটি কাস্টম বিদায় কার্ড তৈরি করুন।"
   },
   "dm": {
     "title": "স্বাগতম DM",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "অটো-রোল",
-    "description": "নতুন সদস্যদের যোগ দিলে স্বয়ংক্রিয়ভাবে রোল অ্যাসাইন করুন। বটরা বাদ। বটের রোল এখানে তালিকাভুক্ত রোলের উপরে হতে হবে।",
-    "label": "রোল ID (কমা দিয়ে আলাদা)",
-    "placeholder": "123456789, 987654321"
+    "description": "নতুন সদস্যদের যোগ দিলে স্বয়ংক্রিয়ভাবে রোল অ্যাসাইন করুন। বটরা বাদ। বটের রোল এখানে তালিকাভুক্ত রোলের উপরে হতে হবে।"
   },
   "embed": {
     "title": "শিরোনাম",
@@ -51,23 +42,13 @@
     "thumbnail": "থাম্বনেইল URL",
     "image": "ইমেজ URL",
     "variables": "ভেরিয়েবল:",
-    "titlePlaceholder": "Welcome to {server}!",
-    "descriptionPlaceholder": "Hey {user}, welcome to **{server}**! You are member #{membercount}.",
-    "footerPlaceholder": "Footer text..."
-  },
-  "saveChanges": "পরিবর্তন সংরক্ষণ",
-  "saving": "সংরক্ষণ হচ্ছে...",
-  "sendTest": "টেস্ট বার্তা পাঠান",
-  "sending": "পাঠানো হচ্ছে...",
-  "toast": {
-    "saved": "স্বাগতম কনফিগারেশন সংরক্ষিত",
-    "saveFailed": "কনফিগারেশন সংরক্ষণে ব্যর্থ",
-    "testSent": "টেস্ট বার্তা পাঠানো হয়েছে",
-    "testFailed": "টেস্ট বার্তা পাঠাতে ব্যর্থ"
+    "titlePlaceholder": "{server}-এ স্বাগতম!",
+    "descriptionPlaceholder": "হ্যালো {user}, **{server}**-এ স্বাগতম! আপনি সদস্য #{membercount}।",
+    "footerPlaceholder": "ফুটার টেক্সট..."
   },
   "defaults": {
-    "welcomeSubtitle": "Welcome to {server}!",
-    "farewellSubtitle": "Goodbye, {user.name}!"
+    "welcomeSubtitle": "{server}-এ স্বাগতম!",
+    "farewellSubtitle": "বিদায়, {user.name}!"
   },
   "messageStyle": {
     "label": "বার্তার ধরন",
@@ -79,79 +60,94 @@
     "contentPlaceholder": "{user}, {server}-এ স্বাগতম!"
   },
   "imageEditor": {
-    "livePreview": "Live Preview",
-    "previewAlt": "{{type}} image preview",
-    "generatingPreview": "Generating preview...",
-    "previewPlaceholder": "Preview will appear here",
-    "template": "Template",
+    "livePreview": "লাইভ প্রিভিউ",
+    "generatingPreview": "প্রিভিউ তৈরি হচ্ছে...",
+    "previewPlaceholder": "প্রিভিউ এখানে দেখা যাবে",
+    "previewFailedHint": "প্রিভিউ দেখানো যায়নি। রিফ্রেশ করে বা মোড বদলে দেখুন।",
+    "clientMode": "তাৎক্ষণিক",
+    "serverMode": "সার্ভার",
+    "switchToServer": "সার্ভার প্রিভিউতে যান",
+    "switchToClient": "তাৎক্ষণিক প্রিভিউতে যান",
+    "template": "টেমপ্লেট",
     "background": {
-      "title": "Background",
-      "solidColor": "Solid Color",
-      "gradient": "Gradient",
-      "customImage": "Custom Image",
-      "colorPicker": "Background color picker",
-      "colorHex": "Background color hex value",
-      "uploadImage": "Upload background image",
-      "upload": "Upload Image",
-      "uploading": "Uploading...",
-      "set": "Background set",
-      "fileHint": "JPG, PNG, or WebP. Max 3 MB."
+      "title": "ব্যাকগ্রাউন্ড",
+      "solidColor": "একরঙা",
+      "gradient": "গ্রেডিয়েন্ট",
+      "customImage": "কাস্টম ইমেজ",
+      "colorPicker": "ব্যাকগ্রাউন্ডের রঙ নির্বাচক",
+      "colorHex": "ব্যাকগ্রাউন্ডের রঙের hex মান",
+      "uploadImage": "ব্যাকগ্রাউন্ড ইমেজ আপলোড করুন",
+      "upload": "ইমেজ আপলোড করুন",
+      "uploading": "আপলোড হচ্ছে...",
+      "set": "ব্যাকগ্রাউন্ড সেট করা আছে",
+      "fileHint": "JPG, PNG বা WebP। সর্বোচ্চ 3 MB।"
     },
     "overlay": {
-      "title": "Overlay Darkening",
-      "opacity": "Opacity"
+      "title": "ব্যাকগ্রাউন্ড গাঢ় করা",
+      "opacity": "অস্বচ্ছতা"
     },
     "avatar": {
-      "title": "Avatar",
-      "shape": "Shape",
-      "shapeCircle": "Circle",
-      "shapeRounded": "Rounded Square",
-      "shapeSquare": "Square",
-      "borderWidth": "Border Width",
-      "borderColor": "Border Color",
-      "borderColorPicker": "Avatar border color picker",
-      "borderColorHex": "Avatar border color hex value",
-      "glowEffect": "Glow Effect",
-      "glowColorPicker": "Avatar glow color picker",
-      "glowColorHex": "Avatar glow color hex value"
+      "title": "অবতার",
+      "shape": "আকৃতি",
+      "shapeCircle": "বৃত্ত",
+      "shapeRounded": "গোলাকার কোণের বর্গ",
+      "shapeSquare": "বর্গ",
+      "borderWidth": "বর্ডারের পুরুত্ব",
+      "borderColor": "বর্ডারের রঙ",
+      "borderColorPicker": "অবতারের বর্ডারের রঙ নির্বাচক",
+      "borderColorHex": "অবতারের বর্ডারের রঙের hex মান",
+      "glowEffect": "গ্লো ইফেক্ট",
+      "glowColorPicker": "অবতারের গ্লো রঙ নির্বাচক",
+      "glowColorHex": "অবতারের গ্লো রঙের hex মান"
     },
     "typography": {
-      "title": "Typography",
-      "titleSection": "Title (Username)",
-      "subtitleSection": "Subtitle (Custom Text)",
-      "font": "Font",
-      "color": "Color",
-      "size": "Size",
-      "text": "Text",
-      "titleColorPicker": "Title color picker",
-      "titleColorHex": "Title color hex value",
-      "subtitleColorPicker": "Subtitle color picker",
-      "subtitleColorHex": "Subtitle color hex value",
-      "subtitlePlaceholder": "Welcome to {server}!",
-      "subtitleVariables": "Variables: {user.name} {server} {membercount}"
+      "title": "টাইপোগ্রাফি",
+      "titleSection": "শিরোনাম (ইউজারনেম)",
+      "subtitleSection": "উপশিরোনাম (কাস্টম টেক্সট)",
+      "font": "ফন্ট",
+      "color": "রঙ",
+      "size": "সাইজ",
+      "text": "টেক্সট",
+      "titleColorPicker": "শিরোনামের রঙ নির্বাচক",
+      "titleColorHex": "শিরোনামের রঙের hex মান",
+      "subtitleColorPicker": "উপশিরোনামের রঙ নির্বাচক",
+      "subtitleColorHex": "উপশিরোনামের রঙের hex মান",
+      "subtitlePlaceholder": "{server}-এ স্বাগতম!",
+      "subtitleVariables": "ভেরিয়েবল: {user.name} {server} {membercount}"
     },
     "accent": {
-      "title": "Accent Color",
-      "colorPicker": "Accent color picker",
-      "colorHex": "Accent color hex value",
-      "hint": "Used for decorations, borders, and template accents."
+      "title": "অ্যাকসেন্ট রঙ",
+      "colorPicker": "অ্যাকসেন্ট রঙ নির্বাচক",
+      "colorHex": "অ্যাকসেন্ট রঙের hex মান",
+      "hint": "সাজসজ্জা, বর্ডার ও টেমপ্লেটের অ্যাকসেন্টে ব্যবহৃত হয়।"
     },
     "delivery": {
-      "title": "Delivery Mode",
-      "with": "With embed message",
-      "before": "Before embed message",
-      "only": "Image only (no embed)"
+      "title": "পাঠানোর ধরন",
+      "with": "embed বার্তার সঙ্গে",
+      "before": "embed বার্তার আগে",
+      "only": "শুধু ইমেজ (embed ছাড়া)"
     },
     "toast": {
-      "imageTooLarge": "Background image must be under 3 MB",
-      "uploaded": "Background uploaded",
-      "uploadFailed": "Failed to upload background",
-      "previewFailed": "Failed to generate preview"
+      "imageTooLarge": "ব্যাকগ্রাউন্ড ইমেজ 3 MB-এর কম হতে হবে",
+      "uploaded": "ব্যাকগ্রাউন্ড আপলোড হয়েছে",
+      "uploadFailed": "ব্যাকগ্রাউন্ড আপলোড করতে ব্যর্থ",
+      "previewFailed": "প্রিভিউ তৈরি করতে ব্যর্থ"
     },
-    "previewFailedHint": "Preview failed to render. Try refreshing or switching modes.",
-    "clientMode": "Instant",
-    "serverMode": "Server",
-    "switchToServer": "Switch to server preview",
-    "switchToClient": "Switch to instant preview"
+    "templates": {
+      "aurora": "নরম আভাসহ স্বপ্নময় গ্রেডিয়েন্ট। মায়াবী ও আবেশময়।",
+      "elegant": "সরু বর্ডার ও হালকা বিভাজক রেখার মার্জিত লেআউট। প্রিমিয়াম ও পরিশীলিত।",
+      "horizon": "দুই ভাগে বিভক্ত আড়াআড়ি লেআউট, বাঁয়ে অবতার ও ডানে টেক্সট। আধুনিক ও ভারসাম্যপূর্ণ।",
+      "minimal": "ছোট অবতার ও সংক্ষিপ্ত টেক্সটসহ একেবারে ছিমছাম। ব্যাকগ্রাউন্ডকে ফুটিয়ে তোলে।",
+      "neon": "সাইবারপাঙ্ক-অনুপ্রাণিত, নিয়ন রঙ ও গ্লো ইফেক্টসহ। গেমিং সার্ভারের জন্য তৈরি।",
+      "starter": "মাঝখানে সাজানো ক্লাসিক লেআউট। ছিমছাম, যেকোনো সার্ভারে মানায়।"
+    }
+  },
+  "sendTest": "টেস্ট বার্তা পাঠান",
+  "sending": "পাঠানো হচ্ছে...",
+  "toast": {
+    "saved": "স্বাগতম কনফিগারেশন সংরক্ষিত",
+    "saveFailed": "কনফিগারেশন সংরক্ষণে ব্যর্থ",
+    "testSent": "টেস্ট বার্তা পাঠানো হয়েছে",
+    "testFailed": "টেস্ট বার্তা পাঠাতে ব্যর্থ"
   }
 }

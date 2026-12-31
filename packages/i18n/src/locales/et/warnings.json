@@ -3,8 +3,7 @@
   "subtitle": "Jälgi ja halda liikme hoiatusi automaatse eskaleerumisega.",
   "stats": {
     "totalWarnings": "Hoiatusi kokku",
-    "escalationRules": "Eskalatsioonireeglid",
-    "dmOnWarn": "DM hoiatuse korral"
+    "escalationRules": "Eskalatsioonireeglid"
   },
   "tabs": {
     "warnings": "Hoiatuste logi",
@@ -18,7 +17,6 @@
     "reason": "Põhjus",
     "date": "Kuupäev"
   },
-  "filter": {},
   "pagination": {
     "previous": "Eelmine",
     "next": "Järgmine",
@@ -49,8 +47,8 @@
     "addButton": "Lisa reegel",
     "warnings": "{{count}} hoiatust",
     "min": "{{count}} min",
-    "timeout": "Timeout",
-    "kick": "Kick",
+    "timeout": "Vaigistus",
+    "kick": "Väljaviskamine",
     "ban": "Bann",
     "durationLabel": "Kestus (sekundites)",
     "thresholdPlaceholder": "nt 3",
@@ -63,9 +61,8 @@
     "requireReason": "Nõua põhjust",
     "requireReasonDesc": "Moderaatorid peavad hoiatuse andmisel põhjuse esitama."
   },
-  "noWarningsDesc": "No warnings have been issued yet",
-  "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "noWarningsDesc": "Ühtegi hoiatust pole veel antud",
+  "confirmDelete": "Kas soovid selle üksuse kindlasti kustutada? Seda toimingut ei saa tagasi võtta.",
   "deleteTitle": "Kas kustutada hoiatus #{{id}}?",
   "deleteAll": "Kustuta kõik {{total}} hoiatust",
   "deleteAllTitle": "Kas kustutada kõik liikme {{name}} {{total}} hoiatust?",

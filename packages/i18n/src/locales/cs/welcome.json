@@ -1,63 +1,54 @@
 {
-  "title": "Welcome & Farewell",
-  "subtitle": "Configure welcome and farewell messages, images, and auto-roles.",
-  "loadingSubtitle": "Configure welcome and farewell messages for your server.",
+  "title": "Uvítání a rozloučení",
+  "subtitle": "Nakonfigurujte uvítací a rozlučkové zprávy, obrázky a automatické role.",
   "tabs": {
-    "welcome": "Welcome",
-    "welcomeImage": "Welcome Image",
-    "farewell": "Farewell",
-    "farewellImage": "Farewell Image",
-    "dm": "Welcome DM",
-    "autorole": "Auto-Role"
+    "welcome": "Uvítání",
+    "welcomeImage": "Uvítací obrázek",
+    "farewell": "Rozloučení",
+    "farewellImage": "Rozlučkový obrázek",
+    "dm": "Uvítací soukromá zpráva",
+    "autorole": "Automatická role"
   },
   "welcome": {
-    "title": "Welcome Message",
-    "description": "Send a custom embed when a new member joins.",
-    "channelLabel": "Welcome Channel ID",
-    "channelPlaceholder": "Channel ID...",
-    "embedBuilder": "Embed Builder"
+    "title": "Uvítací zpráva",
+    "description": "Odešle vlastní vloženou zprávu, když se připojí nový člen.",
+    "embedBuilder": "Editor vložené zprávy"
   },
   "welcomeImage": {
-    "title": "Welcome Image",
-    "description": "Generate a custom image card with the member's avatar when they join.",
-    "disabled": "Enable the toggle above to configure welcome images."
+    "title": "Uvítací obrázek",
+    "description": "Vytvoří vlastní obrázek s avatarem člena, když se připojí."
   },
   "farewell": {
-    "title": "Farewell Message",
-    "description": "Send a message when a member leaves the server.",
-    "channelLabel": "Farewell Channel ID",
-    "channelPlaceholder": "Channel ID..."
+    "title": "Zpráva na rozloučenou",
+    "description": "Odešle zprávu, když člen opustí server."
   },
   "farewellImage": {
-    "title": "Farewell Image",
-    "description": "Generate a custom farewell card when a member leaves.",
-    "disabled": "Enable the toggle above to configure farewell images."
+    "title": "Obrázek na rozloučenou",
+    "description": "Vytvoří vlastní obrázek na rozloučenou, když člen odejde."
   },
   "dm": {
-    "title": "Welcome DM",
-    "description": "Send a direct message to new members. Will silently fail if DMs are disabled."
+    "title": "Uvítací soukromá zpráva",
+    "description": "Pošlete novým členům soukromou zprávu. Pokud mají soukromé zprávy vypnuté, bez upozornění se neodešle."
   },
   "autorole": {
-    "title": "Auto-Role",
-    "description": "Automatically assign roles to new members when they join. Bots are excluded. The bot must have a role higher than the roles listed here.",
-    "label": "Role IDs (comma-separated)",
-    "placeholder": "123456789, 987654321"
+    "title": "Automatická role",
+    "description": "Automaticky přiřazujte role novým členům, když se připojí. Na boty se to nevztahuje. Bot musí mít roli výše než role uvedené zde."
   },
   "embed": {
-    "title": "Title",
-    "description": "Description",
-    "color": "Color (hex)",
-    "footer": "Footer",
-    "thumbnail": "Thumbnail URL",
-    "image": "Image URL",
-    "variables": "Variables:",
-    "titlePlaceholder": "Welcome to {server}!",
-    "descriptionPlaceholder": "Hey {user}, welcome to **{server}**! You are member #{membercount}.",
-    "footerPlaceholder": "Footer text..."
+    "title": "Nadpis",
+    "description": "Popis",
+    "color": "Barva (hex)",
+    "footer": "Zápatí",
+    "thumbnail": "URL miniatury",
+    "image": "URL obrázku",
+    "variables": "Proměnné:",
+    "titlePlaceholder": "Vítej na serveru {server}!",
+    "descriptionPlaceholder": "Ahoj {user}, vítej na serveru **{server}**! Jsi náš {membercount}. člen.",
+    "footerPlaceholder": "Text zápatí..."
   },
   "defaults": {
-    "welcomeSubtitle": "Welcome to {server}!",
-    "farewellSubtitle": "Goodbye, {user.name}!"
+    "welcomeSubtitle": "Vítej na serveru {server}!",
+    "farewellSubtitle": "Sbohem, {user.name}!"
   },
   "messageStyle": {
     "label": "Styl zprávy",
@@ -69,89 +60,94 @@
     "contentPlaceholder": "Vítej {user} na {server}!"
   },
   "imageEditor": {
-    "livePreview": "Live Preview",
-    "previewAlt": "{{type}} image preview",
-    "generatingPreview": "Generating preview...",
-    "previewPlaceholder": "Preview will appear here",
-    "template": "Template",
+    "livePreview": "Živý náhled",
+    "generatingPreview": "Vytváření náhledu...",
+    "previewPlaceholder": "Zde se zobrazí náhled",
+    "previewFailedHint": "Náhled se nepodařilo vykreslit. Zkuste ho obnovit nebo přepnout režim.",
+    "clientMode": "Okamžitý",
+    "serverMode": "Serverový",
+    "switchToServer": "Přepnout na serverový náhled",
+    "switchToClient": "Přepnout na okamžitý náhled",
+    "template": "Šablona",
     "background": {
-      "title": "Background",
-      "solidColor": "Solid Color",
-      "gradient": "Gradient",
-      "customImage": "Custom Image",
-      "colorPicker": "Background color picker",
-      "colorHex": "Background color hex value",
-      "uploadImage": "Upload background image",
-      "upload": "Upload Image",
-      "uploading": "Uploading...",
-      "set": "Background set",
-      "fileHint": "JPG, PNG, or WebP. Max 3 MB."
+      "title": "Pozadí",
+      "solidColor": "Jednolitá barva",
+      "gradient": "Barevný přechod",
+      "customImage": "Vlastní obrázek",
+      "colorPicker": "Výběr barvy pozadí",
+      "colorHex": "Hex hodnota barvy pozadí",
+      "uploadImage": "Nahrát obrázek pozadí",
+      "upload": "Nahrát obrázek",
+      "uploading": "Nahrávání...",
+      "set": "Pozadí nastaveno",
+      "fileHint": "JPG, PNG nebo WebP. Max. 3 MB."
     },
     "overlay": {
-      "title": "Overlay Darkening",
-      "opacity": "Opacity"
+      "title": "Ztmavení pozadí",
+      "opacity": "Krytí"
     },
     "avatar": {
       "title": "Avatar",
-      "shape": "Shape",
-      "shapeCircle": "Circle",
-      "shapeRounded": "Rounded Square",
-      "shapeSquare": "Square",
-      "borderWidth": "Border Width",
-      "borderColor": "Border Color",
-      "borderColorPicker": "Avatar border color picker",
-      "borderColorHex": "Avatar border color hex value",
-      "glowEffect": "Glow Effect",
-      "glowColorPicker": "Avatar glow color picker",
-      "glowColorHex": "Avatar glow color hex value"
+      "shape": "Tvar",
+      "shapeCircle": "Kruh",
+      "shapeRounded": "Zaoblený čtverec",
+      "shapeSquare": "Čtverec",
+      "borderWidth": "Šířka okraje",
+      "borderColor": "Barva okraje",
+      "borderColorPicker": "Výběr barvy okraje avataru",
+      "borderColorHex": "Hex hodnota barvy okraje avataru",
+      "glowEffect": "Efekt záře",
+      "glowColorPicker": "Výběr barvy záře avataru",
+      "glowColorHex": "Hex hodnota barvy záře avataru"
     },
     "typography": {
-      "title": "Typography",
-      "titleSection": "Title (Username)",
-      "subtitleSection": "Subtitle (Custom Text)",
-      "font": "Font",
-      "color": "Color",
-      "size": "Size",
+      "title": "Typografie",
+      "titleSection": "Nadpis (uživatelské jméno)",
+      "subtitleSection": "Podnadpis (vlastní text)",
+      "font": "Písmo",
+      "color": "Barva",
+      "size": "Velikost",
       "text": "Text",
-      "titleColorPicker": "Title color picker",
-      "titleColorHex": "Title color hex value",
-      "subtitleColorPicker": "Subtitle color picker",
-      "subtitleColorHex": "Subtitle color hex value",
-      "subtitlePlaceholder": "Welcome to {server}!",
-      "subtitleVariables": "Variables: {user.name} {server} {membercount}"
+      "titleColorPicker": "Výběr barvy nadpisu",
+      "titleColorHex": "Hex hodnota barvy nadpisu",
+      "subtitleColorPicker": "Výběr barvy podnadpisu",
+      "subtitleColorHex": "Hex hodnota barvy podnadpisu",
+      "subtitlePlaceholder": "Vítej na serveru {server}!",
+      "subtitleVariables": "Proměnné: {user.name} {server} {membercount}"
     },
     "accent": {
-      "title": "Accent Color",
-      "colorPicker": "Accent color picker",
-      "colorHex": "Accent color hex value",
-      "hint": "Used for decorations, borders, and template accents."
+      "title": "Zvýrazňující barva",
+      "colorPicker": "Výběr zvýrazňující barvy",
+      "colorHex": "Hex hodnota zvýrazňující barvy",
+      "hint": "Používá se pro ozdoby, okraje a zvýraznění v šabloně."
     },
     "delivery": {
-      "title": "Delivery Mode",
-      "with": "With embed message",
-      "before": "Before embed message",
-      "only": "Image only (no embed)"
+      "title": "Způsob odeslání",
+      "with": "Spolu s vloženou zprávou",
+      "before": "Před vloženou zprávou",
+      "only": "Pouze obrázek (bez vložené zprávy)"
     },
     "toast": {
-      "imageTooLarge": "Background image must be under 3 MB",
-      "uploaded": "Background uploaded",
-      "uploadFailed": "Failed to upload background",
-      "previewFailed": "Failed to generate preview"
+      "imageTooLarge": "Obrázek pozadí musí být menší než 3 MB",
+      "uploaded": "Pozadí nahráno",
+      "uploadFailed": "Pozadí se nepodařilo nahrát",
+      "previewFailed": "Náhled se nepodařilo vytvořit"
     },
-    "previewFailedHint": "Preview failed to render. Try refreshing or switching modes.",
-    "clientMode": "Instant",
-    "serverMode": "Server",
-    "switchToServer": "Switch to server preview",
-    "switchToClient": "Switch to instant preview"
+    "templates": {
+      "aurora": "Snové barevné přechody s jemnou září. Éterické a atmosférické.",
+      "elegant": "Vytříbené rozvržení s tenkými okraji a jemnými oddělovači. Prémiové a elegantní.",
+      "horizon": "Rozvržení na šířku s avatarem vlevo a textem vpravo. Moderní a vyvážené.",
+      "minimal": "Velmi čisté, s malým avatarem a úsporným textem. Nechá vyniknout pozadí.",
+      "neon": "Inspirováno kyberpunkem, s neonovými prvky a září. Jako stvořené pro herní servery.",
+      "starter": "Klasické rozvržení na střed. Čisté a univerzální, hodí se pro každý server."
+    }
   },
-  "saveChanges": "Save Changes",
-  "saving": "Saving...",
-  "sendTest": "Send Test Message",
-  "sending": "Sending...",
+  "sendTest": "Odeslat testovací zprávu",
+  "sending": "Odesílání...",
   "toast": {
-    "saved": "Welcome configuration saved",
-    "saveFailed": "Failed to save configuration",
-    "testSent": "Test message sent",
-    "testFailed": "Failed to send test message"
+    "saved": "Konfigurace uvítání uložena",
+    "saveFailed": "Nepodařilo se uložit konfiguraci",
+    "testSent": "Testovací zpráva odeslána",
+    "testFailed": "Nepodařilo se odeslat testovací zprávu"
   }
 }

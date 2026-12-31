@@ -3,8 +3,7 @@
   "subtitle": "إجراء هدايا مع مدة قابلة للتخصيص ومتطلبات دخول واختيار فائزين.",
   "stats": {
     "activeGiveaways": "الهدايا النشطة",
-    "pastGiveaways": "الهدايا السابقة",
-    "totalEntries": "إجمالي المشاركات"
+    "pastGiveaways": "الهدايا السابقة"
   },
   "table": {
     "prize": "الجائزة",
@@ -30,8 +29,7 @@
     "winnersCount": "عدد الفائزين",
     "duration": "المدة",
     "channel": "القناة",
-    "requiredRole": "الدور المطلوب",
-    "description": "الوصف"
+    "requiredRole": "الدور المطلوب"
   },
   "toast": {
     "created": "تم إنشاء الهدية",

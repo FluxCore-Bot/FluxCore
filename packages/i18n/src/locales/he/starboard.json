@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "הגדרות לוח כוכבים",
-    "description": "הגדר מתי ואיפה הודעות מכוכבות מתפרסמות.",
     "channelId": "ערוץ לוח כוכבים",
     "channelIdDesc": "הערוץ שבו מתפרסמות הודעות מכוכבות.",
     "starEmoji": "אימוג'י כוכב",
@@ -18,7 +17,7 @@
     "selfStarDesc": "אפשר למחברי הודעות לכוכב את ההודעות שלהם.",
     "nsfwAllowed": "NSFW מותר",
     "nsfwAllowedDesc": "אפשר להודעות מערוצי NSFW להופיע בלוח הכוכבים.",
-    "ignoredChannels": "ערוצים מתעלמים",
+    "ignoredChannels": "ערוצים שהמערכת מתעלמת מהם",
     "ignoredChannelsDesc": "הודעות מערוצים אלו לעולם לא יופיעו בלוח הכוכבים."
   },
   "messages": {
@@ -27,7 +26,7 @@
       "stars": "כוכבים",
       "channel": "ערוץ",
       "date": "תאריך",
-      "author": "Author"
+      "author": "מחבר"
     },
     "noMessages": "אין הודעות מכוכבות עדיין."
   },

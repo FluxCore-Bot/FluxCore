@@ -1,42 +1,28 @@
 {
   "auth": {
-    "notAuthenticated": "Not authenticated",
-    "sessionExpired": "Session expired",
-    "missingCode": "Missing code parameter",
-    "tokenExchangeFailed": "Token exchange failed",
-    "failedToFetchUser": "Failed to fetch user info"
+    "notAuthenticated": "Nem vagy bejelentkezve",
+    "sessionExpired": "A munkamenet lejárt"
   },
   "permissions": {
-    "noGuildPermission": "No permission for this guild",
-    "botNotInGuild": "Bot is not in this guild",
-    "insufficientPermissions": "Insufficient permissions",
-    "permissionsNotResolved": "Permissions not resolved",
-    "requiresPermission": "This action requires the \"{{permission}}\" permission"
+    "noGuildPermission": "Nincs jogosultságod ehhez a szerverhez",
+    "botNotInGuild": "A bot nincs ezen a szerveren",
+    "insufficientPermissions": "Nincs elegendő jogosultságod",
+    "permissionsNotResolved": "A jogosultságokat nem sikerült megállapítani"
   },
   "validation": {
-    "invalidInput": "Invalid input",
-    "missingField": "Missing required field: {{field}}",
-    "invalidFormat": "Invalid format for {{field}}",
-    "tooLong": "{{field}} exceeds maximum length of {{max}} characters",
-    "tooShort": "{{field}} must be at least {{min}} characters",
-    "outOfRange": "{{field}} must be between {{min}} and {{max}}",
+    "invalidFormat": "Érvénytelen formátum: {{field}}",
     "emptyMessage": "Előbb írj valamit. Üres üzenetet nem lehet elküldeni."
   },
   "resources": {
-    "notFound": "Not found",
-    "alreadyExists": "{{resource}} already exists",
-    "limitReached": "Maximum of {{max}} {{resource}} per guild",
-    "createFailed": "Failed to create {{resource}}",
-    "updateFailed": "Failed to update {{resource}}",
-    "deleteFailed": "Failed to delete {{resource}}"
+    "notFound": "Nem található",
+    "alreadyExists": "Már létezik: {{resource}}",
+    "limitReached": "Elérted a szerverenkénti korlátot ({{resource}}): {{max}}",
+    "createFailed": "Nem sikerült létrehozni: {{resource}}",
+    "updateFailed": "Nem sikerült frissíteni: {{resource}}",
+    "deleteFailed": "Nem sikerült törölni: {{resource}}"
   },
   "server": {
-    "internalError": "Internal server error",
-    "serviceUnavailable": "Service temporarily unavailable",
-    "rateLimited": "Too many requests. Please try again later."
-  },
-  "csrf": {
-    "invalidToken": "Invalid or missing CSRF token"
+    "rateLimited": "Túl sok kérés. Próbáld újra később."
   },
   "bot": {
     "unreachable": "A bot nem válaszolt. Nézd meg a Discordot, majd próbáld újra.",

@@ -1,63 +1,54 @@
 {
-  "title": "Welcome & Farewell",
-  "subtitle": "Configure welcome and farewell messages, images, and auto-roles.",
-  "loadingSubtitle": "Configure welcome and farewell messages for your server.",
+  "title": "Üdvözlés és búcsú",
+  "subtitle": "Állíts be üdvözlő és búcsúüzeneteket, képeket és automatikus szerepeket.",
   "tabs": {
-    "welcome": "Welcome",
-    "welcomeImage": "Welcome Image",
-    "farewell": "Farewell",
-    "farewellImage": "Farewell Image",
-    "dm": "Welcome DM",
-    "autorole": "Auto-Role"
+    "welcome": "Üdvözlés",
+    "welcomeImage": "Üdvözlőkép",
+    "farewell": "Búcsú",
+    "farewellImage": "Búcsúkép",
+    "dm": "Üdvözlő DM",
+    "autorole": "Automatikus szerep"
   },
   "welcome": {
-    "title": "Welcome Message",
-    "description": "Send a custom embed when a new member joins.",
-    "channelLabel": "Welcome Channel ID",
-    "channelPlaceholder": "Channel ID...",
-    "embedBuilder": "Embed Builder"
+    "title": "Üdvözlő üzenet",
+    "description": "Egyéni beágyazást küld, amikor új tag csatlakozik.",
+    "embedBuilder": "Beágyazás szerkesztője"
   },
   "welcomeImage": {
-    "title": "Welcome Image",
-    "description": "Generate a custom image card with the member's avatar when they join.",
-    "disabled": "Enable the toggle above to configure welcome images."
+    "title": "Üdvözlő kép",
+    "description": "Egyéni képet készít a tag avatarjával, amikor csatlakozik."
   },
   "farewell": {
-    "title": "Farewell Message",
-    "description": "Send a message when a member leaves the server.",
-    "channelLabel": "Farewell Channel ID",
-    "channelPlaceholder": "Channel ID..."
+    "title": "Búcsúüzenet",
+    "description": "Üzenetet küld, amikor egy tag elhagyja a szervert."
   },
   "farewellImage": {
-    "title": "Farewell Image",
-    "description": "Generate a custom farewell card when a member leaves.",
-    "disabled": "Enable the toggle above to configure farewell images."
+    "title": "Búcsúkép",
+    "description": "Egyéni búcsúképet készít, amikor egy tag távozik."
   },
   "dm": {
-    "title": "Welcome DM",
-    "description": "Send a direct message to new members. Will silently fail if DMs are disabled."
+    "title": "Üdvözlő DM",
+    "description": "Közvetlen üzenetet küld az új tagoknak. Ha valaki letiltotta a DM-eket, az üzenet hibajelzés nélkül elmarad."
   },
   "autorole": {
-    "title": "Auto-Role",
-    "description": "Automatically assign roles to new members when they join. Bots are excluded. The bot must have a role higher than the roles listed here.",
-    "label": "Role IDs (comma-separated)",
-    "placeholder": "123456789, 987654321"
+    "title": "Automatikus szerep",
+    "description": "Automatikusan szerepet ad az új tagoknak, amikor csatlakoznak. A botokra nem vonatkozik. A bot szerepének magasabban kell lennie az itt felsorolt szerepeknél."
   },
   "embed": {
-    "title": "Title",
-    "description": "Description",
-    "color": "Color (hex)",
-    "footer": "Footer",
-    "thumbnail": "Thumbnail URL",
-    "image": "Image URL",
-    "variables": "Variables:",
-    "titlePlaceholder": "Welcome to {server}!",
-    "descriptionPlaceholder": "Hey {user}, welcome to **{server}**! You are member #{membercount}.",
-    "footerPlaceholder": "Footer text..."
+    "title": "Cím",
+    "description": "Leírás",
+    "color": "Szín (hex)",
+    "footer": "Lábléc",
+    "thumbnail": "Bélyegkép URL-je",
+    "image": "Kép URL-je",
+    "variables": "Változók:",
+    "titlePlaceholder": "Üdv a szerverünkön: {server}!",
+    "descriptionPlaceholder": "Szia, {user}! Üdv a szerverünkön: **{server}**! Veled együtt már {membercount} tagunk van.",
+    "footerPlaceholder": "Lábléc szövege..."
   },
   "defaults": {
-    "welcomeSubtitle": "Welcome to {server}!",
-    "farewellSubtitle": "Goodbye, {user.name}!"
+    "welcomeSubtitle": "Üdv a szerverünkön: {server}!",
+    "farewellSubtitle": "Viszlát, {user.name}!"
   },
   "messageStyle": {
     "label": "Üzenet stílusa",
@@ -69,89 +60,94 @@
     "contentPlaceholder": "Üdvözlünk {user} a {server} szerveren!"
   },
   "imageEditor": {
-    "livePreview": "Live Preview",
-    "previewAlt": "{{type}} image preview",
-    "generatingPreview": "Generating preview...",
-    "previewPlaceholder": "Preview will appear here",
-    "template": "Template",
+    "livePreview": "Élő előnézet",
+    "generatingPreview": "Előnézet készítése...",
+    "previewPlaceholder": "Itt jelenik meg az előnézet",
+    "previewFailedHint": "Az előnézetet nem sikerült megjeleníteni. Próbáld frissíteni, vagy válts másik módra.",
+    "clientMode": "Azonnali",
+    "serverMode": "Szerver",
+    "switchToServer": "Váltás a szerver által készített előnézetre",
+    "switchToClient": "Váltás azonnali előnézetre",
+    "template": "Sablon",
     "background": {
-      "title": "Background",
-      "solidColor": "Solid Color",
-      "gradient": "Gradient",
-      "customImage": "Custom Image",
-      "colorPicker": "Background color picker",
-      "colorHex": "Background color hex value",
-      "uploadImage": "Upload background image",
-      "upload": "Upload Image",
-      "uploading": "Uploading...",
-      "set": "Background set",
-      "fileHint": "JPG, PNG, or WebP. Max 3 MB."
+      "title": "Háttér",
+      "solidColor": "Egyszínű",
+      "gradient": "Színátmenet",
+      "customImage": "Egyéni kép",
+      "colorPicker": "Háttérszín választója",
+      "colorHex": "Háttérszín hexadecimális értéke",
+      "uploadImage": "Háttérkép feltöltése",
+      "upload": "Kép feltöltése",
+      "uploading": "Feltöltés...",
+      "set": "Háttér beállítva",
+      "fileHint": "JPG, PNG vagy WebP. Legfeljebb 3 MB."
     },
     "overlay": {
-      "title": "Overlay Darkening",
-      "opacity": "Opacity"
+      "title": "Háttér sötétítése",
+      "opacity": "Átlátszatlanság"
     },
     "avatar": {
-      "title": "Avatar",
-      "shape": "Shape",
-      "shapeCircle": "Circle",
-      "shapeRounded": "Rounded Square",
-      "shapeSquare": "Square",
-      "borderWidth": "Border Width",
-      "borderColor": "Border Color",
-      "borderColorPicker": "Avatar border color picker",
-      "borderColorHex": "Avatar border color hex value",
-      "glowEffect": "Glow Effect",
-      "glowColorPicker": "Avatar glow color picker",
-      "glowColorHex": "Avatar glow color hex value"
+      "title": "Avatár",
+      "shape": "Alakzat",
+      "shapeCircle": "Kör",
+      "shapeRounded": "Lekerekített négyzet",
+      "shapeSquare": "Négyzet",
+      "borderWidth": "Keret vastagsága",
+      "borderColor": "Keret színe",
+      "borderColorPicker": "Avatárkeret színválasztója",
+      "borderColorHex": "Avatárkeret színének hexadecimális értéke",
+      "glowEffect": "Ragyogás",
+      "glowColorPicker": "Avatár ragyogásának színválasztója",
+      "glowColorHex": "Avatár ragyogási színének hexadecimális értéke"
     },
     "typography": {
-      "title": "Typography",
-      "titleSection": "Title (Username)",
-      "subtitleSection": "Subtitle (Custom Text)",
-      "font": "Font",
-      "color": "Color",
-      "size": "Size",
-      "text": "Text",
-      "titleColorPicker": "Title color picker",
-      "titleColorHex": "Title color hex value",
-      "subtitleColorPicker": "Subtitle color picker",
-      "subtitleColorHex": "Subtitle color hex value",
-      "subtitlePlaceholder": "Welcome to {server}!",
-      "subtitleVariables": "Variables: {user.name} {server} {membercount}"
+      "title": "Tipográfia",
+      "titleSection": "Cím (felhasználónév)",
+      "subtitleSection": "Alcím (egyéni szöveg)",
+      "font": "Betűtípus",
+      "color": "Szín",
+      "size": "Méret",
+      "text": "Szöveg",
+      "titleColorPicker": "Cím színválasztója",
+      "titleColorHex": "Cím színének hexadecimális értéke",
+      "subtitleColorPicker": "Alcím színválasztója",
+      "subtitleColorHex": "Alcím színének hexadecimális értéke",
+      "subtitlePlaceholder": "Üdv a szerverünkön: {server}!",
+      "subtitleVariables": "Változók: {user.name} {server} {membercount}"
     },
     "accent": {
-      "title": "Accent Color",
-      "colorPicker": "Accent color picker",
-      "colorHex": "Accent color hex value",
-      "hint": "Used for decorations, borders, and template accents."
+      "title": "Kiemelőszín",
+      "colorPicker": "Kiemelőszín választója",
+      "colorHex": "Kiemelőszín hexadecimális értéke",
+      "hint": "A díszítésekhez, a keretekhez és a sablon kiemeléseihez."
     },
     "delivery": {
-      "title": "Delivery Mode",
-      "with": "With embed message",
-      "before": "Before embed message",
-      "only": "Image only (no embed)"
+      "title": "Küldés módja",
+      "with": "A beágyazott üzenettel együtt",
+      "before": "A beágyazott üzenet előtt",
+      "only": "Csak a kép (beágyazás nélkül)"
     },
     "toast": {
-      "imageTooLarge": "Background image must be under 3 MB",
-      "uploaded": "Background uploaded",
-      "uploadFailed": "Failed to upload background",
-      "previewFailed": "Failed to generate preview"
+      "imageTooLarge": "A háttérképnek 3 MB-nál kisebbnek kell lennie",
+      "uploaded": "Háttér feltöltve",
+      "uploadFailed": "A hátteret nem sikerült feltölteni",
+      "previewFailed": "Az előnézetet nem sikerült elkészíteni"
     },
-    "previewFailedHint": "Preview failed to render. Try refreshing or switching modes.",
-    "clientMode": "Instant",
-    "serverMode": "Server",
-    "switchToServer": "Switch to server preview",
-    "switchToClient": "Switch to instant preview"
+    "templates": {
+      "aurora": "Álomszerű színátmenetek lágy ragyogással. Légies és hangulatos.",
+      "elegant": "Kifinomult elrendezés vékony keretekkel és finom elválasztókkal. Prémium és elegáns.",
+      "horizon": "Osztott, fekvő elrendezés: balra az avatár, jobbra a szöveg. Modern és kiegyensúlyozott.",
+      "minimal": "Letisztult, kis avatárral és tömör szöveggel. Hagyja érvényesülni a hátteret.",
+      "neon": "Cyberpunk hangulat neonszínekkel és ragyogással. Gamer szerverekhez való.",
+      "starter": "Klasszikus, középre igazított elrendezés. Letisztult és sokoldalú, bármelyik szerverhez illik."
+    }
   },
-  "saveChanges": "Save Changes",
-  "saving": "Saving...",
-  "sendTest": "Send Test Message",
-  "sending": "Sending...",
+  "sendTest": "Tesztüzenet küldése",
+  "sending": "Küldés...",
   "toast": {
-    "saved": "Welcome configuration saved",
-    "saveFailed": "Failed to save configuration",
-    "testSent": "Test message sent",
-    "testFailed": "Failed to send test message"
+    "saved": "Üdvözlési beállítások mentve",
+    "saveFailed": "A beállításokat nem sikerült menteni",
+    "testSent": "Tesztüzenet elküldve",
+    "testFailed": "A tesztüzenetet nem sikerült elküldeni"
   }
 }

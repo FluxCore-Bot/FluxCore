@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "อันดับ",
-    "userId": "ID ผู้ใช้",
     "level": "เลเวล",
     "xp": "XP",
     "messages": "ข้อความ",
@@ -42,44 +41,27 @@
     "announceDestDM": "ข้อความส่วนตัว",
     "announceMessage": "ข้อความประกาศ",
     "announceMessagePlaceholder": "{user} เพิ่งถึง **เลเวล {level}** แล้ว!",
-    "announceMessageVars": "ตัวแปร: {user}, {level}, {username}",
     "announceDestChannel": "ช่องที่ระบุ"
   },
   "roleRewards": {
-    "title": "รางวัลบทบาท",
     "description": "ให้บทบาทโดยอัตโนมัติเมื่อสมาชิกถึงเลเวลที่กำหนด",
     "addReward": "เพิ่มรางวัล",
     "addRewardTitle": "เพิ่มรางวัลบทบาท",
     "level": "เลเวล",
     "levelPrefix": "เลเวล {{level}}",
-    "roleId": "ID บทบาท",
     "levelPlaceholder": "เช่น 5",
-    "rolePlaceholder": "เช่น 123456789",
-    "removeReward": "ลบ",
     "noRewards": "ยังไม่ได้ตั้งค่ารางวัลบทบาท"
   },
   "exclusions": {
     "title": "ข้อยกเว้น XP",
-    "description": "แชนเนลและบทบาทที่ไม่ได้รับ XP",
-    "noXpChannels": "แชนเนลไม่ได้ XP (ID คั่นด้วยจุลภาค)",
-    "noXpChannelsPlaceholder": "เช่น 123456789, 987654321",
-    "noXpRoles": "บทบาทไม่ได้ XP (ID คั่นด้วยจุลภาค)",
-    "noXpRolesPlaceholder": "เช่น 123456789, 987654321",
-    "save": "บันทึกข้อยกเว้น"
+    "description": "แชนเนลและบทบาทที่ไม่ได้รับ XP"
   },
   "multipliers": {
-    "title": "ตัวคูณ XP",
     "description": "ตั้งค่าตัวคูณ XP ตามแชนเนลหรือบทบาท ตัวคูณ 2 จะทำให้ XP เป็นสองเท่า",
-    "channelMultipliers": "ตัวคูณแชนเนล",
-    "roleMultipliers": "ตัวคูณบทบาท",
-    "channelId": "ID แชนเนล",
-    "roleId": "ID บทบาท",
     "multiplier": "ตัวคูณ",
     "type": "ประเภท",
     "typeChannel": "แชนเนล",
     "typeRole": "บทบาท",
-    "id": "ID",
-    "idPlaceholder": "ID แชนเนลหรือบทบาท",
     "value": "ตัวคูณ",
     "valuePlaceholder": "เช่น 2",
     "add": "เพิ่มตัวคูณ",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "ก่อนหน้า",
-    "next": "ถัดไป",
-    "pageInfo": "หน้า {{page}} จาก {{totalPages}} (ทั้งหมด {{total}} รายการ)"
+    "next": "ถัดไป"
   },
   "loading": "กำลังโหลดลีดเดอร์บอร์ด...",
-  "loadingGeneric": "กำลังโหลด...",
   "emptyLeaderboard": "ยังไม่มีสมาชิกที่ได้รับ XP",
   "toast": {
     "saved": "บันทึกการตั้งค่าเลเวลแล้ว",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}} ชม. {{minutes}} นาที",
     "voiceTimeMinutesOnly": "{{minutes}} นาที"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "แน่ใจหรือว่าต้องการลบรางวัลบทบาทนี้? การดำเนินการนี้ไม่สามารถย้อนกลับได้",
+  "confirmRemoveMultiplier": "แน่ใจหรือว่าต้องการลบตัวคูณ XP นี้? การดำเนินการนี้ไม่สามารถย้อนกลับได้"
 }

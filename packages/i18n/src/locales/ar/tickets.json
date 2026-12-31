@@ -28,11 +28,8 @@
   "panelBuilder": {
     "title": "عنوان اللوحة",
     "channel": "القناة",
-    "buttonLabel": "نص الزر",
-    "welcomeMessage": "رسالة الترحيب",
     "category": "فئة التذكرة",
     "create": "إنشاء لوحة",
-    "edit": "تعديل اللوحة",
     "deploy": "نشر اللوحة",
     "openTicket": "فتح تذكرة"
   },
@@ -41,8 +38,6 @@
     "transcriptChannelDesc": "القناة التي يتم فيها حفظ نسخ التذاكر عند الإغلاق.",
     "maxTicketsPerUser": "الحد الأقصى للتذاكر لكل مستخدم",
     "maxTicketsPerUserDesc": "الحد الأقصى لعدد التذاكر المفتوحة التي يمكن لمستخدم واحد امتلاكها.",
-    "dmTranscript": "إرسال النسخة عبر رسالة خاصة",
-    "dmTranscriptDesc": "إرسال نسخة من المحادثة إلى منشئ التذكرة عبر رسالة خاصة.",
     "staffRolesPlaceholder": "رتب الطاقم",
     "namingFormatHint": "المتغيرات: {number} (مضبوط بأصفار)، {username}",
     "autoClose": "إغلاق تلقائي بعد (ساعات)",

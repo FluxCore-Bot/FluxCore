@@ -37,9 +37,7 @@
     "response": "Phản Hồi",
     "message": "Tin Nhắn",
     "embedTitle": "Tiêu Đề Embed",
-    "embedDescription": "Mô Tả Embed",
-    "color": "Màu Sắc",
-    "footer": "Chân Trang"
+    "embedDescription": "Mô Tả Embed"
   },
   "options": {
     "cooldown": "Thời Gian Chờ (giây)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Hạn Chế",
     "allowedChannels": "Kênh Được Phép (trống = tất cả)",
-    "allowedRoles": "Vai Trò Được Phép (trống = tất cả mọi người)",
-    "addChannel": "Thêm Kênh",
-    "addRole": "Thêm Vai Trò"
+    "allowedRoles": "Vai Trò Được Phép (trống = tất cả mọi người)"
   },
   "actions": {
     "create": "Tạo",
@@ -66,12 +62,9 @@
     "removeRole": "Xóa Vai Trò"
   },
   "actionsSection": {
-    "title": "Hành Động ({{count}}/5)",
-    "noActions": "Chưa có hành động nào được cấu hình. Thêm hành động để xác định lệnh này làm gì.",
-    "maxActions": "Tối đa 5 hành động mỗi lệnh"
+    "title": "Hành Động ({{count}}/5)"
   },
   "variables": {
-    "title": "Biến Mẫu",
     "description": "Sử dụng các biến này trong phản hồi lệnh của bạn. Chúng sẽ được thay thế bằng giá trị thực khi lệnh được kích hoạt.",
     "table": {
       "variable": "Biến",
@@ -101,8 +94,6 @@
   "empty": "Chưa có lệnh tùy chỉnh nào được tạo.",
   "loading": "Đang tải lệnh...",
   "badge": {
-    "active": "Hoạt Động",
-    "disabled": "Đã Tắt",
     "text": "Văn Bản",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Tên lệnh là bắt buộc"
   },
   "triggerPrefix": "Kích hoạt: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Bạn có chắc muốn xóa lệnh này không? Hành động này không thể hoàn tác."
 }

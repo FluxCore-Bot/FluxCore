@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "Configuració del tauler d'estrelles",
-    "description": "Configura quan i on es publiquen els missatges destacats.",
     "channelId": "Canal del tauler d'estrelles",
     "channelIdDesc": "El canal on es publiquen els missatges destacats.",
     "starEmoji": "Emoji d'estrella",
@@ -27,7 +26,7 @@
       "stars": "Estrelles",
       "channel": "Canal",
       "date": "Data",
-      "author": "Author"
+      "author": "Autor"
     },
     "noMessages": "Encara no hi ha missatges destacats."
   },

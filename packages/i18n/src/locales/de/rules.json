@@ -341,7 +341,7 @@
       "description": "Wenn ein neues Mitglied dem Server beitritt"
     },
     "memberLeave": {
-      "label": "Mitglied verlassen",
+      "label": "Mitglied gegangen",
       "description": "Wenn ein Mitglied den Server verlässt"
     },
     "memberBanned": {

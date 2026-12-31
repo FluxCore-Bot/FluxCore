@@ -40,16 +40,12 @@
     "createPanel": "ایجاد پنل",
     "editPanel": "ویرایش پنل"
   },
-  "panelList": {
-    "title": "همه پنل‌ها"
-  },
   "form": {
     "name": "نام",
     "namePlaceholder": "مثلاً نقش‌های رنگی",
     "type": "نوع",
     "mode": "حالت",
     "channel": "کانال",
-    "channelPlaceholder": "انتخاب کانال",
     "minRoles": "حداقل نقش‌ها",
     "minRolesPlaceholder": "۰",
     "maxRoles": "حداکثر نقش‌ها",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "نقش",
-    "rolePlaceholder": "انتخاب نقش",
     "label": "برچسب",
-    "labelPlaceholder": "برچسب دکمه",
     "emoji": "ایموجی",
-    "emojiPlaceholder": "مثلاً star",
     "description": "توضیحات",
-    "descriptionPlaceholder": "توضیحات گزینه",
     "style": "سبک"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "پیش‌نمایش زنده",
-    "description": "پیش‌نمایش نحوه نمایش پنل‌ها در Discord.",
-    "selectRoles": "انتخاب نقش‌ها...",
-    "noPreview": "پنلی برای پیش‌نمایش وجود ندارد."
+    "selectRoles": "انتخاب نقش‌ها..."
   },
   "empty": "هنوز پنل نقشی ایجاد نشده. روی \"ایجاد پنل\" کلیک کنید تا شروع کنید.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "برای هر مورد یک نقش انتخاب کنید."
   },
   "loading": "در حال بارگذاری پنل‌ها...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "آیا مطمئن هستید که می‌خواهید این پنل نقش را حذف کنید؟ این عمل قابل بازگشت نیست."
 }

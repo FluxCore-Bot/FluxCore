@@ -27,11 +27,6 @@
       "success": "Riuscito",
       "failed": "Fallito"
     },
-    "pagination": {
-      "showing": "Visualizzando da {{from}} a {{to}} di {{total}} risultati",
-      "previous": "Precedente",
-      "next": "Successivo"
-    },
     "empty": {
       "title": "Nessun registro trovato",
       "description": "I registri di esecuzione delle regole appariranno qui una volta che le regole di automazione inizieranno ad essere eseguite."
@@ -41,7 +36,6 @@
     "title": "Browser dei registri degli eventi",
     "filter": {
       "allCategories": "Tutte le categorie",
-      "byUserId": "Filtra per ID utente...",
       "entries": "{{count}} voci"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Esecutore",
       "details": "Dettagli"
     },
-    "pagination": {
-      "page": "Pagina {{page}} di {{total}} ({{count}} totali)",
-      "previous": "Precedente",
-      "next": "Successivo"
-    },
     "empty": {
       "title": "Nessun registro degli eventi trovato",
       "description": "I registri degli eventi appariranno qui una volta configurata la registrazione e quando gli eventi inizieranno a verificarsi."
     },
     "config": {
-      "selectChannel": "Seleziona canale di registro",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Seleziona canale di registro"
     },
     "details": {
       "before": "Prima",
       "after": "Dopo",
       "rolesAdded": "Ruoli aggiunti",
       "rolesRemoved": "Ruoli rimossi"
+    },
+    "types": {
+      "messageDelete": "Messaggio eliminato",
+      "messageUpdate": "Messaggio modificato",
+      "messageBulkDelete": "Messaggi eliminati in blocco",
+      "messagePin": "Messaggio fissato",
+      "messageUnpin": "Messaggio non più fissato",
+      "memberJoin": "Ingresso di un membro",
+      "memberLeave": "Uscita di un membro",
+      "memberBan": "Membro bannato",
+      "memberUnban": "Ban revocato",
+      "memberKick": "Membro espulso",
+      "memberNicknameChange": "Nickname modificato",
+      "memberRoleChange": "Ruoli del membro modificati",
+      "voiceJoin": "Ingresso in un canale vocale",
+      "voiceLeave": "Uscita da un canale vocale",
+      "voiceSwitch": "Cambio di canale vocale",
+      "voiceMute": "Microfono disattivato o riattivato in vocale",
+      "voiceDeafen": "Audio disattivato o riattivato in vocale",
+      "channelCreate": "Canale creato",
+      "channelDelete": "Canale eliminato",
+      "channelUpdate": "Canale modificato",
+      "roleCreate": "Ruolo creato",
+      "roleDelete": "Ruolo eliminato",
+      "roleUpdate": "Ruolo modificato",
+      "serverUpdate": "Impostazioni del server modificate",
+      "emojiUpdate": "Emoji modificata",
+      "modWarn": "Avvertimento dato",
+      "modKick": "Espulsione da parte di un moderatore",
+      "modBan": "Ban da parte di un moderatore",
+      "modTempban": "Ban temporaneo da parte di un moderatore",
+      "modTimeout": "Timeout da parte di un moderatore",
+      "modSoftban": "Softban da parte di un moderatore",
+      "modTempbanLiftFailed": "Impossibile revocare il ban temporaneo"
     }
   }
 }

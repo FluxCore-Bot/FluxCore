@@ -341,7 +341,7 @@
       "description": "Når et nyt medlem tilslutter sig serveren"
     },
     "memberLeave": {
-      "label": "Medlem forladt",
+      "label": "Medlem gik",
       "description": "Når et medlem forlader serveren"
     },
     "memberBanned": {

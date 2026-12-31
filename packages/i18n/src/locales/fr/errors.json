@@ -1,25 +1,16 @@
 {
   "auth": {
     "notAuthenticated": "Non authentifie",
-    "sessionExpired": "Session expiree",
-    "missingCode": "Parametre de code manquant",
-    "tokenExchangeFailed": "Echec de l'echange de jeton",
-    "failedToFetchUser": "Echec de la recuperation des informations utilisateur"
+    "sessionExpired": "Session expiree"
   },
   "permissions": {
     "noGuildPermission": "Aucune permission pour ce serveur",
     "botNotInGuild": "Le bot n'est pas dans ce serveur",
     "insufficientPermissions": "Permissions insuffisantes",
-    "permissionsNotResolved": "Permissions non resolues",
-    "requiresPermission": "Cette action necessite la permission \"{{permission}}\""
+    "permissionsNotResolved": "Permissions non resolues"
   },
   "validation": {
-    "invalidInput": "Saisie invalide",
-    "missingField": "Champ requis manquant : {{field}}",
     "invalidFormat": "Format invalide pour {{field}}",
-    "tooLong": "{{field}} depasse la longueur maximale de {{max}} caracteres",
-    "tooShort": "{{field}} doit contenir au moins {{min}} caracteres",
-    "outOfRange": "{{field}} doit etre compris entre {{min}} et {{max}}",
     "emptyMessage": "Écrivez d'abord quelque chose. Un message vide ne peut pas être envoyé."
   },
   "resources": {
@@ -31,12 +22,7 @@
     "deleteFailed": "Echec de la suppression de {{resource}}"
   },
   "server": {
-    "internalError": "Erreur interne du serveur",
-    "serviceUnavailable": "Service temporairement indisponible",
     "rateLimited": "Trop de requetes. Veuillez reessayer plus tard."
-  },
-  "csrf": {
-    "invalidToken": "Jeton CSRF invalide ou manquant"
   },
   "bot": {
     "unreachable": "Le bot n'a pas répondu. Vérifiez Discord, puis réessayez.",

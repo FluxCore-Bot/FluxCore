@@ -27,11 +27,6 @@
       "success": "Onnistui",
       "failed": "Epäonnistui"
     },
-    "pagination": {
-      "showing": "Näytetään {{from}}–{{to}} / {{total}} tulosta",
-      "previous": "Edellinen",
-      "next": "Seuraava"
-    },
     "empty": {
       "title": "Lokeja ei löydy",
       "description": "Sääntöjen suoritusloki näkyy tässä kun automaatiosäännöt alkavat toimia."
@@ -41,7 +36,6 @@
     "title": "Tapahtumaloki-selain",
     "filter": {
       "allCategories": "Kaikki kategoriat",
-      "byUserId": "Suodata käyttäjä-ID:n mukaan...",
       "entries": "{{count}} merkintää"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Suorittaja",
       "details": "Tiedot"
     },
-    "pagination": {
-      "page": "Sivu {{page}} / {{total}} ({{count}} yhteensä)",
-      "previous": "Edellinen",
-      "next": "Seuraava"
-    },
     "empty": {
       "title": "Tapahtumia ei löydy",
       "description": "Tapahtumalokit näkyvät täällä kun kirjaaminen on määritetty ja tapahtumat alkavat tapahtua."
     },
     "config": {
-      "selectChannel": "Valitse lokikanava",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Valitse lokikanava"
     },
     "details": {
       "before": "Ennen",
       "after": "Jälkeen",
       "rolesAdded": "Lisätyt roolit",
       "rolesRemoved": "Poistetut roolit"
+    },
+    "types": {
+      "messageDelete": "Viestin poisto",
+      "messageUpdate": "Viestin muokkaus",
+      "messageBulkDelete": "Viestien joukkopoisto",
+      "messagePin": "Viestin kiinnitys",
+      "messageUnpin": "Viestin kiinnityksen poisto",
+      "memberJoin": "Jäsenen liittyminen",
+      "memberLeave": "Jäsenen poistuminen",
+      "memberBan": "Jäsenen porttikielto",
+      "memberUnban": "Jäsenen porttikiellon poisto",
+      "memberKick": "Jäsenen potkut",
+      "memberNicknameChange": "Lempinimen vaihto",
+      "memberRoleChange": "Jäsenen roolien muutos",
+      "voiceJoin": "Puhekanavaan liittyminen",
+      "voiceLeave": "Puhekanavalta poistuminen",
+      "voiceSwitch": "Puhekanavan vaihto",
+      "voiceMute": "Mikrofonin mykistys tai mykistyksen poisto puhekanavalla",
+      "voiceDeafen": "Äänten hiljennys tai palautus puhekanavalla",
+      "channelCreate": "Kanavan luonti",
+      "channelDelete": "Kanavan poisto",
+      "channelUpdate": "Kanavan muutos",
+      "roleCreate": "Roolin luonti",
+      "roleDelete": "Roolin poisto",
+      "roleUpdate": "Roolin muutos",
+      "serverUpdate": "Palvelimen asetusten muutos",
+      "emojiUpdate": "Emojien muutos",
+      "modWarn": "Varoituksen antaminen",
+      "modKick": "Moderaattorin antamat potkut",
+      "modBan": "Moderaattorin antama porttikielto",
+      "modTempban": "Moderaattorin antama väliaikainen porttikielto",
+      "modTimeout": "Moderaattorin antama aikakatkaisu",
+      "modSoftban": "Moderaattorin antama pehmeä porttikielto",
+      "modTempbanLiftFailed": "Väliaikaisen porttikiellon epäonnistunut poisto"
     }
   }
 }

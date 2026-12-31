@@ -40,16 +40,12 @@
     "createPanel": "Skep Paneel",
     "editPanel": "Wysig Paneel"
   },
-  "panelList": {
-    "title": "Alle Panele"
-  },
   "form": {
     "name": "Naam",
     "namePlaceholder": "bv. Kleurrolle",
     "type": "Tipe",
     "mode": "Modus",
     "channel": "Kanaal",
-    "channelPlaceholder": "Kies kanaal",
     "minRoles": "Min Rolle",
     "minRolesPlaceholder": "0",
     "maxRoles": "Maks Rolle",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Rol",
-    "rolePlaceholder": "Kies rol",
     "label": "Etiket",
-    "labelPlaceholder": "Knoppie-etiket",
     "emoji": "Emoji",
-    "emojiPlaceholder": "bv. ster",
     "description": "Beskrywing",
-    "descriptionPlaceholder": "Opsiebeskrywing",
     "style": "Styl"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Lewendige Voorskou",
-    "description": "Voorskou hoe jou panele in Discord sal verskyn.",
-    "selectRoles": "Kies rolle...",
-    "noPreview": "Geen panele om te voorskou nie."
+    "selectRoles": "Kies rolle..."
   },
   "empty": "Nog geen rolpanele geskep nie. Klik \"Skep Paneel\" om te begin.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Kies 'n rol vir elke inskrywing."
   },
   "loading": "Laai panele...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Is jy seker jy wil hierdie rolpaneel verwyder? Hierdie aksie kan nie ongedaan gemaak word nie."
 }

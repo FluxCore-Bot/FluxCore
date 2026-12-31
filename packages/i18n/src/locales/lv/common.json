@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "FluxCore vadības panelis"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Serveris"
   },
   "actions": {
-    "undo": "Atsaukt",
     "save": "Saglabāt",
     "cancel": "Atcelt",
     "delete": "Dzēst",
@@ -58,21 +56,18 @@
     "submit": "Iesniegt",
     "loading": "Ielādē...",
     "retry": "Mēģināt vēlreiz",
+    "undo": "Atsaukt",
     "openInDiscord": "Atvērt Discord"
   },
   "labels": {
     "enabled": "Iespējots",
     "disabled": "Atspējots",
     "active": "Aktīvs",
-    "inactive": "Neaktīvs",
     "none": "Nav",
     "all": "Visi",
-    "custom": "Pielāgots",
-    "default": "Noklusējuma",
     "required": "Obligāts",
     "optional": "Neobligāts",
     "name": "Nosaukums",
-    "description": "Apraksts",
     "type": "Tips",
     "status": "Statuss",
     "channel": "Kanāls",
@@ -80,35 +75,33 @@
     "role": "Loma",
     "roles": "Lomas",
     "member": "Dalībnieks",
-    "users": "Lietotāji",
-    "conditions": "Nosacījumi",
     "duration": "Ilgums",
     "reason": "Iemesls",
     "language": "Valoda",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Opcijas"
   },
   "form": {
     "selectChannel": "Atlasiet kanālu...",
     "selectRole": "Atlasiet lomu...",
     "select": "Atlasiet...",
+    "search": "Meklēt...",
+    "noResults": "Nav rezultātu",
     "saving": "Saglabā...",
-    "saveSettings": "Saglabāt iestatījumus",
-    "previous": "Iepriekšējā",
-    "next": "Nākamā",
     "invalidJson": "Nederīgs JSON — gaidīts teksta vērtību objekts",
     "fieldRequired": "{{field}} ir obligāts",
+    "removeItem": "Noņemt: {{label}}",
+    "selectedCount_one": "Atlasīts: {{count}}",
+    "selectedCount_other": "Atlasīti: {{count}}",
+    "selectedCount_zero": "Atlasīti: {{count}}",
+    "loading": "Ielādē...",
     "numberRange": "Ievadiet skaitli no {{min}} līdz {{max}}."
   },
   "pagination": {
     "previous": "Iepriekšējā",
     "next": "Nākamā",
-    "page": "{{page}}. lappuse no {{total}}",
-    "showing": "Rāda {{from}}–{{to}} no {{total}} rezultātiem",
-    "showingPage": "{{page}}. lappuse no {{total}} (kopā {{count}})"
+    "page": "{{page}}. lappuse no {{total}}"
   },
   "header": {
-    "settings": "Iestatījumi",
     "logout": "Iziet",
     "toggleSidebar": "Pārlikt sānu joslu",
     "refreshData": "Atjaunot Discord datus"
@@ -120,64 +113,59 @@
   },
   "empty": {
     "noData": "Nav pieejamu datu",
-    "noResults": "Nav rezultātu",
-    "noItems": "Pagaidām nav elementu"
+    "noResults": "Nav rezultātu"
   },
   "time": {
-    "seconds": "sekundes",
     "minutes": "minūtes",
     "hours": "stundas",
     "days": "dienas",
-    "ago": "pirms {{time}}",
-    "in": "pēc {{time}}",
-    "weeks": "weeks"
+    "weeks": "nedēļas"
   },
   "confirm": {
-    "title": "Vai esat pārliecināts?",
     "deleteTitle": "Apstiprināt dzēšanu",
     "deleteMessage": "Šo darbību nevar atsaukt.",
     "unsavedChanges": "Jums ir nesaglabātas izmaiņas. Vai tiešām vēlaties aiziet?"
   },
   "accessibility": {
     "skipToContent": "Pāriet uz galveno saturu",
-    "loading": "Ielādē saturu",
-    "loaded": "Saturs ielādēts",
     "error": "Radusies kļūda",
-    "menuOpen": "Izvēlne ir atvērta",
-    "menuClosed": "Izvēlne ir aizvērta"
+    "notifications": "Paziņojumi"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Meklēt valodas...",
+    "noResults": "Valoda nav atrasta"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Ievietot mainīgo",
+    "search": "Meklēt mainīgos…",
+    "noMatches": "Nav atbilstību",
+    "unknown": "Nezināms mainīgais {{token}}.",
+    "didYouMean": "Vai domājāt {{suggestion}}?",
+    "results_one": "{{count}} pieejams mainīgais",
+    "results_other": "{{count}} pieejami mainīgie",
+    "results_zero": "{{count}} pieejamu mainīgo",
+    "hintSr": "Ierakstiet atverošo figūriekavu, lai pārlūkotu pieejamos mainīgos",
+    "errorsLabel": "Mainīgo kļūdas"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Piemin lietotāju",
+    "userTag": "Lietotāja tags (piem., vārds#0001)",
+    "userName": "Lietotājvārds",
+    "userId": "Lietotāja ID",
+    "userAvatar": "Lietotāja avatara URL",
+    "server": "Servera nosaukums",
+    "serverId": "Servera ID",
+    "memberCount": "Servera dalībnieku skaits",
+    "serverIcon": "Servera ikonas URL",
+    "level": "Dalībnieka sasniegtais līmenis",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "Piemin lietotāju, kurš izmantoja komandu",
+      "username": "Lietotāja parādāmais vārds",
+      "userId": "Lietotāja ID",
+      "server": "Servera nosaukums",
+      "channel": "Kanāla pieminējums",
+      "channelName": "Kanāla nosaukums",
+      "memberCount": "Servera dalībnieku skaits"
     }
   },
   "palette": {

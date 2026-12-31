@@ -6,15 +6,12 @@
   },
   "permissionSystem": {
     "title": "Berechtigungssystem",
-    "active": "Aktiv — Administratoren sind auf ihre zugewiesenen Berechtigungen beschraenkt.",
+    "active": "Aktiv — Administratoren sind auf ihre zugewiesenen Berechtigungen beschränkt.",
     "inactive": "Inaktiv — alle Administratoren mit MANAGE_GUILD haben vollen Zugriff.",
     "enabledToast": "Berechtigungssystem aktiviert",
     "disabledToast": "Berechtigungssystem deaktiviert — alle Administratoren haben vollen Zugriff",
     "enableTitle": "Berechtigungssystem einschalten?",
     "enableDesc": "Alle außer dem Serverbesitzer erreichen dann nur noch, was ihre Dashboard-Rollen erlauben. Personen ohne Rolle verlieren den Zugriff, bis sie eine erhalten."
-  },
-  "warning": {
-    "disabled": "Das Berechtigungssystem ist deaktiviert. Alle Dashboard-Administratoren haben derzeit vollen Zugriff. Aktivieren Sie es oben, um granulare Berechtigungen durchzusetzen."
   },
   "tabs": {
     "roles": "Rollen",
@@ -23,27 +20,19 @@
   "roleList": {
     "title": "Dashboard-Rollen",
     "empty": "Noch keine Rollen erstellt.",
-    "selectHint": "Waehlen Sie eine Rolle zum Bearbeiten oder erstellen Sie eine neue.",
     "default": "Standard",
-    "name": "Name",
-    "members": "Mitglieder",
-    "permissions": "Berechtigungen",
-    "edit": "Bearbeiten",
-    "delete": "Loeschen"
+    "delete": "Löschen"
   },
   "presets": {
-    "title": "Schnell aus Vorlage hinzufuegen",
+    "title": "Schnell aus Vorlage hinzufügen",
     "createdToast": "Rolle \"{{name}}\" erstellt"
   },
   "roleEditor": {
-    "memberCount": "{{count}} Mitglied",
-    "memberCount_plural": "{{count}} Mitglieder",
     "name": "Rollenname",
     "color": "Farbe",
     "defaultRole": "Standardrolle",
     "permissions": "Berechtigungen",
     "allBadge": "Alle",
-    "discordRoles": "Discord-Rollen",
     "permissionLabel": "{{resource}} {{action}}",
     "registryError": "Die Berechtigungsliste konnte nicht geladen werden. Versuche, die Seite neu zu laden.",
     "registryEmpty": "Es sind noch keine Berechtigungen zum Zuweisen verfügbar.",
@@ -64,14 +53,6 @@
       "removeAria": "{{name}} aus dieser Rolle entfernen"
     }
   },
-  "roleForm": {
-    "name": "Rollenname",
-    "discordRoles": "Discord-Rollen",
-    "permissions": "Berechtigungen",
-    "create": "Rolle erstellen",
-    "update": "Rolle aktualisieren",
-    "cancel": "Abbrechen"
-  },
   "createDialog": {
     "title": "Dashboard-Rolle erstellen",
     "name": "Name",
@@ -88,7 +69,7 @@
     "leveling": "Levelsystem",
     "roles": "Rollenpanels",
     "tickets": "Tickets",
-    "suggestions": "Vorschlaege",
+    "suggestions": "Vorschläge",
     "starboard": "Starboard",
     "giveaways": "Gewinnspiele",
     "security": "Sicherheit",
@@ -130,11 +111,11 @@
       "target": "Ziel",
       "timestamp": "Wann"
     },
-    "noEntries": "Noch keine Audit-Protokolleintraege.",
+    "noEntries": "Noch keine Audit-Protokolleinträge.",
     "ownOnly": "Es werden nur Ihre eigenen Aktionen angezeigt. Der Serverbesitzer sieht alle."
   },
   "pagination": {
-    "previous": "Zurueck",
+    "previous": "Zurück",
     "next": "Weiter",
     "page": "Seite {{current}} von {{total}}"
   },
@@ -143,27 +124,20 @@
     "roleCreateFailed": "Rolle konnte nicht erstellt werden",
     "roleUpdated": "Rolle aktualisiert",
     "roleUpdateFailed": "Rolle konnte nicht aktualisiert werden",
-    "roleDeleted": "Rolle geloescht",
-    "roleDeleteFailed": "Rolle konnte nicht geloescht werden",
+    "roleDeleted": "Rolle gelöscht",
+    "roleDeleteFailed": "Rolle konnte nicht gelöscht werden",
     "memberAdded": "{{name}} zur Rolle hinzugefügt",
     "memberRemoved": "{{name}} aus der Rolle entfernt",
     "memberRestored": "{{name}} zur Rolle wiederhergestellt"
   },
   "confirm": {
-    "deleteTitle": "Rolle \"{{name}}\" loeschen?",
-    "deleteMessage": "Dies entfernt die Rolle und hebt die Zuweisung aller Mitglieder auf. Diese Aktion kann nicht rueckgaengig gemacht werden.",
-    "deleteRole": "Sind Sie sicher, dass Sie diese Rolle loeschen moechten? Mitglieder verlieren ihre zugewiesenen Berechtigungen."
-  },
-  "saveButton": {
-    "saving": "Speichern...",
-    "save": "Aenderungen speichern"
+    "deleteTitle": "Rolle \"{{name}}\" löschen?",
+    "deleteMessage": "Dies entfernt die Rolle und hebt die Zuweisung aller Mitglieder auf. Diese Aktion kann nicht rückgängig gemacht werden."
   },
   "deleteButton": {
-    "deleting": "Loeschen...",
-    "delete": "Loeschen"
+    "delete": "Löschen"
   },
   "createButton": {
-    "creating": "Erstellen...",
     "create": "Erstellen"
   },
   "loading": "Berechtigungen werden geladen...",

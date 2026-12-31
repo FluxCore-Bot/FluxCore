@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Rangas",
-    "userId": "Naudotojo ID",
     "level": "Lygis",
     "xp": "XP",
     "messages": "Zinutes",
@@ -42,44 +41,27 @@
     "announceDestDM": "Privatui zinute",
     "announceMessage": "Pranesimo zinute",
     "announceMessagePlaceholder": "{user} ka tik pasieke **lygi {level}**!",
-    "announceMessageVars": "Kintamieji: {user}, {level}, {username}",
     "announceDestChannel": "Konkretus kanalas"
   },
   "roleRewards": {
-    "title": "Roliu apdovanojimai",
     "description": "Automatiskai priskirkite roles, kai nariai pasiekia tam tikrus lygius.",
     "addReward": "Prideti apdovanojima",
     "addRewardTitle": "Prideti roles apdovanojima",
     "level": "Lygis",
     "levelPrefix": "Lygis {{level}}",
-    "roleId": "Roles ID",
     "levelPlaceholder": "pvz. 5",
-    "rolePlaceholder": "pvz. 123456789",
-    "removeReward": "Pasalinti",
     "noRewards": "Roliu apdovanojimu nekonfiguruota."
   },
   "exclusions": {
     "title": "XP isklyčimai",
-    "description": "Kanalai ir roles, kurie neuzdirba XP.",
-    "noXpChannels": "Be-XP kanalai (ID atskirti kableliais)",
-    "noXpChannelsPlaceholder": "pvz. 123456789, 987654321",
-    "noXpRoles": "Be-XP roles (ID atskirti kableliais)",
-    "noXpRolesPlaceholder": "pvz. 123456789, 987654321",
-    "save": "Issaugoti isklyčius"
+    "description": "Kanalai ir roles, kurie neuzdirba XP."
   },
   "multipliers": {
-    "title": "XP daugikliai",
     "description": "Nustatykite XP daugiklius pagal kanala arba role. Daugiklis 2 dvigubina uzdirbia XP.",
-    "channelMultipliers": "Kanalu daugikliai",
-    "roleMultipliers": "Roliu daugikliai",
-    "channelId": "Kanalo ID",
-    "roleId": "Roles ID",
     "multiplier": "Daugiklis",
     "type": "Tipas",
     "typeChannel": "Kanalas",
-    "typeRole": "Role",
-    "id": "ID",
-    "idPlaceholder": "Kanalo arba roles ID",
+    "typeRole": "Rolė",
     "value": "Daugiklis",
     "valuePlaceholder": "pvz. 2",
     "add": "Prideti daugikli",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Ankstesnis",
-    "next": "Kitas",
-    "pageInfo": "Puslapis {{page}} is {{totalPages}} ({{total}} viso)"
+    "next": "Kitas"
   },
   "loading": "Kraunama lyderiu lentele...",
-  "loadingGeneric": "Kraunama...",
   "emptyLeaderboard": "Joks narys dar neuzdirbo XP.",
   "toast": {
     "saved": "Lygiavimo nustatymai issaugoti",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}h {{minutes}}m",
     "voiceTimeMinutesOnly": "{{minutes}}m"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Ar tikrai norite pašalinti šį rolės apdovanojimą? Šio veiksmo negalima atšaukti.",
+  "confirmRemoveMultiplier": "Ar tikrai norite pašalinti šį XP daugiklį? Šio veiksmo negalima atšaukti."
 }

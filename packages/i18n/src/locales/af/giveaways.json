@@ -3,8 +3,7 @@
   "subtitle": "Bestuur weggeeaksies met aanpasbare duur, toelatingsvereistes en wennerkeuse.",
   "stats": {
     "activeGiveaways": "Aktiewe Weggeeaksies",
-    "pastGiveaways": "Vorige Weggeeaksies",
-    "totalEntries": "Totale Inskrywings"
+    "pastGiveaways": "Vorige Weggeeaksies"
   },
   "table": {
     "prize": "Prys",
@@ -30,8 +29,7 @@
     "winnersCount": "Aantal Wenners",
     "duration": "Duur",
     "channel": "Kanaal",
-    "requiredRole": "Vereiste Rol",
-    "description": "Beskrywing"
+    "requiredRole": "Vereiste Rol"
   },
   "toast": {
     "created": "Weggeeaksie geskep",

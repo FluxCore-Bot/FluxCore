@@ -3,8 +3,7 @@
   "subtitle": "Spor og administrer medlemsadvarsler med automatisk eskalering.",
   "stats": {
     "totalWarnings": "Totalt antall advarsler",
-    "escalationRules": "Eskaleringsregler",
-    "dmOnWarn": "DM ved advarsel"
+    "escalationRules": "Eskaleringsregler"
   },
   "tabs": {
     "warnings": "Advarsellogg",
@@ -18,7 +17,6 @@
     "reason": "Grunn",
     "date": "Dato"
   },
-  "filter": {},
   "pagination": {
     "previous": "Forrige",
     "next": "Neste",
@@ -63,9 +61,8 @@
     "requireReason": "Krev grunn",
     "requireReasonDesc": "Moderatorer må oppgi en grunn når de gir en advarsel."
   },
-  "noWarningsDesc": "No warnings have been issued yet",
-  "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "noWarningsDesc": "Ingen advarsler er gitt ennå",
+  "confirmDelete": "Er du sikker på at du vil slette dette elementet? Denne handlingen kan ikke angres.",
   "deleteTitle": "Slette advarsel #{{id}}?",
   "deleteAll": "Slett alle {{total}} advarsler",
   "deleteAllTitle": "Slette alle {{total}} advarsler for {{name}}?",

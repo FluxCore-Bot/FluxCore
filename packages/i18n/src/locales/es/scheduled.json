@@ -3,8 +3,7 @@
   "subtitle": "Crea mensajes recurrentes publicados automaticamente con horarios configurables.",
   "stats": {
     "totalMessages": "Total de mensajes",
-    "active": "Activos",
-    "inactive": "Inactivos"
+    "active": "Activos"
   },
   "table": {
     "name": "Nombre",

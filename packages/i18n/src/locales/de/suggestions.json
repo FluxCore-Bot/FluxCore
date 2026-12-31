@@ -1,16 +1,15 @@
 {
-  "title": "Vorschlaege",
-  "subtitle": "Lassen Sie Mitglieder Ideen einreichen und darueber abstimmen. Status und Feedback verwalten.",
+  "title": "Vorschläge",
+  "subtitle": "Lassen Sie Mitglieder Ideen einreichen und darüber abstimmen. Status und Feedback verwalten.",
   "stats": {
-    "totalSuggestions": "Vorschlaege gesamt",
+    "totalSuggestions": "Vorschläge gesamt",
     "systemStatus": "Systemstatus",
     "channel": {
-      "configured": "Kanal konfiguriert",
       "notSet": "Kanal nicht festgelegt"
     }
   },
   "tabs": {
-    "suggestions": "Vorschlaege",
+    "suggestions": "Vorschläge",
     "settings": "Einstellungen"
   },
   "filter": {
@@ -19,8 +18,7 @@
     "pending": "Ausstehend",
     "approved": "Genehmigt",
     "rejected": "Abgelehnt",
-    "implemented": "Umgesetzt",
-    "considered": "In Betracht gezogen"
+    "implemented": "Umgesetzt"
   },
   "table": {
     "id": "ID",
@@ -35,17 +33,15 @@
     "reject": "Ablehnen",
     "implement": "Als umgesetzt markieren",
     "consider": "In Betracht ziehen",
-    "delete": "Loeschen"
+    "delete": "Löschen"
   },
   "settings": {
     "channel": "Vorschlagskanal",
-    "channelDesc": "Der Kanal, in dem Vorschlaege zur Abstimmung gepostet werden.",
-    "voteEmojis": "Abstimmungs-Emojis",
-    "voteEmojisDesc": "Emojis fuer Zustimmungs- und Ablehnungsreaktionen.",
+    "channelDesc": "Der Kanal, in dem Vorschläge zur Abstimmung gepostet werden.",
     "autoThread": "Automatischer Thread",
     "autoThreadDesc": "Automatisch einen Diskussionsthread bei jedem neuen Vorschlag erstellen.",
-    "dmOnStatusChange": "DM bei Statusaenderung",
-    "dmOnStatusChangeDesc": "Den Autor per DM benachrichtigen, wenn sich der Status seines Vorschlags aendert.",
+    "dmOnStatusChange": "DM bei Statusänderung",
+    "dmOnStatusChangeDesc": "Den Autor per DM benachrichtigen, wenn sich der Status seines Vorschlags ändert.",
     "anonymousMode": "Anonymer Modus",
     "anonymousModeDesc": "Die Identität von Mitgliedern verbergen, die Vorschläge einreichen."
   },
@@ -54,15 +50,15 @@
     "rejected": "Vorschlag abgelehnt",
     "implemented": "Vorschlag als umgesetzt markiert",
     "considered": "Vorschlag in Betracht gezogen",
-    "deleted": "Vorschlag geloescht",
+    "deleted": "Vorschlag gelöscht",
     "actionFailed": "Vorschlag konnte nicht aktualisiert werden",
     "settingsSaved": "Vorschlagseinstellungen gespeichert",
     "settingsFailed": "Vorschlagseinstellungen konnten nicht gespeichert werden"
   },
-  "empty": "Noch keine Vorschlaege.",
-  "loading": "Vorschlaege werden geladen...",
+  "empty": "Noch keine Vorschläge.",
+  "loading": "Vorschläge werden geladen...",
   "pagination": {
-    "previous": "Zurueck",
+    "previous": "Zurück",
     "next": "Weiter",
     "page": "Seite {{page}} von {{total}}"
   },

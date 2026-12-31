@@ -27,11 +27,6 @@
       "success": "Sikeres",
       "failed": "Sikertelen"
     },
-    "pagination": {
-      "showing": "{{from}}–{{to}} megjelenítve {{total}} eredményből",
-      "previous": "Előző",
-      "next": "Következő"
-    },
     "empty": {
       "title": "Nem található napló",
       "description": "A szabályok végrehajtási naplói itt jelennek meg, ha az automatizálási szabályok elkezdenek futni."
@@ -41,7 +36,6 @@
     "title": "Eseménynapló böngésző",
     "filter": {
       "allCategories": "Összes kategória",
-      "byUserId": "Szűrés felhasználói azonosítóra...",
       "entries": "{{count}} bejegyzés"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Végrehajtó",
       "details": "Részletek"
     },
-    "pagination": {
-      "page": "{{page}}. oldal / {{total}} (összesen {{count}})",
-      "previous": "Előző",
-      "next": "Következő"
-    },
     "empty": {
       "title": "Nem található eseménynapló",
       "description": "Az eseménynaplók itt jelennek meg, ha a naplózás be van állítva és az események bekövetkeznek."
     },
     "config": {
-      "selectChannel": "Naplócsatorna kiválasztása",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Naplócsatorna kiválasztása"
     },
     "details": {
       "before": "Előtte",
       "after": "Utána",
       "rolesAdded": "Hozzáadott rangok",
       "rolesRemoved": "Elvett rangok"
+    },
+    "types": {
+      "messageDelete": "Üzenet törlése",
+      "messageUpdate": "Üzenet szerkesztése",
+      "messageBulkDelete": "Üzenetek tömeges törlése",
+      "messagePin": "Üzenet kitűzése",
+      "messageUnpin": "Üzenet kitűzésének megszüntetése",
+      "memberJoin": "Tag csatlakozása",
+      "memberLeave": "Tag távozása",
+      "memberBan": "Tag kitiltása",
+      "memberUnban": "Kitiltás feloldása",
+      "memberKick": "Tag kirúgása",
+      "memberNicknameChange": "Becenév módosítása",
+      "memberRoleChange": "Tag szerepeinek módosítása",
+      "voiceJoin": "Belépés hangcsatornára",
+      "voiceLeave": "Kilépés hangcsatornáról",
+      "voiceSwitch": "Váltás másik hangcsatornára",
+      "voiceMute": "Némítás vagy feloldása hangcsatornában",
+      "voiceDeafen": "Süketítés vagy feloldása hangcsatornában",
+      "channelCreate": "Csatorna létrehozása",
+      "channelDelete": "Csatorna törlése",
+      "channelUpdate": "Csatorna módosítása",
+      "roleCreate": "Szerep létrehozása",
+      "roleDelete": "Szerep törlése",
+      "roleUpdate": "Szerep módosítása",
+      "serverUpdate": "Szerverbeállítások módosítása",
+      "emojiUpdate": "Emoji módosítása",
+      "modWarn": "Figyelmeztetés kiadása",
+      "modKick": "Moderátori kirúgás",
+      "modBan": "Moderátori kitiltás",
+      "modTempban": "Moderátori ideiglenes kitiltás",
+      "modTimeout": "Moderátori időkorlátozás",
+      "modSoftban": "Moderátori softban",
+      "modTempbanLiftFailed": "Ideiglenes kitiltás sikertelen feloldása"
     }
   }
 }

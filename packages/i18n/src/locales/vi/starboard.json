@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "Cấu Hình Bảng Sao",
-    "description": "Cấu hình khi nào và nơi nào tin nhắn được gắn sao được đăng.",
     "channelId": "Kênh Bảng Sao",
     "channelIdDesc": "Kênh nơi tin nhắn được gắn sao được đăng.",
     "starEmoji": "Emoji Sao",
@@ -27,7 +26,7 @@
       "stars": "Sao",
       "channel": "Kênh",
       "date": "Ngày",
-      "author": "Author"
+      "author": "Tác Giả"
     },
     "noMessages": "Chưa có tin nhắn nào được gắn sao."
   },

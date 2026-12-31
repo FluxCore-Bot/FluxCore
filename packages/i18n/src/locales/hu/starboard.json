@@ -1,42 +1,41 @@
 {
-  "title": "Starboard",
-  "subtitle": "Highlight the best messages by collecting star reactions into a dedicated channel.",
+  "title": "Csillagjelző",
+  "subtitle": "Emeld ki a legjobb üzeneteket: a csillagreakciókat kapott üzenetek egy külön csatornába kerülnek.",
   "tabs": {
-    "settings": "Settings",
-    "starredMessages": "Starred Messages"
+    "settings": "Beállítások",
+    "starredMessages": "Csillagozott üzenetek"
   },
   "settings": {
-    "title": "Starboard Configuration",
-    "description": "Configure when and where starred messages are posted.",
-    "channelId": "Starboard Channel",
-    "channelIdDesc": "The channel where starred messages are posted.",
-    "starEmoji": "Star Emoji",
-    "starEmojiDesc": "The emoji used to star messages. Defaults to the star emoji.",
-    "threshold": "Star Threshold",
-    "thresholdDesc": "Minimum number of reactions required to post a message to the starboard.",
-    "selfStar": "Self-Star",
-    "selfStarDesc": "Allow message authors to star their own messages.",
-    "nsfwAllowed": "NSFW Allowed",
-    "nsfwAllowedDesc": "Allow messages from NSFW channels to appear on the starboard.",
-    "ignoredChannels": "Ignored Channels",
-    "ignoredChannelsDesc": "Messages from these channels will never appear on the starboard."
+    "title": "Csillagjelző beállításai",
+    "channelId": "Csillagjelző csatornája",
+    "channelIdDesc": "Ebbe a csatornába kerülnek a csillagozott üzenetek.",
+    "starEmoji": "Csillag emoji",
+    "starEmojiDesc": "Ezzel az emojival lehet csillagozni az üzeneteket. Alapértelmezés szerint a csillag emoji.",
+    "threshold": "Csillagküszöb",
+    "thresholdDesc": "Legalább ennyi reakció kell ahhoz, hogy egy üzenet felkerüljön a csillagjelzőre.",
+    "selfStar": "Saját üzenet csillagozása",
+    "selfStarDesc": "Az üzenetek szerzői a saját üzeneteiket is csillagozhatják.",
+    "nsfwAllowed": "NSFW engedélyezése",
+    "nsfwAllowedDesc": "Az NSFW csatornák üzenetei is megjelenhetnek a csillagjelzőn.",
+    "ignoredChannels": "Figyelmen kívül hagyott csatornák",
+    "ignoredChannelsDesc": "Az ezekből a csatornákból származó üzenetek soha nem jelennek meg a csillagjelzőn."
   },
   "messages": {
     "table": {
-      "original": "Original Message",
-      "stars": "Stars",
-      "channel": "Channel",
-      "date": "Date",
-      "author": "Author"
+      "original": "Eredeti üzenet",
+      "stars": "Csillagok",
+      "channel": "Csatorna",
+      "date": "Dátum",
+      "author": "Szerző"
     },
-    "noMessages": "No starred messages yet."
+    "noMessages": "Még nincsenek csillagozott üzenetek."
   },
   "toast": {
-    "saved": "Starboard settings saved",
-    "saveFailed": "Failed to save starboard settings"
+    "saved": "Csillagjelző beállításai mentve",
+    "saveFailed": "A csillagjelző beállításait nem sikerült menteni"
   },
   "actions": {
-    "save": "Save",
-    "saving": "Saving..."
+    "save": "Mentés",
+    "saving": "Mentés..."
   }
 }

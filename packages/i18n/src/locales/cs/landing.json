@@ -32,24 +32,24 @@
       "description": "Prohlížejte a spravujte případy moderace, konfigurujte nastavení trestů."
     },
     "warnings": {
-      "title": "Warnings",
-      "description": "Track and manage member warnings with automatic escalation."
+      "title": "Varování",
+      "description": "Sledujte a spravujte varování členů s automatickou eskalací."
     },
     "tickets": {
-      "title": "Ticket System",
-      "description": "Create support ticket panels and manage open tickets from the dashboard."
+      "title": "Systém tiketů",
+      "description": "Vytvářejte panely pro tikety podpory a spravujte otevřené tikety z panelu."
     },
     "security": {
-      "title": "Security",
-      "description": "Configure anti-raid protection and server security settings."
+      "title": "Zabezpečení",
+      "description": "Nakonfigurujte ochranu proti raidům a zabezpečení serveru."
     },
     "logs": {
       "title": "Logy",
       "description": "Sledujte provádění pravidel a zaznamenávání událostí."
     },
     "welcome": {
-      "title": "Welcome & Farewell",
-      "description": "Configure welcome and farewell messages, images, and auto-roles."
+      "title": "Uvítání a rozloučení",
+      "description": "Nakonfigurujte uvítací a rozlučkové zprávy, obrázky a automatické role."
     },
     "roles": {
       "title": "Panely rolí",
@@ -76,11 +76,7 @@
     "brand": "FluxCore",
     "copyright": "© {{year}} FluxCore",
     "links": {
-      "documentation": "Dokumentace",
-      "support": "Podpora",
-      "privacy": "Zásady ochrany soukromí",
-      "api": "API",
-      "github": "GitHub"
+      "documentation": "Dokumentace"
     }
   }
 }

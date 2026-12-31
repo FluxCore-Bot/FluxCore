@@ -6,10 +6,7 @@
     "description": "Bật tính năng tự động phát hiện và phản hồi các cuộc tấn công phối hợp, tài khoản đáng ngờ và hành động phá hoại."
   },
   "sections": {
-    "joinRate": "Tốc Độ Tham Gia",
-    "accountAge": "Tuổi Tài Khoản",
     "antiNuke": "Chống Nuke",
-    "lockdown": "Khóa Máy Chủ",
     "events": "Sự Kiện"
   },
   "joinRate": {
@@ -39,33 +36,19 @@
     "title": "Bảo Vệ Chống Nuke",
     "description": "Phát hiện xóa kênh/vai trò hàng loạt và cách ly người dùng chịu trách nhiệm bằng cách xóa tất cả vai trò của họ.",
     "threshold": "Ngưỡng Xóa",
-    "thresholdHint": "Số lần xóa trong 10 giây để kích hoạt cách ly",
-    "channelDeleteThreshold": "Ngưỡng Xóa Kênh",
-    "roleDeleteThreshold": "Ngưỡng Xóa Vai Trò",
-    "massbanThreshold": "Ngưỡng Cấm Hàng Loạt",
-    "interval": "Khoảng Thời Gian (giây)",
-    "action": "Hành Động"
+    "thresholdHint": "Số lần xóa trong 10 giây để kích hoạt cách ly"
   },
   "lockdown": {
     "title": "Tự Động Khóa Khi Bị Raid",
     "description": "Tự động khóa tất cả kênh khi phát hiện raid.",
-    "whitelistedRoles": "ID Vai Trò Được Miễn (phân cách bằng dấu phẩy)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "Thành viên có các vai trò này sẽ được miễn khỏi phát hiện raid.",
-    "logChannel": "ID Kênh Nhật Ký",
-    "logChannelPlaceholder": "ID kênh cho nhật ký sự kiện raid...",
-    "enableButton": "Bật Khóa Máy Chủ",
     "disableButton": "Tắt Khóa Máy Chủ",
     "active": "Đang Khóa",
-    "inactive": "Không Khóa",
     "liftDesc": "Thành viên có thể viết lại. Thao tác này đặt lại quyền Gửi tin nhắn của @everyone trong mọi kênh văn bản, kể cả kênh bạn tự khóa."
   },
   "events": {
     "title": "Sự Kiện Raid Gần Đây",
-    "description": "Dòng thời gian của các raid được phát hiện, chặn tuổi tài khoản và sự kiện khóa.",
     "empty": "Chưa có sự kiện raid nào được ghi lại. Các sự kiện sẽ xuất hiện ở đây khi phát hiện raid kích hoạt.",
-    "actionLabel": "Hành động: {{action}}",
-    "usersLabel": "Người dùng: {{count}}",
     "accountAgeLabel": "Tuổi tài khoản: {{days}} ngày",
     "table": {
       "type": "Loại",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "Đã bật khóa máy chủ",
     "lockdownDisabled": "Đã tắt khóa máy chủ",
     "lockdownFailed": "Thay đổi trạng thái khóa thất bại"
-  },
-  "saveButton": {
-    "saving": "Đang lưu...",
-    "save": "Lưu Thay Đổi"
-  },
-  "labels": {
-    "seconds": "giây",
-    "minutes": "phút",
-    "hours": "giờ"
   }
 }

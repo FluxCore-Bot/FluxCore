@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Hạng",
-    "userId": "ID Người Dùng",
     "level": "Cấp Độ",
     "xp": "XP",
     "messages": "Tin Nhắn",
@@ -42,44 +41,27 @@
     "announceDestDM": "Tin Nhắn Trực Tiếp",
     "announceMessage": "Tin Nhắn Thông Báo",
     "announceMessagePlaceholder": "{user} vừa đạt **Cấp {level}**!",
-    "announceMessageVars": "Biến: {user}, {level}, {username}",
     "announceDestChannel": "Một kênh cụ thể"
   },
   "roleRewards": {
-    "title": "Phần Thưởng Vai Trò",
     "description": "Tự động gán vai trò khi thành viên đạt đến các cấp độ nhất định.",
     "addReward": "Thêm Phần Thưởng",
     "addRewardTitle": "Thêm Phần Thưởng Vai Trò",
     "level": "Cấp Độ",
     "levelPrefix": "Cấp {{level}}",
-    "roleId": "ID Vai Trò",
     "levelPlaceholder": "vd. 5",
-    "rolePlaceholder": "vd. 123456789",
-    "removeReward": "Xóa",
     "noRewards": "Chưa có phần thưởng vai trò nào được cấu hình."
   },
   "exclusions": {
     "title": "Loại Trừ XP",
-    "description": "Các kênh và vai trò không kiếm được XP.",
-    "noXpChannels": "Kênh Không Có XP (ID phân cách bằng dấu phẩy)",
-    "noXpChannelsPlaceholder": "vd. 123456789, 987654321",
-    "noXpRoles": "Vai Trò Không Có XP (ID phân cách bằng dấu phẩy)",
-    "noXpRolesPlaceholder": "vd. 123456789, 987654321",
-    "save": "Lưu Loại Trừ"
+    "description": "Các kênh và vai trò không kiếm được XP."
   },
   "multipliers": {
-    "title": "Hệ Số Nhân XP",
     "description": "Đặt hệ số nhân XP theo kênh hoặc vai trò. Hệ số nhân 2 sẽ nhân đôi XP kiếm được.",
-    "channelMultipliers": "Hệ Số Nhân Kênh",
-    "roleMultipliers": "Hệ Số Nhân Vai Trò",
-    "channelId": "ID Kênh",
-    "roleId": "ID Vai Trò",
     "multiplier": "Hệ Số Nhân",
     "type": "Loại",
     "typeChannel": "Kênh",
     "typeRole": "Vai Trò",
-    "id": "ID",
-    "idPlaceholder": "ID Kênh hoặc Vai Trò",
     "value": "Hệ Số Nhân",
     "valuePlaceholder": "vd. 2",
     "add": "Thêm Hệ Số Nhân",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Trước",
-    "next": "Tiếp",
-    "pageInfo": "Trang {{page}} / {{totalPages}} (tổng {{total}})"
+    "next": "Tiếp"
   },
   "loading": "Đang tải bảng xếp hạng...",
-  "loadingGeneric": "Đang tải...",
   "emptyLeaderboard": "Chưa có thành viên nào kiếm được XP.",
   "toast": {
     "saved": "Đã lưu cài đặt cấp độ",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}g {{minutes}}p",
     "voiceTimeMinutesOnly": "{{minutes}}p"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Bạn có chắc muốn xóa phần thưởng vai trò này không? Hành động này không thể hoàn tác.",
+  "confirmRemoveMultiplier": "Bạn có chắc muốn xóa hệ số nhân XP này không? Hành động này không thể hoàn tác."
 }

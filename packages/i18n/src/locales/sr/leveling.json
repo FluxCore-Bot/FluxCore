@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Rang",
-    "userId": "ID korisnika",
     "level": "Nivo",
     "xp": "XP",
     "messages": "Poruke",
@@ -42,44 +41,27 @@
     "announceDestDM": "Privatna poruka",
     "announceMessage": "Poruka obavestenja",
     "announceMessagePlaceholder": "{user} je upravo dostigao **nivo {level}**!",
-    "announceMessageVars": "Promenljive: {user}, {level}, {username}",
     "announceDestChannel": "Određeni kanal"
   },
   "roleRewards": {
-    "title": "Nagrade uloga",
     "description": "Automatski dodelite uloge kada clanovi dostignu odredene nivoe.",
     "addReward": "Dodaj nagradu",
     "addRewardTitle": "Dodaj nagradu uloge",
     "level": "Nivo",
     "levelPrefix": "Nivo {{level}}",
-    "roleId": "ID uloge",
     "levelPlaceholder": "npr. 5",
-    "rolePlaceholder": "npr. 123456789",
-    "removeReward": "Ukloni",
     "noRewards": "Nema konfigurisanih nagrada uloga."
   },
   "exclusions": {
     "title": "Iskljucenja XP-a",
-    "description": "Kanali i uloge koji ne zaraduju XP.",
-    "noXpChannels": "Kanali bez XP-a (ID-ovi odvojeni zarezom)",
-    "noXpChannelsPlaceholder": "npr. 123456789, 987654321",
-    "noXpRoles": "Uloge bez XP-a (ID-ovi odvojeni zarezom)",
-    "noXpRolesPlaceholder": "npr. 123456789, 987654321",
-    "save": "Sacuvaj iskljucenja"
+    "description": "Kanali i uloge koji ne zaraduju XP."
   },
   "multipliers": {
-    "title": "Mnozioci XP-a",
     "description": "Postavite mnozioce XP-a po kanalu ili ulozi. Mnozilac od 2 udvostrucuje zaradeni XP.",
-    "channelMultipliers": "Mnozioci kanala",
-    "roleMultipliers": "Mnozioci uloga",
-    "channelId": "ID kanala",
-    "roleId": "ID uloge",
     "multiplier": "Mnozilac",
     "type": "Tip",
     "typeChannel": "Kanal",
     "typeRole": "Uloga",
-    "id": "ID",
-    "idPlaceholder": "ID kanala ili uloge",
     "value": "Mnozilac",
     "valuePlaceholder": "npr. 2",
     "add": "Dodaj mnozilac",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Prethodna",
-    "next": "Sledeca",
-    "pageInfo": "Stranica {{page}} od {{totalPages}} ({{total}} ukupno)"
+    "next": "Sledeca"
   },
   "loading": "Ucitavanje rang liste...",
-  "loadingGeneric": "Ucitavanje...",
   "emptyLeaderboard": "Nijedan clan jos nije zaradio XP.",
   "toast": {
     "saved": "Podesavanja napredovanja sacuvana",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}h {{minutes}}m",
     "voiceTimeMinutesOnly": "{{minutes}}m"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Da li ste sigurni da želite da uklonite ovu nagradnu ulogu? Ova radnja se ne može poništiti.",
+  "confirmRemoveMultiplier": "Da li ste sigurni da želite da uklonite ovaj množilac XP-a? Ova radnja se ne može poništiti."
 }

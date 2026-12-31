@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "Judul Panel",
     "channel": "Saluran",
-    "buttonLabel": "Label Tombol",
-    "welcomeMessage": "Pesan Sambutan",
     "category": "Kategori Tiket",
     "create": "Buat Panel",
-    "edit": "Edit Panel",
     "deploy": "Terapkan Panel",
-    "openTicket": "Open Ticket"
+    "openTicket": "Buka Tiket"
   },
   "settings": {
     "transcriptChannel": "Saluran Transkip",
-    "transcriptChannelDesc": "Saluran tempat transkip tiket disimpan saat ditutup.",
+    "transcriptChannelDesc": "Saluran tempat transkrip tiket disimpan saat ditutup.",
     "maxTicketsPerUser": "Maks Tiket per Pengguna",
     "maxTicketsPerUserDesc": "Jumlah maksimum tiket terbuka yang dapat dimiliki satu pengguna.",
-    "dmTranscript": "Transkip DM",
-    "dmTranscriptDesc": "Kirim salinan transkip ke pembuat tiket melalui DM.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "Peran staf",
+    "namingFormatHint": "Variabel: {number} (diawali nol), {username}",
     "autoClose": "Tutup otomatis setelah (jam)",
     "autoCloseDesc": "Menutup tiket yang tidak ditulisi siapa pun selama ini. 0 menonaktifkannya.",
     "staffRolesDesc": "Dapat melihat dan mengambil tiket.",

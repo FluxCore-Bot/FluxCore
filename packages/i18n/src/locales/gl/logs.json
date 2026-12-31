@@ -27,11 +27,6 @@
       "success": "Éxito",
       "failed": "Fallido"
     },
-    "pagination": {
-      "showing": "Mostrando {{from}}–{{to}} de {{total}} resultados",
-      "previous": "Anterior",
-      "next": "Seguinte"
-    },
     "empty": {
       "title": "Non se atoparon rexistros",
       "description": "Os rexistros de execución de regras aparecerán aquí unha vez que as regras de automatización comecen a funcionar."
@@ -41,7 +36,6 @@
     "title": "Explorador de rexistros de eventos",
     "filter": {
       "allCategories": "Todas as categorías",
-      "byUserId": "Filtrar por ID de usuario...",
       "entries": "{{count}} entradas"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Executor",
       "details": "Detalles"
     },
-    "pagination": {
-      "page": "Páxina {{page}} de {{total}} ({{count}} total)",
-      "previous": "Anterior",
-      "next": "Seguinte"
-    },
     "empty": {
       "title": "Non se atoparon rexistros de eventos",
       "description": "Os rexistros de eventos aparecerán aquí unha vez que o rexistro estea configurado e os eventos comecen a ocorrer."
     },
     "config": {
-      "selectChannel": "Seleccionar canal de rexistro",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Seleccionar canal de rexistro"
     },
     "details": {
       "before": "Antes",
       "after": "Despois",
       "rolesAdded": "Roles engadidos",
       "rolesRemoved": "Roles retirados"
+    },
+    "types": {
+      "messageDelete": "Mensaxe eliminada",
+      "messageUpdate": "Mensaxe editada",
+      "messageBulkDelete": "Mensaxes eliminadas en bloque",
+      "messagePin": "Mensaxe fixada",
+      "messageUnpin": "Mensaxe desfixada",
+      "memberJoin": "Entrada de membro",
+      "memberLeave": "Saída de membro",
+      "memberBan": "Membro baneado",
+      "memberUnban": "Ban retirado",
+      "memberKick": "Membro expulsado",
+      "memberNicknameChange": "Alcume cambiado",
+      "memberRoleChange": "Roles do membro cambiados",
+      "voiceJoin": "Entrada nun canal de voz",
+      "voiceLeave": "Saída dun canal de voz",
+      "voiceSwitch": "Cambio de canal de voz",
+      "voiceMute": "Micrófono silenciado ou reactivado en voz",
+      "voiceDeafen": "Son desactivado ou reactivado en voz",
+      "channelCreate": "Canal creado",
+      "channelDelete": "Canal eliminado",
+      "channelUpdate": "Canal modificado",
+      "roleCreate": "Rol creado",
+      "roleDelete": "Rol eliminado",
+      "roleUpdate": "Rol modificado",
+      "serverUpdate": "Configuración do servidor modificada",
+      "emojiUpdate": "Emoji modificado",
+      "modWarn": "Advertencia dun moderador",
+      "modKick": "Expulsión por un moderador",
+      "modBan": "Ban por un moderador",
+      "modTempban": "Ban temporal por un moderador",
+      "modTimeout": "Silencio temporal por un moderador",
+      "modSoftban": "Ban suave por un moderador",
+      "modTempbanLiftFailed": "Non se puido retirar o ban temporal"
     }
   }
 }

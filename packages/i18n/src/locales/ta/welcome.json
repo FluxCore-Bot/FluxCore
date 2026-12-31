@@ -1,7 +1,6 @@
 {
   "title": "வரவேற்பு & விடைபெறல்",
   "subtitle": "வரவேற்பு மற்றும் விடைபெறல் செய்திகள், படங்கள் மற்றும் தானியங்கி பாத்திரங்களை அமைக்கவும்.",
-  "loadingSubtitle": "உங்கள் சேவையகத்திற்கான வரவேற்பு மற்றும் விடைபெறல் செய்திகளை அமைக்கவும்.",
   "tabs": {
     "welcome": "வரவேற்பு",
     "welcomeImage": "வரவேற்பு படம்",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "வரவேற்பு செய்தி",
     "description": "புதிய உறுப்பினர் சேரும்போது தனிப்பயன் உட்பொதிப்பு அனுப்பவும்.",
-    "channelLabel": "வரவேற்பு சேனல் ஐடி",
-    "channelPlaceholder": "சேனல் ஐடி...",
     "embedBuilder": "உட்பொதிப்பு உருவாக்கி"
   },
   "welcomeImage": {
     "title": "வரவேற்பு படம்",
-    "description": "உறுப்பினர் சேரும்போது அவர்களின் அவதாரத்துடன் தனிப்பயன் படம் உருவாக்கவும்.",
-    "disabled": "வரவேற்பு படங்களை அமைக்க மேலே உள்ள நிலை மாற்றியை இயக்கவும்."
+    "description": "உறுப்பினர் சேரும்போது அவர்களின் அவதாரத்துடன் தனிப்பயன் படம் உருவாக்கவும்."
   },
   "farewell": {
     "title": "விடைபெறல் செய்தி",
-    "description": "உறுப்பினர் சேவையகத்தை விட்டு வெளியேறும்போது செய்தி அனுப்பவும்.",
-    "channelLabel": "விடைபெறல் சேனல் ஐடி",
-    "channelPlaceholder": "சேனல் ஐடி..."
+    "description": "உறுப்பினர் சேவையகத்தை விட்டு வெளியேறும்போது செய்தி அனுப்பவும்."
   },
   "farewellImage": {
     "title": "விடைபெறல் படம்",
-    "description": "உறுப்பினர் வெளியேறும்போது தனிப்பயன் விடைபெறல் அட்டை உருவாக்கவும்.",
-    "disabled": "விடைபெறல் படங்களை அமைக்க மேலே உள்ள நிலை மாற்றியை இயக்கவும்."
+    "description": "உறுப்பினர் வெளியேறும்போது தனிப்பயன் விடைபெறல் அட்டை உருவாக்கவும்."
   },
   "dm": {
     "title": "வரவேற்பு DM",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "தானியங்கி பாத்திரம்",
-    "description": "புதிய உறுப்பினர்கள் சேரும்போது தானியங்கியாக பாத்திரங்கள் ஒதுக்கவும். போட்கள் விலக்கப்பட்டுள்ளன. இங்கே பட்டியலிடப்பட்ட பாத்திரங்களை விட போட்டுக்கு உயர்ந்த பாத்திரம் இருக்க வேண்டும்.",
-    "label": "பாத்திர ஐடிகள் (கமாவால் பிரிக்கப்பட்டவை)",
-    "placeholder": "123456789, 987654321"
+    "description": "புதிய உறுப்பினர்கள் சேரும்போது தானியங்கியாக பாத்திரங்கள் ஒதுக்கவும். போட்கள் விலக்கப்பட்டுள்ளன. இங்கே பட்டியலிடப்பட்ட பாத்திரங்களை விட போட்டுக்கு உயர்ந்த பாத்திரம் இருக்க வேண்டும்."
   },
   "embed": {
     "title": "தலைப்பு",
@@ -51,23 +42,13 @@
     "thumbnail": "சிறு படம் URL",
     "image": "படம் URL",
     "variables": "மாறிகள்:",
-    "titlePlaceholder": "Welcome to {server}!",
-    "descriptionPlaceholder": "Hey {user}, welcome to **{server}**! You are member #{membercount}.",
-    "footerPlaceholder": "Footer text..."
-  },
-  "saveChanges": "மாற்றங்களை சேமிக்கவும்",
-  "saving": "சேமிக்கப்படுகிறது...",
-  "sendTest": "சோதனை செய்தி அனுப்பவும்",
-  "sending": "அனுப்பப்படுகிறது...",
-  "toast": {
-    "saved": "வரவேற்பு கட்டமைப்பு சேமிக்கப்பட்டது",
-    "saveFailed": "கட்டமைப்பு சேமிப்பதில் தோல்வி",
-    "testSent": "சோதனை செய்தி அனுப்பப்பட்டது",
-    "testFailed": "சோதனை செய்தி அனுப்புவதில் தோல்வி"
+    "titlePlaceholder": "{server}க்கு வரவேற்கிறோம்!",
+    "descriptionPlaceholder": "வணக்கம் {user}, **{server}**க்கு வரவேற்கிறோம்! நீங்கள் உறுப்பினர் #{membercount}.",
+    "footerPlaceholder": "அடிக்குறிப்பு உரை..."
   },
   "defaults": {
-    "welcomeSubtitle": "Welcome to {server}!",
-    "farewellSubtitle": "Goodbye, {user.name}!"
+    "welcomeSubtitle": "{server}க்கு வரவேற்கிறோம்!",
+    "farewellSubtitle": "சென்று வாருங்கள், {user.name}!"
   },
   "messageStyle": {
     "label": "செய்தி பாணி",
@@ -79,79 +60,94 @@
     "contentPlaceholder": "{user}, {server}க்கு வரவேற்கிறோம்!"
   },
   "imageEditor": {
-    "livePreview": "Live Preview",
-    "previewAlt": "{{type}} image preview",
-    "generatingPreview": "Generating preview...",
-    "previewPlaceholder": "Preview will appear here",
-    "template": "Template",
+    "livePreview": "நேரடி முன்னோட்டம்",
+    "generatingPreview": "முன்னோட்டம் உருவாக்கப்படுகிறது...",
+    "previewPlaceholder": "முன்னோட்டம் இங்கே தோன்றும்",
+    "previewFailedHint": "முன்னோட்டத்தைக் காட்ட முடியவில்லை. புதுப்பிக்கவும் அல்லது முறையை மாற்றவும்.",
+    "clientMode": "உடனடி",
+    "serverMode": "சேவையகம்",
+    "switchToServer": "சேவையக முன்னோட்டத்திற்கு மாறு",
+    "switchToClient": "உடனடி முன்னோட்டத்திற்கு மாறு",
+    "template": "வார்ப்புரு",
     "background": {
-      "title": "Background",
-      "solidColor": "Solid Color",
-      "gradient": "Gradient",
-      "customImage": "Custom Image",
-      "colorPicker": "Background color picker",
-      "colorHex": "Background color hex value",
-      "uploadImage": "Upload background image",
-      "upload": "Upload Image",
-      "uploading": "Uploading...",
-      "set": "Background set",
-      "fileHint": "JPG, PNG, or WebP. Max 3 MB."
+      "title": "பின்னணி",
+      "solidColor": "ஒற்றை நிறம்",
+      "gradient": "நிறச் சாய்வு",
+      "customImage": "தனிப்பயன் படம்",
+      "colorPicker": "பின்னணி நிறத் தேர்வி",
+      "colorHex": "பின்னணி நிறத்தின் hex மதிப்பு",
+      "uploadImage": "பின்னணிப் படத்தைப் பதிவேற்று",
+      "upload": "படத்தைப் பதிவேற்று",
+      "uploading": "பதிவேற்றுகிறது...",
+      "set": "பின்னணி அமைக்கப்பட்டது",
+      "fileHint": "JPG, PNG அல்லது WebP. அதிகபட்சம் 3 MB."
     },
     "overlay": {
-      "title": "Overlay Darkening",
-      "opacity": "Opacity"
+      "title": "பின்னணியை இருட்டாக்கல்",
+      "opacity": "ஒளிபுகாமை"
     },
     "avatar": {
-      "title": "Avatar",
-      "shape": "Shape",
-      "shapeCircle": "Circle",
-      "shapeRounded": "Rounded Square",
-      "shapeSquare": "Square",
-      "borderWidth": "Border Width",
-      "borderColor": "Border Color",
-      "borderColorPicker": "Avatar border color picker",
-      "borderColorHex": "Avatar border color hex value",
-      "glowEffect": "Glow Effect",
-      "glowColorPicker": "Avatar glow color picker",
-      "glowColorHex": "Avatar glow color hex value"
+      "title": "அவதாரம்",
+      "shape": "வடிவம்",
+      "shapeCircle": "வட்டம்",
+      "shapeRounded": "வளைந்த மூலைச் சதுரம்",
+      "shapeSquare": "சதுரம்",
+      "borderWidth": "கரையின் தடிமன்",
+      "borderColor": "கரையின் நிறம்",
+      "borderColorPicker": "அவதாரக் கரை நிறத் தேர்வி",
+      "borderColorHex": "அவதாரக் கரை நிறத்தின் hex மதிப்பு",
+      "glowEffect": "ஒளிர்வு விளைவு",
+      "glowColorPicker": "அவதார ஒளிர்வு நிறத் தேர்வி",
+      "glowColorHex": "அவதார ஒளிர்வு நிறத்தின் hex மதிப்பு"
     },
     "typography": {
-      "title": "Typography",
-      "titleSection": "Title (Username)",
-      "subtitleSection": "Subtitle (Custom Text)",
-      "font": "Font",
-      "color": "Color",
-      "size": "Size",
-      "text": "Text",
-      "titleColorPicker": "Title color picker",
-      "titleColorHex": "Title color hex value",
-      "subtitleColorPicker": "Subtitle color picker",
-      "subtitleColorHex": "Subtitle color hex value",
-      "subtitlePlaceholder": "Welcome to {server}!",
-      "subtitleVariables": "Variables: {user.name} {server} {membercount}"
+      "title": "எழுத்து வடிவமைப்பு",
+      "titleSection": "தலைப்பு (பயனர்பெயர்)",
+      "subtitleSection": "துணைத்தலைப்பு (தனிப்பயன் உரை)",
+      "font": "எழுத்துரு",
+      "color": "நிறம்",
+      "size": "அளவு",
+      "text": "உரை",
+      "titleColorPicker": "தலைப்பு நிறத் தேர்வி",
+      "titleColorHex": "தலைப்பு நிறத்தின் hex மதிப்பு",
+      "subtitleColorPicker": "துணைத்தலைப்பு நிறத் தேர்வி",
+      "subtitleColorHex": "துணைத்தலைப்பு நிறத்தின் hex மதிப்பு",
+      "subtitlePlaceholder": "{server}க்கு வரவேற்கிறோம்!",
+      "subtitleVariables": "மாறிகள்: {user.name} {server} {membercount}"
     },
     "accent": {
-      "title": "Accent Color",
-      "colorPicker": "Accent color picker",
-      "colorHex": "Accent color hex value",
-      "hint": "Used for decorations, borders, and template accents."
+      "title": "சிறப்பு நிறம்",
+      "colorPicker": "சிறப்பு நிறத் தேர்வி",
+      "colorHex": "சிறப்பு நிறத்தின் hex மதிப்பு",
+      "hint": "அலங்காரங்கள், கரைகள் மற்றும் வார்ப்புருவின் சிறப்பம்சங்களுக்குப் பயன்படுகிறது."
     },
     "delivery": {
-      "title": "Delivery Mode",
-      "with": "With embed message",
-      "before": "Before embed message",
-      "only": "Image only (no embed)"
+      "title": "அனுப்பும் முறை",
+      "with": "உட்பொதிப்பு செய்தியுடன்",
+      "before": "உட்பொதிப்பு செய்திக்கு முன்",
+      "only": "படம் மட்டும் (உட்பொதிப்பு இல்லை)"
     },
     "toast": {
-      "imageTooLarge": "Background image must be under 3 MB",
-      "uploaded": "Background uploaded",
-      "uploadFailed": "Failed to upload background",
-      "previewFailed": "Failed to generate preview"
+      "imageTooLarge": "பின்னணிப் படம் 3 MB-க்குக் குறைவாக இருக்க வேண்டும்",
+      "uploaded": "பின்னணி பதிவேற்றப்பட்டது",
+      "uploadFailed": "பின்னணியைப் பதிவேற்றுவதில் தோல்வி",
+      "previewFailed": "முன்னோட்டத்தை உருவாக்குவதில் தோல்வி"
     },
-    "previewFailedHint": "Preview failed to render. Try refreshing or switching modes.",
-    "clientMode": "Instant",
-    "serverMode": "Server",
-    "switchToServer": "Switch to server preview",
-    "switchToClient": "Switch to instant preview"
+    "templates": {
+      "aurora": "மென்மையான ஒளிர்வுடன் கனவு போன்ற நிறச் சாய்வுகள். மாயமும் ரம்மியமும் நிறைந்தது.",
+      "elegant": "மெல்லிய கரைகளும் நுட்பமான பிரிப்புக் கோடுகளும் கொண்ட நேர்த்தியான தளவமைப்பு. உயர்தரமானது.",
+      "horizon": "இரண்டாகப் பிரிந்த அகலமான தளவமைப்பு, இடதில் அவதாரம், வலதில் உரை. நவீனமும் சமநிலையும் கொண்டது.",
+      "minimal": "சிறிய அவதாரமும் சுருக்கமான உரையும் கொண்ட மிக எளிமையான வடிவம். பின்னணியைப் பளிச்சிட விடும்.",
+      "neon": "சைபர்பங்க் பாணியில் நியான் நிறங்களும் ஒளிர்வு விளைவுகளும். கேமிங் சேவையகங்களுக்காக உருவாக்கப்பட்டது.",
+      "starter": "நடுவில் அமைந்த கிளாசிக் தளவமைப்பு. எளிமையானது, எந்தச் சேவையகத்திற்கும் பொருந்தும்."
+    }
+  },
+  "sendTest": "சோதனை செய்தி அனுப்பவும்",
+  "sending": "அனுப்பப்படுகிறது...",
+  "toast": {
+    "saved": "வரவேற்பு கட்டமைப்பு சேமிக்கப்பட்டது",
+    "saveFailed": "கட்டமைப்பு சேமிப்பதில் தோல்வி",
+    "testSent": "சோதனை செய்தி அனுப்பப்பட்டது",
+    "testFailed": "சோதனை செய்தி அனுப்புவதில் தோல்வி"
   }
 }

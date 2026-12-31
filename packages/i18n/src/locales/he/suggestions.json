@@ -5,7 +5,6 @@
     "totalSuggestions": "סה\"כ הצעות",
     "systemStatus": "מצב המערכת",
     "channel": {
-      "configured": "ערוץ מוגדר",
       "notSet": "ערוץ לא הוגדר"
     }
   },
@@ -19,8 +18,7 @@
     "pending": "ממתין",
     "approved": "אושר",
     "rejected": "נדחה",
-    "implemented": "מומש",
-    "considered": "בבדיקה"
+    "implemented": "מומש"
   },
   "table": {
     "id": "מזהה",
@@ -40,14 +38,12 @@
   "settings": {
     "channel": "ערוץ הצעות",
     "channelDesc": "הערוץ שבו ההצעות מתפרסמות להצבעה.",
-    "voteEmojis": "אימוג'י הצבעה",
-    "voteEmojisDesc": "אימוג'ים לתגובות הצבעה בעד ונגד.",
     "autoThread": "יצירת שרשור אוטומטית",
     "autoThreadDesc": "צור שרשור דיון אוטומטית בכל הצעה חדשה.",
     "dmOnStatusChange": "הודעה פרטית בשינוי סטטוס",
     "dmOnStatusChangeDesc": "הודע למחבר בהודעה פרטית כאשר סטטוס ההצעה שלו משתנה.",
-    "anonymousMode": "Anonymous Mode",
-    "anonymousModeDesc": "Hide the identity of members who submit suggestions."
+    "anonymousMode": "מצב אנונימי",
+    "anonymousModeDesc": "הסתר את זהות החברים ששולחים הצעות."
   },
   "toast": {
     "approved": "ההצעה אושרה",
@@ -66,6 +62,6 @@
     "next": "הבא",
     "page": "עמוד {{page}} מתוך {{total}}"
   },
-  "confirmDelete": "Are you sure you want to delete this suggestion? This action cannot be undone.",
+  "confirmDelete": "האם אתה בטוח שברצונך למחוק את ההצעה הזו? לא ניתן לבטל פעולה זו.",
   "details": "הצעה #{{id}}"
 }

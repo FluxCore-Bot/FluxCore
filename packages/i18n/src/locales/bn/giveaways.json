@@ -3,8 +3,7 @@
   "subtitle": "কাস্টমাইজযোগ্য সময়কাল, প্রবেশের শর্ত এবং বিজয়ী নির্বাচন সহ গিভঅ্যাওয়ে চালান।",
   "stats": {
     "activeGiveaways": "সক্রিয় গিভঅ্যাওয়ে",
-    "pastGiveaways": "আগের গিভঅ্যাওয়ে",
-    "totalEntries": "মোট এন্ট্রি"
+    "pastGiveaways": "আগের গিভঅ্যাওয়ে"
   },
   "table": {
     "prize": "পুরস্কার",
@@ -30,8 +29,7 @@
     "winnersCount": "বিজয়ী সংখ্যা",
     "duration": "সময়কাল",
     "channel": "চ্যানেল",
-    "requiredRole": "আবশ্যক রোল",
-    "description": "বিবরণ"
+    "requiredRole": "আবশ্যক রোল"
   },
   "toast": {
     "created": "গিভঅ্যাওয়ে তৈরি হয়েছে",

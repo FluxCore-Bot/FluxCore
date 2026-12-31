@@ -3,8 +3,7 @@
   "subtitle": "Theo dõi và quản lý cảnh báo thành viên với leo thang tự động.",
   "stats": {
     "totalWarnings": "Tổng Cảnh Báo",
-    "escalationRules": "Quy Tắc Leo Thang",
-    "dmOnWarn": "DM Khi Cảnh Báo"
+    "escalationRules": "Quy Tắc Leo Thang"
   },
   "tabs": {
     "warnings": "Nhật Ký Cảnh Báo",
@@ -18,7 +17,6 @@
     "reason": "Lý Do",
     "date": "Ngày"
   },
-  "filter": {},
   "pagination": {
     "previous": "Trước",
     "next": "Tiếp",
@@ -63,9 +61,8 @@
     "requireReason": "Yêu Cầu Lý Do",
     "requireReasonDesc": "Điều phối viên phải cung cấp lý do khi đưa ra cảnh báo."
   },
-  "noWarningsDesc": "No warnings have been issued yet",
-  "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "noWarningsDesc": "Chưa có cảnh báo nào được đưa ra",
+  "confirmDelete": "Bạn có chắc muốn xóa mục này không? Hành động này không thể hoàn tác.",
   "deleteTitle": "Xóa cảnh cáo #{{id}}?",
   "deleteAll": "Xóa tất cả {{total}} cảnh cáo",
   "deleteAllTitle": "Xóa tất cả {{total}} cảnh cáo của {{name}}?",

@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "FluxCore kontrol-panela"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Zerbitzaria"
   },
   "actions": {
-    "undo": "Desegin",
     "save": "Gorde",
     "cancel": "Utzi",
     "delete": "Ezabatu",
@@ -58,21 +56,18 @@
     "submit": "Bidali",
     "loading": "Kargatzen...",
     "retry": "Saiatu berriro",
+    "undo": "Desegin",
     "openInDiscord": "Ireki Discorden"
   },
   "labels": {
     "enabled": "Gaituta",
     "disabled": "Desgaituta",
     "active": "Aktiboa",
-    "inactive": "Inaktiboa",
     "none": "Bat ere ez",
     "all": "Denak",
-    "custom": "Pertsonalizatua",
-    "default": "Lehenetsia",
     "required": "Beharrezkoa",
     "optional": "Aukerakoa",
     "name": "Izena",
-    "description": "Deskripzioa",
     "type": "Mota",
     "status": "Egoera",
     "channel": "Kanala",
@@ -80,35 +75,32 @@
     "role": "Rola",
     "roles": "Rolak",
     "member": "Kidea",
-    "users": "Erabiltzaileak",
-    "conditions": "Baldintzak",
     "duration": "Iraupena",
     "reason": "Arrazoia",
     "language": "Hizkuntza",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Aukerak"
   },
   "form": {
     "selectChannel": "Hautatu kanal bat...",
     "selectRole": "Hautatu rol bat...",
     "select": "Hautatu...",
+    "search": "Bilatu...",
+    "noResults": "Ez dago emaitzarik",
     "saving": "Gordetzen...",
-    "saveSettings": "Ezarpenak gorde",
-    "previous": "Aurrekoa",
-    "next": "Hurrengoa",
     "invalidJson": "JSON baliogabea — testu-balioen objektu bat espero da",
     "fieldRequired": "{{field}} beharrezkoa da",
+    "removeItem": "Kendu {{label}}",
+    "selectedCount_one": "{{count}} hautatuta",
+    "selectedCount_other": "{{count}} hautatuta",
+    "loading": "Kargatzen...",
     "numberRange": "Idatzi {{min}} eta {{max}} arteko zenbaki bat."
   },
   "pagination": {
     "previous": "Aurrekoa",
     "next": "Hurrengoa",
-    "page": "{{page}}. orrialdea {{total}}tik",
-    "showing": "{{from}}–{{to}} erakusten {{total}} emaitzatatik",
-    "showingPage": "{{page}}. orrialdea {{total}}tik ({{count}} guztira)"
+    "page": "{{page}}. orrialdea {{total}}tik"
   },
   "header": {
-    "settings": "Ezarpenak",
     "logout": "Saioa itxi",
     "toggleSidebar": "Albo-barra txandakatu",
     "refreshData": "Discord datuak freskatu"
@@ -120,64 +112,58 @@
   },
   "empty": {
     "noData": "Ez dago daturik eskuragarri",
-    "noResults": "Ez da emaitzarik aurkitu",
-    "noItems": "Oraindik ez dago elementurik"
+    "noResults": "Ez da emaitzarik aurkitu"
   },
   "time": {
-    "seconds": "segundoak",
     "minutes": "minutuak",
     "hours": "orduak",
     "days": "egunak",
-    "ago": "duela {{time}}",
-    "in": "{{time}} barru",
-    "weeks": "weeks"
+    "weeks": "asteak"
   },
   "confirm": {
-    "title": "Ziur zaude?",
     "deleteTitle": "Ezabaketa berretsi",
     "deleteMessage": "Ekintza hau ezin da desegin.",
     "unsavedChanges": "Gorde gabeko aldaketak dituzu. Ziur zaude irten nahi duzula?"
   },
   "accessibility": {
     "skipToContent": "Eduki nagusira joan",
-    "loading": "Edukia kargatzen",
-    "loaded": "Edukia kargatuta",
     "error": "Errore bat gertatu da",
-    "menuOpen": "Menua irekita dago",
-    "menuClosed": "Menua itxita dago"
+    "notifications": "Jakinarazpenak"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Bilatu hizkuntzak...",
+    "noResults": "Ez da hizkuntzarik aurkitu"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Txertatu aldagaia",
+    "search": "Bilatu aldagaiak…",
+    "noMatches": "Ez dago bat datorrenik",
+    "unknown": "Aldagai ezezaguna: {{token}}.",
+    "didYouMean": "{{suggestion}} esan nahi zenuen?",
+    "results_one": "Aldagai {{count}} erabilgarri",
+    "results_other": "{{count}} aldagai erabilgarri",
+    "hintSr": "Idatzi irekitzeko giltza bat aldagai erabilgarriak arakatzeko",
+    "errorsLabel": "Aldagaien erroreak"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Erabiltzailea aipatzen du",
+    "userTag": "Erabiltzailearen etiketa (adib. izena#0001)",
+    "userName": "Erabiltzaile-izena",
+    "userId": "Erabiltzailearen IDa",
+    "userAvatar": "Erabiltzailearen avatarraren URLa",
+    "server": "Zerbitzariaren izena",
+    "serverId": "Zerbitzariaren IDa",
+    "memberCount": "Zerbitzariaren kide kopurua",
+    "serverIcon": "Zerbitzariaren ikonoaren URLa",
+    "level": "Kideak lortu duen maila",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "Komandoa erabili duen erabiltzailea aipatzen du",
+      "username": "Erabiltzailearen bistaratzeko izena",
+      "userId": "Erabiltzailearen IDa",
+      "server": "Zerbitzariaren izena",
+      "channel": "Kanalaren aipamena",
+      "channelName": "Kanalaren izena",
+      "memberCount": "Zerbitzariaren kide kopurua"
     }
   },
   "palette": {

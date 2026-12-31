@@ -27,11 +27,6 @@
       "success": "Èxit",
       "failed": "Fallat"
     },
-    "pagination": {
-      "showing": "Mostrant {{from}}–{{to}} de {{total}} resultats",
-      "previous": "Anterior",
-      "next": "Següent"
-    },
     "empty": {
       "title": "No s'han trobat registres",
       "description": "Els registres d'execució de regles apareixeran aquí una vegada que les regles d'automatització comencin a funcionar."
@@ -41,7 +36,6 @@
     "title": "Explorador de registres d'esdeveniments",
     "filter": {
       "allCategories": "Totes les categories",
-      "byUserId": "Filtrar per ID d'usuari...",
       "entries": "{{count}} entrades"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Executor",
       "details": "Detalls"
     },
-    "pagination": {
-      "page": "Pàgina {{page}} de {{total}} ({{count}} total)",
-      "previous": "Anterior",
-      "next": "Següent"
-    },
     "empty": {
       "title": "No s'han trobat registres d'esdeveniments",
       "description": "Els registres d'esdeveniments apareixeran aquí una vegada que el registre estigui configurat i els esdeveniments comencin a passar."
     },
     "config": {
-      "selectChannel": "Seleccionar canal de registre",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Seleccionar canal de registre"
     },
     "details": {
       "before": "Abans",
       "after": "Després",
       "rolesAdded": "Rols afegits",
       "rolesRemoved": "Rols eliminats"
+    },
+    "types": {
+      "messageDelete": "Missatge suprimit",
+      "messageUpdate": "Missatge editat",
+      "messageBulkDelete": "Missatges suprimits en bloc",
+      "messagePin": "Missatge fixat",
+      "messageUnpin": "Missatge desfixat",
+      "memberJoin": "Entrada de membre",
+      "memberLeave": "Sortida de membre",
+      "memberBan": "Membre bandejat",
+      "memberUnban": "Membre readmès",
+      "memberKick": "Membre expulsat",
+      "memberNicknameChange": "Sobrenom canviat",
+      "memberRoleChange": "Rols del membre canviats",
+      "voiceJoin": "Entrada a un canal de veu",
+      "voiceLeave": "Sortida d'un canal de veu",
+      "voiceSwitch": "Canvi de canal de veu",
+      "voiceMute": "Micròfon silenciat o reactivat en veu",
+      "voiceDeafen": "Àudio desactivat o reactivat en veu",
+      "channelCreate": "Canal creat",
+      "channelDelete": "Canal suprimit",
+      "channelUpdate": "Canal modificat",
+      "roleCreate": "Rol creat",
+      "roleDelete": "Rol suprimit",
+      "roleUpdate": "Rol modificat",
+      "serverUpdate": "Configuració del servidor modificada",
+      "emojiUpdate": "Emoji modificat",
+      "modWarn": "Advertència d'un moderador",
+      "modKick": "Expulsió per un moderador",
+      "modBan": "Ban per un moderador",
+      "modTempban": "Ban temporal per un moderador",
+      "modTimeout": "Silenci temporal per un moderador",
+      "modSoftban": "Ban suau per un moderador",
+      "modTempbanLiftFailed": "No s'ha pogut aixecar el ban temporal"
     }
   }
 }

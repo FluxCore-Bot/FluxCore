@@ -1,114 +1,104 @@
 {
-  "title": "Role Panels",
-  "subtitle": "Create self-assignable role panels using buttons, dropdowns, or reactions.",
+  "title": "Panely rolí",
+  "subtitle": "Vytvárajte panely, na ktorých si členovia sami vyberú roly pomocou tlačidiel, rozbaľovacích ponúk alebo reakcií.",
   "stats": {
-    "totalPanels": "Total Panels",
-    "deployed": "Deployed",
-    "totalRoles": "Total Roles"
+    "totalPanels": "Celkom panelov",
+    "deployed": "Nasadené",
+    "totalRoles": "Celkom rolí"
   },
   "tabs": {
-    "panels": "Panels",
-    "preview": "Preview"
+    "panels": "Panely",
+    "preview": "Náhľad"
   },
   "table": {
-    "name": "Name",
-    "type": "Type",
-    "mode": "Mode",
-    "roles": "Roles",
-    "status": "Status"
+    "name": "Názov",
+    "type": "Typ",
+    "mode": "Režim",
+    "roles": "Roly",
+    "status": "Stav"
   },
   "panelTypes": {
-    "reaction": "Reaction",
-    "button": "Button",
-    "dropdown": "Dropdown"
+    "reaction": "Reakcia",
+    "button": "Tlačidlo",
+    "dropdown": "Rozbaľovacia ponuka"
   },
   "panelModes": {
-    "toggle": "Toggle",
-    "unique": "Unique",
-    "verify": "Verify"
+    "toggle": "Prepínanie",
+    "unique": "Len jedna",
+    "verify": "Overenie"
   },
   "panelModeDescriptions": {
-    "toggle": "Toggle (add/remove)",
-    "unique": "Unique (one at a time)",
-    "verify": "Verify (add only)"
+    "toggle": "Prepínanie (pridať/odobrať)",
+    "unique": "Len jedna (vždy iba jedna rola)",
+    "verify": "Overenie (iba pridať)"
   },
   "status": {
-    "deployed": "Deployed",
-    "draft": "Draft"
+    "deployed": "Nasadený",
+    "draft": "Koncept"
   },
   "dialog": {
-    "createPanel": "Create Panel",
-    "editPanel": "Edit Panel"
-  },
-  "panelList": {
-    "title": "All Panels"
+    "createPanel": "Vytvoriť panel",
+    "editPanel": "Upraviť panel"
   },
   "form": {
-    "name": "Name",
-    "namePlaceholder": "e.g. Color Roles",
-    "type": "Type",
-    "mode": "Mode",
-    "channel": "Channel",
-    "channelPlaceholder": "Select channel",
-    "minRoles": "Min Roles",
+    "name": "Názov",
+    "namePlaceholder": "napr. Farebné roly",
+    "type": "Typ",
+    "mode": "Režim",
+    "channel": "Kanál",
+    "minRoles": "Min. počet rolí",
     "minRolesPlaceholder": "0",
-    "maxRoles": "Max Roles",
-    "maxRolesPlaceholder": "All",
+    "maxRoles": "Max. počet rolí",
+    "maxRolesPlaceholder": "Všetky",
     "embedSection": "Embed",
-    "embedTitle": "Title",
-    "embedTitlePlaceholder": "Panel title (defaults to panel name)",
-    "embedDescription": "Description",
-    "embedDescriptionPlaceholder": "Description text",
-    "rolesCount": "Roles ({{count}}/25)",
-    "addRole": "Add Role"
+    "embedTitle": "Nadpis",
+    "embedTitlePlaceholder": "Nadpis panela (predvolene názov panela)",
+    "embedDescription": "Popis",
+    "embedDescriptionPlaceholder": "Text popisu",
+    "rolesCount": "Roly ({{count}}/25)",
+    "addRole": "Pridať rolu"
   },
   "entry": {
-    "role": "Role",
-    "rolePlaceholder": "Select role",
-    "label": "Label",
-    "labelPlaceholder": "Button label",
+    "role": "Rola",
+    "label": "Označenie",
     "emoji": "Emoji",
-    "emojiPlaceholder": "e.g. star",
-    "description": "Description",
-    "descriptionPlaceholder": "Option description",
-    "style": "Style"
+    "description": "Popis",
+    "style": "Štýl"
   },
   "buttonStyles": {
-    "primary": "Primary",
-    "secondary": "Secondary",
-    "success": "Success",
-    "danger": "Danger"
+    "primary": "Primárne",
+    "secondary": "Sekundárne",
+    "success": "Úspech",
+    "danger": "Nebezpečenstvo"
   },
   "actions": {
-    "create": "Create",
-    "update": "Update",
-    "cancel": "Cancel",
-    "deploy": "Deploy",
-    "delete": "Delete",
-    "addEntry": "Add Entry",
-    "removeEntry": "Remove Entry"
+    "create": "Vytvoriť",
+    "update": "Aktualizovať",
+    "cancel": "Zrušiť",
+    "deploy": "Nasadiť",
+    "delete": "Odstrániť",
+    "addEntry": "Pridať položku",
+    "removeEntry": "Odstrániť položku"
   },
   "preview": {
-    "title": "Live Preview",
-    "description": "Preview how your panels will appear in Discord.",
-    "selectRoles": "Select roles...",
-    "noPreview": "No panels to preview."
+    "title": "Živý náhľad",
+    "selectRoles": "Vyberte roly..."
   },
-  "empty": "No role panels created yet. Click \"Create Panel\" to get started.",
+  "empty": "Zatiaľ žiadne panely rolí. Začnite kliknutím na „Vytvoriť panel“.",
   "toast": {
-    "created": "Panel created",
-    "createFailed": "Failed to create panel",
-    "updated": "Panel updated",
-    "updateFailed": "Failed to update panel",
-    "deleted": "Panel deleted",
-    "deleteFailed": "Failed to delete panel",
-    "deployed": "Role panel deployed to channel",
-    "deployFailed": "Failed to send panel",
-    "nameRequired": "Panel name is required",
-    "channelRequired": "Channel is required",
-    "maxRolesReached": "Maximum 25 roles per panel",
+    "created": "Panel vytvorený",
+    "createFailed": "Panel sa nepodarilo vytvoriť",
+    "updated": "Panel aktualizovaný",
+    "updateFailed": "Panel sa nepodarilo aktualizovať",
+    "deleted": "Panel odstránený",
+    "deleteFailed": "Panel sa nepodarilo odstrániť",
+    "deployed": "Panel rolí nasadený do kanála",
+    "deployFailed": "Panel sa nepodarilo odoslať",
+    "nameRequired": "Názov panela je povinný",
+    "channelRequired": "Kanál je povinný",
+    "maxRolesReached": "Panel môže mať najviac 25 rolí",
     "roleRequired": "Vyberte rolu pre každú položku."
   },
-  "loading": "Loading panels...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "loading": "Načítavajú sa panely...",
+  "confirmDeletePanel": "Naozaj chcete odstrániť tento panel rolí? Túto akciu nie je možné vrátiť."
 }

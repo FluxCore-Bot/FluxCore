@@ -1,71 +1,67 @@
 {
-  "title": "Suggestions",
-  "subtitle": "Let members submit ideas and vote on them. Manage status and feedback.",
+  "title": "Javaslatok",
+  "subtitle": "A tagok ötleteket küldhetnek be, és szavazhatnak rájuk. Te kezeled az állapotokat és a visszajelzéseket.",
   "stats": {
-    "totalSuggestions": "Total Suggestions",
-    "systemStatus": "System Status",
+    "totalSuggestions": "Összes javaslat",
+    "systemStatus": "Rendszer állapota",
     "channel": {
-      "configured": "Channel Configured",
-      "notSet": "Channel Not Set"
+      "notSet": "Nincs beállítva csatorna"
     }
   },
   "tabs": {
-    "suggestions": "Suggestions",
-    "settings": "Settings"
+    "suggestions": "Javaslatok",
+    "settings": "Beállítások"
   },
   "filter": {
-    "filterByStatus": "Filter by Status",
-    "all": "All",
-    "pending": "Pending",
-    "approved": "Approved",
-    "rejected": "Rejected",
-    "implemented": "Implemented",
-    "considered": "Under Consideration"
+    "filterByStatus": "Szűrés állapot szerint",
+    "all": "Összes",
+    "pending": "Függő",
+    "approved": "Jóváhagyva",
+    "rejected": "Elutasítva",
+    "implemented": "Megvalósítva"
   },
   "table": {
     "id": "ID",
-    "author": "Author",
-    "content": "Content",
-    "status": "Status",
-    "votes": "Votes",
-    "date": "Date"
+    "author": "Szerző",
+    "content": "Tartalom",
+    "status": "Állapot",
+    "votes": "Szavazatok",
+    "date": "Dátum"
   },
   "actions": {
-    "approve": "Approve",
-    "reject": "Reject",
-    "implement": "Mark Implemented",
-    "consider": "Consider",
-    "delete": "Delete"
+    "approve": "Jóváhagyás",
+    "reject": "Elutasítás",
+    "implement": "Megjelölés megvalósítottként",
+    "consider": "Megfontolás",
+    "delete": "Törlés"
   },
   "settings": {
-    "channel": "Suggestions Channel",
-    "channelDesc": "The channel where suggestions are posted for voting.",
-    "voteEmojis": "Vote Emojis",
-    "voteEmojisDesc": "Emojis used for upvote and downvote reactions.",
-    "autoThread": "Auto-Create Thread",
-    "autoThreadDesc": "Automatically create a discussion thread on each new suggestion.",
-    "dmOnStatusChange": "DM on Status Change",
-    "dmOnStatusChangeDesc": "Notify the author via DM when their suggestion status changes.",
-    "anonymousMode": "Anonymous Mode",
-    "anonymousModeDesc": "Hide the identity of members who submit suggestions."
+    "channel": "Javaslatok csatornája",
+    "channelDesc": "Ebbe a csatornába kerülnek a javaslatok, itt lehet szavazni rájuk.",
+    "autoThread": "Szál automatikus létrehozása",
+    "autoThreadDesc": "Minden új javaslathoz automatikusan létrehoz egy szálat a megbeszéléshez.",
+    "dmOnStatusChange": "DM állapotváltozáskor",
+    "dmOnStatusChangeDesc": "DM-ben értesíti a szerzőt, ha változik a javaslata állapota.",
+    "anonymousMode": "Névtelen mód",
+    "anonymousModeDesc": "Elrejti a javaslatot beküldő tagok kilétét."
   },
   "toast": {
-    "approved": "Suggestion approved",
-    "rejected": "Suggestion rejected",
-    "implemented": "Suggestion marked as implemented",
-    "considered": "Suggestion marked as under consideration",
-    "deleted": "Suggestion deleted",
-    "actionFailed": "Failed to update suggestion",
-    "settingsSaved": "Suggestion settings saved",
-    "settingsFailed": "Failed to save suggestion settings"
+    "approved": "Javaslat jóváhagyva",
+    "rejected": "Javaslat elutasítva",
+    "implemented": "Javaslat megvalósítottként megjelölve",
+    "considered": "Javaslat megfontolás alatt",
+    "deleted": "Javaslat törölve",
+    "actionFailed": "A javaslatot nem sikerült frissíteni",
+    "settingsSaved": "Javaslatok beállításai mentve",
+    "settingsFailed": "A javaslatok beállításait nem sikerült menteni"
   },
-  "empty": "No suggestions yet.",
-  "loading": "Loading suggestions...",
+  "empty": "Még nincsenek javaslatok.",
+  "loading": "Javaslatok betöltése...",
   "pagination": {
-    "previous": "Previous",
-    "next": "Next",
-    "page": "Page {{page}} of {{total}}"
+    "previous": "Előző",
+    "next": "Következő",
+    "page": "{{page}}. oldal / {{total}}"
   },
-  "confirmDelete": "Are you sure you want to delete this suggestion? This action cannot be undone.",
+  "confirmDelete": "Biztosan törlöd ezt a javaslatot? Ez a művelet nem vonható vissza.",
   "details": "#{{id}}. javaslat"
 }

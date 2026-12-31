@@ -1,7 +1,6 @@
 {
   "title": "Welcome & Farewell",
   "subtitle": "Configure welcome and farewell messages, images, and auto-roles.",
-  "loadingSubtitle": "Configure welcome and farewell messages for your server.",
   "tabs": {
     "welcome": "Welcome",
     "welcomeImage": "Welcome Image",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "Welcome Message",
     "description": "Send a custom embed when a new member joins.",
-    "channelLabel": "Welcome Channel ID",
-    "channelPlaceholder": "Channel ID...",
     "embedBuilder": "Embed Builder"
   },
   "welcomeImage": {
     "title": "Welcome Image",
-    "description": "Generate a custom image card with the member's avatar when they join.",
-    "disabled": "Enable the toggle above to configure welcome images."
+    "description": "Generate a custom image card with the member's avatar when they join."
   },
   "farewell": {
     "title": "Farewell Message",
-    "description": "Send a message when a member leaves the server.",
-    "channelLabel": "Farewell Channel ID",
-    "channelPlaceholder": "Channel ID..."
+    "description": "Send a message when a member leaves the server."
   },
   "farewellImage": {
     "title": "Farewell Image",
-    "description": "Generate a custom farewell card when a member leaves.",
-    "disabled": "Enable the toggle above to configure farewell images."
+    "description": "Generate a custom farewell card when a member leaves."
   },
   "dm": {
     "title": "Welcome DM",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "Auto-Role",
-    "description": "Automatically assign roles to new members when they join. Bots are excluded. The bot must have a role higher than the roles listed here.",
-    "label": "Role IDs (comma-separated)",
-    "placeholder": "123456789, 987654321"
+    "description": "Automatically assign roles to new members when they join. Bots are excluded. The bot must have a role higher than the roles listed here."
   },
   "embed": {
     "title": "Title",
@@ -70,7 +61,6 @@
   },
   "imageEditor": {
     "livePreview": "Live Preview",
-    "previewAlt": "{{type}} image preview",
     "generatingPreview": "Generating preview...",
     "previewPlaceholder": "Preview will appear here",
     "previewFailedHint": "Preview failed to render. Try refreshing or switching modes.",
@@ -142,10 +132,16 @@
       "uploaded": "Background uploaded",
       "uploadFailed": "Failed to upload background",
       "previewFailed": "Failed to generate preview"
+    },
+    "templates": {
+      "aurora": "Dreamy gradient effects with soft glow. Ethereal and atmospheric.",
+      "elegant": "Refined layout with thin borders and subtle dividers. Premium and sophisticated.",
+      "horizon": "Landscape split with avatar on left and text on right. Modern and balanced.",
+      "minimal": "Ultra-clean with small avatar and compact text. Lets the background shine.",
+      "neon": "Cyberpunk-inspired with neon accents and glow effects. Built for gaming servers.",
+      "starter": "Classic centered layout. Clean and universal, works for any server."
     }
   },
-  "saveChanges": "Save Changes",
-  "saving": "Saving...",
   "sendTest": "Send Test Message",
   "sending": "Sending...",
   "toast": {

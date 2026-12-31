@@ -3,8 +3,7 @@
   "subtitle": "Monitora e gestisci gli avvertimenti dei membri con escalation automatica.",
   "stats": {
     "totalWarnings": "Avvertimenti totali",
-    "escalationRules": "Regole di escalation",
-    "dmOnWarn": "MD all'avvertimento"
+    "escalationRules": "Regole di escalation"
   },
   "tabs": {
     "warnings": "Registro avvertimenti",
@@ -18,7 +17,6 @@
     "reason": "Motivo",
     "date": "Data"
   },
-  "filter": {},
   "pagination": {
     "previous": "Precedente",
     "next": "Successivo",
@@ -63,9 +61,8 @@
     "requireReason": "Motivo obbligatorio",
     "requireReasonDesc": "I moderatori devono fornire un motivo quando emettono un avvertimento."
   },
-  "noWarningsDesc": "No warnings have been issued yet",
-  "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "noWarningsDesc": "Non è stato ancora dato nessun avvertimento",
+  "confirmDelete": "Sei sicuro di voler eliminare questo elemento? Questa azione non può essere annullata.",
   "deleteTitle": "Eliminare l'avvertimento #{{id}}?",
   "deleteAll": "Elimina tutti i {{total}} avvertimenti",
   "deleteAllTitle": "Eliminare tutti i {{total}} avvertimenti di {{name}}?",

@@ -37,9 +37,7 @@
     "response": "Respons",
     "message": "Pesan",
     "embedTitle": "Judul Embed",
-    "embedDescription": "Deskripsi Embed",
-    "color": "Warna",
-    "footer": "Footer"
+    "embedDescription": "Deskripsi Embed"
   },
   "options": {
     "cooldown": "Cooldown (detik)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Pembatasan",
     "allowedChannels": "Saluran yang Diizinkan (kosong = semua)",
-    "allowedRoles": "Peran yang Diizinkan (kosong = semua orang)",
-    "addChannel": "Tambah Saluran",
-    "addRole": "Tambah Peran"
+    "allowedRoles": "Peran yang Diizinkan (kosong = semua orang)"
   },
   "actions": {
     "create": "Buat",
@@ -66,12 +62,9 @@
     "removeRole": "Hapus Peran"
   },
   "actionsSection": {
-    "title": "Aksi ({{count}}/5)",
-    "noActions": "Tidak ada aksi yang dikonfigurasi. Tambahkan aksi untuk menentukan apa yang dilakukan perintah ini.",
-    "maxActions": "Maksimum 5 aksi per perintah"
+    "title": "Aksi ({{count}}/5)"
   },
   "variables": {
-    "title": "Variabel Template",
     "description": "Gunakan variabel ini dalam respons perintah Anda. Variabel akan diganti dengan nilai sebenarnya saat perintah dipicu.",
     "table": {
       "variable": "Variabel",
@@ -101,8 +94,6 @@
   "empty": "Belum ada perintah kustom yang dibuat.",
   "loading": "Memuat perintah...",
   "badge": {
-    "active": "Aktif",
-    "disabled": "Dinonaktifkan",
     "text": "Teks",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Nama perintah wajib diisi"
   },
   "triggerPrefix": "Pemicu: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Apakah Anda yakin ingin menghapus perintah ini? Tindakan ini tidak dapat dibatalkan."
 }

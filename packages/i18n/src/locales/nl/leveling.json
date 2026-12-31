@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Rang",
-    "userId": "Gebruikers-ID",
     "level": "Niveau",
     "xp": "XP",
     "messages": "Berichten",
@@ -42,44 +41,27 @@
     "announceDestDM": "Directe berichtgeving",
     "announceMessage": "Aankondigingsbericht",
     "announceMessagePlaceholder": "{user} heeft zojuist **Niveau {level}** bereikt!",
-    "announceMessageVars": "Variabelen: {user}, {level}, {username}",
     "announceDestChannel": "Een bepaald kanaal"
   },
   "roleRewards": {
-    "title": "Rolbeloningen",
     "description": "Wijs automatisch rollen toe wanneer leden bepaalde niveaus bereiken.",
     "addReward": "Beloning toevoegen",
     "addRewardTitle": "Rolbeloning toevoegen",
     "level": "Niveau",
     "levelPrefix": "Niveau {{level}}",
-    "roleId": "Rol-ID",
     "levelPlaceholder": "bijv. 5",
-    "rolePlaceholder": "bijv. 123456789",
-    "removeReward": "Verwijderen",
     "noRewards": "Geen rolbeloningen geconfigureerd."
   },
   "exclusions": {
     "title": "XP-uitsluitingen",
-    "description": "Kanalen en rollen die geen XP verdienen.",
-    "noXpChannels": "Geen-XP-kanalen (kommagescheiden ID's)",
-    "noXpChannelsPlaceholder": "bijv. 123456789, 987654321",
-    "noXpRoles": "Geen-XP-rollen (kommagescheiden ID's)",
-    "noXpRolesPlaceholder": "bijv. 123456789, 987654321",
-    "save": "Uitsluitingen opslaan"
+    "description": "Kanalen en rollen die geen XP verdienen."
   },
   "multipliers": {
-    "title": "XP-vermenigvuldigers",
     "description": "Stel XP-vermenigvuldigers in per kanaal of rol. Een vermenigvuldiger van 2 verdubbelt de verdiende XP.",
-    "channelMultipliers": "Kanaalmenigvuldigers",
-    "roleMultipliers": "Rolvermenigvuldigers",
-    "channelId": "Kanaal-ID",
-    "roleId": "Rol-ID",
     "multiplier": "Vermenigvuldiger",
     "type": "Type",
     "typeChannel": "Kanaal",
     "typeRole": "Rol",
-    "id": "ID",
-    "idPlaceholder": "Kanaal- of Rol-ID",
     "value": "Vermenigvuldiger",
     "valuePlaceholder": "bijv. 2",
     "add": "Vermenigvuldiger toevoegen",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Vorige",
-    "next": "Volgende",
-    "pageInfo": "Pagina {{page}} van {{totalPages}} ({{total}} totaal)"
+    "next": "Volgende"
   },
   "loading": "Klassement laden...",
-  "loadingGeneric": "Laden...",
   "emptyLeaderboard": "Nog geen leden hebben XP verdiend.",
   "toast": {
     "saved": "Niveauinstellingen opgeslagen",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}u {{minutes}}m",
     "voiceTimeMinutesOnly": "{{minutes}}m"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Weet je zeker dat je deze rolbeloning wilt verwijderen? Deze actie kan niet ongedaan worden gemaakt.",
+  "confirmRemoveMultiplier": "Weet je zeker dat je deze XP-vermenigvuldiger wilt verwijderen? Deze actie kan niet ongedaan worden gemaakt."
 }

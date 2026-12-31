@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "প্যানেল শিরোনাম",
     "channel": "চ্যানেল",
-    "buttonLabel": "বাটন লেবেল",
-    "welcomeMessage": "স্বাগতম বার্তা",
     "category": "টিকেট ক্যাটাগরি",
     "create": "প্যানেল তৈরি করুন",
-    "edit": "প্যানেল সম্পাদনা করুন",
     "deploy": "প্যানেল ডিপ্লয় করুন",
-    "openTicket": "Open Ticket"
+    "openTicket": "টিকেট খুলুন"
   },
   "settings": {
     "transcriptChannel": "ট্রান্সক্রিপ্ট চ্যানেল",
     "transcriptChannelDesc": "বন্ধ করার সময় যে চ্যানেলে টিকেট ট্রান্সক্রিপ্ট সংরক্ষণ করা হয়।",
     "maxTicketsPerUser": "প্রতি ব্যবহারকারী সর্বোচ্চ টিকেট",
     "maxTicketsPerUserDesc": "একজন ব্যবহারকারীর সর্বোচ্চ খোলা টিকেট সংখ্যা।",
-    "dmTranscript": "DM ট্রান্সক্রিপ্ট",
-    "dmTranscriptDesc": "টিকেট তৈরিকারীকে DM-এ ট্রান্সক্রিপ্টের একটি কপি পাঠান।",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "স্টাফ রোল",
+    "namingFormatHint": "ভেরিয়েবল: {number} (সামনে শূন্যসহ), {username}",
     "autoClose": "স্বয়ংক্রিয়ভাবে বন্ধ (ঘণ্টা পরে)",
     "autoCloseDesc": "এত সময় ধরে কেউ না লিখলে টিকিট বন্ধ করে। 0 দিলে এটি বন্ধ থাকে।",
     "staffRolesDesc": "টিকিট দেখতে ও নিতে পারেন।",

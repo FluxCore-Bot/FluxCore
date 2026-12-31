@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "順位",
-    "userId": "ユーザーID",
     "level": "レベル",
     "xp": "XP",
     "messages": "メッセージ数",
@@ -42,44 +41,27 @@
     "announceDestDM": "ダイレクトメッセージ",
     "announceMessage": "通知メッセージ",
     "announceMessagePlaceholder": "{user}が**レベル{level}**に到達しました！",
-    "announceMessageVars": "変数: {user}, {level}, {username}",
     "announceDestChannel": "特定のチャンネル"
   },
   "roleRewards": {
-    "title": "ロール報酬",
     "description": "メンバーが特定のレベルに達した時に自動的にロールを付与します。",
     "addReward": "報酬を追加",
     "addRewardTitle": "ロール報酬を追加",
     "level": "レベル",
     "levelPrefix": "レベル {{level}}",
-    "roleId": "ロールID",
     "levelPlaceholder": "例: 5",
-    "rolePlaceholder": "例: 123456789",
-    "removeReward": "削除",
     "noRewards": "ロール報酬は設定されていません。"
   },
   "exclusions": {
     "title": "XP除外設定",
-    "description": "XPが付与されないチャンネルとロール。",
-    "noXpChannels": "XP無効チャンネル (カンマ区切りのID)",
-    "noXpChannelsPlaceholder": "例: 123456789, 987654321",
-    "noXpRoles": "XP無効ロール (カンマ区切りのID)",
-    "noXpRolesPlaceholder": "例: 123456789, 987654321",
-    "save": "除外設定を保存"
+    "description": "XPが付与されないチャンネルとロール。"
   },
   "multipliers": {
-    "title": "XP乗数",
     "description": "チャンネルまたはロールごとにXP乗数を設定します。乗数2でXPが2倍になります。",
-    "channelMultipliers": "チャンネル乗数",
-    "roleMultipliers": "ロール乗数",
-    "channelId": "チャンネルID",
-    "roleId": "ロールID",
     "multiplier": "乗数",
     "type": "タイプ",
     "typeChannel": "チャンネル",
     "typeRole": "ロール",
-    "id": "ID",
-    "idPlaceholder": "チャンネルまたはロールID",
     "value": "乗数",
     "valuePlaceholder": "例: 2",
     "add": "乗数を追加",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "前へ",
-    "next": "次へ",
-    "pageInfo": "ページ {{page}} / {{totalPages}} (全{{total}}件)"
+    "next": "次へ"
   },
   "loading": "リーダーボードを読み込み中...",
-  "loadingGeneric": "読み込み中...",
   "emptyLeaderboard": "まだXPを獲得したメンバーがいません。",
   "toast": {
     "saved": "レベリング設定を保存しました",

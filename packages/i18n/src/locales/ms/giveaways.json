@@ -3,8 +3,7 @@
   "subtitle": "Jalankan giveaway dengan tempoh, syarat penyertaan, dan pemilihan pemenang yang boleh dikustomisasi.",
   "stats": {
     "activeGiveaways": "Giveaway Aktif",
-    "pastGiveaways": "Giveaway Lepas",
-    "totalEntries": "Jumlah Penyertaan"
+    "pastGiveaways": "Giveaway Lepas"
   },
   "table": {
     "prize": "Hadiah",
@@ -20,9 +19,9 @@
   },
   "actions": {
     "create": "Cipta Giveaway",
-    "edit": "Edit",
+    "edit": "Sunting",
     "end": "Tamatkan",
-    "reroll": "Reroll",
+    "reroll": "Cabut Semula",
     "delete": "Padam"
   },
   "form": {
@@ -30,8 +29,7 @@
     "winnersCount": "Bilangan Pemenang",
     "duration": "Tempoh",
     "channel": "Saluran",
-    "requiredRole": "Peranan Diperlukan",
-    "description": "Penerangan"
+    "requiredRole": "Peranan Diperlukan"
   },
   "toast": {
     "created": "Giveaway dicipta",

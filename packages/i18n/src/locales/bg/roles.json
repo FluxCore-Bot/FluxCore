@@ -40,21 +40,17 @@
     "createPanel": "Създай панел",
     "editPanel": "Редактирай панел"
   },
-  "panelList": {
-    "title": "Всички панели"
-  },
   "form": {
     "name": "Име",
     "namePlaceholder": "напр. Роли с цветове",
     "type": "Тип",
     "mode": "Режим",
     "channel": "Канал",
-    "channelPlaceholder": "Избери канал",
     "minRoles": "Мин. роли",
     "minRolesPlaceholder": "0",
     "maxRoles": "Макс. роли",
     "maxRolesPlaceholder": "Всички",
-    "embedSection": "Embed",
+    "embedSection": "Ембед",
     "embedTitle": "Заглавие",
     "embedTitlePlaceholder": "Заглавие на панела (по подразбиране е името на панела)",
     "embedDescription": "Описание",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Роля",
-    "rolePlaceholder": "Избери роля",
     "label": "Етикет",
-    "labelPlaceholder": "Надпис на бутона",
     "emoji": "Емоджи",
-    "emojiPlaceholder": "напр. star",
     "description": "Описание",
-    "descriptionPlaceholder": "Описание на опцията",
     "style": "Стил"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Преглед на живо",
-    "description": "Прегледайте как ще изглеждат панелите ви в Discord.",
-    "selectRoles": "Избери роли...",
-    "noPreview": "Няма панели за преглед."
+    "selectRoles": "Избери роли..."
   },
   "empty": "Все още няма създадени панели с роли. Натиснете „Създай панел\", за да започнете.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Изберете роля за всеки запис."
   },
   "loading": "Зареждане на панели...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Сигурни ли сте, че искате да изтриете този панел с роли? Това действие не може да бъде отменено."
 }

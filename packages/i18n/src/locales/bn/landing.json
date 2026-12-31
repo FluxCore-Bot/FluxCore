@@ -76,11 +76,7 @@
     "brand": "FluxCore",
     "copyright": "© {{year}} FluxCore",
     "links": {
-      "documentation": "ডকুমেন্টেশন",
-      "support": "সাপোর্ট",
-      "privacy": "গোপনীয়তা নীতি",
-      "api": "API",
-      "github": "GitHub"
+      "documentation": "ডকুমেন্টেশন"
     }
   }
 }

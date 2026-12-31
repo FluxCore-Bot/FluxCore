@@ -1,7 +1,6 @@
 {
   "title": "Willkommen & Abschied",
   "subtitle": "Konfigurieren Sie Willkommens- und Abschiedsnachrichten, Bilder und automatische Rollen.",
-  "loadingSubtitle": "Konfigurieren Sie Willkommens- und Abschiedsnachrichten fuer Ihren Server.",
   "tabs": {
     "welcome": "Willkommen",
     "welcomeImage": "Willkommensbild",
@@ -13,57 +12,39 @@
   "welcome": {
     "title": "Willkommensnachricht",
     "description": "Senden Sie ein benutzerdefiniertes Embed, wenn ein neues Mitglied beitritt.",
-    "channelLabel": "Willkommenskanal-ID",
-    "channelPlaceholder": "Kanal-ID...",
     "embedBuilder": "Embed-Editor"
   },
   "welcomeImage": {
     "title": "Willkommensbild",
-    "description": "Generieren Sie eine benutzerdefinierte Bildkarte mit dem Avatar des Mitglieds beim Beitritt.",
-    "disabled": "Aktivieren Sie den Schalter oben, um Willkommensbilder zu konfigurieren."
+    "description": "Generieren Sie eine benutzerdefinierte Bildkarte mit dem Avatar des Mitglieds beim Beitritt."
   },
   "farewell": {
     "title": "Abschiedsnachricht",
-    "description": "Senden Sie eine Nachricht, wenn ein Mitglied den Server verlaesst.",
-    "channelLabel": "Abschiedskanal-ID",
-    "channelPlaceholder": "Kanal-ID..."
+    "description": "Senden Sie eine Nachricht, wenn ein Mitglied den Server verlässt."
   },
   "farewellImage": {
     "title": "Abschiedsbild",
-    "description": "Generieren Sie eine benutzerdefinierte Abschiedskarte, wenn ein Mitglied den Server verlaesst.",
-    "disabled": "Aktivieren Sie den Schalter oben, um Abschiedsbilder zu konfigurieren."
+    "description": "Generieren Sie eine benutzerdefinierte Abschiedskarte, wenn ein Mitglied den Server verlässt."
   },
   "dm": {
     "title": "Willkommens-DM",
-    "description": "Senden Sie neuen Mitgliedern eine Direktnachricht. Schlaegt stillschweigend fehl, wenn DMs deaktiviert sind."
+    "description": "Senden Sie neuen Mitgliedern eine Direktnachricht. Schlägt stillschweigend fehl, wenn DMs deaktiviert sind."
   },
   "autorole": {
     "title": "Automatische Rolle",
-    "description": "Weisen Sie neuen Mitgliedern beim Beitritt automatisch Rollen zu. Bots sind ausgenommen. Der Bot muss eine hoehere Rolle als die hier aufgelisteten Rollen haben.",
-    "label": "Rollen-IDs (kommagetrennt)",
-    "placeholder": "123456789, 987654321"
+    "description": "Weisen Sie neuen Mitgliedern beim Beitritt automatisch Rollen zu. Bots sind ausgenommen. Der Bot muss eine höhere Rolle als die hier aufgelisteten Rollen haben."
   },
   "embed": {
     "title": "Titel",
     "description": "Beschreibung",
     "color": "Farbe (Hex)",
-    "footer": "Fusszeile",
+    "footer": "Fußzeile",
     "thumbnail": "Vorschaubild-URL",
     "image": "Bild-URL",
     "variables": "Variablen:",
     "titlePlaceholder": "Willkommen auf {server}!",
     "descriptionPlaceholder": "Hey {user}, willkommen auf **{server}**! Du bist Mitglied #{membercount}.",
     "footerPlaceholder": "Fußzeilentext..."
-  },
-  "saveChanges": "Aenderungen speichern",
-  "saving": "Speichern...",
-  "sendTest": "Testnachricht senden",
-  "sending": "Senden...",
-  "toast": {
-    "saved": "Willkommenskonfiguration gespeichert",
-    "saveFailed": "Konfiguration konnte nicht gespeichert werden",
-    "testSent": "Testnachricht gesendet",
-    "testFailed": "Testnachricht konnte nicht gesendet werden"
   },
   "defaults": {
     "welcomeSubtitle": "Willkommen auf {server}!",
@@ -80,9 +61,13 @@
   },
   "imageEditor": {
     "livePreview": "Live-Vorschau",
-    "previewAlt": "Vorschau des {{type}}-Bilds",
     "generatingPreview": "Vorschau wird erstellt...",
     "previewPlaceholder": "Die Vorschau erscheint hier",
+    "previewFailedHint": "Vorschau konnte nicht gerendert werden. Aktualisiere oder wechsle den Modus.",
+    "clientMode": "Sofort",
+    "serverMode": "Server",
+    "switchToServer": "Zur Server-Vorschau wechseln",
+    "switchToClient": "Zur Sofort-Vorschau wechseln",
     "template": "Vorlage",
     "background": {
       "title": "Hintergrund",
@@ -148,10 +133,21 @@
       "uploadFailed": "Hintergrund konnte nicht hochgeladen werden",
       "previewFailed": "Vorschau konnte nicht erstellt werden"
     },
-    "previewFailedHint": "Vorschau konnte nicht gerendert werden. Aktualisiere oder wechsle den Modus.",
-    "clientMode": "Sofort",
-    "serverMode": "Server",
-    "switchToServer": "Zur Server-Vorschau wechseln",
-    "switchToClient": "Zur Sofort-Vorschau wechseln"
+    "templates": {
+      "aurora": "Verträumte Farbverläufe mit sanftem Leuchten. Ätherisch und stimmungsvoll.",
+      "elegant": "Edles Layout mit dünnen Rahmen und dezenten Trennlinien. Hochwertig und stilvoll.",
+      "horizon": "Querformat mit Avatar links und Text rechts. Modern und ausgewogen.",
+      "minimal": "Ganz schlicht mit kleinem Avatar und kompaktem Text. Lässt den Hintergrund wirken.",
+      "neon": "Im Cyberpunk-Stil mit Neonakzenten und Leuchteffekten. Gemacht für Gaming-Server.",
+      "starter": "Klassisches, zentriertes Layout. Klar und vielseitig, passt zu jedem Server."
+    }
+  },
+  "sendTest": "Testnachricht senden",
+  "sending": "Senden...",
+  "toast": {
+    "saved": "Willkommenskonfiguration gespeichert",
+    "saveFailed": "Konfiguration konnte nicht gespeichert werden",
+    "testSent": "Testnachricht gesendet",
+    "testFailed": "Testnachricht konnte nicht gesendet werden"
   }
 }

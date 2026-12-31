@@ -1,52 +1,50 @@
 {
-  "title": "Giveaways",
-  "subtitle": "Run giveaways with customizable duration, entry requirements, and winner selection.",
+  "title": "Nyereményjátékok",
+  "subtitle": "Indíts nyereményjátékokat egyéni időtartammal, részvételi feltételekkel és sorsolással.",
   "stats": {
-    "activeGiveaways": "Active Giveaways",
-    "pastGiveaways": "Past Giveaways",
-    "totalEntries": "Total Entries"
+    "activeGiveaways": "Aktív nyereményjátékok",
+    "pastGiveaways": "Korábbi nyereményjátékok"
   },
   "table": {
-    "prize": "Prize",
-    "winners": "Winners",
-    "entries": "Entries",
-    "endsIn": "Ends In",
-    "status": "Status"
+    "prize": "Nyeremény",
+    "winners": "Nyertesek",
+    "entries": "Résztvevők",
+    "endsIn": "Hátralévő idő",
+    "status": "Állapot"
   },
   "statuses": {
-    "active": "Active",
-    "ended": "Ended",
-    "cancelled": "Cancelled"
+    "active": "Aktív",
+    "ended": "Véget ért",
+    "cancelled": "Megszakítva"
   },
   "actions": {
-    "create": "Create Giveaway",
-    "edit": "Edit",
-    "end": "End",
-    "reroll": "Reroll",
-    "delete": "Delete"
+    "create": "Nyereményjáték létrehozása",
+    "edit": "Szerkesztés",
+    "end": "Befejezés",
+    "reroll": "Újrasorsolás",
+    "delete": "Törlés"
   },
   "form": {
-    "prize": "Prize",
-    "winnersCount": "Number of Winners",
-    "duration": "Duration",
-    "channel": "Channel",
-    "requiredRole": "Required Role",
-    "description": "Description"
+    "prize": "Nyeremény",
+    "winnersCount": "Nyertesek száma",
+    "duration": "Időtartam",
+    "channel": "Csatorna",
+    "requiredRole": "Szükséges szerep"
   },
   "toast": {
-    "created": "Giveaway created",
-    "createFailed": "Failed to create giveaway",
-    "updated": "Giveaway updated",
-    "updateFailed": "Failed to update giveaway",
-    "ended": "Giveaway ended",
-    "endFailed": "Failed to end giveaway",
-    "rerolled": "Winners rerolled",
-    "rerollFailed": "Failed to reroll winners",
-    "deleted": "Giveaway deleted",
-    "deleteFailed": "Failed to delete giveaway"
+    "created": "Nyereményjáték létrehozva",
+    "createFailed": "A nyereményjátékot nem sikerült létrehozni",
+    "updated": "Nyereményjáték frissítve",
+    "updateFailed": "A nyereményjátékot nem sikerült frissíteni",
+    "ended": "Nyereményjáték befejezve",
+    "endFailed": "A nyereményjátékot nem sikerült befejezni",
+    "rerolled": "Új nyertesek kisorsolva",
+    "rerollFailed": "Az újrasorsolás nem sikerült",
+    "deleted": "Nyereményjáték törölve",
+    "deleteFailed": "A nyereményjátékot nem sikerült törölni"
   },
-  "empty": "No giveaways yet. Create one to get started.",
-  "loading": "Loading giveaways...",
+  "empty": "Még nincsenek nyereményjátékok. Hozz létre egyet a kezdéshez.",
+  "loading": "Nyereményjátékok betöltése...",
   "rerollTitle": "Új nyerteseket sorsolsz ehhez: {{prize}}?",
   "rerollDesc": "Ez lecseréli a jelenlegi nyerteseket, és kihirdeti az újakat a Discordon."
 }

@@ -3,8 +3,7 @@
   "subtitle": "Sekite ir valdykite nariu ispejimus su automatiniu eskalavimo.",
   "stats": {
     "totalWarnings": "Viso ispejimu",
-    "escalationRules": "Eskalavimo taisykles",
-    "dmOnWarn": "Pranesimas apie ispejima"
+    "escalationRules": "Eskalavimo taisykles"
   },
   "tabs": {
     "warnings": "Ispejimu zurnalas",
@@ -18,7 +17,6 @@
     "reason": "Priezastis",
     "date": "Data"
   },
-  "filter": {},
   "pagination": {
     "previous": "Ankstesnis",
     "next": "Kitas",
@@ -63,9 +61,8 @@
     "requireReason": "Privaloma priezastis",
     "requireReasonDesc": "Moderatoriai privalo nurodyti priezasti issduodant ispejima."
   },
-  "noWarningsDesc": "No warnings have been issued yet",
-  "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "noWarningsDesc": "Įspėjimų dar neskirta",
+  "confirmDelete": "Ar tikrai norite ištrinti šį elementą? Šio veiksmo negalima atšaukti.",
   "deleteTitle": "Ištrinti įspėjimą #{{id}}?",
   "deleteAll": "Ištrinti visus įspėjimus ({{total}})",
   "deleteAllTitle": "Ištrinti visus {{name}} įspėjimus ({{total}})?",

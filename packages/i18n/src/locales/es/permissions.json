@@ -13,9 +13,6 @@
     "enableTitle": "¿Activar el sistema de permisos?",
     "enableDesc": "Todos salvo el propietario del servidor solo podrán acceder a lo que permitan sus roles del panel. Quienes no tengan un rol perderán el acceso hasta que reciban uno."
   },
-  "warning": {
-    "disabled": "El sistema de permisos esta desactivado. Todos los administradores del panel tienen actualmente acceso completo. Activalo arriba para aplicar permisos granulares."
-  },
   "tabs": {
     "roles": "Roles",
     "auditLog": "Registro de auditoria"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Roles del panel",
     "empty": "Aun no se han creado roles.",
-    "selectHint": "Selecciona un rol para editar o crea uno nuevo.",
     "default": "Predeterminado",
-    "name": "Nombre",
-    "members": "Miembros",
-    "permissions": "Permisos",
-    "edit": "Editar",
     "delete": "Eliminar"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Rol \"{{name}}\" creado"
   },
   "roleEditor": {
-    "memberCount": "{{count}} miembro",
-    "memberCount_plural": "{{count}} miembros",
     "name": "Nombre del rol",
     "color": "Color",
     "defaultRole": "Rol predeterminado",
     "permissions": "Permisos",
     "allBadge": "Todos",
-    "discordRoles": "Roles de Discord",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "No se pudo cargar la lista de permisos. Intenta actualizar la página.",
     "registryEmpty": "Aún no hay permisos disponibles para asignar.",
@@ -63,14 +52,6 @@
       "assignedBy": "Añadido por {{name}} el {{date}}",
       "removeAria": "Quitar a {{name}} de este rol"
     }
-  },
-  "roleForm": {
-    "name": "Nombre del rol",
-    "discordRoles": "Roles de Discord",
-    "permissions": "Permisos",
-    "create": "Crear rol",
-    "update": "Actualizar rol",
-    "cancel": "Cancelar"
   },
   "createDialog": {
     "title": "Crear rol del panel",
@@ -151,19 +132,12 @@
   },
   "confirm": {
     "deleteTitle": "Eliminar rol \"{{name}}\"?",
-    "deleteMessage": "Esto eliminara el rol y desasignara a todos los miembros. Esta accion no se puede deshacer.",
-    "deleteRole": "Estas seguro de que deseas eliminar este rol? Los miembros perderan sus permisos asignados."
-  },
-  "saveButton": {
-    "saving": "Guardando...",
-    "save": "Guardar cambios"
+    "deleteMessage": "Esto eliminara el rol y desasignara a todos los miembros. Esta accion no se puede deshacer."
   },
   "deleteButton": {
-    "deleting": "Eliminando...",
     "delete": "Eliminar"
   },
   "createButton": {
-    "creating": "Creando...",
     "create": "Crear"
   },
   "loading": "Cargando permisos...",

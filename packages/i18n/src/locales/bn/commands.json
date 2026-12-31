@@ -18,7 +18,7 @@
     "status": "স্থিতি"
   },
   "triggerTypes": {
-    "command": "!command",
+    "command": "!কমান্ড",
     "keyword": "কীওয়ার্ড",
     "startsWith": "দিয়ে শুরু হয়",
     "regex": "Regex",
@@ -37,9 +37,7 @@
     "response": "প্রতিক্রিয়া",
     "message": "বার্তা",
     "embedTitle": "Embed শিরোনাম",
-    "embedDescription": "Embed বিবরণ",
-    "color": "রঙ",
-    "footer": "ফুটার"
+    "embedDescription": "Embed বিবরণ"
   },
   "options": {
     "cooldown": "কুলডাউন (সেকেন্ড)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "সীমাবদ্ধতা",
     "allowedChannels": "অনুমোদিত চ্যানেল (খালি = সব)",
-    "allowedRoles": "অনুমোদিত রোল (খালি = সবাই)",
-    "addChannel": "চ্যানেল যোগ করুন",
-    "addRole": "রোল যোগ করুন"
+    "allowedRoles": "অনুমোদিত রোল (খালি = সবাই)"
   },
   "actions": {
     "create": "তৈরি করুন",
@@ -66,12 +62,9 @@
     "removeRole": "রোল সরান"
   },
   "actionsSection": {
-    "title": "অ্যাকশন ({{count}}/5)",
-    "noActions": "কোনো অ্যাকশন কনফিগার করা হয়নি। এই কমান্ড কী করবে তা নির্ধারণ করতে একটি অ্যাকশন যোগ করুন।",
-    "maxActions": "প্রতি কমান্ডে সর্বোচ্চ 5টি অ্যাকশন"
+    "title": "অ্যাকশন ({{count}}/5)"
   },
   "variables": {
-    "title": "টেমপ্লেট ভেরিয়েবল",
     "description": "আপনার কমান্ড প্রতিক্রিয়ায় এই ভেরিয়েবলগুলি ব্যবহার করুন। কমান্ড ট্রিগার হলে এগুলি প্রকৃত মান দিয়ে প্রতিস্থাপিত হবে।",
     "table": {
       "variable": "ভেরিয়েবল",
@@ -101,8 +94,6 @@
   "empty": "এখনো কোনো কাস্টম কমান্ড তৈরি হয়নি।",
   "loading": "কমান্ড লোড হচ্ছে...",
   "badge": {
-    "active": "সক্রিয়",
-    "disabled": "নিষ্ক্রিয়",
     "text": "টেক্সট",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "কমান্ডের নাম আবশ্যক"
   },
   "triggerPrefix": "ট্রিগার: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "আপনি কি নিশ্চিত যে আপনি এই কমান্ডটি মুছতে চান? এই কাজটি পূর্বাবস্থায় ফেরানো যাবে না।"
 }

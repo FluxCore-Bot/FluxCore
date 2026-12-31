@@ -18,7 +18,7 @@
       "last7d": "Últimos 7 dias"
     },
     "table": {
-      "timestamp": "Timestamp",
+      "timestamp": "Data e hora",
       "ruleName": "Nome da regra",
       "eventType": "Tipo de evento",
       "action": "Ação",
@@ -26,11 +26,6 @@
       "details": "Detalhes",
       "success": "Sucesso",
       "failed": "Falhado"
-    },
-    "pagination": {
-      "showing": "A mostrar {{from}} a {{to}} de {{total}} resultados",
-      "previous": "Anterior",
-      "next": "Seguinte"
     },
     "empty": {
       "title": "Nenhum registo encontrado",
@@ -41,7 +36,6 @@
     "title": "Navegador de registos de eventos",
     "filter": {
       "allCategories": "Todas as categorias",
-      "byUserId": "Filtrar por ID de utilizador...",
       "entries": "{{count}} entradas"
     },
     "categories": {
@@ -63,32 +57,59 @@
       "moderation": "Eventos de moderação"
     },
     "table": {
-      "timestamp": "Timestamp",
+      "timestamp": "Data e hora",
       "category": "Categoria",
       "event": "Evento",
       "target": "Destino",
       "executor": "Executor",
       "details": "Detalhes"
     },
-    "pagination": {
-      "page": "Página {{page}} de {{total}} ({{count}} no total)",
-      "previous": "Anterior",
-      "next": "Seguinte"
-    },
     "empty": {
       "title": "Nenhum registo de eventos encontrado",
       "description": "Os registos de eventos aparecerão aqui assim que o registo estiver configurado e os eventos começarem a ocorrer."
     },
     "config": {
-      "selectChannel": "Selecionar canal de registo",
-      "moreEvents_one": "+{{count}} a mais",
-      "moreEvents_other": "+{{count}} a mais"
+      "selectChannel": "Selecionar canal de registo"
     },
     "details": {
       "before": "Antes",
       "after": "Depois",
       "rolesAdded": "Cargos adicionados",
       "rolesRemoved": "Cargos removidos"
+    },
+    "types": {
+      "messageDelete": "Mensagem eliminada",
+      "messageUpdate": "Mensagem editada",
+      "messageBulkDelete": "Mensagens eliminadas em massa",
+      "messagePin": "Mensagem afixada",
+      "messageUnpin": "Mensagem desafixada",
+      "memberJoin": "Entrada de membro",
+      "memberLeave": "Saída de membro",
+      "memberBan": "Membro banido",
+      "memberUnban": "Banimento removido",
+      "memberKick": "Membro expulso",
+      "memberNicknameChange": "Alcunha alterada",
+      "memberRoleChange": "Cargos do membro alterados",
+      "voiceJoin": "Entrada em canal de voz",
+      "voiceLeave": "Saída de canal de voz",
+      "voiceSwitch": "Mudança de canal de voz",
+      "voiceMute": "Microfone silenciado ou reativado em voz",
+      "voiceDeafen": "Áudio desativado ou reativado em voz",
+      "channelCreate": "Canal criado",
+      "channelDelete": "Canal eliminado",
+      "channelUpdate": "Canal alterado",
+      "roleCreate": "Cargo criado",
+      "roleDelete": "Cargo eliminado",
+      "roleUpdate": "Cargo alterado",
+      "serverUpdate": "Definições do servidor alteradas",
+      "emojiUpdate": "Emoji alterado",
+      "modWarn": "Aviso de um moderador",
+      "modKick": "Expulsão por um moderador",
+      "modBan": "Banimento por um moderador",
+      "modTempban": "Banimento temporário por um moderador",
+      "modTimeout": "Timeout por um moderador",
+      "modSoftban": "Softban por um moderador",
+      "modTempbanLiftFailed": "Não foi possível levantar o banimento temporário"
     }
   }
 }

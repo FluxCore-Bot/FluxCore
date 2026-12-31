@@ -13,9 +13,6 @@
     "enableTitle": "Slå tilladelsessystemet til?",
     "enableDesc": "Alle undtagen serverejeren kan kun nå det, deres kontrolpanelroller tillader. Personer uden en rolle mister adgangen, indtil de får en."
   },
-  "warning": {
-    "disabled": "Tilladelsessystemet er deaktiveret. Alle kontrolpaneladministratorer har i øjeblikket fuld adgang. Aktiver det ovenfor for at håndhæve granulære tilladelser."
-  },
   "tabs": {
     "roles": "Roller",
     "auditLog": "Revisionslog"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Kontrolpanelroller",
     "empty": "Ingen roller oprettet endnu.",
-    "selectHint": "Vælg en rolle at redigere, eller opret en ny.",
     "default": "Standard",
-    "name": "Navn",
-    "members": "Medlemmer",
-    "permissions": "Tilladelser",
-    "edit": "Rediger",
     "delete": "Slet"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Oprettede rollen \"{{name}}\""
   },
   "roleEditor": {
-    "memberCount": "{{count}} medlem",
-    "memberCount_plural": "{{count}} medlemmer",
     "name": "Rollenavn",
     "color": "Farve",
     "defaultRole": "Standardrolle",
     "permissions": "Tilladelser",
     "allBadge": "Alle",
-    "discordRoles": "Discord-roller",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "Tilladelseslisten kunne ikke indlæses. Prøv at genindlæse siden.",
     "registryEmpty": "Der er endnu ingen tilladelser tilgængelige at tildele.",
@@ -63,14 +52,6 @@
       "assignedBy": "Tilføjet af {{name}} den {{date}}",
       "removeAria": "Fjern {{name}} fra denne rolle"
     }
-  },
-  "roleForm": {
-    "name": "Rollenavn",
-    "discordRoles": "Discord-roller",
-    "permissions": "Tilladelser",
-    "create": "Opret rolle",
-    "update": "Opdater rolle",
-    "cancel": "Annuller"
   },
   "createDialog": {
     "title": "Opret kontrolpanelrolle",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "Slet rollen \"{{name}}\"?",
-    "deleteMessage": "Dette fjerner rollen og afslutter alle medlemmers tildeling. Denne handling kan ikke fortrydes.",
-    "deleteRole": "Er du sikker på, at du vil slette denne rolle? Medlemmer vil miste deres tildelte tilladelser."
-  },
-  "saveButton": {
-    "saving": "Gemmer...",
-    "save": "Gem ændringer"
+    "deleteMessage": "Dette fjerner rollen og afslutter alle medlemmers tildeling. Denne handling kan ikke fortrydes."
   },
   "deleteButton": {
-    "deleting": "Sletter...",
     "delete": "Slet"
   },
   "createButton": {
-    "creating": "Opretter...",
     "create": "Opret"
   },
   "loading": "Indlæser tilladelser...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Ingen adgang",
+    "deniedMessage": "Du har ikke tilladelse til at åbne <1>{{module}}</1>.",
+    "requiredPermission": "Påkrævet tilladelse:",
+    "yourRoles": "Dine roller:",
+    "contactOwner": "Kontakt serverens ejer for at få adgang."
   }
 }

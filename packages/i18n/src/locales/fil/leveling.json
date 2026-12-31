@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Ranggo",
-    "userId": "User ID",
     "level": "Antas",
     "xp": "XP",
     "messages": "Mga Mensahe",
@@ -31,7 +30,7 @@
     "xpPerMessageDesc": "Base XP na ibinibigay bawat mensahe (may idinagdag na randomness na 0-9).",
     "xpCooldown": "XP Cooldown (segundo)",
     "xpCooldownDesc": "Minimum na oras sa pagitan ng mga XP grant bawat user.",
-    "voiceXpEnabled": "Voice XP",
+    "voiceXpEnabled": "XP sa Voice",
     "voiceXpEnabledDesc": "Magbigay ng XP para sa oras na ginugol sa mga voice channel.",
     "voiceXpPerMinute": "Voice XP bawat Minuto",
     "voiceXpPerMinuteDesc": "XP na ibinibigay bawat minuto sa voice.",
@@ -42,44 +41,27 @@
     "announceDestDM": "Direktang Mensahe",
     "announceMessage": "Mensahe ng Anunsyo",
     "announceMessagePlaceholder": "{user} ay umabot na sa **Level {level}**!",
-    "announceMessageVars": "Mga Variable: {user}, {level}, {username}",
     "announceDestChannel": "Isang partikular na channel"
   },
   "roleRewards": {
-    "title": "Mga Gantimpala ng Role",
     "description": "Awtomatikong magtalaga ng mga role kapag naabot ng mga miyembro ang ilang antas.",
     "addReward": "Magdagdag ng Gantimpala",
     "addRewardTitle": "Magdagdag ng Gantimpala ng Role",
     "level": "Antas",
     "levelPrefix": "Antas {{level}}",
-    "roleId": "Role ID",
     "levelPlaceholder": "hal. 5",
-    "rolePlaceholder": "hal. 123456789",
-    "removeReward": "Alisin",
     "noRewards": "Walang mga gantimpala ng role na naka-configure."
   },
   "exclusions": {
     "title": "Mga Pagbubukod ng XP",
-    "description": "Mga channel at role na hindi kumikita ng XP.",
-    "noXpChannels": "Mga Channel na Walang XP (comma-separated na mga ID)",
-    "noXpChannelsPlaceholder": "hal. 123456789, 987654321",
-    "noXpRoles": "Mga Role na Walang XP (comma-separated na mga ID)",
-    "noXpRolesPlaceholder": "hal. 123456789, 987654321",
-    "save": "I-save ang mga Pagbubukod"
+    "description": "Mga channel at role na hindi kumikita ng XP."
   },
   "multipliers": {
-    "title": "Mga XP Multiplier",
     "description": "Magtakda ng mga XP multiplier bawat channel o role. Ang multiplier na 2 ay nagdoble ng kinitang XP.",
-    "channelMultipliers": "Mga Channel Multiplier",
-    "roleMultipliers": "Mga Role Multiplier",
-    "channelId": "Channel ID",
-    "roleId": "Role ID",
     "multiplier": "Multiplier",
     "type": "Uri",
     "typeChannel": "Channel",
     "typeRole": "Role",
-    "id": "ID",
-    "idPlaceholder": "Channel o Role ID",
     "value": "Multiplier",
     "valuePlaceholder": "hal. 2",
     "add": "Magdagdag ng Multiplier",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Nakaraan",
-    "next": "Susunod",
-    "pageInfo": "Pahina {{page}} ng {{totalPages}} ({{total}} kabuuan)"
+    "next": "Susunod"
   },
   "loading": "Naglo-load ng leaderboard...",
-  "loadingGeneric": "Naglo-load...",
   "emptyLeaderboard": "Wala pang mga miyembro na kumita ng XP.",
   "toast": {
     "saved": "Mga setting ng leveling na na-save",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}h {{minutes}}m",
     "voiceTimeMinutesOnly": "{{minutes}}m"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Sigurado ka bang gusto mong alisin ang gantimpalang role na ito? Hindi na ito mababawi.",
+  "confirmRemoveMultiplier": "Sigurado ka bang gusto mong alisin ang XP multiplier na ito? Hindi na ito mababawi."
 }

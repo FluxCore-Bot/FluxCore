@@ -18,7 +18,7 @@
     "status": "状态"
   },
   "triggerTypes": {
-    "command": "!command",
+    "command": "!命令",
     "keyword": "关键词",
     "startsWith": "前缀匹配",
     "regex": "正则表达式",
@@ -37,9 +37,7 @@
     "response": "回复",
     "message": "消息",
     "embedTitle": "嵌入标题",
-    "embedDescription": "嵌入描述",
-    "color": "颜色",
-    "footer": "页脚"
+    "embedDescription": "嵌入描述"
   },
   "options": {
     "cooldown": "冷却时间（秒）",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "限制",
     "allowedChannels": "允许的频道（留空 = 全部）",
-    "allowedRoles": "允许的角色（留空 = 所有人）",
-    "addChannel": "添加频道",
-    "addRole": "添加角色"
+    "allowedRoles": "允许的角色（留空 = 所有人）"
   },
   "actions": {
     "create": "创建",
@@ -66,12 +62,9 @@
     "removeRole": "移除角色"
   },
   "actionsSection": {
-    "title": "动作（{{count}}/5）",
-    "noActions": "尚未配置动作。添加动作来定义此命令的行为。",
-    "maxActions": "每个命令最多 5 个动作"
+    "title": "动作（{{count}}/5）"
   },
   "variables": {
-    "title": "模板变量",
     "description": "在命令回复中使用这些变量。命令触发时，变量将被替换为实际值。",
     "table": {
       "variable": "变量",
@@ -101,8 +94,6 @@
   "empty": "尚未创建自定义命令。",
   "loading": "正在加载命令...",
   "badge": {
-    "active": "活跃",
-    "disabled": "已禁用",
     "text": "文本",
     "embed": "嵌入"
   },

@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "Konfigurasi Starboard",
-    "description": "Konfigurasikan bila dan di mana mesej berbintang dipos.",
     "channelId": "Saluran Starboard",
     "channelIdDesc": "Saluran di mana mesej berbintang dipos.",
     "starEmoji": "Emoji Bintang",
@@ -27,7 +26,7 @@
       "stars": "Bintang",
       "channel": "Saluran",
       "date": "Tarikh",
-      "author": "Author"
+      "author": "Pengarang"
     },
     "noMessages": "Belum ada mesej berbintang."
   },

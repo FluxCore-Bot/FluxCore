@@ -1,7 +1,7 @@
 {
   "hero": {
     "titleLine1": "Ang All-in-One",
-    "titleLine2": "Discord Bot Framework",
+    "titleLine2": "na Framework para sa Discord Bot",
     "subtitle": "Moderasyon, ticket, leveling, automation, at iba pa. Isang bot at isang dashboard para sa buong server mo."
   },
   "cta": {
@@ -76,11 +76,7 @@
     "brand": "FluxCore",
     "copyright": "© {{year}} FluxCore",
     "links": {
-      "documentation": "Dokumentasyon",
-      "support": "Suporta",
-      "privacy": "Patakaran sa Privacy",
-      "api": "API",
-      "github": "GitHub"
+      "documentation": "Dokumentasyon"
     }
   }
 }

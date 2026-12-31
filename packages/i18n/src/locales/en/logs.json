@@ -27,11 +27,6 @@
       "success": "Success",
       "failed": "Failed"
     },
-    "pagination": {
-      "showing": "Showing {{from}} to {{to}} of {{total}} results",
-      "previous": "Previous",
-      "next": "Next"
-    },
     "empty": {
       "title": "No logs found",
       "description": "Rule execution logs will appear here once automation rules start running."
@@ -41,7 +36,6 @@
     "title": "Event Log Browser",
     "filter": {
       "allCategories": "All Categories",
-      "byUserId": "Filter by User ID...",
       "entries": "{{count}} entries"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Executor",
       "details": "Details"
     },
-    "pagination": {
-      "page": "Page {{page}} of {{total}} ({{count}} total)",
-      "previous": "Previous",
-      "next": "Next"
-    },
     "empty": {
       "title": "No event logs found",
       "description": "Event logs will appear here once logging is configured and events start occurring."
     },
     "config": {
-      "selectChannel": "Select log channel",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Select log channel"
     },
     "details": {
       "before": "Before",
       "after": "After",
       "rolesAdded": "Roles added",
       "rolesRemoved": "Roles removed"
+    },
+    "types": {
+      "messageDelete": "Message deleted",
+      "messageUpdate": "Message edited",
+      "messageBulkDelete": "Messages deleted in bulk",
+      "messagePin": "Message pinned",
+      "messageUnpin": "Message unpinned",
+      "memberJoin": "Member joined",
+      "memberLeave": "Member left",
+      "memberBan": "Member banned",
+      "memberUnban": "Member unbanned",
+      "memberKick": "Member kicked",
+      "memberNicknameChange": "Nickname changed",
+      "memberRoleChange": "Member roles changed",
+      "voiceJoin": "Voice channel joined",
+      "voiceLeave": "Voice channel left",
+      "voiceSwitch": "Voice channel switched",
+      "voiceMute": "Muted or unmuted in voice",
+      "voiceDeafen": "Deafened or undeafened in voice",
+      "channelCreate": "Channel created",
+      "channelDelete": "Channel deleted",
+      "channelUpdate": "Channel changed",
+      "roleCreate": "Role created",
+      "roleDelete": "Role deleted",
+      "roleUpdate": "Role changed",
+      "serverUpdate": "Server settings changed",
+      "emojiUpdate": "Emoji changed",
+      "modWarn": "Warning given",
+      "modKick": "Kick by a moderator",
+      "modBan": "Ban by a moderator",
+      "modTempban": "Temporary ban by a moderator",
+      "modTimeout": "Timeout by a moderator",
+      "modSoftban": "Softban by a moderator",
+      "modTempbanLiftFailed": "Temporary ban could not be lifted"
     }
   }
 }

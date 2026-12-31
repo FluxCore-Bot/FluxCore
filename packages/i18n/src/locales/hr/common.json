@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "FluxCore nadzorna ploča"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Poslužitelj"
   },
   "actions": {
-    "undo": "Poništi",
     "save": "Spremi",
     "cancel": "Odustani",
     "delete": "Obriši",
@@ -58,21 +56,18 @@
     "submit": "Pošalji",
     "loading": "Učitavanje...",
     "retry": "Pokušaj ponovo",
+    "undo": "Poništi",
     "openInDiscord": "Otvori u Discordu"
   },
   "labels": {
     "enabled": "Omogućeno",
     "disabled": "Onemogućeno",
     "active": "Aktivno",
-    "inactive": "Neaktivno",
     "none": "Ništa",
     "all": "Sve",
-    "custom": "Prilagođeno",
-    "default": "Zadano",
     "required": "Obavezno",
     "optional": "Neobavezno",
     "name": "Naziv",
-    "description": "Opis",
     "type": "Vrsta",
     "status": "Status",
     "channel": "Kanal",
@@ -80,35 +75,33 @@
     "role": "Uloga",
     "roles": "Uloge",
     "member": "Član",
-    "users": "Korisnici",
-    "conditions": "Uvjeti",
     "duration": "Trajanje",
     "reason": "Razlog",
     "language": "Jezik",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Opcije"
   },
   "form": {
     "selectChannel": "Odaberite kanal...",
     "selectRole": "Odaberite ulogu...",
     "select": "Odaberite...",
+    "search": "Pretraži...",
+    "noResults": "Nema rezultata",
     "saving": "Spremanje...",
-    "saveSettings": "Spremi postavke",
-    "previous": "Prethodna",
-    "next": "Sljedeća",
     "invalidJson": "Nevažeći JSON — očekuje se objekt tekstualnih vrijednosti",
     "fieldRequired": "{{field}} je obavezno",
+    "removeItem": "Ukloni {{label}}",
+    "selectedCount_one": "Odabrano: {{count}}",
+    "selectedCount_other": "Odabrano: {{count}}",
+    "selectedCount_few": "Odabrano: {{count}}",
+    "loading": "Učitavanje...",
     "numberRange": "Unesite broj od {{min}} do {{max}}."
   },
   "pagination": {
     "previous": "Prethodna",
     "next": "Sljedeća",
-    "page": "Stranica {{page}} od {{total}}",
-    "showing": "Prikazano {{from}}–{{to}} od {{total}} rezultata",
-    "showingPage": "Stranica {{page}} od {{total}} ({{count}} ukupno)"
+    "page": "Stranica {{page}} od {{total}}"
   },
   "header": {
-    "settings": "Postavke",
     "logout": "Odjava",
     "toggleSidebar": "Prebaci bočnu traku",
     "refreshData": "Osvježi Discord podatke"
@@ -120,64 +113,59 @@
   },
   "empty": {
     "noData": "Nema dostupnih podataka",
-    "noResults": "Nema rezultata",
-    "noItems": "Još nema stavki"
+    "noResults": "Nema rezultata"
   },
   "time": {
-    "seconds": "sekunde",
     "minutes": "minute",
     "hours": "sati",
     "days": "dana",
-    "ago": "prije {{time}}",
-    "in": "za {{time}}",
-    "weeks": "weeks"
+    "weeks": "tjedni"
   },
   "confirm": {
-    "title": "Jeste li sigurni?",
     "deleteTitle": "Potvrda brisanja",
     "deleteMessage": "Ova radnja se ne može poništiti.",
     "unsavedChanges": "Imate nespremljene promjene. Jeste li sigurni da želite otići?"
   },
   "accessibility": {
     "skipToContent": "Preskoči na glavni sadržaj",
-    "loading": "Učitavanje sadržaja",
-    "loaded": "Sadržaj učitan",
     "error": "Došlo je do pogreške",
-    "menuOpen": "Izbornik je otvoren",
-    "menuClosed": "Izbornik je zatvoren"
+    "notifications": "Obavijesti"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Pretraži jezike...",
+    "noResults": "Jezik nije pronađen"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Umetni varijablu",
+    "search": "Pretraži varijable…",
+    "noMatches": "Nema podudaranja",
+    "unknown": "Nepoznata varijabla {{token}}",
+    "didYouMean": "jeste li mislili {{suggestion}}?",
+    "results_one": "{{count}} dostupna varijabla",
+    "results_other": "{{count}} dostupnih varijabli",
+    "results_few": "{{count}} dostupne varijable",
+    "hintSr": "Upišite otvorenu vitičastu zagradu za pregled dostupnih varijabli",
+    "errorsLabel": "Pogreške u varijablama"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Spominje korisnika",
+    "userTag": "Oznaka korisnika (npr. name#0001)",
+    "userName": "Korisničko ime",
+    "userId": "ID korisnika",
+    "userAvatar": "URL avatara korisnika",
+    "server": "Naziv poslužitelja",
+    "serverId": "ID poslužitelja",
+    "memberCount": "Broj članova poslužitelja",
+    "serverIcon": "URL ikone poslužitelja",
+    "level": "Razina koju je član dosegao",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "Spominje korisnika koji je pokrenuo naredbu",
+      "username": "Prikazno ime korisnika",
+      "userId": "ID korisnika",
+      "server": "Naziv poslužitelja",
+      "channel": "Spominjanje kanala",
+      "channelName": "Naziv kanala",
+      "memberCount": "Broj članova poslužitelja"
     }
   },
   "palette": {

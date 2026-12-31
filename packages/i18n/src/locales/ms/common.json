@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "Dashboard FluxCore"
   },
   "status": {
@@ -34,11 +33,10 @@
     "server": "Pelayan"
   },
   "actions": {
-    "undo": "Buat Asal",
     "save": "Simpan",
     "cancel": "Batal",
     "delete": "Padam",
-    "edit": "Edit",
+    "edit": "Sunting",
     "create": "Cipta",
     "add": "Tambah",
     "remove": "Buang",
@@ -58,21 +56,18 @@
     "submit": "Hantar",
     "loading": "Memuatkan...",
     "retry": "Cuba Semula",
+    "undo": "Buat Asal",
     "openInDiscord": "Buka dalam Discord"
   },
   "labels": {
     "enabled": "Diaktifkan",
     "disabled": "Dinyahaktifkan",
     "active": "Aktif",
-    "inactive": "Tidak Aktif",
     "none": "Tiada",
     "all": "Semua",
-    "custom": "Tersuai",
-    "default": "Lalai",
     "required": "Diperlukan",
     "optional": "Pilihan",
     "name": "Nama",
-    "description": "Penerangan",
     "type": "Jenis",
     "status": "Status",
     "channel": "Saluran",
@@ -80,35 +75,31 @@
     "role": "Peranan",
     "roles": "Peranan",
     "member": "Ahli",
-    "users": "Pengguna",
-    "conditions": "Syarat",
     "duration": "Tempoh",
     "reason": "Sebab",
     "language": "Bahasa",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Pilihan"
   },
   "form": {
     "selectChannel": "Pilih saluran...",
     "selectRole": "Pilih peranan...",
     "select": "Pilih...",
+    "search": "Cari...",
+    "noResults": "Tiada hasil",
     "saving": "Menyimpan...",
-    "saveSettings": "Simpan Tetapan",
-    "previous": "Sebelumnya",
-    "next": "Seterusnya",
     "invalidJson": "JSON tidak sah — objek nilai teks dijangka",
     "fieldRequired": "{{field}} diperlukan",
+    "removeItem": "Buang {{label}}",
+    "selectedCount_other": "{{count}} dipilih",
+    "loading": "Memuatkan...",
     "numberRange": "Masukkan nombor dari {{min}} hingga {{max}}."
   },
   "pagination": {
     "previous": "Sebelumnya",
     "next": "Seterusnya",
-    "page": "Halaman {{page}} daripada {{total}}",
-    "showing": "Menunjukkan {{from}} hingga {{to}} daripada {{total}} keputusan",
-    "showingPage": "Halaman {{page}} daripada {{total}} ({{count}} jumlah)"
+    "page": "Halaman {{page}} daripada {{total}}"
   },
   "header": {
-    "settings": "Tetapan",
     "logout": "Log Keluar",
     "toggleSidebar": "Togol bar sisi",
     "refreshData": "Muat semula data Discord"
@@ -120,64 +111,57 @@
   },
   "empty": {
     "noData": "Tiada data tersedia",
-    "noResults": "Tiada keputusan ditemui",
-    "noItems": "Belum ada item"
+    "noResults": "Tiada keputusan ditemui"
   },
   "time": {
-    "seconds": "saat",
     "minutes": "minit",
     "hours": "jam",
     "days": "hari",
-    "ago": "{{time}} yang lalu",
-    "in": "dalam {{time}}",
-    "weeks": "weeks"
+    "weeks": "minggu"
   },
   "confirm": {
-    "title": "Adakah anda pasti?",
     "deleteTitle": "Sahkan pemadaman",
     "deleteMessage": "Tindakan ini tidak boleh dibuat asal.",
     "unsavedChanges": "Anda mempunyai perubahan yang belum disimpan. Adakah anda pasti mahu meninggalkan halaman ini?"
   },
   "accessibility": {
     "skipToContent": "Langkau ke kandungan utama",
-    "loading": "Memuatkan kandungan",
-    "loaded": "Kandungan dimuatkan",
     "error": "Ralat berlaku",
-    "menuOpen": "Menu dibuka",
-    "menuClosed": "Menu ditutup"
+    "notifications": "Pemberitahuan"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Cari bahasa...",
+    "noResults": "Tiada bahasa ditemui"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Sisipkan pemboleh ubah",
+    "search": "Cari pemboleh ubah…",
+    "noMatches": "Tiada padanan",
+    "unknown": "Pemboleh ubah tidak dikenali {{token}}",
+    "didYouMean": "adakah maksud anda {{suggestion}}?",
+    "results_other": "{{count}} pemboleh ubah tersedia",
+    "hintSr": "Taip kurungan dakap buka untuk melihat pemboleh ubah yang tersedia",
+    "errorsLabel": "Ralat pemboleh ubah"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Menyebut pengguna",
+    "userTag": "Tag pengguna (cth. nama#0001)",
+    "userName": "Nama pengguna",
+    "userId": "ID pengguna",
+    "userAvatar": "URL avatar pengguna",
+    "server": "Nama pelayan",
+    "serverId": "ID pelayan",
+    "memberCount": "Bilangan ahli pelayan",
+    "serverIcon": "URL ikon pelayan",
+    "level": "Tahap yang dicapai oleh ahli",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "Sebut pengguna yang mencetuskan arahan",
+      "username": "Nama paparan pengguna",
+      "userId": "ID pengguna",
+      "server": "Nama pelayan",
+      "channel": "Sebutan saluran",
+      "channelName": "Nama saluran",
+      "memberCount": "Bilangan ahli pelayan"
     }
   },
   "palette": {

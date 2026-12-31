@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Ранг",
-    "userId": "ID на потребителя",
     "level": "Ниво",
     "xp": "XP",
     "messages": "Съобщения",
@@ -42,44 +41,27 @@
     "announceDestDM": "Лично съобщение",
     "announceMessage": "Съобщение за обявяване",
     "announceMessagePlaceholder": "{user} достигна **Ниво {level}**!",
-    "announceMessageVars": "Променливи: {user}, {level}, {username}",
     "announceDestChannel": "Конкретен канал"
   },
   "roleRewards": {
-    "title": "Награди с роли",
     "description": "Автоматично присвоявайте роли, когато членовете достигнат определени нива.",
     "addReward": "Добави награда",
     "addRewardTitle": "Добави награда с роля",
     "level": "Ниво",
     "levelPrefix": "Ниво {{level}}",
-    "roleId": "ID на ролята",
     "levelPlaceholder": "напр. 5",
-    "rolePlaceholder": "напр. 123456789",
-    "removeReward": "Премахни",
     "noRewards": "Няма конфигурирани награди с роли."
   },
   "exclusions": {
     "title": "XP изключения",
-    "description": "Канали и роли, които не печелят XP.",
-    "noXpChannels": "Канали без XP (ID-та, разделени със запетаи)",
-    "noXpChannelsPlaceholder": "напр. 123456789, 987654321",
-    "noXpRoles": "Роли без XP (ID-та, разделени със запетаи)",
-    "noXpRolesPlaceholder": "напр. 123456789, 987654321",
-    "save": "Запази изключенията"
+    "description": "Канали и роли, които не печелят XP."
   },
   "multipliers": {
-    "title": "XP множители",
     "description": "Задайте XP множители за канал или роля. Множител от 2 удвоява спечеления XP.",
-    "channelMultipliers": "Множители за канали",
-    "roleMultipliers": "Множители за роли",
-    "channelId": "ID на канала",
-    "roleId": "ID на ролята",
     "multiplier": "Множител",
     "type": "Тип",
     "typeChannel": "Канал",
     "typeRole": "Роля",
-    "id": "ID",
-    "idPlaceholder": "ID на канал или роля",
     "value": "Множител",
     "valuePlaceholder": "напр. 2",
     "add": "Добави множител",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Предишна",
-    "next": "Следваща",
-    "pageInfo": "Страница {{page}} от {{totalPages}} ({{total}} общо)"
+    "next": "Следваща"
   },
   "loading": "Зареждане на класацията...",
-  "loadingGeneric": "Зареждане...",
   "emptyLeaderboard": "Все още никой член не е спечелил XP.",
   "toast": {
     "saved": "Настройките за нива са запазени",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}ч {{minutes}}мин",
     "voiceTimeMinutesOnly": "{{minutes}}мин"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Сигурни ли сте, че искате да премахнете тази награда с роля? Това действие не може да бъде отменено.",
+  "confirmRemoveMultiplier": "Сигурни ли сте, че искате да премахнете този XP множител? Това действие не може да бъде отменено."
 }

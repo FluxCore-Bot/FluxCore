@@ -3,8 +3,7 @@
   "subtitle": "Skapa återkommande automatiskt publicerade meddelanden på konfigurerbara scheman.",
   "stats": {
     "totalMessages": "Totalt antal meddelanden",
-    "active": "Aktiva",
-    "inactive": "Inaktiva"
+    "active": "Aktiva"
   },
   "table": {
     "name": "Namn",

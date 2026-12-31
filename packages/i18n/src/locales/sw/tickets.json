@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "Kichwa cha Paneli",
     "channel": "Chaneli",
-    "buttonLabel": "Lebo ya Kitufe",
-    "welcomeMessage": "Ujumbe wa Karibu",
     "category": "Kategoria ya Tiketi",
     "create": "Unda Paneli",
-    "edit": "Hariri Paneli",
     "deploy": "Tuma Paneli",
-    "openTicket": "Open Ticket"
+    "openTicket": "Fungua Tiketi"
   },
   "settings": {
     "transcriptChannel": "Chaneli ya Nakala",
     "transcriptChannelDesc": "Chaneli ambapo nakala za tiketi zinahifadhiwa zinapofungwa.",
     "maxTicketsPerUser": "Tiketi za Juu kwa Mtumiaji",
     "maxTicketsPerUserDesc": "Idadi ya juu ya tiketi wazi ambazo mtumiaji mmoja anaweza kuwa nazo.",
-    "dmTranscript": "Nakala kwa DM",
-    "dmTranscriptDesc": "Tuma nakala ya tiketi kwa muundaji wa tiketi kupitia DM.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "Majukumu ya wafanyakazi",
+    "namingFormatHint": "Vigezo: {number} (hutanguliwa na sufuri), {username}",
     "autoClose": "Funga kiotomatiki baada ya (saa)",
     "autoCloseDesc": "Hufunga tiketi ambayo hakuna aliyeandika kwa muda huu. 0 huzima hili.",
     "staffRolesDesc": "Wanaweza kuona na kuchukua tiketi.",

@@ -1,5 +1,6 @@
 import * as React from "react";
 import type { PreviewRealData, VariableDescriptor } from "./types";
+import { formatToday } from "../../lib/format";
 import { buildTokenValues } from "./registry";
 import { resolveTemplatePreview } from "./resolvePreview";
 
@@ -39,7 +40,7 @@ export default function DiscordMessagePreview({ variables, real, content, embed 
         <div className="min-w-0 flex-1">
           <div className="flex items-baseline gap-2">
             <span className="font-medium text-text">{real.userName}</span>
-            <span className="text-[11px] text-text-muted">today</span>
+            <span className="text-[11px] text-text-muted">{formatToday()}</span>
           </div>
           {resolvedContent && <p className="whitespace-pre-wrap wrap-break-word text-text">{resolvedContent}</p>}
           {hasEmbed && (

@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "रैंक",
-    "userId": "उपयोगकर्ता ID",
     "level": "लेवल",
     "xp": "XP",
     "messages": "संदेश",
@@ -42,44 +41,27 @@
     "announceDestDM": "डायरेक्ट मैसेज",
     "announceMessage": "घोषणा संदेश",
     "announceMessagePlaceholder": "{user} ने अभी **लेवल {level}** प्राप्त किया!",
-    "announceMessageVars": "वेरिएबल: {user}, {level}, {username}",
     "announceDestChannel": "कोई विशेष चैनल"
   },
   "roleRewards": {
-    "title": "रोल पुरस्कार",
     "description": "जब सदस्य किसी निश्चित लेवल पर पहुंचें तो स्वचालित रूप से रोल असाइन करें।",
     "addReward": "पुरस्कार जोड़ें",
     "addRewardTitle": "रोल पुरस्कार जोड़ें",
     "level": "लेवल",
     "levelPrefix": "लेवल {{level}}",
-    "roleId": "रोल ID",
     "levelPlaceholder": "जैसे 5",
-    "rolePlaceholder": "जैसे 123456789",
-    "removeReward": "हटाएं",
     "noRewards": "कोई रोल पुरस्कार कॉन्फ़िगर नहीं किया गया।"
   },
   "exclusions": {
     "title": "XP बहिष्करण",
-    "description": "ऐसे चैनल और रोल जो XP नहीं अर्जित करते।",
-    "noXpChannels": "नो-XP चैनल (कॉमा-सेपरेटेड ID)",
-    "noXpChannelsPlaceholder": "जैसे 123456789, 987654321",
-    "noXpRoles": "नो-XP रोल (कॉमा-सेपरेटेड ID)",
-    "noXpRolesPlaceholder": "जैसे 123456789, 987654321",
-    "save": "बहिष्करण सहेजें"
+    "description": "ऐसे चैनल और रोल जो XP नहीं अर्जित करते।"
   },
   "multipliers": {
-    "title": "XP गुणक",
     "description": "प्रति चैनल या रोल XP गुणक सेट करें। 2 का गुणक अर्जित XP को दोगुना करता है।",
-    "channelMultipliers": "चैनल गुणक",
-    "roleMultipliers": "रोल गुणक",
-    "channelId": "चैनल ID",
-    "roleId": "रोल ID",
     "multiplier": "गुणक",
     "type": "प्रकार",
     "typeChannel": "चैनल",
     "typeRole": "रोल",
-    "id": "ID",
-    "idPlaceholder": "चैनल या रोल ID",
     "value": "गुणक",
     "valuePlaceholder": "जैसे 2",
     "add": "गुणक जोड़ें",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "पिछला",
-    "next": "अगला",
-    "pageInfo": "पृष्ठ {{page}} / {{totalPages}} (कुल {{total}})"
+    "next": "अगला"
   },
   "loading": "लीडरबोर्ड लोड हो रहा है...",
-  "loadingGeneric": "लोड हो रहा है...",
   "emptyLeaderboard": "अभी तक किसी सदस्य ने XP नहीं अर्जित किया।",
   "toast": {
     "saved": "लेवलिंग सेटिंग्स सहेजी गईं",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}घं {{minutes}}मि",
     "voiceTimeMinutesOnly": "{{minutes}}मि"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "क्या आप सुनिश्चित हैं कि आप इस रोल पुरस्कार को हटाना चाहते हैं? यह कार्रवाई पूर्ववत नहीं की जा सकती।",
+  "confirmRemoveMultiplier": "क्या आप सुनिश्चित हैं कि आप इस XP गुणक को हटाना चाहते हैं? यह कार्रवाई पूर्ववत नहीं की जा सकती।"
 }

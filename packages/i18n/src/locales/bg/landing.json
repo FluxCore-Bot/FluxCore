@@ -1,7 +1,7 @@
 {
   "hero": {
     "titleLine1": "Всичко в едно",
-    "titleLine2": "Discord Bot Framework",
+    "titleLine2": "Платформа за Discord ботове",
     "subtitle": "Модериране, билети, нива, автоматизация и още. Един бот и едно табло за целия ви сървър."
   },
   "cta": {
@@ -76,11 +76,7 @@
     "brand": "FluxCore",
     "copyright": "© {{year}} FluxCore",
     "links": {
-      "documentation": "Документация",
-      "support": "Поддръжка",
-      "privacy": "Политика за поверителност",
-      "api": "API",
-      "github": "GitHub"
+      "documentation": "Документация"
     }
   }
 }

@@ -3,8 +3,7 @@
   "subtitle": "Kör utlottningar med anpassningsbar varaktighet, deltagandekrav och vinnarval.",
   "stats": {
     "activeGiveaways": "Aktiva utlottningar",
-    "pastGiveaways": "Avslutade utlottningar",
-    "totalEntries": "Totalt antal deltagare"
+    "pastGiveaways": "Avslutade utlottningar"
   },
   "table": {
     "prize": "Pris",
@@ -30,8 +29,7 @@
     "winnersCount": "Antal vinnare",
     "duration": "Varaktighet",
     "channel": "Kanal",
-    "requiredRole": "Obligatorisk roll",
-    "description": "Beskrivning"
+    "requiredRole": "Obligatorisk roll"
   },
   "toast": {
     "created": "Utlottning skapad",

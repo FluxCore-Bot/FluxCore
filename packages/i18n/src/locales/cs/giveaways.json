@@ -3,8 +3,7 @@
   "subtitle": "Pořádejte soutěže s nastavitelnou dobou trvání, podmínkami účasti a výběrem vítězů.",
   "stats": {
     "activeGiveaways": "Aktivní soutěže",
-    "pastGiveaways": "Ukončené soutěže",
-    "totalEntries": "Celkem účastníků"
+    "pastGiveaways": "Ukončené soutěže"
   },
   "table": {
     "prize": "Cena",
@@ -30,8 +29,7 @@
     "winnersCount": "Počet vítězů",
     "duration": "Doba trvání",
     "channel": "Kanál",
-    "requiredRole": "Požadovaná role",
-    "description": "Popis"
+    "requiredRole": "Požadovaná role"
   },
   "toast": {
     "created": "Soutěž vytvořena",

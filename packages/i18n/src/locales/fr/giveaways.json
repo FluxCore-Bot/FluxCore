@@ -3,8 +3,7 @@
   "subtitle": "Organisez des concours avec une duree, des conditions de participation et une selection de gagnants personnalisables.",
   "stats": {
     "activeGiveaways": "Concours actifs",
-    "pastGiveaways": "Concours termines",
-    "totalEntries": "Total des participations"
+    "pastGiveaways": "Concours termines"
   },
   "table": {
     "prize": "Prix",
@@ -30,8 +29,7 @@
     "winnersCount": "Nombre de gagnants",
     "duration": "Duree",
     "channel": "Salon",
-    "requiredRole": "Role requis",
-    "description": "Description"
+    "requiredRole": "Role requis"
   },
   "toast": {
     "created": "Concours cree",

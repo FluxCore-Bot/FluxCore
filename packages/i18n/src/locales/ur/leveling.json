@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "درجہ",
-    "userId": "صارف ID",
     "level": "لیول",
     "xp": "تجربہ پوائنٹس",
     "messages": "پیغامات",
@@ -42,44 +41,27 @@
     "announceDestDM": "براہِ راست پیغام",
     "announceMessage": "اعلان کا پیغام",
     "announceMessagePlaceholder": "{user} نے ابھی **لیول {level}** حاصل کیا!",
-    "announceMessageVars": "ویری ایبلز: {user}، {level}، {username}",
     "announceDestChannel": "ایک مخصوص چینل"
   },
   "roleRewards": {
-    "title": "رول انعامات",
     "description": "جب ممبران مخصوص لیولز تک پہنچیں تو خودکار طور پر رولز تفویض کریں۔",
     "addReward": "انعام شامل کریں",
     "addRewardTitle": "رول انعام شامل کریں",
     "level": "لیول",
     "levelPrefix": "لیول {{level}}",
-    "roleId": "رول ID",
     "levelPlaceholder": "مثلاً 5",
-    "rolePlaceholder": "مثلاً 123456789",
-    "removeReward": "ہٹائیں",
     "noRewards": "کوئی رول انعام ترتیب نہیں دیا گیا۔"
   },
   "exclusions": {
     "title": "تجربہ پوائنٹس مستثنیات",
-    "description": "وہ چینلز اور رولز جو تجربہ پوائنٹس نہیں کماتے۔",
-    "noXpChannels": "بغیر تجربہ پوائنٹس چینلز (کاما سے الگ شدہ IDs)",
-    "noXpChannelsPlaceholder": "مثلاً 123456789، 987654321",
-    "noXpRoles": "بغیر تجربہ پوائنٹس رولز (کاما سے الگ شدہ IDs)",
-    "noXpRolesPlaceholder": "مثلاً 123456789، 987654321",
-    "save": "مستثنیات محفوظ کریں"
+    "description": "وہ چینلز اور رولز جو تجربہ پوائنٹس نہیں کماتے۔"
   },
   "multipliers": {
-    "title": "تجربہ پوائنٹس ملٹی پلائرز",
     "description": "فی چینل یا رول تجربہ پوائنٹس ملٹی پلائرز مقرر کریں۔ 2 کا ملٹی پلائر کمائے گئے تجربہ پوائنٹس کو دُگنا کر دیتا ہے۔",
-    "channelMultipliers": "چینل ملٹی پلائرز",
-    "roleMultipliers": "رول ملٹی پلائرز",
-    "channelId": "چینل ID",
-    "roleId": "رول ID",
     "multiplier": "ملٹی پلائر",
     "type": "قسم",
     "typeChannel": "چینل",
     "typeRole": "رول",
-    "id": "ID",
-    "idPlaceholder": "چینل یا رول ID",
     "value": "ملٹی پلائر",
     "valuePlaceholder": "مثلاً 2",
     "add": "ملٹی پلائر شامل کریں",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "پچھلا",
-    "next": "اگلا",
-    "pageInfo": "صفحہ {{page}} از {{totalPages}} ({{total}} کل)"
+    "next": "اگلا"
   },
   "loading": "لیڈر بورڈ لوڈ ہو رہا ہے...",
-  "loadingGeneric": "لوڈ ہو رہا ہے...",
   "emptyLeaderboard": "ابھی تک کسی ممبر نے تجربہ پوائنٹس نہیں کمائے۔",
   "toast": {
     "saved": "لیولنگ ترتیبات محفوظ ہو گئیں",

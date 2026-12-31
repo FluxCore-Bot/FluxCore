@@ -27,11 +27,6 @@
       "success": "نجاح",
       "failed": "فشل"
     },
-    "pagination": {
-      "showing": "عرض {{from}} إلى {{to}} من {{total}} نتيجة",
-      "previous": "السابق",
-      "next": "التالي"
-    },
     "empty": {
       "title": "لم يتم العثور على سجلات",
       "description": "ستظهر سجلات تنفيذ القواعد هنا بمجرد بدء تشغيل قواعد الأتمتة."
@@ -41,7 +36,6 @@
     "title": "متصفح سجل الأحداث",
     "filter": {
       "allCategories": "جميع الفئات",
-      "byUserId": "تصفية حسب معرف المستخدم...",
       "entries": "{{count}} مدخلات"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "المنفذ",
       "details": "التفاصيل"
     },
-    "pagination": {
-      "page": "الصفحة {{page}} من {{total}} ({{count}} إجمالي)",
-      "previous": "السابق",
-      "next": "التالي"
-    },
     "empty": {
       "title": "لم يتم العثور على سجلات أحداث",
       "description": "ستظهر سجلات الأحداث هنا بمجرد تهيئة التسجيل وبدء وقوع الأحداث."
     },
     "config": {
-      "selectChannel": "اختر قناة السجل",
-      "moreEvents_one": "+{{count}} آخر",
-      "moreEvents_other": "+{{count}} أخرى"
+      "selectChannel": "اختر قناة السجل"
     },
     "details": {
       "before": "قبل",
       "after": "بعد",
       "rolesAdded": "الأدوار المضافة",
       "rolesRemoved": "الأدوار المزالة"
+    },
+    "types": {
+      "messageDelete": "حذف رسالة",
+      "messageUpdate": "تعديل رسالة",
+      "messageBulkDelete": "حذف رسائل بالجملة",
+      "messagePin": "تثبيت رسالة",
+      "messageUnpin": "إلغاء تثبيت رسالة",
+      "memberJoin": "انضمام عضو",
+      "memberLeave": "مغادرة عضو",
+      "memberBan": "حظر عضو",
+      "memberUnban": "رفع حظر عضو",
+      "memberKick": "طرد عضو",
+      "memberNicknameChange": "تغيير الاسم المستعار",
+      "memberRoleChange": "تغيير أدوار عضو",
+      "voiceJoin": "دخول قناة صوتية",
+      "voiceLeave": "مغادرة قناة صوتية",
+      "voiceSwitch": "الانتقال إلى قناة صوتية أخرى",
+      "voiceMute": "كتم الصوت أو إلغاء كتمه في قناة صوتية",
+      "voiceDeafen": "تعطيل السماع أو إعادته في قناة صوتية",
+      "channelCreate": "إنشاء قناة",
+      "channelDelete": "حذف قناة",
+      "channelUpdate": "تعديل قناة",
+      "roleCreate": "إنشاء دور",
+      "roleDelete": "حذف دور",
+      "roleUpdate": "تعديل دور",
+      "serverUpdate": "تغيير إعدادات السيرفر",
+      "emojiUpdate": "تغيير رمز تعبيري",
+      "modWarn": "توجيه تحذير",
+      "modKick": "طرد من مشرف",
+      "modBan": "حظر من مشرف",
+      "modTempban": "حظر مؤقت من مشرف",
+      "modTimeout": "إسكات من مشرف",
+      "modSoftban": "حظر ناعم من مشرف",
+      "modTempbanLiftFailed": "تعذّر رفع حظر مؤقت"
     }
   }
 }

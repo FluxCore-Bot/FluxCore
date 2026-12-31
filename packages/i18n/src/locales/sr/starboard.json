@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "Konfiguracija Starboarda",
-    "description": "Konfigurisi kada i gde se objavljuju poruke sa zvezdama.",
     "channelId": "Starboard kanal",
     "channelIdDesc": "Kanal u koji se objavljuju poruke sa zvezdama.",
     "starEmoji": "Emotikon zvezdice",
@@ -27,7 +26,7 @@
       "stars": "Zvezdice",
       "channel": "Kanal",
       "date": "Datum",
-      "author": "Author"
+      "author": "Autor"
     },
     "noMessages": "Nema poruka sa zvezdama."
   },

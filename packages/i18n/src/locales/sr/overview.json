@@ -7,28 +7,19 @@
     "executions": "Izvrsavanja",
     "successRate": "Stopa uspesnosti"
   },
-  "errorsInLast24h": "{{count}} greska u poslednjih 24h",
-  "errorsInLast24h_other": "{{count}} gresaka u poslednjih 24h",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "Nedavna aktivnost",
+    "viewAllLogs": "Prikaži sve zapise",
+    "empty": "Još nema zabeležene aktivnosti"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "Najčešći događaji",
+    "empty": "Još nema podataka o događajima"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "Trend izvršavanja",
+    "success": "Uspešno",
+    "errors": "Greške"
   },
   "attention": {
     "title": "Zahteva pažnju",

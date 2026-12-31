@@ -13,9 +13,6 @@
     "enableTitle": "権限システムを有効にしますか？",
     "enableDesc": "サーバーの所有者以外は、ダッシュボードのロールで許可された範囲だけにアクセスできます。ロールのない人は、付与されるまでアクセスできなくなります。"
   },
-  "warning": {
-    "disabled": "権限システムが無効です。現在、すべてのダッシュボード管理者がフルアクセスできます。上のボタンで有効にすると、きめ細かい権限が適用されます。"
-  },
   "tabs": {
     "roles": "ロール",
     "auditLog": "監査ログ"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "ダッシュボードロール",
     "empty": "ロールはまだ作成されていません。",
-    "selectHint": "ロールを選択して編集するか、新しいロールを作成してください。",
     "default": "デフォルト",
-    "name": "名前",
-    "members": "メンバー",
-    "permissions": "権限",
-    "edit": "編集",
     "delete": "削除"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "「{{name}}」ロールを作成しました"
   },
   "roleEditor": {
-    "memberCount": "{{count}}人のメンバー",
-    "memberCount_plural": "{{count}}人のメンバー",
     "name": "ロール名",
     "color": "色",
     "defaultRole": "デフォルトロール",
     "permissions": "権限",
     "allBadge": "すべて",
-    "discordRoles": "Discordロール",
     "permissionLabel": "{{resource}}{{action}}",
     "registryError": "権限リストを読み込めませんでした。ページを更新してください。",
     "registryEmpty": "割り当てられる権限はまだありません。",
@@ -63,14 +52,6 @@
       "assignedBy": "{{date}}に{{name}}が追加しました",
       "removeAria": "このロールから{{name}}を削除"
     }
-  },
-  "roleForm": {
-    "name": "ロール名",
-    "discordRoles": "Discordロール",
-    "permissions": "権限",
-    "create": "ロールを作成",
-    "update": "ロールを更新",
-    "cancel": "キャンセル"
   },
   "createDialog": {
     "title": "ダッシュボードロールを作成",
@@ -151,19 +132,12 @@
   },
   "confirm": {
     "deleteTitle": "ロール「{{name}}」を削除しますか？",
-    "deleteMessage": "このロールを削除し、すべてのメンバーの割り当てを解除します。この操作は取り消せません。",
-    "deleteRole": "このロールを削除してもよろしいですか？メンバーは割り当てられた権限を失います。"
-  },
-  "saveButton": {
-    "saving": "保存中...",
-    "save": "変更を保存"
+    "deleteMessage": "このロールを削除し、すべてのメンバーの割り当てを解除します。この操作は取り消せません。"
   },
   "deleteButton": {
-    "deleting": "削除中...",
     "delete": "削除"
   },
   "createButton": {
-    "creating": "作成中...",
     "create": "作成"
   },
   "loading": "権限を読み込み中...",

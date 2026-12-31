@@ -3,8 +3,7 @@
   "subtitle": "Jarraitu eta kudeatu kideen abisuak eskalada automatikoarekin.",
   "stats": {
     "totalWarnings": "Abisu Guztiak",
-    "escalationRules": "Eskalada Arauak",
-    "dmOnWarn": "DM Abisuan"
+    "escalationRules": "Eskalada Arauak"
   },
   "tabs": {
     "warnings": "Abisu Erregistroa",
@@ -18,7 +17,6 @@
     "reason": "Arrazoia",
     "date": "Data"
   },
-  "filter": {},
   "pagination": {
     "previous": "Aurrekoa",
     "next": "Hurrengoa",
@@ -63,9 +61,8 @@
     "requireReason": "Arrazoia Beharrezkoa",
     "requireReasonDesc": "Moderatzaileek arrazoia eman behar dute abisua ematean."
   },
-  "noWarningsDesc": "No warnings have been issued yet",
-  "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "noWarningsDesc": "Oraindik ez da abisurik eman",
+  "confirmDelete": "Ziur zaude elementu hau ezabatu nahi duzula? Ekintza hau ezin da desegin.",
   "deleteTitle": "#{{id}} abisua ezabatu?",
   "deleteAll": "Ezabatu {{total}} abisuak",
   "deleteAllTitle": "{{name}} kidearen {{total}} abisuak ezabatu?",

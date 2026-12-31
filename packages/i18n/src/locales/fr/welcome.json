@@ -1,7 +1,6 @@
 {
   "title": "Bienvenue et adieu",
   "subtitle": "Configurez les messages de bienvenue et d'adieu, les images et les roles automatiques.",
-  "loadingSubtitle": "Configurez les messages de bienvenue et d'adieu pour votre serveur.",
   "tabs": {
     "welcome": "Bienvenue",
     "welcomeImage": "Image de bienvenue",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "Message de bienvenue",
     "description": "Envoyez un embed personnalise lorsqu'un nouveau membre rejoint.",
-    "channelLabel": "ID du salon de bienvenue",
-    "channelPlaceholder": "ID du salon...",
     "embedBuilder": "Editeur d'embed"
   },
   "welcomeImage": {
     "title": "Image de bienvenue",
-    "description": "Generez une carte image personnalisee avec l'avatar du membre lorsqu'il rejoint.",
-    "disabled": "Activez le bouton ci-dessus pour configurer les images de bienvenue."
+    "description": "Generez une carte image personnalisee avec l'avatar du membre lorsqu'il rejoint."
   },
   "farewell": {
     "title": "Message d'adieu",
-    "description": "Envoyez un message lorsqu'un membre quitte le serveur.",
-    "channelLabel": "ID du salon d'adieu",
-    "channelPlaceholder": "ID du salon..."
+    "description": "Envoyez un message lorsqu'un membre quitte le serveur."
   },
   "farewellImage": {
     "title": "Image d'adieu",
-    "description": "Generez une carte d'adieu personnalisee lorsqu'un membre quitte.",
-    "disabled": "Activez le bouton ci-dessus pour configurer les images d'adieu."
+    "description": "Generez une carte d'adieu personnalisee lorsqu'un membre quitte."
   },
   "dm": {
     "title": "MP de bienvenue",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "Role automatique",
-    "description": "Attribuez automatiquement des roles aux nouveaux membres lorsqu'ils rejoignent. Les bots sont exclus. Le bot doit avoir un role superieur aux roles listes ici.",
-    "label": "IDs des roles (separes par des virgules)",
-    "placeholder": "123456789, 987654321"
+    "description": "Attribuez automatiquement des roles aux nouveaux membres lorsqu'ils rejoignent. Les bots sont exclus. Le bot doit avoir un role superieur aux roles listes ici."
   },
   "embed": {
     "title": "Titre",
@@ -54,16 +45,6 @@
     "titlePlaceholder": "Bienvenue sur {server} !",
     "descriptionPlaceholder": "Salut {user}, bienvenue sur **{server}** ! Tu es le membre n°{membercount}.",
     "footerPlaceholder": "Texte du pied de page..."
-  },
-  "saveChanges": "Enregistrer les modifications",
-  "saving": "Enregistrement...",
-  "sendTest": "Envoyer un message test",
-  "sending": "Envoi...",
-  "toast": {
-    "saved": "Configuration de bienvenue enregistree",
-    "saveFailed": "Echec de l'enregistrement de la configuration",
-    "testSent": "Message de test envoye",
-    "testFailed": "Echec de l'envoi du message de test"
   },
   "defaults": {
     "welcomeSubtitle": "Bienvenue sur {server} !",
@@ -80,9 +61,13 @@
   },
   "imageEditor": {
     "livePreview": "Aperçu en direct",
-    "previewAlt": "Aperçu de l'image {{type}}",
     "generatingPreview": "Génération de l'aperçu...",
     "previewPlaceholder": "L'aperçu apparaîtra ici",
+    "previewFailedHint": "Échec du rendu de l'aperçu. Essayez d'actualiser ou de changer de mode.",
+    "clientMode": "Instantané",
+    "serverMode": "Serveur",
+    "switchToServer": "Passer à l'aperçu serveur",
+    "switchToClient": "Passer à l'aperçu instantané",
     "template": "Modèle",
     "background": {
       "title": "Arrière-plan",
@@ -148,10 +133,21 @@
       "uploadFailed": "Échec du téléversement de l'arrière-plan",
       "previewFailed": "Échec de la génération de l'aperçu"
     },
-    "previewFailedHint": "Échec du rendu de l'aperçu. Essayez d'actualiser ou de changer de mode.",
-    "clientMode": "Instantané",
-    "serverMode": "Serveur",
-    "switchToServer": "Passer à l'aperçu serveur",
-    "switchToClient": "Passer à l'aperçu instantané"
+    "templates": {
+      "aurora": "Dégradés oniriques et lueur douce. Éthéré et plein d'atmosphère.",
+      "elegant": "Mise en page raffinée, bordures fines et séparateurs discrets. Haut de gamme et sophistiqué.",
+      "horizon": "Format paysage avec l'avatar à gauche et le texte à droite. Moderne et équilibré.",
+      "minimal": "Très épuré, avec un petit avatar et un texte compact. Met l'arrière-plan en valeur.",
+      "neon": "D'inspiration cyberpunk, avec des touches de néon et des effets de lueur. Conçu pour les serveurs de jeux.",
+      "starter": "Mise en page classique et centrée. Sobre et universel, il convient à tous les serveurs."
+    }
+  },
+  "sendTest": "Envoyer un message test",
+  "sending": "Envoi...",
+  "toast": {
+    "saved": "Configuration de bienvenue enregistree",
+    "saveFailed": "Echec de l'enregistrement de la configuration",
+    "testSent": "Message de test envoye",
+    "testFailed": "Echec de l'envoi du message de test"
   }
 }

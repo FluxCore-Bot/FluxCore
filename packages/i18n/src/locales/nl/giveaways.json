@@ -3,8 +3,7 @@
   "subtitle": "Organiseer weggeefacties met aanpasbare duur, deelnamevereisten en winnaarselectie.",
   "stats": {
     "activeGiveaways": "Actieve weggeefacties",
-    "pastGiveaways": "Voorbije weggeefacties",
-    "totalEntries": "Totaal deelnames"
+    "pastGiveaways": "Voorbije weggeefacties"
   },
   "table": {
     "prize": "Prijs",
@@ -30,8 +29,7 @@
     "winnersCount": "Aantal winnaars",
     "duration": "Duur",
     "channel": "Kanaal",
-    "requiredRole": "Vereiste rol",
-    "description": "Beschrijving"
+    "requiredRole": "Vereiste rol"
   },
   "toast": {
     "created": "Weggeefactie aangemaakt",

@@ -27,11 +27,6 @@
       "success": "Успешно",
       "failed": "Ошибка"
     },
-    "pagination": {
-      "showing": "Показано {{from}}–{{to}} из {{total}} результатов",
-      "previous": "Назад",
-      "next": "Вперёд"
-    },
     "empty": {
       "title": "Логи не найдены",
       "description": "Логи выполнения правил появятся здесь после запуска правил автоматизации."
@@ -41,7 +36,6 @@
     "title": "Браузер журнала событий",
     "filter": {
       "allCategories": "Все категории",
-      "byUserId": "Фильтр по ID пользователя...",
       "entries": "{{count}} записей"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Исполнитель",
       "details": "Подробности"
     },
-    "pagination": {
-      "page": "Страница {{page}} из {{total}} (всего {{count}})",
-      "previous": "Назад",
-      "next": "Вперёд"
-    },
     "empty": {
       "title": "Журнал событий пуст",
       "description": "Журнал событий появится здесь после настройки логирования и начала событий."
     },
     "config": {
-      "selectChannel": "Выберите канал логов",
-      "moreEvents_one": "+{{count}} ещё",
-      "moreEvents_other": "+{{count}} ещё"
+      "selectChannel": "Выберите канал логов"
     },
     "details": {
       "before": "До",
       "after": "После",
       "rolesAdded": "Добавленные роли",
       "rolesRemoved": "Удалённые роли"
+    },
+    "types": {
+      "messageDelete": "Сообщение удалено",
+      "messageUpdate": "Сообщение изменено",
+      "messageBulkDelete": "Сообщения удалены массово",
+      "messagePin": "Сообщение закреплено",
+      "messageUnpin": "Сообщение откреплено",
+      "memberJoin": "Участник присоединился",
+      "memberLeave": "Участник вышел",
+      "memberBan": "Участник забанен",
+      "memberUnban": "Участник разбанен",
+      "memberKick": "Участник кикнут",
+      "memberNicknameChange": "Никнейм изменён",
+      "memberRoleChange": "Роли участника изменены",
+      "voiceJoin": "Вход в голосовой канал",
+      "voiceLeave": "Выход из голосового канала",
+      "voiceSwitch": "Смена голосового канала",
+      "voiceMute": "Микрофон отключён или включён",
+      "voiceDeafen": "Звук отключён или включён",
+      "channelCreate": "Канал создан",
+      "channelDelete": "Канал удалён",
+      "channelUpdate": "Канал изменён",
+      "roleCreate": "Роль создана",
+      "roleDelete": "Роль удалена",
+      "roleUpdate": "Роль изменена",
+      "serverUpdate": "Настройки сервера изменены",
+      "emojiUpdate": "Эмодзи изменены",
+      "modWarn": "Предупреждение выдано",
+      "modKick": "Кик от модератора",
+      "modBan": "Бан от модератора",
+      "modTempban": "Временный бан от модератора",
+      "modTimeout": "Тайм-аут от модератора",
+      "modSoftban": "Софтбан от модератора",
+      "modTempbanLiftFailed": "Не удалось снять временный бан"
     }
   }
 }

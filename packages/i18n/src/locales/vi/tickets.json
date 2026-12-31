@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "Tiêu Đề Bảng",
     "channel": "Kênh",
-    "buttonLabel": "Nhãn Nút",
-    "welcomeMessage": "Tin Nhắn Chào Mừng",
     "category": "Danh Mục Phiếu",
     "create": "Tạo Bảng",
-    "edit": "Chỉnh Sửa Bảng",
     "deploy": "Triển Khai Bảng",
-    "openTicket": "Open Ticket"
+    "openTicket": "Mở Phiếu"
   },
   "settings": {
     "transcriptChannel": "Kênh Lưu Transcript",
     "transcriptChannelDesc": "Kênh nơi transcript phiếu được lưu khi đóng.",
     "maxTicketsPerUser": "Số Phiếu Tối Đa Mỗi Người",
     "maxTicketsPerUserDesc": "Số lượng phiếu đang mở tối đa mà một người dùng có thể có.",
-    "dmTranscript": "DM Transcript",
-    "dmTranscriptDesc": "Gửi bản sao transcript cho người tạo phiếu qua DM.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "Vai trò của đội ngũ hỗ trợ",
+    "namingFormatHint": "Biến: {number} (thêm số 0 ở đầu), {username}",
     "autoClose": "Tự động đóng sau (giờ)",
     "autoCloseDesc": "Đóng phiếu không có ai viết trong khoảng thời gian này. 0 để tắt.",
     "staffRolesDesc": "Có thể xem và nhận phiếu.",

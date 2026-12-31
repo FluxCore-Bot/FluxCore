@@ -7,28 +7,19 @@
     "executions": "การทำงาน",
     "successRate": "อัตราสำเร็จ"
   },
-  "errorsInLast24h": "{{count}} ข้อผิดพลาดใน 24 ชั่วโมงล่าสุด",
-  "errorsInLast24h_other": "{{count}} ข้อผิดพลาดใน 24 ชั่วโมงล่าสุด",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "กิจกรรมล่าสุด",
+    "viewAllLogs": "ดูบันทึกทั้งหมด",
+    "empty": "ยังไม่มีกิจกรรมที่บันทึกไว้"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "เหตุการณ์ที่เกิดบ่อยที่สุด",
+    "empty": "ยังไม่มีข้อมูลเหตุการณ์"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "แนวโน้มการทำงาน",
+    "success": "สำเร็จ",
+    "errors": "ข้อผิดพลาด"
   },
   "attention": {
     "title": "ต้องดูแล",

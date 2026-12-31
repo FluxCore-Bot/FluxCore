@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Posicao",
-    "userId": "ID do utilizador",
     "level": "Nivel",
     "xp": "XP",
     "messages": "Mensagens",
@@ -42,44 +41,27 @@
     "announceDestDM": "Mensagem direta",
     "announceMessage": "Mensagem de anuncio",
     "announceMessagePlaceholder": "{user} acabou de alcancar o **Nivel {level}**!",
-    "announceMessageVars": "Variaveis: {user}, {level}, {username}",
     "announceDestChannel": "Um canal específico"
   },
   "roleRewards": {
-    "title": "Recompensas de cargos",
     "description": "Atribuir cargos automaticamente quando os membros atingem certos niveis.",
     "addReward": "Adicionar recompensa",
     "addRewardTitle": "Adicionar recompensa de cargo",
     "level": "Nivel",
     "levelPrefix": "Nivel {{level}}",
-    "roleId": "ID do cargo",
     "levelPlaceholder": "ex. 5",
-    "rolePlaceholder": "ex. 123456789",
-    "removeReward": "Remover",
     "noRewards": "Nenhuma recompensa de cargo configurada."
   },
   "exclusions": {
     "title": "Exclusoes de XP",
-    "description": "Canais e cargos que nao ganham XP.",
-    "noXpChannels": "Canais sem XP (IDs separados por virgulas)",
-    "noXpChannelsPlaceholder": "ex. 123456789, 987654321",
-    "noXpRoles": "Cargos sem XP (IDs separados por virgulas)",
-    "noXpRolesPlaceholder": "ex. 123456789, 987654321",
-    "save": "Guardar exclusoes"
+    "description": "Canais e cargos que nao ganham XP."
   },
   "multipliers": {
-    "title": "Multiplicadores de XP",
     "description": "Defina multiplicadores de XP por canal ou cargo. Um multiplicador de 2 duplica o XP ganho.",
-    "channelMultipliers": "Multiplicadores de canal",
-    "roleMultipliers": "Multiplicadores de cargo",
-    "channelId": "ID do canal",
-    "roleId": "ID do cargo",
     "multiplier": "Multiplicador",
     "type": "Tipo",
     "typeChannel": "Canal",
     "typeRole": "Cargo",
-    "id": "ID",
-    "idPlaceholder": "ID do canal ou cargo",
     "value": "Multiplicador",
     "valuePlaceholder": "ex. 2",
     "add": "Adicionar multiplicador",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Anterior",
-    "next": "Seguinte",
-    "pageInfo": "Pagina {{page}} de {{totalPages}} ({{total}} no total)"
+    "next": "Seguinte"
   },
   "loading": "A carregar classificacao...",
-  "loadingGeneric": "A carregar...",
   "emptyLeaderboard": "Nenhum membro ganhou XP ainda.",
   "toast": {
     "saved": "Definicoes de niveis guardadas",

@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Rang",
-    "userId": "Gebruiker-ID",
     "level": "Vlak",
     "xp": "XP",
     "messages": "Boodskappe",
@@ -42,44 +41,27 @@
     "announceDestDM": "Direkte Boodskap",
     "announceMessage": "Aankondigingsboodskap",
     "announceMessagePlaceholder": "{user} het pas **Vlak {level}** bereik!",
-    "announceMessageVars": "Veranderlikes: {user}, {level}, {username}",
     "announceDestChannel": "'n Spesifieke kanaal"
   },
   "roleRewards": {
-    "title": "Rolbelonings",
     "description": "Ken outomaties rolle toe wanneer lede sekere vlakke bereik.",
     "addReward": "Voeg Beloning By",
     "addRewardTitle": "Voeg Rolbeloning By",
     "level": "Vlak",
     "levelPrefix": "Vlak {{level}}",
-    "roleId": "Rol-ID",
     "levelPlaceholder": "bv. 5",
-    "rolePlaceholder": "bv. 123456789",
-    "removeReward": "Verwyder",
     "noRewards": "Geen rolbelonings opgestel nie."
   },
   "exclusions": {
     "title": "XP-uitsluitings",
-    "description": "Kanale en rolle wat nie XP verdien nie.",
-    "noXpChannels": "Geen-XP-kanale (komma-geskeide ID's)",
-    "noXpChannelsPlaceholder": "bv. 123456789, 987654321",
-    "noXpRoles": "Geen-XP-rolle (komma-geskeide ID's)",
-    "noXpRolesPlaceholder": "bv. 123456789, 987654321",
-    "save": "Stoor Uitsluitings"
+    "description": "Kanale en rolle wat nie XP verdien nie."
   },
   "multipliers": {
-    "title": "XP-vermenigvuldigers",
     "description": "Stel XP-vermenigvuldigers per kanaal of rol in. 'n Vermenigvuldiger van 2 verdubbel die XP wat verdien word.",
-    "channelMultipliers": "Kanaalvermenigvuldigers",
-    "roleMultipliers": "Rolvermenigvuldigers",
-    "channelId": "Kanaal-ID",
-    "roleId": "Rol-ID",
     "multiplier": "Vermenigvuldiger",
     "type": "Tipe",
     "typeChannel": "Kanaal",
     "typeRole": "Rol",
-    "id": "ID",
-    "idPlaceholder": "Kanaal- of Rol-ID",
     "value": "Vermenigvuldiger",
     "valuePlaceholder": "bv. 2",
     "add": "Voeg Vermenigvuldiger By",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Vorige",
-    "next": "Volgende",
-    "pageInfo": "Bladsy {{page}} van {{totalPages}} ({{total}} totaal)"
+    "next": "Volgende"
   },
   "loading": "Laai ranglys...",
-  "loadingGeneric": "Laai...",
   "emptyLeaderboard": "Nog geen lede het XP verdien nie.",
   "toast": {
     "saved": "Vlakinstellings gestoor",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}u {{minutes}}m",
     "voiceTimeMinutesOnly": "{{minutes}}m"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Is jy seker jy wil hierdie rolbeloning verwyder? Hierdie aksie kan nie ongedaan gemaak word nie.",
+  "confirmRemoveMultiplier": "Is jy seker jy wil hierdie XP-vermenigvuldiger verwyder? Hierdie aksie kan nie ongedaan gemaak word nie."
 }

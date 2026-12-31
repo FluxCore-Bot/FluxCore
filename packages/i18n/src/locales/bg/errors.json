@@ -1,25 +1,16 @@
 {
   "auth": {
     "notAuthenticated": "Не сте удостоверени",
-    "sessionExpired": "Сесията е изтекла",
-    "missingCode": "Липсва параметър код",
-    "tokenExchangeFailed": "Размяната на токена е неуспешна",
-    "failedToFetchUser": "Неуспешно извличане на потребителска информация"
+    "sessionExpired": "Сесията е изтекла"
   },
   "permissions": {
     "noGuildPermission": "Нямате разрешение за този сървър",
     "botNotInGuild": "Ботът не е в този сървър",
     "insufficientPermissions": "Недостатъчни разрешения",
-    "permissionsNotResolved": "Разрешенията не са определени",
-    "requiresPermission": "Това действие изисква разрешението \"{{permission}}\""
+    "permissionsNotResolved": "Разрешенията не са определени"
   },
   "validation": {
-    "invalidInput": "Невалиден вход",
-    "missingField": "Липсва задължително поле: {{field}}",
     "invalidFormat": "Невалиден формат за {{field}}",
-    "tooLong": "{{field}} надвишава максималната дължина от {{max}} символа",
-    "tooShort": "{{field}} трябва да бъде поне {{min}} символа",
-    "outOfRange": "{{field}} трябва да е между {{min}} и {{max}}",
     "emptyMessage": "Първо напишете нещо. Празно съобщение не може да се изпрати."
   },
   "resources": {
@@ -31,12 +22,7 @@
     "deleteFailed": "Неуспешно изтриване на {{resource}}"
   },
   "server": {
-    "internalError": "Вътрешна грешка на сървъра",
-    "serviceUnavailable": "Услугата е временно недостъпна",
     "rateLimited": "Твърде много заявки. Моля, опитайте отново по-късно."
-  },
-  "csrf": {
-    "invalidToken": "Невалиден или липсващ CSRF токен"
   },
   "bot": {
     "unreachable": "Ботът не отговори. Проверете в Discord и опитайте отново.",

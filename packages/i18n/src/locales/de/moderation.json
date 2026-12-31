@@ -1,15 +1,15 @@
 {
   "title": "Moderation",
-  "subtitle": "Moderationsfaelle anzeigen und verwalten, Bestrafungseinstellungen konfigurieren.",
+  "subtitle": "Moderationsfälle anzeigen und verwalten, Bestrafungseinstellungen konfigurieren.",
   "stats": {
-    "totalCases": "Faelle gesamt",
+    "totalCases": "Fälle gesamt",
     "activeTempbans": "Aktive Tempbans",
     "last24h": "Letzte 24h"
   },
-  "cases": "Faelle",
+  "cases": "Fälle",
   "actions": {
     "ban": "Bannen",
-    "tempban": "Tempban",
+    "tempban": "Temporär bannen",
     "kick": "Kicken",
     "timeout": "Timeout",
     "softban": "Softban",
@@ -23,7 +23,7 @@
     "moderator": "Moderator",
     "reason": "Grund",
     "date": "Datum",
-    "noCases": "Keine Faelle gefunden.",
+    "noCases": "Keine Fälle gefunden.",
     "noReason": "Kein Grund",
     "noCasesDesc": "Keine Moderationsfälle entsprechen deinen Filtern",
     "controls": "Fallaktionen"
@@ -40,12 +40,12 @@
     "from": "Von"
   },
   "pagination": {
-    "previous": "Zurueck",
+    "previous": "Zurück",
     "next": "Weiter",
     "page": "Seite {{page}} von {{total}}"
   },
   "editDialog": {
-    "title": "Grund fuer Fall #{{id}} bearbeiten",
+    "title": "Grund für Fall #{{id}} bearbeiten",
     "placeholder": "Neuen Grund eingeben...",
     "saving": "Speichern...",
     "required": "Geben Sie einen Grund ein.",
@@ -53,7 +53,7 @@
     "restored": "Ihre nicht gespeicherten Änderungen wurden wiederhergestellt."
   },
   "editReason": "Grund bearbeiten",
-  "deleteCase": "Fall loeschen",
+  "deleteCase": "Fall löschen",
   "settings": {
     "title": "Einstellungen",
     "dmOnPunishment": "DM bei Bestrafung",

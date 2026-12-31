@@ -7,28 +7,19 @@
     "executions": "Execucións",
     "successRate": "Taxa de Éxito"
   },
-  "errorsInLast24h": "{{count}} erro nas últimas 24h",
-  "errorsInLast24h_other": "{{count}} erros nas últimas 24h",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "Actividade recente",
+    "viewAllLogs": "Ver todos os rexistros",
+    "empty": "Aínda non hai actividade rexistrada"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "Eventos principais",
+    "empty": "Aínda non hai datos de eventos"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "Tendencia das execucións",
+    "success": "Éxito",
+    "errors": "Erros"
   },
   "attention": {
     "title": "Require atención",

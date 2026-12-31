@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Rang",
-    "userId": "ID utilisateur",
     "level": "Niveau",
     "xp": "XP",
     "messages": "Messages",
@@ -42,44 +41,27 @@
     "announceDestDM": "Message prive",
     "announceMessage": "Message d'annonce",
     "announceMessagePlaceholder": "{user} vient d'atteindre le **Niveau {level}** !",
-    "announceMessageVars": "Variables : {user}, {level}, {username}",
     "announceDestChannel": "Un salon précis"
   },
   "roleRewards": {
-    "title": "Recompenses de roles",
     "description": "Attribuez automatiquement des roles lorsque les membres atteignent certains niveaux.",
     "addReward": "Ajouter une recompense",
     "addRewardTitle": "Ajouter une recompense de role",
     "level": "Niveau",
     "levelPrefix": "Niveau {{level}}",
-    "roleId": "ID du role",
     "levelPlaceholder": "ex. 5",
-    "rolePlaceholder": "ex. 123456789",
-    "removeReward": "Supprimer",
     "noRewards": "Aucune recompense de role configuree."
   },
   "exclusions": {
     "title": "Exclusions d'XP",
-    "description": "Salons et roles qui ne gagnent pas d'XP.",
-    "noXpChannels": "Salons sans XP (IDs separes par des virgules)",
-    "noXpChannelsPlaceholder": "ex. 123456789, 987654321",
-    "noXpRoles": "Roles sans XP (IDs separes par des virgules)",
-    "noXpRolesPlaceholder": "ex. 123456789, 987654321",
-    "save": "Enregistrer les exclusions"
+    "description": "Salons et roles qui ne gagnent pas d'XP."
   },
   "multipliers": {
-    "title": "Multiplicateurs d'XP",
     "description": "Definissez des multiplicateurs d'XP par salon ou par role. Un multiplicateur de 2 double l'XP gagnee.",
-    "channelMultipliers": "Multiplicateurs de salons",
-    "roleMultipliers": "Multiplicateurs de roles",
-    "channelId": "ID du salon",
-    "roleId": "ID du role",
     "multiplier": "Multiplicateur",
     "type": "Type",
     "typeChannel": "Salon",
-    "typeRole": "Role",
-    "id": "ID",
-    "idPlaceholder": "ID du salon ou du role",
+    "typeRole": "Rôle",
     "value": "Multiplicateur",
     "valuePlaceholder": "ex. 2",
     "add": "Ajouter un multiplicateur",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Precedent",
-    "next": "Suivant",
-    "pageInfo": "Page {{page}} sur {{totalPages}} ({{total}} au total)"
+    "next": "Suivant"
   },
   "loading": "Chargement du classement...",
-  "loadingGeneric": "Chargement...",
   "emptyLeaderboard": "Aucun membre n'a encore gagne d'XP.",
   "toast": {
     "saved": "Parametres de niveaux enregistres",

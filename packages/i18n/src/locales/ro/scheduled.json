@@ -3,8 +3,7 @@
   "subtitle": "Creează mesaje auto-postate recurente pe programe configurabile.",
   "stats": {
     "totalMessages": "Total Mesaje",
-    "active": "Active",
-    "inactive": "Inactive"
+    "active": "Active"
   },
   "table": {
     "name": "Nume",

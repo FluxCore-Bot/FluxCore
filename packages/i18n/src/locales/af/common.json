@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "FluxCore-kontrolepaneel"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Bediener"
   },
   "actions": {
-    "undo": "Ontdoen",
     "save": "Stoor",
     "cancel": "Kanselleer",
     "delete": "Verwyder",
@@ -58,21 +56,18 @@
     "submit": "Dien In",
     "loading": "Laai...",
     "retry": "Probeer Weer",
+    "undo": "Ontdoen",
     "openInDiscord": "Maak oop in Discord"
   },
   "labels": {
     "enabled": "Geaktiveer",
     "disabled": "Gedeaktiveer",
     "active": "Aktief",
-    "inactive": "Onaktief",
     "none": "Geen",
     "all": "Almal",
-    "custom": "Pasgemaak",
-    "default": "Verstek",
     "required": "Verpligtend",
     "optional": "Opsioneel",
     "name": "Naam",
-    "description": "Beskrywing",
     "type": "Tipe",
     "status": "Status",
     "channel": "Kanaal",
@@ -80,35 +75,32 @@
     "role": "Rol",
     "roles": "Rolle",
     "member": "Lid",
-    "users": "Gebruikers",
-    "conditions": "Voorwaardes",
     "duration": "Duur",
     "reason": "Rede",
     "language": "Taal",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Opsies"
   },
   "form": {
     "selectChannel": "Kies kanaal...",
     "selectRole": "Kies rol...",
     "select": "Kies...",
+    "search": "Soek...",
+    "noResults": "Geen resultate nie",
     "saving": "Stoor...",
-    "saveSettings": "Stoor Instellings",
-    "previous": "Vorige",
-    "next": "Volgende",
     "invalidJson": "Nie geldige JSON nie — 'n objek van tekswaardes word verwag",
     "fieldRequired": "{{field}} is verpligtend",
+    "removeItem": "Verwyder {{label}}",
+    "selectedCount_one": "{{count}} gekies",
+    "selectedCount_other": "{{count}} gekies",
+    "loading": "Laai...",
     "numberRange": "Voer 'n getal van {{min}} tot {{max}} in."
   },
   "pagination": {
     "previous": "Vorige",
     "next": "Volgende",
-    "page": "Bladsy {{page}} van {{total}}",
-    "showing": "Wys {{from}}–{{to}} van {{total}} resultate",
-    "showingPage": "Bladsy {{page}} van {{total}} ({{count}} totaal)"
+    "page": "Bladsy {{page}} van {{total}}"
   },
   "header": {
-    "settings": "Instellings",
     "logout": "Teken Uit",
     "toggleSidebar": "Wissel sybalk",
     "refreshData": "Verfris Discord-data"
@@ -120,64 +112,58 @@
   },
   "empty": {
     "noData": "Geen data beskikbaar nie",
-    "noResults": "Geen resultate gevind nie",
-    "noItems": "Nog geen items nie"
+    "noResults": "Geen resultate gevind nie"
   },
   "time": {
-    "seconds": "sekondes",
     "minutes": "minute",
     "hours": "ure",
     "days": "dae",
-    "ago": "{{time}} gelede",
-    "in": "oor {{time}}",
-    "weeks": "weeks"
+    "weeks": "weke"
   },
   "confirm": {
-    "title": "Is jy seker?",
     "deleteTitle": "Bevestig verwydering",
     "deleteMessage": "Hierdie aksie kan nie ongedaan gemaak word nie.",
-    "unsavedChanges": "Jy het ongestoorde veranderinge. Is jy seker jy wil weggaan?"
+    "unsavedChanges": "Jy het veranderinge wat nie gestoor is nie. Is jy seker jy wil weggaan?"
   },
   "accessibility": {
     "skipToContent": "Spring na hoofinhoud",
-    "loading": "Laai inhoud",
-    "loaded": "Inhoud gelaai",
     "error": "'n Fout het voorgekom",
-    "menuOpen": "Kieslys is oop",
-    "menuClosed": "Kieslys is gesluit"
+    "notifications": "Kennisgewings"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Soek tale...",
+    "noResults": "Geen taal gevind nie"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Voeg veranderlike in",
+    "search": "Soek veranderlikes…",
+    "noMatches": "Geen passings nie",
+    "unknown": "Onbekende veranderlike {{token}}",
+    "didYouMean": "het jy {{suggestion}} bedoel?",
+    "results_one": "{{count}} veranderlike beskikbaar",
+    "results_other": "{{count}} veranderlikes beskikbaar",
+    "hintSr": "Tik 'n oopkrulhakie om deur die beskikbare veranderlikes te blaai",
+    "errorsLabel": "Foute met veranderlikes"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Noem die gebruiker",
+    "userTag": "Die gebruiker se etiket (bv. naam#0001)",
+    "userName": "Die gebruiker se gebruikernaam",
+    "userId": "Die gebruiker se ID",
+    "userAvatar": "Die URL van die gebruiker se avatar",
+    "server": "Die bediener se naam",
+    "serverId": "Die bediener se ID",
+    "memberCount": "Die aantal lede op die bediener",
+    "serverIcon": "Die URL van die bediener se ikoon",
+    "level": "Die vlak wat die lid bereik het",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "Noem die gebruiker wat die opdrag geaktiveer het",
+      "username": "Vertoonnaam van die gebruiker",
+      "userId": "Gebruiker-ID",
+      "server": "Bedienernaam",
+      "channel": "Kanaalvermelding",
+      "channelName": "Kanaalnaam",
+      "memberCount": "Aantal lede op die bediener"
     }
   },
   "palette": {

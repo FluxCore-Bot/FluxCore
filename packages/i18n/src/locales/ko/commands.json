@@ -18,7 +18,7 @@
     "status": "상태"
   },
   "triggerTypes": {
-    "command": "!command",
+    "command": "!명령어",
     "keyword": "키워드",
     "startsWith": "시작 문자",
     "regex": "정규식",
@@ -37,9 +37,7 @@
     "response": "응답",
     "message": "메시지",
     "embedTitle": "임베드 제목",
-    "embedDescription": "임베드 설명",
-    "color": "색상",
-    "footer": "푸터"
+    "embedDescription": "임베드 설명"
   },
   "options": {
     "cooldown": "쿨다운 (초)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "제한",
     "allowedChannels": "허용 채널 (비어 있으면 = 전체)",
-    "allowedRoles": "허용 역할 (비어 있으면 = 모두)",
-    "addChannel": "채널 추가",
-    "addRole": "역할 추가"
+    "allowedRoles": "허용 역할 (비어 있으면 = 모두)"
   },
   "actions": {
     "create": "만들기",
@@ -66,12 +62,9 @@
     "removeRole": "역할 제거"
   },
   "actionsSection": {
-    "title": "액션 ({{count}}/5)",
-    "noActions": "설정된 액션이 없습니다. 이 명령어의 동작을 정의할 액션을 추가하세요.",
-    "maxActions": "명령어당 최대 5개 액션"
+    "title": "액션 ({{count}}/5)"
   },
   "variables": {
-    "title": "템플릿 변수",
     "description": "명령어 응답에서 이 변수들을 사용할 수 있습니다. 명령어가 실행되면 실제 값으로 대체됩니다.",
     "table": {
       "variable": "변수",
@@ -101,8 +94,6 @@
   "empty": "아직 커스텀 명령어가 없습니다.",
   "loading": "명령어 불러오는 중...",
   "badge": {
-    "active": "활성",
-    "disabled": "비활성",
     "text": "텍스트",
     "embed": "임베드"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "명령어 이름은 필수입니다"
   },
   "triggerPrefix": "트리거: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "이 명령어를 삭제하시겠습니까? 이 작업은 되돌릴 수 없습니다."
 }

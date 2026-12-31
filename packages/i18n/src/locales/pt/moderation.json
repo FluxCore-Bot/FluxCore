@@ -9,7 +9,7 @@
   "cases": "Casos",
   "actions": {
     "ban": "Banir",
-    "tempban": "Tempban",
+    "tempban": "Banimento temporário",
     "kick": "Expulsar",
     "timeout": "Timeout",
     "softban": "Softban",

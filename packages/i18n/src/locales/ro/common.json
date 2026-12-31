@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "FluxCore Dashboard"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Server"
   },
   "actions": {
-    "undo": "Anulează",
     "save": "Salvează",
     "cancel": "Anulează",
     "delete": "Șterge",
@@ -58,21 +56,18 @@
     "submit": "Trimite",
     "loading": "Se încarcă...",
     "retry": "Încearcă din nou",
+    "undo": "Anulează",
     "openInDiscord": "Deschide în Discord"
   },
   "labels": {
     "enabled": "Activat",
     "disabled": "Dezactivat",
     "active": "Activ",
-    "inactive": "Inactiv",
     "none": "Niciunul",
     "all": "Toate",
-    "custom": "Personalizat",
-    "default": "Implicit",
     "required": "Obligatoriu",
     "optional": "Opțional",
     "name": "Nume",
-    "description": "Descriere",
     "type": "Tip",
     "status": "Stare",
     "channel": "Canal",
@@ -80,35 +75,33 @@
     "role": "Rol",
     "roles": "Roluri",
     "member": "Membru",
-    "users": "Utilizatori",
-    "conditions": "Condiții",
     "duration": "Durată",
     "reason": "Motiv",
     "language": "Limbă",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Opțiuni"
   },
   "form": {
     "selectChannel": "Selectează canal...",
     "selectRole": "Selectează rol...",
     "select": "Selectează...",
+    "search": "Caută...",
+    "noResults": "Niciun rezultat",
     "saving": "Se salvează...",
-    "saveSettings": "Salvează Setările",
-    "previous": "Anterior",
-    "next": "Următor",
     "invalidJson": "JSON invalid — se așteaptă un obiect cu valori text",
     "fieldRequired": "{{field}} este obligatoriu",
+    "removeItem": "Elimină {{label}}",
+    "selectedCount_one": "{{count}} selectat",
+    "selectedCount_other": "{{count}} selectate",
+    "selectedCount_few": "{{count}} selectate",
+    "loading": "Se încarcă...",
     "numberRange": "Introdu un număr de la {{min}} la {{max}}."
   },
   "pagination": {
     "previous": "Anterior",
     "next": "Următor",
-    "page": "Pagina {{page}} din {{total}}",
-    "showing": "Se afișează {{from}} până la {{to}} din {{total}} rezultate",
-    "showingPage": "Pagina {{page}} din {{total}} ({{count}} total)"
+    "page": "Pagina {{page}} din {{total}}"
   },
   "header": {
-    "settings": "Setări",
     "logout": "Deconectare",
     "toggleSidebar": "Comută bara laterală",
     "refreshData": "Reîmprospătează datele Discord"
@@ -120,64 +113,59 @@
   },
   "empty": {
     "noData": "Nu există date disponibile",
-    "noResults": "Nu s-au găsit rezultate",
-    "noItems": "Nu există elemente încă"
+    "noResults": "Nu s-au găsit rezultate"
   },
   "time": {
-    "seconds": "secunde",
     "minutes": "minute",
     "hours": "ore",
     "days": "zile",
-    "ago": "acum {{time}}",
-    "in": "în {{time}}",
-    "weeks": "weeks"
+    "weeks": "săptămâni"
   },
   "confirm": {
-    "title": "Ești sigur?",
     "deleteTitle": "Confirmă ștergerea",
     "deleteMessage": "Această acțiune nu poate fi anulată.",
     "unsavedChanges": "Ai modificări nesalvate. Ești sigur că vrei să pleci?"
   },
   "accessibility": {
     "skipToContent": "Salt la conținutul principal",
-    "loading": "Se încarcă conținutul",
-    "loaded": "Conținut încărcat",
     "error": "A apărut o eroare",
-    "menuOpen": "Meniul este deschis",
-    "menuClosed": "Meniul este închis"
+    "notifications": "Notificări"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Caută limbi...",
+    "noResults": "Nu s-a găsit nicio limbă"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Inserează o variabilă",
+    "search": "Caută variabile…",
+    "noMatches": "Nicio potrivire",
+    "unknown": "Variabilă necunoscută {{token}}",
+    "didYouMean": "ai vrut să scrii {{suggestion}}?",
+    "results_one": "{{count}} variabilă disponibilă",
+    "results_other": "{{count}} de variabile disponibile",
+    "results_few": "{{count}} variabile disponibile",
+    "hintSr": "Tastează o acoladă deschisă pentru a vedea variabilele disponibile",
+    "errorsLabel": "Erori la variabile"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Menționează utilizatorul",
+    "userTag": "Tagul utilizatorului (de ex. nume#0001)",
+    "userName": "Numele de utilizator",
+    "userId": "ID-ul utilizatorului",
+    "userAvatar": "URL-ul avatarului utilizatorului",
+    "server": "Numele serverului",
+    "serverId": "ID-ul serverului",
+    "memberCount": "Numărul de membri ai serverului",
+    "serverIcon": "URL-ul pictogramei serverului",
+    "level": "Nivelul atins de membru",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "Menționează utilizatorul care a folosit comanda",
+      "username": "Numele afișat al utilizatorului",
+      "userId": "ID-ul utilizatorului",
+      "server": "Numele serverului",
+      "channel": "Mențiunea canalului",
+      "channelName": "Numele canalului",
+      "memberCount": "Numărul de membri ai serverului"
     }
   },
   "palette": {

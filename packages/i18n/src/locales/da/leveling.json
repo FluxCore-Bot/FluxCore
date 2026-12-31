@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Rang",
-    "userId": "Bruger-ID",
     "level": "Niveau",
     "xp": "XP",
     "messages": "Beskeder",
@@ -42,44 +41,27 @@
     "announceDestDM": "Direkte besked",
     "announceMessage": "Beskedtekst",
     "announceMessagePlaceholder": "{user} har netop nået **Niveau {level}**!",
-    "announceMessageVars": "Variabler: {user}, {level}, {username}",
     "announceDestChannel": "En bestemt kanal"
   },
   "roleRewards": {
-    "title": "Rollebelønninger",
     "description": "Tildel automatisk roller, når medlemmer når bestemte niveauer.",
     "addReward": "Tilføj belønning",
     "addRewardTitle": "Tilføj rollebelønning",
     "level": "Niveau",
     "levelPrefix": "Niveau {{level}}",
-    "roleId": "Rolle-ID",
     "levelPlaceholder": "f.eks. 5",
-    "rolePlaceholder": "f.eks. 123456789",
-    "removeReward": "Fjern",
     "noRewards": "Ingen rollebelønninger konfigureret."
   },
   "exclusions": {
     "title": "XP-undtagelser",
-    "description": "Kanaler og roller, der ikke optjener XP.",
-    "noXpChannels": "Kanaler uden XP (kommaseparerede ID'er)",
-    "noXpChannelsPlaceholder": "f.eks. 123456789, 987654321",
-    "noXpRoles": "Roller uden XP (kommaseparerede ID'er)",
-    "noXpRolesPlaceholder": "f.eks. 123456789, 987654321",
-    "save": "Gem undtagelser"
+    "description": "Kanaler og roller, der ikke optjener XP."
   },
   "multipliers": {
-    "title": "XP-multiplikatorer",
     "description": "Indstil XP-multiplikatorer per kanal eller rolle. En multiplikator på 2 fordobler optjent XP.",
-    "channelMultipliers": "Kanalmultiplikatorer",
-    "roleMultipliers": "Rollemultiplikatorer",
-    "channelId": "Kanal-ID",
-    "roleId": "Rolle-ID",
     "multiplier": "Multiplikator",
     "type": "Type",
     "typeChannel": "Kanal",
     "typeRole": "Rolle",
-    "id": "ID",
-    "idPlaceholder": "Kanal- eller Rolle-ID",
     "value": "Multiplikator",
     "valuePlaceholder": "f.eks. 2",
     "add": "Tilføj multiplikator",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Forrige",
-    "next": "Næste",
-    "pageInfo": "Side {{page}} af {{totalPages}} ({{total}} i alt)"
+    "next": "Næste"
   },
   "loading": "Indlæser rangliste...",
-  "loadingGeneric": "Indlæser...",
   "emptyLeaderboard": "Ingen medlemmer har optjent XP endnu.",
   "toast": {
     "saved": "Niveauindstillinger gemt",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}t {{minutes}}m",
     "voiceTimeMinutesOnly": "{{minutes}}m"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Er du sikker på, at du vil fjerne denne rollebelønning? Denne handling kan ikke fortrydes.",
+  "confirmRemoveMultiplier": "Er du sikker på, at du vil fjerne denne XP-multiplikator? Denne handling kan ikke fortrydes."
 }

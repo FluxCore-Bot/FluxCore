@@ -125,7 +125,7 @@ function CategoryRow({
   // Set from the bot's side only; shown so nobody wonders why a channel is quiet.
   const ignored = config?.ignoredChannels.length ?? 0;
   const description = [
-    events.join(", "),
+    events.map((type) => t(`events.types.${type}`, { defaultValue: type })).join(", "),
     ignored > 0 && `${ignored} ${t("common:labels.channels").toLowerCase()}`,
   ]
     .filter(Boolean)

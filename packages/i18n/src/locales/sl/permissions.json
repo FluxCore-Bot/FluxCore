@@ -13,9 +13,6 @@
     "enableTitle": "Vklopiti sistem dovoljenj?",
     "enableDesc": "Vsi razen lastnika strežnika bodo dosegli le tisto, kar dovoljujejo njihove vloge na nadzorni plošči. Osebe brez vloge izgubijo dostop, dokler je ne dobijo."
   },
-  "warning": {
-    "disabled": "Sistem dovoljenj je onemogočen. Vsi skrbniki nadzorne plošče imajo trenutno poln dostop. Zgoraj ga omogočite, da uveljavite natančnejša dovoljenja."
-  },
   "tabs": {
     "roles": "Vloge",
     "auditLog": "Revizijski dnevnik"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Vloge nadzorne plošče",
     "empty": "Še ni ustvarjenih vlog.",
-    "selectHint": "Izberite vlogo za urejanje ali ustvarite novo.",
     "default": "Privzeto",
-    "name": "Ime",
-    "members": "Člani",
-    "permissions": "Dovoljenja",
-    "edit": "Uredi",
     "delete": "Izbriši"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Ustvarjena vloga \"{{name}}\""
   },
   "roleEditor": {
-    "memberCount": "{{count}} član",
-    "memberCount_plural": "{{count}} članov",
     "name": "Ime vloge",
     "color": "Barva",
     "defaultRole": "Privzeta vloga",
     "permissions": "Dovoljenja",
     "allBadge": "Vse",
-    "discordRoles": "Discord vloge",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "Seznama dovoljenj ni bilo mogoče naložiti. Poskusite osvežiti stran.",
     "registryEmpty": "Trenutno ni na voljo nobenih dovoljenj za dodelitev.",
@@ -63,14 +52,6 @@
       "assignedBy": "Dodal(a) {{name}} dne {{date}}",
       "removeAria": "Odstrani {{name}} iz te vloge"
     }
-  },
-  "roleForm": {
-    "name": "Ime vloge",
-    "discordRoles": "Discord vloge",
-    "permissions": "Dovoljenja",
-    "create": "Ustvari vlogo",
-    "update": "Posodobi vlogo",
-    "cancel": "Prekliči"
   },
   "createDialog": {
     "title": "Ustvari vlogo nadzorne plošče",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "Izbriši vlogo \"{{name}}\"?",
-    "deleteMessage": "To bo odstranilo vlogo in odjavilo vse člane. Tega dejanja ni mogoče razveljaviti.",
-    "deleteRole": "Ali ste prepričani, da želite izbrisati to vlogo? Člani bodo izgubili svoja dodeljena dovoljenja."
-  },
-  "saveButton": {
-    "saving": "Shranjevanje...",
-    "save": "Shrani spremembe"
+    "deleteMessage": "To bo odstranilo vlogo in odjavilo vse člane. Tega dejanja ni mogoče razveljaviti."
   },
   "deleteButton": {
-    "deleting": "Brisanje...",
     "delete": "Izbriši"
   },
   "createButton": {
-    "creating": "Ustvarjanje...",
     "create": "Ustvari"
   },
   "loading": "Nalaganje dovoljenj...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Dostop zavrnjen",
+    "deniedMessage": "Nimate dovoljenja za dostop do modula <1>{{module}}</1>.",
+    "requiredPermission": "Zahtevano dovoljenje:",
+    "yourRoles": "Vaše vloge:",
+    "contactOwner": "Za dostop se obrnite na lastnika strežnika."
   }
 }

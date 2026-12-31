@@ -1,7 +1,6 @@
 {
   "title": "Sveiciens un atvadas",
   "subtitle": "Konfigurejiet sveicinasanas un atvadu zinojumus, attealus un automatiskas lomas.",
-  "loadingSubtitle": "Konfigurejiet sveicinasanas un atvadu zinojumus savam serverim.",
   "tabs": {
     "welcome": "Sveiciens",
     "welcomeImage": "Sveicinasanas attels",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "Sveicinasanas zinojums",
     "description": "Nosutiet pielgotu embed, kad pievienojas jauns dalibnieks.",
-    "channelLabel": "Sveicinasanas kanala ID",
-    "channelPlaceholder": "Kanala ID...",
     "embedBuilder": "Embed veideljs"
   },
   "welcomeImage": {
     "title": "Sveicinasanas attels",
-    "description": "Generejiet pielgotu attela karti ar dalibnieka avataru, kad vins pievienojas.",
-    "disabled": "Iespejojiet slegzi augstaka, lai konfiguetru sveicinasanas attelus."
+    "description": "Generejiet pielgotu attela karti ar dalibnieka avataru, kad vins pievienojas."
   },
   "farewell": {
     "title": "Atvadu zinojums",
-    "description": "Nosutiet zinojumu, kad dalibnieks pamet serveri.",
-    "channelLabel": "Atvadu kanala ID",
-    "channelPlaceholder": "Kanala ID..."
+    "description": "Nosutiet zinojumu, kad dalibnieks pamet serveri."
   },
   "farewellImage": {
     "title": "Atvadu attels",
-    "description": "Generejiet pielgotu atvadu karti, kad dalibnieks pamet.",
-    "disabled": "Iespejojiet slegzi augstaka, lai konfiguetru atvadu attelus."
+    "description": "Generejiet pielgotu atvadu karti, kad dalibnieks pamet."
   },
   "dm": {
     "title": "Sveicinasanas privatais zinojums",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "Automatiska loma",
-    "description": "Automatiski piesskiriet lomas jaunajiem dalibniekiem, kad vini pievienojas. Boti ir izsliegti. Botam jabet ar augstaku lomu neka seit noraditas lomas.",
-    "label": "Lomu ID (atdaliti ar komatiem)",
-    "placeholder": "123456789, 987654321"
+    "description": "Automatiski piesskiriet lomas jaunajiem dalibniekiem, kad vini pievienojas. Boti ir izsliegti. Botam jabet ar augstaku lomu neka seit noraditas lomas."
   },
   "embed": {
     "title": "Virsraksts",
@@ -51,23 +42,13 @@
     "thumbnail": "Sikattela URL",
     "image": "Attela URL",
     "variables": "Maingie:",
-    "titlePlaceholder": "Welcome to {server}!",
-    "descriptionPlaceholder": "Hey {user}, welcome to **{server}**! You are member #{membercount}.",
-    "footerPlaceholder": "Footer text..."
-  },
-  "saveChanges": "Saglabar izmainas",
-  "saving": "Saglaba...",
-  "sendTest": "Sutit testa zinojumu",
-  "sending": "Suta...",
-  "toast": {
-    "saved": "Sveicinasanas konfiguracija saglabata",
-    "saveFailed": "Neizdevas saglabar konfiguraciju",
-    "testSent": "Testa zinojums nosutits",
-    "testFailed": "Neizdevas nosutit testa zinojumu"
+    "titlePlaceholder": "Laipni lūdzam serverī {server}!",
+    "descriptionPlaceholder": "Čau, {user}! Laipni lūdzam serverī **{server}**! Tu esi mūsu {membercount}. dalībnieks.",
+    "footerPlaceholder": "Kājenes teksts..."
   },
   "defaults": {
-    "welcomeSubtitle": "Welcome to {server}!",
-    "farewellSubtitle": "Goodbye, {user.name}!"
+    "welcomeSubtitle": "Laipni lūdzam serverī {server}!",
+    "farewellSubtitle": "Uz redzēšanos, {user.name}!"
   },
   "messageStyle": {
     "label": "Ziņas stils",
@@ -79,79 +60,94 @@
     "contentPlaceholder": "Laipni lūdzam {user} serverī {server}!"
   },
   "imageEditor": {
-    "livePreview": "Live Preview",
-    "previewAlt": "{{type}} image preview",
-    "generatingPreview": "Generating preview...",
-    "previewPlaceholder": "Preview will appear here",
-    "template": "Template",
+    "livePreview": "Reāllaika priekšskatījums",
+    "generatingPreview": "Veido priekšskatījumu...",
+    "previewPlaceholder": "Šeit parādīsies priekšskatījums",
+    "previewFailedHint": "Neizdevās parādīt priekšskatījumu. Atsvaidziniet to vai pārslēdziet režīmu.",
+    "clientMode": "Tūlītējs",
+    "serverMode": "Servera",
+    "switchToServer": "Pārslēgt uz servera priekšskatījumu",
+    "switchToClient": "Pārslēgt uz tūlītējo priekšskatījumu",
+    "template": "Veidne",
     "background": {
-      "title": "Background",
-      "solidColor": "Solid Color",
-      "gradient": "Gradient",
-      "customImage": "Custom Image",
-      "colorPicker": "Background color picker",
-      "colorHex": "Background color hex value",
-      "uploadImage": "Upload background image",
-      "upload": "Upload Image",
-      "uploading": "Uploading...",
-      "set": "Background set",
-      "fileHint": "JPG, PNG, or WebP. Max 3 MB."
+      "title": "Fons",
+      "solidColor": "Vienkrāsains",
+      "gradient": "Gradients",
+      "customImage": "Pielāgots attēls",
+      "colorPicker": "Fona krāsas atlasītājs",
+      "colorHex": "Fona krāsas hex vērtība",
+      "uploadImage": "Augšupielādēt fona attēlu",
+      "upload": "Augšupielādēt attēlu",
+      "uploading": "Augšupielādē...",
+      "set": "Fons iestatīts",
+      "fileHint": "JPG, PNG vai WebP. Līdz 3 MB."
     },
     "overlay": {
-      "title": "Overlay Darkening",
-      "opacity": "Opacity"
+      "title": "Fona aptumšošana",
+      "opacity": "Necaurredzamība"
     },
     "avatar": {
-      "title": "Avatar",
-      "shape": "Shape",
-      "shapeCircle": "Circle",
-      "shapeRounded": "Rounded Square",
-      "shapeSquare": "Square",
-      "borderWidth": "Border Width",
-      "borderColor": "Border Color",
-      "borderColorPicker": "Avatar border color picker",
-      "borderColorHex": "Avatar border color hex value",
-      "glowEffect": "Glow Effect",
-      "glowColorPicker": "Avatar glow color picker",
-      "glowColorHex": "Avatar glow color hex value"
+      "title": "Avatars",
+      "shape": "Forma",
+      "shapeCircle": "Aplis",
+      "shapeRounded": "Noapaļots kvadrāts",
+      "shapeSquare": "Kvadrāts",
+      "borderWidth": "Apmales platums",
+      "borderColor": "Apmales krāsa",
+      "borderColorPicker": "Avatara apmales krāsas atlasītājs",
+      "borderColorHex": "Avatara apmales krāsas hex vērtība",
+      "glowEffect": "Mirdzuma efekts",
+      "glowColorPicker": "Avatara mirdzuma krāsas atlasītājs",
+      "glowColorHex": "Avatara mirdzuma krāsas hex vērtība"
     },
     "typography": {
-      "title": "Typography",
-      "titleSection": "Title (Username)",
-      "subtitleSection": "Subtitle (Custom Text)",
-      "font": "Font",
-      "color": "Color",
-      "size": "Size",
-      "text": "Text",
-      "titleColorPicker": "Title color picker",
-      "titleColorHex": "Title color hex value",
-      "subtitleColorPicker": "Subtitle color picker",
-      "subtitleColorHex": "Subtitle color hex value",
-      "subtitlePlaceholder": "Welcome to {server}!",
-      "subtitleVariables": "Variables: {user.name} {server} {membercount}"
+      "title": "Tipogrāfija",
+      "titleSection": "Virsraksts (lietotājvārds)",
+      "subtitleSection": "Apakšvirsraksts (pielāgots teksts)",
+      "font": "Fonts",
+      "color": "Krāsa",
+      "size": "Izmērs",
+      "text": "Teksts",
+      "titleColorPicker": "Virsraksta krāsas atlasītājs",
+      "titleColorHex": "Virsraksta krāsas hex vērtība",
+      "subtitleColorPicker": "Apakšvirsraksta krāsas atlasītājs",
+      "subtitleColorHex": "Apakšvirsraksta krāsas hex vērtība",
+      "subtitlePlaceholder": "Laipni lūdzam serverī {server}!",
+      "subtitleVariables": "Maingie: {user.name} {server} {membercount}"
     },
     "accent": {
-      "title": "Accent Color",
-      "colorPicker": "Accent color picker",
-      "colorHex": "Accent color hex value",
-      "hint": "Used for decorations, borders, and template accents."
+      "title": "Akcenta krāsa",
+      "colorPicker": "Akcenta krāsas atlasītājs",
+      "colorHex": "Akcenta krāsas hex vērtība",
+      "hint": "Tiek izmantota rotājumiem, apmalēm un veidnes akcentiem."
     },
     "delivery": {
-      "title": "Delivery Mode",
-      "with": "With embed message",
-      "before": "Before embed message",
-      "only": "Image only (no embed)"
+      "title": "Sūtīšanas veids",
+      "with": "Kopā ar iegulto ziņu",
+      "before": "Pirms iegultās ziņas",
+      "only": "Tikai attēls (bez iegultās ziņas)"
     },
     "toast": {
-      "imageTooLarge": "Background image must be under 3 MB",
-      "uploaded": "Background uploaded",
-      "uploadFailed": "Failed to upload background",
-      "previewFailed": "Failed to generate preview"
+      "imageTooLarge": "Fona attēlam jābūt mazākam par 3 MB",
+      "uploaded": "Fons augšupielādēts",
+      "uploadFailed": "Neizdevās augšupielādēt fonu",
+      "previewFailed": "Neizdevās izveidot priekšskatījumu"
     },
-    "previewFailedHint": "Preview failed to render. Try refreshing or switching modes.",
-    "clientMode": "Instant",
-    "serverMode": "Server",
-    "switchToServer": "Switch to server preview",
-    "switchToClient": "Switch to instant preview"
+    "templates": {
+      "aurora": "Sapņaini gradienti ar maigu mirdzumu. Gaisīgi un atmosfēriski.",
+      "elegant": "Izsmalcināts izkārtojums ar plānām apmalēm un smalkām atdalītājlīnijām. Grezns un elegants.",
+      "horizon": "Horizontāls izkārtojums ar avataru pa kreisi un tekstu pa labi. Mūsdienīgs un līdzsvarots.",
+      "minimal": "Ļoti tīrs izkārtojums ar mazu avataru un īsu tekstu. Ļauj izcelties fonam.",
+      "neon": "Kiberpanka iedvesmota veidne ar neona akcentiem un mirdzumu. Radīta spēļu serveriem.",
+      "starter": "Klasisks centrēts izkārtojums. Vienkāršs un universāls, der jebkuram serverim."
+    }
+  },
+  "sendTest": "Sutit testa zinojumu",
+  "sending": "Suta...",
+  "toast": {
+    "saved": "Sveicinasanas konfiguracija saglabata",
+    "saveFailed": "Neizdevas saglabar konfiguraciju",
+    "testSent": "Testa zinojums nosutits",
+    "testFailed": "Neizdevas nosutit testa zinojumu"
   }
 }

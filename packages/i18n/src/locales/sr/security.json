@@ -6,10 +6,7 @@
     "description": "Omogucite automatsku detekciju i odgovor na koordinisane napade, sumnjive naloge i destruktivne radnje."
   },
   "sections": {
-    "joinRate": "Stopa pridruzivanja",
-    "accountAge": "Starost naloga",
-    "antiNuke": "Anti-Nuke",
-    "lockdown": "Zakljucavanje",
+    "antiNuke": "Zaštita od masovnog brisanja",
     "events": "Dogadaji"
   },
   "joinRate": {
@@ -39,33 +36,19 @@
     "title": "Anti-Nuke zastita",
     "description": "Detektujte masovno brisanje kanala/uloga i stavite odgovornog korisnika u karantin uklanjanjem svih njegovih uloga.",
     "threshold": "Prag brisanja",
-    "thresholdHint": "Broj brisanja unutar 10 sekundi za aktiviranje karantina",
-    "channelDeleteThreshold": "Prag brisanja kanala",
-    "roleDeleteThreshold": "Prag brisanja uloga",
-    "massbanThreshold": "Prag masovnih zabrana",
-    "interval": "Interval (sekunde)",
-    "action": "Radnja"
+    "thresholdHint": "Broj brisanja unutar 10 sekundi za aktiviranje karantina"
   },
   "lockdown": {
     "title": "Automatsko zakljucavanje pri napadu",
     "description": "Automatski zakljucajte sve kanale kada se detektuje napad.",
-    "whitelistedRoles": "ID-ovi privilegovanih uloga (odvojeni zarezom)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "Clanovi sa ovim ulogama bice izuzeti od detekcije napada.",
-    "logChannel": "ID kanala za zapise",
-    "logChannelPlaceholder": "ID kanala za zapise dogadaja napada...",
-    "enableButton": "Omoguci zakljucavanje",
     "disableButton": "Onemogudi zakljucavanje",
     "active": "Zakljucavanje aktivno",
-    "inactive": "Zakljucavanje neaktivno",
     "liftDesc": "Članovi će ponovo moći da pišu. Ovo vraća slanje poruka za @everyone u svim tekstualnim kanalima, i u onima koje ste sami zaključali."
   },
   "events": {
     "title": "Nedavni dogadaji napada",
-    "description": "Vremenska linija detektovanih napada, blokada starosti naloga i dogadaja zakljucavanja.",
     "empty": "Nema evidentirani dogadaja napada. Dogadaji ce se pojaviti ovde kada se aktivira detekcija napada.",
-    "actionLabel": "Radnja: {{action}}",
-    "usersLabel": "Korisnici: {{count}}",
     "accountAgeLabel": "Starost naloga: {{days}}d",
     "table": {
       "type": "Tip",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "Zakljucavanje servera omoguceno",
     "lockdownDisabled": "Zakljucavanje servera onemoguceno",
     "lockdownFailed": "Prebacivanje zakljucavanja nije uspelo"
-  },
-  "saveButton": {
-    "saving": "Cuvanje...",
-    "save": "Sacuvaj promene"
-  },
-  "labels": {
-    "seconds": "sekunde",
-    "minutes": "minute",
-    "hours": "sati"
   }
 }

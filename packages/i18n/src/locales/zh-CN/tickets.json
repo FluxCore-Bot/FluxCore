@@ -28,11 +28,8 @@
   "panelBuilder": {
     "title": "面板标题",
     "channel": "频道",
-    "buttonLabel": "按钮标签",
-    "welcomeMessage": "欢迎消息",
     "category": "工单分类",
     "create": "创建面板",
-    "edit": "编辑面板",
     "deploy": "部署面板",
     "openTicket": "创建工单"
   },
@@ -41,8 +38,6 @@
     "transcriptChannelDesc": "工单关闭时保存记录的频道。",
     "maxTicketsPerUser": "每用户最大工单数",
     "maxTicketsPerUserDesc": "单个用户可拥有的最大开启工单数。",
-    "dmTranscript": "私信发送记录",
-    "dmTranscriptDesc": "通过私信向工单创建者发送记录副本。",
     "staffRolesPlaceholder": "员工身份组",
     "namingFormatHint": "变量：{number}（补零）、{username}",
     "autoClose": "自动关闭时间（小时）",

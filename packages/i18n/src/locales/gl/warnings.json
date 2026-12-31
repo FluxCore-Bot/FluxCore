@@ -3,8 +3,7 @@
   "subtitle": "Rastrexa e xestiona as advertencias dos membros con escalada automática.",
   "stats": {
     "totalWarnings": "Total de Advertencias",
-    "escalationRules": "Regras de Escalada",
-    "dmOnWarn": "DM ao Advertir"
+    "escalationRules": "Regras de Escalada"
   },
   "tabs": {
     "warnings": "Rexistro de Advertencias",
@@ -18,7 +17,6 @@
     "reason": "Motivo",
     "date": "Data"
   },
-  "filter": {},
   "pagination": {
     "previous": "Anterior",
     "next": "Seguinte",
@@ -63,9 +61,8 @@
     "requireReason": "Requirir Motivo",
     "requireReasonDesc": "Os moderadores deben proporcionar un motivo ao emitir unha advertencia."
   },
-  "noWarningsDesc": "No warnings have been issued yet",
-  "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "noWarningsDesc": "Aínda non se puxo ningunha advertencia",
+  "confirmDelete": "Estás seguro de que queres eliminar este elemento? Esta acción non se pode desfacer.",
   "deleteTitle": "Eliminar a advertencia #{{id}}?",
   "deleteAll": "Eliminar as {{total}} advertencias",
   "deleteAllTitle": "Eliminar as {{total}} advertencias de {{name}}?",

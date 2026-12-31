@@ -13,9 +13,6 @@
     "enableTitle": "להפעיל את מערכת ההרשאות?",
     "enableDesc": "כולם מלבד בעל השרת יוכלו להגיע רק למה שהתפקידים שלהם בלוח הבקרה מאפשרים. מי שאין לו תפקיד יאבד גישה עד שיקבל אחד."
   },
-  "warning": {
-    "disabled": "מערכת ההרשאות מושבתת. לכל מנהלי לוח הבקרה כרגע יש גישה מלאה. הפעל אותה למעלה כדי לאכוף הרשאות מפורטות."
-  },
   "tabs": {
     "roles": "תפקידים",
     "auditLog": "יומן ביקורת"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "תפקידי לוח בקרה",
     "empty": "לא נוצרו תפקידים עדיין.",
-    "selectHint": "בחר תפקיד לעריכה, או צור חדש.",
     "default": "ברירת מחדל",
-    "name": "שם",
-    "members": "חברים",
-    "permissions": "הרשאות",
-    "edit": "ערוך",
     "delete": "מחק"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "נוצר תפקיד \"{{name}}\""
   },
   "roleEditor": {
-    "memberCount": "{{count}} חבר",
-    "memberCount_plural": "{{count}} חברים",
     "name": "שם תפקיד",
     "color": "צבע",
     "defaultRole": "תפקיד ברירת מחדל",
     "permissions": "הרשאות",
     "allBadge": "הכל",
-    "discordRoles": "תפקידי Discord",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "לא ניתן היה לטעון את רשימת ההרשאות. נסה לרענן את הדף.",
     "registryEmpty": "אין עדיין הרשאות זמינות להקצאה.",
@@ -63,14 +52,6 @@
       "assignedBy": "נוסף על ידי {{name}} בתאריך {{date}}",
       "removeAria": "הסר את {{name}} מתפקיד זה"
     }
-  },
-  "roleForm": {
-    "name": "שם תפקיד",
-    "discordRoles": "תפקידי Discord",
-    "permissions": "הרשאות",
-    "create": "צור תפקיד",
-    "update": "עדכן תפקיד",
-    "cancel": "בטל"
   },
   "createDialog": {
     "title": "צור תפקיד לוח בקרה",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "למחוק תפקיד \"{{name}}\"?",
-    "deleteMessage": "פעולה זו תסיר את התפקיד ותבטל הקצאה לכל החברים. לא ניתן לבטל פעולה זו.",
-    "deleteRole": "האם אתה בטוח שברצונך למחוק תפקיד זה? חברים יאבדו את ההרשאות שהוקצו להם."
-  },
-  "saveButton": {
-    "saving": "שומר...",
-    "save": "שמור שינויים"
+    "deleteMessage": "פעולה זו תסיר את התפקיד ותבטל הקצאה לכל החברים. לא ניתן לבטל פעולה זו."
   },
   "deleteButton": {
-    "deleting": "מוחק...",
     "delete": "מחק"
   },
   "createButton": {
-    "creating": "יוצר...",
     "create": "צור"
   },
   "loading": "טוען הרשאות...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "אין הרשאה",
+    "deniedMessage": "אין לך הרשאה לגשת אל <1>{{module}}</1>.",
+    "requiredPermission": "ההרשאה הנדרשת:",
+    "yourRoles": "התפקידים שלך:",
+    "contactOwner": "כדי לבקש גישה, פנה לבעל השרת."
   }
 }

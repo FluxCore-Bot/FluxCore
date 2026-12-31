@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "Paneltitel",
     "channel": "Kanal",
-    "buttonLabel": "Knapetiket",
-    "welcomeMessage": "Velkomstbesked",
     "category": "Sagskategori",
     "create": "Opret panel",
-    "edit": "Rediger panel",
     "deploy": "Udsend panel",
-    "openTicket": "Open Ticket"
+    "openTicket": "Åbn sag"
   },
   "settings": {
     "transcriptChannel": "Transskriptionskanal",
     "transcriptChannelDesc": "Kanal, hvor sagstransskriptioner gemmes ved lukning.",
     "maxTicketsPerUser": "Maks. sager per bruger",
     "maxTicketsPerUserDesc": "Maksimalt antal åbne sager en enkelt bruger kan have.",
-    "dmTranscript": "DM-transskription",
-    "dmTranscriptDesc": "Send en kopi af transskriptionen til sagsopretter via DM.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "Personaleroller",
+    "namingFormatHint": "Variabler: {number} (med foranstillede nuller), {username}",
     "autoClose": "Luk automatisk efter (timer)",
     "autoCloseDesc": "Lukker en sag, som ingen har skrevet i så længe. 0 slår det fra.",
     "staffRolesDesc": "Kan se og overtage sager.",

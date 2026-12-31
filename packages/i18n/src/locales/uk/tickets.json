@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "Заголовок панелі",
     "channel": "Канал",
-    "buttonLabel": "Текст кнопки",
-    "welcomeMessage": "Привітальне повідомлення",
     "category": "Категорія тікета",
     "create": "Створити панель",
-    "edit": "Редагувати панель",
     "deploy": "Розгорнути панель",
-    "openTicket": "Open Ticket"
+    "openTicket": "Відкрити тікет"
   },
   "settings": {
     "transcriptChannel": "Канал транскриптів",
     "transcriptChannelDesc": "Канал, у який зберігаються транскрипти тікетів при закритті.",
     "maxTicketsPerUser": "Макс. тікетів на користувача",
     "maxTicketsPerUserDesc": "Максимальна кількість відкритих тікетів для одного користувача.",
-    "dmTranscript": "Транскрипт в ОП",
-    "dmTranscriptDesc": "Надсилати копію транскрипту створювачу тікета через ОП.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "Ролі персоналу",
+    "namingFormatHint": "Змінні: {number} (з нулями на початку), {username}",
     "autoClose": "Автозакриття через (годин)",
     "autoCloseDesc": "Закриває тікет, у якому стільки часу ніхто не писав. 0 вимикає це.",
     "staffRolesDesc": "Можуть бачити тікети й брати їх у роботу.",

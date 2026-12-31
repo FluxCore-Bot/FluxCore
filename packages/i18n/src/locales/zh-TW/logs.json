@@ -27,11 +27,6 @@
       "success": "成功",
       "failed": "失敗"
     },
-    "pagination": {
-      "showing": "顯示 {{total}} 中第 {{from}} 到 {{to}} 條結果",
-      "previous": "上一頁",
-      "next": "下一頁"
-    },
     "empty": {
       "title": "找不到日誌",
       "description": "自動化規則開始執行後，規則執行日誌將顯示於此。"
@@ -41,7 +36,6 @@
     "title": "事件日誌瀏覽器",
     "filter": {
       "allCategories": "所有分類",
-      "byUserId": "依使用者ID篩選...",
       "entries": "{{count}} 條目"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "執行者",
       "details": "詳細資料"
     },
-    "pagination": {
-      "page": "第 {{page}} 頁，共 {{total}} 頁（共 {{count}} 條）",
-      "previous": "上一頁",
-      "next": "下一頁"
-    },
     "empty": {
       "title": "找不到事件日誌",
       "description": "設定日誌並開始發生事件後，事件日誌將顯示於此。"
     },
     "config": {
-      "selectChannel": "選擇日誌頻道",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "選擇日誌頻道"
     },
     "details": {
       "before": "之前",
       "after": "之後",
       "rolesAdded": "新增的身分組",
       "rolesRemoved": "移除的身分組"
+    },
+    "types": {
+      "messageDelete": "訊息刪除",
+      "messageUpdate": "訊息編輯",
+      "messageBulkDelete": "訊息批次刪除",
+      "messagePin": "訊息釘選",
+      "messageUnpin": "訊息取消釘選",
+      "memberJoin": "成員加入",
+      "memberLeave": "成員離開",
+      "memberBan": "成員遭封鎖",
+      "memberUnban": "成員解除封鎖",
+      "memberKick": "成員遭踢出",
+      "memberNicknameChange": "暱稱變更",
+      "memberRoleChange": "成員角色變更",
+      "voiceJoin": "加入語音頻道",
+      "voiceLeave": "離開語音頻道",
+      "voiceSwitch": "切換語音頻道",
+      "voiceMute": "語音靜音或解除靜音",
+      "voiceDeafen": "語音拒聽或解除拒聽",
+      "channelCreate": "頻道建立",
+      "channelDelete": "頻道刪除",
+      "channelUpdate": "頻道變更",
+      "roleCreate": "角色建立",
+      "roleDelete": "角色刪除",
+      "roleUpdate": "角色變更",
+      "serverUpdate": "伺服器設定變更",
+      "emojiUpdate": "表情符號變更",
+      "modWarn": "發出警告",
+      "modKick": "管理員踢出成員",
+      "modBan": "管理員封鎖成員",
+      "modTempban": "管理員臨時封鎖成員",
+      "modTimeout": "管理員禁言成員",
+      "modSoftban": "管理員軟封鎖成員",
+      "modTempbanLiftFailed": "臨時封鎖解除失敗"
     }
   }
 }

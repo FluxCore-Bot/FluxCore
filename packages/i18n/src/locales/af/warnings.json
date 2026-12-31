@@ -3,8 +3,7 @@
   "subtitle": "Volg en bestuur ledewaarskuwings met outomatiese eskalasie.",
   "stats": {
     "totalWarnings": "Totale Waarskuwings",
-    "escalationRules": "Eskalasie-reels",
-    "dmOnWarn": "DM by Waarskuwing"
+    "escalationRules": "Eskalasie-reels"
   },
   "tabs": {
     "warnings": "Waarskuwingslogboek",
@@ -18,7 +17,6 @@
     "reason": "Rede",
     "date": "Datum"
   },
-  "filter": {},
   "pagination": {
     "previous": "Vorige",
     "next": "Volgende",
@@ -63,9 +61,8 @@
     "requireReason": "Vereis Rede",
     "requireReasonDesc": "Moderators moet 'n rede verskaf wanneer hulle 'n waarskuwing uitreik."
   },
-  "noWarningsDesc": "No warnings have been issued yet",
-  "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "noWarningsDesc": "Nog geen waarskuwings is uitgereik nie",
+  "confirmDelete": "Is jy seker jy wil hierdie item verwyder? Hierdie aksie kan nie ongedaan gemaak word nie.",
   "deleteTitle": "Skrap waarskuwing #{{id}}?",
   "deleteAll": "Skrap al {{total}} waarskuwings",
   "deleteAllTitle": "Skrap al {{total}} waarskuwings van {{name}}?",

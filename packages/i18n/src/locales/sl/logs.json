@@ -27,11 +27,6 @@
       "success": "Uspešno",
       "failed": "Neuspešno"
     },
-    "pagination": {
-      "showing": "Prikazano {{from}}–{{to}} od {{total}} rezultatov",
-      "previous": "Prejšnje",
-      "next": "Naslednje"
-    },
     "empty": {
       "title": "Dnevniki niso bili najdeni",
       "description": "Dnevniki izvedbe pravil se bodo prikazali tukaj, ko bodo avtomatizacijska pravila začela delovati."
@@ -41,7 +36,6 @@
     "title": "Brskalnik dnevnikov dogodkov",
     "filter": {
       "allCategories": "Vse kategorije",
-      "byUserId": "Filtriraj po ID uporabnika...",
       "entries": "{{count}} vnosov"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Izvajalec",
       "details": "Podrobnosti"
     },
-    "pagination": {
-      "page": "Stran {{page}} od {{total}} (skupaj {{count}})",
-      "previous": "Prejšnje",
-      "next": "Naslednje"
-    },
     "empty": {
       "title": "Dnevniki dogodkov niso bili najdeni",
       "description": "Dnevniki dogodkov se bodo prikazali tukaj, ko bo beleženje konfigurirano in se bodo začeli pojavljati dogodki."
     },
     "config": {
-      "selectChannel": "Izberite kanal dnevnika",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Izberite kanal dnevnika"
     },
     "details": {
       "before": "Prej",
       "after": "Potem",
       "rolesAdded": "Dodane vloge",
       "rolesRemoved": "Odstranjene vloge"
+    },
+    "types": {
+      "messageDelete": "Sporočilo izbrisano",
+      "messageUpdate": "Sporočilo urejeno",
+      "messageBulkDelete": "Sporočila množično izbrisana",
+      "messagePin": "Sporočilo pripeto",
+      "messageUnpin": "Sporočilo odpeto",
+      "memberJoin": "Član se je pridružil",
+      "memberLeave": "Član je zapustil strežnik",
+      "memberBan": "Članu izrečena prepoved",
+      "memberUnban": "Članu odpravljena prepoved",
+      "memberKick": "Član odstranjen s strežnika",
+      "memberNicknameChange": "Vzdevek spremenjen",
+      "memberRoleChange": "Vloge člana spremenjene",
+      "voiceJoin": "Vstop v glasovni kanal",
+      "voiceLeave": "Izstop iz glasovnega kanala",
+      "voiceSwitch": "Prehod v drug glasovni kanal",
+      "voiceMute": "Mikrofon izklopljen ali vklopljen",
+      "voiceDeafen": "Zvok izklopljen ali vklopljen",
+      "channelCreate": "Kanal ustvarjen",
+      "channelDelete": "Kanal izbrisan",
+      "channelUpdate": "Kanal spremenjen",
+      "roleCreate": "Vloga ustvarjena",
+      "roleDelete": "Vloga izbrisana",
+      "roleUpdate": "Vloga spremenjena",
+      "serverUpdate": "Nastavitve strežnika spremenjene",
+      "emojiUpdate": "Emoji spremenjen",
+      "modWarn": "Opozorilo izdano",
+      "modKick": "Moderator je odstranil člana",
+      "modBan": "Moderator je izrekel prepoved",
+      "modTempban": "Moderator je izrekel začasno prepoved",
+      "modTimeout": "Moderator je izrekel timeout",
+      "modSoftban": "Moderator je izrekel mehko prepoved",
+      "modTempbanLiftFailed": "Začasne prepovedi ni bilo mogoče odpraviti"
     }
   }
 }

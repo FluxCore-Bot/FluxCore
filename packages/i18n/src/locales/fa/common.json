@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "موتور FluxCore",
     "dashboard": "داشبورد FluxCore"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "سرور"
   },
   "actions": {
-    "undo": "واگرد",
     "save": "ذخیره",
     "cancel": "لغو",
     "delete": "حذف",
@@ -48,7 +46,7 @@
     "next": "بعدی",
     "search": "جستجو",
     "filter": "فیلتر",
-    "refresh": "بازنشانی",
+    "refresh": "به‌روزرسانی",
     "reset": "بازنشانی به حالت اولیه",
     "enable": "فعال‌سازی",
     "disable": "غیرفعال‌سازی",
@@ -58,21 +56,18 @@
     "submit": "ارسال",
     "loading": "در حال بارگذاری...",
     "retry": "تلاش مجدد",
+    "undo": "واگرد",
     "openInDiscord": "باز کردن در Discord"
   },
   "labels": {
     "enabled": "فعال",
     "disabled": "غیرفعال",
     "active": "فعال",
-    "inactive": "غیرفعال",
     "none": "هیچ‌کدام",
     "all": "همه",
-    "custom": "سفارشی",
-    "default": "پیش‌فرض",
     "required": "الزامی",
     "optional": "اختیاری",
     "name": "نام",
-    "description": "توضیحات",
     "type": "نوع",
     "status": "وضعیت",
     "channel": "کانال",
@@ -80,38 +75,35 @@
     "role": "نقش",
     "roles": "نقش‌ها",
     "member": "عضو",
-    "users": "کاربران",
-    "conditions": "شرایط",
     "duration": "مدت",
     "reason": "دلیل",
     "language": "زبان",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "گزینه‌ها"
   },
   "form": {
     "selectChannel": "یک کانال انتخاب کنید...",
     "selectRole": "یک نقش انتخاب کنید...",
     "select": "انتخاب کنید...",
+    "search": "جستجو...",
+    "noResults": "نتیجه‌ای یافت نشد",
     "saving": "در حال ذخیره...",
-    "saveSettings": "ذخیره تنظیمات",
-    "previous": "قبلی",
-    "next": "بعدی",
     "invalidJson": "JSON معتبر نیست — یک شیء از مقادیر متنی انتظار می‌رود",
     "fieldRequired": "{{field}} الزامی است",
+    "removeItem": "حذف {{label}}",
+    "selectedCount_one": "{{count}} مورد انتخاب شده",
+    "selectedCount_other": "{{count}} مورد انتخاب شده",
+    "loading": "در حال بارگذاری...",
     "numberRange": "عددی از {{min}} تا {{max}} وارد کنید."
   },
   "pagination": {
     "previous": "قبلی",
     "next": "بعدی",
-    "page": "صفحه {{page}} از {{total}}",
-    "showing": "نمایش {{from}} تا {{to}} از {{total}} نتیجه",
-    "showingPage": "صفحه {{page}} از {{total}} ({{count}} کل)"
+    "page": "صفحه {{page}} از {{total}}"
   },
   "header": {
-    "settings": "تنظیمات",
     "logout": "خروج",
     "toggleSidebar": "تغییر نوار کناری",
-    "refreshData": "بازنشانی داده‌های Discord"
+    "refreshData": "به‌روزرسانی داده‌های Discord"
   },
   "sidebar": {
     "closeSidebar": "بستن نوار کناری",
@@ -120,64 +112,58 @@
   },
   "empty": {
     "noData": "داده‌ای موجود نیست",
-    "noResults": "نتیجه‌ای یافت نشد",
-    "noItems": "هنوز موردی وجود ندارد"
+    "noResults": "نتیجه‌ای یافت نشد"
   },
   "time": {
-    "seconds": "ثانیه",
     "minutes": "دقیقه",
     "hours": "ساعت",
     "days": "روز",
-    "ago": "{{time}} پیش",
-    "in": "در {{time}}",
-    "weeks": "weeks"
+    "weeks": "هفته"
   },
   "confirm": {
-    "title": "آیا مطمئن هستید؟",
     "deleteTitle": "تأیید حذف",
     "deleteMessage": "این عمل قابل بازگشت نیست.",
     "unsavedChanges": "تغییرات ذخیره‌نشده دارید. آیا مطمئن هستید که می‌خواهید خارج شوید؟"
   },
   "accessibility": {
     "skipToContent": "رفتن به محتوای اصلی",
-    "loading": "در حال بارگذاری محتوا",
-    "loaded": "محتوا بارگذاری شد",
     "error": "خطایی رخ داد",
-    "menuOpen": "منو باز است",
-    "menuClosed": "منو بسته است"
+    "notifications": "اعلان‌ها"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "جستجوی زبان‌ها...",
+    "noResults": "زبانی یافت نشد"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "درج متغیر",
+    "search": "جستجوی متغیرها…",
+    "noMatches": "موردی یافت نشد",
+    "unknown": "متغیر ناشناخته {{token}}",
+    "didYouMean": "منظورتان {{suggestion}} بود؟",
+    "results_one": "{{count}} متغیر موجود است",
+    "results_other": "{{count}} متغیر موجود است",
+    "hintSr": "برای دیدن متغیرهای موجود، یک آکولاد باز تایپ کنید",
+    "errorsLabel": "خطاهای متغیرها"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "کاربر را منشن می‌کند",
+    "userTag": "تگ کاربر (مثلاً name#0001)",
+    "userName": "نام کاربری",
+    "userId": "شناسه کاربر",
+    "userAvatar": "نشانی URL آواتار کاربر",
+    "server": "نام سرور",
+    "serverId": "شناسه سرور",
+    "memberCount": "تعداد اعضای سرور",
+    "serverIcon": "نشانی URL آیکون سرور",
+    "level": "سطحی که عضو به آن رسیده است",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "کاربری را که دستور را اجرا کرده منشن می‌کند",
+      "username": "نام نمایشی کاربر",
+      "userId": "شناسه کاربر",
+      "server": "نام سرور",
+      "channel": "منشن کانال",
+      "channelName": "نام کانال",
+      "memberCount": "تعداد اعضای سرور"
     }
   },
   "palette": {

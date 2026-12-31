@@ -40,16 +40,12 @@
     "createPanel": "پینل بنائیں",
     "editPanel": "پینل میں ترمیم کریں"
   },
-  "panelList": {
-    "title": "تمام پینلز"
-  },
   "form": {
     "name": "نام",
     "namePlaceholder": "مثلاً رنگ رولز",
     "type": "قسم",
     "mode": "موڈ",
     "channel": "چینل",
-    "channelPlaceholder": "چینل منتخب کریں",
     "minRoles": "کم از کم رولز",
     "minRolesPlaceholder": "0",
     "maxRoles": "زیادہ سے زیادہ رولز",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "رول",
-    "rolePlaceholder": "رول منتخب کریں",
     "label": "لیبل",
-    "labelPlaceholder": "بٹن لیبل",
     "emoji": "ایموجی",
-    "emojiPlaceholder": "مثلاً star",
     "description": "تفصیل",
-    "descriptionPlaceholder": "آپشن کی تفصیل",
     "style": "انداز"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "لائیو پیش نظارہ",
-    "description": "پیش نظارہ کریں کہ آپ کے پینلز Discord میں کیسے نظر آئیں گے۔",
-    "selectRoles": "رولز منتخب کریں...",
-    "noPreview": "پیش نظارے کے لیے کوئی پینل نہیں۔"
+    "selectRoles": "رولز منتخب کریں..."
   },
   "empty": "ابھی تک کوئی رول پینل نہیں بنایا گیا۔ شروع کرنے کے لیے \"پینل بنائیں\" پر کلک کریں۔",
   "toast": {

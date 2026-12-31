@@ -7,28 +7,19 @@
     "executions": "Körningar",
     "successRate": "Framgångsfrekvens"
   },
-  "errorsInLast24h": "{{count}} fel senaste 24t",
-  "errorsInLast24h_other": "{{count}} fel senaste 24t",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "Senaste aktivitet",
+    "viewAllLogs": "Visa alla loggar",
+    "empty": "Ingen aktivitet registrerad ännu"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "Vanligaste händelserna",
+    "empty": "Inga händelsedata ännu"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "Körningar över tid",
+    "success": "Lyckades",
+    "errors": "Fel"
   },
   "attention": {
     "title": "Kräver uppmärksamhet",

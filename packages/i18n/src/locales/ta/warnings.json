@@ -3,8 +3,7 @@
   "subtitle": "தானியங்கி அதிகரிப்புடன் உறுப்பினர் எச்சரிக்கைகளை கண்காணித்து நிர்வகிக்கவும்.",
   "stats": {
     "totalWarnings": "மொத்த எச்சரிக்கைகள்",
-    "escalationRules": "அதிகரிப்பு விதிகள்",
-    "dmOnWarn": "எச்சரிக்கையில் DM"
+    "escalationRules": "அதிகரிப்பு விதிகள்"
   },
   "tabs": {
     "warnings": "எச்சரிக்கை பதிவு",
@@ -18,7 +17,6 @@
     "reason": "காரணம்",
     "date": "தேதி"
   },
-  "filter": {},
   "pagination": {
     "previous": "முந்தையது",
     "next": "அடுத்தது",
@@ -63,9 +61,8 @@
     "requireReason": "காரணம் தேவை",
     "requireReasonDesc": "மதிப்பீட்டாளர்கள் எச்சரிக்கை வழங்கும்போது காரணம் வழங்க வேண்டும்."
   },
-  "noWarningsDesc": "No warnings have been issued yet",
-  "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "noWarningsDesc": "இதுவரை எச்சரிக்கைகள் எதுவும் வழங்கப்படவில்லை",
+  "confirmDelete": "இந்த உருப்படியை நிச்சயமாக நீக்க விரும்புகிறீர்களா? இந்தச் செயலை மீட்டெடுக்க முடியாது.",
   "deleteTitle": "எச்சரிக்கை #{{id}} ஐ நீக்கவா?",
   "deleteAll": "அனைத்து {{total}} எச்சரிக்கைகளையும் நீக்கு",
   "deleteAllTitle": "{{name}} இன் அனைத்து {{total}} எச்சரிக்கைகளையும் நீக்கவா?",

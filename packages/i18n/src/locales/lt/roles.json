@@ -14,7 +14,7 @@
     "name": "Pavadinimas",
     "type": "Tipas",
     "mode": "Rezimas",
-    "roles": "Roles",
+    "roles": "Rolės",
     "status": "Busena"
   },
   "panelTypes": {
@@ -40,16 +40,12 @@
     "createPanel": "Sukurti paneli",
     "editPanel": "Redaguoti paneli"
   },
-  "panelList": {
-    "title": "Visi paneliai"
-  },
   "form": {
     "name": "Pavadinimas",
     "namePlaceholder": "pvz. Spalvu roles",
     "type": "Tipas",
     "mode": "Rezimas",
     "channel": "Kanalas",
-    "channelPlaceholder": "Pasirinkite kanala",
     "minRoles": "Min roliu",
     "minRolesPlaceholder": "0",
     "maxRoles": "Maks roliu",
@@ -59,18 +55,14 @@
     "embedTitlePlaceholder": "Panelio pavadinimas (numatytasis — panelio pavadinimas)",
     "embedDescription": "Aprasymas",
     "embedDescriptionPlaceholder": "Aprasymo tekstas",
-    "rolesCount": "Roles ({{count}}/25)",
+    "rolesCount": "Rolės ({{count}}/25)",
     "addRole": "Prideti role"
   },
   "entry": {
-    "role": "Role",
-    "rolePlaceholder": "Pasirinkite role",
+    "role": "Rolė",
     "label": "Etikete",
-    "labelPlaceholder": "Mygtuko etikete",
     "emoji": "Emodzis",
-    "emojiPlaceholder": "pvz. zvaizdute",
     "description": "Aprasymas",
-    "descriptionPlaceholder": "Pasirinkties aprasymas",
     "style": "Stilius"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Tiesioginei perzilra",
-    "description": "Perziurekite, kaip jusu paneliai atrodys Discord'e.",
-    "selectRoles": "Pasirinkite roles...",
-    "noPreview": "Nera paneliu perziurai."
+    "selectRoles": "Pasirinkite roles..."
   },
   "empty": "Roliu paneliu nesukurta. Spauskite \"Sukurti paneli\" pradziai.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Kiekvienam įrašui pasirinkite rolę."
   },
   "loading": "Kraunami paneliai...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Ar tikrai norite ištrinti šį rolių panelį? Šio veiksmo negalima atšaukti."
 }

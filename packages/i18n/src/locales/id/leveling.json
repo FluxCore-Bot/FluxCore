@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Peringkat",
-    "userId": "ID Pengguna",
     "level": "Level",
     "xp": "XP",
     "messages": "Pesan",
@@ -42,44 +41,27 @@
     "announceDestDM": "Pesan Langsung",
     "announceMessage": "Pesan Pengumuman",
     "announceMessagePlaceholder": "{user} baru saja mencapai **Level {level}**!",
-    "announceMessageVars": "Variabel: {user}, {level}, {username}",
     "announceDestChannel": "Saluran tertentu"
   },
   "roleRewards": {
-    "title": "Hadiah Peran",
     "description": "Berikan peran secara otomatis ketika anggota mencapai level tertentu.",
     "addReward": "Tambah Hadiah",
     "addRewardTitle": "Tambah Hadiah Peran",
     "level": "Level",
     "levelPrefix": "Level {{level}}",
-    "roleId": "ID Peran",
     "levelPlaceholder": "mis. 5",
-    "rolePlaceholder": "mis. 123456789",
-    "removeReward": "Hapus",
     "noRewards": "Tidak ada hadiah peran yang dikonfigurasi."
   },
   "exclusions": {
     "title": "Pengecualian XP",
-    "description": "Saluran dan peran yang tidak mendapatkan XP.",
-    "noXpChannels": "Saluran Tanpa XP (ID dipisahkan koma)",
-    "noXpChannelsPlaceholder": "mis. 123456789, 987654321",
-    "noXpRoles": "Peran Tanpa XP (ID dipisahkan koma)",
-    "noXpRolesPlaceholder": "mis. 123456789, 987654321",
-    "save": "Simpan Pengecualian"
+    "description": "Saluran dan peran yang tidak mendapatkan XP."
   },
   "multipliers": {
-    "title": "Pengali XP",
     "description": "Atur pengali XP per saluran atau peran. Pengali 2 menggandakan XP yang diperoleh.",
-    "channelMultipliers": "Pengali Saluran",
-    "roleMultipliers": "Pengali Peran",
-    "channelId": "ID Saluran",
-    "roleId": "ID Peran",
     "multiplier": "Pengali",
     "type": "Tipe",
     "typeChannel": "Saluran",
     "typeRole": "Peran",
-    "id": "ID",
-    "idPlaceholder": "ID Saluran atau Peran",
     "value": "Pengali",
     "valuePlaceholder": "mis. 2",
     "add": "Tambah Pengali",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Sebelumnya",
-    "next": "Berikutnya",
-    "pageInfo": "Halaman {{page}} dari {{totalPages}} ({{total}} total)"
+    "next": "Berikutnya"
   },
   "loading": "Memuat papan peringkat...",
-  "loadingGeneric": "Memuat...",
   "emptyLeaderboard": "Belum ada anggota yang mendapatkan XP.",
   "toast": {
     "saved": "Pengaturan leveling disimpan",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}j {{minutes}}m",
     "voiceTimeMinutesOnly": "{{minutes}}m"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Apakah Anda yakin ingin menghapus hadiah peran ini? Tindakan ini tidak dapat dibatalkan.",
+  "confirmRemoveMultiplier": "Apakah Anda yakin ingin menghapus pengali XP ini? Tindakan ini tidak dapat dibatalkan."
 }

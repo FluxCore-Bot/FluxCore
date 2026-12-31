@@ -6,10 +6,7 @@
     "description": "Activa la detecció automatica i la resposta a atacs coordinats, comptes sospitosos i accions destructives."
   },
   "sections": {
-    "joinRate": "Taxa d'unió",
-    "accountAge": "Antiguitat del compte",
     "antiNuke": "Anti-destrucció",
-    "lockdown": "Bloqueig",
     "events": "Esdeveniments"
   },
   "joinRate": {
@@ -39,33 +36,19 @@
     "title": "Protecció anti-destrucció",
     "description": "Detecta eliminacions massives de canals/rols i posa en quarantena l'usuari responsable eliminant tots els seus rols.",
     "threshold": "Llindar d'eliminació",
-    "thresholdHint": "Nombre d'eliminacions en 10 segons per activar la quarantena",
-    "channelDeleteThreshold": "Llindar d'eliminació de canals",
-    "roleDeleteThreshold": "Llindar d'eliminació de rols",
-    "massbanThreshold": "Llindar de bans massius",
-    "interval": "Interval (segons)",
-    "action": "Acció"
+    "thresholdHint": "Nombre d'eliminacions en 10 segons per activar la quarantena"
   },
   "lockdown": {
     "title": "Bloqueig automatic per raid",
     "description": "Bloqueja automaticament tots els canals quan es detecta un raid.",
-    "whitelistedRoles": "IDs de rols en llista blanca (separats per comes)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "Els membres amb aquests rols estaran exempts de la detecció de raids.",
-    "logChannel": "ID del canal de registre",
-    "logChannelPlaceholder": "ID del canal per als registres d'esdeveniments de raid...",
-    "enableButton": "Activar bloqueig",
     "disableButton": "Desactivar bloqueig",
     "active": "Bloqueig actiu",
-    "inactive": "Bloqueig inactiu",
     "liftDesc": "Els membres podran tornar a escriure. Això restableix el permís d'enviar missatges de @everyone a tots els canals de text, també als que havies bloquejat tu."
   },
   "events": {
     "title": "Esdeveniments de raid recents",
-    "description": "Cronologia de raids detectats, bloquejos per antiguitat de compte i esdeveniments de bloqueig.",
     "empty": "Encara no s'han registrat esdeveniments de raid. Els esdeveniments apareixeran aqui quan s'activi la detecció de raids.",
-    "actionLabel": "Acció: {{action}}",
-    "usersLabel": "Usuaris: {{count}}",
     "accountAgeLabel": "Antiguitat del compte: {{days}}d",
     "table": {
       "type": "Tipus",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "Bloqueig del servidor activat",
     "lockdownDisabled": "Bloqueig del servidor desactivat",
     "lockdownFailed": "No s'ha pogut alternar el bloqueig"
-  },
-  "saveButton": {
-    "saving": "Desant...",
-    "save": "Desar canvis"
-  },
-  "labels": {
-    "seconds": "segons",
-    "minutes": "minuts",
-    "hours": "hores"
   }
 }

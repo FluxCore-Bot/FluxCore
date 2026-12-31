@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "排名",
-    "userId": "使用者 ID",
     "level": "等級",
     "xp": "經驗值",
     "messages": "訊息數",
@@ -42,44 +41,27 @@
     "announceDestDM": "私訊",
     "announceMessage": "公告訊息",
     "announceMessagePlaceholder": "{user} 剛剛達到了 **{level} 級**！",
-    "announceMessageVars": "變數：{user}、{level}、{username}",
     "announceDestChannel": "指定頻道"
   },
   "roleRewards": {
-    "title": "角色獎勵",
     "description": "當成員達到特定等級時自動分配角色。",
     "addReward": "新增獎勵",
     "addRewardTitle": "新增角色獎勵",
     "level": "等級",
     "levelPrefix": "等級 {{level}}",
-    "roleId": "角色 ID",
     "levelPlaceholder": "例：5",
-    "rolePlaceholder": "例：123456789",
-    "removeReward": "移除",
     "noRewards": "未設定角色獎勵。"
   },
   "exclusions": {
     "title": "經驗排除設定",
-    "description": "不獲得經驗的頻道和角色。",
-    "noXpChannels": "無經驗頻道（逗號分隔的 ID）",
-    "noXpChannelsPlaceholder": "例：123456789, 987654321",
-    "noXpRoles": "無經驗角色（逗號分隔的 ID）",
-    "noXpRolesPlaceholder": "例：123456789, 987654321",
-    "save": "儲存排除設定"
+    "description": "不獲得經驗的頻道和角色。"
   },
   "multipliers": {
-    "title": "經驗倍率",
     "description": "為頻道或角色設定經驗倍率。倍率 2 表示經驗翻倍。",
-    "channelMultipliers": "頻道倍率",
-    "roleMultipliers": "角色倍率",
-    "channelId": "頻道 ID",
-    "roleId": "角色 ID",
     "multiplier": "倍率",
     "type": "類型",
     "typeChannel": "頻道",
     "typeRole": "角色",
-    "id": "ID",
-    "idPlaceholder": "頻道或角色 ID",
     "value": "倍率",
     "valuePlaceholder": "例：2",
     "add": "新增倍率",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "上一頁",
-    "next": "下一頁",
-    "pageInfo": "第 {{page}} 頁 / 共 {{totalPages}} 頁（共 {{total}} 筆）"
+    "next": "下一頁"
   },
   "loading": "正在載入排行榜...",
-  "loadingGeneric": "載入中...",
   "emptyLeaderboard": "尚無成員獲得經驗值。",
   "toast": {
     "saved": "等級設定已儲存",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}小時{{minutes}}分鐘",
     "voiceTimeMinutesOnly": "{{minutes}}分鐘"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "確定要移除此角色獎勵嗎？此操作無法復原。",
+  "confirmRemoveMultiplier": "確定要移除此經驗倍率嗎？此操作無法復原。"
 }

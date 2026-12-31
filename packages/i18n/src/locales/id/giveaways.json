@@ -3,8 +3,7 @@
   "subtitle": "Jalankan giveaway dengan durasi, persyaratan peserta, dan pemilihan pemenang yang dapat dikustomisasi.",
   "stats": {
     "activeGiveaways": "Giveaway Aktif",
-    "pastGiveaways": "Giveaway Lalu",
-    "totalEntries": "Total Peserta"
+    "pastGiveaways": "Giveaway Lalu"
   },
   "table": {
     "prize": "Hadiah",
@@ -22,7 +21,7 @@
     "create": "Buat Giveaway",
     "edit": "Edit",
     "end": "Akhiri",
-    "reroll": "Reroll",
+    "reroll": "Undi Ulang",
     "delete": "Hapus"
   },
   "form": {
@@ -30,8 +29,7 @@
     "winnersCount": "Jumlah Pemenang",
     "duration": "Durasi",
     "channel": "Saluran",
-    "requiredRole": "Peran yang Diperlukan",
-    "description": "Deskripsi"
+    "requiredRole": "Peran yang Diperlukan"
   },
   "toast": {
     "created": "Giveaway dibuat",

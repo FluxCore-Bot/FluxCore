@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore இயந்திரம்",
     "dashboard": "FluxCore டாஷ்போர்டு"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "சேவையகம்"
   },
   "actions": {
-    "undo": "செயல்தவிர்",
     "save": "சேமி",
     "cancel": "ரத்து செய்",
     "delete": "நீக்கு",
@@ -58,21 +56,18 @@
     "submit": "சமர்ப்பி",
     "loading": "ஏற்றுகிறது...",
     "retry": "மீண்டும் முயற்சி",
+    "undo": "செயல்தவிர்",
     "openInDiscord": "Discord-இல் திற"
   },
   "labels": {
     "enabled": "செயலில்",
     "disabled": "முடக்கப்பட்டது",
     "active": "செயலில்",
-    "inactive": "செயலற்றது",
     "none": "எதுவுமில்லை",
     "all": "அனைத்தும்",
-    "custom": "தனிப்பயன்",
-    "default": "இயல்புநிலை",
     "required": "தேவை",
     "optional": "விருப்பத்தேர்வு",
     "name": "பெயர்",
-    "description": "விளக்கம்",
     "type": "வகை",
     "status": "நிலை",
     "channel": "சேனல்",
@@ -80,35 +75,32 @@
     "role": "பங்கு",
     "roles": "பங்குகள்",
     "member": "உறுப்பினர்",
-    "users": "பயனர்கள்",
-    "conditions": "நிபந்தனைகள்",
     "duration": "காலம்",
     "reason": "காரணம்",
     "language": "மொழி",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "விருப்பங்கள்"
   },
   "form": {
     "selectChannel": "சேனலை தேர்ந்தெடு...",
     "selectRole": "பங்கை தேர்ந்தெடு...",
     "select": "தேர்ந்தெடு...",
+    "search": "தேடு...",
+    "noResults": "முடிவுகள் இல்லை",
     "saving": "சேமிக்கிறது...",
-    "saveSettings": "அமைப்புகளை சேமி",
-    "previous": "முந்தைய",
-    "next": "அடுத்து",
     "invalidJson": "சரியான JSON அல்ல — உரை மதிப்புகளின் ஒரு பொருள் எதிர்பார்க்கப்படுகிறது",
     "fieldRequired": "{{field}} தேவை",
+    "removeItem": "{{label}} ஐ அகற்று",
+    "selectedCount_one": "{{count}} தேர்ந்தெடுக்கப்பட்டது",
+    "selectedCount_other": "{{count}} தேர்ந்தெடுக்கப்பட்டன",
+    "loading": "ஏற்றுகிறது...",
     "numberRange": "{{min}} முதல் {{max}} வரையிலான எண்ணை உள்ளிடவும்."
   },
   "pagination": {
     "previous": "முந்தைய",
     "next": "அடுத்து",
-    "page": "பக்கம் {{page}} / {{total}}",
-    "showing": "{{total}} முடிவுகளில் {{from}} முதல் {{to}} வரை காட்டப்படுகிறது",
-    "showingPage": "பக்கம் {{page}} / {{total}} ({{count}} மொத்தம்)"
+    "page": "பக்கம் {{page}} / {{total}}"
   },
   "header": {
-    "settings": "அமைப்புகள்",
     "logout": "வெளியேறு",
     "toggleSidebar": "பக்கப்பட்டி மாற்று",
     "refreshData": "Discord தரவை புதுப்பி"
@@ -120,64 +112,58 @@
   },
   "empty": {
     "noData": "தரவு எதுவும் இல்லை",
-    "noResults": "முடிவுகள் எதுவும் கிடைக்கவில்லை",
-    "noItems": "இதுவரை உருப்படிகள் எதுவுமில்லை"
+    "noResults": "முடிவுகள் எதுவும் கிடைக்கவில்லை"
   },
   "time": {
-    "seconds": "வினாடிகள்",
     "minutes": "நிமிடங்கள்",
     "hours": "மணி நேரம்",
     "days": "நாட்கள்",
-    "ago": "{{time}} முன்",
-    "in": "{{time}} இல்",
-    "weeks": "weeks"
+    "weeks": "வாரங்கள்"
   },
   "confirm": {
-    "title": "நீங்கள் நிச்சயமா?",
     "deleteTitle": "நீக்குதலை உறுதிப்படுத்து",
     "deleteMessage": "இந்த செயலை மீட்டெடுக்க முடியாது.",
     "unsavedChanges": "சேமிக்கப்படாத மாற்றங்கள் உள்ளன. நீங்கள் வெளியேற நிச்சயமா?"
   },
   "accessibility": {
     "skipToContent": "முதன்மை உள்ளடக்கத்திற்குச் செல்",
-    "loading": "உள்ளடக்கம் ஏற்றப்படுகிறது",
-    "loaded": "உள்ளடக்கம் ஏற்றப்பட்டது",
     "error": "பிழை ஏற்பட்டது",
-    "menuOpen": "மெனு திறந்துள்ளது",
-    "menuClosed": "மெனு மூடப்பட்டுள்ளது"
+    "notifications": "அறிவிப்புகள்"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "மொழிகளைத் தேடு...",
+    "noResults": "மொழி எதுவும் கிடைக்கவில்லை"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "மாறியைச் செருகு",
+    "search": "மாறிகளைத் தேடு…",
+    "noMatches": "பொருத்தங்கள் இல்லை",
+    "unknown": "அறியப்படாத மாறி {{token}}",
+    "didYouMean": "{{suggestion}} என்பதைக் குறிப்பிட்டீர்களா?",
+    "results_one": "{{count}} மாறி கிடைக்கிறது",
+    "results_other": "{{count}} மாறிகள் கிடைக்கின்றன",
+    "hintSr": "கிடைக்கும் மாறிகளைப் பார்க்க, திறக்கும் நெளிவு அடைப்புக்குறியைத் தட்டச்சு செய்யவும்",
+    "errorsLabel": "மாறிப் பிழைகள்"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "பயனரைக் குறிப்பிடுகிறது",
+    "userTag": "பயனரின் குறிச்சொல் (எ.கா. name#0001)",
+    "userName": "பயனரின் பயனர்பெயர்",
+    "userId": "பயனரின் ஐடி",
+    "userAvatar": "பயனரின் அவதாரப் படத்தின் URL",
+    "server": "சேவையகத்தின் பெயர்",
+    "serverId": "சேவையகத்தின் ஐடி",
+    "memberCount": "சேவையகத்தின் உறுப்பினர் எண்ணிக்கை",
+    "serverIcon": "சேவையக ஐகானின் URL",
+    "level": "உறுப்பினர் அடைந்த நிலை",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "கட்டளையைத் தூண்டிய பயனரைக் குறிப்பிடுகிறது",
+      "username": "பயனரின் காட்சிப் பெயர்",
+      "userId": "பயனரின் ஐடி",
+      "server": "சேவையகத்தின் பெயர்",
+      "channel": "சேனல் குறிப்பீடு",
+      "channelName": "சேனல் பெயர்",
+      "memberCount": "சேவையகத்தின் உறுப்பினர் எண்ணிக்கை"
     }
   },
   "palette": {

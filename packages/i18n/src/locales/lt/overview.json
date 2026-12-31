@@ -7,28 +7,19 @@
     "executions": "Vykdymai",
     "successRate": "Sekmes rodiklis"
   },
-  "errorsInLast24h": "{{count}} klaida per paskutines 24 val.",
-  "errorsInLast24h_other": "{{count}} klaidu per paskutines 24 val.",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "Naujausia veikla",
+    "viewAllLogs": "Rodyti visą žurnalą",
+    "empty": "Veiklos dar neužfiksuota"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "Dažniausi įvykiai",
+    "empty": "Įvykių duomenų dar nėra"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "Vykdymų tendencija",
+    "success": "Sėkmingi",
+    "errors": "Klaidos"
   },
   "attention": {
     "title": "Reikia dėmesio",

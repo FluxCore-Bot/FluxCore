@@ -40,16 +40,12 @@
     "createPanel": "Skapa panel",
     "editPanel": "Redigera panel"
   },
-  "panelList": {
-    "title": "Alla paneler"
-  },
   "form": {
     "name": "Namn",
     "namePlaceholder": "t.ex. Färgroller",
     "type": "Typ",
     "mode": "Läge",
     "channel": "Kanal",
-    "channelPlaceholder": "Välj kanal",
     "minRoles": "Minsta antal roller",
     "minRolesPlaceholder": "0",
     "maxRoles": "Maxantal roller",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Roll",
-    "rolePlaceholder": "Välj roll",
     "label": "Etikett",
-    "labelPlaceholder": "Knappetikett",
     "emoji": "Emoji",
-    "emojiPlaceholder": "t.ex. star",
     "description": "Beskrivning",
-    "descriptionPlaceholder": "Alternativbeskrivning",
     "style": "Stil"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Liveförhandsgranskning",
-    "description": "Förhandsgranska hur dina paneler kommer att se ut i Discord.",
-    "selectRoles": "Välj roller...",
-    "noPreview": "Inga paneler att förhandsgranska."
+    "selectRoles": "Välj roller..."
   },
   "empty": "Inga rollpaneler skapade ännu. Klicka på \"Skapa panel\" för att komma igång.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Välj en roll för varje post."
   },
   "loading": "Laddar paneler...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Är du säker på att du vill ta bort den här rollpanelen? Denna åtgärd kan inte ångras."
 }

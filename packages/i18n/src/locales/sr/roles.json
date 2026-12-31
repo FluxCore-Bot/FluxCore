@@ -40,16 +40,12 @@
     "createPanel": "Kreiraj panel",
     "editPanel": "Uredi panel"
   },
-  "panelList": {
-    "title": "Svi paneli"
-  },
   "form": {
     "name": "Naziv",
     "namePlaceholder": "npr. Uloge boja",
     "type": "Tip",
     "mode": "Rezim",
     "channel": "Kanal",
-    "channelPlaceholder": "Izaberite kanal",
     "minRoles": "Min uloga",
     "minRolesPlaceholder": "0",
     "maxRoles": "Maks uloga",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Uloga",
-    "rolePlaceholder": "Izaberite ulogu",
     "label": "Oznaka",
-    "labelPlaceholder": "Oznaka dugmeta",
     "emoji": "Emotikon",
-    "emojiPlaceholder": "npr. zvezdica",
     "description": "Opis",
-    "descriptionPlaceholder": "Opis opcije",
     "style": "Stil"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Pregled uzivo",
-    "description": "Pregledajte kako ce vasi paneli izgledati u Discordu.",
-    "selectRoles": "Izaberite uloge...",
-    "noPreview": "Nema panela za pregled."
+    "selectRoles": "Izaberite uloge..."
   },
   "empty": "Nema kreiranih panela uloga. Kliknite \"Kreiraj panel\" za pocetak.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Izaberite ulogu za svaku stavku."
   },
   "loading": "Ucitavanje panela...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Da li ste sigurni da želite da obrišete ovaj panel uloga? Ova radnja se ne može poništiti."
 }

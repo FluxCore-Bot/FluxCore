@@ -3,8 +3,7 @@
   "subtitle": "Stvorite ponavljajuce automatski objavljene poruke prema podesivim rasporedima.",
   "stats": {
     "totalMessages": "Ukupno poruka",
-    "active": "Aktivno",
-    "inactive": "Neaktivno"
+    "active": "Aktivno"
   },
   "table": {
     "name": "Naziv",

@@ -27,11 +27,6 @@
       "success": "Lykkedes",
       "failed": "Mislykkedes"
     },
-    "pagination": {
-      "showing": "Viser {{from}}–{{to}} af {{total}} resultater",
-      "previous": "Forrige",
-      "next": "Næste"
-    },
     "empty": {
       "title": "Ingen logfiler fundet",
       "description": "Regelkøringslogfiler vises her, når automatiseringsreglerne begynder at køre."
@@ -41,7 +36,6 @@
     "title": "Hændelseslog-browser",
     "filter": {
       "allCategories": "Alle kategorier",
-      "byUserId": "Filtrer efter bruger-ID...",
       "entries": "{{count}} poster"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Udfører",
       "details": "Detaljer"
     },
-    "pagination": {
-      "page": "Side {{page}} af {{total}} ({{count}} i alt)",
-      "previous": "Forrige",
-      "next": "Næste"
-    },
     "empty": {
       "title": "Ingen hændelseslogfiler fundet",
       "description": "Hændelseslogfiler vises her, når logning er konfigureret og hændelser begynder at forekomme."
     },
     "config": {
-      "selectChannel": "Vælg logkanal",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Vælg logkanal"
     },
     "details": {
       "before": "Før",
       "after": "Efter",
       "rolesAdded": "Roller tilføjet",
       "rolesRemoved": "Roller fjernet"
+    },
+    "types": {
+      "messageDelete": "Besked slettet",
+      "messageUpdate": "Besked redigeret",
+      "messageBulkDelete": "Flere beskeder slettet på én gang",
+      "messagePin": "Besked fastgjort",
+      "messageUnpin": "Besked frigjort",
+      "memberJoin": "Medlem tilsluttet",
+      "memberLeave": "Medlem forlod serveren",
+      "memberBan": "Medlem udelukket",
+      "memberUnban": "Udelukkelse ophævet",
+      "memberKick": "Medlem smidt ud",
+      "memberNicknameChange": "Kaldenavn ændret",
+      "memberRoleChange": "Medlemmets roller ændret",
+      "voiceJoin": "Tilsluttet talekanal",
+      "voiceLeave": "Talekanal forladt",
+      "voiceSwitch": "Talekanal skiftet",
+      "voiceMute": "Mikrofon slået fra eller til i talekanal",
+      "voiceDeafen": "Lyd slået fra eller til i talekanal",
+      "channelCreate": "Kanal oprettet",
+      "channelDelete": "Kanal slettet",
+      "channelUpdate": "Kanal ændret",
+      "roleCreate": "Rolle oprettet",
+      "roleDelete": "Rolle slettet",
+      "roleUpdate": "Rolle ændret",
+      "serverUpdate": "Serverindstillinger ændret",
+      "emojiUpdate": "Emoji ændret",
+      "modWarn": "Advarsel givet",
+      "modKick": "Smidt ud af en moderator",
+      "modBan": "Udelukket af en moderator",
+      "modTempban": "Midlertidigt udelukket af en moderator",
+      "modTimeout": "Timeout givet af en moderator",
+      "modSoftban": "Blød udelukkelse givet af en moderator",
+      "modTempbanLiftFailed": "Midlertidig udelukkelse kunne ikke ophæves"
     }
   }
 }

@@ -5,7 +5,6 @@
     "totalSuggestions": "کل تجاویز",
     "systemStatus": "سسٹم اسٹیٹس",
     "channel": {
-      "configured": "چینل ترتیب دیا گیا",
       "notSet": "چینل مقرر نہیں"
     }
   },
@@ -19,8 +18,7 @@
     "pending": "زیرِ التوا",
     "approved": "منظور شدہ",
     "rejected": "مسترد شدہ",
-    "implemented": "نافذ شدہ",
-    "considered": "زیرِ غور"
+    "implemented": "نافذ شدہ"
   },
   "table": {
     "id": "ID",
@@ -40,8 +38,6 @@
   "settings": {
     "channel": "تجاویز چینل",
     "channelDesc": "وہ چینل جہاں تجاویز ووٹنگ کے لیے پوسٹ کی جاتی ہیں۔",
-    "voteEmojis": "ووٹ ایموجیز",
-    "voteEmojisDesc": "اپ ووٹ اور ڈاؤن ووٹ ری ایکشنز کے لیے استعمال ہونے والی ایموجیز۔",
     "autoThread": "خودکار تھریڈ بنائیں",
     "autoThreadDesc": "ہر نئی تجویز پر خودکار طور پر ایک گفتگو تھریڈ بنائیں۔",
     "dmOnStatusChange": "اسٹیٹس تبدیلی پر DM",

@@ -18,7 +18,7 @@
     "status": "ステータス"
   },
   "triggerTypes": {
-    "command": "!command",
+    "command": "!コマンド",
     "keyword": "キーワード",
     "startsWith": "前方一致",
     "regex": "正規表現",
@@ -37,9 +37,7 @@
     "response": "応答",
     "message": "メッセージ",
     "embedTitle": "埋め込みタイトル",
-    "embedDescription": "埋め込み説明",
-    "color": "色",
-    "footer": "フッター"
+    "embedDescription": "埋め込み説明"
   },
   "options": {
     "cooldown": "クールダウン (秒)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "制限",
     "allowedChannels": "許可チャンネル (空 = すべて)",
-    "allowedRoles": "許可ロール (空 = 全員)",
-    "addChannel": "チャンネルを追加",
-    "addRole": "ロールを追加"
+    "allowedRoles": "許可ロール (空 = 全員)"
   },
   "actions": {
     "create": "作成",
@@ -66,12 +62,9 @@
     "removeRole": "ロールを削除"
   },
   "actionsSection": {
-    "title": "アクション ({{count}}/5)",
-    "noActions": "アクションが設定されていません。このコマンドの動作を定義するアクションを追加してください。",
-    "maxActions": "コマンドあたり最大5アクション"
+    "title": "アクション ({{count}}/5)"
   },
   "variables": {
-    "title": "テンプレート変数",
     "description": "コマンドの応答でこれらの変数を使用できます。コマンドが起動されると実際の値に置き換えられます。",
     "table": {
       "variable": "変数",
@@ -101,8 +94,6 @@
   "empty": "カスタムコマンドはまだ作成されていません。",
   "loading": "コマンドを読み込み中...",
   "badge": {
-    "active": "有効",
-    "disabled": "無効",
     "text": "テキスト",
     "embed": "埋め込み"
   },

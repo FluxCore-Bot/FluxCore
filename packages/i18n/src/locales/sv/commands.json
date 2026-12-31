@@ -37,9 +37,7 @@
     "response": "Svar",
     "message": "Meddelande",
     "embedTitle": "Inbäddningstitel",
-    "embedDescription": "Inbäddningsbeskrivning",
-    "color": "Färg",
-    "footer": "Sidfot"
+    "embedDescription": "Inbäddningsbeskrivning"
   },
   "options": {
     "cooldown": "Avkylningstid (sekunder)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Begränsningar",
     "allowedChannels": "Tillåtna kanaler (tom = alla)",
-    "allowedRoles": "Tillåtna roller (tom = alla)",
-    "addChannel": "Lägg till kanal",
-    "addRole": "Lägg till roll"
+    "allowedRoles": "Tillåtna roller (tom = alla)"
   },
   "actions": {
     "create": "Skapa",
@@ -66,12 +62,9 @@
     "removeRole": "Ta bort roll"
   },
   "actionsSection": {
-    "title": "Åtgärder ({{count}}/5)",
-    "noActions": "Inga åtgärder konfigurerade. Lägg till en åtgärd för att definiera vad detta kommando gör.",
-    "maxActions": "Maximalt 5 åtgärder per kommando"
+    "title": "Åtgärder ({{count}}/5)"
   },
   "variables": {
-    "title": "Mallvariabler",
     "description": "Använd dessa variabler i dina kommandosvar. De ersätts med de faktiska värdena när kommandot utlöses.",
     "table": {
       "variable": "Variabel",
@@ -101,8 +94,6 @@
   "empty": "Inga anpassade kommandon skapade ännu.",
   "loading": "Laddar kommandon...",
   "badge": {
-    "active": "Aktiv",
-    "disabled": "Inaktiverad",
     "text": "Text",
     "embed": "Inbäddning"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Kommandonamn krävs"
   },
   "triggerPrefix": "Utlösare: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Är du säker på att du vill ta bort det här kommandot? Denna åtgärd kan inte ångras."
 }

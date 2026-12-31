@@ -3,8 +3,7 @@
   "subtitle": "עקוב ונהל אזהרות חברים עם הסלמה אוטומטית.",
   "stats": {
     "totalWarnings": "סה\"כ אזהרות",
-    "escalationRules": "כללי הסלמה",
-    "dmOnWarn": "הודעה פרטית באזהרה"
+    "escalationRules": "כללי הסלמה"
   },
   "tabs": {
     "warnings": "יומן אזהרות",
@@ -18,7 +17,6 @@
     "reason": "סיבה",
     "date": "תאריך"
   },
-  "filter": {},
   "pagination": {
     "previous": "הקודם",
     "next": "הבא",
@@ -63,9 +61,8 @@
     "requireReason": "חובת סיבה",
     "requireReasonDesc": "מנהלים חייבים לספק סיבה בעת מתן אזהרה."
   },
-  "noWarningsDesc": "No warnings have been issued yet",
-  "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "noWarningsDesc": "עדיין לא ניתנו אזהרות",
+  "confirmDelete": "האם אתה בטוח שברצונך למחוק את הפריט הזה? לא ניתן לבטל פעולה זו.",
   "deleteTitle": "למחוק את אזהרה #{{id}}?",
   "deleteAll": "מחיקת כל {{total}} האזהרות",
   "deleteAllTitle": "למחוק את כל {{total}} האזהרות של {{name}}?",

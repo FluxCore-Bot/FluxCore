@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "Konfigurasi Starboard",
-    "description": "Konfigurasikan kapan dan di mana pesan berbintang diposting.",
     "channelId": "Saluran Starboard",
     "channelIdDesc": "Saluran tempat pesan berbintang diposting.",
     "starEmoji": "Emoji Bintang",
@@ -27,7 +26,7 @@
       "stars": "Bintang",
       "channel": "Saluran",
       "date": "Tanggal",
-      "author": "Author"
+      "author": "Penulis"
     },
     "noMessages": "Belum ada pesan berbintang."
   },

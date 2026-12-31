@@ -37,9 +37,7 @@
     "response": "Odgovor",
     "message": "Poruka",
     "embedTitle": "Naslov embeda",
-    "embedDescription": "Opis embeda",
-    "color": "Boja",
-    "footer": "Podnozje"
+    "embedDescription": "Opis embeda"
   },
   "options": {
     "cooldown": "Hladenje (sekunde)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Ogranicenja",
     "allowedChannels": "Dozvoljeni kanali (prazno = svi)",
-    "allowedRoles": "Dozvoljene uloge (prazno = svi)",
-    "addChannel": "Dodaj kanal",
-    "addRole": "Dodaj ulogu"
+    "allowedRoles": "Dozvoljene uloge (prazno = svi)"
   },
   "actions": {
     "create": "Kreiraj",
@@ -66,12 +62,9 @@
     "removeRole": "Ukloni ulogu"
   },
   "actionsSection": {
-    "title": "Radnje ({{count}}/5)",
-    "noActions": "Nema konfigurisanih radnji. Dodajte radnju za definisanje sta ova komanda radi.",
-    "maxActions": "Maksimalno 5 radnji po komandi"
+    "title": "Radnje ({{count}}/5)"
   },
   "variables": {
-    "title": "Promenljive sablona",
     "description": "Koristite ove promenljive u odgovorima svojih komandi. Bice zamenjene stvarnim vrednostima kada se komanda pokrene.",
     "table": {
       "variable": "Promenljiva",
@@ -101,8 +94,6 @@
   "empty": "Nema kreiranih prilagodenih komandi.",
   "loading": "Ucitavanje komandi...",
   "badge": {
-    "active": "Aktivno",
-    "disabled": "Onemoguceno",
     "text": "Tekst",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Naziv komande je obavezan"
   },
   "triggerPrefix": "Okidac: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Da li ste sigurni da želite da obrišete ovu komandu? Ova radnja se ne može poništiti."
 }

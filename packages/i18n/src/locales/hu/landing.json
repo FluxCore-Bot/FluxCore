@@ -1,86 +1,82 @@
 {
   "hero": {
-    "titleLine1": "The All-in-One",
-    "titleLine2": "Discord Bot Framework",
+    "titleLine1": "Mindent egyben kínáló",
+    "titleLine2": "Discord-bot keretrendszer",
     "subtitle": "Moderálás, jegyek, szintek, automatizálás és még több. Egy bot és egy irányítópult az egész szerveredhez."
   },
   "cta": {
-    "addToServer": "Add to Server",
-    "openDashboard": "Open Dashboard",
-    "exploreFeatures": "Explore Features"
+    "addToServer": "Hozzáadás a szerverhez",
+    "openDashboard": "Irányítópult megnyitása",
+    "exploreFeatures": "Funkciók felfedezése"
   },
   "stats": {
-    "modules": "Modules",
+    "modules": "Modul",
     "languages": "Nyelv",
     "triggers": "Automatizálási trigger",
     "actions": "Automatizálási művelet"
   },
   "features": {
-    "label": "Capabilities",
-    "title": "Everything your server needs",
-    "subtitle": "A modular toolkit designed for communities that demand reliability, flexibility, and control.",
+    "label": "Képességek",
+    "title": "Minden, amire a szerverednek szüksége van",
+    "subtitle": "Moduláris eszköztár olyan közösségeknek, amelyeknek fontos a megbízhatóság, a rugalmasság és az irányítás.",
     "automation": {
-      "title": "Automation Rules",
-      "description": "Create complex event-driven workflows without code. If-this-then-that triggers with {{triggers}} event types and {{actions}} action types."
+      "title": "Automatizálási szabályok",
+      "description": "Építs összetett, eseményvezérelt munkafolyamatokat kódolás nélkül. „Ha ez, akkor az” logika {{triggers}} eseménytípussal és {{actions}} művelettípussal."
     },
     "tempVoice": {
       "title": "TempVoice",
-      "description": "Dynamic voice channel management. Auto-creation with custom naming templates, permissions, and cleanup."
+      "description": "Dinamikus hangcsatornák: automatikus létrehozás egyéni névsablonokkal, jogosultságokkal és takarítással."
     },
     "moderation": {
-      "title": "Moderation",
-      "description": "View and manage moderation cases, configure punishment settings."
+      "title": "Moderáció",
+      "description": "Tekintsd meg és kezeld a moderációs ügyeket, és állítsd be a büntetéseket."
     },
     "warnings": {
-      "title": "Warnings",
-      "description": "Track and manage member warnings with automatic escalation."
+      "title": "Figyelmeztetések",
+      "description": "Kövesd és kezeld a tagok figyelmeztetéseit automatikus szigorítással."
     },
     "tickets": {
-      "title": "Ticket System",
-      "description": "Create support ticket panels and manage open tickets from the dashboard."
+      "title": "Jegyrendszer",
+      "description": "Hozz létre támogatási jegypaneleket, és kezeld a nyitott jegyeket az irányítópultról."
     },
     "security": {
-      "title": "Security",
-      "description": "Configure anti-raid protection and server security settings."
+      "title": "Biztonság",
+      "description": "Állítsd be a raidek elleni védelmet és a szerver biztonságát."
     },
     "logs": {
       "title": "Naplók",
       "description": "Figyelje a szabályok végrehajtását és az eseménynaplózást."
     },
     "welcome": {
-      "title": "Welcome & Farewell",
-      "description": "Configure welcome and farewell messages, images, and auto-roles."
+      "title": "Üdvözlés és búcsú",
+      "description": "Állíts be üdvözlő és búcsúüzeneteket, képeket és automatikus szerepeket."
     },
     "roles": {
-      "title": "Role Panels",
-      "description": "Create self-assignable role panels using buttons, dropdowns, or reactions."
+      "title": "Szereppanelek",
+      "description": "Hozz létre paneleket, amelyeken a tagok gombokkal, legördülő menükkel vagy reakciókkal maguk választhatnak szerepet."
     },
     "leveling": {
-      "title": "Leveling System",
-      "description": "Configure XP earning, level-up announcements, role rewards, and multipliers."
+      "title": "Szintrendszer",
+      "description": "Állítsd be az XP-szerzést, a szintlépések bejelentését, a szerepjutalmakat és a szorzókat."
     },
     "giveaways": {
-      "title": "Giveaways",
-      "description": "Run giveaways with customizable duration, entry requirements, and winner selection."
+      "title": "Nyereményjátékok",
+      "description": "Indíts nyereményjátékokat egyéni időtartammal, részvételi feltételekkel és sorsolással."
     },
     "permissions": {
-      "title": "Roles & Permissions",
-      "description": "Control who can access and manage each dashboard module."
+      "title": "Szerepek és jogosultságok",
+      "description": "Szabályozd, ki érheti el és kezelheti az irányítópult egyes moduljait."
     }
   },
   "ctaSection": {
-    "title": "Ready to upgrade your community?",
+    "title": "Készen állsz szintet lépni a közösségeddel?",
     "subtitle": "Add hozzá a botot, jelentkezz be a Discorddal, és válaszd ki, mit kapcsolsz be."
   },
   "footer": {
     "brand": "FluxCore",
     "copyright": "© {{year}} FluxCore",
     "links": {
-      "documentation": "Dokumentáció",
-      "support": "Support",
-      "privacy": "Privacy Policy",
-      "api": "API",
-      "github": "GitHub"
+      "documentation": "Dokumentáció"
     }
   }
 }

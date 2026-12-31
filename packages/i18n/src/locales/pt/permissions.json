@@ -13,9 +13,6 @@
     "enableTitle": "Ativar o sistema de permissões?",
     "enableDesc": "Todos exceto o dono do servidor só poderão aceder ao que os seus cargos do painel permitirem. Quem não tiver um cargo perde o acesso até receber um."
   },
-  "warning": {
-    "disabled": "O sistema de permissoes esta desativado. Todos os administradores do painel tem atualmente acesso total. Ative-o acima para aplicar permissoes granulares."
-  },
   "tabs": {
     "roles": "Cargos",
     "auditLog": "Registo de auditoria"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Cargos do painel",
     "empty": "Nenhum cargo criado ainda.",
-    "selectHint": "Selecione um cargo para editar ou crie um novo.",
     "default": "Predefinido",
-    "name": "Nome",
-    "members": "Membros",
-    "permissions": "Permissoes",
-    "edit": "Editar",
     "delete": "Eliminar"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Cargo \"{{name}}\" criado"
   },
   "roleEditor": {
-    "memberCount": "{{count}} membro",
-    "memberCount_plural": "{{count}} membros",
     "name": "Nome do cargo",
     "color": "Cor",
     "defaultRole": "Cargo predefinido",
     "permissions": "Permissoes",
     "allBadge": "Todas",
-    "discordRoles": "Cargos do Discord",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "Não foi possível carregar a lista de permissões. Tente atualizar a página.",
     "registryEmpty": "Ainda não há permissões disponíveis para atribuir.",
@@ -63,14 +52,6 @@
       "assignedBy": "Adicionado por {{name}} em {{date}}",
       "removeAria": "Remover {{name}} deste cargo"
     }
-  },
-  "roleForm": {
-    "name": "Nome do cargo",
-    "discordRoles": "Cargos do Discord",
-    "permissions": "Permissoes",
-    "create": "Criar cargo",
-    "update": "Atualizar cargo",
-    "cancel": "Cancelar"
   },
   "createDialog": {
     "title": "Criar cargo do painel",
@@ -151,19 +132,12 @@
   },
   "confirm": {
     "deleteTitle": "Eliminar cargo \"{{name}}\"?",
-    "deleteMessage": "Isto ira remover o cargo e desatribuir todos os membros. Esta acao nao pode ser desfeita.",
-    "deleteRole": "Tem a certeza de que deseja eliminar este cargo? Os membros perderao as permissoes atribuidas."
-  },
-  "saveButton": {
-    "saving": "A guardar...",
-    "save": "Guardar alteracoes"
+    "deleteMessage": "Isto ira remover o cargo e desatribuir todos os membros. Esta acao nao pode ser desfeita."
   },
   "deleteButton": {
-    "deleting": "A eliminar...",
     "delete": "Eliminar"
   },
   "createButton": {
-    "creating": "A criar...",
     "create": "Criar"
   },
   "loading": "A carregar permissoes...",

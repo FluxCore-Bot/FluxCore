@@ -3,8 +3,7 @@
   "subtitle": "Magsagawa ng mga giveaway na may nako-customize na tagal, mga kinakailangan sa pagpasok, at pagpili ng mga panalo.",
   "stats": {
     "activeGiveaways": "Mga Aktibong Giveaway",
-    "pastGiveaways": "Mga Nakaraang Giveaway",
-    "totalEntries": "Kabuuang Mga Entry"
+    "pastGiveaways": "Mga Nakaraang Giveaway"
   },
   "table": {
     "prize": "Premyo",
@@ -22,7 +21,7 @@
     "create": "Gumawa ng Giveaway",
     "edit": "I-edit",
     "end": "Tapusin",
-    "reroll": "Reroll",
+    "reroll": "Bumunot Muli",
     "delete": "Burahin"
   },
   "form": {
@@ -30,8 +29,7 @@
     "winnersCount": "Bilang ng mga Panalo",
     "duration": "Tagal",
     "channel": "Channel",
-    "requiredRole": "Kinakailangang Role",
-    "description": "Paglalarawan"
+    "requiredRole": "Kinakailangang Role"
   },
   "toast": {
     "created": "Giveaway na nagawa",

@@ -42,7 +42,7 @@ it("shows what happened, why, and who did it", () => {
   render(<MemberPage />);
   expect(screen.getAllByText("Ada").length).toBeGreaterThan(0);
   expect(screen.getByText(ADA)).toBeInTheDocument();
-  for (const text of ["moderation:actions.kick", "#12", "Raid", "Dana", "messageDelete", "buy now"]) {
+  for (const text of ["moderation:actions.kick", "#12", "Raid", "Dana", "logs:events.types.messageDelete", "buy now"]) {
     expect(screen.getByText(text)).toBeInTheDocument();
   }
   expect(screen.queryByText("history.hidden")).not.toBeInTheDocument();

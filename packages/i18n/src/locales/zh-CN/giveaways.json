@@ -3,8 +3,7 @@
   "subtitle": "通过自定义时长、参与条件和中奖者选择来举办抽奖活动。",
   "stats": {
     "activeGiveaways": "进行中的抽奖",
-    "pastGiveaways": "已结束的抽奖",
-    "totalEntries": "总参与数"
+    "pastGiveaways": "已结束的抽奖"
   },
   "table": {
     "prize": "奖品",
@@ -30,8 +29,7 @@
     "winnersCount": "中奖人数",
     "duration": "时长",
     "channel": "频道",
-    "requiredRole": "所需角色",
-    "description": "描述"
+    "requiredRole": "所需角色"
   },
   "toast": {
     "created": "抽奖已创建",

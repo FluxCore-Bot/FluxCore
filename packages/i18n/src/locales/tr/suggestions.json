@@ -5,7 +5,6 @@
     "totalSuggestions": "Toplam Öneri",
     "systemStatus": "Sistem Durumu",
     "channel": {
-      "configured": "Kanal Yapılandırıldı",
       "notSet": "Kanal Ayarlanmadı"
     }
   },
@@ -19,8 +18,7 @@
     "pending": "Beklemede",
     "approved": "Onaylandı",
     "rejected": "Reddedildi",
-    "implemented": "Uygulandı",
-    "considered": "Değerlendiriliyor"
+    "implemented": "Uygulandı"
   },
   "table": {
     "id": "Kimlik",
@@ -40,14 +38,12 @@
   "settings": {
     "channel": "Öneriler Kanalı",
     "channelDesc": "Önerilerin oylama için gönderildiği kanal.",
-    "voteEmojis": "Oy Emojileri",
-    "voteEmojisDesc": "Olumlu ve olumsuz oy tepkileri için kullanılan emojiler.",
     "autoThread": "Otomatik Konu Oluştur",
     "autoThreadDesc": "Her yeni öneri için otomatik olarak tartışma konusu oluşturun.",
     "dmOnStatusChange": "Durum Değişikliğinde DM",
     "dmOnStatusChangeDesc": "Öneri durumu değiştiğinde yazara DM ile bildirim gönderin.",
-    "anonymousMode": "Anonymous Mode",
-    "anonymousModeDesc": "Hide the identity of members who submit suggestions."
+    "anonymousMode": "Anonim Mod",
+    "anonymousModeDesc": "Öneri gönderen üyelerin kimliğini gizleyin."
   },
   "toast": {
     "approved": "Öneri onaylandı",
@@ -66,6 +62,6 @@
     "next": "Sonraki",
     "page": "Sayfa {{page}} / {{total}}"
   },
-  "confirmDelete": "Are you sure you want to delete this suggestion? This action cannot be undone.",
+  "confirmDelete": "Bu öneriyi silmek istediğinizden emin misiniz? Bu işlem geri alınamaz.",
   "details": "Öneri #{{id}}"
 }

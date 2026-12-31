@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "Панель керування FluxCore"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Сервер"
   },
   "actions": {
-    "undo": "Скасувати дію",
     "save": "Зберегти",
     "cancel": "Скасувати",
     "delete": "Видалити",
@@ -58,21 +56,18 @@
     "submit": "Надіслати",
     "loading": "Завантаження...",
     "retry": "Повторити",
+    "undo": "Скасувати дію",
     "openInDiscord": "Відкрити в Discord"
   },
   "labels": {
     "enabled": "Увімкнено",
     "disabled": "Вимкнено",
     "active": "Активно",
-    "inactive": "Неактивно",
     "none": "Немає",
     "all": "Всі",
-    "custom": "Налаштовуваний",
-    "default": "За замовчуванням",
     "required": "Обов'язково",
     "optional": "Необов'язково",
     "name": "Назва",
-    "description": "Опис",
     "type": "Тип",
     "status": "Статус",
     "channel": "Канал",
@@ -80,35 +75,34 @@
     "role": "Роль",
     "roles": "Ролі",
     "member": "Учасник",
-    "users": "Користувачі",
-    "conditions": "Умови",
     "duration": "Тривалість",
     "reason": "Причина",
     "language": "Мова",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Параметри"
   },
   "form": {
     "selectChannel": "Оберіть канал...",
     "selectRole": "Оберіть роль...",
     "select": "Оберіть...",
+    "search": "Пошук...",
+    "noResults": "Нічого не знайдено",
     "saving": "Збереження...",
-    "saveSettings": "Зберегти налаштування",
-    "previous": "Назад",
-    "next": "Далі",
     "invalidJson": "Некоректний JSON — очікується об'єкт текстових значень",
     "fieldRequired": "Поле «{{field}}» обов'язкове",
+    "removeItem": "Видалити {{label}}",
+    "selectedCount_one": "Обрано: {{count}}",
+    "selectedCount_other": "Обрано: {{count}}",
+    "selectedCount_few": "Обрано: {{count}}",
+    "selectedCount_many": "Обрано: {{count}}",
+    "loading": "Завантаження...",
     "numberRange": "Введіть число від {{min}} до {{max}}."
   },
   "pagination": {
     "previous": "Назад",
     "next": "Далі",
-    "page": "Сторінка {{page}} з {{total}}",
-    "showing": "Показано {{from}}–{{to}} з {{total}} результатів",
-    "showingPage": "Сторінка {{page}} з {{total}} (всього {{count}})"
+    "page": "Сторінка {{page}} з {{total}}"
   },
   "header": {
-    "settings": "Налаштування",
     "logout": "Вийти",
     "toggleSidebar": "Перемкнути бічну панель",
     "refreshData": "Оновити дані Discord"
@@ -120,64 +114,60 @@
   },
   "empty": {
     "noData": "Дані відсутні",
-    "noResults": "Результатів не знайдено",
-    "noItems": "Елементів поки немає"
+    "noResults": "Результатів не знайдено"
   },
   "time": {
-    "seconds": "секунди",
     "minutes": "хвилини",
     "hours": "години",
     "days": "дні",
-    "ago": "{{time}} тому",
-    "in": "через {{time}}",
-    "weeks": "weeks"
+    "weeks": "тижні"
   },
   "confirm": {
-    "title": "Ви впевнені?",
     "deleteTitle": "Підтвердження видалення",
     "deleteMessage": "Цю дію не можна скасувати.",
     "unsavedChanges": "У вас є незбережені зміни. Ви впевнені, що хочете піти?"
   },
   "accessibility": {
     "skipToContent": "Перейти до основного вмісту",
-    "loading": "Завантаження вмісту",
-    "loaded": "Вміст завантажено",
     "error": "Сталася помилка",
-    "menuOpen": "Меню відкрите",
-    "menuClosed": "Меню закрите"
+    "notifications": "Сповіщення"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Пошук мов...",
+    "noResults": "Мову не знайдено"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Вставити змінну",
+    "search": "Пошук змінних…",
+    "noMatches": "Збігів немає",
+    "unknown": "Невідома змінна {{token}}",
+    "didYouMean": "можливо, ви мали на увазі {{suggestion}}?",
+    "results_one": "Доступна {{count}} змінна",
+    "results_other": "Доступно {{count}} змінної",
+    "results_few": "Доступні {{count}} змінні",
+    "results_many": "Доступно {{count}} змінних",
+    "hintSr": "Введіть відкривну фігурну дужку, щоб переглянути доступні змінні",
+    "errorsLabel": "Помилки у змінних"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Згадує користувача",
+    "userTag": "Тег користувача (наприклад, name#0001)",
+    "userName": "Ім'я користувача",
+    "userId": "ID користувача",
+    "userAvatar": "URL аватара користувача",
+    "server": "Назва сервера",
+    "serverId": "ID сервера",
+    "memberCount": "Кількість учасників сервера",
+    "serverIcon": "URL значка сервера",
+    "level": "Рівень, якого досяг учасник",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "Згадує користувача, який викликав команду",
+      "username": "Відображуване ім'я користувача",
+      "userId": "ID користувача",
+      "server": "Назва сервера",
+      "channel": "Згадка каналу",
+      "channelName": "Назва каналу",
+      "memberCount": "Кількість учасників сервера"
     }
   },
   "palette": {

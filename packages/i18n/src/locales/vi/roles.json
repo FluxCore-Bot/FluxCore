@@ -40,16 +40,12 @@
     "createPanel": "Tạo Bảng",
     "editPanel": "Chỉnh Sửa Bảng"
   },
-  "panelList": {
-    "title": "Tất Cả Bảng"
-  },
   "form": {
     "name": "Tên",
     "namePlaceholder": "vd. Vai Trò Màu Sắc",
     "type": "Loại",
     "mode": "Chế Độ",
     "channel": "Kênh",
-    "channelPlaceholder": "Chọn kênh",
     "minRoles": "Vai Trò Tối Thiểu",
     "minRolesPlaceholder": "0",
     "maxRoles": "Vai Trò Tối Đa",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Vai Trò",
-    "rolePlaceholder": "Chọn vai trò",
     "label": "Nhãn",
-    "labelPlaceholder": "Nhãn nút",
     "emoji": "Emoji",
-    "emojiPlaceholder": "vd. sao",
     "description": "Mô Tả",
-    "descriptionPlaceholder": "Mô tả tùy chọn",
     "style": "Kiểu"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Xem Trước Trực Tiếp",
-    "description": "Xem trước cách các bảng của bạn sẽ xuất hiện trên Discord.",
-    "selectRoles": "Chọn vai trò...",
-    "noPreview": "Không có bảng nào để xem trước."
+    "selectRoles": "Chọn vai trò..."
   },
   "empty": "Chưa có bảng vai trò nào được tạo. Nhấp vào \"Tạo Bảng\" để bắt đầu.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Chọn vai trò cho mỗi mục."
   },
   "loading": "Đang tải bảng...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Bạn có chắc muốn xóa bảng vai trò này không? Hành động này không thể hoàn tác."
 }

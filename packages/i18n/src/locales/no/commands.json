@@ -37,9 +37,7 @@
     "response": "Svar",
     "message": "Melding",
     "embedTitle": "Innbyggingstittel",
-    "embedDescription": "Innbyggingsbeskrivelse",
-    "color": "Farge",
-    "footer": "Bunntekst"
+    "embedDescription": "Innbyggingsbeskrivelse"
   },
   "options": {
     "cooldown": "Nedkjølingstid (sekunder)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Begrensninger",
     "allowedChannels": "Tillatte kanaler (tom = alle)",
-    "allowedRoles": "Tillatte roller (tom = alle)",
-    "addChannel": "Legg til kanal",
-    "addRole": "Legg til rolle"
+    "allowedRoles": "Tillatte roller (tom = alle)"
   },
   "actions": {
     "create": "Opprett",
@@ -66,12 +62,9 @@
     "removeRole": "Fjern rolle"
   },
   "actionsSection": {
-    "title": "Handlinger ({{count}}/5)",
-    "noActions": "Ingen handlinger konfigurert. Legg til en handling for å definere hva denne kommandoen gjør.",
-    "maxActions": "Maksimalt 5 handlinger per kommando"
+    "title": "Handlinger ({{count}}/5)"
   },
   "variables": {
-    "title": "Malvariabler",
     "description": "Bruk disse variablene i kommandosvarene dine. De erstattes med de faktiske verdiene når kommandoen utløses.",
     "table": {
       "variable": "Variabel",
@@ -101,8 +94,6 @@
   "empty": "Ingen egendefinerte kommandoer opprettet ennå.",
   "loading": "Laster kommandoer...",
   "badge": {
-    "active": "Aktiv",
-    "disabled": "Deaktivert",
     "text": "Tekst",
     "embed": "Innbygging"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Kommandonavn er påkrevd"
   },
   "triggerPrefix": "Utløser: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Er du sikker på at du vil slette denne kommandoen? Denne handlingen kan ikke angres."
 }

@@ -7,28 +7,19 @@
     "executions": "اجراها",
     "successRate": "نرخ موفقیت"
   },
-  "errorsInLast24h": "{{count}} خطا در ۲۴ ساعت گذشته",
-  "errorsInLast24h_other": "{{count}} خطا در ۲۴ ساعت گذشته",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "فعالیت‌های اخیر",
+    "viewAllLogs": "مشاهده همه گزارش‌ها",
+    "empty": "هنوز فعالیتی ثبت نشده است"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "پرتکرارترین رویدادها",
+    "empty": "هنوز داده‌ای از رویدادها وجود ندارد"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "روند اجراها",
+    "success": "موفق",
+    "errors": "خطاها"
   },
   "attention": {
     "title": "نیازمند توجه",

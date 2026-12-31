@@ -13,9 +13,6 @@
     "enableTitle": "Washa mfumo wa ruhusa?",
     "enableDesc": "Kila mtu isipokuwa mmiliki wa seva atafikia tu kile majukumu yake ya dashibodi yanaruhusu. Wasio na jukumu hupoteza ufikiaji hadi wapewe."
   },
-  "warning": {
-    "disabled": "Mfumo wa ruhusa umezimwa. Wasimamizi wote wa dashibodi kwa sasa wana ufikiaji kamili. Uwashe hapo juu ili kutekeleza ruhusa za kina."
-  },
   "tabs": {
     "roles": "Majukumu",
     "auditLog": "Kumbukumbu ya Ukaguzi"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Majukumu ya Dashibodi",
     "empty": "Hakuna majukumu yaliyoundwa bado.",
-    "selectHint": "Chagua jukumu la kuhariri, au unda jipya.",
     "default": "Chaguo-msingi",
-    "name": "Jina",
-    "members": "Wanachama",
-    "permissions": "Ruhusa",
-    "edit": "Hariri",
     "delete": "Futa"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Jukumu \"{{name}}\" limeundwa"
   },
   "roleEditor": {
-    "memberCount": "Mwanachama {{count}}",
-    "memberCount_plural": "Wanachama {{count}}",
     "name": "Jina la Jukumu",
     "color": "Rangi",
     "defaultRole": "Jukumu la chaguo-msingi",
     "permissions": "Ruhusa",
     "allBadge": "Zote",
-    "discordRoles": "Majukumu ya Discord",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "Orodha ya ruhusa haikuweza kupakiwa. Jaribu kuonyesha upya ukurasa.",
     "registryEmpty": "Hakuna ruhusa zinazopatikana kugawiwa bado.",
@@ -63,14 +52,6 @@
       "assignedBy": "Imeongezwa na {{name}} tarehe {{date}}",
       "removeAria": "Ondoa {{name}} kutoka jukumu hili"
     }
-  },
-  "roleForm": {
-    "name": "Jina la Jukumu",
-    "discordRoles": "Majukumu ya Discord",
-    "permissions": "Ruhusa",
-    "create": "Unda Jukumu",
-    "update": "Sasisha Jukumu",
-    "cancel": "Ghairi"
   },
   "createDialog": {
     "title": "Unda Jukumu la Dashibodi",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "Futa jukumu \"{{name}}\"?",
-    "deleteMessage": "Hii itaondoa jukumu na kuondoa wanachama wote waliopewa. Kitendo hiki hakiwezi kutendwa upya.",
-    "deleteRole": "Una uhakika unataka kufuta jukumu hili? Wanachama watapoteza ruhusa zao zilizopewa."
-  },
-  "saveButton": {
-    "saving": "Inahifadhi...",
-    "save": "Hifadhi Mabadiliko"
+    "deleteMessage": "Hii itaondoa jukumu na kuondoa wanachama wote waliopewa. Kitendo hiki hakiwezi kutenduliwa."
   },
   "deleteButton": {
-    "deleting": "Inafuta...",
     "delete": "Futa"
   },
   "createButton": {
-    "creating": "Inaunda...",
     "create": "Unda"
   },
   "loading": "Inapakia ruhusa...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Ruhusa Imekataliwa",
+    "deniedMessage": "Huna ruhusa ya kufikia <1>{{module}}</1>.",
+    "requiredPermission": "Ruhusa inayohitajika:",
+    "yourRoles": "Majukumu yako:",
+    "contactOwner": "Wasiliana na mmiliki wa seva yako ili kuomba ufikiaji."
   }
 }

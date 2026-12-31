@@ -3,8 +3,7 @@
   "subtitle": "Organitza sortejos amb durada, requisits de participació i selecció de guanyadors personalitzables.",
   "stats": {
     "activeGiveaways": "Sortejos actius",
-    "pastGiveaways": "Sortejos passats",
-    "totalEntries": "Total de participacions"
+    "pastGiveaways": "Sortejos passats"
   },
   "table": {
     "prize": "Premi",
@@ -30,8 +29,7 @@
     "winnersCount": "Nombre de guanyadors",
     "duration": "Durada",
     "channel": "Canal",
-    "requiredRole": "Rol requerit",
-    "description": "Descripció"
+    "requiredRole": "Rol requerit"
   },
   "toast": {
     "created": "Sorteig creat",

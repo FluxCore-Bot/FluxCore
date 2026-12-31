@@ -13,9 +13,6 @@
     "enableTitle": "Uključiti sustav dopuštenja?",
     "enableDesc": "Svi osim vlasnika poslužitelja moći će pristupiti samo onome što dopuštaju njihove uloge na nadzornoj ploči. Osobe bez uloge gube pristup dok je ne dobiju."
   },
-  "warning": {
-    "disabled": "Sustav dozvola je onemogucen. Svi administratori nadzorne ploce trenutno imaju puni pristup. Omogucite ga iznad za primjenu detaljnih dozvola."
-  },
   "tabs": {
     "roles": "Uloge",
     "auditLog": "Revizijski zapis"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Uloge nadzorne ploce",
     "empty": "Nema stvorenih uloga.",
-    "selectHint": "Odaberite ulogu za uredivanje ili stvorite novu.",
     "default": "Zadano",
-    "name": "Naziv",
-    "members": "Clanovi",
-    "permissions": "Dozvole",
-    "edit": "Uredi",
     "delete": "Obrisi"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Uloga \"{{name}}\" stvorena"
   },
   "roleEditor": {
-    "memberCount": "{{count}} clan",
-    "memberCount_plural": "{{count}} clanova",
     "name": "Naziv uloge",
     "color": "Boja",
     "defaultRole": "Zadana uloga",
     "permissions": "Dozvole",
     "allBadge": "Sve",
-    "discordRoles": "Discord uloge",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "Popis dozvola nije uspio učitati. Pokušajte osvježiti stranicu.",
     "registryEmpty": "Trenutno nema dostupnih dozvola za dodjelu.",
@@ -63,14 +52,6 @@
       "assignedBy": "Dodao/la {{name}} dana {{date}}",
       "removeAria": "Ukloni {{name}} iz ove uloge"
     }
-  },
-  "roleForm": {
-    "name": "Naziv uloge",
-    "discordRoles": "Discord uloge",
-    "permissions": "Dozvole",
-    "create": "Stvori ulogu",
-    "update": "Azuriraj ulogu",
-    "cancel": "Odustani"
   },
   "createDialog": {
     "title": "Stvori ulogu nadzorne ploce",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "Obrisati ulogu \"{{name}}\"?",
-    "deleteMessage": "Ovo ce ukloniti ulogu i poništiti dodjelu svim clanovima. Ova radnja se ne moze ponistiti.",
-    "deleteRole": "Jeste li sigurni da zelite obrisati ovu ulogu? Clanovi ce izgubiti dodijeljene dozvole."
-  },
-  "saveButton": {
-    "saving": "Spremanje...",
-    "save": "Spremi promjene"
+    "deleteMessage": "Ovo ce ukloniti ulogu i poništiti dodjelu svim clanovima. Ova radnja se ne moze ponistiti."
   },
   "deleteButton": {
-    "deleting": "Brisanje...",
     "delete": "Obrisi"
   },
   "createButton": {
-    "creating": "Stvaranje...",
     "create": "Stvori"
   },
   "loading": "Ucitavanje dozvola...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Pristup odbijen",
+    "deniedMessage": "Nemate dozvolu za pristup modulu <1>{{module}}</1>.",
+    "requiredPermission": "Potrebna dozvola:",
+    "yourRoles": "Vaše uloge:",
+    "contactOwner": "Obratite se vlasniku poslužitelja kako biste zatražili pristup."
   }
 }

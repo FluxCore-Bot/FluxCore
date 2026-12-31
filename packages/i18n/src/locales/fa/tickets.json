@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "عنوان پنل",
     "channel": "کانال",
-    "buttonLabel": "برچسب دکمه",
-    "welcomeMessage": "پیام خوش‌آمدگویی",
     "category": "دسته‌بندی تیکت",
     "create": "ایجاد پنل",
-    "edit": "ویرایش پنل",
     "deploy": "استقرار پنل",
-    "openTicket": "Open Ticket"
+    "openTicket": "باز کردن تیکت"
   },
   "settings": {
     "transcriptChannel": "کانال رونوشت",
     "transcriptChannelDesc": "کانالی که رونوشت تیکت‌ها هنگام بسته شدن ذخیره می‌شود.",
     "maxTicketsPerUser": "حداکثر تیکت برای هر کاربر",
     "maxTicketsPerUserDesc": "حداکثر تعداد تیکت‌های باز که یک کاربر می‌تواند داشته باشد.",
-    "dmTranscript": "رونوشت با پیام خصوصی",
-    "dmTranscriptDesc": "ارسال نسخه‌ای از رونوشت به سازنده تیکت از طریق پیام خصوصی.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "نقش‌های کادر",
+    "namingFormatHint": "متغیرها: {number} (با صفرهای ابتدایی)، {username}",
     "autoClose": "بستن خودکار پس از (ساعت)",
     "autoCloseDesc": "تیکتی را که این مدت کسی در آن ننوشته می‌بندد. عدد 0 آن را خاموش می‌کند.",
     "staffRolesDesc": "می‌توانند تیکت‌ها را ببینند و بر عهده بگیرند.",

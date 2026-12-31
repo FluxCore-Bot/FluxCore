@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "FluxCore Kontrollpanel"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Server"
   },
   "actions": {
-    "undo": "Ångra",
     "save": "Spara",
     "cancel": "Avbryt",
     "delete": "Ta bort",
@@ -58,21 +56,18 @@
     "submit": "Skicka",
     "loading": "Laddar...",
     "retry": "Försök igen",
+    "undo": "Ångra",
     "openInDiscord": "Öppna i Discord"
   },
   "labels": {
     "enabled": "Aktiverad",
     "disabled": "Inaktiverad",
     "active": "Aktiv",
-    "inactive": "Inaktiv",
     "none": "Ingen",
     "all": "Alla",
-    "custom": "Anpassad",
-    "default": "Standard",
     "required": "Obligatorisk",
     "optional": "Valfri",
     "name": "Namn",
-    "description": "Beskrivning",
     "type": "Typ",
     "status": "Status",
     "channel": "Kanal",
@@ -80,35 +75,32 @@
     "role": "Roll",
     "roles": "Roller",
     "member": "Medlem",
-    "users": "Användare",
-    "conditions": "Villkor",
     "duration": "Varaktighet",
     "reason": "Orsak",
     "language": "Språk",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Alternativ"
   },
   "form": {
     "selectChannel": "Välj kanal...",
     "selectRole": "Välj roll...",
     "select": "Välj...",
+    "search": "Sök...",
+    "noResults": "Inga resultat",
     "saving": "Sparar...",
-    "saveSettings": "Spara inställningar",
-    "previous": "Föregående",
-    "next": "Nästa",
     "invalidJson": "Ogiltig JSON — ett objekt med textvärden förväntas",
     "fieldRequired": "{{field}} är obligatoriskt",
+    "removeItem": "Ta bort {{label}}",
+    "selectedCount_one": "{{count}} vald",
+    "selectedCount_other": "{{count}} valda",
+    "loading": "Laddar...",
     "numberRange": "Ange ett tal från {{min}} till {{max}}."
   },
   "pagination": {
     "previous": "Föregående",
     "next": "Nästa",
-    "page": "Sida {{page}} av {{total}}",
-    "showing": "Visar {{from}}–{{to}} av {{total}} resultat",
-    "showingPage": "Sida {{page}} av {{total}} ({{count}} totalt)"
+    "page": "Sida {{page}} av {{total}}"
   },
   "header": {
-    "settings": "Inställningar",
     "logout": "Logga ut",
     "toggleSidebar": "Växla sidofält",
     "refreshData": "Uppdatera Discord-data"
@@ -120,64 +112,58 @@
   },
   "empty": {
     "noData": "Ingen data tillgänglig",
-    "noResults": "Inga resultat hittades",
-    "noItems": "Inga objekt ännu"
+    "noResults": "Inga resultat hittades"
   },
   "time": {
-    "seconds": "sekunder",
     "minutes": "minuter",
     "hours": "timmar",
     "days": "dagar",
-    "ago": "{{time}} sedan",
-    "in": "om {{time}}",
-    "weeks": "weeks"
+    "weeks": "veckor"
   },
   "confirm": {
-    "title": "Är du säker?",
     "deleteTitle": "Bekräfta borttagning",
     "deleteMessage": "Denna åtgärd kan inte ångras.",
     "unsavedChanges": "Du har osparade ändringar. Är du säker på att du vill lämna?"
   },
   "accessibility": {
     "skipToContent": "Hoppa till huvudinnehåll",
-    "loading": "Laddar innehåll",
-    "loaded": "Innehåll laddat",
     "error": "Ett fel uppstod",
-    "menuOpen": "Menyn är öppen",
-    "menuClosed": "Menyn är stängd"
+    "notifications": "Aviseringar"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Sök språk...",
+    "noResults": "Inget språk hittades"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Infoga variabel",
+    "search": "Sök variabler…",
+    "noMatches": "Inga träffar",
+    "unknown": "Okänd variabel {{token}}",
+    "didYouMean": "menade du {{suggestion}}?",
+    "results_one": "{{count}} variabel tillgänglig",
+    "results_other": "{{count}} variabler tillgängliga",
+    "hintSr": "Skriv en vänsterklammer för att bläddra bland tillgängliga variabler",
+    "errorsLabel": "Fel i variabler"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Nämner användaren",
+    "userTag": "Användarens tagg (t.ex. namn#0001)",
+    "userName": "Användarens användarnamn",
+    "userId": "Användarens ID",
+    "userAvatar": "URL till användarens avatar",
+    "server": "Serverns namn",
+    "serverId": "Serverns ID",
+    "memberCount": "Antal medlemmar på servern",
+    "serverIcon": "URL till serverns ikon",
+    "level": "Nivån som medlemmen har nått",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "Nämner användaren som utlöste kommandot",
+      "username": "Användarens visningsnamn",
+      "userId": "Användar-ID",
+      "server": "Servernamn",
+      "channel": "Kanalomnämnande",
+      "channelName": "Kanalnamn",
+      "memberCount": "Antal medlemmar på servern"
     }
   },
   "palette": {

@@ -7,23 +7,14 @@
     "executions": "Выполнений",
     "successRate": "Процент успеха"
   },
-  "errorsInLast24h": "{{count}} ошибка за последние 24ч",
-  "errorsInLast24h_other": "{{count}} ошибок за последние 24ч",
   "recentActivity": {
     "title": "Недавняя активность",
     "viewAllLogs": "Все логи",
-    "empty": "Активность пока не зафиксирована",
-    "timeAgo": {
-      "justNow": "только что",
-      "minutes": "{{count}} мин назад",
-      "hours": "{{count}} ч назад",
-      "days": "{{count}} дн назад"
-    }
+    "empty": "Активность пока не зафиксирована"
   },
   "eventDistribution": {
     "title": "Топ событий",
-    "empty": "Данных о событиях пока нет",
-    "executions": "{{count}} выполнений"
+    "empty": "Данных о событиях пока нет"
   },
   "executionChart": {
     "title": "Динамика выполнений",

@@ -1,73 +1,54 @@
 {
   "title": "Maligayang Pagdating at Paalam",
   "subtitle": "I-configure ang mga mensahe ng maligayang pagdating at paalam, mga larawan, at mga auto-role.",
-  "loadingSubtitle": "I-configure ang mga mensahe ng maligayang pagdating at paalam para sa iyong server.",
   "tabs": {
     "welcome": "Maligayang Pagdating",
     "welcomeImage": "Larawan ng Pagbati",
     "farewell": "Paalam",
     "farewellImage": "Larawan ng Paalam",
-    "dm": "Welcome DM",
-    "autorole": "Auto-Role"
+    "dm": "DM ng Pagbati",
+    "autorole": "Awtomatikong Role"
   },
   "welcome": {
     "title": "Mensahe ng Pagbati",
     "description": "Magpadala ng custom na embed kapag sumali ang bagong miyembro.",
-    "channelLabel": "Welcome Channel ID",
-    "channelPlaceholder": "Channel ID...",
-    "embedBuilder": "Embed Builder"
+    "embedBuilder": "Tagabuo ng Embed"
   },
   "welcomeImage": {
     "title": "Larawan ng Pagbati",
-    "description": "Gumawa ng custom na image card na may avatar ng miyembro kapag sumali sila.",
-    "disabled": "Paganahin ang toggle sa itaas upang i-configure ang mga larawan ng pagbati."
+    "description": "Gumawa ng custom na image card na may avatar ng miyembro kapag sumali sila."
   },
   "farewell": {
     "title": "Mensahe ng Paalam",
-    "description": "Magpadala ng mensahe kapag umalis ang miyembro sa server.",
-    "channelLabel": "Farewell Channel ID",
-    "channelPlaceholder": "Channel ID..."
+    "description": "Magpadala ng mensahe kapag umalis ang miyembro sa server."
   },
   "farewellImage": {
     "title": "Larawan ng Paalam",
-    "description": "Gumawa ng custom na farewell card kapag umalis ang miyembro.",
-    "disabled": "Paganahin ang toggle sa itaas upang i-configure ang mga larawan ng paalam."
+    "description": "Gumawa ng custom na farewell card kapag umalis ang miyembro."
   },
   "dm": {
-    "title": "Welcome DM",
+    "title": "DM ng Pagbati",
     "description": "Magpadala ng direktang mensahe sa mga bagong miyembro. Tahimik na mabibigo kung hindi pinagana ang mga DM."
   },
   "autorole": {
-    "title": "Auto-Role",
-    "description": "Awtomatikong magtalaga ng mga role sa mga bagong miyembro kapag sumali sila. Excluded ang mga bot. Ang bot ay dapat magkaroon ng mas mataas na role kaysa sa mga role na nakalista dito.",
-    "label": "Mga Role ID (comma-separated)",
-    "placeholder": "123456789, 987654321"
+    "title": "Awtomatikong Role",
+    "description": "Awtomatikong magtalaga ng mga role sa mga bagong miyembro kapag sumali sila. Excluded ang mga bot. Ang bot ay dapat magkaroon ng mas mataas na role kaysa sa mga role na nakalista dito."
   },
   "embed": {
     "title": "Pamagat",
     "description": "Paglalarawan",
     "color": "Kulay (hex)",
     "footer": "Footer",
-    "thumbnail": "Thumbnail URL",
-    "image": "Image URL",
+    "thumbnail": "URL ng Thumbnail",
+    "image": "URL ng Larawan",
     "variables": "Mga Variable:",
-    "titlePlaceholder": "Welcome to {server}!",
-    "descriptionPlaceholder": "Hey {user}, welcome to **{server}**! You are member #{membercount}.",
-    "footerPlaceholder": "Footer text..."
-  },
-  "saveChanges": "I-save ang mga Pagbabago",
-  "saving": "Sino-save...",
-  "sendTest": "Magpadala ng Test na Mensahe",
-  "sending": "Nagpapadala...",
-  "toast": {
-    "saved": "Nai-save ang configuration ng pagbati",
-    "saveFailed": "Hindi na-save ang configuration",
-    "testSent": "Napadala ang test na mensahe",
-    "testFailed": "Hindi napadala ang test na mensahe"
+    "titlePlaceholder": "Maligayang pagdating sa {server}!",
+    "descriptionPlaceholder": "Hi {user}, maligayang pagdating sa **{server}**! Ikaw ang ika-{membercount} na miyembro.",
+    "footerPlaceholder": "Text ng footer..."
   },
   "defaults": {
-    "welcomeSubtitle": "Welcome to {server}!",
-    "farewellSubtitle": "Goodbye, {user.name}!"
+    "welcomeSubtitle": "Maligayang pagdating sa {server}!",
+    "farewellSubtitle": "Paalam, {user.name}!"
   },
   "messageStyle": {
     "label": "Estilo ng Mensahe",
@@ -79,79 +60,94 @@
     "contentPlaceholder": "Maligayang pagdating {user} sa {server}!"
   },
   "imageEditor": {
-    "livePreview": "Live Preview",
-    "previewAlt": "{{type}} image preview",
-    "generatingPreview": "Generating preview...",
-    "previewPlaceholder": "Preview will appear here",
+    "livePreview": "Live na Preview",
+    "generatingPreview": "Ginagawa ang preview...",
+    "previewPlaceholder": "Lalabas dito ang preview",
+    "previewFailedHint": "Hindi nagawa ang preview. Subukang mag-refresh o magpalit ng mode.",
+    "clientMode": "Agaran",
+    "serverMode": "Server",
+    "switchToServer": "Lumipat sa preview ng server",
+    "switchToClient": "Lumipat sa agarang preview",
     "template": "Template",
     "background": {
       "title": "Background",
-      "solidColor": "Solid Color",
+      "solidColor": "Iisang Kulay",
       "gradient": "Gradient",
-      "customImage": "Custom Image",
-      "colorPicker": "Background color picker",
-      "colorHex": "Background color hex value",
-      "uploadImage": "Upload background image",
-      "upload": "Upload Image",
-      "uploading": "Uploading...",
-      "set": "Background set",
-      "fileHint": "JPG, PNG, or WebP. Max 3 MB."
+      "customImage": "Custom na Larawan",
+      "colorPicker": "Pampili ng kulay ng background",
+      "colorHex": "Hex value ng kulay ng background",
+      "uploadImage": "Mag-upload ng larawan para sa background",
+      "upload": "Mag-upload ng Larawan",
+      "uploading": "Nag-a-upload...",
+      "set": "Naitakda na ang background",
+      "fileHint": "JPG, PNG, o WebP. Hanggang 3 MB."
     },
     "overlay": {
-      "title": "Overlay Darkening",
+      "title": "Pampadilim na Overlay",
       "opacity": "Opacity"
     },
     "avatar": {
       "title": "Avatar",
-      "shape": "Shape",
-      "shapeCircle": "Circle",
-      "shapeRounded": "Rounded Square",
-      "shapeSquare": "Square",
-      "borderWidth": "Border Width",
-      "borderColor": "Border Color",
-      "borderColorPicker": "Avatar border color picker",
-      "borderColorHex": "Avatar border color hex value",
-      "glowEffect": "Glow Effect",
-      "glowColorPicker": "Avatar glow color picker",
-      "glowColorHex": "Avatar glow color hex value"
+      "shape": "Hugis",
+      "shapeCircle": "Bilog",
+      "shapeRounded": "Parisukat na Bilugan ang Sulok",
+      "shapeSquare": "Parisukat",
+      "borderWidth": "Kapal ng Border",
+      "borderColor": "Kulay ng Border",
+      "borderColorPicker": "Pampili ng kulay ng border ng avatar",
+      "borderColorHex": "Hex value ng kulay ng border ng avatar",
+      "glowEffect": "Epekto ng Glow",
+      "glowColorPicker": "Pampili ng kulay ng glow ng avatar",
+      "glowColorHex": "Hex value ng kulay ng glow ng avatar"
     },
     "typography": {
-      "title": "Typography",
-      "titleSection": "Title (Username)",
-      "subtitleSection": "Subtitle (Custom Text)",
+      "title": "Tipograpiya",
+      "titleSection": "Pamagat (Username)",
+      "subtitleSection": "Subtitle (Custom na Teksto)",
       "font": "Font",
-      "color": "Color",
-      "size": "Size",
-      "text": "Text",
-      "titleColorPicker": "Title color picker",
-      "titleColorHex": "Title color hex value",
-      "subtitleColorPicker": "Subtitle color picker",
-      "subtitleColorHex": "Subtitle color hex value",
-      "subtitlePlaceholder": "Welcome to {server}!",
-      "subtitleVariables": "Variables: {user.name} {server} {membercount}"
+      "color": "Kulay",
+      "size": "Laki",
+      "text": "Teksto",
+      "titleColorPicker": "Pampili ng kulay ng pamagat",
+      "titleColorHex": "Hex value ng kulay ng pamagat",
+      "subtitleColorPicker": "Pampili ng kulay ng subtitle",
+      "subtitleColorHex": "Hex value ng kulay ng subtitle",
+      "subtitlePlaceholder": "Maligayang pagdating sa {server}!",
+      "subtitleVariables": "Mga Variable: {user.name} {server} {membercount}"
     },
     "accent": {
-      "title": "Accent Color",
-      "colorPicker": "Accent color picker",
-      "colorHex": "Accent color hex value",
-      "hint": "Used for decorations, borders, and template accents."
+      "title": "Kulay ng Accent",
+      "colorPicker": "Pampili ng kulay ng accent",
+      "colorHex": "Hex value ng kulay ng accent",
+      "hint": "Ginagamit para sa mga dekorasyon, border, at accent ng template."
     },
     "delivery": {
-      "title": "Delivery Mode",
-      "with": "With embed message",
-      "before": "Before embed message",
-      "only": "Image only (no embed)"
+      "title": "Paraan ng Pagpapadala",
+      "with": "Kasama ng embed na mensahe",
+      "before": "Bago ang embed na mensahe",
+      "only": "Larawan lang (walang embed)"
     },
     "toast": {
-      "imageTooLarge": "Background image must be under 3 MB",
-      "uploaded": "Background uploaded",
-      "uploadFailed": "Failed to upload background",
-      "previewFailed": "Failed to generate preview"
+      "imageTooLarge": "Dapat mas mababa sa 3 MB ang larawan sa background",
+      "uploaded": "Na-upload na ang background",
+      "uploadFailed": "Hindi na-upload ang background",
+      "previewFailed": "Hindi nagawa ang preview"
     },
-    "previewFailedHint": "Preview failed to render. Try refreshing or switching modes.",
-    "clientMode": "Instant",
-    "serverMode": "Server",
-    "switchToServer": "Switch to server preview",
-    "switchToClient": "Switch to instant preview"
+    "templates": {
+      "aurora": "Parang panaginip na mga gradient na may malambot na glow. Magaan at puno ng dating.",
+      "elegant": "Pinong layout na may maninipis na border at banayad na divider. Premium at elegante.",
+      "horizon": "Pahalang na layout na may avatar sa kaliwa at teksto sa kanan. Moderno at balanse.",
+      "minimal": "Napakalinis, may maliit na avatar at maikling teksto. Lumulutang ang ganda ng background.",
+      "neon": "Hango sa cyberpunk na may mga neon accent at glow. Ginawa para sa mga gaming server.",
+      "starter": "Klasikong layout na nakagitna. Malinis at bagay sa kahit anong server."
+    }
+  },
+  "sendTest": "Magpadala ng Test na Mensahe",
+  "sending": "Nagpapadala...",
+  "toast": {
+    "saved": "Nai-save ang configuration ng pagbati",
+    "saveFailed": "Hindi na-save ang configuration",
+    "testSent": "Napadala ang test na mensahe",
+    "testFailed": "Hindi napadala ang test na mensahe"
   }
 }

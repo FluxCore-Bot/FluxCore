@@ -1,25 +1,16 @@
 {
   "auth": {
     "notAuthenticated": "Tidak disahkan",
-    "sessionExpired": "Sesi telah tamat",
-    "missingCode": "Parameter kod tidak dijumpai",
-    "tokenExchangeFailed": "Pertukaran token gagal",
-    "failedToFetchUser": "Gagal mendapatkan maklumat pengguna"
+    "sessionExpired": "Sesi telah tamat"
   },
   "permissions": {
     "noGuildPermission": "Tiada kebenaran untuk pelayan ini",
     "botNotInGuild": "Bot tidak berada dalam pelayan ini",
     "insufficientPermissions": "Kebenaran tidak mencukupi",
-    "permissionsNotResolved": "Kebenaran tidak dapat diselesaikan",
-    "requiresPermission": "Tindakan ini memerlukan kebenaran \"{{permission}}\""
+    "permissionsNotResolved": "Kebenaran tidak dapat diselesaikan"
   },
   "validation": {
-    "invalidInput": "Input tidak sah",
-    "missingField": "Medan diperlukan tidak dijumpai: {{field}}",
     "invalidFormat": "Format tidak sah untuk {{field}}",
-    "tooLong": "{{field}} melebihi panjang maksimum {{max}} aksara",
-    "tooShort": "{{field}} mesti sekurang-kurangnya {{min}} aksara",
-    "outOfRange": "{{field}} mesti berada antara {{min}} dan {{max}}",
     "emptyMessage": "Tulis sesuatu dahulu. Mesej kosong tidak boleh dihantar."
   },
   "resources": {
@@ -31,12 +22,7 @@
     "deleteFailed": "Gagal memadam {{resource}}"
   },
   "server": {
-    "internalError": "Ralat pelayan dalaman",
-    "serviceUnavailable": "Perkhidmatan tidak tersedia buat sementara",
     "rateLimited": "Terlalu banyak permintaan. Sila cuba lagi kemudian."
-  },
-  "csrf": {
-    "invalidToken": "Token CSRF tidak sah atau tidak dijumpai"
   },
   "bot": {
     "unreachable": "Bot tidak menjawab. Semak Discord, kemudian cuba lagi.",

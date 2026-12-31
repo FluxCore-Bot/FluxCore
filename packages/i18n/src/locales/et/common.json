@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "FluxCore juhtpaneel"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Server"
   },
   "actions": {
-    "undo": "Võta tagasi",
     "save": "Salvesta",
     "cancel": "Tühista",
     "delete": "Kustuta",
@@ -58,21 +56,18 @@
     "submit": "Esita",
     "loading": "Laadimine...",
     "retry": "Proovi uuesti",
+    "undo": "Võta tagasi",
     "openInDiscord": "Ava Discordis"
   },
   "labels": {
     "enabled": "Lubatud",
     "disabled": "Keelatud",
     "active": "Aktiivne",
-    "inactive": "Mitteaktiivne",
     "none": "Puudub",
     "all": "Kõik",
-    "custom": "Kohandatud",
-    "default": "Vaikimisi",
     "required": "Nõutav",
     "optional": "Valikuline",
     "name": "Nimi",
-    "description": "Kirjeldus",
     "type": "Tüüp",
     "status": "Olek",
     "channel": "Kanal",
@@ -80,35 +75,32 @@
     "role": "Roll",
     "roles": "Rollid",
     "member": "Liige",
-    "users": "Kasutajad",
-    "conditions": "Tingimused",
     "duration": "Kestus",
     "reason": "Põhjus",
     "language": "Keel",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Valikud"
   },
   "form": {
     "selectChannel": "Vali kanal...",
     "selectRole": "Vali roll...",
     "select": "Vali...",
+    "search": "Otsi...",
+    "noResults": "Tulemusi pole",
     "saving": "Salvestamine...",
-    "saveSettings": "Salvesta seaded",
-    "previous": "Eelmine",
-    "next": "Järgmine",
     "invalidJson": "Vigane JSON — oodati tekstiväärtuste objekti",
     "fieldRequired": "{{field}} on kohustuslik",
+    "removeItem": "Eemalda: {{label}}",
+    "selectedCount_one": "{{count}} valitud",
+    "selectedCount_other": "{{count}} valitud",
+    "loading": "Laadimine...",
     "numberRange": "Sisesta arv vahemikus {{min}} kuni {{max}}."
   },
   "pagination": {
     "previous": "Eelmine",
     "next": "Järgmine",
-    "page": "Lehekülg {{page}} / {{total}}",
-    "showing": "Kuvatakse {{from}}–{{to}} / {{total}} tulemust",
-    "showingPage": "Lehekülg {{page}} / {{total}} (kokku {{count}})"
+    "page": "Lehekülg {{page}} / {{total}}"
   },
   "header": {
-    "settings": "Seaded",
     "logout": "Logi välja",
     "toggleSidebar": "Lülita külgriba",
     "refreshData": "Värskenda Discord andmeid"
@@ -120,64 +112,58 @@
   },
   "empty": {
     "noData": "Andmed puuduvad",
-    "noResults": "Tulemusi ei leitud",
-    "noItems": "Üksusi pole veel"
+    "noResults": "Tulemusi ei leitud"
   },
   "time": {
-    "seconds": "sekundit",
     "minutes": "minutit",
     "hours": "tundi",
     "days": "päeva",
-    "ago": "{{time}} tagasi",
-    "in": "{{time}} pärast",
-    "weeks": "weeks"
+    "weeks": "nädalat"
   },
   "confirm": {
-    "title": "Kas oled kindel?",
     "deleteTitle": "Kinnita kustutamine",
     "deleteMessage": "Seda toimingut ei saa tagasi võtta.",
     "unsavedChanges": "Sul on salvestamata muudatused. Kas soovid kindlasti lahkuda?"
   },
   "accessibility": {
     "skipToContent": "Mine põhisisuni",
-    "loading": "Sisu laadimine",
-    "loaded": "Sisu laaditud",
     "error": "Tekkis viga",
-    "menuOpen": "Menüü on avatud",
-    "menuClosed": "Menüü on suletud"
+    "notifications": "Teavitused"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Otsi keeli...",
+    "noResults": "Keelt ei leitud"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Lisa muutuja",
+    "search": "Otsi muutujaid…",
+    "noMatches": "Vasteid pole",
+    "unknown": "Tundmatu muutuja {{token}}.",
+    "didYouMean": "Kas mõtlesid {{suggestion}}?",
+    "results_one": "{{count}} muutuja saadaval",
+    "results_other": "{{count}} muutujat saadaval",
+    "hintSr": "Saadaolevate muutujate sirvimiseks sisesta avav looksulg",
+    "errorsLabel": "Muutujate vead"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Mainib kasutajat",
+    "userTag": "Kasutaja silt (nt nimi#0001)",
+    "userName": "Kasutajanimi",
+    "userId": "Kasutaja ID",
+    "userAvatar": "Kasutaja avatari URL",
+    "server": "Serveri nimi",
+    "serverId": "Serveri ID",
+    "memberCount": "Serveri liikmete arv",
+    "serverIcon": "Serveri ikooni URL",
+    "level": "Tase, milleni liige jõudis",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "Mainib kasutajat, kes käivitas käsu",
+      "username": "Kasutaja kuvatav nimi",
+      "userId": "Kasutaja ID",
+      "server": "Serveri nimi",
+      "channel": "Kanali mainimine",
+      "channelName": "Kanali nimi",
+      "memberCount": "Serveri liikmete arv"
     }
   },
   "palette": {

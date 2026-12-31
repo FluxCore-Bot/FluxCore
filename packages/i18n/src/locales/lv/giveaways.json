@@ -3,8 +3,7 @@
   "subtitle": "Riekojiet izlozes ar pielgojiamu ilgumu, dalibas prasibam un uzvaretraja izveeli.",
   "stats": {
     "activeGiveaways": "Aktivaas izlozes",
-    "pastGiveaways": "Ieprieksejas izlozes",
-    "totalEntries": "Kopejie daliibnieki"
+    "pastGiveaways": "Ieprieksejas izlozes"
   },
   "table": {
     "prize": "Balva",
@@ -30,8 +29,7 @@
     "winnersCount": "Uzvaretaju skaits",
     "duration": "Ilgums",
     "channel": "Kanals",
-    "requiredRole": "Nepieciesama loma",
-    "description": "Apraksts"
+    "requiredRole": "Nepieciesama loma"
   },
   "toast": {
     "created": "Izloze izveidota",

@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "Starboard-konfiguration",
-    "description": "Konfigurera när och var stjärnmärkta meddelanden publiceras.",
     "channelId": "Starboard-kanal",
     "channelIdDesc": "Kanalen där stjärnmärkta meddelanden publiceras.",
     "starEmoji": "Stjärnemoji",
@@ -27,7 +26,7 @@
       "stars": "Stjärnor",
       "channel": "Kanal",
       "date": "Datum",
-      "author": "Author"
+      "author": "Författare"
     },
     "noMessages": "Inga stjärnmärkta meddelanden ännu."
   },

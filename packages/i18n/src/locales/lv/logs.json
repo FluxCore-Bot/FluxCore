@@ -27,11 +27,6 @@
       "success": "Veiksmīga",
       "failed": "Neveiksmīga"
     },
-    "pagination": {
-      "showing": "Rāda {{from}}–{{to}} no {{total}} rezultātiem",
-      "previous": "Iepriekšējā",
-      "next": "Nākamā"
-    },
     "empty": {
       "title": "Žurnāla ieraksti nav atrasti",
       "description": "Noteikumu izpildes žurnāli parādīsies šeit, kad automatizācijas noteikumi sāks darboties."
@@ -41,7 +36,6 @@
     "title": "Notikumu žurnāla pārlūks",
     "filter": {
       "allCategories": "Visas kategorijas",
-      "byUserId": "Filtrēt pēc lietotāja ID...",
       "entries": "{{count}} ieraksti"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Izpildītājs",
       "details": "Detaļas"
     },
-    "pagination": {
-      "page": "{{page}}. lappuse no {{total}} (kopā {{count}})",
-      "previous": "Iepriekšējā",
-      "next": "Nākamā"
-    },
     "empty": {
       "title": "Notikumu žurnāla ieraksti nav atrasti",
       "description": "Notikumu žurnāli parādīsies šeit, kad tiks konfigurēta reģistrācija un notikumi sāks parādīties."
     },
     "config": {
-      "selectChannel": "Atlasiet žurnāla kanālu",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Atlasiet žurnāla kanālu"
     },
     "details": {
       "before": "Pirms",
       "after": "Pēc",
       "rolesAdded": "Pievienotās lomas",
       "rolesRemoved": "Noņemtās lomas"
+    },
+    "types": {
+      "messageDelete": "Ziņas dzēšana",
+      "messageUpdate": "Ziņas rediģēšana",
+      "messageBulkDelete": "Ziņu masveida dzēšana",
+      "messagePin": "Ziņas piespraušana",
+      "messageUnpin": "Ziņas atspraušana",
+      "memberJoin": "Dalībnieka pievienošanās",
+      "memberLeave": "Dalībnieka aiziešana",
+      "memberBan": "Aizlieguma piešķiršana dalībniekam",
+      "memberUnban": "Dalībnieka aizlieguma atcelšana",
+      "memberKick": "Dalībnieka izraidīšana",
+      "memberNicknameChange": "Segvārda maiņa",
+      "memberRoleChange": "Dalībnieka lomu maiņa",
+      "voiceJoin": "Pievienošanās balss kanālam",
+      "voiceLeave": "Balss kanāla pamešana",
+      "voiceSwitch": "Balss kanāla maiņa",
+      "voiceMute": "Mikrofona izslēgšana vai ieslēgšana balss kanālā",
+      "voiceDeafen": "Skaņas izslēgšana vai ieslēgšana balss kanālā",
+      "channelCreate": "Kanāla izveide",
+      "channelDelete": "Kanāla dzēšana",
+      "channelUpdate": "Kanāla izmaiņas",
+      "roleCreate": "Lomas izveide",
+      "roleDelete": "Lomas dzēšana",
+      "roleUpdate": "Lomas izmaiņas",
+      "serverUpdate": "Servera iestatījumu izmaiņas",
+      "emojiUpdate": "Emocijzīmju izmaiņas",
+      "modWarn": "Brīdinājuma izteikšana",
+      "modKick": "Moderatora veikta izraidīšana",
+      "modBan": "Moderatora piešķirts aizliegums",
+      "modTempban": "Moderatora piešķirts pagaidu aizliegums",
+      "modTimeout": "Moderatora piešķirta noildze",
+      "modSoftban": "Moderatora piešķirts mīkstais aizliegums",
+      "modTempbanLiftFailed": "Neizdevusies pagaidu aizlieguma atcelšana"
     }
   }
 }

@@ -1,7 +1,6 @@
 {
   "title": "Tervitus ja hüvastijätt",
   "subtitle": "Seadista tervitus- ja hüvastijätusõnumid, pildid ja automaatsed rollid.",
-  "loadingSubtitle": "Seadista tervitus- ja hüvastijätusõnumid oma serverile.",
   "tabs": {
     "welcome": "Tervitus",
     "welcomeImage": "Tervituspilt",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "Tervitussõnum",
     "description": "Saada kohandatud manus, kui uus liige liitub.",
-    "channelLabel": "Tervituskanali ID",
-    "channelPlaceholder": "Kanali ID...",
     "embedBuilder": "Manuse koostaja"
   },
   "welcomeImage": {
     "title": "Tervituspilt",
-    "description": "Loo kohandatud pildikaart liikme avataraga, kui ta liitub.",
-    "disabled": "Luba ülal olev lüliti, et seadistada tervituspilte."
+    "description": "Loo kohandatud pildikaart liikme avataraga, kui ta liitub."
   },
   "farewell": {
     "title": "Hüvastijätusõnum",
-    "description": "Saada sõnum, kui liige serverist lahkub.",
-    "channelLabel": "Hüvastijätukanali ID",
-    "channelPlaceholder": "Kanali ID..."
+    "description": "Saada sõnum, kui liige serverist lahkub."
   },
   "farewellImage": {
     "title": "Hüvastijätupilt",
-    "description": "Loo kohandatud hüvastijätukaart, kui liige lahkub.",
-    "disabled": "Luba ülal olev lüliti, et seadistada hüvastijätupilte."
+    "description": "Loo kohandatud hüvastijätukaart, kui liige lahkub."
   },
   "dm": {
     "title": "Tervitus DM",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "Automaatne roll",
-    "description": "Määra automaatselt rollid uutele liikmetele, kui nad liituvad. Botid on välistatud. Botil peab olema kõrgem roll kui siin loetletud rollidel.",
-    "label": "Rollide ID-d (komadega eraldatud)",
-    "placeholder": "123456789, 987654321"
+    "description": "Määra automaatselt rollid uutele liikmetele, kui nad liituvad. Botid on välistatud. Botil peab olema kõrgem roll kui siin loetletud rollidel."
   },
   "embed": {
     "title": "Pealkiri",
@@ -51,23 +42,13 @@
     "thumbnail": "Pisipildi URL",
     "image": "Pildi URL",
     "variables": "Muutujad:",
-    "titlePlaceholder": "Welcome to {server}!",
-    "descriptionPlaceholder": "Hey {user}, welcome to **{server}**! You are member #{membercount}.",
-    "footerPlaceholder": "Footer text..."
-  },
-  "saveChanges": "Salvesta muudatused",
-  "saving": "Salvestan...",
-  "sendTest": "Saada testisõnum",
-  "sending": "Saadan...",
-  "toast": {
-    "saved": "Tervitusseadistus salvestatud",
-    "saveFailed": "Seadistuse salvestamine ebaõnnestus",
-    "testSent": "Testisõnum saadetud",
-    "testFailed": "Testisõnumi saatmine ebaõnnestus"
+    "titlePlaceholder": "Tere tulemast serverisse {server}!",
+    "descriptionPlaceholder": "Tere, {user}! Tere tulemast serverisse **{server}**! Oled meie {membercount}. liige.",
+    "footerPlaceholder": "Jaluse tekst..."
   },
   "defaults": {
-    "welcomeSubtitle": "Welcome to {server}!",
-    "farewellSubtitle": "Goodbye, {user.name}!"
+    "welcomeSubtitle": "Tere tulemast serverisse {server}!",
+    "farewellSubtitle": "Head aega, {user.name}!"
   },
   "messageStyle": {
     "label": "Sõnumi stiil",
@@ -79,79 +60,94 @@
     "contentPlaceholder": "Tere tulemast, {user}, serverisse {server}!"
   },
   "imageEditor": {
-    "livePreview": "Live Preview",
-    "previewAlt": "{{type}} image preview",
-    "generatingPreview": "Generating preview...",
-    "previewPlaceholder": "Preview will appear here",
-    "template": "Template",
+    "livePreview": "Reaalajas eelvaade",
+    "generatingPreview": "Eelvaate loomine...",
+    "previewPlaceholder": "Eelvaade ilmub siia",
+    "previewFailedHint": "Eelvaadet ei õnnestunud kuvada. Proovi värskendada või režiimi vahetada.",
+    "clientMode": "Kohene",
+    "serverMode": "Serveri oma",
+    "switchToServer": "Lülitu serveri eelvaatele",
+    "switchToClient": "Lülitu kohesele eelvaatele",
+    "template": "Mall",
     "background": {
-      "title": "Background",
-      "solidColor": "Solid Color",
-      "gradient": "Gradient",
-      "customImage": "Custom Image",
-      "colorPicker": "Background color picker",
-      "colorHex": "Background color hex value",
-      "uploadImage": "Upload background image",
-      "upload": "Upload Image",
-      "uploading": "Uploading...",
-      "set": "Background set",
-      "fileHint": "JPG, PNG, or WebP. Max 3 MB."
+      "title": "Taust",
+      "solidColor": "Ühtlane värv",
+      "gradient": "Üleminekuvärv",
+      "customImage": "Kohandatud pilt",
+      "colorPicker": "Taustavärvi valija",
+      "colorHex": "Taustavärvi hex-väärtus",
+      "uploadImage": "Laadi üles taustapilt",
+      "upload": "Laadi pilt üles",
+      "uploading": "Üleslaadimine...",
+      "set": "Taust määratud",
+      "fileHint": "JPG, PNG või WebP. Kuni 3 MB."
     },
     "overlay": {
-      "title": "Overlay Darkening",
-      "opacity": "Opacity"
+      "title": "Tausta tumendamine",
+      "opacity": "Läbipaistmatus"
     },
     "avatar": {
       "title": "Avatar",
-      "shape": "Shape",
-      "shapeCircle": "Circle",
-      "shapeRounded": "Rounded Square",
-      "shapeSquare": "Square",
-      "borderWidth": "Border Width",
-      "borderColor": "Border Color",
-      "borderColorPicker": "Avatar border color picker",
-      "borderColorHex": "Avatar border color hex value",
-      "glowEffect": "Glow Effect",
-      "glowColorPicker": "Avatar glow color picker",
-      "glowColorHex": "Avatar glow color hex value"
+      "shape": "Kuju",
+      "shapeCircle": "Ring",
+      "shapeRounded": "Ümarate nurkadega ruut",
+      "shapeSquare": "Ruut",
+      "borderWidth": "Äärise laius",
+      "borderColor": "Äärise värv",
+      "borderColorPicker": "Avatari äärise värvi valija",
+      "borderColorHex": "Avatari äärise värvi hex-väärtus",
+      "glowEffect": "Helendusefekt",
+      "glowColorPicker": "Avatari helenduse värvi valija",
+      "glowColorHex": "Avatari helenduse värvi hex-väärtus"
     },
     "typography": {
-      "title": "Typography",
-      "titleSection": "Title (Username)",
-      "subtitleSection": "Subtitle (Custom Text)",
+      "title": "Tüpograafia",
+      "titleSection": "Pealkiri (kasutajanimi)",
+      "subtitleSection": "Alapealkiri (kohandatud tekst)",
       "font": "Font",
-      "color": "Color",
-      "size": "Size",
-      "text": "Text",
-      "titleColorPicker": "Title color picker",
-      "titleColorHex": "Title color hex value",
-      "subtitleColorPicker": "Subtitle color picker",
-      "subtitleColorHex": "Subtitle color hex value",
-      "subtitlePlaceholder": "Welcome to {server}!",
-      "subtitleVariables": "Variables: {user.name} {server} {membercount}"
+      "color": "Värv",
+      "size": "Suurus",
+      "text": "Tekst",
+      "titleColorPicker": "Pealkirja värvi valija",
+      "titleColorHex": "Pealkirja värvi hex-väärtus",
+      "subtitleColorPicker": "Alapealkirja värvi valija",
+      "subtitleColorHex": "Alapealkirja värvi hex-väärtus",
+      "subtitlePlaceholder": "Tere tulemast serverisse {server}!",
+      "subtitleVariables": "Muutujad: {user.name} {server} {membercount}"
     },
     "accent": {
-      "title": "Accent Color",
-      "colorPicker": "Accent color picker",
-      "colorHex": "Accent color hex value",
-      "hint": "Used for decorations, borders, and template accents."
+      "title": "Rõhuvärv",
+      "colorPicker": "Rõhuvärvi valija",
+      "colorHex": "Rõhuvärvi hex-väärtus",
+      "hint": "Kasutatakse kaunistuste, ääriste ja malli rõhuelementide jaoks."
     },
     "delivery": {
-      "title": "Delivery Mode",
-      "with": "With embed message",
-      "before": "Before embed message",
-      "only": "Image only (no embed)"
+      "title": "Saatmisviis",
+      "with": "Koos manusega",
+      "before": "Enne manust",
+      "only": "Ainult pilt (ilma manuseta)"
     },
     "toast": {
-      "imageTooLarge": "Background image must be under 3 MB",
-      "uploaded": "Background uploaded",
-      "uploadFailed": "Failed to upload background",
-      "previewFailed": "Failed to generate preview"
+      "imageTooLarge": "Taustapilt peab olema väiksem kui 3 MB",
+      "uploaded": "Taust üles laaditud",
+      "uploadFailed": "Tausta üleslaadimine ebaõnnestus",
+      "previewFailed": "Eelvaate loomine ebaõnnestus"
     },
-    "previewFailedHint": "Preview failed to render. Try refreshing or switching modes.",
-    "clientMode": "Instant",
-    "serverMode": "Server",
-    "switchToServer": "Switch to server preview",
-    "switchToClient": "Switch to instant preview"
+    "templates": {
+      "aurora": "Unenäolised värviüleminekud pehme helendusega. Eeterlik ja meeleolukas.",
+      "elegant": "Viimistletud paigutus õhukeste ääriste ja peente eraldusjoontega. Esinduslik ja elegantne.",
+      "horizon": "Laiuti jaotatud paigutus, avatar vasakul ja tekst paremal. Kaasaegne ja tasakaalus.",
+      "minimal": "Eriti puhas, väikese avatari ja lühikese tekstiga. Laseb taustal särada.",
+      "neon": "Küberpungist inspireeritud, neoonaktsentide ja helendusega. Loodud mänguserveritele.",
+      "starter": "Klassikaline keskele joondatud paigutus. Puhas ja universaalne, sobib igale serverile."
+    }
+  },
+  "sendTest": "Saada testisõnum",
+  "sending": "Saadan...",
+  "toast": {
+    "saved": "Tervitusseadistus salvestatud",
+    "saveFailed": "Seadistuse salvestamine ebaõnnestus",
+    "testSent": "Testisõnum saadetud",
+    "testFailed": "Testisõnumi saatmine ebaõnnestus"
   }
 }

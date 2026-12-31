@@ -27,11 +27,6 @@
       "success": "সফল",
       "failed": "ব্যর্থ"
     },
-    "pagination": {
-      "showing": "{{total}} ফলাফলের মধ্যে {{from}} থেকে {{to}} দেখানো হচ্ছে",
-      "previous": "পূর্ববর্তী",
-      "next": "পরবর্তী"
-    },
     "empty": {
       "title": "কোনো লগ পাওয়া যায়নি",
       "description": "অটোমেশন নিয়ম চলা শুরু হলে নিয়ম এক্সিকিউশন লগ এখানে দেখাবে।"
@@ -41,7 +36,6 @@
     "title": "ইভেন্ট লগ ব্রাউজার",
     "filter": {
       "allCategories": "সব ক্যাটাগরি",
-      "byUserId": "ব্যবহারকারী ID দিয়ে ফিল্টার করুন...",
       "entries": "{{count}}টি এন্ট্রি"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "এক্সিকিউটর",
       "details": "বিস্তারিত"
     },
-    "pagination": {
-      "page": "পৃষ্ঠা {{page}} / {{total}} ({{count}} মোট)",
-      "previous": "পূর্ববর্তী",
-      "next": "পরবর্তী"
-    },
     "empty": {
       "title": "কোনো ইভেন্ট লগ পাওয়া যায়নি",
       "description": "লগিং কনফিগার হলে এবং ইভেন্ট শুরু হলে ইভেন্ট লগ এখানে দেখাবে।"
     },
     "config": {
-      "selectChannel": "লগ চ্যানেল বেছে নিন",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "লগ চ্যানেল বেছে নিন"
     },
     "details": {
       "before": "আগে",
       "after": "পরে",
       "rolesAdded": "যোগ করা রোল",
       "rolesRemoved": "সরানো রোল"
+    },
+    "types": {
+      "messageDelete": "বার্তা মুছে ফেলা",
+      "messageUpdate": "বার্তা সম্পাদনা",
+      "messageBulkDelete": "একসঙ্গে অনেক বার্তা মুছে ফেলা",
+      "messagePin": "বার্তা পিন করা",
+      "messageUnpin": "বার্তা আনপিন করা",
+      "memberJoin": "সদস্য যোগদান",
+      "memberLeave": "সদস্য প্রস্থান",
+      "memberBan": "সদস্য নিষিদ্ধ করা",
+      "memberUnban": "সদস্যের নিষেধাজ্ঞা প্রত্যাহার",
+      "memberKick": "সদস্য কিক করা",
+      "memberNicknameChange": "ডাকনাম পরিবর্তন",
+      "memberRoleChange": "সদস্যের রোল পরিবর্তন",
+      "voiceJoin": "ভয়েস চ্যানেলে যোগদান",
+      "voiceLeave": "ভয়েস চ্যানেল ত্যাগ",
+      "voiceSwitch": "ভয়েস চ্যানেল বদল",
+      "voiceMute": "ভয়েসে মিউট বা আনমিউট করা",
+      "voiceDeafen": "ভয়েসে শোনা বন্ধ বা চালু করা",
+      "channelCreate": "চ্যানেল তৈরি",
+      "channelDelete": "চ্যানেল মুছে ফেলা",
+      "channelUpdate": "চ্যানেল পরিবর্তন",
+      "roleCreate": "রোল তৈরি",
+      "roleDelete": "রোল মুছে ফেলা",
+      "roleUpdate": "রোল পরিবর্তন",
+      "serverUpdate": "সার্ভার সেটিংস পরিবর্তন",
+      "emojiUpdate": "ইমোজি পরিবর্তন",
+      "modWarn": "সতর্কতা প্রদান",
+      "modKick": "মডারেটরের দেওয়া কিক",
+      "modBan": "মডারেটরের দেওয়া নিষেধাজ্ঞা",
+      "modTempban": "মডারেটরের দেওয়া অস্থায়ী নিষেধাজ্ঞা",
+      "modTimeout": "মডারেটরের দেওয়া টাইমআউট",
+      "modSoftban": "মডারেটরের দেওয়া সফটব্যান",
+      "modTempbanLiftFailed": "অস্থায়ী নিষেধাজ্ঞা তুলতে ব্যর্থতা"
     }
   }
 }

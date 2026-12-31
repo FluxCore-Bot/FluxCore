@@ -3,8 +3,7 @@
   "subtitle": "Tổ chức giveaway với thời gian, yêu cầu tham gia và cách chọn người thắng tùy chỉnh.",
   "stats": {
     "activeGiveaways": "Giveaway Đang Diễn Ra",
-    "pastGiveaways": "Giveaway Đã Kết Thúc",
-    "totalEntries": "Tổng Lượt Tham Gia"
+    "pastGiveaways": "Giveaway Đã Kết Thúc"
   },
   "table": {
     "prize": "Giải Thưởng",
@@ -30,8 +29,7 @@
     "winnersCount": "Số Người Thắng",
     "duration": "Thời Lượng",
     "channel": "Kênh",
-    "requiredRole": "Vai Trò Yêu Cầu",
-    "description": "Mô Tả"
+    "requiredRole": "Vai Trò Yêu Cầu"
   },
   "toast": {
     "created": "Đã tạo giveaway",

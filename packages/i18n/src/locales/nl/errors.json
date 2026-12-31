@@ -1,25 +1,16 @@
 {
   "auth": {
     "notAuthenticated": "Niet geverifieerd",
-    "sessionExpired": "Sessie verlopen",
-    "missingCode": "Codeparameter ontbreekt",
-    "tokenExchangeFailed": "Token-uitwisseling mislukt",
-    "failedToFetchUser": "Gebruikersinfo ophalen mislukt"
+    "sessionExpired": "Sessie verlopen"
   },
   "permissions": {
     "noGuildPermission": "Geen toestemming voor deze server",
     "botNotInGuild": "Bot bevindt zich niet op deze server",
     "insufficientPermissions": "Onvoldoende rechten",
-    "permissionsNotResolved": "Rechten niet opgelost",
-    "requiresPermission": "Deze actie vereist de toestemming \"{{permission}}\""
+    "permissionsNotResolved": "Rechten niet opgelost"
   },
   "validation": {
-    "invalidInput": "Ongeldige invoer",
-    "missingField": "Verplicht veld ontbreekt: {{field}}",
     "invalidFormat": "Ongeldig formaat voor {{field}}",
-    "tooLong": "{{field}} overschrijdt de maximale lengte van {{max}} tekens",
-    "tooShort": "{{field}} moet minimaal {{min}} tekens bevatten",
-    "outOfRange": "{{field}} moet tussen {{min}} en {{max}} liggen",
     "emptyMessage": "Schrijf eerst iets. Een leeg bericht kan niet worden verstuurd."
   },
   "resources": {
@@ -31,12 +22,7 @@
     "deleteFailed": "{{resource}} verwijderen mislukt"
   },
   "server": {
-    "internalError": "Interne serverfout",
-    "serviceUnavailable": "Service tijdelijk niet beschikbaar",
     "rateLimited": "Te veel verzoeken. Probeer het later opnieuw."
-  },
-  "csrf": {
-    "invalidToken": "Ongeldig of ontbrekend CSRF-token"
   },
   "bot": {
     "unreachable": "De bot antwoordde niet. Controleer Discord en probeer het dan opnieuw.",

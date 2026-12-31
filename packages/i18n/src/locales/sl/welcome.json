@@ -1,7 +1,6 @@
 {
   "title": "Dobrodošlica in poslovitev",
   "subtitle": "Konfigurirajte sporočila dobrodošlice in poslovitve, slike ter samodejno dodeljene vloge.",
-  "loadingSubtitle": "Konfigurirajte sporočila dobrodošlice in poslovitve za vaš strežnik.",
   "tabs": {
     "welcome": "Dobrodošlica",
     "welcomeImage": "Slika dobrodošlice",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "Sporočilo dobrodošlice",
     "description": "Pošljite lastno vdelano vsebino, ko se pridruži nov član.",
-    "channelLabel": "ID kanala dobrodošlice",
-    "channelPlaceholder": "ID kanala...",
     "embedBuilder": "Graditelj vdelane vsebine"
   },
   "welcomeImage": {
     "title": "Slika dobrodošlice",
-    "description": "Ustvarite lastno slikovno kartico z avatarjem člana ob pridružitvi.",
-    "disabled": "Omogočite zgornje stikalo za konfiguracijo slik dobrodošlice."
+    "description": "Ustvarite lastno slikovno kartico z avatarjem člana ob pridružitvi."
   },
   "farewell": {
     "title": "Sporočilo poslovitve",
-    "description": "Pošljite sporočilo, ko član zapusti strežnik.",
-    "channelLabel": "ID kanala poslovitve",
-    "channelPlaceholder": "ID kanala..."
+    "description": "Pošljite sporočilo, ko član zapusti strežnik."
   },
   "farewellImage": {
     "title": "Slika poslovitve",
-    "description": "Ustvarite lastno kartico poslovitve, ko član odide.",
-    "disabled": "Omogočite zgornje stikalo za konfiguracijo slik poslovitve."
+    "description": "Ustvarite lastno kartico poslovitve, ko član odide."
   },
   "dm": {
     "title": "DM dobrodošlice",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "Samodejno dodeljena vloga",
-    "description": "Samodejno dodelite vloge novim članom ob pridružitvi. Boti so izvzeti. Bot mora imeti višjo vlogo od vlog, navedenih tukaj.",
-    "label": "ID-ji vlog (ločeni z vejico)",
-    "placeholder": "123456789, 987654321"
+    "description": "Samodejno dodelite vloge novim članom ob pridružitvi. Boti so izvzeti. Bot mora imeti višjo vlogo od vlog, navedenih tukaj."
   },
   "embed": {
     "title": "Naslov",
@@ -51,23 +42,13 @@
     "thumbnail": "URL sličice",
     "image": "URL slike",
     "variables": "Spremenljivke:",
-    "titlePlaceholder": "Welcome to {server}!",
-    "descriptionPlaceholder": "Hey {user}, welcome to **{server}**! You are member #{membercount}.",
-    "footerPlaceholder": "Footer text..."
-  },
-  "saveChanges": "Shrani spremembe",
-  "saving": "Shranjevanje...",
-  "sendTest": "Pošlji testno sporočilo",
-  "sending": "Pošiljanje...",
-  "toast": {
-    "saved": "Konfiguracija dobrodošlice shranjena",
-    "saveFailed": "Shranjevanje konfiguracije ni uspelo",
-    "testSent": "Testno sporočilo poslano",
-    "testFailed": "Pošiljanje testnega sporočila ni uspelo"
+    "titlePlaceholder": "Dobrodošli na {server}!",
+    "descriptionPlaceholder": "Živjo, {user}, dobrodošli na **{server}**! Ste član št. {membercount}.",
+    "footerPlaceholder": "Besedilo noge..."
   },
   "defaults": {
-    "welcomeSubtitle": "Welcome to {server}!",
-    "farewellSubtitle": "Goodbye, {user.name}!"
+    "welcomeSubtitle": "Dobrodošli na {server}!",
+    "farewellSubtitle": "Nasvidenje, {user.name}!"
   },
   "messageStyle": {
     "label": "Slog sporočila",
@@ -79,79 +60,94 @@
     "contentPlaceholder": "Dobrodošli {user} na {server}!"
   },
   "imageEditor": {
-    "livePreview": "Live Preview",
-    "previewAlt": "{{type}} image preview",
-    "generatingPreview": "Generating preview...",
-    "previewPlaceholder": "Preview will appear here",
-    "template": "Template",
+    "livePreview": "Predogled v živo",
+    "generatingPreview": "Ustvarjanje predogleda...",
+    "previewPlaceholder": "Predogled se bo prikazal tukaj",
+    "previewFailedHint": "Predogleda ni bilo mogoče prikazati. Poskusite ga osvežiti ali zamenjati način.",
+    "clientMode": "Takojšnji",
+    "serverMode": "Strežniški",
+    "switchToServer": "Preklopi na strežniški predogled",
+    "switchToClient": "Preklopi na takojšnji predogled",
+    "template": "Predloga",
     "background": {
-      "title": "Background",
-      "solidColor": "Solid Color",
-      "gradient": "Gradient",
-      "customImage": "Custom Image",
-      "colorPicker": "Background color picker",
-      "colorHex": "Background color hex value",
-      "uploadImage": "Upload background image",
-      "upload": "Upload Image",
-      "uploading": "Uploading...",
-      "set": "Background set",
-      "fileHint": "JPG, PNG, or WebP. Max 3 MB."
+      "title": "Ozadje",
+      "solidColor": "Enobarvno",
+      "gradient": "Preliv",
+      "customImage": "Lastna slika",
+      "colorPicker": "Izbirnik barve ozadja",
+      "colorHex": "Vrednost hex barve ozadja",
+      "uploadImage": "Naloži sliko ozadja",
+      "upload": "Naloži sliko",
+      "uploading": "Nalaganje...",
+      "set": "Ozadje je nastavljeno",
+      "fileHint": "JPG, PNG ali WebP. Največ 3 MB."
     },
     "overlay": {
-      "title": "Overlay Darkening",
-      "opacity": "Opacity"
+      "title": "Zatemnitev ozadja",
+      "opacity": "Prekrivnost"
     },
     "avatar": {
       "title": "Avatar",
-      "shape": "Shape",
-      "shapeCircle": "Circle",
-      "shapeRounded": "Rounded Square",
-      "shapeSquare": "Square",
-      "borderWidth": "Border Width",
-      "borderColor": "Border Color",
-      "borderColorPicker": "Avatar border color picker",
-      "borderColorHex": "Avatar border color hex value",
-      "glowEffect": "Glow Effect",
-      "glowColorPicker": "Avatar glow color picker",
-      "glowColorHex": "Avatar glow color hex value"
+      "shape": "Oblika",
+      "shapeCircle": "Krog",
+      "shapeRounded": "Zaobljen kvadrat",
+      "shapeSquare": "Kvadrat",
+      "borderWidth": "Debelina obrobe",
+      "borderColor": "Barva obrobe",
+      "borderColorPicker": "Izbirnik barve obrobe avatarja",
+      "borderColorHex": "Vrednost hex barve obrobe avatarja",
+      "glowEffect": "Učinek sija",
+      "glowColorPicker": "Izbirnik barve sija avatarja",
+      "glowColorHex": "Vrednost hex barve sija avatarja"
     },
     "typography": {
-      "title": "Typography",
-      "titleSection": "Title (Username)",
-      "subtitleSection": "Subtitle (Custom Text)",
-      "font": "Font",
-      "color": "Color",
-      "size": "Size",
-      "text": "Text",
-      "titleColorPicker": "Title color picker",
-      "titleColorHex": "Title color hex value",
-      "subtitleColorPicker": "Subtitle color picker",
-      "subtitleColorHex": "Subtitle color hex value",
-      "subtitlePlaceholder": "Welcome to {server}!",
-      "subtitleVariables": "Variables: {user.name} {server} {membercount}"
+      "title": "Tipografija",
+      "titleSection": "Naslov (uporabniško ime)",
+      "subtitleSection": "Podnaslov (lastno besedilo)",
+      "font": "Pisava",
+      "color": "Barva",
+      "size": "Velikost",
+      "text": "Besedilo",
+      "titleColorPicker": "Izbirnik barve naslova",
+      "titleColorHex": "Vrednost hex barve naslova",
+      "subtitleColorPicker": "Izbirnik barve podnaslova",
+      "subtitleColorHex": "Vrednost hex barve podnaslova",
+      "subtitlePlaceholder": "Dobrodošli na {server}!",
+      "subtitleVariables": "Spremenljivke: {user.name} {server} {membercount}"
     },
     "accent": {
-      "title": "Accent Color",
-      "colorPicker": "Accent color picker",
-      "colorHex": "Accent color hex value",
-      "hint": "Used for decorations, borders, and template accents."
+      "title": "Poudarna barva",
+      "colorPicker": "Izbirnik poudarne barve",
+      "colorHex": "Vrednost hex poudarne barve",
+      "hint": "Uporablja se za okraske, obrobe in poudarke predloge."
     },
     "delivery": {
-      "title": "Delivery Mode",
-      "with": "With embed message",
-      "before": "Before embed message",
-      "only": "Image only (no embed)"
+      "title": "Način pošiljanja",
+      "with": "Z vdelanim sporočilom",
+      "before": "Pred vdelanim sporočilom",
+      "only": "Samo slika (brez vdelanega sporočila)"
     },
     "toast": {
-      "imageTooLarge": "Background image must be under 3 MB",
-      "uploaded": "Background uploaded",
-      "uploadFailed": "Failed to upload background",
-      "previewFailed": "Failed to generate preview"
+      "imageTooLarge": "Slika ozadja mora biti manjša od 3 MB",
+      "uploaded": "Ozadje je naloženo",
+      "uploadFailed": "Nalaganje ozadja ni uspelo",
+      "previewFailed": "Ustvarjanje predogleda ni uspelo"
     },
-    "previewFailedHint": "Preview failed to render. Try refreshing or switching modes.",
-    "clientMode": "Instant",
-    "serverMode": "Server",
-    "switchToServer": "Switch to server preview",
-    "switchToClient": "Switch to instant preview"
+    "templates": {
+      "aurora": "Sanjski prelivi z mehkim sijem. Eterično in polno vzdušja.",
+      "elegant": "Prefinjena postavitev s tankimi obrobami in diskretnimi ločnicami. Prestižno in elegantno.",
+      "horizon": "Vodoravna delitev z avatarjem na levi in besedilom na desni. Sodobno in uravnoteženo.",
+      "minimal": "Povsem preprosto, z majhnim avatarjem in strnjenim besedilom. Ozadje pride do izraza.",
+      "neon": "Po navdihu kiberpanka, z neonskimi poudarki in sijem. Ustvarjeno za igričarske strežnike.",
+      "starter": "Klasična sredinska postavitev. Čista in vsestranska, primerna za vsak strežnik."
+    }
+  },
+  "sendTest": "Pošlji testno sporočilo",
+  "sending": "Pošiljanje...",
+  "toast": {
+    "saved": "Konfiguracija dobrodošlice shranjena",
+    "saveFailed": "Shranjevanje konfiguracije ni uspelo",
+    "testSent": "Testno sporočilo poslano",
+    "testFailed": "Pošiljanje testnega sporočila ni uspelo"
   }
 }

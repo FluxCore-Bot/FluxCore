@@ -28,11 +28,8 @@
   "panelBuilder": {
     "title": "Titulo do painel",
     "channel": "Canal",
-    "buttonLabel": "Etiqueta do botao",
-    "welcomeMessage": "Mensagem de boas-vindas",
     "category": "Categoria do ticket",
     "create": "Criar painel",
-    "edit": "Editar painel",
     "deploy": "Implementar painel",
     "openTicket": "Abrir Ticket"
   },
@@ -41,8 +38,6 @@
     "transcriptChannelDesc": "Canal onde as transcricoes de tickets sao guardadas ao fechar.",
     "maxTicketsPerUser": "Tickets maximos por utilizador",
     "maxTicketsPerUserDesc": "Numero maximo de tickets abertos que um utilizador pode ter.",
-    "dmTranscript": "Transcricao por MD",
-    "dmTranscriptDesc": "Enviar uma copia da transcricao ao criador do ticket por MD.",
     "staffRolesPlaceholder": "Cargos da equipe",
     "namingFormatHint": "Variáveis: {number} (com zeros à esquerda), {username}",
     "autoClose": "Fecho automático após (horas)",
@@ -79,7 +74,7 @@
     "panels": "Nenhum painel de tickets criado ainda."
   },
   "loading": "A carregar tickets...",
-  "details": "Ticket #{{id}}",
+  "details": "Ticket n.º {{id}}",
   "closeTitle": "Fechar o ticket #{{id}}?",
   "closeDesc": "A transcrição é guardada se houver um canal de transcrições definido. Depois, o canal é eliminado."
 }

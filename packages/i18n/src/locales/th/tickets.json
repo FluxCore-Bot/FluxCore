@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "ชื่อแผง",
     "channel": "แชนเนล",
-    "buttonLabel": "ป้ายปุ่ม",
-    "welcomeMessage": "ข้อความต้อนรับ",
     "category": "หมวดหมู่ตั๋ว",
     "create": "สร้างแผง",
-    "edit": "แก้ไขแผง",
     "deploy": "ติดตั้งแผง",
-    "openTicket": "Open Ticket"
+    "openTicket": "เปิดตั๋ว"
   },
   "settings": {
     "transcriptChannel": "แชนเนลบันทึกการสนทนา",
     "transcriptChannelDesc": "แชนเนลที่บันทึกการสนทนาเมื่อปิดตั๋ว",
     "maxTicketsPerUser": "ตั๋วสูงสุดต่อผู้ใช้",
     "maxTicketsPerUserDesc": "จำนวนตั๋วที่เปิดได้สูงสุดต่อผู้ใช้",
-    "dmTranscript": "ส่งบันทึกทาง DM",
-    "dmTranscriptDesc": "ส่งสำเนาบันทึกการสนทนาถึงผู้สร้างตั๋วทาง DM",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "บทบาททีมงาน",
+    "namingFormatHint": "ตัวแปร: {number} (เติมศูนย์ข้างหน้า), {username}",
     "autoClose": "ปิดอัตโนมัติหลังจาก (ชั่วโมง)",
     "autoCloseDesc": "ปิดตั๋วที่ไม่มีใครเขียนนานเท่านี้ ใส่ 0 เพื่อปิดการทำงานนี้",
     "staffRolesDesc": "ดูและรับตั๋วได้",

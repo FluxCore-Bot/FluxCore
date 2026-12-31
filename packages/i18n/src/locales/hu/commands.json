@@ -1,114 +1,105 @@
 {
-  "title": "Custom Commands",
-  "subtitle": "Create auto-responders and prefix commands triggered by messages.",
+  "title": "Egyéni parancsok",
+  "subtitle": "Hozz létre automatikus válaszokat és előtagos parancsokat, amelyeket üzenetek indítanak el.",
   "stats": {
-    "totalCommands": "Total Commands",
-    "enabled": "Enabled",
+    "totalCommands": "Összes parancs",
+    "enabled": "Engedélyezett",
     "limit": "{{count}} / 50"
   },
   "tabs": {
-    "commands": "Commands",
-    "variables": "Variables"
+    "commands": "Parancsok",
+    "variables": "Változók"
   },
   "table": {
-    "name": "Name",
-    "trigger": "Trigger",
-    "response": "Response",
-    "cooldown": "Cooldown",
-    "status": "Status"
+    "name": "Név",
+    "trigger": "Kiváltó",
+    "response": "Válasz",
+    "cooldown": "Várakozási idő",
+    "status": "Állapot"
   },
   "triggerTypes": {
-    "command": "!command",
-    "keyword": "Keyword",
-    "startsWith": "Starts With",
-    "regex": "Regex",
-    "prefixCommand": "Prefix Command (!name)",
-    "keywordContains": "Keyword (contains)"
+    "command": "!parancs",
+    "keyword": "Kulcsszó",
+    "startsWith": "Ezzel kezdődik",
+    "regex": "Reguláris kifejezés",
+    "prefixCommand": "Előtagos parancs (!név)",
+    "keywordContains": "Kulcsszó (tartalmazza)"
   },
   "dialog": {
-    "createCommand": "Create Command",
-    "editCommand": "Edit Command"
+    "createCommand": "Parancs létrehozása",
+    "editCommand": "Parancs szerkesztése"
   },
   "form": {
-    "commandName": "Command Name",
-    "triggerText": "Trigger Text",
-    "regexPattern": "Regex Pattern",
-    "triggerType": "Trigger Type",
-    "response": "Response",
-    "message": "Message",
-    "embedTitle": "Embed Title",
-    "embedDescription": "Embed Description",
-    "color": "Color",
-    "footer": "Footer"
+    "commandName": "Parancs neve",
+    "triggerText": "Kiváltó szöveg",
+    "regexPattern": "Reguláris kifejezés mintája",
+    "triggerType": "Kiváltó típusa",
+    "response": "Válasz",
+    "message": "Üzenet",
+    "embedTitle": "Embed címe",
+    "embedDescription": "Embed leírása"
   },
   "options": {
-    "cooldown": "Cooldown (seconds)",
-    "enabled": "Enabled",
-    "enabledDesc": "Whether this command is active",
-    "deleteTrigger": "Delete Trigger Message",
-    "deleteTriggerDesc": "Automatically delete the message that triggered this command.",
-    "dmResponse": "DM Response",
-    "dmResponseDesc": "Send the response as a direct message instead of in the channel."
+    "cooldown": "Várakozási idő (másodperc)",
+    "enabled": "Engedélyezett",
+    "enabledDesc": "Aktív-e ez a parancs",
+    "deleteTrigger": "Kiváltó üzenet törlése",
+    "deleteTriggerDesc": "Automatikusan törli azt az üzenetet, amely elindította a parancsot.",
+    "dmResponse": "Válasz DM-ben",
+    "dmResponseDesc": "A választ a csatorna helyett közvetlen üzenetben küldi el."
   },
   "restrictions": {
-    "title": "Restrictions",
-    "allowedChannels": "Allowed Channels (empty = all)",
-    "allowedRoles": "Allowed Roles (empty = everyone)",
-    "addChannel": "Add Channel",
-    "addRole": "Add Role"
+    "title": "Korlátozások",
+    "allowedChannels": "Engedélyezett csatornák (üres = összes)",
+    "allowedRoles": "Engedélyezett szerepek (üres = mindenki)"
   },
   "actions": {
-    "create": "Create",
-    "update": "Update",
-    "cancel": "Cancel",
-    "addAction": "Add Action",
-    "addRole": "Add Role",
-    "removeRole": "Remove Role"
+    "create": "Létrehozás",
+    "update": "Frissítés",
+    "cancel": "Mégse",
+    "addAction": "Művelet hozzáadása",
+    "addRole": "Szerep hozzáadása",
+    "removeRole": "Szerep eltávolítása"
   },
   "actionsSection": {
-    "title": "Actions ({{count}}/5)",
-    "noActions": "No actions configured. Add an action to define what this command does.",
-    "maxActions": "Maximum 5 actions per command"
+    "title": "Műveletek ({{count}}/5)"
   },
   "variables": {
-    "title": "Template Variables",
-    "description": "Use these variables in your command responses. They will be replaced with the actual values when the command is triggered.",
+    "description": "Ezeket a változókat a parancsok válaszaiban használhatod. A parancs elindításakor a tényleges értékek kerülnek a helyükre.",
     "table": {
-      "variable": "Variable",
-      "description": "Description"
+      "variable": "Változó",
+      "description": "Leírás"
     },
     "entries": {
-      "user": "{user} — Mentions the user who triggered the command",
-      "username": "{username} — The user's display name",
-      "userId": "{userId} — The user's ID",
-      "server": "{server} — The server name",
-      "channel": "{channel} — Mentions the current channel",
-      "channelName": "{channelName} — The channel name",
-      "memberCount": "{memberCount} — Total number of server members"
+      "user": "{user} — Megemlíti a parancsot elindító felhasználót",
+      "username": "{username} — A felhasználó megjelenített neve",
+      "userId": "{userId} — A felhasználó azonosítója",
+      "server": "{server} — A szerver neve",
+      "channel": "{channel} — Megemlíti az aktuális csatornát",
+      "channelName": "{channelName} — A csatorna neve",
+      "memberCount": "{memberCount} — A szerver tagjainak száma"
     }
   },
   "toast": {
-    "created": "Command created",
-    "createFailed": "Failed to create command",
-    "updated": "Command updated",
-    "updateFailed": "Failed to update command",
-    "deleted": "Command deleted",
-    "deleteFailed": "Failed to delete command",
-    "toggleEnabled": "Command enabled",
-    "toggleDisabled": "Command disabled",
-    "toggleFailed": "Failed to toggle command"
+    "created": "Parancs létrehozva",
+    "createFailed": "A parancsot nem sikerült létrehozni",
+    "updated": "Parancs frissítve",
+    "updateFailed": "A parancsot nem sikerült frissíteni",
+    "deleted": "Parancs törölve",
+    "deleteFailed": "A parancsot nem sikerült törölni",
+    "toggleEnabled": "Parancs engedélyezve",
+    "toggleDisabled": "Parancs letiltva",
+    "toggleFailed": "A parancsot nem sikerült be- vagy kikapcsolni"
   },
-  "empty": "No custom commands created yet.",
-  "loading": "Loading commands...",
+  "empty": "Még nincsenek egyéni parancsok.",
+  "loading": "Parancsok betöltése...",
   "badge": {
-    "active": "Active",
-    "disabled": "Disabled",
-    "text": "Text",
+    "text": "Szöveg",
     "embed": "Embed"
   },
   "validation": {
-    "nameRequired": "Command name is required"
+    "nameRequired": "A parancs nevét kötelező megadni"
   },
-  "triggerPrefix": "Trigger: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "triggerPrefix": "Kiváltó: !{{name}}",
+  "confirmDelete": "Biztosan törlöd ezt a parancsot? Ez a művelet nem vonható vissza."
 }

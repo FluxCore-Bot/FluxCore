@@ -40,16 +40,12 @@
     "createPanel": "Crear panel",
     "editPanel": "Editar panel"
   },
-  "panelList": {
-    "title": "Todos los paneles"
-  },
   "form": {
     "name": "Nombre",
     "namePlaceholder": "ej. Roles de color",
     "type": "Tipo",
     "mode": "Modo",
     "channel": "Canal",
-    "channelPlaceholder": "Seleccionar canal",
     "minRoles": "Roles minimos",
     "minRolesPlaceholder": "0",
     "maxRoles": "Roles maximos",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Rol",
-    "rolePlaceholder": "Seleccionar rol",
     "label": "Etiqueta",
-    "labelPlaceholder": "Etiqueta del boton",
     "emoji": "Emoji",
-    "emojiPlaceholder": "ej. star",
     "description": "Descripcion",
-    "descriptionPlaceholder": "Descripcion de la opcion",
     "style": "Estilo"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Vista previa en vivo",
-    "description": "Previsualizacion de como se veran tus paneles en Discord.",
-    "selectRoles": "Seleccionar roles...",
-    "noPreview": "No hay paneles para previsualizar."
+    "selectRoles": "Seleccionar roles..."
   },
   "empty": "Aun no se han creado paneles de roles. Haz clic en \"Crear panel\" para comenzar.",
   "toast": {

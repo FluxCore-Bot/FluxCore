@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "FluxCore Dashboard"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Server"
   },
   "actions": {
-    "undo": "Rückgängig",
     "save": "Speichern",
     "cancel": "Abbrechen",
     "delete": "Löschen",
@@ -58,21 +56,18 @@
     "submit": "Absenden",
     "loading": "Laden...",
     "retry": "Erneut versuchen",
+    "undo": "Rückgängig",
     "openInDiscord": "In Discord öffnen"
   },
   "labels": {
     "enabled": "Aktiviert",
     "disabled": "Deaktiviert",
     "active": "Aktiv",
-    "inactive": "Inaktiv",
     "none": "Keine",
     "all": "Alle",
-    "custom": "Benutzerdefiniert",
-    "default": "Standard",
     "required": "Erforderlich",
     "optional": "Optional",
     "name": "Name",
-    "description": "Beschreibung",
     "type": "Typ",
     "status": "Status",
     "channel": "Kanal",
@@ -80,35 +75,32 @@
     "role": "Rolle",
     "roles": "Rollen",
     "member": "Mitglied",
-    "users": "Benutzer",
-    "conditions": "Bedingungen",
     "duration": "Dauer",
     "reason": "Grund",
     "language": "Sprache",
-    "limit": "Limit",
     "options": "Optionen"
   },
   "form": {
     "selectChannel": "Kanal auswählen...",
     "selectRole": "Rolle auswählen...",
     "select": "Auswählen...",
+    "search": "Suchen...",
+    "noResults": "Keine Ergebnisse",
     "saving": "Speichern...",
-    "saveSettings": "Einstellungen speichern",
-    "previous": "Zurück",
-    "next": "Weiter",
     "invalidJson": "Kein gültiges JSON — erwartet wird ein Objekt aus Textwerten",
     "fieldRequired": "{{field}} ist erforderlich",
+    "removeItem": "{{label}} entfernen",
+    "selectedCount_one": "{{count}} ausgewählt",
+    "selectedCount_other": "{{count}} ausgewählt",
+    "loading": "Laden...",
     "numberRange": "Gib eine Zahl von {{min}} bis {{max}} ein."
   },
   "pagination": {
     "previous": "Zurück",
     "next": "Weiter",
-    "page": "Seite {{page}} von {{total}}",
-    "showing": "{{from}} bis {{to}} von {{total}} Ergebnissen",
-    "showingPage": "Seite {{page}} von {{total}} ({{count}} gesamt)"
+    "page": "Seite {{page}} von {{total}}"
   },
   "header": {
-    "settings": "Einstellungen",
     "logout": "Abmelden",
     "toggleSidebar": "Seitenleiste umschalten",
     "refreshData": "Discord-Daten aktualisieren"
@@ -120,31 +112,23 @@
   },
   "empty": {
     "noData": "Keine Daten verfügbar",
-    "noResults": "Keine Ergebnisse gefunden",
-    "noItems": "Noch keine Einträge"
+    "noResults": "Keine Ergebnisse gefunden"
   },
   "time": {
-    "seconds": "Sekunden",
     "minutes": "Minuten",
     "hours": "Stunden",
     "days": "Tage",
-    "ago": "vor {{time}}",
-    "in": "in {{time}}",
     "weeks": "Wochen"
   },
   "confirm": {
-    "title": "Sind Sie sicher?",
     "deleteTitle": "Löschen bestätigen",
     "deleteMessage": "Diese Aktion kann nicht rückgängig gemacht werden.",
     "unsavedChanges": "Sie haben nicht gespeicherte Änderungen. Sind Sie sicher, dass Sie die Seite verlassen möchten?"
   },
   "accessibility": {
     "skipToContent": "Zum Hauptinhalt springen",
-    "loading": "Inhalt wird geladen",
-    "loaded": "Inhalt geladen",
     "error": "Ein Fehler ist aufgetreten",
-    "menuOpen": "Menü ist geöffnet",
-    "menuClosed": "Menü ist geschlossen"
+    "notifications": "Benachrichtigungen"
   },
   "language": {
     "searchPlaceholder": "Sprachen suchen...",
@@ -156,8 +140,10 @@
     "noMatches": "Keine Treffer",
     "unknown": "Unbekannte Variable {{token}}",
     "didYouMean": "meintest du {{suggestion}}?",
-    "preview": "Vorschau",
-    "notAvailable": "{{token}} ist für {{event}} nicht verfügbar"
+    "results_one": "{{count}} Variable verfügbar",
+    "results_other": "{{count}} Variablen verfügbar",
+    "hintSr": "Öffnende geschweifte Klammer eingeben, um verfügbare Variablen zu durchsuchen",
+    "errorsLabel": "Fehler bei Variablen"
   },
   "variables": {
     "user": "Erwähnt den Benutzer",

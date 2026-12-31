@@ -37,9 +37,7 @@
     "response": "Respuesta",
     "message": "Mensaje",
     "embedTitle": "Titulo del embed",
-    "embedDescription": "Descripcion del embed",
-    "color": "Color",
-    "footer": "Pie de pagina"
+    "embedDescription": "Descripcion del embed"
   },
   "options": {
     "cooldown": "Tiempo de espera (segundos)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Restricciones",
     "allowedChannels": "Canales permitidos (vacio = todos)",
-    "allowedRoles": "Roles permitidos (vacio = todos)",
-    "addChannel": "Agregar canal",
-    "addRole": "Agregar rol"
+    "allowedRoles": "Roles permitidos (vacio = todos)"
   },
   "actions": {
     "create": "Crear",
@@ -66,12 +62,9 @@
     "removeRole": "Quitar rol"
   },
   "actionsSection": {
-    "title": "Acciones ({{count}}/5)",
-    "noActions": "No hay acciones configuradas. Agrega una accion para definir lo que hace este comando.",
-    "maxActions": "Maximo 5 acciones por comando"
+    "title": "Acciones ({{count}}/5)"
   },
   "variables": {
-    "title": "Variables de plantilla",
     "description": "Usa estas variables en tus respuestas de comando. Seran reemplazadas por los valores reales cuando se active el comando.",
     "table": {
       "variable": "Variable",
@@ -101,8 +94,6 @@
   "empty": "Aun no se han creado comandos personalizados.",
   "loading": "Cargando comandos...",
   "badge": {
-    "active": "Activo",
-    "disabled": "Desactivado",
     "text": "Texto",
     "embed": "Embed"
   },

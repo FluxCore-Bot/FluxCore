@@ -7,28 +7,19 @@
     "executions": "செயலாக்கங்கள்",
     "successRate": "வெற்றி விகிதம்"
   },
-  "errorsInLast24h": "கடந்த 24 மணி நேரத்தில் {{count}} பிழை",
-  "errorsInLast24h_other": "கடந்த 24 மணி நேரத்தில் {{count}} பிழைகள்",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "சமீபத்திய செயல்பாடு",
+    "viewAllLogs": "அனைத்துப் பதிவுகளையும் காண்க",
+    "empty": "இதுவரை எந்தச் செயல்பாடும் பதிவாகவில்லை"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "முதன்மை நிகழ்வுகள்",
+    "empty": "இதுவரை நிகழ்வுத் தரவு இல்லை"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "செயலாக்கப் போக்கு",
+    "success": "வெற்றி",
+    "errors": "பிழைகள்"
   },
   "attention": {
     "title": "கவனம் தேவை",

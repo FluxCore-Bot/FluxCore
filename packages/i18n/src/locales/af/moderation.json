@@ -50,7 +50,7 @@
     "saving": "Stoor...",
     "required": "Voer 'n rede in.",
     "tooLong": "Verkort die rede tot hoogstens {{max}} karakters.",
-    "restored": "Jou ongestoorde veranderinge is herstel."
+    "restored": "Jou veranderinge wat nie gestoor is nie is herstel."
   },
   "editReason": "Wysig rede",
   "deleteCase": "Verwyder saak",

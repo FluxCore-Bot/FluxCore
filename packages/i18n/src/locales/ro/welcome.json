@@ -1,7 +1,6 @@
 {
   "title": "Bun Venit & La Revedere",
   "subtitle": "Configurează mesajele de bun venit și la revedere, imaginile și rolurile automate.",
-  "loadingSubtitle": "Configurează mesajele de bun venit și la revedere pentru serverul tău.",
   "tabs": {
     "welcome": "Bun Venit",
     "welcomeImage": "Imagine Bun Venit",
@@ -13,25 +12,19 @@
   "welcome": {
     "title": "Mesaj de Bun Venit",
     "description": "Trimite un embed personalizat când un nou membru se alătură.",
-    "channelLabel": "ID Canal Bun Venit",
-    "channelPlaceholder": "ID Canal...",
     "embedBuilder": "Constructor Embed"
   },
   "welcomeImage": {
     "title": "Imagine Bun Venit",
-    "description": "Generează o carte cu imagine personalizată cu avatarul membrului când se alătură.",
-    "disabled": "Activează comutatorul de mai sus pentru a configura imaginile de bun venit."
+    "description": "Generează o carte cu imagine personalizată cu avatarul membrului când se alătură."
   },
   "farewell": {
     "title": "Mesaj de La Revedere",
-    "description": "Trimite un mesaj când un membru părăsește serverul.",
-    "channelLabel": "ID Canal La Revedere",
-    "channelPlaceholder": "ID Canal..."
+    "description": "Trimite un mesaj când un membru părăsește serverul."
   },
   "farewellImage": {
     "title": "Imagine La Revedere",
-    "description": "Generează o carte de la revedere personalizată când un membru pleacă.",
-    "disabled": "Activează comutatorul de mai sus pentru a configura imaginile de la revedere."
+    "description": "Generează o carte de la revedere personalizată când un membru pleacă."
   },
   "dm": {
     "title": "MP Bun Venit",
@@ -39,9 +32,7 @@
   },
   "autorole": {
     "title": "Rol Automat",
-    "description": "Atribuie automat roluri noilor membri când se alătură. Boții sunt excluși. Botul trebuie să aibă un rol mai mare decât rolurile listate aici.",
-    "label": "ID-uri Roluri (separate prin virgulă)",
-    "placeholder": "123456789, 987654321"
+    "description": "Atribuie automat roluri noilor membri când se alătură. Boții sunt excluși. Botul trebuie să aibă un rol mai mare decât rolurile listate aici."
   },
   "embed": {
     "title": "Titlu",
@@ -51,23 +42,13 @@
     "thumbnail": "URL Miniatură",
     "image": "URL Imagine",
     "variables": "Variabile:",
-    "titlePlaceholder": "Welcome to {server}!",
-    "descriptionPlaceholder": "Hey {user}, welcome to **{server}**! You are member #{membercount}.",
-    "footerPlaceholder": "Footer text..."
-  },
-  "saveChanges": "Salvează Modificările",
-  "saving": "Se salvează...",
-  "sendTest": "Trimite Mesaj de Test",
-  "sending": "Se trimite...",
-  "toast": {
-    "saved": "Configurație bun venit salvată",
-    "saveFailed": "Salvarea configurației a eșuat",
-    "testSent": "Mesaj de test trimis",
-    "testFailed": "Trimiterea mesajului de test a eșuat"
+    "titlePlaceholder": "Bine ai venit pe {server}!",
+    "descriptionPlaceholder": "Salut {user}, bine ai venit pe **{server}**! Ești membrul nr. {membercount}.",
+    "footerPlaceholder": "Textul din subsol..."
   },
   "defaults": {
-    "welcomeSubtitle": "Welcome to {server}!",
-    "farewellSubtitle": "Goodbye, {user.name}!"
+    "welcomeSubtitle": "Bine ai venit pe {server}!",
+    "farewellSubtitle": "La revedere, {user.name}!"
   },
   "messageStyle": {
     "label": "Stil mesaj",
@@ -79,79 +60,94 @@
     "contentPlaceholder": "Bine ai venit {user} pe {server}!"
   },
   "imageEditor": {
-    "livePreview": "Live Preview",
-    "previewAlt": "{{type}} image preview",
-    "generatingPreview": "Generating preview...",
-    "previewPlaceholder": "Preview will appear here",
-    "template": "Template",
+    "livePreview": "Previzualizare în timp real",
+    "generatingPreview": "Se generează previzualizarea...",
+    "previewPlaceholder": "Previzualizarea va apărea aici",
+    "previewFailedHint": "Previzualizarea nu a putut fi generată. Încearcă să o reîmprospătezi sau să schimbi modul.",
+    "clientMode": "Instantanee",
+    "serverMode": "Server",
+    "switchToServer": "Treci la previzualizarea de pe server",
+    "switchToClient": "Treci la previzualizarea instantanee",
+    "template": "Șablon",
     "background": {
-      "title": "Background",
-      "solidColor": "Solid Color",
+      "title": "Fundal",
+      "solidColor": "Culoare uniformă",
       "gradient": "Gradient",
-      "customImage": "Custom Image",
-      "colorPicker": "Background color picker",
-      "colorHex": "Background color hex value",
-      "uploadImage": "Upload background image",
-      "upload": "Upload Image",
-      "uploading": "Uploading...",
-      "set": "Background set",
-      "fileHint": "JPG, PNG, or WebP. Max 3 MB."
+      "customImage": "Imagine personalizată",
+      "colorPicker": "Selector pentru culoarea fundalului",
+      "colorHex": "Valoarea hexazecimală a culorii fundalului",
+      "uploadImage": "Încarcă o imagine de fundal",
+      "upload": "Încarcă o imagine",
+      "uploading": "Se încarcă...",
+      "set": "Fundal setat",
+      "fileHint": "JPG, PNG sau WebP. Max. 3 MB."
     },
     "overlay": {
-      "title": "Overlay Darkening",
-      "opacity": "Opacity"
+      "title": "Întunecarea fundalului",
+      "opacity": "Opacitate"
     },
     "avatar": {
       "title": "Avatar",
-      "shape": "Shape",
-      "shapeCircle": "Circle",
-      "shapeRounded": "Rounded Square",
-      "shapeSquare": "Square",
-      "borderWidth": "Border Width",
-      "borderColor": "Border Color",
-      "borderColorPicker": "Avatar border color picker",
-      "borderColorHex": "Avatar border color hex value",
-      "glowEffect": "Glow Effect",
-      "glowColorPicker": "Avatar glow color picker",
-      "glowColorHex": "Avatar glow color hex value"
+      "shape": "Formă",
+      "shapeCircle": "Cerc",
+      "shapeRounded": "Pătrat rotunjit",
+      "shapeSquare": "Pătrat",
+      "borderWidth": "Grosimea chenarului",
+      "borderColor": "Culoarea chenarului",
+      "borderColorPicker": "Selector pentru culoarea chenarului avatarului",
+      "borderColorHex": "Valoarea hexazecimală a culorii chenarului avatarului",
+      "glowEffect": "Efect de strălucire",
+      "glowColorPicker": "Selector pentru culoarea strălucirii avatarului",
+      "glowColorHex": "Valoarea hexazecimală a culorii strălucirii avatarului"
     },
     "typography": {
-      "title": "Typography",
-      "titleSection": "Title (Username)",
-      "subtitleSection": "Subtitle (Custom Text)",
+      "title": "Tipografie",
+      "titleSection": "Titlu (nume de utilizator)",
+      "subtitleSection": "Subtitlu (text personalizat)",
       "font": "Font",
-      "color": "Color",
-      "size": "Size",
+      "color": "Culoare",
+      "size": "Dimensiune",
       "text": "Text",
-      "titleColorPicker": "Title color picker",
-      "titleColorHex": "Title color hex value",
-      "subtitleColorPicker": "Subtitle color picker",
-      "subtitleColorHex": "Subtitle color hex value",
-      "subtitlePlaceholder": "Welcome to {server}!",
-      "subtitleVariables": "Variables: {user.name} {server} {membercount}"
+      "titleColorPicker": "Selector pentru culoarea titlului",
+      "titleColorHex": "Valoarea hexazecimală a culorii titlului",
+      "subtitleColorPicker": "Selector pentru culoarea subtitlului",
+      "subtitleColorHex": "Valoarea hexazecimală a culorii subtitlului",
+      "subtitlePlaceholder": "Bine ai venit pe {server}!",
+      "subtitleVariables": "Variabile: {user.name} {server} {membercount}"
     },
     "accent": {
-      "title": "Accent Color",
-      "colorPicker": "Accent color picker",
-      "colorHex": "Accent color hex value",
-      "hint": "Used for decorations, borders, and template accents."
+      "title": "Culoare de accent",
+      "colorPicker": "Selector pentru culoarea de accent",
+      "colorHex": "Valoarea hexazecimală a culorii de accent",
+      "hint": "Folosită pentru decorațiuni, chenare și detaliile șablonului."
     },
     "delivery": {
-      "title": "Delivery Mode",
-      "with": "With embed message",
-      "before": "Before embed message",
-      "only": "Image only (no embed)"
+      "title": "Mod de trimitere",
+      "with": "Cu mesajul embed",
+      "before": "Înaintea mesajului embed",
+      "only": "Doar imaginea (fără embed)"
     },
     "toast": {
-      "imageTooLarge": "Background image must be under 3 MB",
-      "uploaded": "Background uploaded",
-      "uploadFailed": "Failed to upload background",
-      "previewFailed": "Failed to generate preview"
+      "imageTooLarge": "Imaginea de fundal trebuie să aibă sub 3 MB",
+      "uploaded": "Fundal încărcat",
+      "uploadFailed": "Fundalul nu a putut fi încărcat",
+      "previewFailed": "Previzualizarea nu a putut fi generată"
     },
-    "previewFailedHint": "Preview failed to render. Try refreshing or switching modes.",
-    "clientMode": "Instant",
-    "serverMode": "Server",
-    "switchToServer": "Switch to server preview",
-    "switchToClient": "Switch to instant preview"
+    "templates": {
+      "aurora": "Gradiente de vis cu o strălucire blândă. Eteric și plin de atmosferă.",
+      "elegant": "Aspect rafinat, cu chenare subțiri și separatoare discrete. Elegant și sofisticat.",
+      "horizon": "Format orizontal, cu avatarul în stânga și textul în dreapta. Modern și echilibrat.",
+      "minimal": "Foarte curat, cu un avatar mic și text compact. Pune fundalul în valoare.",
+      "neon": "Inspirat din cyberpunk, cu accente neon și efecte de strălucire. Creat pentru serverele de gaming.",
+      "starter": "Aspect clasic, centrat. Curat și universal, se potrivește oricărui server."
+    }
+  },
+  "sendTest": "Trimite Mesaj de Test",
+  "sending": "Se trimite...",
+  "toast": {
+    "saved": "Configurație bun venit salvată",
+    "saveFailed": "Salvarea configurației a eșuat",
+    "testSent": "Mesaj de test trimis",
+    "testFailed": "Trimiterea mesajului de test a eșuat"
   }
 }

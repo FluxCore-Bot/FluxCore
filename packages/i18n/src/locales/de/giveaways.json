@@ -3,8 +3,7 @@
   "subtitle": "Veranstalten Sie Gewinnspiele mit anpassbarer Dauer, Teilnahmebedingungen und Gewinnerauswahl.",
   "stats": {
     "activeGiveaways": "Aktive Gewinnspiele",
-    "pastGiveaways": "Vergangene Gewinnspiele",
-    "totalEntries": "Teilnahmen gesamt"
+    "pastGiveaways": "Vergangene Gewinnspiele"
   },
   "table": {
     "prize": "Preis",
@@ -23,15 +22,14 @@
     "edit": "Bearbeiten",
     "end": "Beenden",
     "reroll": "Neu auslosen",
-    "delete": "Loeschen"
+    "delete": "Löschen"
   },
   "form": {
     "prize": "Preis",
     "winnersCount": "Anzahl der Gewinner",
     "duration": "Dauer",
     "channel": "Kanal",
-    "requiredRole": "Erforderliche Rolle",
-    "description": "Beschreibung"
+    "requiredRole": "Erforderliche Rolle"
   },
   "toast": {
     "created": "Gewinnspiel erstellt",
@@ -42,8 +40,8 @@
     "endFailed": "Gewinnspiel konnte nicht beendet werden",
     "rerolled": "Gewinner neu ausgelost",
     "rerollFailed": "Neuauslosung fehlgeschlagen",
-    "deleted": "Gewinnspiel geloescht",
-    "deleteFailed": "Gewinnspiel konnte nicht geloescht werden"
+    "deleted": "Gewinnspiel gelöscht",
+    "deleteFailed": "Gewinnspiel konnte nicht gelöscht werden"
   },
   "empty": "Noch keine Gewinnspiele. Erstellen Sie eines, um loszulegen.",
   "loading": "Gewinnspiele werden geladen...",

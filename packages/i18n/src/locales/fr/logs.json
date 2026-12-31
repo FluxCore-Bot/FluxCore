@@ -27,11 +27,6 @@
       "success": "Succès",
       "failed": "Échec"
     },
-    "pagination": {
-      "showing": "Affichage de {{from}} à {{to}} sur {{total}} résultats",
-      "previous": "Précédent",
-      "next": "Suivant"
-    },
     "empty": {
       "title": "Aucun journal trouvé",
       "description": "Les journaux d'exécution des règles apparaîtront ici une fois que les règles d'automatisation commenceront à s'exécuter."
@@ -41,7 +36,6 @@
     "title": "Navigateur de journaux d'événements",
     "filter": {
       "allCategories": "Toutes les catégories",
-      "byUserId": "Filtrer par ID utilisateur...",
       "entries": "{{count}} entrées"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Exécuteur",
       "details": "Détails"
     },
-    "pagination": {
-      "page": "Page {{page}} sur {{total}} ({{count}} au total)",
-      "previous": "Précédent",
-      "next": "Suivant"
-    },
     "empty": {
       "title": "Aucun journal d'événements trouvé",
       "description": "Les journaux d'événements apparaîtront ici une fois que la journalisation sera configurée et que les événements commenceront à se produire."
     },
     "config": {
-      "selectChannel": "Sélectionner un salon de journalisation",
-      "moreEvents_one": "+{{count}} de plus",
-      "moreEvents_other": "+{{count}} de plus"
+      "selectChannel": "Sélectionner un salon de journalisation"
     },
     "details": {
       "before": "Avant",
       "after": "Après",
       "rolesAdded": "Rôles ajoutés",
       "rolesRemoved": "Rôles retirés"
+    },
+    "types": {
+      "messageDelete": "Message supprimé",
+      "messageUpdate": "Message modifié",
+      "messageBulkDelete": "Messages supprimés en masse",
+      "messagePin": "Message épinglé",
+      "messageUnpin": "Message désépinglé",
+      "memberJoin": "Arrivée d'un membre",
+      "memberLeave": "Départ d'un membre",
+      "memberBan": "Membre banni",
+      "memberUnban": "Membre débanni",
+      "memberKick": "Membre expulsé",
+      "memberNicknameChange": "Surnom modifié",
+      "memberRoleChange": "Rôles du membre modifiés",
+      "voiceJoin": "Connexion à un salon vocal",
+      "voiceLeave": "Déconnexion d'un salon vocal",
+      "voiceSwitch": "Changement de salon vocal",
+      "voiceMute": "Micro coupé ou rétabli en vocal",
+      "voiceDeafen": "Son coupé ou rétabli en vocal",
+      "channelCreate": "Salon créé",
+      "channelDelete": "Salon supprimé",
+      "channelUpdate": "Salon modifié",
+      "roleCreate": "Rôle créé",
+      "roleDelete": "Rôle supprimé",
+      "roleUpdate": "Rôle modifié",
+      "serverUpdate": "Paramètres du serveur modifiés",
+      "emojiUpdate": "Emoji modifié",
+      "modWarn": "Avertissement donné",
+      "modKick": "Expulsion par un modérateur",
+      "modBan": "Bannissement par un modérateur",
+      "modTempban": "Bannissement temporaire par un modérateur",
+      "modTimeout": "Exclusion temporaire par un modérateur",
+      "modSoftban": "Bannissement léger par un modérateur",
+      "modTempbanLiftFailed": "Échec de la levée du bannissement temporaire"
     }
   }
 }

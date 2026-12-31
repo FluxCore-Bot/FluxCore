@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "Starboard-konfigurasjon",
-    "description": "Konfigurer når og hvor stjernemerkede meldinger publiseres.",
     "channelId": "Starboard-kanal",
     "channelIdDesc": "Kanalen der stjernemerkede meldinger publiseres.",
     "starEmoji": "Stjerneemoji",
@@ -27,7 +26,7 @@
       "stars": "Stjerner",
       "channel": "Kanal",
       "date": "Dato",
-      "author": "Author"
+      "author": "Forfatter"
     },
     "noMessages": "Ingen stjernemerkede meldinger ennå."
   },

@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore इंजन",
     "dashboard": "FluxCore डैशबोर्ड"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "सर्वर"
   },
   "actions": {
-    "undo": "पूर्ववत करें",
     "save": "सहेजें",
     "cancel": "रद्द करें",
     "delete": "हटाएं",
@@ -58,21 +56,18 @@
     "submit": "सबमिट करें",
     "loading": "लोड हो रहा है...",
     "retry": "पुनः प्रयास करें",
+    "undo": "पूर्ववत करें",
     "openInDiscord": "Discord में खोलें"
   },
   "labels": {
     "enabled": "सक्रिय",
     "disabled": "अक्षम",
     "active": "चालू",
-    "inactive": "बंद",
     "none": "कोई नहीं",
     "all": "सभी",
-    "custom": "कस्टम",
-    "default": "डिफ़ॉल्ट",
     "required": "आवश्यक",
     "optional": "वैकल्पिक",
     "name": "नाम",
-    "description": "विवरण",
     "type": "प्रकार",
     "status": "स्थिति",
     "channel": "चैनल",
@@ -80,35 +75,32 @@
     "role": "रोल",
     "roles": "रोल",
     "member": "सदस्य",
-    "users": "उपयोगकर्ता",
-    "conditions": "शर्तें",
     "duration": "अवधि",
     "reason": "कारण",
     "language": "भाषा",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "विकल्प"
   },
   "form": {
     "selectChannel": "चैनल चुनें...",
     "selectRole": "रोल चुनें...",
     "select": "चुनें...",
+    "search": "खोजें...",
+    "noResults": "कोई परिणाम नहीं",
     "saving": "सहेजा जा रहा है...",
-    "saveSettings": "सेटिंग्स सहेजें",
-    "previous": "पिछला",
-    "next": "अगला",
     "invalidJson": "मान्य JSON नहीं — टेक्स्ट मानों वाला ऑब्जेक्ट अपेक्षित",
     "fieldRequired": "{{field}} आवश्यक है",
+    "removeItem": "{{label}} हटाएं",
+    "selectedCount_one": "{{count}} चयनित",
+    "selectedCount_other": "{{count}} चयनित",
+    "loading": "लोड हो रहा है...",
     "numberRange": "{{min}} से {{max}} तक की कोई संख्या दर्ज करें।"
   },
   "pagination": {
     "previous": "पिछला",
     "next": "अगला",
-    "page": "पृष्ठ {{page}} / {{total}}",
-    "showing": "{{total}} परिणामों में से {{from}} से {{to}} दिखाए जा रहे हैं",
-    "showingPage": "पृष्ठ {{page}} / {{total}} ({{count}} कुल)"
+    "page": "पृष्ठ {{page}} / {{total}}"
   },
   "header": {
-    "settings": "सेटिंग्स",
     "logout": "लॉग आउट",
     "toggleSidebar": "साइडबार टॉगल करें",
     "refreshData": "Discord डेटा ताज़ा करें"
@@ -120,64 +112,58 @@
   },
   "empty": {
     "noData": "कोई डेटा उपलब्ध नहीं है",
-    "noResults": "कोई परिणाम नहीं मिला",
-    "noItems": "अभी तक कोई आइटम नहीं"
+    "noResults": "कोई परिणाम नहीं मिला"
   },
   "time": {
-    "seconds": "सेकंड",
     "minutes": "मिनट",
     "hours": "घंटे",
     "days": "दिन",
-    "ago": "{{time}} पहले",
-    "in": "{{time}} में",
-    "weeks": "weeks"
+    "weeks": "सप्ताह"
   },
   "confirm": {
-    "title": "क्या आप सुनिश्चित हैं?",
     "deleteTitle": "हटाने की पुष्टि करें",
     "deleteMessage": "यह कार्रवाई पूर्ववत नहीं की जा सकती।",
     "unsavedChanges": "आपके पास सहेजे नहीं गए परिवर्तन हैं। क्या आप सुनिश्चित हैं कि आप छोड़ना चाहते हैं?"
   },
   "accessibility": {
     "skipToContent": "मुख्य सामग्री पर जाएं",
-    "loading": "सामग्री लोड हो रही है",
-    "loaded": "सामग्री लोड हो गई",
     "error": "एक त्रुटि हुई",
-    "menuOpen": "मेनू खुला है",
-    "menuClosed": "मेनू बंद है"
+    "notifications": "सूचनाएं"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "भाषाएं खोजें...",
+    "noResults": "कोई भाषा नहीं मिली"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "वेरिएबल डालें",
+    "search": "वेरिएबल खोजें…",
+    "noMatches": "कोई मिलान नहीं",
+    "unknown": "अज्ञात वेरिएबल {{token}}",
+    "didYouMean": "क्या आपका मतलब {{suggestion}} था?",
+    "results_one": "{{count}} वेरिएबल उपलब्ध है",
+    "results_other": "{{count}} वेरिएबल उपलब्ध हैं",
+    "hintSr": "उपलब्ध वेरिएबल देखने के लिए खुलने वाला कर्ली ब्रैकेट टाइप करें",
+    "errorsLabel": "वेरिएबल की त्रुटियां"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "उपयोगकर्ता को मेंशन करता है",
+    "userTag": "उपयोगकर्ता का टैग (जैसे name#0001)",
+    "userName": "उपयोगकर्ता का यूज़रनेम",
+    "userId": "उपयोगकर्ता की ID",
+    "userAvatar": "उपयोगकर्ता के अवतार का URL",
+    "server": "सर्वर का नाम",
+    "serverId": "सर्वर की ID",
+    "memberCount": "सर्वर के सदस्यों की संख्या",
+    "serverIcon": "सर्वर के आइकन का URL",
+    "level": "वह लेवल जिस पर सदस्य पहुंचा",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "कमांड ट्रिगर करने वाले उपयोगकर्ता को मेंशन करता है",
+      "username": "उपयोगकर्ता का प्रदर्शन नाम",
+      "userId": "उपयोगकर्ता की ID",
+      "server": "सर्वर का नाम",
+      "channel": "चैनल का मेंशन",
+      "channelName": "चैनल का नाम",
+      "memberCount": "सर्वर के सदस्यों की संख्या"
     }
   },
   "palette": {

@@ -40,16 +40,12 @@
     "createPanel": "Utwórz panel",
     "editPanel": "Edytuj panel"
   },
-  "panelList": {
-    "title": "Wszystkie panele"
-  },
   "form": {
     "name": "Nazwa",
     "namePlaceholder": "np. Role kolorów",
     "type": "Typ",
     "mode": "Tryb",
     "channel": "Kanał",
-    "channelPlaceholder": "Wybierz kanał",
     "minRoles": "Min. ról",
     "minRolesPlaceholder": "0",
     "maxRoles": "Maks. ról",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Rola",
-    "rolePlaceholder": "Wybierz rolę",
     "label": "Etykieta",
-    "labelPlaceholder": "Tekst przycisku",
     "emoji": "Emoji",
-    "emojiPlaceholder": "np. star",
     "description": "Opis",
-    "descriptionPlaceholder": "Opis opcji",
     "style": "Styl"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Podgląd na żywo",
-    "description": "Podgląd wyglądu paneli w Discord.",
-    "selectRoles": "Wybierz role...",
-    "noPreview": "Brak paneli do podglądu."
+    "selectRoles": "Wybierz role..."
   },
   "empty": "Nie utworzono jeszcze żadnych paneli ról. Kliknij \"Utwórz panel\", aby rozpocząć.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Wybierz rolę dla każdego wpisu."
   },
   "loading": "Ładowanie paneli...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Czy na pewno chcesz usunąć ten panel ról? Tej akcji nie można cofnąć."
 }

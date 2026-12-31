@@ -27,11 +27,6 @@
       "success": "สำเร็จ",
       "failed": "ล้มเหลว"
     },
-    "pagination": {
-      "showing": "แสดง {{from}}-{{to}} จาก {{total}} รายการ",
-      "previous": "ก่อนหน้า",
-      "next": "ถัดไป"
-    },
     "empty": {
       "title": "ไม่พบบันทึก",
       "description": "บันทึกการทำงานของกฎจะปรากฏที่นี่เมื่อกฎอัตโนมัติเริ่มทำงาน"
@@ -41,7 +36,6 @@
     "title": "เบราว์เซอร์บันทึกเหตุการณ์",
     "filter": {
       "allCategories": "ทุกหมวดหมู่",
-      "byUserId": "กรองตามรหัสผู้ใช้...",
       "entries": "{{count}} รายการ"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "ผู้ดำเนินการ",
       "details": "รายละเอียด"
     },
-    "pagination": {
-      "page": "หน้า {{page}} จาก {{total}} (รวม {{count}} รายการ)",
-      "previous": "ก่อนหน้า",
-      "next": "ถัดไป"
-    },
     "empty": {
       "title": "ไม่พบบันทึกเหตุการณ์",
       "description": "บันทึกเหตุการณ์จะปรากฏที่นี่เมื่อกำหนดค่าการบันทึกและเหตุการณ์เริ่มเกิดขึ้น"
     },
     "config": {
-      "selectChannel": "เลือกแชนเนลบันทึก",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "เลือกแชนเนลบันทึก"
     },
     "details": {
       "before": "ก่อน",
       "after": "หลัง",
       "rolesAdded": "บทบาทที่เพิ่ม",
       "rolesRemoved": "บทบาทที่ลบ"
+    },
+    "types": {
+      "messageDelete": "ข้อความถูกลบ",
+      "messageUpdate": "ข้อความถูกแก้ไข",
+      "messageBulkDelete": "ข้อความถูกลบจำนวนมาก",
+      "messagePin": "ข้อความถูกปักหมุด",
+      "messageUnpin": "ข้อความถูกเลิกปักหมุด",
+      "memberJoin": "สมาชิกเข้าร่วม",
+      "memberLeave": "สมาชิกออก",
+      "memberBan": "สมาชิกถูกแบน",
+      "memberUnban": "สมาชิกได้รับการปลดแบน",
+      "memberKick": "สมาชิกถูกเตะ",
+      "memberNicknameChange": "มีการเปลี่ยนชื่อเล่น",
+      "memberRoleChange": "มีการเปลี่ยนบทบาทของสมาชิก",
+      "voiceJoin": "เข้าห้องเสียง",
+      "voiceLeave": "ออกจากห้องเสียง",
+      "voiceSwitch": "ย้ายห้องเสียง",
+      "voiceMute": "ปิดหรือเปิดไมค์ในห้องเสียง",
+      "voiceDeafen": "ปิดหรือเปิดการได้ยินในห้องเสียง",
+      "channelCreate": "มีการสร้างแชนเนล",
+      "channelDelete": "แชนเนลถูกลบ",
+      "channelUpdate": "มีการเปลี่ยนแปลงแชนเนล",
+      "roleCreate": "มีการสร้างบทบาท",
+      "roleDelete": "บทบาทถูกลบ",
+      "roleUpdate": "มีการเปลี่ยนแปลงบทบาท",
+      "serverUpdate": "มีการเปลี่ยนการตั้งค่าเซิร์ฟเวอร์",
+      "emojiUpdate": "มีการเปลี่ยนแปลงอิโมจิ",
+      "modWarn": "มีการออกคำเตือน",
+      "modKick": "ผู้จัดการเตะสมาชิก",
+      "modBan": "ผู้จัดการแบนสมาชิก",
+      "modTempban": "ผู้จัดการแบนสมาชิกชั่วคราว",
+      "modTimeout": "ผู้จัดการไทม์เอาท์สมาชิก",
+      "modSoftban": "ผู้จัดการซอฟต์แบนสมาชิก",
+      "modTempbanLiftFailed": "ปลดแบนชั่วคราวไม่สำเร็จ"
     }
   }
 }

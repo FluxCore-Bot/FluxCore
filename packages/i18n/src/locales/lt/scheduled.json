@@ -3,8 +3,7 @@
   "subtitle": "Kurkite pasikartojanciai automatiskai skelbiamas zinutes pagal konfigurujamus grafikus.",
   "stats": {
     "totalMessages": "Viso zinuciu",
-    "active": "Aktyvios",
-    "inactive": "Neaktyvios"
+    "active": "Aktyvios"
   },
   "table": {
     "name": "Pavadinimas",

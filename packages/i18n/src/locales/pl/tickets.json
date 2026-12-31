@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "Tytuł panelu",
     "channel": "Kanał",
-    "buttonLabel": "Tekst przycisku",
-    "welcomeMessage": "Wiadomość powitalna",
     "category": "Kategoria tiketu",
     "create": "Utwórz panel",
-    "edit": "Edytuj panel",
     "deploy": "Wdróż panel",
-    "openTicket": "Open Ticket"
+    "openTicket": "Otwórz tiket"
   },
   "settings": {
     "transcriptChannel": "Kanał transkrypcji",
     "transcriptChannelDesc": "Kanał, na którym zapisywane są transkrypcje tiketów po zamknięciu.",
     "maxTicketsPerUser": "Maks. tiketów na użytkownika",
     "maxTicketsPerUserDesc": "Maksymalna liczba otwartych tiketów dla jednego użytkownika.",
-    "dmTranscript": "Transkrypcja w PW",
-    "dmTranscriptDesc": "Wyślij kopię transkrypcji twórcy tiketu przez PW.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "Role ekipy",
+    "namingFormatHint": "Zmienne: {number} (z zerami wiodącymi), {username}",
     "autoClose": "Automatyczne zamknięcie po (godzinach)",
     "autoCloseDesc": "Zamyka zgłoszenie, w którym nikt tak długo nie pisał. 0 wyłącza tę opcję.",
     "staffRolesDesc": "Mogą widzieć i przejmować zgłoszenia.",

@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "Naslov panela",
     "channel": "Kanal",
-    "buttonLabel": "Oznaka gumba",
-    "welcomeMessage": "Poruka dobrodoslice",
     "category": "Kategorija tiketa",
     "create": "Stvori panel",
-    "edit": "Uredi panel",
     "deploy": "Postavi panel",
-    "openTicket": "Open Ticket"
+    "openTicket": "Otvori tiket"
   },
   "settings": {
     "transcriptChannel": "Kanal za prijepise",
     "transcriptChannelDesc": "Kanal u koji se spremaju prijepisi tiketa pri zatvaranju.",
     "maxTicketsPerUser": "Maks. tiketa po korisniku",
     "maxTicketsPerUserDesc": "Maksimalan broj otvorenih tiketa koje jedan korisnik moze imati.",
-    "dmTranscript": "Prijepis privatnom porukom",
-    "dmTranscriptDesc": "Posaljite kopiju prijepisa autoru tiketa putem privatne poruke.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "Uloge osoblja",
+    "namingFormatHint": "Varijable: {number} (s vodećim nulama), {username}",
     "autoClose": "Automatski zatvori nakon (sati)",
     "autoCloseDesc": "Zatvara tiket u koji nitko nije pisao toliko dugo. 0 to isključuje.",
     "staffRolesDesc": "Mogu vidjeti i preuzeti tikete.",

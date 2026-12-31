@@ -1,25 +1,16 @@
 {
   "auth": {
     "notAuthenticated": "Nie uwierzytelniono",
-    "sessionExpired": "Sesja wygasła",
-    "missingCode": "Brakujący parametr code",
-    "tokenExchangeFailed": "Wymiana tokena nie powiodła się",
-    "failedToFetchUser": "Nie udało się pobrać informacji o użytkowniku"
+    "sessionExpired": "Sesja wygasła"
   },
   "permissions": {
     "noGuildPermission": "Brak uprawnień do tego serwera",
     "botNotInGuild": "Bot nie jest na tym serwerze",
     "insufficientPermissions": "Niewystarczające uprawnienia",
-    "permissionsNotResolved": "Uprawnienia nie zostały rozwiązane",
-    "requiresPermission": "Ta akcja wymaga uprawnienia \"{{permission}}\""
+    "permissionsNotResolved": "Uprawnienia nie zostały rozwiązane"
   },
   "validation": {
-    "invalidInput": "Nieprawidłowe dane wejściowe",
-    "missingField": "Brakujące wymagane pole: {{field}}",
     "invalidFormat": "Nieprawidłowy format dla {{field}}",
-    "tooLong": "{{field}} przekracza maksymalną długość {{max}} znaków",
-    "tooShort": "{{field}} musi mieć co najmniej {{min}} znaków",
-    "outOfRange": "{{field}} musi być między {{min}} a {{max}}",
     "emptyMessage": "Najpierw coś napisz. Nie można wysłać pustej wiadomości."
   },
   "resources": {
@@ -31,12 +22,7 @@
     "deleteFailed": "Nie udało się usunąć {{resource}}"
   },
   "server": {
-    "internalError": "Wewnętrzny błąd serwera",
-    "serviceUnavailable": "Usługa tymczasowo niedostępna",
     "rateLimited": "Zbyt wiele żądań. Spróbuj ponownie później."
-  },
-  "csrf": {
-    "invalidToken": "Nieprawidłowy lub brakujący token CSRF"
   },
   "bot": {
     "unreachable": "Bot nie odpowiedział. Sprawdź Discord i spróbuj ponownie.",

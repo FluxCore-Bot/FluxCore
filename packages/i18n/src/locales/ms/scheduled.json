@@ -3,8 +3,7 @@
   "subtitle": "Cipta mesej yang dipos semula secara automatik mengikut jadual yang boleh dikonfigurasi.",
   "stats": {
     "totalMessages": "Jumlah Mesej",
-    "active": "Aktif",
-    "inactive": "Tidak Aktif"
+    "active": "Aktif"
   },
   "table": {
     "name": "Nama",
@@ -42,7 +41,7 @@
     "title": "Tajuk",
     "description": "Penerangan",
     "color": "Warna (hex)",
-    "footer": "Footer",
+    "footer": "Pengaki",
     "thumbnail": "URL Lakaran Kecil",
     "image": "URL Imej"
   },
@@ -69,7 +68,7 @@
   "actions": {
     "newMessage": "Mesej Baru",
     "testSend": "Hantar Ujian",
-    "edit": "Edit",
+    "edit": "Sunting",
     "delete": "Padam",
     "save": "Simpan",
     "cancel": "Batal"

@@ -3,8 +3,7 @@
   "subtitle": "Kør konkurrencer med tilpasselig varighed, deltagerkrav og vindertrækning.",
   "stats": {
     "activeGiveaways": "Aktive konkurrencer",
-    "pastGiveaways": "Afsluttede konkurrencer",
-    "totalEntries": "Deltagere i alt"
+    "pastGiveaways": "Afsluttede konkurrencer"
   },
   "table": {
     "prize": "Præmie",
@@ -30,8 +29,7 @@
     "winnersCount": "Antal vindere",
     "duration": "Varighed",
     "channel": "Kanal",
-    "requiredRole": "Påkrævet rolle",
-    "description": "Beskrivelse"
+    "requiredRole": "Påkrævet rolle"
   },
   "toast": {
     "created": "Konkurrence oprettet",

@@ -13,9 +13,6 @@
     "enableTitle": "Baimen-sistema aktibatu?",
     "enableDesc": "Zerbitzariaren jabeak izan ezik, guztiek aginte-paneleko rolek onartzen dutena baino ez dute atzituko. Rolik gabekoek sarbidea galduko dute bat jaso arte."
   },
-  "warning": {
-    "disabled": "Baimen-sistema desgaituta dago. Kontrol-paneleko administratzaile guztiek sarbide osoa dute une honetan. Gaitu goian baimen xehatuak betearazteko."
-  },
   "tabs": {
     "roles": "Rolak",
     "auditLog": "Auditoretza-erregistroa"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Kontrol-paneleko rolak",
     "empty": "Oraindik ez da rolik sortu.",
-    "selectHint": "Hautatu rol bat editatzeko, edo sortu berri bat.",
     "default": "Lehenetsia",
-    "name": "Izena",
-    "members": "Kideak",
-    "permissions": "Baimenak",
-    "edit": "Editatu",
     "delete": "Ezabatu"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "\"{{name}}\" rola sortuta"
   },
   "roleEditor": {
-    "memberCount": "Kide {{count}}",
-    "memberCount_plural": "{{count}} kide",
     "name": "Rol-izena",
     "color": "Kolorea",
     "defaultRole": "Lehenetsitako rola",
     "permissions": "Baimenak",
     "allBadge": "Denak",
-    "discordRoles": "Discord rolak",
     "permissionLabel": "{{resource}} {{action}}",
     "registryError": "Baimen-zerrenda ezin izan da kargatu. Saiatu orria freskatzen.",
     "registryEmpty": "Oraindik ez dago esleitzeko baimenik erabilgarri.",
@@ -63,14 +52,6 @@
       "assignedBy": "{{name}}(e)k gehitua, {{date}}",
       "removeAria": "Kendu {{name}} rol honetatik"
     }
-  },
-  "roleForm": {
-    "name": "Rol-izena",
-    "discordRoles": "Discord rolak",
-    "permissions": "Baimenak",
-    "create": "Rola sortu",
-    "update": "Rola eguneratu",
-    "cancel": "Utzi"
   },
   "createDialog": {
     "title": "Kontrol-paneleko rola sortu",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "\"{{name}}\" rola ezabatu?",
-    "deleteMessage": "Honek rola ezabatuko du eta kide guztiak desesleituko ditu. Ekintza hau ezin da desegin.",
-    "deleteRole": "Ziur zaude rol hau ezabatu nahi duzula? Kideek esleitutako baimenak galduko dituzte."
-  },
-  "saveButton": {
-    "saving": "Gordetzen...",
-    "save": "Aldaketak gorde"
+    "deleteMessage": "Honek rola ezabatuko du eta kide guztiak desesleituko ditu. Ekintza hau ezin da desegin."
   },
   "deleteButton": {
-    "deleting": "Ezabatzen...",
     "delete": "Ezabatu"
   },
   "createButton": {
-    "creating": "Sortzen...",
     "create": "Sortu"
   },
   "loading": "Baimenak kargatzen...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Sarbidea ukatuta",
+    "deniedMessage": "Ez duzu <1>{{module}}</1> modulura sartzeko baimenik.",
+    "requiredPermission": "Beharrezko baimena:",
+    "yourRoles": "Zure rolak:",
+    "contactOwner": "Sarbidea eskatzeko, jarri harremanetan zerbitzariaren jabearekin."
   }
 }

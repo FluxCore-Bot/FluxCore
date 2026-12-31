@@ -7,28 +7,19 @@
     "executions": "Виконань",
     "successRate": "Відсоток успіху"
   },
-  "errorsInLast24h": "{{count}} помилка за останні 24г",
-  "errorsInLast24h_other": "{{count}} помилок за останні 24г",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "Нещодавня активність",
+    "viewAllLogs": "Переглянути всі логи",
+    "empty": "Активності ще не зафіксовано"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "Найчастіші події",
+    "empty": "Даних про події ще немає"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "Динаміка виконань",
+    "success": "Успішно",
+    "errors": "Помилки"
   },
   "attention": {
     "title": "Потребує уваги",

@@ -7,28 +7,19 @@
     "executions": "Mga Pagpapatupad",
     "successRate": "Rate ng Tagumpay"
   },
-  "errorsInLast24h": "{{count}} error sa nakaraang 24h",
-  "errorsInLast24h_other": "{{count}} mga error sa nakaraang 24h",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "Kamakailang Aktibidad",
+    "viewAllLogs": "Tingnan ang lahat ng log",
+    "empty": "Wala pang naitalang aktibidad"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "Mga Nangungunang Event",
+    "empty": "Wala pang data ng event"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "Trend ng Pagpapatupad",
+    "success": "Tagumpay",
+    "errors": "Mga Error"
   },
   "attention": {
     "title": "Kailangan ng pansin",

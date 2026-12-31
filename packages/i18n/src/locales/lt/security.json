@@ -6,10 +6,7 @@
     "description": "Ijunkite automatini aptikima ir atsaka i koordinuotus uzpuolimus, itartinas paskyras ir destruktyvius veiksmus."
   },
   "sections": {
-    "joinRate": "Prisijungimu greitis",
-    "accountAge": "Paskyros amzius",
     "antiNuke": "Anti-Nuke",
-    "lockdown": "Uzrakinimas",
     "events": "Ivykiai"
   },
   "joinRate": {
@@ -39,33 +36,19 @@
     "title": "Anti-Nuke apsauga",
     "description": "Aptikite masini kanalu/roliu trinima ir izoliuokite atsakinga naudotoja pasalindami visas jo roles.",
     "threshold": "Trinimu riba",
-    "thresholdHint": "Trinimu skaicius per 10 sekundziu izoliacijos suaktyvinimui",
-    "channelDeleteThreshold": "Kanalu trinimu riba",
-    "roleDeleteThreshold": "Roliu trinimu riba",
-    "massbanThreshold": "Masiniu draudimu riba",
-    "interval": "Intervalas (sekundes)",
-    "action": "Veiksmas"
+    "thresholdHint": "Trinimu skaicius per 10 sekundziu izoliacijos suaktyvinimui"
   },
   "lockdown": {
     "title": "Automatinis uzrakinimas uzpuolimo metu",
     "description": "Automatiskai uzrakinkite visus kanalus, kai aptinkamas uzpuolimas.",
-    "whitelistedRoles": "Privilegijuotu roliu ID (atskirti kableliais)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "Nariai su siomis rolemis bus isklyčiami is uzpuolimo aptikimo.",
-    "logChannel": "Zurnalo kanalo ID",
-    "logChannelPlaceholder": "Kanalo ID uzpuolimo ivykiu zurnalui...",
-    "enableButton": "Ijungti uzrakinima",
     "disableButton": "Isjungti uzrakinima",
     "active": "Uzrakinimas aktyvus",
-    "inactive": "Uzrakinimas neaktyvus",
     "liftDesc": "Nariai vėl galės rašyti. Tai atkuria @everyone žinučių siuntimo leidimą visuose tekstiniuose kanaluose, taip pat ir jūsų užrakintuose."
   },
   "events": {
     "title": "Naujausios uzpuolimo ivykiai",
-    "description": "Aptiktu uzpuolimu, paskyros amziaus blokavimo ir uzrakinimo ivykiu laiko juosta.",
     "empty": "Uzpuolimo ivykiu neuzregistruota. Ivykiai pasirodys cia, kai suveiks uzpuolimo aptikimas.",
-    "actionLabel": "Veiksmas: {{action}}",
-    "usersLabel": "Naudotojai: {{count}}",
     "accountAgeLabel": "Paskyros amzius: {{days}}d",
     "table": {
       "type": "Tipas",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "Serverio uzrakinimas ijungtas",
     "lockdownDisabled": "Serverio uzrakinimas isjungtas",
     "lockdownFailed": "Nepavyko perjungti uzrakinimo"
-  },
-  "saveButton": {
-    "saving": "Issaugoma...",
-    "save": "Issaugoti pakeitimus"
-  },
-  "labels": {
-    "seconds": "sekundes",
-    "minutes": "minutes",
-    "hours": "valandos"
   }
 }

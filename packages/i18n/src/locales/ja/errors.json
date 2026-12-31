@@ -1,25 +1,16 @@
 {
   "auth": {
     "notAuthenticated": "認証されていません",
-    "sessionExpired": "セッションの有効期限が切れました",
-    "missingCode": "codeパラメータがありません",
-    "tokenExchangeFailed": "トークンの交換に失敗しました",
-    "failedToFetchUser": "ユーザー情報の取得に失敗しました"
+    "sessionExpired": "セッションの有効期限が切れました"
   },
   "permissions": {
     "noGuildPermission": "このサーバーへの権限がありません",
     "botNotInGuild": "Botはこのサーバーに参加していません",
     "insufficientPermissions": "権限が不足しています",
-    "permissionsNotResolved": "権限を解決できませんでした",
-    "requiresPermission": "この操作には「{{permission}}」権限が必要です"
+    "permissionsNotResolved": "権限を解決できませんでした"
   },
   "validation": {
-    "invalidInput": "無効な入力です",
-    "missingField": "必須フィールドがありません: {{field}}",
     "invalidFormat": "{{field}}の形式が無効です",
-    "tooLong": "{{field}}は最大{{max}}文字を超えています",
-    "tooShort": "{{field}}は{{min}}文字以上である必要があります",
-    "outOfRange": "{{field}}は{{min}}から{{max}}の間である必要があります",
     "emptyMessage": "先に内容を入力してください。空のメッセージは送信できません。"
   },
   "resources": {
@@ -31,12 +22,7 @@
     "deleteFailed": "{{resource}}の削除に失敗しました"
   },
   "server": {
-    "internalError": "内部サーバーエラー",
-    "serviceUnavailable": "サービスは一時的に利用できません",
     "rateLimited": "リクエストが多すぎます。しばらくしてからもう一度お試しください。"
-  },
-  "csrf": {
-    "invalidToken": "無効または欠落しているCSRFトークン"
   },
   "bot": {
     "unreachable": "ボットが応答しませんでした。Discordを確認してから、もう一度お試しください。",

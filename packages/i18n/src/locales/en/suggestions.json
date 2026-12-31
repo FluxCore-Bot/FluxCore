@@ -5,7 +5,6 @@
     "totalSuggestions": "Total Suggestions",
     "systemStatus": "System Status",
     "channel": {
-      "configured": "Channel Configured",
       "notSet": "Channel Not Set"
     }
   },
@@ -19,8 +18,7 @@
     "pending": "Pending",
     "approved": "Approved",
     "rejected": "Rejected",
-    "implemented": "Implemented",
-    "considered": "Under Consideration"
+    "implemented": "Implemented"
   },
   "table": {
     "id": "ID",
@@ -40,8 +38,6 @@
   "settings": {
     "channel": "Suggestions Channel",
     "channelDesc": "The channel where suggestions are posted for voting.",
-    "voteEmojis": "Vote Emojis",
-    "voteEmojisDesc": "Emojis used for upvote and downvote reactions.",
     "autoThread": "Auto-Create Thread",
     "autoThreadDesc": "Automatically create a discussion thread on each new suggestion.",
     "dmOnStatusChange": "DM on Status Change",

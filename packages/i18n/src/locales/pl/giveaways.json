@@ -1,10 +1,9 @@
 {
   "title": "Losowania",
-  "subtitle": "Organizuj losowania z konfigurowalnm czasem trwania, wymaganiami i wyborem zwycięzców.",
+  "subtitle": "Organizuj losowania z konfigurowalnym czasem trwania, wymaganiami i wyborem zwycięzców.",
   "stats": {
     "activeGiveaways": "Aktywne losowania",
-    "pastGiveaways": "Zakończone losowania",
-    "totalEntries": "Łącznie uczestników"
+    "pastGiveaways": "Zakończone losowania"
   },
   "table": {
     "prize": "Nagroda",
@@ -30,8 +29,7 @@
     "winnersCount": "Liczba zwycięzców",
     "duration": "Czas trwania",
     "channel": "Kanał",
-    "requiredRole": "Wymagana rola",
-    "description": "Opis"
+    "requiredRole": "Wymagana rola"
   },
   "toast": {
     "created": "Losowanie utworzone",

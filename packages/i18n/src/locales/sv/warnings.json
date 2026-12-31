@@ -3,8 +3,7 @@
   "subtitle": "Spåra och hantera medlemsvarningar med automatisk eskalering.",
   "stats": {
     "totalWarnings": "Totalt antal varningar",
-    "escalationRules": "Eskaleringsregler",
-    "dmOnWarn": "DM vid varning"
+    "escalationRules": "Eskaleringsregler"
   },
   "tabs": {
     "warnings": "Varningslogg",
@@ -18,7 +17,6 @@
     "reason": "Orsak",
     "date": "Datum"
   },
-  "filter": {},
   "pagination": {
     "previous": "Föregående",
     "next": "Nästa",
@@ -63,9 +61,8 @@
     "requireReason": "Kräv orsak",
     "requireReasonDesc": "Moderatorer måste ange en orsak när de utfärdar en varning."
   },
-  "noWarningsDesc": "No warnings have been issued yet",
-  "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "noWarningsDesc": "Inga varningar har utfärdats ännu",
+  "confirmDelete": "Är du säker på att du vill ta bort det här objektet? Denna åtgärd kan inte ångras.",
   "deleteTitle": "Ta bort varning #{{id}}?",
   "deleteAll": "Ta bort alla {{total}} varningar",
   "deleteAllTitle": "Ta bort alla {{total}} varningar för {{name}}?",

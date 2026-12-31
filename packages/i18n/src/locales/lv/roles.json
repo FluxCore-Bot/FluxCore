@@ -40,16 +40,12 @@
     "createPanel": "Izveidot paneli",
     "editPanel": "Rediget paneli"
   },
-  "panelList": {
-    "title": "Visi paneli"
-  },
   "form": {
     "name": "Nosaukums",
     "namePlaceholder": "piem. Krassu lomas",
     "type": "Tips",
     "mode": "Rezims",
     "channel": "Kanals",
-    "channelPlaceholder": "Izvelieties kanalu",
     "minRoles": "Min lomu",
     "minRolesPlaceholder": "0",
     "maxRoles": "Maks lomu",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Loma",
-    "rolePlaceholder": "Izvelieties lomu",
     "label": "Etiksete",
-    "labelPlaceholder": "Pogas etiksete",
     "emoji": "Emodzijs",
-    "emojiPlaceholder": "piem. zvaiagznite",
     "description": "Apraksts",
-    "descriptionPlaceholder": "Izveeles apraksts",
     "style": "Stils"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Tiesraides prieksskats",
-    "description": "Apskatiet, ka jusu paneli izskatiisies Discord.",
-    "selectRoles": "Izvelieties lomas...",
-    "noPreview": "Nav panelu prieksskatam."
+    "selectRoles": "Izvelieties lomas..."
   },
   "empty": "Lomu paneli nav izveidoti. Nospiediet \"Izveidot paneli\", lai saaktu.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Katram ierakstam izvēlieties lomu."
   },
   "loading": "Iellade panelus...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Vai tiešām vēlaties dzēst šo lomu paneli? Šo darbību nevar atsaukt."
 }

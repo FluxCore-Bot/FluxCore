@@ -76,11 +76,7 @@
     "brand": "FluxCore",
     "copyright": "© {{year}} FluxCore",
     "links": {
-      "documentation": "Dokumentaatio",
-      "support": "Tuki",
-      "privacy": "Tietosuojakäytäntö",
-      "api": "API",
-      "github": "GitHub"
+      "documentation": "Dokumentaatio"
     }
   }
 }

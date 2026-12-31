@@ -27,11 +27,6 @@
       "success": "کامیاب",
       "failed": "ناکام"
     },
-    "pagination": {
-      "showing": "{{total}} نتائج میں سے {{from}} تا {{to}} دکھا رہا ہے",
-      "previous": "پچھلا",
-      "next": "اگلا"
-    },
     "empty": {
       "title": "کوئی لاگ نہیں ملا",
       "description": "آٹومیشن قواعد چلنا شروع ہونے کے بعد قواعد کے عمل درآمد لاگ یہاں نظر آئیں گے۔"
@@ -41,7 +36,6 @@
     "title": "ایونٹ لاگ براؤزر",
     "filter": {
       "allCategories": "تمام زمرے",
-      "byUserId": "صارف ID سے فلٹر...",
       "entries": "{{count}} اندراجات"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "عمل کنندہ",
       "details": "تفصیلات"
     },
-    "pagination": {
-      "page": "صفحہ {{page}} از {{total}} ({{count}} کل)",
-      "previous": "پچھلا",
-      "next": "اگلا"
-    },
     "empty": {
       "title": "کوئی ایونٹ لاگ نہیں ملا",
       "description": "لاگنگ ترتیب دینے اور واقعات شروع ہونے کے بعد ایونٹ لاگ یہاں نظر آئیں گے۔"
     },
     "config": {
-      "selectChannel": "لاگ چینل منتخب کریں",
-      "moreEvents_one": "+{{count}} مزید",
-      "moreEvents_other": "+{{count}} مزید"
+      "selectChannel": "لاگ چینل منتخب کریں"
     },
     "details": {
       "before": "پہلے",
       "after": "بعد میں",
       "rolesAdded": "شامل کیے گئے کردار",
       "rolesRemoved": "ہٹائے گئے کردار"
+    },
+    "types": {
+      "messageDelete": "پیغام حذف ہوا",
+      "messageUpdate": "پیغام میں ترمیم ہوئی",
+      "messageBulkDelete": "ایک ساتھ کئی پیغامات حذف ہوئے",
+      "messagePin": "پیغام پن ہوا",
+      "messageUnpin": "پیغام اَن پن ہوا",
+      "memberJoin": "ممبر شامل ہوا",
+      "memberLeave": "ممبر نے سرور چھوڑا",
+      "memberBan": "ممبر بین ہوا",
+      "memberUnban": "ممبر کا بین ختم ہوا",
+      "memberKick": "ممبر کِک ہوا",
+      "memberNicknameChange": "عرفیت تبدیل ہوئی",
+      "memberRoleChange": "ممبر کے کردار تبدیل ہوئے",
+      "voiceJoin": "وائس چینل میں شمولیت ہوئی",
+      "voiceLeave": "وائس چینل چھوڑا گیا",
+      "voiceSwitch": "وائس چینل بدلا گیا",
+      "voiceMute": "وائس میں میوٹ یا اَن میوٹ ہوا",
+      "voiceDeafen": "وائس میں سماعت بند یا بحال ہوئی",
+      "channelCreate": "چینل بنایا گیا",
+      "channelDelete": "چینل حذف ہوا",
+      "channelUpdate": "چینل تبدیل ہوا",
+      "roleCreate": "کردار بنایا گیا",
+      "roleDelete": "کردار حذف ہوا",
+      "roleUpdate": "کردار تبدیل ہوا",
+      "serverUpdate": "سرور کی ترتیبات تبدیل ہوئیں",
+      "emojiUpdate": "ایموجی تبدیل ہوا",
+      "modWarn": "وارننگ دی گئی",
+      "modKick": "ماڈریٹر نے کِک کیا",
+      "modBan": "ماڈریٹر نے بین کیا",
+      "modTempban": "ماڈریٹر نے عارضی بین کیا",
+      "modTimeout": "ماڈریٹر نے ٹائم آؤٹ دیا",
+      "modSoftban": "ماڈریٹر نے سافٹ بین کیا",
+      "modTempbanLiftFailed": "عارضی بین ہٹایا نہیں جا سکا"
     }
   }
 }

@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "Panelio pavadinimas",
     "channel": "Kanalas",
-    "buttonLabel": "Mygtuko etikete",
-    "welcomeMessage": "Pasisveikinimo zinute",
     "category": "Bilieto kategorija",
     "create": "Sukurti paneli",
-    "edit": "Redaguoti paneli",
     "deploy": "Patalpinti paneli",
-    "openTicket": "Open Ticket"
+    "openTicket": "Atidaryti bilietą"
   },
   "settings": {
     "transcriptChannel": "Transkripto kanalas",
     "transcriptChannelDesc": "Kanalas, kuriame issaugomi bilietu transkriptai uzdarant.",
     "maxTicketsPerUser": "Maks. bilietu naudotojui",
     "maxTicketsPerUserDesc": "Maksimalus atviriu bilietu skaicius, kuri gali tureti vienas naudotojas.",
-    "dmTranscript": "Transkriptas privatia zinute",
-    "dmTranscriptDesc": "Siusti transkripto kopija bilieto autoriui privatia zinute.",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "Komandos rolės",
+    "namingFormatHint": "Kintamieji: {number} (su nuliais priekyje), {username}",
     "autoClose": "Automatiškai uždaryti po (valandų)",
     "autoCloseDesc": "Uždaro užklausą, kurioje tiek laiko niekas nerašė. 0 tai išjungia.",
     "staffRolesDesc": "Gali matyti ir perimti užklausas.",

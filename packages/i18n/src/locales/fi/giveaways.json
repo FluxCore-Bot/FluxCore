@@ -3,8 +3,7 @@
   "subtitle": "Järjestä arvontoja mukautettavalla kestolla, osallistumisvaatimuksilla ja voittajavalinnalla.",
   "stats": {
     "activeGiveaways": "Aktiiviset arvonnat",
-    "pastGiveaways": "Päättyneet arvonnat",
-    "totalEntries": "Osallistujia yhteensä"
+    "pastGiveaways": "Päättyneet arvonnat"
   },
   "table": {
     "prize": "Palkinto",
@@ -30,8 +29,7 @@
     "winnersCount": "Voittajien määrä",
     "duration": "Kesto",
     "channel": "Kanava",
-    "requiredRole": "Vaadittu rooli",
-    "description": "Kuvaus"
+    "requiredRole": "Vaadittu rooli"
   },
   "toast": {
     "created": "Arvonta luotu",

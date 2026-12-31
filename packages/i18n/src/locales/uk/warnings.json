@@ -3,8 +3,7 @@
   "subtitle": "Відстежуйте та керуйте попередженнями учасників з автоматичною ескалацією.",
   "stats": {
     "totalWarnings": "Всього попереджень",
-    "escalationRules": "Правила ескалації",
-    "dmOnWarn": "ОП при попередженні"
+    "escalationRules": "Правила ескалації"
   },
   "tabs": {
     "warnings": "Журнал попереджень",
@@ -18,7 +17,6 @@
     "reason": "Причина",
     "date": "Дата"
   },
-  "filter": {},
   "pagination": {
     "previous": "Назад",
     "next": "Далі",
@@ -63,9 +61,8 @@
     "requireReason": "Обов'язкова причина",
     "requireReasonDesc": "Модератори повинні вказувати причину при видачі попередження."
   },
-  "noWarningsDesc": "No warnings have been issued yet",
-  "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "noWarningsDesc": "Ще не видано жодного попередження",
+  "confirmDelete": "Ви впевнені, що хочете видалити цей елемент? Цю дію не можна скасувати.",
   "deleteTitle": "Видалити попередження #{{id}}?",
   "deleteAll": "Видалити всі попередження ({{total}})",
   "deleteAllTitle": "Видалити всі попередження учасника {{name}} ({{total}})?",

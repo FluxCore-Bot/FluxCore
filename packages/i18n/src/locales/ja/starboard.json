@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "スターボード設定",
-    "description": "スター付きメッセージがいつどこに投稿されるかを設定します。",
     "channelId": "スターボードチャンネル",
     "channelIdDesc": "スター付きメッセージが投稿されるチャンネル。",
     "starEmoji": "スター絵文字",

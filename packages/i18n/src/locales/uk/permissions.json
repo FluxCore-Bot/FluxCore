@@ -13,9 +13,6 @@
     "enableTitle": "Увімкнути систему дозволів?",
     "enableDesc": "Усі, крім власника сервера, зможуть відкрити лише те, що дозволяють їхні ролі в панелі. Люди без ролі втратять доступ, доки її не отримають."
   },
-  "warning": {
-    "disabled": "Систему прав доступу вимкнено. Всі адміністратори панелі керування мають повний доступ. Увімкніть її вище для налаштування детальних прав."
-  },
   "tabs": {
     "roles": "Ролі",
     "auditLog": "Журнал аудиту"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Ролі панелі керування",
     "empty": "Ролей ще не створено.",
-    "selectHint": "Оберіть роль для редагування або створіть нову.",
     "default": "За замовчуванням",
-    "name": "Назва",
-    "members": "Учасники",
-    "permissions": "Права",
-    "edit": "Редагувати",
     "delete": "Видалити"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Створено роль \"{{name}}\""
   },
   "roleEditor": {
-    "memberCount": "{{count}} учасник",
-    "memberCount_plural": "{{count}} учасників",
     "name": "Назва ролі",
     "color": "Колір",
     "defaultRole": "Роль за замовчуванням",
     "permissions": "Права",
     "allBadge": "Всі",
-    "discordRoles": "Ролі Discord",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "Не вдалося завантажити список дозволів. Спробуйте оновити сторінку.",
     "registryEmpty": "Поки що немає дозволів, доступних для призначення.",
@@ -63,14 +52,6 @@
       "assignedBy": "Додав(ла) {{name}}, {{date}}",
       "removeAria": "Видалити {{name}} з цієї ролі"
     }
-  },
-  "roleForm": {
-    "name": "Назва ролі",
-    "discordRoles": "Ролі Discord",
-    "permissions": "Права",
-    "create": "Створити роль",
-    "update": "Оновити роль",
-    "cancel": "Скасувати"
   },
   "createDialog": {
     "title": "Створити роль панелі керування",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "Видалити роль \"{{name}}\"?",
-    "deleteMessage": "Це видалить роль та зніме призначення з усіх учасників. Цю дію не можна скасувати.",
-    "deleteRole": "Ви впевнені, що хочете видалити цю роль? Учасники втратять призначені права."
-  },
-  "saveButton": {
-    "saving": "Збереження...",
-    "save": "Зберегти зміни"
+    "deleteMessage": "Це видалить роль та зніме призначення з усіх учасників. Цю дію не можна скасувати."
   },
   "deleteButton": {
-    "deleting": "Видалення...",
     "delete": "Видалити"
   },
   "createButton": {
-    "creating": "Створення...",
     "create": "Створити"
   },
   "loading": "Завантаження прав доступу...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Доступ заборонено",
+    "deniedMessage": "У вас немає доступу до модуля <1>{{module}}</1>.",
+    "requiredPermission": "Потрібне право:",
+    "yourRoles": "Ваші ролі:",
+    "contactOwner": "Зверніться до власника сервера, щоб отримати доступ."
   }
 }

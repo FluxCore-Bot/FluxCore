@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "पैनल शीर्षक",
     "channel": "चैनल",
-    "buttonLabel": "बटन लेबल",
-    "welcomeMessage": "स्वागत संदेश",
     "category": "टिकट श्रेणी",
     "create": "पैनल बनाएं",
-    "edit": "पैनल संपादित करें",
     "deploy": "पैनल तैनात करें",
-    "openTicket": "Open Ticket"
+    "openTicket": "टिकट खोलें"
   },
   "settings": {
     "transcriptChannel": "ट्रांसक्रिप्ट चैनल",
     "transcriptChannelDesc": "वह चैनल जहां बंद होने पर टिकट ट्रांसक्रिप्ट सहेजे जाते हैं।",
     "maxTicketsPerUser": "प्रति उपयोगकर्ता अधिकतम टिकट",
     "maxTicketsPerUserDesc": "एक उपयोगकर्ता के पास अधिकतम खुले टिकटों की संख्या।",
-    "dmTranscript": "DM ट्रांसक्रिप्ट",
-    "dmTranscriptDesc": "टिकट निर्माता को DM के माध्यम से ट्रांसक्रिप्ट की एक प्रति भेजें।",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "स्टाफ रोल",
+    "namingFormatHint": "वेरिएबल: {number} (आगे शून्य के साथ), {username}",
     "autoClose": "इतने घंटे बाद अपने आप बंद करें",
     "autoCloseDesc": "जिस टिकट में इतनी देर तक किसी ने नहीं लिखा, उसे बंद करता है। 0 इसे बंद रखता है।",
     "staffRolesDesc": "टिकट देख और ले सकते हैं।",

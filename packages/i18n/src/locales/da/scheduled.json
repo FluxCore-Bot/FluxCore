@@ -3,8 +3,7 @@
   "subtitle": "Opret gentagende automatisk publicerede beskeder på konfigurerbare tidsplaner.",
   "stats": {
     "totalMessages": "Beskeder i alt",
-    "active": "Aktive",
-    "inactive": "Inaktive"
+    "active": "Aktive"
   },
   "table": {
     "name": "Navn",

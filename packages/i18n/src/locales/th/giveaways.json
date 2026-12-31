@@ -3,8 +3,7 @@
   "subtitle": "จัดกิจกรรมแจกของรางวัลพร้อมระยะเวลา เงื่อนไขการเข้าร่วม และการเลือกผู้ชนะที่ปรับแต่งได้",
   "stats": {
     "activeGiveaways": "กำลังดำเนินการ",
-    "pastGiveaways": "สิ้นสุดแล้ว",
-    "totalEntries": "ผู้เข้าร่วมทั้งหมด"
+    "pastGiveaways": "สิ้นสุดแล้ว"
   },
   "table": {
     "prize": "รางวัล",
@@ -30,8 +29,7 @@
     "winnersCount": "จำนวนผู้ชนะ",
     "duration": "ระยะเวลา",
     "channel": "แชนเนล",
-    "requiredRole": "บทบาทที่จำเป็น",
-    "description": "คำอธิบาย"
+    "requiredRole": "บทบาทที่จำเป็น"
   },
   "toast": {
     "created": "สร้างกิจกรรมแล้ว",

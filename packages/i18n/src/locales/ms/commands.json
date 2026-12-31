@@ -37,9 +37,7 @@
     "response": "Respons",
     "message": "Mesej",
     "embedTitle": "Tajuk Embed",
-    "embedDescription": "Penerangan Embed",
-    "color": "Warna",
-    "footer": "Footer"
+    "embedDescription": "Penerangan Embed"
   },
   "options": {
     "cooldown": "Cooldown (saat)",
@@ -53,9 +51,7 @@
   "restrictions": {
     "title": "Sekatan",
     "allowedChannels": "Saluran yang Dibenarkan (kosong = semua)",
-    "allowedRoles": "Peranan yang Dibenarkan (kosong = semua orang)",
-    "addChannel": "Tambah Saluran",
-    "addRole": "Tambah Peranan"
+    "allowedRoles": "Peranan yang Dibenarkan (kosong = semua orang)"
   },
   "actions": {
     "create": "Cipta",
@@ -66,12 +62,9 @@
     "removeRole": "Buang Peranan"
   },
   "actionsSection": {
-    "title": "Tindakan ({{count}}/5)",
-    "noActions": "Tiada tindakan yang dikonfigurasi. Tambah tindakan untuk menentukan apa yang dilakukan arahan ini.",
-    "maxActions": "Maksimum 5 tindakan setiap arahan"
+    "title": "Tindakan ({{count}}/5)"
   },
   "variables": {
-    "title": "Pemboleh Ubah Template",
     "description": "Gunakan pemboleh ubah ini dalam respons arahan anda. Pemboleh ubah akan digantikan dengan nilai sebenar apabila arahan dicetuskan.",
     "table": {
       "variable": "Pemboleh Ubah",
@@ -101,8 +94,6 @@
   "empty": "Belum ada arahan tersuai yang dicipta.",
   "loading": "Memuatkan arahan...",
   "badge": {
-    "active": "Aktif",
-    "disabled": "Dinyahaktifkan",
     "text": "Teks",
     "embed": "Embed"
   },
@@ -110,5 +101,5 @@
     "nameRequired": "Nama arahan diperlukan"
   },
   "triggerPrefix": "Pencetus: !{{name}}",
-  "confirmDelete": "Are you sure you want to delete this command? This action cannot be undone."
+  "confirmDelete": "Adakah anda pasti mahu memadam arahan ini? Tindakan ini tidak boleh dibuat asal."
 }

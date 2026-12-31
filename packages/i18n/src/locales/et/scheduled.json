@@ -3,8 +3,7 @@
   "subtitle": "Loo korduvalt automaatselt postitatavad sõnumid seadistatavatel ajavahemikel.",
   "stats": {
     "totalMessages": "Sõnumeid kokku",
-    "active": "Aktiivsed",
-    "inactive": "Mitteaktiivsed"
+    "active": "Aktiivsed"
   },
   "table": {
     "name": "Nimi",

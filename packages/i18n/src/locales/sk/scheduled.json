@@ -1,86 +1,85 @@
 {
-  "title": "Scheduled Messages",
-  "subtitle": "Create recurring auto-posted messages on configurable schedules.",
+  "title": "Naplánované správy",
+  "subtitle": "Vytvárajte opakované správy, ktoré sa odosielajú automaticky podľa vášho plánu.",
   "stats": {
-    "totalMessages": "Total Messages",
-    "active": "Active",
-    "inactive": "Inactive"
+    "totalMessages": "Celkom správ",
+    "active": "Aktívne"
   },
   "table": {
-    "name": "Name",
-    "channel": "Channel",
-    "schedule": "Schedule",
-    "nextRun": "Next Run",
-    "status": "Status"
+    "name": "Názov",
+    "channel": "Kanál",
+    "schedule": "Plán",
+    "nextRun": "Ďalšie odoslanie",
+    "status": "Stav"
   },
   "dialog": {
-    "editTitle": "Edit Scheduled Message",
-    "createTitle": "New Scheduled Message"
+    "editTitle": "Upraviť naplánovanú správu",
+    "createTitle": "Nová naplánovaná správa"
   },
   "form": {
-    "name": "Name",
-    "channel": "Channel",
-    "schedulePreset": "Schedule Preset",
-    "cronExpression": "Cron Expression",
-    "timezone": "Timezone",
-    "messageContent": "Message Content",
+    "name": "Názov",
+    "channel": "Kanál",
+    "schedulePreset": "Prednastavený plán",
+    "cronExpression": "Výraz cron",
+    "timezone": "Časové pásmo",
+    "messageContent": "Obsah správy",
     "text": "Text",
     "embed": "Embed",
-    "enabled": "Enabled",
-    "enabledDesc": "Whether this scheduled message is active."
+    "enabled": "Povolené",
+    "enabledDesc": "Či je táto naplánovaná správa aktívna."
   },
   "cronPresets": {
-    "everyHour": "Every Hour",
-    "every6Hours": "Every 6 Hours",
-    "daily9am": "Daily at 9 AM",
-    "dailyMidnight": "Daily at Midnight",
-    "weeklyMonday": "Weekly on Monday",
-    "monthly1st": "Monthly on the 1st",
-    "custom": "Custom"
+    "everyHour": "Každú hodinu",
+    "every6Hours": "Každých 6 hodín",
+    "daily9am": "Denne o 9:00",
+    "dailyMidnight": "Denne o polnoci",
+    "weeklyMonday": "Každý pondelok",
+    "monthly1st": "Prvý deň v mesiaci",
+    "custom": "Vlastný"
   },
   "embed": {
-    "title": "Title",
-    "description": "Description",
-    "color": "Color (hex)",
-    "footer": "Footer",
-    "thumbnail": "Thumbnail URL",
-    "image": "Image URL"
+    "title": "Nadpis",
+    "description": "Popis",
+    "color": "Farba (hex)",
+    "footer": "Päta",
+    "thumbnail": "URL miniatúry",
+    "image": "URL obrázka"
   },
   "toast": {
-    "created": "Scheduled message created",
-    "createFailed": "Failed to create scheduled message",
-    "updated": "Scheduled message updated",
-    "updateFailed": "Failed to update scheduled message",
-    "deleted": "Scheduled message deleted",
-    "deleteFailed": "Failed to delete scheduled message",
-    "testSent": "Test message sent",
-    "testFailed": "Failed to send test message"
+    "created": "Naplánovaná správa vytvorená",
+    "createFailed": "Naplánovanú správu sa nepodarilo vytvoriť",
+    "updated": "Naplánovaná správa aktualizovaná",
+    "updateFailed": "Naplánovanú správu sa nepodarilo aktualizovať",
+    "deleted": "Naplánovaná správa odstránená",
+    "deleteFailed": "Naplánovanú správu sa nepodarilo odstrániť",
+    "testSent": "Testovacia správa odoslaná",
+    "testFailed": "Testovaciu správu sa nepodarilo odoslať"
   },
   "empty": {
-    "title": "No scheduled messages yet",
-    "description": "Create a scheduled message to automatically post content on a recurring basis.",
-    "createButton": "Create Message"
+    "title": "Zatiaľ žiadne naplánované správy",
+    "description": "Vytvorte naplánovanú správu a obsah sa bude pravidelne odosielať automaticky.",
+    "createButton": "Vytvoriť správu"
   },
   "pagination": {
-    "previous": "Previous",
-    "next": "Next",
-    "page": "Page {{page}} of {{total}}"
+    "previous": "Predchádzajúca",
+    "next": "Ďalšia",
+    "page": "Strana {{page}} z {{total}}"
   },
   "actions": {
-    "newMessage": "New Message",
-    "testSend": "Test Send",
-    "edit": "Edit",
-    "delete": "Delete",
-    "save": "Save",
-    "cancel": "Cancel"
+    "newMessage": "Nová správa",
+    "testSend": "Odoslať test",
+    "edit": "Upraviť",
+    "delete": "Odstrániť",
+    "save": "Uložiť",
+    "cancel": "Zrušiť"
   },
   "validation": {
-    "nameRequired": "Message name is required",
-    "channelRequired": "Channel is required"
+    "nameRequired": "Názov správy je povinný",
+    "channelRequired": "Kanál je povinný"
   },
   "cronPreview": {
-    "nextRuns": "Next Runs"
+    "nextRuns": "Ďalšie odoslania"
   },
-  "characters": "{{count}}/2000 characters",
-  "never": "Never"
+  "characters": "{{count}}/2000 znakov",
+  "never": "Nikdy"
 }

@@ -13,9 +13,6 @@
     "enableTitle": "권한 시스템을 켤까요?",
     "enableDesc": "서버 소유자를 제외한 모든 사람은 대시보드 역할이 허용하는 곳에만 접근할 수 있습니다. 역할이 없는 사람은 역할을 받을 때까지 접근할 수 없습니다."
   },
-  "warning": {
-    "disabled": "권한 시스템이 비활성화되어 있습니다. 현재 모든 대시보드 관리자가 전체 접근 권한을 가지고 있습니다. 위에서 활성화하여 세분화된 권한을 적용하세요."
-  },
   "tabs": {
     "roles": "역할",
     "auditLog": "감사 로그"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "대시보드 역할",
     "empty": "아직 역할이 생성되지 않았습니다.",
-    "selectHint": "역할을 선택하여 편집하거나 새 역할을 만드세요.",
     "default": "기본값",
-    "name": "이름",
-    "members": "멤버",
-    "permissions": "권한",
-    "edit": "편집",
     "delete": "삭제"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "\"{{name}}\" 역할이 생성되었습니다"
   },
   "roleEditor": {
-    "memberCount": "멤버 {{count}}명",
-    "memberCount_plural": "멤버 {{count}}명",
     "name": "역할 이름",
     "color": "색상",
     "defaultRole": "기본 역할",
     "permissions": "권한",
     "allBadge": "전체",
-    "discordRoles": "Discord 역할",
     "permissionLabel": "{{resource}} {{action}}",
     "registryError": "권한 목록을 불러올 수 없습니다. 페이지를 새로고침해 보세요.",
     "registryEmpty": "아직 할당할 수 있는 권한이 없습니다.",
@@ -63,14 +52,6 @@
       "assignedBy": "{{name}}님이 {{date}}에 추가함",
       "removeAria": "{{name}}님을 이 역할에서 제거"
     }
-  },
-  "roleForm": {
-    "name": "역할 이름",
-    "discordRoles": "Discord 역할",
-    "permissions": "권한",
-    "create": "역할 만들기",
-    "update": "역할 업데이트",
-    "cancel": "취소"
   },
   "createDialog": {
     "title": "대시보드 역할 만들기",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "역할 \"{{name}}\"을(를) 삭제하시겠습니까?",
-    "deleteMessage": "이 역할을 삭제하고 모든 멤버의 할당을 해제합니다. 이 작업은 되돌릴 수 없습니다.",
-    "deleteRole": "이 역할을 삭제하시겠습니까? 멤버는 할당된 권한을 잃게 됩니다."
-  },
-  "saveButton": {
-    "saving": "저장 중...",
-    "save": "변경사항 저장"
+    "deleteMessage": "이 역할을 삭제하고 모든 멤버의 할당을 해제합니다. 이 작업은 되돌릴 수 없습니다."
   },
   "deleteButton": {
-    "deleting": "삭제 중...",
     "delete": "삭제"
   },
   "createButton": {
-    "creating": "생성 중...",
     "create": "만들기"
   },
   "loading": "권한 불러오는 중...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "접근 권한 없음",
+    "deniedMessage": "<1>{{module}}</1> 모듈에 접근할 권한이 없습니다.",
+    "requiredPermission": "필요한 권한:",
+    "yourRoles": "내 역할:",
+    "contactOwner": "접근 권한이 필요하면 서버 소유자에게 문의하세요."
   }
 }

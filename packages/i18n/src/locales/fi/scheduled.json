@@ -3,8 +3,7 @@
   "subtitle": "Luo toistuvia automaattisesti julkaistavia viestejä määritettävillä aikatauluilla.",
   "stats": {
     "totalMessages": "Viestejä yhteensä",
-    "active": "Aktiiviset",
-    "inactive": "Epäaktiiviset"
+    "active": "Aktiiviset"
   },
   "table": {
     "name": "Nimi",

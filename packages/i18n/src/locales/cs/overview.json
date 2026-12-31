@@ -7,28 +7,19 @@
     "executions": "Provedení",
     "successRate": "Úspěšnost"
   },
-  "errorsInLast24h": "{{count}} chyba za posledních 24h",
-  "errorsInLast24h_other": "{{count}} chyb za posledních 24h",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "Nedávná aktivita",
+    "viewAllLogs": "Zobrazit všechny logy",
+    "empty": "Zatím nebyla zaznamenána žádná aktivita"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "Nejčastější události",
+    "empty": "Zatím žádná data o událostech"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "Vývoj provedení",
+    "success": "Úspěšná",
+    "errors": "Chyby"
   },
   "attention": {
     "title": "Vyžaduje pozornost",

@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "Painel FluxCore"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Servidor"
   },
   "actions": {
-    "undo": "Desfazer",
     "save": "Guardar",
     "cancel": "Cancelar",
     "delete": "Eliminar",
@@ -58,21 +56,18 @@
     "submit": "Submeter",
     "loading": "A carregar...",
     "retry": "Tentar novamente",
+    "undo": "Desfazer",
     "openInDiscord": "Abrir no Discord"
   },
   "labels": {
     "enabled": "Ativado",
     "disabled": "Desativado",
     "active": "Ativo",
-    "inactive": "Inativo",
     "none": "Nenhum",
     "all": "Todos",
-    "custom": "Personalizado",
-    "default": "Predefinido",
     "required": "Obrigatório",
     "optional": "Opcional",
     "name": "Nome",
-    "description": "Descrição",
     "type": "Tipo",
     "status": "Estado",
     "channel": "Canal",
@@ -80,35 +75,33 @@
     "role": "Cargo",
     "roles": "Cargos",
     "member": "Membro",
-    "users": "Utilizadores",
-    "conditions": "Condições",
     "duration": "Duração",
     "reason": "Motivo",
     "language": "Idioma",
-    "limit": "Limite",
     "options": "Opções"
   },
   "form": {
     "selectChannel": "Selecionar canal...",
     "selectRole": "Selecionar cargo...",
     "select": "Selecionar...",
+    "search": "Pesquisar...",
+    "noResults": "Sem resultados",
     "saving": "A guardar...",
-    "saveSettings": "Guardar definições",
-    "previous": "Anterior",
-    "next": "Seguinte",
     "invalidJson": "JSON inválido — esperava-se um objeto de valores de texto",
     "fieldRequired": "{{field}} é obrigatório",
+    "removeItem": "Remover {{label}}",
+    "selectedCount_one": "{{count}} selecionado",
+    "selectedCount_other": "{{count}} selecionados",
+    "selectedCount_many": "{{count}} selecionados",
+    "loading": "A carregar...",
     "numberRange": "Introduza um número de {{min}} a {{max}}."
   },
   "pagination": {
     "previous": "Anterior",
     "next": "Seguinte",
-    "page": "Página {{page}} de {{total}}",
-    "showing": "A mostrar {{from}} a {{to}} de {{total}} resultados",
-    "showingPage": "Página {{page}} de {{total}} ({{count}} no total)"
+    "page": "Página {{page}} de {{total}}"
   },
   "header": {
-    "settings": "Definições",
     "logout": "Terminar sessão",
     "toggleSidebar": "Alternar barra lateral",
     "refreshData": "Atualizar dados do Discord"
@@ -120,31 +113,23 @@
   },
   "empty": {
     "noData": "Nenhum dado disponível",
-    "noResults": "Nenhum resultado encontrado",
-    "noItems": "Ainda sem itens"
+    "noResults": "Nenhum resultado encontrado"
   },
   "time": {
-    "seconds": "segundos",
     "minutes": "minutos",
     "hours": "horas",
     "days": "dias",
-    "ago": "há {{time}}",
-    "in": "em {{time}}",
     "weeks": "semanas"
   },
   "confirm": {
-    "title": "Tem a certeza?",
     "deleteTitle": "Confirmar eliminação",
     "deleteMessage": "Esta ação não pode ser desfeita.",
     "unsavedChanges": "Tem alterações por guardar. Tem a certeza de que deseja sair?"
   },
   "accessibility": {
     "skipToContent": "Ir para o conteúdo principal",
-    "loading": "A carregar conteúdo",
-    "loaded": "Conteúdo carregado",
     "error": "Ocorreu um erro",
-    "menuOpen": "Menú aberto",
-    "menuClosed": "Menú fechado"
+    "notifications": "Notificações"
   },
   "language": {
     "searchPlaceholder": "Buscar idiomas...",
@@ -156,8 +141,11 @@
     "noMatches": "Nenhuma correspondência",
     "unknown": "Variável desconhecida {{token}}",
     "didYouMean": "você quis dizer {{suggestion}}?",
-    "preview": "Pré-visualização",
-    "notAvailable": "{{token}} não está disponível para {{event}}"
+    "results_one": "{{count}} variável disponível",
+    "results_other": "{{count}} variáveis disponíveis",
+    "results_many": "{{count}} variáveis disponíveis",
+    "hintSr": "Escreva uma chaveta de abertura para ver as variáveis disponíveis",
+    "errorsLabel": "Erros nas variáveis"
   },
   "variables": {
     "user": "Menciona o usuário",

@@ -40,16 +40,12 @@
     "createPanel": "Vytvořit panel",
     "editPanel": "Upravit panel"
   },
-  "panelList": {
-    "title": "Všechny panely"
-  },
   "form": {
     "name": "Název",
     "namePlaceholder": "např. Barevné role",
     "type": "Typ",
     "mode": "Režim",
     "channel": "Kanál",
-    "channelPlaceholder": "Vyberte kanál",
     "minRoles": "Min. rolí",
     "minRolesPlaceholder": "0",
     "maxRoles": "Max. rolí",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Role",
-    "rolePlaceholder": "Vyberte roli",
     "label": "Štítek",
-    "labelPlaceholder": "Text tlačítka",
     "emoji": "Emoji",
-    "emojiPlaceholder": "např. star",
     "description": "Popis",
-    "descriptionPlaceholder": "Popis možnosti",
     "style": "Styl"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Živý náhled",
-    "description": "Podívejte se, jak budou vaše panely vypadat v Discordu.",
-    "selectRoles": "Vyberte role...",
-    "noPreview": "Žádné panely k náhledu."
+    "selectRoles": "Vyberte role..."
   },
   "empty": "Zatím nebyly vytvořeny žádné panely rolí. Klikněte na \"Vytvořit panel\" a začněte.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Vyberte roli pro každou položku."
   },
   "loading": "Načítání panelů...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Opravdu chcete smazat tento panel rolí? Tuto akci nelze vrátit zpět."
 }

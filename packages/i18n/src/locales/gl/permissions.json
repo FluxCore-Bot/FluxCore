@@ -13,9 +13,6 @@
     "enableTitle": "Activar o sistema de permisos?",
     "enableDesc": "Todos agás o propietario do servidor só poderán acceder ao que permitan os seus roles do panel. Quen non teña un rol perderá o acceso ata que reciba un."
   },
-  "warning": {
-    "disabled": "O sistema de permisos está desactivado. Todos os administradores do panel teñen actualmente acceso completo. Actívao arriba para aplicar permisos detallados."
-  },
   "tabs": {
     "roles": "Roles",
     "auditLog": "Rexistro de Auditoría"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Roles do Panel",
     "empty": "Aínda non se crearon roles.",
-    "selectHint": "Selecciona un rol para editalo ou crea un novo.",
     "default": "Predeterminado",
-    "name": "Nome",
-    "members": "Membros",
-    "permissions": "Permisos",
-    "edit": "Editar",
     "delete": "Eliminar"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Rol \"{{name}}\" creado"
   },
   "roleEditor": {
-    "memberCount": "{{count}} membro",
-    "memberCount_plural": "{{count}} membros",
     "name": "Nome do Rol",
     "color": "Cor",
     "defaultRole": "Rol predeterminado",
     "permissions": "Permisos",
     "allBadge": "Todos",
-    "discordRoles": "Roles de Discord",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "Non se puido cargar a lista de permisos. Proba a actualizar a páxina.",
     "registryEmpty": "Aínda non hai permisos dispoñibles para asignar.",
@@ -63,14 +52,6 @@
       "assignedBy": "Engadido por {{name}} o {{date}}",
       "removeAria": "Eliminar {{name}} deste rol"
     }
-  },
-  "roleForm": {
-    "name": "Nome do Rol",
-    "discordRoles": "Roles de Discord",
-    "permissions": "Permisos",
-    "create": "Crear Rol",
-    "update": "Actualizar Rol",
-    "cancel": "Cancelar"
   },
   "createDialog": {
     "title": "Crear Rol do Panel",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "Eliminar o rol \"{{name}}\"?",
-    "deleteMessage": "Isto eliminará o rol e desasignará a todos os membros. Esta acción non se pode desfacer.",
-    "deleteRole": "Estás seguro de que queres eliminar este rol? Os membros perderán os seus permisos asignados."
-  },
-  "saveButton": {
-    "saving": "Gardando...",
-    "save": "Gardar Cambios"
+    "deleteMessage": "Isto eliminará o rol e desasignará a todos os membros. Esta acción non se pode desfacer."
   },
   "deleteButton": {
-    "deleting": "Eliminando...",
     "delete": "Eliminar"
   },
   "createButton": {
-    "creating": "Creando...",
     "create": "Crear"
   },
   "loading": "Cargando permisos...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Permiso denegado",
+    "deniedMessage": "Non tes permiso para acceder a <1>{{module}}</1>.",
+    "requiredPermission": "Permiso necesario:",
+    "yourRoles": "Os teus roles:",
+    "contactOwner": "Contacta co propietario do servidor para solicitar acceso."
   }
 }

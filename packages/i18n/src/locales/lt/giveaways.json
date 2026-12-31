@@ -3,8 +3,7 @@
   "subtitle": "Renkite dovanojimus su pritaikomu trukme, dalyvavimo reikalavimais ir laimetojo parinkimu.",
   "stats": {
     "activeGiveaways": "Aktyvus dovanojimal",
-    "pastGiveaways": "Praeje dovanojimal",
-    "totalEntries": "Viso dalyvu"
+    "pastGiveaways": "Praeje dovanojimal"
   },
   "table": {
     "prize": "Prizas",
@@ -30,8 +29,7 @@
     "winnersCount": "Laimetoju skaicius",
     "duration": "Trukme",
     "channel": "Kanalas",
-    "requiredRole": "Reikalinga role",
-    "description": "Aprasymas"
+    "requiredRole": "Reikalinga role"
   },
   "toast": {
     "created": "Dovanojimas sukurtas",

@@ -1,34 +1,25 @@
 {
-  "title": "Overview",
+  "title": "Áttekintés",
   "subtitle": "Mi igényli a csapatod figyelmét, és hogyan működik az automatizálás.",
   "stats": {
-    "actionRules": "Action Rules",
-    "activeNow": "Active Now",
-    "executions": "Executions",
-    "successRate": "Success Rate"
+    "actionRules": "Műveleti szabályok",
+    "activeNow": "Most aktív",
+    "executions": "Végrehajtások",
+    "successRate": "Sikerességi arány"
   },
-  "errorsInLast24h": "{{count}} error in last 24h",
-  "errorsInLast24h_other": "{{count}} errors in last 24h",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "Legutóbbi tevékenység",
+    "viewAllLogs": "Összes napló megtekintése",
+    "empty": "Még nincs rögzített tevékenység"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "Leggyakoribb események",
+    "empty": "Még nincsenek eseményadatok"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "Végrehajtások alakulása",
+    "success": "Sikeres",
+    "errors": "Hibák"
   },
   "attention": {
     "title": "Figyelmet igényel",

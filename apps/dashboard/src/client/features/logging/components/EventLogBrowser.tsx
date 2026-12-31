@@ -93,6 +93,7 @@ export function EventLogBrowser() {
 
   const totalPages = data ? Math.max(1, Math.ceil(data.total / PAGE_SIZE)) : 1;
 
+  const typeLabel = (type: string) => t(`events.types.${type}`, { defaultValue: type });
   const categoryBadge = (entry: LogEntryItem) => (
     <Badge variant="secondary" className={`gap-1 ${CATEGORY_COLORS[entry.category] ?? ""}`}>
       <Icon name={CATEGORY_ICONS[entry.category] ?? "circle"} size={12} />
@@ -174,9 +175,13 @@ export function EventLogBrowser() {
           <TableBody>
             {data.entries.map((entry) => (
               <ListRow key={entry.id} open={entry.id === openId} onOpen={() => setOpenId(entry.id)}>
-                <TableCell>
-                  <OpenButton open={entry.id === openId} onOpen={() => setOpenId(entry.id)} className="text-text">
-                    {entry.eventType}
+                <TableCell className="md:min-w-44">
+                  <OpenButton
+                    open={entry.id === openId}
+                    onOpen={() => setOpenId(entry.id)}
+                    className="h-auto py-1.5 font-body text-sm whitespace-normal text-text"
+                  >
+                    {typeLabel(entry.eventType)}
                   </OpenButton>
                 </TableCell>
                 <TableCell className="hidden md:table-cell">{categoryBadge(entry)}</TableCell>
@@ -201,7 +206,7 @@ export function EventLogBrowser() {
         items={data?.entries ?? []}
         onOpen={(entry) => setOpenId(entry.id)}
         onClose={() => setOpenId(undefined)}
-        title={(entry) => entry.eventType}
+        title={(entry) => typeLabel(entry.eventType)}
       >
         {(entry) => (
           <>

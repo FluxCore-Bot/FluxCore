@@ -6,10 +6,7 @@
     "description": "Schakel automatische detectie en reactie in op gecoördineerde raids, verdachte accounts en destructieve acties."
   },
   "sections": {
-    "joinRate": "Deelnamefrequentie",
-    "accountAge": "Accountleeftijd",
     "antiNuke": "Anti-Nuke",
-    "lockdown": "Vergrendeling",
     "events": "Gebeurtenissen"
   },
   "joinRate": {
@@ -39,33 +36,19 @@
     "title": "Anti-Nuke-bescherming",
     "description": "Detecteer massa-verwijdering van kanalen/rollen en quarantaine de verantwoordelijke gebruiker door al zijn rollen te verwijderen.",
     "threshold": "Verwijderingsdrempel",
-    "thresholdHint": "Aantal verwijderingen binnen 10 seconden om quarantaine te activeren",
-    "channelDeleteThreshold": "Drempel voor kanaalsverwijdering",
-    "roleDeleteThreshold": "Drempel voor rolverwijdering",
-    "massbanThreshold": "Massamverbannerings drempel",
-    "interval": "Interval (seconden)",
-    "action": "Actie"
+    "thresholdHint": "Aantal verwijderingen binnen 10 seconden om quarantaine te activeren"
   },
   "lockdown": {
     "title": "Automatische vergrendeling bij raid",
     "description": "Vergrendel automatisch alle kanalen wanneer een raid wordt gedetecteerd.",
-    "whitelistedRoles": "Whitelisted rol-ID's (kommagescheiden)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "Leden met deze rollen zijn vrijgesteld van raiddetectie.",
-    "logChannel": "Log kanaal-ID",
-    "logChannelPlaceholder": "Kanaal-ID voor raidgebeurtenislogboeken...",
-    "enableButton": "Vergrendeling inschakelen",
     "disableButton": "Vergrendeling uitschakelen",
     "active": "Vergrendeling actief",
-    "inactive": "Vergrendeling inactief",
     "liftDesc": "Leden kunnen weer schrijven. Dit reset Berichten verzenden voor @everyone in elk tekstkanaal, ook in kanalen die je zelf had vergrendeld."
   },
   "events": {
     "title": "Recente raidgebeurtenissen",
-    "description": "Tijdlijn van gedetecteerde raids, accountleeftijdsblokkades en vergrendelingsgebeurtenissen.",
     "empty": "Nog geen raidgebeurtenissen geregistreerd. Gebeurtenissen verschijnen hier wanneer raiddetectie wordt geactiveerd.",
-    "actionLabel": "Actie: {{action}}",
-    "usersLabel": "Gebruikers: {{count}}",
     "accountAgeLabel": "Accountleeftijd: {{days}}d",
     "table": {
       "type": "Type",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "Serververgrendeling ingeschakeld",
     "lockdownDisabled": "Serververgrendeling uitgeschakeld",
     "lockdownFailed": "Vergrendeling in-/uitschakelen mislukt"
-  },
-  "saveButton": {
-    "saving": "Opslaan...",
-    "save": "Wijzigingen opslaan"
-  },
-  "labels": {
-    "seconds": "seconden",
-    "minutes": "minuten",
-    "hours": "uur"
   }
 }

@@ -61,7 +61,7 @@
     },
     "giveaways": {
       "title": "Losowania",
-      "description": "Organizuj losowania z konfigurowalnm czasem trwania, wymaganiami i wyborem zwycięzców."
+      "description": "Organizuj losowania z konfigurowalnym czasem trwania, wymaganiami i wyborem zwycięzców."
     },
     "permissions": {
       "title": "Role i uprawnienia",
@@ -76,11 +76,7 @@
     "brand": "FluxCore",
     "copyright": "© {{year}} FluxCore",
     "links": {
-      "documentation": "Dokumentacja",
-      "support": "Wsparcie",
-      "privacy": "Polityka prywatności",
-      "api": "API",
-      "github": "GitHub"
+      "documentation": "Dokumentacja"
     }
   }
 }

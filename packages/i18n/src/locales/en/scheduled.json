@@ -3,8 +3,7 @@
   "subtitle": "Create recurring auto-posted messages on configurable schedules.",
   "stats": {
     "totalMessages": "Total Messages",
-    "active": "Active",
-    "inactive": "Inactive"
+    "active": "Active"
   },
   "table": {
     "name": "Name",

@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Rang",
-    "userId": "Bruker-ID",
     "level": "Nivå",
     "xp": "XP",
     "messages": "Meldinger",
@@ -42,44 +41,27 @@
     "announceDestDM": "Direktemelding",
     "announceMessage": "Meldingstekst",
     "announceMessagePlaceholder": "{user} har nettopp nådd **Nivå {level}**!",
-    "announceMessageVars": "Variabler: {user}, {level}, {username}",
     "announceDestChannel": "En bestemt kanal"
   },
   "roleRewards": {
-    "title": "Rollebelønninger",
     "description": "Tildel automatisk roller når medlemmer når bestemte nivåer.",
     "addReward": "Legg til belønning",
     "addRewardTitle": "Legg til rollebelønning",
     "level": "Nivå",
     "levelPrefix": "Nivå {{level}}",
-    "roleId": "Rolle-ID",
     "levelPlaceholder": "f.eks. 5",
-    "rolePlaceholder": "f.eks. 123456789",
-    "removeReward": "Fjern",
     "noRewards": "Ingen rollebelønninger konfigurert."
   },
   "exclusions": {
     "title": "XP-unntak",
-    "description": "Kanaler og roller som ikke tjener XP.",
-    "noXpChannels": "Kanaler uten XP (kommaseparerte ID-er)",
-    "noXpChannelsPlaceholder": "f.eks. 123456789, 987654321",
-    "noXpRoles": "Roller uten XP (kommaseparerte ID-er)",
-    "noXpRolesPlaceholder": "f.eks. 123456789, 987654321",
-    "save": "Lagre unntak"
+    "description": "Kanaler og roller som ikke tjener XP."
   },
   "multipliers": {
-    "title": "XP-multiplikatorer",
     "description": "Sett XP-multiplikatorer per kanal eller rolle. En multiplikator på 2 dobler opptjent XP.",
-    "channelMultipliers": "Kanalmultiplikatorer",
-    "roleMultipliers": "Rollemultiplikatorer",
-    "channelId": "Kanal-ID",
-    "roleId": "Rolle-ID",
     "multiplier": "Multiplikator",
     "type": "Type",
     "typeChannel": "Kanal",
     "typeRole": "Rolle",
-    "id": "ID",
-    "idPlaceholder": "Kanal- eller Rolle-ID",
     "value": "Multiplikator",
     "valuePlaceholder": "f.eks. 2",
     "add": "Legg til multiplikator",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Forrige",
-    "next": "Neste",
-    "pageInfo": "Side {{page}} av {{totalPages}} ({{total}} totalt)"
+    "next": "Neste"
   },
   "loading": "Laster ledertavle...",
-  "loadingGeneric": "Laster...",
   "emptyLeaderboard": "Ingen medlemmer har tjent XP ennå.",
   "toast": {
     "saved": "Nivåinnstillinger lagret",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}t {{minutes}}m",
     "voiceTimeMinutesOnly": "{{minutes}}m"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Er du sikker på at du vil fjerne denne rollebelønningen? Denne handlingen kan ikke angres.",
+  "confirmRemoveMultiplier": "Er du sikker på at du vil fjerne denne XP-multiplikatoren? Denne handlingen kan ikke angres."
 }

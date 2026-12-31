@@ -40,16 +40,12 @@
     "createPanel": "Buat Panel",
     "editPanel": "Edit Panel"
   },
-  "panelList": {
-    "title": "Semua Panel"
-  },
   "form": {
     "name": "Nama",
     "namePlaceholder": "mis. Peran Warna",
     "type": "Tipe",
     "mode": "Mode",
     "channel": "Saluran",
-    "channelPlaceholder": "Pilih saluran",
     "minRoles": "Min Peran",
     "minRolesPlaceholder": "0",
     "maxRoles": "Maks Peran",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Peran",
-    "rolePlaceholder": "Pilih peran",
     "label": "Label",
-    "labelPlaceholder": "Label tombol",
     "emoji": "Emoji",
-    "emojiPlaceholder": "mis. bintang",
     "description": "Deskripsi",
-    "descriptionPlaceholder": "Deskripsi pilihan",
     "style": "Gaya"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Pratinjau Langsung",
-    "description": "Pratinjau bagaimana panel Anda akan tampak di Discord.",
-    "selectRoles": "Pilih peran...",
-    "noPreview": "Tidak ada panel untuk dipratinjau."
+    "selectRoles": "Pilih peran..."
   },
   "empty": "Belum ada panel peran yang dibuat. Klik \"Buat Panel\" untuk memulai.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Pilih peran untuk setiap entri."
   },
   "loading": "Memuat panel...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Apakah Anda yakin ingin menghapus panel peran ini? Tindakan ini tidak dapat dibatalkan."
 }

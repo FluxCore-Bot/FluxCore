@@ -28,23 +28,18 @@
   "panelBuilder": {
     "title": "面板標題",
     "channel": "頻道",
-    "buttonLabel": "按鈕標籤",
-    "welcomeMessage": "歡迎訊息",
     "category": "工單分類",
     "create": "建立面板",
-    "edit": "編輯面板",
     "deploy": "部署面板",
-    "openTicket": "Open Ticket"
+    "openTicket": "開啟工單"
   },
   "settings": {
     "transcriptChannel": "記錄頻道",
     "transcriptChannelDesc": "工單關閉時儲存記錄的頻道。",
     "maxTicketsPerUser": "每位使用者最大工單數",
     "maxTicketsPerUserDesc": "單一使用者可擁有的最大開啟工單數。",
-    "dmTranscript": "私訊傳送記錄",
-    "dmTranscriptDesc": "透過私訊向工單建立者傳送記錄副本。",
-    "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "staffRolesPlaceholder": "管理團隊角色",
+    "namingFormatHint": "變數：{number}（前面補零）、{username}",
     "autoClose": "自動關閉時間（小時）",
     "autoCloseDesc": "關閉在此時間內無人發言的客服單。0 表示不啟用。",
     "staffRolesDesc": "可以檢視並接手客服單。",

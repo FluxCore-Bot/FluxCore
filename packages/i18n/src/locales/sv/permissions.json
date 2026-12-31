@@ -13,9 +13,6 @@
     "enableTitle": "Slå på behörighetssystemet?",
     "enableDesc": "Alla utom serverägaren når bara det som deras roller i panelen tillåter. Personer utan roll förlorar åtkomsten tills de får en."
   },
-  "warning": {
-    "disabled": "Behörighetssystemet är inaktiverat. Alla kontrollpanelsadministratörer har för närvarande full åtkomst. Aktivera det ovan för att tillämpa granulära behörigheter."
-  },
   "tabs": {
     "roles": "Roller",
     "auditLog": "Revisionslogg"
@@ -23,12 +20,7 @@
   "roleList": {
     "title": "Kontrollpanelsroller",
     "empty": "Inga roller skapade ännu.",
-    "selectHint": "Välj en roll att redigera, eller skapa en ny.",
     "default": "Standard",
-    "name": "Namn",
-    "members": "Medlemmar",
-    "permissions": "Behörigheter",
-    "edit": "Redigera",
     "delete": "Ta bort"
   },
   "presets": {
@@ -36,14 +28,11 @@
     "createdToast": "Skapade rollen \"{{name}}\""
   },
   "roleEditor": {
-    "memberCount": "{{count}} medlem",
-    "memberCount_plural": "{{count}} medlemmar",
     "name": "Rollnamn",
     "color": "Färg",
     "defaultRole": "Standardroll",
     "permissions": "Behörigheter",
     "allBadge": "Alla",
-    "discordRoles": "Discord-roller",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "Behörighetslistan kunde inte läsas in. Försök uppdatera sidan.",
     "registryEmpty": "Det finns inga behörigheter att tilldela än.",
@@ -63,14 +52,6 @@
       "assignedBy": "Tillagd av {{name}} den {{date}}",
       "removeAria": "Ta bort {{name}} från denna roll"
     }
-  },
-  "roleForm": {
-    "name": "Rollnamn",
-    "discordRoles": "Discord-roller",
-    "permissions": "Behörigheter",
-    "create": "Skapa roll",
-    "update": "Uppdatera roll",
-    "cancel": "Avbryt"
   },
   "createDialog": {
     "title": "Skapa kontrollpanelsroll",
@@ -151,27 +132,20 @@
   },
   "confirm": {
     "deleteTitle": "Ta bort rollen \"{{name}}\"?",
-    "deleteMessage": "Detta tar bort rollen och avslutar alla medlemmars tilldelning. Denna åtgärd kan inte ångras.",
-    "deleteRole": "Är du säker på att du vill ta bort denna roll? Medlemmar förlorar sina tilldelade behörigheter."
-  },
-  "saveButton": {
-    "saving": "Sparar...",
-    "save": "Spara ändringar"
+    "deleteMessage": "Detta tar bort rollen och avslutar alla medlemmars tilldelning. Denna åtgärd kan inte ångras."
   },
   "deleteButton": {
-    "deleting": "Tar bort...",
     "delete": "Ta bort"
   },
   "createButton": {
-    "creating": "Skapar...",
     "create": "Skapa"
   },
   "loading": "Laddar behörigheter...",
   "guard": {
-    "deniedTitle": "Permission Denied",
-    "deniedMessage": "You don't have permission to access <1>{{module}}</1>.",
-    "requiredPermission": "Required permission:",
-    "yourRoles": "Your roles:",
-    "contactOwner": "Contact your server owner to request access."
+    "deniedTitle": "Åtkomst nekad",
+    "deniedMessage": "Du har inte behörighet att öppna <1>{{module}}</1>.",
+    "requiredPermission": "Behörighet som krävs:",
+    "yourRoles": "Dina roller:",
+    "contactOwner": "Kontakta serverns ägare för att begära åtkomst."
   }
 }

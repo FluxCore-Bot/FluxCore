@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "Панель управления FluxCore"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Сервер"
   },
   "actions": {
-    "undo": "Отменить",
     "save": "Сохранить",
     "cancel": "Отмена",
     "delete": "Удалить",
@@ -58,21 +56,18 @@
     "submit": "Отправить",
     "loading": "Загрузка...",
     "retry": "Повторить",
+    "undo": "Отменить",
     "openInDiscord": "Открыть в Discord"
   },
   "labels": {
     "enabled": "Включено",
     "disabled": "Отключено",
     "active": "Активно",
-    "inactive": "Неактивно",
     "none": "Нет",
     "all": "Все",
-    "custom": "Настраиваемый",
-    "default": "По умолчанию",
     "required": "Обязательно",
     "optional": "Необязательно",
     "name": "Название",
-    "description": "Описание",
     "type": "Тип",
     "status": "Статус",
     "channel": "Канал",
@@ -80,35 +75,34 @@
     "role": "Роль",
     "roles": "Роли",
     "member": "Участник",
-    "users": "Пользователи",
-    "conditions": "Условия",
     "duration": "Длительность",
     "reason": "Причина",
     "language": "Язык",
-    "limit": "Лимит",
     "options": "Параметры"
   },
   "form": {
     "selectChannel": "Выберите канал...",
     "selectRole": "Выберите роль...",
     "select": "Выберите...",
+    "search": "Поиск...",
+    "noResults": "Ничего не найдено",
     "saving": "Сохранение...",
-    "saveSettings": "Сохранить настройки",
-    "previous": "Назад",
-    "next": "Далее",
     "invalidJson": "Некорректный JSON — ожидается объект текстовых значений",
     "fieldRequired": "Поле «{{field}}» обязательно",
+    "removeItem": "Удалить {{label}}",
+    "selectedCount_one": "Выбрано: {{count}}",
+    "selectedCount_other": "Выбрано: {{count}}",
+    "selectedCount_few": "Выбрано: {{count}}",
+    "selectedCount_many": "Выбрано: {{count}}",
+    "loading": "Загрузка...",
     "numberRange": "Введите число от {{min}} до {{max}}."
   },
   "pagination": {
     "previous": "Назад",
     "next": "Далее",
-    "page": "Страница {{page}} из {{total}}",
-    "showing": "Показано {{from}}–{{to}} из {{total}} результатов",
-    "showingPage": "Страница {{page}} из {{total}} (всего {{count}})"
+    "page": "Страница {{page}} из {{total}}"
   },
   "header": {
-    "settings": "Настройки",
     "logout": "Выйти",
     "toggleSidebar": "Переключить боковую панель",
     "refreshData": "Обновить данные Discord"
@@ -120,31 +114,23 @@
   },
   "empty": {
     "noData": "Данные отсутствуют",
-    "noResults": "Результаты не найдены",
-    "noItems": "Элементов пока нет"
+    "noResults": "Результаты не найдены"
   },
   "time": {
-    "seconds": "секунды",
     "minutes": "минуты",
     "hours": "часы",
     "days": "дни",
-    "ago": "{{time}} назад",
-    "in": "через {{time}}",
     "weeks": "нед."
   },
   "confirm": {
-    "title": "Вы уверены?",
     "deleteTitle": "Подтверждение удаления",
     "deleteMessage": "Это действие нельзя отменить.",
     "unsavedChanges": "У вас есть несохранённые изменения. Вы уверены, что хотите уйти?"
   },
   "accessibility": {
     "skipToContent": "Перейти к основному содержимому",
-    "loading": "Загрузка содержимого",
-    "loaded": "Содержимое загружено",
     "error": "Произошла ошибка",
-    "menuOpen": "Меню открыто",
-    "menuClosed": "Меню закрыто"
+    "notifications": "Уведомления"
   },
   "language": {
     "searchPlaceholder": "Поиск языков...",
@@ -156,8 +142,12 @@
     "noMatches": "Совпадений нет",
     "unknown": "Неизвестная переменная {{token}}",
     "didYouMean": "возможно, вы имели в виду {{suggestion}}?",
-    "preview": "Предпросмотр",
-    "notAvailable": "{{token}} недоступна для {{event}}"
+    "results_one": "Доступна {{count}} переменная",
+    "results_other": "Доступно {{count}} переменной",
+    "results_few": "Доступны {{count}} переменные",
+    "results_many": "Доступно {{count}} переменных",
+    "hintSr": "Введите открывающую фигурную скобку, чтобы увидеть доступные переменные",
+    "errorsLabel": "Ошибки в переменных"
   },
   "variables": {
     "user": "Упоминает пользователя",

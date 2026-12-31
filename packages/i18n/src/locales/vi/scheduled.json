@@ -3,8 +3,7 @@
   "subtitle": "Tạo tin nhắn được đăng tự động theo lịch có thể cấu hình.",
   "stats": {
     "totalMessages": "Tổng Tin Nhắn",
-    "active": "Đang Hoạt Động",
-    "inactive": "Không Hoạt Động"
+    "active": "Đang Hoạt Động"
   },
   "table": {
     "name": "Tên",

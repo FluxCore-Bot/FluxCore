@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "排名",
-    "userId": "用户 ID",
     "level": "等级",
     "xp": "经验值",
     "messages": "消息数",
@@ -42,44 +41,27 @@
     "announceDestDM": "私信",
     "announceMessage": "公告消息",
     "announceMessagePlaceholder": "{user} 刚刚达到了 **{level} 级**！",
-    "announceMessageVars": "变量：{user}、{level}、{username}",
     "announceDestChannel": "指定频道"
   },
   "roleRewards": {
-    "title": "角色奖励",
     "description": "当成员达到特定等级时自动分配角色。",
     "addReward": "添加奖励",
     "addRewardTitle": "添加角色奖励",
     "level": "等级",
     "levelPrefix": "等级 {{level}}",
-    "roleId": "角色 ID",
     "levelPlaceholder": "例：5",
-    "rolePlaceholder": "例：123456789",
-    "removeReward": "移除",
     "noRewards": "未配置角色奖励。"
   },
   "exclusions": {
     "title": "经验排除设置",
-    "description": "不获得经验的频道和角色。",
-    "noXpChannels": "无经验频道（逗号分隔的 ID）",
-    "noXpChannelsPlaceholder": "例：123456789, 987654321",
-    "noXpRoles": "无经验角色（逗号分隔的 ID）",
-    "noXpRolesPlaceholder": "例：123456789, 987654321",
-    "save": "保存排除设置"
+    "description": "不获得经验的频道和角色。"
   },
   "multipliers": {
-    "title": "经验倍率",
     "description": "为频道或角色设置经验倍率。倍率 2 表示经验翻倍。",
-    "channelMultipliers": "频道倍率",
-    "roleMultipliers": "角色倍率",
-    "channelId": "频道 ID",
-    "roleId": "角色 ID",
     "multiplier": "倍率",
     "type": "类型",
     "typeChannel": "频道",
     "typeRole": "角色",
-    "id": "ID",
-    "idPlaceholder": "频道或角色 ID",
     "value": "倍率",
     "valuePlaceholder": "例：2",
     "add": "添加倍率",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "上一页",
-    "next": "下一页",
-    "pageInfo": "第 {{page}} 页 / 共 {{totalPages}} 页（共 {{total}} 条）"
+    "next": "下一页"
   },
   "loading": "正在加载排行榜...",
-  "loadingGeneric": "加载中...",
   "emptyLeaderboard": "尚无成员获得经验值。",
   "toast": {
     "saved": "等级设置已保存",

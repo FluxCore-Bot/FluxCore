@@ -17,7 +17,6 @@
   },
   "table": {
     "rank": "Posizione",
-    "userId": "ID utente",
     "level": "Livello",
     "xp": "XP",
     "messages": "Messaggi",
@@ -42,44 +41,27 @@
     "announceDestDM": "Messaggio diretto",
     "announceMessage": "Messaggio di annuncio",
     "announceMessagePlaceholder": "{user} ha appena raggiunto il **Livello {level}**!",
-    "announceMessageVars": "Variabili: {user}, {level}, {username}",
     "announceDestChannel": "Un canale specifico"
   },
   "roleRewards": {
-    "title": "Ricompense di ruolo",
     "description": "Assegna automaticamente ruoli quando i membri raggiungono determinati livelli.",
     "addReward": "Aggiungi ricompensa",
     "addRewardTitle": "Aggiungi ricompensa di ruolo",
     "level": "Livello",
     "levelPrefix": "Livello {{level}}",
-    "roleId": "ID del ruolo",
     "levelPlaceholder": "es. 5",
-    "rolePlaceholder": "es. 123456789",
-    "removeReward": "Rimuovi",
     "noRewards": "Nessuna ricompensa di ruolo configurata."
   },
   "exclusions": {
     "title": "Esclusioni XP",
-    "description": "Canali e ruoli che non guadagnano XP.",
-    "noXpChannels": "Canali senza XP (ID separati da virgole)",
-    "noXpChannelsPlaceholder": "es. 123456789, 987654321",
-    "noXpRoles": "Ruoli senza XP (ID separati da virgole)",
-    "noXpRolesPlaceholder": "es. 123456789, 987654321",
-    "save": "Salva esclusioni"
+    "description": "Canali e ruoli che non guadagnano XP."
   },
   "multipliers": {
-    "title": "Moltiplicatori XP",
     "description": "Imposta moltiplicatori XP per canale o ruolo. Un moltiplicatore di 2 raddoppia gli XP guadagnati.",
-    "channelMultipliers": "Moltiplicatori canale",
-    "roleMultipliers": "Moltiplicatori ruolo",
-    "channelId": "ID del canale",
-    "roleId": "ID del ruolo",
     "multiplier": "Moltiplicatore",
     "type": "Tipo",
     "typeChannel": "Canale",
     "typeRole": "Ruolo",
-    "id": "ID",
-    "idPlaceholder": "ID canale o ruolo",
     "value": "Moltiplicatore",
     "valuePlaceholder": "es. 2",
     "add": "Aggiungi moltiplicatore",
@@ -89,11 +71,9 @@
   },
   "pagination": {
     "previous": "Precedente",
-    "next": "Successivo",
-    "pageInfo": "Pagina {{page}} di {{totalPages}} ({{total}} totali)"
+    "next": "Successivo"
   },
   "loading": "Caricamento classifica...",
-  "loadingGeneric": "Caricamento...",
   "emptyLeaderboard": "Nessun membro ha ancora guadagnato XP.",
   "toast": {
     "saved": "Impostazioni dei livelli salvate",
@@ -117,6 +97,6 @@
     "voiceTime": "{{hours}}h {{minutes}}m",
     "voiceTimeMinutesOnly": "{{minutes}}m"
   },
-  "confirmRemoveReward": "Are you sure you want to remove this role reward? This action cannot be undone.",
-  "confirmRemoveMultiplier": "Are you sure you want to remove this XP multiplier? This action cannot be undone."
+  "confirmRemoveReward": "Sei sicuro di voler rimuovere questa ricompensa di ruolo? Questa azione non può essere annullata.",
+  "confirmRemoveMultiplier": "Sei sicuro di voler rimuovere questo moltiplicatore XP? Questa azione non può essere annullata."
 }

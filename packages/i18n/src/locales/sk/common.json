@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "Panel FluxCore"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Server"
   },
   "actions": {
-    "undo": "Vrátiť späť",
     "save": "Uložiť",
     "cancel": "Zrušiť",
     "delete": "Odstrániť",
@@ -58,21 +56,18 @@
     "submit": "Odoslať",
     "loading": "Načítanie...",
     "retry": "Opakovať",
+    "undo": "Vrátiť späť",
     "openInDiscord": "Otvoriť v Discorde"
   },
   "labels": {
     "enabled": "Povolené",
     "disabled": "Zakázané",
     "active": "Aktívne",
-    "inactive": "Neaktívne",
     "none": "Žiadne",
     "all": "Všetko",
-    "custom": "Vlastné",
-    "default": "Predvolené",
     "required": "Povinné",
     "optional": "Voliteľné",
     "name": "Názov",
-    "description": "Popis",
     "type": "Typ",
     "status": "Stav",
     "channel": "Kanál",
@@ -80,35 +75,34 @@
     "role": "Rola",
     "roles": "Roly",
     "member": "Člen",
-    "users": "Používatelia",
-    "conditions": "Podmienky",
     "duration": "Trvanie",
     "reason": "Dôvod",
     "language": "Jazyk",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Možnosti"
   },
   "form": {
     "selectChannel": "Vybrať kanál...",
     "selectRole": "Vybrať rolu...",
     "select": "Vybrať...",
+    "search": "Hľadať...",
+    "noResults": "Žiadne výsledky",
     "saving": "Ukladanie...",
-    "saveSettings": "Uložiť nastavenia",
-    "previous": "Predchádzajúca",
-    "next": "Ďalšia",
     "invalidJson": "Neplatný JSON — očakáva sa objekt textových hodnôt",
     "fieldRequired": "{{field}} je povinné",
+    "removeItem": "Odstrániť {{label}}",
+    "selectedCount_one": "Vybrané: {{count}}",
+    "selectedCount_other": "Vybrané: {{count}}",
+    "selectedCount_few": "Vybrané: {{count}}",
+    "selectedCount_many": "Vybrané: {{count}}",
+    "loading": "Načítava sa...",
     "numberRange": "Zadajte číslo od {{min}} do {{max}}."
   },
   "pagination": {
     "previous": "Predchádzajúca",
     "next": "Ďalšia",
-    "page": "Strana {{page}} z {{total}}",
-    "showing": "Zobrazené {{from}} až {{to}} z {{total}} výsledkov",
-    "showingPage": "Strana {{page}} z {{total}} (celkom {{count}})"
+    "page": "Strana {{page}} z {{total}}"
   },
   "header": {
-    "settings": "Nastavenia",
     "logout": "Odhlásiť",
     "toggleSidebar": "Prepnúť bočný panel",
     "refreshData": "Obnoviť údaje Discord"
@@ -120,64 +114,60 @@
   },
   "empty": {
     "noData": "Žiadne dostupné údaje",
-    "noResults": "Nenašli sa žiadne výsledky",
-    "noItems": "Zatiaľ žiadne položky"
+    "noResults": "Nenašli sa žiadne výsledky"
   },
   "time": {
-    "seconds": "sekundy",
     "minutes": "minúty",
     "hours": "hodiny",
     "days": "dni",
-    "ago": "pred {{time}}",
-    "in": "o {{time}}",
-    "weeks": "weeks"
+    "weeks": "týždne"
   },
   "confirm": {
-    "title": "Ste si istí?",
     "deleteTitle": "Potvrdiť odstránenie",
     "deleteMessage": "Túto akciu nie je možné vrátiť.",
     "unsavedChanges": "Máte neuložené zmeny. Naozaj chcete odísť?"
   },
   "accessibility": {
     "skipToContent": "Prejsť na hlavný obsah",
-    "loading": "Načítanie obsahu",
-    "loaded": "Obsah načítaný",
     "error": "Vyskytla sa chyba",
-    "menuOpen": "Menu je otvorené",
-    "menuClosed": "Menu je zatvorené"
+    "notifications": "Oznámenia"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Hľadať jazyky...",
+    "noResults": "Nenašiel sa žiadny jazyk"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Vložiť premennú",
+    "search": "Hľadať premenné…",
+    "noMatches": "Žiadne zhody",
+    "unknown": "Neznáma premenná {{token}}",
+    "didYouMean": "mysleli ste {{suggestion}}?",
+    "results_one": "{{count}} dostupná premenná",
+    "results_other": "{{count}} dostupných premenných",
+    "results_few": "{{count}} dostupné premenné",
+    "results_many": "{{count}} dostupnej premennej",
+    "hintSr": "Napíšte ľavú zloženú zátvorku a prehliadajte dostupné premenné",
+    "errorsLabel": "Chyby v premenných"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Označí používateľa",
+    "userTag": "Tag používateľa (napr. meno#0001)",
+    "userName": "Používateľské meno",
+    "userId": "ID používateľa",
+    "userAvatar": "URL avatara používateľa",
+    "server": "Názov servera",
+    "serverId": "ID servera",
+    "memberCount": "Počet členov servera",
+    "serverIcon": "URL ikony servera",
+    "level": "Úroveň, ktorú člen dosiahol",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "Zmienka používateľa, ktorý príkaz spustil",
+      "username": "Zobrazované meno používateľa",
+      "userId": "ID používateľa",
+      "server": "Názov servera",
+      "channel": "Zmienka kanála",
+      "channelName": "Názov kanála",
+      "memberCount": "Počet členov servera"
     }
   },
   "palette": {

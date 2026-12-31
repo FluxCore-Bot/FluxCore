@@ -3,8 +3,7 @@
   "subtitle": "अनुकूलन योग्य अवधि, प्रवेश आवश्यकताओं और विजेता चयन के साथ गिवअवे चलाएं।",
   "stats": {
     "activeGiveaways": "सक्रिय गिवअवे",
-    "pastGiveaways": "पिछले गिवअवे",
-    "totalEntries": "कुल प्रविष्टियां"
+    "pastGiveaways": "पिछले गिवअवे"
   },
   "table": {
     "prize": "पुरस्कार",
@@ -30,8 +29,7 @@
     "winnersCount": "विजेताओं की संख्या",
     "duration": "अवधि",
     "channel": "चैनल",
-    "requiredRole": "आवश्यक रोल",
-    "description": "विवरण"
+    "requiredRole": "आवश्यक रोल"
   },
   "toast": {
     "created": "गिवअवे बनाया गया",

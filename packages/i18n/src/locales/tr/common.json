@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Motoru",
     "dashboard": "FluxCore Kontrol Paneli"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "Sunucu"
   },
   "actions": {
-    "undo": "Geri Al",
     "save": "Kaydet",
     "cancel": "İptal",
     "delete": "Sil",
@@ -58,21 +56,18 @@
     "submit": "Gönder",
     "loading": "Yükleniyor...",
     "retry": "Tekrar Dene",
+    "undo": "Geri Al",
     "openInDiscord": "Discord'da aç"
   },
   "labels": {
     "enabled": "Etkin",
     "disabled": "Devre Dışı",
     "active": "Aktif",
-    "inactive": "Pasif",
     "none": "Yok",
     "all": "Tümü",
-    "custom": "Özel",
-    "default": "Varsayılan",
     "required": "Zorunlu",
     "optional": "İsteğe Bağlı",
     "name": "Ad",
-    "description": "Açıklama",
     "type": "Tür",
     "status": "Durum",
     "channel": "Kanal",
@@ -80,35 +75,32 @@
     "role": "Rol",
     "roles": "Roller",
     "member": "Üye",
-    "users": "Kullanıcılar",
-    "conditions": "Koşullar",
     "duration": "Süre",
     "reason": "Sebep",
     "language": "Dil",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "Seçenekler"
   },
   "form": {
     "selectChannel": "Kanal seçin...",
     "selectRole": "Rol seçin...",
     "select": "Seçin...",
+    "search": "Ara...",
+    "noResults": "Sonuç yok",
     "saving": "Kaydediliyor...",
-    "saveSettings": "Ayarları Kaydet",
-    "previous": "Önceki",
-    "next": "İleri",
     "invalidJson": "Geçerli JSON değil — metin değerlerinden oluşan bir nesne bekleniyor",
     "fieldRequired": "{{field}} gerekli",
+    "removeItem": "Kaldır: {{label}}",
+    "selectedCount_one": "{{count}} seçildi",
+    "selectedCount_other": "{{count}} seçildi",
+    "loading": "Yükleniyor...",
     "numberRange": "{{min}} ile {{max}} arasında bir sayı girin."
   },
   "pagination": {
     "previous": "Önceki",
     "next": "Sonraki",
-    "page": "{{total}} sayfalık {{page}}. sayfa",
-    "showing": "{{total}} sonuçtan {{from}} - {{to}} arası gösteriliyor",
-    "showingPage": "{{total}} sayfalık {{page}}. sayfa (toplam {{count}})"
+    "page": "{{total}} sayfalık {{page}}. sayfa"
   },
   "header": {
-    "settings": "Ayarlar",
     "logout": "Çıkış Yap",
     "toggleSidebar": "Kenar çubuğunu aç/kapat",
     "refreshData": "Discord verilerini yenile"
@@ -120,64 +112,58 @@
   },
   "empty": {
     "noData": "Veri mevcut değil",
-    "noResults": "Sonuç bulunamadı",
-    "noItems": "Henüz öğe yok"
+    "noResults": "Sonuç bulunamadı"
   },
   "time": {
-    "seconds": "saniye",
     "minutes": "dakika",
     "hours": "saat",
     "days": "gün",
-    "ago": "{{time}} önce",
-    "in": "{{time}} içinde",
-    "weeks": "weeks"
+    "weeks": "hafta"
   },
   "confirm": {
-    "title": "Emin misiniz?",
     "deleteTitle": "Silme işlemini onayla",
     "deleteMessage": "Bu işlem geri alınamaz.",
     "unsavedChanges": "Kaydedilmemiş değişiklikleriniz var. Ayrılmak istediğinizden emin misiniz?"
   },
   "accessibility": {
     "skipToContent": "Ana içeriğe atla",
-    "loading": "İçerik yükleniyor",
-    "loaded": "İçerik yüklendi",
     "error": "Bir hata oluştu",
-    "menuOpen": "Menü açık",
-    "menuClosed": "Menü kapalı"
+    "notifications": "Bildirimler"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "Dil ara...",
+    "noResults": "Dil bulunamadı"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "Değişken ekle",
+    "search": "Değişken ara…",
+    "noMatches": "Eşleşme yok",
+    "unknown": "Bilinmeyen değişken {{token}}",
+    "didYouMean": "şunu mu demek istediniz: {{suggestion}}?",
+    "results_one": "{{count}} değişken kullanılabilir",
+    "results_other": "{{count}} değişken kullanılabilir",
+    "hintSr": "Kullanılabilir değişkenlere göz atmak için açılış süslü parantezi yazın",
+    "errorsLabel": "Değişken hataları"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "Kullanıcıdan bahseder",
+    "userTag": "Kullanıcının etiketi (ör. ad#0001)",
+    "userName": "Kullanıcının kullanıcı adı",
+    "userId": "Kullanıcının kimliği",
+    "userAvatar": "Kullanıcının avatar URL'si",
+    "server": "Sunucunun adı",
+    "serverId": "Sunucunun kimliği",
+    "memberCount": "Sunucunun üye sayısı",
+    "serverIcon": "Sunucu simgesinin URL'si",
+    "level": "Üyenin ulaştığı seviye",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "Komutu tetikleyen kullanıcıdan bahset",
+      "username": "Kullanıcının görünen adı",
+      "userId": "Kullanıcı kimliği",
+      "server": "Sunucu adı",
+      "channel": "Kanal bahsetmesi",
+      "channelName": "Kanal adı",
+      "memberCount": "Sunucu üye sayısı"
     }
   },
   "palette": {

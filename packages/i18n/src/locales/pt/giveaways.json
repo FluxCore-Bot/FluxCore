@@ -3,8 +3,7 @@
   "subtitle": "Realize sorteios com duracao, requisitos de participacao e selecao de vencedores personalizaveis.",
   "stats": {
     "activeGiveaways": "Sorteios ativos",
-    "pastGiveaways": "Sorteios anteriores",
-    "totalEntries": "Total de participacoes"
+    "pastGiveaways": "Sorteios anteriores"
   },
   "table": {
     "prize": "Premio",
@@ -30,8 +29,7 @@
     "winnersCount": "Numero de vencedores",
     "duration": "Duracao",
     "channel": "Canal",
-    "requiredRole": "Cargo necessario",
-    "description": "Descricao"
+    "requiredRole": "Cargo necessario"
   },
   "toast": {
     "created": "Sorteio criado",

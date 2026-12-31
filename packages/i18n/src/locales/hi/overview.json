@@ -7,28 +7,19 @@
     "executions": "निष्पादन",
     "successRate": "सफलता दर"
   },
-  "errorsInLast24h": "पिछले 24 घंटों में {{count}} त्रुटि",
-  "errorsInLast24h_other": "पिछले 24 घंटों में {{count}} त्रुटियां",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "हाल की गतिविधि",
+    "viewAllLogs": "सभी लॉग देखें",
+    "empty": "अभी तक कोई गतिविधि दर्ज नहीं हुई"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "सबसे आम इवेंट",
+    "empty": "अभी तक इवेंट का कोई डेटा नहीं"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "निष्पादन का रुझान",
+    "success": "सफल",
+    "errors": "त्रुटियां"
   },
   "attention": {
     "title": "ध्यान देने की ज़रूरत",

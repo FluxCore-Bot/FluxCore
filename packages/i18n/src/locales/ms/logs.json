@@ -27,11 +27,6 @@
       "success": "Berjaya",
       "failed": "Gagal"
     },
-    "pagination": {
-      "showing": "Menunjukkan {{from}} hingga {{to}} daripada {{total}} keputusan",
-      "previous": "Sebelumnya",
-      "next": "Seterusnya"
-    },
     "empty": {
       "title": "Tiada log ditemui",
       "description": "Log pelaksanaan peraturan akan muncul di sini setelah peraturan automasi mula berjalan."
@@ -41,7 +36,6 @@
     "title": "Pelayar Log Peristiwa",
     "filter": {
       "allCategories": "Semua Kategori",
-      "byUserId": "Tapis mengikut ID Pengguna...",
       "entries": "{{count}} entri"
     },
     "categories": {
@@ -70,25 +64,52 @@
       "executor": "Pelaksana",
       "details": "Butiran"
     },
-    "pagination": {
-      "page": "Halaman {{page}} daripada {{total}} ({{count}} jumlah)",
-      "previous": "Sebelumnya",
-      "next": "Seterusnya"
-    },
     "empty": {
       "title": "Tiada log peristiwa ditemui",
       "description": "Log peristiwa akan muncul di sini setelah pengelogan dikonfigurasi dan peristiwa mula berlaku."
     },
     "config": {
-      "selectChannel": "Pilih saluran log",
-      "moreEvents_one": "+{{count}} more",
-      "moreEvents_other": "+{{count}} more"
+      "selectChannel": "Pilih saluran log"
     },
     "details": {
       "before": "Sebelum",
       "after": "Selepas",
       "rolesAdded": "Peranan ditambah",
       "rolesRemoved": "Peranan dibuang"
+    },
+    "types": {
+      "messageDelete": "Mesej dipadam",
+      "messageUpdate": "Mesej disunting",
+      "messageBulkDelete": "Mesej dipadam secara pukal",
+      "messagePin": "Mesej disemat",
+      "messageUnpin": "Sematan mesej ditanggalkan",
+      "memberJoin": "Ahli menyertai",
+      "memberLeave": "Ahli keluar",
+      "memberBan": "Ahli di-ban",
+      "memberUnban": "Ban ahli ditarik balik",
+      "memberKick": "Ahli ditendang",
+      "memberNicknameChange": "Nama panggilan ditukar",
+      "memberRoleChange": "Peranan ahli ditukar",
+      "voiceJoin": "Saluran suara disertai",
+      "voiceLeave": "Saluran suara ditinggalkan",
+      "voiceSwitch": "Saluran suara ditukar",
+      "voiceMute": "Mikrofon diredam atau dibuka semula",
+      "voiceDeafen": "Pendengaran disekat atau dibuka semula",
+      "channelCreate": "Saluran dicipta",
+      "channelDelete": "Saluran dipadam",
+      "channelUpdate": "Saluran diubah",
+      "roleCreate": "Peranan dicipta",
+      "roleDelete": "Peranan dipadam",
+      "roleUpdate": "Peranan diubah",
+      "serverUpdate": "Tetapan pelayan diubah",
+      "emojiUpdate": "Emoji diubah",
+      "modWarn": "Amaran diberikan",
+      "modKick": "Ditendang oleh moderator",
+      "modBan": "Ban oleh moderator",
+      "modTempban": "Tempban oleh moderator",
+      "modTimeout": "Timeout oleh moderator",
+      "modSoftban": "Softban oleh moderator",
+      "modTempbanLiftFailed": "Tempban gagal ditarik balik"
     }
   }
 }

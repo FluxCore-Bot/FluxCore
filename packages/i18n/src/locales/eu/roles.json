@@ -40,21 +40,17 @@
     "createPanel": "Panela sortu",
     "editPanel": "Panela editatu"
   },
-  "panelList": {
-    "title": "Panel guztiak"
-  },
   "form": {
     "name": "Izena",
     "namePlaceholder": "adib. Kolore-rolak",
     "type": "Mota",
     "mode": "Modua",
     "channel": "Kanala",
-    "channelPlaceholder": "Kanala hautatu",
     "minRoles": "Gutxieneko rolak",
     "minRolesPlaceholder": "0",
     "maxRoles": "Gehieneko rolak",
     "maxRolesPlaceholder": "Denak",
-    "embedSection": "Embed",
+    "embedSection": "Txertatua",
     "embedTitle": "Izenburua",
     "embedTitlePlaceholder": "Panelaren izenburua (lehenetsita panelaren izena)",
     "embedDescription": "Deskripzioa",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Rola",
-    "rolePlaceholder": "Rola hautatu",
     "label": "Etiketa",
-    "labelPlaceholder": "Botoiaren etiketa",
-    "emoji": "Emoji",
-    "emojiPlaceholder": "adib. izarra",
+    "emoji": "Emojia",
     "description": "Deskripzioa",
-    "descriptionPlaceholder": "Aukeraren deskripzioa",
     "style": "Estiloa"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Zuzeneko aurrebista",
-    "description": "Aurreikusi zure panelak Discorden nola agertuko diren.",
-    "selectRoles": "Rolak hautatu...",
-    "noPreview": "Ez dago panelik aurreikusteko."
+    "selectRoles": "Rolak hautatu..."
   },
   "empty": "Oraindik ez da rol panelik sortu. Egin klik \"Panela sortu\" hasteko.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Aukeratu rol bat sarrera bakoitzerako."
   },
   "loading": "Panelak kargatzen...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Ziur zaude rol panel hau ezabatu nahi duzula? Ekintza hau ezin da desegin."
 }

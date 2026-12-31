@@ -6,10 +6,7 @@
     "description": "Aktiveer outomatiese opsporing en reaksie op gekoordineerde aanvalle, verdagte rekeninge en vernietigende aksies."
   },
   "sections": {
-    "joinRate": "Aansluitkoers",
-    "accountAge": "Rekeningouderdom",
     "antiNuke": "Anti-vernietiging",
-    "lockdown": "Grendelsluit",
     "events": "Gebeurtenisse"
   },
   "joinRate": {
@@ -39,33 +36,19 @@
     "title": "Anti-vernietigingsbeskerming",
     "description": "Spoor massa-kanaal/rol-verwyderings op en plaas die verantwoordelike gebruiker in kwarantyn deur al hul rolle te verwyder.",
     "threshold": "Verwydersdrempel",
-    "thresholdHint": "Aantal verwyderings binne 10 sekondes om kwarantyn te aktiveer",
-    "channelDeleteThreshold": "Kanaalverwyderingsdrempel",
-    "roleDeleteThreshold": "Rolverwyderingsdrempel",
-    "massbanThreshold": "Massa-verbandrempel",
-    "interval": "Interval (sekondes)",
-    "action": "Aksie"
+    "thresholdHint": "Aantal verwyderings binne 10 sekondes om kwarantyn te aktiveer"
   },
   "lockdown": {
     "title": "Outo-grendelsluit by Aanval",
     "description": "Sluit outomaties alle kanale wanneer 'n aanval opgespoor word.",
-    "whitelistedRoles": "Witgelysde Rol-ID's (komma-geskei)",
-    "whitelistedRolesPlaceholder": "123456789, 987654321",
     "whitelistedRolesHint": "Lede met hierdie rolle sal vrygestel wees van aanval-opsporing.",
-    "logChannel": "Logkanaal-ID",
-    "logChannelPlaceholder": "Kanaal-ID vir aanval-gebeurtenislogboeke...",
-    "enableButton": "Aktiveer Grendelsluit",
     "disableButton": "Deaktiveer Grendelsluit",
     "active": "Grendelsluit Aktief",
-    "inactive": "Grendelsluit Onaktief",
     "liftDesc": "Lede kan weer skryf. Dit stel Stuur Boodskappe vir @everyone in elke tekskanaal terug, ook in kanale wat jy self gesluit het."
   },
   "events": {
     "title": "Onlangse Aanvalgebeurtenisse",
-    "description": "Tydlyn van opgespeurde aanvalle, rekeningouderdom-blokkerings en grendelsluit-gebeurtenisse.",
     "empty": "Nog geen aanvalgebeurtenisse aangeteken nie. Gebeurtenisse sal hier verskyn wanneer aanval-opsporing aktiveer.",
-    "actionLabel": "Aksie: {{action}}",
-    "usersLabel": "Gebruikers: {{count}}",
     "accountAgeLabel": "Rekeningouderdom: {{days}}d",
     "table": {
       "type": "Tipe",
@@ -97,14 +80,5 @@
     "lockdownEnabled": "Bedienergrendelsluit geaktiveer",
     "lockdownDisabled": "Bedienergrendelsluit gedeaktiveer",
     "lockdownFailed": "Kon nie grendelsluit wissel nie"
-  },
-  "saveButton": {
-    "saving": "Stoor...",
-    "save": "Stoor Veranderinge"
-  },
-  "labels": {
-    "seconds": "sekondes",
-    "minutes": "minute",
-    "hours": "ure"
   }
 }

@@ -1,7 +1,6 @@
 {
   "brand": {
     "name": "FluxCore",
-    "engine": "FluxCore Engine",
     "dashboard": "FluxCore แดชบอร์ด"
   },
   "status": {
@@ -34,7 +33,6 @@
     "server": "เซิร์ฟเวอร์"
   },
   "actions": {
-    "undo": "เลิกทำ",
     "save": "บันทึก",
     "cancel": "ยกเลิก",
     "delete": "ลบ",
@@ -58,21 +56,18 @@
     "submit": "ส่ง",
     "loading": "กำลังโหลด...",
     "retry": "ลองอีกครั้ง",
+    "undo": "เลิกทำ",
     "openInDiscord": "เปิดใน Discord"
   },
   "labels": {
     "enabled": "เปิดใช้งาน",
     "disabled": "ปิดใช้งาน",
     "active": "ใช้งาน",
-    "inactive": "ไม่ใช้งาน",
     "none": "ไม่มี",
     "all": "ทั้งหมด",
-    "custom": "กำหนดเอง",
-    "default": "ค่าเริ่มต้น",
     "required": "จำเป็น",
     "optional": "ไม่บังคับ",
     "name": "ชื่อ",
-    "description": "คำอธิบาย",
     "type": "ประเภท",
     "status": "สถานะ",
     "channel": "แชนเนล",
@@ -80,35 +75,31 @@
     "role": "บทบาท",
     "roles": "บทบาท",
     "member": "สมาชิก",
-    "users": "ผู้ใช้",
-    "conditions": "เงื่อนไข",
     "duration": "ระยะเวลา",
     "reason": "เหตุผล",
     "language": "ภาษา",
-    "limit": "Limit",
-    "options": "Options"
+    "options": "ตัวเลือก"
   },
   "form": {
     "selectChannel": "เลือกแชนเนล...",
     "selectRole": "เลือกบทบาท...",
     "select": "เลือก...",
+    "search": "ค้นหา...",
+    "noResults": "ไม่มีผลลัพธ์",
     "saving": "กำลังบันทึก...",
-    "saveSettings": "บันทึกการตั้งค่า",
-    "previous": "ก่อนหน้า",
-    "next": "ถัดไป",
     "invalidJson": "JSON ไม่ถูกต้อง — ต้องเป็นออบเจ็กต์ของค่าข้อความ",
     "fieldRequired": "ต้องระบุ {{field}}",
+    "removeItem": "ลบ {{label}}",
+    "selectedCount_other": "เลือกแล้ว {{count}} รายการ",
+    "loading": "กำลังโหลด...",
     "numberRange": "ป้อนตัวเลขตั้งแต่ {{min}} ถึง {{max}}"
   },
   "pagination": {
     "previous": "ก่อนหน้า",
     "next": "ถัดไป",
-    "page": "หน้า {{page}} จาก {{total}}",
-    "showing": "แสดง {{from}}-{{to}} จาก {{total}} รายการ",
-    "showingPage": "หน้า {{page}} จาก {{total}} (รวม {{count}} รายการ)"
+    "page": "หน้า {{page}} จาก {{total}}"
   },
   "header": {
-    "settings": "ตั้งค่า",
     "logout": "ออกจากระบบ",
     "toggleSidebar": "สลับแถบด้านข้าง",
     "refreshData": "รีเฟรชข้อมูล Discord"
@@ -120,64 +111,57 @@
   },
   "empty": {
     "noData": "ไม่มีข้อมูล",
-    "noResults": "ไม่พบผลลัพธ์",
-    "noItems": "ยังไม่มีรายการ"
+    "noResults": "ไม่พบผลลัพธ์"
   },
   "time": {
-    "seconds": "วินาที",
     "minutes": "นาที",
     "hours": "ชั่วโมง",
     "days": "วัน",
-    "ago": "{{time}}ที่แล้ว",
-    "in": "อีก {{time}}",
-    "weeks": "weeks"
+    "weeks": "สัปดาห์"
   },
   "confirm": {
-    "title": "คุณแน่ใจหรือไม่?",
     "deleteTitle": "ยืนยันการลบ",
     "deleteMessage": "การดำเนินการนี้ไม่สามารถย้อนกลับได้",
     "unsavedChanges": "คุณมีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก แน่ใจหรือว่าต้องการออก?"
   },
   "accessibility": {
     "skipToContent": "ข้ามไปยังเนื้อหาหลัก",
-    "loading": "กำลังโหลดเนื้อหา",
-    "loaded": "โหลดเนื้อหาแล้ว",
     "error": "เกิดข้อผิดพลาด",
-    "menuOpen": "เมนูเปิดอยู่",
-    "menuClosed": "เมนูปิดอยู่"
+    "notifications": "การแจ้งเตือน"
   },
   "language": {
-    "searchPlaceholder": "Search languages...",
-    "noResults": "No language found"
+    "searchPlaceholder": "ค้นหาภาษา...",
+    "noResults": "ไม่พบภาษา"
   },
   "variableField": {
-    "insert": "Insert variable",
-    "search": "Search variables…",
-    "noMatches": "No matches",
-    "unknown": "Unknown variable {{token}}",
-    "didYouMean": "did you mean {{suggestion}}?",
-    "preview": "Preview",
-    "notAvailable": "{{token}} isn't available for {{event}}"
+    "insert": "แทรกตัวแปร",
+    "search": "ค้นหาตัวแปร…",
+    "noMatches": "ไม่พบตัวแปรที่ตรงกัน",
+    "unknown": "ไม่รู้จักตัวแปร {{token}}",
+    "didYouMean": "คุณหมายถึง {{suggestion}} หรือเปล่า?",
+    "results_other": "มีตัวแปรที่ใช้ได้ {{count}} รายการ",
+    "hintSr": "พิมพ์วงเล็บปีกกาเปิดเพื่อดูตัวแปรที่ใช้ได้",
+    "errorsLabel": "ข้อผิดพลาดของตัวแปร"
   },
   "variables": {
-    "user": "Mentions the user",
-    "userTag": "The user's tag (e.g. name#0001)",
-    "userName": "The user's username",
-    "userId": "The user's ID",
-    "userAvatar": "The user's avatar URL",
-    "server": "The server name",
-    "serverId": "The server ID",
-    "memberCount": "The server's member count",
-    "serverIcon": "The server icon URL",
-    "level": "The level the member reached",
+    "user": "กล่าวถึงผู้ใช้",
+    "userTag": "แท็กของผู้ใช้ (เช่น name#0001)",
+    "userName": "ชื่อผู้ใช้",
+    "userId": "ID ของผู้ใช้",
+    "userAvatar": "URL อวาตาร์ของผู้ใช้",
+    "server": "ชื่อเซิร์ฟเวอร์",
+    "serverId": "ID เซิร์ฟเวอร์",
+    "memberCount": "จำนวนสมาชิกของเซิร์ฟเวอร์",
+    "serverIcon": "URL ไอคอนเซิร์ฟเวอร์",
+    "level": "เลเวลที่สมาชิกไปถึง",
     "entries": {
-      "user": "Mention the user who triggered the command",
-      "username": "Display name of the user",
-      "userId": "User ID",
-      "server": "Server name",
-      "channel": "Channel mention",
-      "channelName": "Channel name",
-      "memberCount": "Server member count"
+      "user": "กล่าวถึงผู้ใช้ที่ทริกเกอร์คำสั่ง",
+      "username": "ชื่อที่แสดงของผู้ใช้",
+      "userId": "ID ผู้ใช้",
+      "server": "ชื่อเซิร์ฟเวอร์",
+      "channel": "กล่าวถึงแชนเนล",
+      "channelName": "ชื่อแชนเนล",
+      "memberCount": "จำนวนสมาชิกเซิร์ฟเวอร์"
     }
   },
   "palette": {

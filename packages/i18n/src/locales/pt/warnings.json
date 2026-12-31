@@ -3,8 +3,7 @@
   "subtitle": "Acompanhe e gira os avisos dos membros com escalamento automatico.",
   "stats": {
     "totalWarnings": "Total de avisos",
-    "escalationRules": "Regras de escalamento",
-    "dmOnWarn": "MD ao avisar"
+    "escalationRules": "Regras de escalamento"
   },
   "tabs": {
     "warnings": "Registo de avisos",
@@ -18,7 +17,6 @@
     "reason": "Motivo",
     "date": "Data"
   },
-  "filter": {},
   "pagination": {
     "previous": "Anterior",
     "next": "Seguinte",
@@ -51,7 +49,7 @@
     "min": "{{count}} min",
     "timeout": "Timeout",
     "kick": "Expulsao",
-    "ban": "Ban",
+    "ban": "Banimento",
     "durationLabel": "Duracao (segundos)",
     "thresholdPlaceholder": "ex. 3",
     "durationPlaceholder": "ex. 3600"
@@ -65,7 +63,6 @@
   },
   "noWarningsDesc": "Nenhuma advertência foi emitida ainda",
   "confirmDelete": "Tem certeza de que deseja excluir este item? Esta ação não pode ser desfeita.",
-  "confirmRemoveEscalation": "Tem certeza de que deseja remover esta regra de escalonamento? Esta ação não pode ser desfeita.",
   "deleteTitle": "Eliminar o aviso #{{id}}?",
   "deleteAll": "Eliminar todos os {{total}} avisos",
   "deleteAllTitle": "Eliminar todos os {{total}} avisos de {{name}}?",

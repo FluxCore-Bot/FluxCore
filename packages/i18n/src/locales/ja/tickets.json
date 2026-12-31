@@ -28,11 +28,8 @@
   "panelBuilder": {
     "title": "パネルタイトル",
     "channel": "チャンネル",
-    "buttonLabel": "ボタンラベル",
-    "welcomeMessage": "ウェルカムメッセージ",
     "category": "チケットカテゴリ",
     "create": "パネルを作成",
-    "edit": "パネルを編集",
     "deploy": "パネルをデプロイ",
     "openTicket": "チケットを開く"
   },
@@ -41,8 +38,6 @@
     "transcriptChannelDesc": "チケットクローズ時にトランスクリプトが保存されるチャンネル。",
     "maxTicketsPerUser": "ユーザーあたりの最大チケット数",
     "maxTicketsPerUserDesc": "1人のユーザーが持てるオープンチケットの最大数。",
-    "dmTranscript": "DMトランスクリプト",
-    "dmTranscriptDesc": "チケット作成者にDMでトランスクリプトのコピーを送信します。",
     "staffRolesPlaceholder": "スタッフロール",
     "namingFormatHint": "変数: {number}（ゼロ埋め）、{username}",
     "autoClose": "自動で閉じるまでの時間（時間）",

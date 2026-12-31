@@ -40,16 +40,12 @@
     "createPanel": "Loo paneel",
     "editPanel": "Muuda paneeli"
   },
-  "panelList": {
-    "title": "Kõik paneelid"
-  },
   "form": {
     "name": "Nimi",
     "namePlaceholder": "nt Värvide rollid",
     "type": "Tüüp",
     "mode": "Režiim",
     "channel": "Kanal",
-    "channelPlaceholder": "Vali kanal",
     "minRoles": "Min rolle",
     "minRolesPlaceholder": "0",
     "maxRoles": "Max rolle",
@@ -64,13 +60,9 @@
   },
   "entry": {
     "role": "Roll",
-    "rolePlaceholder": "Vali roll",
     "label": "Silt",
-    "labelPlaceholder": "Nupu silt",
     "emoji": "Emoji",
-    "emojiPlaceholder": "nt täht",
     "description": "Kirjeldus",
-    "descriptionPlaceholder": "Valiku kirjeldus",
     "style": "Stiil"
   },
   "buttonStyles": {
@@ -90,9 +82,7 @@
   },
   "preview": {
     "title": "Reaalajas eelvaade",
-    "description": "Eelvaata, kuidas sinu paneelid Discord-is kuvatakse.",
-    "selectRoles": "Vali rollid...",
-    "noPreview": "Paneele pole eelvaatamiseks."
+    "selectRoles": "Vali rollid..."
   },
   "empty": "Rollipaneele pole veel loodud. Klõpsa \"Loo paneel\", et alustada.",
   "toast": {
@@ -110,5 +100,5 @@
     "roleRequired": "Vali igale kirjele roll."
   },
   "loading": "Laadin paneele...",
-  "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."
+  "confirmDeletePanel": "Kas soovid selle rollipaneeli kindlasti kustutada? Seda toimingut ei saa tagasi võtta."
 }

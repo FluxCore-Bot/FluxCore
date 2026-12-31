@@ -7,7 +7,6 @@
   },
   "settings": {
     "title": "Configuracion del Starboard",
-    "description": "Configura cuando y donde se publican los mensajes destacados.",
     "channelId": "Canal del Starboard",
     "channelIdDesc": "El canal donde se publican los mensajes destacados.",
     "starEmoji": "Emoji de estrella",

@@ -7,28 +7,19 @@
     "executions": "এক্সিকিউশন",
     "successRate": "সফলতার হার"
   },
-  "errorsInLast24h": "গত 24 ঘণ্টায় {{count}}টি ত্রুটি",
-  "errorsInLast24h_other": "গত 24 ঘণ্টায় {{count}}টি ত্রুটি",
   "recentActivity": {
-    "title": "Recent Activity",
-    "viewAllLogs": "View all logs",
-    "empty": "No activity recorded yet",
-    "timeAgo": {
-      "justNow": "just now",
-      "minutes": "{{count}}m ago",
-      "hours": "{{count}}h ago",
-      "days": "{{count}}d ago"
-    }
+    "title": "সাম্প্রতিক কার্যকলাপ",
+    "viewAllLogs": "সব লগ দেখুন",
+    "empty": "এখনো কোনো কার্যকলাপ রেকর্ড হয়নি"
   },
   "eventDistribution": {
-    "title": "Top Events",
-    "empty": "No event data yet",
-    "executions": "{{count}} executions"
+    "title": "শীর্ষ ইভেন্ট",
+    "empty": "এখনো কোনো ইভেন্টের ডেটা নেই"
   },
   "executionChart": {
-    "title": "Execution Trend",
-    "success": "Success",
-    "errors": "Errors"
+    "title": "এক্সিকিউশনের প্রবণতা",
+    "success": "সফল",
+    "errors": "ত্রুটি"
   },
   "attention": {
     "title": "মনোযোগ প্রয়োজন",
