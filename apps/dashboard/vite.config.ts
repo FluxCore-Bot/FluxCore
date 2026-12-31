@@ -3,11 +3,17 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import { resolve } from "path";
 import { vendorChunk } from "./vite.chunks";
+import { localesVersion } from "./vite.locales";
 
 export default defineConfig({
   root: resolve(__dirname, "src/client"),
   publicDir: resolve(__dirname, "public"),
   plugins: [react(), tailwindcss()],
+  define: {
+    __LOCALES_VERSION__: JSON.stringify(
+      localesVersion(resolve(__dirname, "../../packages/i18n/src/locales")),
+    ),
+  },
   resolve: {
     alias: {
       "@": resolve(__dirname, "src/client"),

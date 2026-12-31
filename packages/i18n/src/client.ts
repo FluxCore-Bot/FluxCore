@@ -7,8 +7,13 @@ import { supportedLanguageCodes, defaultLanguage } from "./languages.js";
 /**
  * Initialize i18next for the React client.
  * Loads translations from the server via HTTP backend.
+ *
+ * `version` identifies this build's wording. It goes into every translation
+ * URL, so browsers can keep the files for good and still fetch new ones as
+ * soon as any text changes. Leave it out in development, where text changes
+ * without a build.
  */
-export async function initClientI18n(): Promise<typeof i18next> {
+export async function initClientI18n(version?: string): Promise<typeof i18next> {
   await i18next
     .use(HttpBackend)
     .use(LanguageDetector)
@@ -33,6 +38,7 @@ export async function initClientI18n(): Promise<typeof i18next> {
 
       backend: {
         loadPath: "/api/i18n/{{lng}}/{{ns}}",
+        queryStringParams: version ? { v: version } : {},
       },
 
       interpolation: {
