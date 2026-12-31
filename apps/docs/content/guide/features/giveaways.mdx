@@ -31,8 +31,8 @@ announces them in the channel, and messages each winner privately.
 - **If the permission system is switched on** for your server — configured
   on the **Permissions** page in the sidebar — then admins additionally need
   **View Giveaways** to load the page's lists and **Manage Giveaways** to
-  create, end, or reroll anything. Acting without Manage Giveaways fails
-  with an *Insufficient permissions* message. Without View Giveaways, the
+  create, end, or reroll anything. Those buttons are not shown without Manage
+  Giveaways. Without View Giveaways, the
   **Giveaways** entry disappears from the guild sidebar and from the search
   box you open with ⌘K or Ctrl+K, and an admin who reaches the page anyway
   from a bookmark sees *You don't have permission to view this.*
@@ -143,57 +143,58 @@ you with the winners, or with *No valid entries* when nobody entered.
 
 ### Where the dashboard page is
 
-Open **Giveaways** from the guild sidebar. The page is headed *Giveaways*,
-with three counters across the top and three tabs: **Active**, **Ended**,
-and **Create**.
+Open **Giveaways** from the guild sidebar. **Create Giveaway** is at the top
+of the page. Below it are two tabs, **Active** and **Ended**, with two
+counters beside them.
 
 ## What each dashboard control does
 
 <ScreenshotPlaceholder
   src="/screenshots/giveaways.png"
-  alt="The dashboard Giveaways page: giveaway counters and the Active, Ended, and Create tabs"
+  alt="The dashboard Giveaways page: the Active and Ended tabs, the two counters, and the list"
   route="/guild/$guildId/giveaways"
 />
 
-### The three counters
+### The two counters
 
 | Counter | What it counts |
 | --- | --- |
 | **Active Giveaways** | Every giveaway in this server that has not ended, including one whose timer has run out but which the bot has not finished yet. |
 | **Past Giveaways** | Every giveaway in this server that has ended. |
-| **Total Entries** | The entries of the active giveaways *on the page you are looking at* — up to ten of them. Turning to the next page of the Active tab changes this number; it is not a server-wide total. |
 
 ### Active tab
 
 | Control | Effect |
 | --- | --- |
-| Table columns | **Status** (which shows the giveaway's number, not a status word), **Prize**, **Winners**, **Entries**, and **Ends In**. Ends In counts down in days, hours, minutes, or seconds, and reads *Ended* once the timer has passed even though the row is still listed as active until the bot finishes it. |
+| Table columns | **Prize**, **Winners** (how many will be drawn), **Entries**, and **Ends In**, such as *in 2 days*. A giveaway whose time is up stays here until the bot finishes it. On a phone only the prize and Ends In are shown. |
+| Clicking a row | Opens the details beside the list: the exact end time, the channel, and the required role if there is one. |
 | **End** | Asks *This action cannot be undone.* and, on confirmation, ends that giveaway and draws its winners. A toast reads *Giveaway ended*. |
-| **Back** / **Next** | Move through the list ten giveaways at a time, with the page number and total shown beside them. They appear only when there is more than one page. |
+| **Previous** / **Next** | Move through the list ten giveaways at a time. They appear only when there is more than one page. |
 
 ### Ended tab
 
 | Control | Effect |
 | --- | --- |
-| Table columns | **Status** (the giveaway's number), **Prize**, **Winners**, **Entries**, and **Ended**. The Winners column names each winner, or shows *None* when a giveaway ended with no winners. The Ended column shows the date the giveaway's timer was set to run out. |
+| Table columns | **Prize**, **Winners**, **Entries**, and **Ended**. Winners names the first winner and how many more there are, or reads *None* when nobody won. Ended is the date the giveaway's timer was set to run out. |
+| Clicking a row | Opens the details beside the list, with every winner. |
 | **Reroll** | Asks first, then draws replacement winners and announces them in Discord. A toast reads *Winners rerolled*. With nobody left to draw from, an error toast appears and the recorded winners are unchanged. |
-| **Back** / **Next** | Move through the finished giveaways ten at a time. |
+| **Previous** / **Next** | Move through the finished giveaways ten at a time. |
 
-### Create tab
+### Create Giveaway
 
-Filling this in and pressing **Create Giveaway** adds the giveaway to the
+The button opens an editor at the side. Saving it adds the giveaway to the
 list right away; the message with the Enter Giveaway button appears in the
 chosen channel within about 30 seconds, when the bot next checks. The
 giveaway is hosted by you — the *Hosted by* line on the embed names the
-dashboard account that created it.
+dashboard account that created it. If something is missing or out of range,
+the field says so and nothing is created.
 
 | Control | Effect |
 | --- | --- |
-| **Prize** | What is being given away, up to 256 characters. Leaving it blank shows *Failed to create giveaway* and nothing is created. |
-| **Channel** | A picker over your server's text channels; this is where the giveaway message is posted. Leaving it unset shows *Failed to create giveaway*. |
-| **Duration** | A number, paired with the dropdown beside it. |
-| **Type** | Despite the label, this is the unit for Duration: **minutes**, **hours** (the starting choice), **days**, or **weeks**. Duration and unit together must come to at least one minute — a shorter combination, such as half a minute, is refused by the server and an error toast appears. |
-| **Number of Winners** | 1 to 20. Anything outside that shows *Failed to create giveaway* and nothing is created. |
+| **Prize** | What is being given away, up to 256 characters. Required. |
+| **Channel** | A picker over your server's text channels; this is where the giveaway message is posted. Required. |
+| **Duration** | A number, with its unit beside it: **minutes**, **hours** (the starting choice), **days**, or **weeks**. Together they must come to at least one minute; the server refuses anything shorter. |
+| **Number of Winners** | 1 to 20. |
 | **Required Role (Optional)** | A picker over your server's roles, with a *None* choice. Members who do not hold the role you pick are told so privately when they press Enter Giveaway, and are not entered. |
 | **Create Giveaway** | Saves it. A server already holding 25 running giveaways is refused with *Maximum of 25 active giveaways reached*. |
 

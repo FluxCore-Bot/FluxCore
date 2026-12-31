@@ -31,17 +31,12 @@ weekly on Monday, or any cron expression you type yourself.
   **Permissions** page in the sidebar — then three permissions listed there
   under **Scheduled Messages** apply: **View Messages** to read the list and the
   next-run preview, **Manage Messages** to create, edit, delete, or toggle a
-  message, and **Test Messages** for the Test Send button. Only View Messages
-  changes what you see: the **Scheduled** entry is shown only to admins holding
-  it, and it disappears from two places at once — the guild sidebar and the
-  search box you open with ⌘K or Ctrl+K (⌘P and Ctrl+P open the same box). The
-  page itself hides nothing. Anyone who reaches it — through the sidebar or by
-  typing the address — gets the full page: the **New Message** button, the
-  **Status** switch, the Test Send, Edit and Delete buttons, and the whole
-  create/edit dialog all render whichever permissions you hold. Acting without
-  the permission fails with an *Insufficient permissions* message. While the
-  permission system is off,
-  the owner and members with **Administrator** or **Manage Server** have full
+  message, and **Test Messages** for the Test Send button. Without View
+  Messages, the **Scheduled** entry disappears from the guild sidebar and from
+  the search box you open with ⌘K or Ctrl+K (⌘P and Ctrl+P open the same box).
+  With only View Messages you can open a message to read it, greyed out: the
+  **New Message**, **Test Send** and **Delete** buttons are not shown, and the
+  switches cannot be moved. While the permission system is off, the owner and members with **Administrator** or **Manage Server** have full
   access to every part of this page; anyone else has what their dashboard role
   grants.
 
@@ -51,13 +46,13 @@ Everything is configured from the dashboard. FluxCore registers no slash
 command for scheduled messages — there is nothing to run in Discord, and
 members never interact with the feature directly; they only see the posts.
 
-Open **Scheduled** from the guild sidebar. The page is headed *Scheduled
-Messages* over three cards — **Total Messages**, **Active**, **Inactive** — and
-a table of everything you have scheduled, ten rows to a page.
+Open **Scheduled** from the guild sidebar. The page lists everything you have
+scheduled, ten rows to a page, with the number of **Total Messages** above the
+table.
 
-To add one, click **New Message** (or **Create Message** on the empty page).
-The dialog asks for a name, a channel, a schedule, a timezone, and the message
-itself, and saves when you click **New Message** at its foot. A saved message
+To add one, click **New Message** at the top of the page. An editor opens at
+the side and asks for a name, a channel, a schedule, a timezone, and the
+message itself. It saves when you click **Create Message**. A saved message
 starts running immediately if **Enabled** is on: its first post lands at the
 next time the schedule comes round, shown in the **Next Run** column.
 
@@ -75,40 +70,32 @@ so `{user}` and its variants are not offered and stay as typed.
 
 A message needs some content. Saving one with nothing in it is refused with
 *Write something first. An empty message can't be sent.* An embed needs more
-than a colour. Closing the dialog, or leaving the page, with unsaved changes
+than a colour. Closing the editor, or leaving the page, with unsaved changes
 asks first.
 
 ## What each dashboard control does
 
 <ScreenshotPlaceholder
   src="/screenshots/scheduled.png"
-  alt="The dashboard Scheduled Messages page: the three stat cards and the message table"
+  alt="The dashboard Scheduled Messages page: the number of messages and the message table"
   route="/guild/$guildId/scheduled"
 />
-
-### The three cards
-
-| Card | What it counts |
-| --- | --- |
-| **Total Messages** | Every scheduled message in the server, across all pages of the table. |
-| **Active** | Enabled messages **on the page you are looking at** — not in the whole server. On a server with more than ten messages, this and Inactive add up to the rows on screen, not to Total Messages. |
-| **Inactive** | Disabled messages on the current page, with the same caveat. |
 
 ### The message table
 
 | Column / control | Effect |
 | --- | --- |
 | **Name** | The name you gave the message. Used only to identify it here; it is never posted. |
-| **Channel** | The Discord ID of the target channel, not its name. |
-| **Schedule** | The cron expression the message runs on. |
+| **Channel** | The channel the message is posted in. |
+| **Schedule** | The name of the ready-made schedule, such as *Daily at 9 AM*, or the cron expression if you wrote your own. |
 | **Next Run** | When the message is next due, in your own browser's local time. It reads *Never* while the message is disabled. |
-| **Status** switch | Turns the message on or off in place. Switching it off stops all future posts and clears Next Run; switching it back on sets Next Run to the next time the cron expression comes round after that moment. Occurrences that passed while it was off are not made up. |
-| **Test Send** (play icon) | Posts the stored message in its channel now, without pinging anyone, and leaves the schedule alone. If Discord refuses, or the bot does not answer, an error says why and nothing is reported as done. Needs the Test Messages permission. |
-| **Edit** (pencil icon) | Reopens the message in the dialog. |
-| **Delete** (bin icon) | Asks for confirmation, then removes the message permanently. Posts already made in Discord stay where they are. |
+| **Active** switch | Turns the message on or off in place. Switching it off stops all future posts and clears Next Run; switching it back on sets Next Run to the next time the cron expression comes round after that moment. Occurrences that passed while it was off are not made up. |
+| **Test Send** (paper plane) | Posts the stored message in its channel now, without pinging anyone, and leaves the schedule alone. If Discord refuses, or the bot does not answer, an error says why and nothing is reported as done. Needs the Test Messages permission. |
+| Clicking a row | Opens the message in the editor. |
+| **Delete** (bin) | Asks for confirmation, then removes the message permanently. Posts already made in Discord stay where they are. |
 | **Previous** / **Next** | Move through the table ten rows at a time. They appear only when there is more than one page. |
 
-Every save from this page — including flipping the Status switch, and including
+Every save from this page — including flipping the Active switch, and including
 an edit that changes nothing but the name — recalculates **Next Run** as the
 first time the cron expression comes round after the moment you save. Cron times
 are fixed points on the clock, so for a message whose next post is still ahead
@@ -117,22 +104,22 @@ still due in ten minutes. It matters when a post is already overdue and has not
 gone out yet — while the bot is offline, for instance — because saving then
 moves Next Run past that overdue post, and it is not sent.
 
-### The create/edit dialog
+### The editor
 
 | Control | Effect |
 | --- | --- |
 | **Name** | Up to 100 characters. Required — saving without it reports *Message name is required*. |
 | **Channel** | A dropdown of your server's text and announcement channels. Required — saving without it reports *Channel is required*. Voice, forum, and category channels are not offered. |
-| **Schedule Preset** | Six ready-made schedules — **Every Hour**, **Every 6 Hours**, **Daily at 9 AM**, **Daily at Midnight**, **Weekly on Monday**, **Monthly on the 1st** — plus **Custom**. Picking one overwrites the Cron Expression box. The dropdown shows **Custom** whenever the expression in that box matches none of the six; selecting **Custom** itself changes nothing. |
-| **Cron Expression** | The schedule in cron syntax, e.g. `0 9 * * *`. New messages start at `0 9 * * *`. Type here freely — anything the preset dropdown cannot name still runs. An expression the server cannot read puts an *Invalid format for Cron Expression* note in red under the box, and no next-run times are shown. |
-| **Timezone** | Which clock the cron expression is read against. A new message defaults to your own browser's timezone; the dropdown lists twelve fixed zones, written out as their full identifiers rather than city names — `UTC`, `America/New_York`, `America/Chicago`, `America/Denver`, `America/Los_Angeles`, `Europe/London`, `Europe/Paris`, `Europe/Berlin`, `Asia/Tokyo`, `Asia/Shanghai`, `Australia/Sydney`, `Pacific/Auckland` — plus your own zone, in the same form, at the top of the list if it is not one of those twelve. Changing it moves every future run. |
-| **Next Runs** panel | Appears under the timezone once the expression is valid, listing the next three times the message will post, in your browser's local time. It updates as you type, so it is the quickest way to check that a hand-written expression means what you intended. |
+| **Enabled** | *Whether this scheduled message is active.* On by default for a new message. Off stores the message without scheduling it — nothing is posted and Next Run reads *Never* until you turn it on. |
+| **Schedule Preset** | Six ready-made schedules — **Every Hour**, **Every 6 Hours**, **Daily at 9 AM**, **Daily at Midnight**, **Weekly on Monday**, **Monthly on the 1st** — plus **Custom**, for a schedule you write yourself. A new message starts on Daily at 9 AM. |
+| **Timezone** | Which clock the schedule is read against. A new message starts on your own browser's timezone. The list holds every timezone and can be searched, for example for *Tokyo*. Changing it moves every future run. |
+| **Cron Expression** | Shown when the preset is **Custom**. The schedule in cron syntax, e.g. `0 9 * * *`. An expression the server cannot read puts an *Invalid format for Cron Expression* note in red under the box, and no next-run times are shown. |
+| **Next Runs** | Appears once the schedule is valid, listing the next three times the message will post, in your browser's local time. It updates as you type, so it is the quickest way to check that an expression you wrote means what you intended. |
 | **Text** / **Embed** tabs | Choose which kind of message is posted. Only the selected tab's content is saved — switching to Embed and saving posts an embed, and the text you typed on the other tab is not sent. |
 | **Message Content** (Text tab) | Up to 2000 characters, with a live counter beneath. This is posted as an ordinary Discord message. |
-| **Title**, **Description**, **Color (hex)**, **Footer**, **Thumbnail URL**, **Image URL** (Embed tab) | The parts of the embed. Each one is left out of the embed when you leave it blank. Color starts at `#a3a6ff`. |
-| Discord preview | A mock-up of how the post will look, under the tabs. It fills in this server's name, ID and icon. `{membercount}` always shows a fixed `1,234` here; the real post uses the real number. |
-| **Enabled** | *Whether this scheduled message is active.* On by default for a new message. Off stores the message without scheduling it — nothing is posted and Next Run reads *Never* until you turn it on. |
-| **Cancel** | Closes the dialog without saving. Nothing in the dialog is written until you save. |
+| **Title**, **Description**, **Color (hex)**, **Footer**, **Thumbnail URL**, **Image URL** (Embed tab) | The parts of the embed. Each one is left out of the embed when you leave it blank. Color starts at `#a3a6ff`. Each URL must be a web link or `{server.icon}`; anything else is marked in red and cannot be saved. |
+| Discord preview | A mock-up of how the post will look, under the message, with the embed's colour and pictures. It fills in this server's name, ID and icon. `{membercount}` always shows a fixed `1,234` here; the real post uses the real number. |
+| **Cancel** | Closes the editor without saving. Nothing in it is written until you save. |
 
 ## Related features
 

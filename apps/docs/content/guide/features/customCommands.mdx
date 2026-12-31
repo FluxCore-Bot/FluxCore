@@ -35,22 +35,21 @@ answers it, and add up to five role changes to run alongside the reply.
   Ctrl+K (⌘P and Ctrl+P open the same box) at once. Hiding the entry does not
   close its address: an admin without View Commands who follows a bookmark or a
   shared link sees *You don't have permission to view this.*
-- The Create Command button is shown to everyone who can reach the page, and
-  pressing through it without Manage Commands fails with an *Insufficient
-  permissions* message.
+- With only View Commands you can open a command to read it, greyed out. The
+  **Create Command** and **Delete** buttons are not shown, and the switches
+  cannot be moved.
 - While the permission system is switched off, every admin with Manage Server
   has full access to the page.
 
 ## Where custom commands live
 
-Open **Commands** from the guild sidebar. The page is headed *Custom
-Commands* over the line *Create auto-responders and prefix commands triggered
-by messages.*, with three cards across the top — **Total Commands**,
-**Enabled**, and **Limit** — and two tabs: **Commands** and **Variables**.
+Open **Commands** from the guild sidebar. **Create Command** is at the top of
+the page. Below it are two tabs, **Commands** and **Variables**, with two
+numbers beside them.
 
-The **Commands** tab holds the list and the **Create Command** button. The
-**Variables** tab is a read-only reference table of the placeholders you can
-type into a response; there is nothing to change on it.
+The **Commands** tab lists your commands. The **Variables** tab is a read-only
+reference table of the placeholders you can type into a response; there is
+nothing to change on it.
 
 There are no slash commands for this feature. Creating, editing, enabling,
 and deleting all happen on this page.
@@ -59,17 +58,16 @@ and deleting all happen on this page.
 
 <ScreenshotPlaceholder
   src="/screenshots/commands.png"
-  alt="The dashboard Custom Commands page: command statistics, the command list, and the create dialog"
+  alt="The dashboard Custom Commands page: the two tabs, the numbers beside them, and the command list"
   route="/guild/$guildId/commands"
 />
 
-### The three cards
+### The two numbers
 
 **Total Commands** counts every command saved for this server, enabled or
-not. **Enabled** counts only the ones whose switch is on. **Limit** reads
-*N / 50* — 50 is the hard ceiling per server, and creating a 51st is refused
-with *Maximum of 50 custom commands per guild*. Deleting a command frees a
-slot.
+not, against the ceiling of 50, as *N / 50*. Creating a 51st is refused with
+*Maximum of 50 custom commands per guild*; deleting a command frees a slot.
+**Enabled** counts only the ones whose switch is on.
 
 ### The command list
 
@@ -78,16 +76,18 @@ slot.
 | **Name** | The trigger, shown as `!name` for a Prefix Command and as the raw text or pattern for the other three trigger types. |
 | **Trigger** | The trigger type: *!command*, *Keyword*, *Starts With*, or *Regex*. |
 | **Response** | *Text* or *Embed*. |
-| **Cooldown** | The cooldown in seconds, or `--` when it is 0. |
-| **Status** | *Active* or *Disabled*. |
-| Switch | Enables or disables the command in place, without opening it. A disabled command stays saved and keeps counting toward the 50 limit. |
-| Edit (pencil) | Opens the same dialog as Create Command, filled in with this command. |
+| **Cooldown** | The cooldown in seconds, or a dash when it is 0. |
+| **Enabled** (switch) | Enables or disables the command in place, without opening it. A disabled command stays saved and keeps counting toward the 50 limit. |
+| Clicking a row | Opens the command in the same editor as Create Command. |
 | Delete (bin) | Asks *Are you sure you want to delete this command? This action cannot be undone.* before removing it. |
 
-Closing the create or edit dialog after changing anything asks you to confirm
-before discarding, and so does leaving the page. A command must reply with
-something or change a role; otherwise saving is refused. Nothing in the dialog is saved until you press **Create**
-or **Update**.
+On a phone the list shows only the name and the switch; click a row for the
+rest.
+
+The editor opens at the side. Closing it after changing anything asks you to
+confirm before discarding, and so does leaving the page. A command must reply
+with something or change a role; otherwise saving is refused. Nothing in the
+editor is saved until you press **Create** or **Update**.
 
 ### Trigger
 
@@ -101,21 +101,19 @@ or **Update**.
 
 | Control | Effect |
 | --- | --- |
-| **Response** (Text / Embed) | Picks which reply the command stores. Switching between them changes which boxes appear below; both sets keep what you typed until you leave the dialog. |
+| **Response** (Text / Embed) | Picks which reply the command stores. Switching between them changes which boxes appear below; both sets keep what you typed until you close the editor. |
 | **Message** (Text) | The reply text, up to 2000 characters. The variable browser under the box inserts a placeholder at the end of what you have written. |
-| **Embed Title** | Up to 256 characters. |
-| **Embed Description** | Up to 4096 characters. |
-| **Color** | The colour bar down the side of the embed, chosen from a colour picker that starts at `#5865f2`. |
-| **Footer** | Up to 2048 characters. |
-| Preview | The panel at the bottom of the dialog lays your reply out as a Discord message, credited to your own name and avatar. For an embed it shows the title, description, and footer only — the colour bar down its side stays the dashboard's own accent colour and does not change with the **Color** you pick. Placeholders are filled in for the preview: `{user}`, `{username}`, and `{userId}` come from your own account and `{server}` from this server's name, while `{channel}`, `{channelName}`, and `{memberCount}` always show the fixed examples `#general`, `general`, and `1,234` rather than anything from your server. |
-
-An embed built here carries a title, description, colour, and footer. There
-are no boxes for an embed image or thumbnail.
+| **Title** (Embed) | Up to 256 characters. |
+| **Description** (Embed) | Up to 4096 characters. |
+| **Color (hex)** (Embed) | The colour bar down the side of the embed, chosen from a colour picker that starts at `#5865f2`. |
+| **Footer** (Embed) | Up to 2048 characters. |
+| **Thumbnail URL**, **Image URL** (Embed) | A small picture at the side of the embed and a large one below its text. Each must be a web link starting with `http://` or `https://`; anything else is marked in red and cannot be saved. |
+| Preview | Below the reply, laid out as a Discord message and credited to your own name and avatar. For an embed it includes the colour and the pictures. Placeholders are filled in for the preview: `{user}`, `{username}`, and `{userId}` come from your own account and `{server}` from this server's name, while `{channel}`, `{channelName}`, and `{memberCount}` always show the fixed examples `#general`, `general`, and `1,234` rather than anything from your server. |
 
 ### Template variables
 
 The placeholders below work in the Message box and in an embed's Title,
-Description, and Footer. Every occurrence is replaced, so writing one twice
+Description, Footer, and picture links. Every occurrence is replaced, so writing one twice
 replaces both. They are listed on the Variables tab as well.
 
 | Variable | Becomes |
@@ -140,7 +138,7 @@ message rather than stripped.
 | **Add Action** | Adds a role change that runs alongside the reply. The heading counts them as *Actions (n/5)*, and once five rows exist the button is greyed out — five is the most one command can carry. |
 | **Type** | **Add Role** or **Remove Role**. |
 | **Role** | The role to add or remove, picked from your server's roles. A row left without a role is dropped when you save rather than stored empty. |
-| Remove (bin) | Deletes that action row from the dialog. |
+| Remove (bin) | Deletes that action row. |
 
 A role change that the bot has no authority to make is skipped without
 anything being said in Discord or in the dashboard, and the rest of the
@@ -151,7 +149,7 @@ command carries on.
 | Control | Effect |
 | --- | --- |
 | **Cooldown (seconds)** | 0 to 3600. The gap a member must wait before setting the same command off again; the cooldown is per member and per command, so one member's wait does not block anyone else, and a wait on one command does not affect another. 0 means no wait. A value outside the range is refused when you save. |
-| **Enabled** | *Whether this command is active* — off leaves the command saved and listed as *Disabled*, and it is skipped when messages are checked. |
+| **Enabled** | *Whether this command is active* — off leaves the command saved, and it is skipped when messages are checked. |
 | **Delete Trigger Message** | *Automatically delete the message that triggered this command.* When the message cannot be deleted, the deletion is skipped without a report and the reply still goes out. |
 | **DM Response** | *Send the response as a direct message instead of in the channel.* When the member's direct messages are closed, nothing is sent and nothing is reported to you. Role actions still run either way. |
 

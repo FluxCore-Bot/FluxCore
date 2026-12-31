@@ -24,8 +24,8 @@ the panel in the dashboard and post it in Discord with `/rolepanel send`.
   **Role Panels** group to see this page at all — without it, the **Role
   Panels** entry is not shown in the guild sidebar and the panel list will
   not load. Creating, editing, deleting, and the Deploy button each need
-  **Manage Panels**; holding only View Panels lets you read the list and the
-  preview but every change is refused.
+  **Manage Panels**. With only View Panels you can open a panel to read it,
+  greyed out, and the buttons that change something are not shown.
 - **You need Manage Roles in Discord to post a panel.** `/rolepanel send`
   declares its permission gate as **Manage Roles**, and it checks that same
   permission again when it runs — a member without it gets an ephemeral
@@ -45,27 +45,27 @@ the panel in the dashboard and post it in Discord with `/rolepanel send`.
 
 ## How to build and post a panel
 
-Open **Role Panels** from the guild sidebar. The page is headed *Role Panels*
-with the subtitle *Create self-assignable role panels using buttons,
-dropdowns, or reactions.*, three cards across the top — **Total Panels**,
-**Deployed**, and **Total Roles** — and two tabs: **Panels** and **Preview**.
+Open **Role Panels** from the guild sidebar. The page shows your panels in a
+table, with three numbers above it once you have one: **Total Panels**,
+**Deployed**, and **Total Roles**.
 
-1. On the **Panels** tab, in the **All Panels** card, click **Create Panel**.
-2. Fill in **Name** and pick a **Channel**. Both are required: submitting
-   without a name reports *Panel name is required*, and without a channel
-   *Channel is required*. Nothing is saved in either case.
+1. Click **Create Panel** at the top of the page. An editor opens at the side.
+2. Fill in **Name** and pick a **Channel**. Both are required: saving without
+   a name reports *Panel name is required*, and without a channel *Channel is
+   required*. Nothing is saved in either case.
 3. Choose the **Type** (Button, Dropdown, or Reaction) and the **Mode**
-   (Toggle, Unique, or Verify). The dialog opens on Button and Toggle.
+   (Toggle, Unique, or Verify). A new panel starts on Button and Toggle.
 4. Under **Roles**, pick a **Role** and write a **Label** for each entry, and
    add an **Emoji** if you want one. Click **Add Role** for another entry. The
    heading above the list counts them as *Roles (n/25)*, and **Add Role** is
    greyed out once the list holds 25 entries.
-5. Click **Create**. The panel appears in the table with Status **Draft**.
-6. Press **Deploy** on the panel's row. The bot posts the panel in its
-   channel, a toast reads *Role panel deployed to channel*, and the Status
-   becomes **Deployed**. You can also run `/rolepanel send` in Discord and
-   choose the panel from the `panel_name` autocomplete, which lists each
-   panel as its name followed by its type and role count.
+5. Check the **Live Preview** at the bottom of the editor, then click
+   **Create**. The panel appears in the table with Status **Draft**.
+6. Press the **Deploy** icon (a paper plane) on the panel's row. The bot posts
+   the panel in its channel, a toast reads *Role panel deployed to channel*,
+   and the Status becomes **Deployed**. You can also run `/rolepanel send` in
+   Discord and choose the panel from the `panel_name` autocomplete, which
+   lists each panel as its name followed by its type and role count.
 
 `/rolepanel send` takes an optional `channel` option, restricted to text
 channels, which posts the panel to that channel instead of the one saved on
@@ -85,11 +85,11 @@ want to be certain which one you are posting.
 
 <ScreenshotPlaceholder
   src="/screenshots/rolePanel.png"
-  alt="The dashboard Role Panels page: panel statistics, the panel list, and the create-panel dialog"
+  alt="The dashboard Role Panels page: the numbers above the table, and the list of panels"
   route="/guild/$guildId/roles"
 />
 
-### The three cards
+### The three numbers
 
 **Total Panels** counts every panel saved for this server, draft or posted.
 **Deployed** counts the panels that have been posted at least once. **Total Roles** adds up the role entries across all panels.
@@ -98,13 +98,13 @@ want to be certain which one you are posting.
 
 | Column or control | What it shows or does |
 | --- | --- |
-| **Name**, **Type**, **Mode**, **Roles** | The panel's name, its type and mode as badges, and how many role entries it holds. |
+| **Name**, **Channel**, **Type**, **Mode**, **Roles** | The panel's name, the channel it is posted in, its type and mode, and how many role entries it holds. On a phone only the name and the status are shown. |
 | **Status** | **Deployed** once the panel has been posted in Discord, **Draft** until then. |
-| Edit | Reopens the panel in the dialog with its saved values filled in. |
-| **Deploy** | Posts the panel in its channel. A panel that is already posted there is updated in place, or posted again if its message was deleted. If Discord refuses, or the bot does not answer, an error says why and nothing is reported as done. The button is greyed out for a panel with no role entries. |
-| Delete | Asks *Are you sure you want to delete this role panel? This action cannot be undone.* before removing the panel. Any message already posted for it stays in the channel; its buttons then answer *This role panel no longer exists.*, and its reactions stop doing anything. |
+| Clicking a row | Opens the panel in the editor with its saved values filled in. |
+| **Deploy** (paper plane) | Posts the panel in its channel. A panel that is already posted there is updated in place, or posted again if its message was deleted. If Discord refuses, or the bot does not answer, an error says why and nothing is reported as done. The button is greyed out for a panel with no role entries. |
+| **Delete** (bin) | Asks *Are you sure you want to delete this role panel? This action cannot be undone.* before removing the panel. Any message already posted for it stays in the channel; its buttons then answer *This role panel no longer exists.*, and its reactions stop doing anything. |
 
-### The create and edit dialog
+### The editor
 
 | Control | Effect |
 | --- | --- |
@@ -123,7 +123,7 @@ want to be certain which one you are posting.
 | **Description** (per entry) | Dropdown panels only. Up to 100 characters of secondary text under the option. |
 | **Style** (per entry) | Button panels only. **Primary**, **Secondary**, **Success**, or **Danger** — Discord's four button colours. New entries start on Secondary. |
 | Remove (bin, per entry) | Deletes that entry. It is greyed out when only one entry is left. |
-| **Create** / **Update** | Saves the panel. An entry without a label uses the role's name. An entry with a label but no role stops the save with *Choose a role for every entry*. Closing the dialog with unsaved changes asks first. |
+| **Create** / **Update** | Saves the panel. An entry without a label uses the role's name. An entry with a label but no role stops the save with *Choose a role for every entry*. Closing the editor with unsaved changes asks first. |
 
 Saving an edit also updates the message already posted in Discord. If that is
 not possible, for example because the message was deleted or you picked a
@@ -142,26 +142,17 @@ Every button and dropdown reply is ephemeral: only the member who used the
 panel sees it. Reaction panels never reply at all, so the role appearing on
 the member is the only signal that it worked.
 
-### Preview tab
+### Live Preview
 
-**Live Preview** — *Preview how your panels will appear in Discord.* — sketches
-each saved panel: the embed's title and description, then the buttons in their
-chosen colours, or the dropdown's collapsed *Select roles...* menu, or the row
-of reaction emoji. The controls are drawn only for a panel that has at least
-one role entry — a panel whose entries were all dropped for want of a role or a
-label previews as the embed alone, with nothing beneath it. In the reaction
-row, an entry with no emoji is drawn as a literal `?`, which is the sign that
-its role cannot be claimed.
+The **Live Preview** at the bottom of the editor changes as you type. It shows
+the embed's title and description, then the buttons in their chosen colours,
+or the dropdown's collapsed *Select roles...* menu, or the row of reaction
+emoji. When you leave the embed Description empty, it lists the entries one
+per line, as the posted message does.
 
-Three things in the preview are not in the posted message, so read it as a
-sketch rather than a copy. When you leave the embed Description empty, the
-preview strings the entries along one line separated by ` | `, while the
-posted message puts each entry on its own line. The preview also puts a badge
-with the panel's type beside its name, on the same line and before it, and
-prints the style name inside each
-button — neither of those reaches Discord. It is also not a view of a message
-already in a channel, and nothing here changes a panel. With no panels saved
-it reads *No panels to preview.*
+An entry on a Reaction panel with no emoji is drawn as `?`, which is the sign
+that its role cannot be claimed. The preview shows what you are editing, not
+the message already in a channel: that one changes when you save.
 
 ## Related features
 
