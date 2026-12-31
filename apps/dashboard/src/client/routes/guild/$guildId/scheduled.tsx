@@ -60,6 +60,7 @@ import type { ScheduledMessageContent } from "../../../shared/lib/schemas";
 import { StatsCard } from "../../../shared/components/StatsCard";
 import { PageSkeleton, TableSkeleton } from "../../../shared/ui/skeletons";
 import { Calendar, Play, Pause } from "lucide-react";
+import { formatDateTime } from "../../../shared/lib/format";
 
 const COMMON_TIMEZONES = [
   "UTC",
@@ -176,9 +177,9 @@ export function ScheduledMessagesPage() {
   const totalPages = data ? Math.max(1, Math.ceil(data.total / 10)) : 1;
   const textChannels = channels?.filter((c) => c.type === 0 || c.type === 5) ?? [];
 
-  function formatDate(dateStr: string | null): string {
+  function formatNextRun(dateStr: string | null): string {
     if (!dateStr) return t("never");
-    return new Date(dateStr).toLocaleString();
+    return formatDateTime(dateStr);
   }
 
   const [opened, setOpened] = useState(form);
@@ -385,7 +386,7 @@ export function ScheduledMessagesPage() {
                         </code>
                       </TableCell>
                       <TableCell className="text-sm text-text-muted">
-                        {formatDate(msg.nextRunAt)}
+                        {formatNextRun(msg.nextRunAt)}
                       </TableCell>
                       <TableCell>
                         <div className="flex items-center gap-2">
@@ -600,7 +601,7 @@ export function ScheduledMessagesPage() {
                 <ul className="space-y-1">
                   {cronPreview.nextRuns.slice(0, 3).map((run, i) => (
                     <li key={i} className="font-mono text-xs text-text">
-                      {new Date(run).toLocaleString()}
+                      {formatDateTime(run)}
                     </li>
                   ))}
                 </ul>
@@ -671,6 +672,8 @@ export function ScheduledMessagesPage() {
                   <div>
                     <Label htmlFor="embed-color">{t("embed.color")}</Label>
                     <ColorPicker
+                      id="embed-color"
+                      aria-label={t("embed.color")}
                       value={form.embedColor}
                       onChange={(color) => updateForm({ embedColor: color })}
                     />

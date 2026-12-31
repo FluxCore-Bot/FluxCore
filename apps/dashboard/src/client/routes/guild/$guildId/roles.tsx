@@ -52,6 +52,7 @@ import { Icon } from "../../../shared/components/Icon";
 import { StatsCard } from "../../../shared/components/StatsCard";
 import { PageSkeleton, TableSkeleton } from "../../../shared/ui/skeletons";
 import { LayoutGrid, Loader2, Rocket, Users } from "lucide-react";
+import { Hint } from "../../../shared/ui/hint";
 
 function EmptyRoleEntry(): RolePanelEntryItem {
   return { roleId: "", label: "", emoji: "", description: "", style: 2 };
@@ -726,17 +727,15 @@ export function RolesPage() {
                           const styleValue = entry.style ?? 2;
                           const styleName = styleNames[styleValue] ?? styleNames[2];
                           return (
-                            <span
-                              key={idx}
+                            <Hint key={idx} text={styleName}><span
                               className={`inline-flex items-center gap-1.5 rounded px-3 py-1.5 text-sm font-medium ${styleClasses[styleValue] ?? styleClasses[2]}`}
-                              title={styleName}
                             >
                               {entry.emoji && <span>{entry.emoji}</span>}
                               {entry.label}
                               <span className="ms-1 text-[10px] uppercase tracking-wide opacity-70">
                                 {styleName}
                               </span>
-                            </span>
+                            </span></Hint>
                           );
                         })}
                       </div>
@@ -754,13 +753,11 @@ export function RolesPage() {
                     {panel.type === "reaction" && panel.roles.length > 0 && (
                       <div className="mt-3 flex gap-2">
                         {panel.roles.map((entry, idx) => (
-                          <span
-                            key={idx}
+                          <Hint key={idx} text={entry.label}><span
                             className="inline-flex items-center rounded bg-[#2f3136] px-2 py-1 text-sm"
-                            title={entry.label}
                           >
                             {entry.emoji || "?"}
-                          </span>
+                          </span></Hint>
                         ))}
                       </div>
                     )}

@@ -14,6 +14,7 @@ import { StatsCard } from "../../../shared/components/StatsCard";
 import { usePeople } from "../../../shared/hooks/usePeople";
 import { Badge, type BadgeProps } from "../../../shared/ui/badge";
 import { PageSkeleton } from "../../../shared/ui/skeletons";
+import { formatDateTime } from "../../../shared/lib/format";
 
 /** Must match HISTORY_LIMIT in packages/systems/src/moderation/history.ts. */
 const LIMIT = 50;
@@ -33,7 +34,7 @@ const BADGES: Record<Exclude<MemberHistoryEntry["kind"], "cases">, BadgeProps["v
 
 /** Everything on record about one member, whichever page it came from. */
 export function MemberPage() {
-  const { t, i18n } = useTranslation(["common", "moderation", "security"]);
+  const { t } = useTranslation(["common", "moderation", "security"]);
   const { guildId, userId } = useParams({ from: "/guild/$guildId/members/$userId" });
   const navigate = useNavigate();
   const { data, isLoading } = useMemberHistory(guildId, userId);
@@ -123,10 +124,7 @@ export function MemberPage() {
                   )}
                 </div>
                 <time dateTime={entry.at} className="shrink-0 text-xs text-text-muted">
-                  {new Date(entry.at).toLocaleString(i18n.language, {
-                    dateStyle: "medium",
-                    timeStyle: "short",
-                  })}
+                  {formatDateTime(entry.at)}
                 </time>
               </li>
             ))}

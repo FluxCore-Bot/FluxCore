@@ -330,7 +330,6 @@ export function RuleList({
                                 <span
                                   role="img"
                                   aria-label={t("ruleList.actionNotConfigured")}
-                                  title={t("ruleList.actionNotConfigured")}
                                   className="flex h-1.5 w-1.5 rounded-full bg-warning/60"
                                 />
                               )}

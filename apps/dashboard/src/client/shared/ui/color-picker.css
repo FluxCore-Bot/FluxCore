@@ -1,0 +1,56 @@
+/*
+ * react-colorful adds its styles to the page from code, which the production
+ * security policy blocks. These are those styles, with our corners and sizes.
+ */
+.react-colorful {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 14rem;
+  height: 12rem;
+  user-select: none;
+  cursor: default;
+}
+.react-colorful__saturation {
+  position: relative;
+  flex-grow: 1;
+  border: 0;
+  border-radius: var(--radius-md);
+  background-image:
+    linear-gradient(0deg, #000, transparent),
+    linear-gradient(90deg, #fff, rgba(255, 255, 255, 0));
+}
+.react-colorful__hue {
+  position: relative;
+  height: 0.75rem;
+  border-radius: var(--radius-md);
+  background: linear-gradient(90deg, red 0, #ff0 17%, #0f0 33%, #0ff 50%, #00f 67%, #f0f 83%, red);
+}
+.react-colorful__pointer-fill {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.react-colorful__interactive {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  touch-action: none;
+}
+.react-colorful__pointer {
+  position: absolute;
+  z-index: 1;
+  width: 1.25rem;
+  height: 1.25rem;
+  transform: translate(-50%, -50%);
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background-color: #fff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.6);
+}
+.react-colorful__interactive:focus-visible .react-colorful__pointer {
+  outline: 2px solid var(--color-ring);
+  outline-offset: 2px;
+}

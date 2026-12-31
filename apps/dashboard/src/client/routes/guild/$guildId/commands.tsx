@@ -551,16 +551,16 @@ export function CommandsPage() {
                           </div>
                           <div className="grid grid-cols-2 gap-4">
                             <div>
-                              <Label>
-                                {t("form.color")}
-                                <ColorPicker
+                              <Label htmlFor="embed-color">{t("form.color")}</Label>
+                              <ColorPicker
+                                id="embed-color"
+                                aria-label={t("form.color")}
                                   value={formEmbedColor}
                                   onChange={(v) => {
                                     setFormEmbedColor(v);
                                     markDirty();
                                   }}
                                 />
-                              </Label>
                             </div>
                             <div>
                               <Label htmlFor="embed-footer">{t("form.footer")}</Label>

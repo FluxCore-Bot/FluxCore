@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import type { GuildMember } from "../lib/schemas";
+import { Hint } from "../ui/hint";
 
 interface DiscordUserProps {
   id: string;
@@ -47,9 +48,9 @@ export function DiscordUser({ id, user, showId = false, action, wrapName }: Disc
         className="h-7 w-7 shrink-0 rounded-full bg-surface-high"
       />
       <span className="min-w-0">
-        <span className="block max-w-40 truncate font-medium text-text" title={`@${user.username}`}>
+        <Hint text={`@${user.username}`}><span className="block max-w-40 truncate font-medium text-text">
           {clickable(<bdi>{user.displayName}</bdi>)}
-        </span>
+        </span></Hint>
         {showId && (
           <span className="block font-mono text-xs text-text-muted select-all">{id}</span>
         )}

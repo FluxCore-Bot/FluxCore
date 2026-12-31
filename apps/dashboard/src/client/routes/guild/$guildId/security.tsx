@@ -37,6 +37,7 @@ import {
   SelectValue,
 } from "../../../shared/ui/select";
 import { PageSkeleton, TableSkeleton } from "../../../shared/ui/skeletons";
+import { formatDateTime } from "../../../shared/lib/format";
 
 const ACTION_OPTIONS = [
   { value: "kick", labelKey: "joinRate.actions.kick" },
@@ -104,7 +105,7 @@ function RaidEventRow({
   guildId: string;
   people: ReadonlyMap<string, GuildMember>;
 }) {
-  const { t, i18n } = useTranslation("security");
+  const { t } = useTranslation("security");
   const { details } = event;
   const who = [...(details.userIds ?? []), ...(details.executorId ? [details.executorId] : [])];
   return (
@@ -130,10 +131,7 @@ function RaidEventRow({
         {details.failed && <p className="text-danger">{t("events.failed")}</p>}
       </div>
       <time dateTime={event.triggeredAt} className="shrink-0 text-xs text-text-muted">
-        {new Date(event.triggeredAt).toLocaleString(i18n.language, {
-          dateStyle: "medium",
-          timeStyle: "short",
-        })}
+        {formatDateTime(event.triggeredAt)}
       </time>
     </div>
   );

@@ -31,6 +31,7 @@ import type {
   RuleStep,
   StepConditionConfig,
 } from "../../../shared/lib/schemas";
+import { Hint } from "../../../shared/ui/hint";
 
 interface TriggerPanelProps {
   type: "trigger";
@@ -954,8 +955,7 @@ function VariablesTab({
       </p>
       <div className="flex flex-wrap gap-1.5">
         {variables.map((v) => (
-          <Badge
-            key={v}
+          <Hint key={v} text={constants.templateVariables[v] ?? v}><Badge
             variant={copiedVar === v ? "success" : "secondary"}
             role="button"
             tabIndex={0}
@@ -968,10 +968,9 @@ function VariablesTab({
                 copyVariable(v);
               }
             }}
-            title={constants.templateVariables[v] ?? v}
           >
             {copiedVar === v ? t("panel.copied") : v}
-          </Badge>
+          </Badge></Hint>
         ))}
       </div>
       <span className="sr-only" role="status" aria-live="polite">

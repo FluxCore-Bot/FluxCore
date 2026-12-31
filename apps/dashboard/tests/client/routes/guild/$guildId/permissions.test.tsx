@@ -250,6 +250,7 @@ vi.mock("../../../../../src/client/shared/hooks/useAuth", () => ({
 
 import { PermissionsPage } from "../../../../../src/client/routes/guild/$guildId/permissions";
 import { TooltipProvider } from "../../../../../src/client/shared/ui/tooltip";
+import { formatDate } from "../../../../../src/client/shared/lib/format";
 import { toast } from "sonner";
 
 // Radix ScrollArea (wrapping the permission grid) needs ResizeObserver, which
@@ -679,7 +680,7 @@ describe("PermissionsPage — role member assignment", () => {
 
     expect(await screen.findByTestId("role-members-list")).toBeInTheDocument();
     expect(screen.getByText("Alice")).toBeInTheDocument();
-    const expectedDate = new Date("2026-01-05T00:00:00.000Z").toLocaleDateString();
+    const expectedDate = formatDate("2026-01-05T00:00:00.000Z");
     expect(
       screen.getByText(
         `roleEditor.membersSection.assignedBy:${JSON.stringify({ name: "Bob", date: expectedDate })}`,
@@ -696,7 +697,7 @@ describe("PermissionsPage — role member assignment", () => {
     renderPage();
 
     expect(await screen.findByText("Alice")).toBeInTheDocument();
-    const expectedDate = new Date("2026-01-05T00:00:00.000Z").toLocaleDateString();
+    const expectedDate = formatDate("2026-01-05T00:00:00.000Z");
     expect(
       screen.getByText(
         `roleEditor.membersSection.assignedBy:${JSON.stringify({ name: "u-ghost", date: expectedDate })}`,

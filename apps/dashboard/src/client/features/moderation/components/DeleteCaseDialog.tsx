@@ -11,6 +11,7 @@ import {
 } from "../../../shared/ui/dialog";
 import { DiscordUser } from "../../../shared/components/DiscordUser";
 import type { GuildMember, ModCase } from "../../../shared/lib/schemas";
+import { formatDateTime } from "../../../shared/lib/format";
 
 interface DeleteCaseDialogProps {
   /** The case being deleted, or null when the dialog is closed. */
@@ -34,7 +35,7 @@ export function DeleteCaseDialog({
   onConfirm,
   returnFocusTo,
 }: DeleteCaseDialogProps) {
-  const { t, i18n } = useTranslation("moderation");
+  const { t } = useTranslation("moderation");
 
   // Keep the last case on screen while the dialog animates out, so its text
   // does not blank for the length of the close transition.
@@ -44,8 +45,6 @@ export function DeleteCaseDialog({
   const confirmed = useRef(false);
 
   const blocked = shown?.action === "tempban" && shown.active;
-  const formatDate = (iso: string) =>
-    new Date(iso).toLocaleString(i18n.language, { dateStyle: "medium", timeStyle: "short" });
 
   return (
     <Dialog open={modCase !== null} onOpenChange={(open) => !open && onClose()}>
@@ -84,11 +83,11 @@ export function DeleteCaseDialog({
                 {shown.reason ?? t("table.noReason")}
               </dd>
               <dt className="text-text-muted">{t("table.date")}</dt>
-              <dd>{formatDate(shown.createdAt)}</dd>
+              <dd>{formatDateTime(shown.createdAt)}</dd>
               {blocked && shown.expiresAt && (
                 <>
                   <dt className="text-text-muted">{t("deleteDialog.expires")}</dt>
-                  <dd>{formatDate(shown.expiresAt)}</dd>
+                  <dd>{formatDateTime(shown.expiresAt)}</dd>
                 </>
               )}
             </dl>

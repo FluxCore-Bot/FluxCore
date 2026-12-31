@@ -19,8 +19,8 @@ export const helmetOptions: FastifyHelmetOptions = {
     directives: {
       defaultSrc: ["'self'"],
       scriptSrc: ["'self'"],
-      styleSrc: ["'self'", "https://fonts.googleapis.com"],
-      fontSrc: ["'self'", "https://fonts.gstatic.com"],
+      styleSrc: ["'self'"],
+      fontSrc: ["'self'"],
       // "blob:" is required for the welcome/farewell image preview, which
       // renders into <img src> via URL.createObjectURL. Without it, Helmet's
       // CSP silently blocks the preview in production (Vite's dev server

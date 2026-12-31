@@ -4,6 +4,7 @@ import { Handle, Position, type NodeProps } from "@xyflow/react";
 import { Icon } from "../../../../shared/components/Icon";
 import { ACTION_ICONS, getActionPreview } from "../../lib/rule-icons";
 import type { ActionNodeData } from "../useWorkflowNodes";
+import { Hint } from "../../../../shared/ui/hint";
 
 function getBorderClass(
   selected: boolean | undefined,
@@ -83,12 +84,11 @@ function ActionNodeComponent({ data, selected }: NodeProps) {
             <Icon name="warning" size={14} className="ms-auto text-warning" />
           )}
           {!isConfigured && !validationState && (
-            <span
+            <Hint text={t("workflow.status.notConfigured")}><span
               role="img"
               aria-label={t("workflow.status.notConfigured")}
               className="ms-auto flex h-2 w-2 rounded-full bg-warning/60"
-              title={t("workflow.status.notConfigured")}
-            />
+            /></Hint>
           )}
         </div>
         <p className="text-sm font-medium text-text">{label}</p>
@@ -98,13 +98,12 @@ function ActionNodeComponent({ data, selected }: NodeProps) {
           </p>
         )}
       </div>
-      <Handle
+      <Hint text={t("nodes.nextStep")}><Handle
         id="source"
         type="source"
         position={Position.Right}
-        title={t("nodes.nextStep")}
         className="h-4! w-4! border-2! border-secondary/50! bg-surface-high! after:absolute after:-inset-3.5 after:rounded-full after:content-['']"
-      />
+      /></Hint>
     </>
   );
 }

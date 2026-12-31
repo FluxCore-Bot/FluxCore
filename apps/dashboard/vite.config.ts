@@ -22,6 +22,9 @@ export default defineConfig({
   build: {
     outDir: resolve(__dirname, "dist/client"),
     emptyOutDir: true,
+    // Small files are put inside the CSS as data: addresses, which the
+    // production security policy does not accept for fonts.
+    assetsInlineLimit: (file) => (/\.woff2?$/.test(file) ? false : undefined),
     rollupOptions: {
       output: {
         // Split large third-party libraries into their own long-lived,

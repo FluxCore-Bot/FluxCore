@@ -2,6 +2,7 @@ import { memo } from "react";
 import { useTranslation } from "react-i18next";
 import { Handle, Position, type NodeProps } from "@xyflow/react";
 import { Icon } from "../../../../shared/components/Icon";
+import { Hint } from "../../../../shared/ui/hint";
 
 export interface ConditionNodeData {
   index: number;
@@ -98,12 +99,11 @@ function ConditionNodeComponent({ data, selected }: NodeProps) {
           </span>
           <ValidationBadge state={validationState} />
           {!isConfigured && (
-            <span
+            <Hint text={t("workflow.status.notConfigured")}><span
               role="img"
               aria-label={t("workflow.status.notConfigured")}
               className="ms-auto flex h-2 w-2 rounded-full bg-warning/60"
-              title={t("workflow.status.notConfigured")}
-            />
+            /></Hint>
           )}
         </div>
         <p className="text-sm font-medium text-text">{label}</p>
@@ -114,23 +114,21 @@ function ConditionNodeComponent({ data, selected }: NodeProps) {
         )}
       </div>
       {/* Yes/Then branch */}
-      <Handle
+      <Hint text={t("nodes.yesThen")}><Handle
         type="source"
         position={Position.Right}
         id="then"
-        title={t("nodes.yesThen")}
         className="h-4! w-4! border-2! border-secondary! bg-surface-high! after:absolute after:-inset-2.5 after:rounded-full after:content-['']"
         style={{ top: "30%" }}
-      />
+      /></Hint>
       {/* No/Else branch */}
-      <Handle
+      <Hint text={t("nodes.noElse")}><Handle
         type="source"
         position={Position.Right}
         id="else"
-        title={t("nodes.noElse")}
         className="h-4! w-4! border-2! border-danger! bg-surface-high! after:absolute after:-inset-2.5 after:rounded-full after:content-['']"
         style={{ top: "70%" }}
-      />
+      /></Hint>
     </>
   );
 }

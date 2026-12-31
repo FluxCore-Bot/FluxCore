@@ -24,6 +24,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "../../../shared/ui/select";
+import { formatDateTime, formatNumber } from "../../../shared/lib/format";
 
 const PAGE_SIZE = 25;
 
@@ -96,7 +97,7 @@ export function EventLogBrowser() {
         <h2 className="text-lg font-semibold font-display">{t("events.title")}</h2>
         {data && (
           <Badge variant="outline" className="ms-auto text-xs font-mono">
-            {t("events.filter.entries", { count: data.total.toLocaleString() })}
+            {t("events.filter.entries", { count: formatNumber(data.total) })}
           </Badge>
         )}
       </div>
@@ -164,7 +165,7 @@ export function EventLogBrowser() {
                 {data.entries.map((entry) => (
                   <TableRow key={entry.id}>
                     <TableCell className="text-xs font-mono text-text-muted whitespace-nowrap">
-                      {new Date(entry.createdAt).toLocaleString()}
+                      {formatDateTime(entry.createdAt)}
                     </TableCell>
                     <TableCell>
                       <Badge
@@ -201,7 +202,7 @@ export function EventLogBrowser() {
           {/* Pagination */}
           <div className="flex flex-col gap-2 text-sm text-text-muted sm:flex-row sm:items-center sm:justify-between">
             <span className="text-xs sm:text-sm">
-              {t("events.pagination.page", { page, total: totalPages, count: data.total.toLocaleString() })}
+              {t("events.pagination.page", { page, total: totalPages, count: formatNumber(data.total) })}
             </span>
             <div className="flex gap-1">
               <Button

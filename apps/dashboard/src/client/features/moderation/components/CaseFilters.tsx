@@ -1,7 +1,6 @@
-import { useId } from "react";
 import { useTranslation } from "react-i18next";
 import { Button } from "../../../shared/ui/button";
-import { Input } from "../../../shared/ui/input";
+import { DatePicker } from "../../../shared/ui/date-picker";
 import {
   Select,
   SelectContent,
@@ -55,13 +54,15 @@ export function CaseFilters({ guildId, search, onChange, onClear }: CaseFiltersP
           ))}
         </SelectContent>
       </Select>
-      <DateField
+      <DatePicker
+        className="pointer-coarse:h-11 sm:w-48"
         label={t("filter.from")}
         value={search.from}
         max={search.to}
         onChange={(from) => onChange({ from })}
       />
-      <DateField
+      <DatePicker
+        className="pointer-coarse:h-11 sm:w-48"
         label={t("filter.to")}
         value={search.to}
         min={search.from}
@@ -72,34 +73,6 @@ export function CaseFilters({ guildId, search, onChange, onClear }: CaseFiltersP
           {t("filter.clear")}
         </Button>
       )}
-    </div>
-  );
-}
-
-interface DateFieldProps {
-  label: string;
-  value: string | undefined;
-  min?: string;
-  max?: string;
-  onChange: (value: string | undefined) => void;
-}
-
-function DateField({ label, value, min, max, onChange }: DateFieldProps) {
-  const id = useId();
-  return (
-    <div className="flex flex-1 items-center gap-2 sm:flex-none">
-      <label htmlFor={id} className="text-sm whitespace-nowrap text-text-muted">
-        {label}
-      </label>
-      <Input
-        id={id}
-        type="date"
-        value={value ?? ""}
-        min={min}
-        max={max}
-        onChange={(e) => onChange(e.target.value || undefined)}
-        className="w-auto min-w-0 flex-1 scheme-dark pointer-coarse:h-11"
-      />
     </div>
   );
 }
