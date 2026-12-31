@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Kanal, in dem Ticket-Transkripte beim Schliessen gespeichert werden.",
     "maxTicketsPerUser": "Max. Tickets pro Benutzer",
     "maxTicketsPerUserDesc": "Maximale Anzahl offener Tickets pro Benutzer.",
-    "closeConfirmation": "Schliessbestaetigung",
-    "closeConfirmationDesc": "Bestaetigung vor dem Schliessen eines Tickets erfordern.",
     "dmTranscript": "DM-Transkript",
     "dmTranscriptDesc": "Dem Ticket-Ersteller eine Kopie des Transkripts per DM senden.",
     "staffRolesPlaceholder": "Team-Rollen",
-    "namingFormatHint": "Variablen: {number} (mit Nullen aufgefüllt), {username}"
+    "namingFormatHint": "Variablen: {number} (mit Nullen aufgefüllt), {username}",
+    "autoClose": "Automatisch schließen nach (Stunden)",
+    "autoCloseDesc": "Schließt ein Ticket, in dem so lange niemand geschrieben hat. 0 schaltet das aus."
   },
   "actions": {
     "claim": "Uebernehmen",

@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Kênh nơi transcript phiếu được lưu khi đóng.",
     "maxTicketsPerUser": "Số Phiếu Tối Đa Mỗi Người",
     "maxTicketsPerUserDesc": "Số lượng phiếu đang mở tối đa mà một người dùng có thể có.",
-    "closeConfirmation": "Xác Nhận Đóng",
-    "closeConfirmationDesc": "Yêu cầu xác nhận trước khi đóng phiếu.",
     "dmTranscript": "DM Transcript",
     "dmTranscriptDesc": "Gửi bản sao transcript cho người tạo phiếu qua DM.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Tự động đóng sau (giờ)",
+    "autoCloseDesc": "Đóng phiếu không có ai viết trong khoảng thời gian này. 0 để tắt."
   },
   "actions": {
     "claim": "Nhận",

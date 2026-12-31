@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "แชนเนลที่บันทึกการสนทนาเมื่อปิดตั๋ว",
     "maxTicketsPerUser": "ตั๋วสูงสุดต่อผู้ใช้",
     "maxTicketsPerUserDesc": "จำนวนตั๋วที่เปิดได้สูงสุดต่อผู้ใช้",
-    "closeConfirmation": "ยืนยันการปิด",
-    "closeConfirmationDesc": "ต้องยืนยันก่อนปิดตั๋ว",
     "dmTranscript": "ส่งบันทึกทาง DM",
     "dmTranscriptDesc": "ส่งสำเนาบันทึกการสนทนาถึงผู้สร้างตั๋วทาง DM",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "ปิดอัตโนมัติหลังจาก (ชั่วโมง)",
+    "autoCloseDesc": "ปิดตั๋วที่ไม่มีใครเขียนนานเท่านี้ ใส่ 0 เพื่อปิดการทำงานนี้"
   },
   "actions": {
     "claim": "รับ",

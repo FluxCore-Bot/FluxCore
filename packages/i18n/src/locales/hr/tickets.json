@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Kanal u koji se spremaju prijepisi tiketa pri zatvaranju.",
     "maxTicketsPerUser": "Maks. tiketa po korisniku",
     "maxTicketsPerUserDesc": "Maksimalan broj otvorenih tiketa koje jedan korisnik moze imati.",
-    "closeConfirmation": "Potvrda zatvaranja",
-    "closeConfirmationDesc": "Zahtijevajte potvrdu prije zatvaranja tiketa.",
     "dmTranscript": "Prijepis privatnom porukom",
     "dmTranscriptDesc": "Posaljite kopiju prijepisa autoru tiketa putem privatne poruke.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Automatski zatvori nakon (sati)",
+    "autoCloseDesc": "Zatvara tiket u koji nitko nije pisao toliko dugo. 0 to isključuje."
   },
   "actions": {
     "claim": "Preuzmi",

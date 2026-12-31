@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Kanal, kjer so shranjeni prepisi vstopnic ob zaprtju.",
     "maxTicketsPerUser": "Maks vstopnic na uporabnika",
     "maxTicketsPerUserDesc": "Največje število odprtih vstopnic, ki jih ima lahko en uporabnik.",
-    "closeConfirmation": "Potrditev zaprtja",
-    "closeConfirmationDesc": "Zahtevajte potrditev pred zaprtjem vstopnice.",
     "dmTranscript": "DM prepis",
     "dmTranscriptDesc": "Pošljite kopijo prepisa ustvarjalcu vstopnice prek DM.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Samodejno zapri po (urah)",
+    "autoCloseDesc": "Zapre zahtevek, v katerega tako dolgo ni nihče pisal. 0 to izklopi."
   },
   "actions": {
     "claim": "Prevzemi",

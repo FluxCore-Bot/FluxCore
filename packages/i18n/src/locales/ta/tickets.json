@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "டிக்கெட் மூடும்போது டிரான்ஸ்கிரிப்ட்கள் சேமிக்கப்படும் சேனல்.",
     "maxTicketsPerUser": "பயனருக்கு அதிகபட்ச டிக்கெட்கள்",
     "maxTicketsPerUserDesc": "ஒரு பயனர் வைத்திருக்கக்கூடிய திறந்த டிக்கெட்களின் அதிகபட்ச எண்ணிக்கை.",
-    "closeConfirmation": "மூடல் உறுதிப்படுத்தல்",
-    "closeConfirmationDesc": "டிக்கெட் மூடுவதற்கு முன் உறுதிப்படுத்தல் தேவைப்படும்.",
     "dmTranscript": "DM டிரான்ஸ்கிரிப்ட்",
     "dmTranscriptDesc": "டிக்கெட் உருவாக்கியவருக்கு DM மூலம் டிரான்ஸ்கிரிப்டின் நகல் அனுப்பவும்.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "தானாக மூடும் நேரம் (மணிநேரம்)",
+    "autoCloseDesc": "இவ்வளவு நேரம் யாரும் எழுதாத டிக்கெட்டை மூடும். 0 இதை நிறுத்தும்."
   },
   "actions": {
     "claim": "கோரு",

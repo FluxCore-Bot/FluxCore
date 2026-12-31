@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Salon ou les transcriptions de tickets sont enregistrees a la fermeture.",
     "maxTicketsPerUser": "Tickets maximum par utilisateur",
     "maxTicketsPerUserDesc": "Nombre maximum de tickets ouverts qu'un seul utilisateur peut avoir.",
-    "closeConfirmation": "Confirmation de fermeture",
-    "closeConfirmationDesc": "Exiger une confirmation avant de fermer un ticket.",
     "dmTranscript": "Transcription en MP",
     "dmTranscriptDesc": "Envoyer une copie de la transcription au createur du ticket par MP.",
     "staffRolesPlaceholder": "Rôles du staff",
-    "namingFormatHint": "Variables : {number} (complété par des zéros), {username}"
+    "namingFormatHint": "Variables : {number} (complété par des zéros), {username}",
+    "autoClose": "Fermeture automatique après (heures)",
+    "autoCloseDesc": "Ferme un ticket dans lequel personne n'a écrit pendant cette durée. 0 désactive cette option."
   },
   "actions": {
     "claim": "Prendre en charge",

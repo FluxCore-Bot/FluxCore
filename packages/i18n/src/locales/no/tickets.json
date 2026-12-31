@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Kanal der sakstranskripsjoner lagres ved lukking.",
     "maxTicketsPerUser": "Maks saker per bruker",
     "maxTicketsPerUserDesc": "Maksimalt antall åpne saker en enkelt bruker kan ha.",
-    "closeConfirmation": "Lukkebekreftelse",
-    "closeConfirmationDesc": "Krev bekreftelse før en sak lukkes.",
     "dmTranscript": "DM-transkripsjon",
     "dmTranscriptDesc": "Send en kopi av transkripsjonen til saksoppretter via DM.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Lukk automatisk etter (timer)",
+    "autoCloseDesc": "Lukker en sak ingen har skrevet i på så lenge. 0 slår dette av."
   },
   "actions": {
     "claim": "Tildel",

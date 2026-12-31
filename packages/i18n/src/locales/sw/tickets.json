@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Chaneli ambapo nakala za tiketi zinahifadhiwa zinapofungwa.",
     "maxTicketsPerUser": "Tiketi za Juu kwa Mtumiaji",
     "maxTicketsPerUserDesc": "Idadi ya juu ya tiketi wazi ambazo mtumiaji mmoja anaweza kuwa nazo.",
-    "closeConfirmation": "Uthibitisho wa Kufunga",
-    "closeConfirmationDesc": "Hitaji uthibitisho kabla ya kufunga tiketi.",
     "dmTranscript": "Nakala kwa DM",
     "dmTranscriptDesc": "Tuma nakala ya tiketi kwa muundaji wa tiketi kupitia DM.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Funga kiotomatiki baada ya (saa)",
+    "autoCloseDesc": "Hufunga tiketi ambayo hakuna aliyeandika kwa muda huu. 0 huzima hili."
   },
   "actions": {
     "claim": "Chukua",

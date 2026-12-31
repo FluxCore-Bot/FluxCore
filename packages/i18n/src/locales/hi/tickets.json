@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "वह चैनल जहां बंद होने पर टिकट ट्रांसक्रिप्ट सहेजे जाते हैं।",
     "maxTicketsPerUser": "प्रति उपयोगकर्ता अधिकतम टिकट",
     "maxTicketsPerUserDesc": "एक उपयोगकर्ता के पास अधिकतम खुले टिकटों की संख्या।",
-    "closeConfirmation": "बंद करने की पुष्टि",
-    "closeConfirmationDesc": "टिकट बंद करने से पहले पुष्टि की आवश्यकता रखें।",
     "dmTranscript": "DM ट्रांसक्रिप्ट",
     "dmTranscriptDesc": "टिकट निर्माता को DM के माध्यम से ट्रांसक्रिप्ट की एक प्रति भेजें।",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "इतने घंटे बाद अपने आप बंद करें",
+    "autoCloseDesc": "जिस टिकट में इतनी देर तक किसी ने नहीं लिखा, उसे बंद करता है। 0 इसे बंद रखता है।"
   },
   "actions": {
     "claim": "क्लेम करें",

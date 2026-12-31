@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Kanals, kura tiek saglaabati bilesu transkripti aizverot.",
     "maxTicketsPerUser": "Maks. bilestes lietotajam",
     "maxTicketsPerUserDesc": "Maksimalais atvertu bilesu skaits, ko var but vienam lietotajam.",
-    "closeConfirmation": "Aizverasanas apstiprinajums",
-    "closeConfirmationDesc": "Pieprasit apstiprinajumu pirms biletes aizverassanas.",
     "dmTranscript": "Transkripts privataja zinojuma",
     "dmTranscriptDesc": "Nosutit transkripta kopiju biletes autoram privataa zinojuma.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Automātiski aizvērt pēc (stundām)",
+    "autoCloseDesc": "Aizver pieteikumu, kurā tik ilgi neviens nav rakstījis. 0 to izslēdz."
   },
   "actions": {
     "claim": "Piienemt",

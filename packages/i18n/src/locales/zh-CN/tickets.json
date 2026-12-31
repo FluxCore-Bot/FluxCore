@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "工单关闭时保存记录的频道。",
     "maxTicketsPerUser": "每用户最大工单数",
     "maxTicketsPerUserDesc": "单个用户可拥有的最大开启工单数。",
-    "closeConfirmation": "关闭确认",
-    "closeConfirmationDesc": "关闭工单前需要确认。",
     "dmTranscript": "私信发送记录",
     "dmTranscriptDesc": "通过私信向工单创建者发送记录副本。",
     "staffRolesPlaceholder": "员工身份组",
-    "namingFormatHint": "变量：{number}（补零）、{username}"
+    "namingFormatHint": "变量：{number}（补零）、{username}",
+    "autoClose": "自动关闭时间（小时）",
+    "autoCloseDesc": "关闭在此时间内无人发言的工单。0 表示不启用。"
   },
   "actions": {
     "claim": "认领",

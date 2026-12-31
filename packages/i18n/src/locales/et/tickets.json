@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Kanal, kuhu pileti transkriptid sulgemise korral salvestatakse.",
     "maxTicketsPerUser": "Max pileteid kasutaja kohta",
     "maxTicketsPerUserDesc": "Maksimaalne avatud piletite arv, mida ühel kasutajal saab olla.",
-    "closeConfirmation": "Sulgemise kinnitus",
-    "closeConfirmationDesc": "Nõua kinnitust enne pileti sulgemist.",
     "dmTranscript": "DM transkript",
     "dmTranscriptDesc": "Saada transkripti koopia pileti loojale DM-i teel.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Sulge automaatselt pärast (tundi)",
+    "autoCloseDesc": "Sulgeb pileti, kuhu keegi pole nii kaua kirjutanud. 0 lülitab selle välja."
   },
   "actions": {
     "claim": "Hõiva",

@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Canal on es desen les transcripcions dels tiquets en tancar-los.",
     "maxTicketsPerUser": "Maxim de tiquets per usuari",
     "maxTicketsPerUserDesc": "Nombre maxim de tiquets oberts que un sol usuari pot tenir.",
-    "closeConfirmation": "Confirmació de tancament",
-    "closeConfirmationDesc": "Requereix confirmació abans de tancar un tiquet.",
     "dmTranscript": "Transcripció per DM",
     "dmTranscriptDesc": "Envia una copia de la transcripció al creador del tiquet per DM.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Tancament automàtic després de (hores)",
+    "autoCloseDesc": "Tanca un tiquet on ningú ha escrit durant aquest temps. 0 ho desactiva."
   },
   "actions": {
     "claim": "Reclamar",

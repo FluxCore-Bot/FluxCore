@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Channel where ticket transcripts are saved on close.",
     "maxTicketsPerUser": "Max Tickets per User",
     "maxTicketsPerUserDesc": "Maximum number of open tickets a single user can have.",
-    "closeConfirmation": "Close Confirmation",
-    "closeConfirmationDesc": "Require confirmation before closing a ticket.",
     "dmTranscript": "DM Transcript",
     "dmTranscriptDesc": "Send a copy of the transcript to the ticket creator via DM.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Auto-Close After (hours)",
+    "autoCloseDesc": "Closes a ticket nobody has written in for this long. 0 turns this off."
   },
   "actions": {
     "claim": "Claim",

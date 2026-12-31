@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Canalul unde sunt salvate transcrierile tichetelor la închidere.",
     "maxTicketsPerUser": "Max Tichete per Utilizator",
     "maxTicketsPerUserDesc": "Numărul maxim de tichete deschise pe care un singur utilizator le poate avea.",
-    "closeConfirmation": "Confirmare la Închidere",
-    "closeConfirmationDesc": "Solicită confirmare înainte de a închide un tichet.",
     "dmTranscript": "Transcriere prin MP",
     "dmTranscriptDesc": "Trimite o copie a transcrierii creatorului tichetului prin MP.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Închidere automată după (ore)",
+    "autoCloseDesc": "Închide un tichet în care nu a scris nimeni atât timp. 0 dezactivează opțiunea."
   },
   "actions": {
     "claim": "Revendică",

@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Κανάλι όπου αποθηκεύονται τα αντίγραφα εισιτηρίων κατά το κλείσιμο.",
     "maxTicketsPerUser": "Μέγ. εισιτήρια ανά χρήστη",
     "maxTicketsPerUserDesc": "Μέγιστος αριθμός ανοιχτών εισιτηρίων που μπορεί να έχει ένας χρήστης.",
-    "closeConfirmation": "Επιβεβαίωση κλεισίματος",
-    "closeConfirmationDesc": "Απαίτηση επιβεβαίωσης πριν το κλείσιμο εισιτηρίου.",
     "dmTranscript": "DM αντίγραφο",
     "dmTranscriptDesc": "Αποστολή αντιγράφου του transcript στον δημιουργό εισιτηρίου μέσω DM.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Αυτόματο κλείσιμο μετά από (ώρες)",
+    "autoCloseDesc": "Κλείνει ένα αίτημα στο οποίο δεν έχει γράψει κανείς για τόση ώρα. Το 0 το απενεργοποιεί."
   },
   "actions": {
     "claim": "Ανάληψη",

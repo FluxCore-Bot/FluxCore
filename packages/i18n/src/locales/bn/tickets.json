@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "বন্ধ করার সময় যে চ্যানেলে টিকেট ট্রান্সক্রিপ্ট সংরক্ষণ করা হয়।",
     "maxTicketsPerUser": "প্রতি ব্যবহারকারী সর্বোচ্চ টিকেট",
     "maxTicketsPerUserDesc": "একজন ব্যবহারকারীর সর্বোচ্চ খোলা টিকেট সংখ্যা।",
-    "closeConfirmation": "বন্ধ করার নিশ্চিতকরণ",
-    "closeConfirmationDesc": "টিকেট বন্ধ করার আগে নিশ্চিতকরণ প্রয়োজন।",
     "dmTranscript": "DM ট্রান্সক্রিপ্ট",
     "dmTranscriptDesc": "টিকেট তৈরিকারীকে DM-এ ট্রান্সক্রিপ্টের একটি কপি পাঠান।",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "স্বয়ংক্রিয়ভাবে বন্ধ (ঘণ্টা পরে)",
+    "autoCloseDesc": "এত সময় ধরে কেউ না লিখলে টিকিট বন্ধ করে। 0 দিলে এটি বন্ধ থাকে।"
   },
   "actions": {
     "claim": "ক্লেইম",

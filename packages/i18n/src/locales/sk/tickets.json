@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Channel where ticket transcripts are saved on close.",
     "maxTicketsPerUser": "Max Tickets per User",
     "maxTicketsPerUserDesc": "Maximum number of open tickets a single user can have.",
-    "closeConfirmation": "Close Confirmation",
-    "closeConfirmationDesc": "Require confirmation before closing a ticket.",
     "dmTranscript": "DM Transcript",
     "dmTranscriptDesc": "Send a copy of the transcript to the ticket creator via DM.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Automaticky zatvoriť po (hodinách)",
+    "autoCloseDesc": "Zatvorí tiket, do ktorého tak dlho nikto nenapísal. 0 to vypne."
   },
   "actions": {
     "claim": "Claim",

@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Канал, у який зберігаються транскрипти тікетів при закритті.",
     "maxTicketsPerUser": "Макс. тікетів на користувача",
     "maxTicketsPerUserDesc": "Максимальна кількість відкритих тікетів для одного користувача.",
-    "closeConfirmation": "Підтвердження закриття",
-    "closeConfirmationDesc": "Вимагати підтвердження перед закриттям тікета.",
     "dmTranscript": "Транскрипт в ОП",
     "dmTranscriptDesc": "Надсилати копію транскрипту створювачу тікета через ОП.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Автозакриття через (годин)",
+    "autoCloseDesc": "Закриває тікет, у якому стільки часу ніхто не писав. 0 вимикає це."
   },
   "actions": {
     "claim": "Прийняти",

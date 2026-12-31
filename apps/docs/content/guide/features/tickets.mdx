@@ -221,9 +221,9 @@ twenty rows. Turning to the next page changes both numbers.
 ### Settings tab
 
 The two pickers at the top are applied by the **Save** button at the bottom.
-The two number boxes and the name box are different: they save on every
-keystroke, with no Save press needed and no confirmation shown when they
-succeed. All three show the stored value and nothing else — there is no
+**Auto-Close After (hours)** saves when you leave the box. The other number
+box and the name box save on every keystroke, with no Save press needed and no confirmation shown when they
+succeed. Those two show the stored value and nothing else — there is no
 separate copy of what you typed — so a keystroke that is not saved is not
 kept in the box.
 
@@ -241,7 +241,7 @@ appears, and nothing is saved.
 | **Role** | Despite the bare label, this is the staff-role list, and the box inside it reads *Staff roles*. The roles you pick are granted access to a new ticket channel — view, send, read history, attach files, manage messages — and are the ones allowed to claim. The channel access applies only when the panel category the ticket was opened under carries no staff roles of its own; a category that does carry its own gets those roles on the channel instead, and this list is not applied to that channel at all. Claiming is decided by this list in every case, never by the category's. Leaving this list empty means a ticket opened under a category with no staff roles of its own is visible to its creator and the bot alone, and claiming is open to anyone in the channel. Changing it affects new tickets only; channels already created keep the permissions they were made with. The grey hint under this picker is about transcripts and does not describe it. |
 | **Transcript Channel** | *Channel where ticket transcripts are saved on close.* Pick a standard text channel, or the none option to store transcripts nowhere. When it is set, closing a ticket posts the HTML transcript there and the ticket's row on the Active Tickets tab gains a link to it. When it is not, the transcript is discarded along with the channel. |
 | **Max Tickets per User** | *Maximum number of open tickets a single user can have.* 1 to 25. A member at the limit is refused when they press a panel button. The count includes claimed tickets, not only unclaimed ones. |
-| **Close Confirmation** | The label and its description, *Require confirmation before closing a ticket.*, do not match what the box does: it is a number box, 0 to 720, that sets the auto-close time in hours. A ticket nobody has written in for that long is closed by the bot, transcript included. The bot checks every five minutes. 0, the default, turns this off. |
+| **Auto-Close After (hours)** | 0 to 720. The bot closes a ticket nobody has written in for this long, transcript included, and checks every five minutes. 0, the default, turns this off. This box saves when you leave it or press Enter. |
 | **Name** | The channel-name format for new tickets, 1 to 50 characters, `ticket-{number}` unless you change it. `{number}` becomes the server's running ticket count padded to four digits, so the first ticket is `ticket-0001`; `{username}` becomes the opener's Discord username lowercased with everything but letters and digits stripped out. Only the first occurrence of each is replaced. A format with neither variable gives every ticket the same channel name. |
 | **Save** | Applies the **Role** and **Transcript Channel** pickers, and reports *Ticket settings saved*. It has no effect on the three boxes below them, which have already saved themselves. |
 

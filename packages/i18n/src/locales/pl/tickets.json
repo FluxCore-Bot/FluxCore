@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Kanał, na którym zapisywane są transkrypcje tiketów po zamknięciu.",
     "maxTicketsPerUser": "Maks. tiketów na użytkownika",
     "maxTicketsPerUserDesc": "Maksymalna liczba otwartych tiketów dla jednego użytkownika.",
-    "closeConfirmation": "Potwierdzenie zamknięcia",
-    "closeConfirmationDesc": "Wymagaj potwierdzenia przed zamknięciem tiketu.",
     "dmTranscript": "Transkrypcja w PW",
     "dmTranscriptDesc": "Wyślij kopię transkrypcji twórcy tiketu przez PW.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Automatyczne zamknięcie po (godzinach)",
+    "autoCloseDesc": "Zamyka zgłoszenie, w którym nikt tak długo nie pisał. 0 wyłącza tę opcję."
   },
   "actions": {
     "claim": "Przypisz",

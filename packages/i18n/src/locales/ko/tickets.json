@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "티켓 닫을 때 대화 기록이 저장되는 채널.",
     "maxTicketsPerUser": "사용자당 최대 티켓",
     "maxTicketsPerUserDesc": "한 사용자가 가질 수 있는 최대 열린 티켓 수.",
-    "closeConfirmation": "닫기 확인",
-    "closeConfirmationDesc": "티켓을 닫기 전에 확인을 요구합니다.",
     "dmTranscript": "DM 대화 기록",
     "dmTranscriptDesc": "티켓 작성자에게 DM으로 대화 기록 사본을 보냅니다.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "자동 종료까지의 시간(시간)",
+    "autoCloseDesc": "이 시간 동안 아무도 글을 쓰지 않은 티켓을 닫습니다. 0이면 꺼집니다."
   },
   "actions": {
     "claim": "담당",
