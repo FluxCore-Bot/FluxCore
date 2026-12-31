@@ -10,7 +10,8 @@
     "saving": "Desant...",
     "save": "Desar configuració",
     "saved": "Configuració desada",
-    "maxRulesError": "El màxim de regles ha de ser entre 1 i 100"
+    "maxRulesError": "El màxim de regles ha de ser entre 1 i 100",
+    "logChannelDesc": "FluxCore publica aquí quan falla una regla."
   },
   "notifications": {
     "title": "Preferències de notificació",

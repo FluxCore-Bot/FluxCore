@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Каналът, където се запазват транскриптите на тикетите при затваряне.",
     "maxTicketsPerUser": "Макс. тикети на потребител",
     "maxTicketsPerUserDesc": "Максималният брой отворени тикети, които един потребител може да има.",
-    "closeConfirmation": "Потвърждение за затваряне",
-    "closeConfirmationDesc": "Изисквайте потвърждение преди затваряне на тикет.",
     "dmTranscript": "DM транскрипт",
     "dmTranscriptDesc": "Изпращайте копие на транскрипта на създателя на тикета чрез DM.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Автоматично затваряне след (часове)",
+    "autoCloseDesc": "Затваря билет, в който никой не е писал толкова дълго. 0 изключва това."
   },
   "actions": {
     "claim": "Поеми",

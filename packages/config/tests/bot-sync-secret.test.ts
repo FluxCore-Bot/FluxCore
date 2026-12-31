@@ -8,10 +8,21 @@ describe("BOT_SYNC_SECRET", () => {
     delete process.env.BOT_SYNC_SECRET;
   });
 
-  it("auto-generates in development", async () => {
+  it("derives one in development", async () => {
     process.env.NODE_ENV = "development";
     const { config } = await import("../src/index");
     expect(config.botSyncSecret).toMatch(/^[0-9a-f]{64}$/);
+  });
+
+  it("gives the bot and the dashboard the same secret in development", async () => {
+    process.env.NODE_ENV = "development";
+    const first = (await import("../src/index")).config.botSyncSecret;
+    vi.resetModules();
+    expect((await import("../src/index")).config.botSyncSecret).toBe(first);
+
+    vi.resetModules();
+    process.env.DISCORD_TOKEN = "another-bot";
+    expect((await import("../src/index")).config.botSyncSecret).not.toBe(first);
   });
 
   it("throws in production when unset", async () => {

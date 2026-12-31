@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Sveicinasanas konfiguracija saglabata",
     "saveFailed": "Neizdevas saglabar konfiguraciju",
-    "testSent": "Testa zinojums tiks nosutits uz <#{{channelId}}>",
+    "testSent": "Testa zinojums nosutits",
     "testFailed": "Neizdevas nosutit testa zinojumu"
   },
   "defaults": {

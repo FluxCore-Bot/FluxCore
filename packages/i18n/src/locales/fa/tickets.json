@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "کانالی که رونوشت تیکت‌ها هنگام بسته شدن ذخیره می‌شود.",
     "maxTicketsPerUser": "حداکثر تیکت برای هر کاربر",
     "maxTicketsPerUserDesc": "حداکثر تعداد تیکت‌های باز که یک کاربر می‌تواند داشته باشد.",
-    "closeConfirmation": "تأیید بستن",
-    "closeConfirmationDesc": "نیاز به تأیید قبل از بستن تیکت.",
     "dmTranscript": "رونوشت با پیام خصوصی",
     "dmTranscriptDesc": "ارسال نسخه‌ای از رونوشت به سازنده تیکت از طریق پیام خصوصی.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "بستن خودکار پس از (ساعت)",
+    "autoCloseDesc": "تیکتی را که این مدت کسی در آن ننوشته می‌بندد. عدد 0 آن را خاموش می‌کند."
   },
   "actions": {
     "claim": "دست گرفتن",

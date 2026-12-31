@@ -36,5 +36,15 @@
   },
   "csrf": {
     "invalidToken": "Neispravan ili nedostajuci CSRF token"
+  },
+  "bot": {
+    "unreachable": "Bot nije odgovorio. Provjerite Discord pa pokušajte ponovo.",
+    "notFound": "Ovo više ne postoji.",
+    "channelMissing": "Kanal više ne postoji ili nije tekstualni.",
+    "cannotPost": "FluxCore ne smije objavljivati u tom kanalu.",
+    "messageMissing": "Objavljena poruka nije pronađena. Objavite je ponovo.",
+    "nothingToSend": "Još nema ničega za slanje.",
+    "notAllowedNow": "Ovo je već učinjeno ili trenutačno nije moguće.",
+    "failed": "Discord to nije mogao dovršiti. Pokušajte ponovo."
   }
 }

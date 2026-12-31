@@ -1,11 +1,31 @@
 import type { Event } from "@fluxcore/types";
-import type { GuildMember, PartialGuildMember } from "discord.js";
+import { AuditLogEvent, type Guild, type GuildMember, type PartialGuildMember } from "discord.js";
 import { getLogConfig } from "@fluxcore/systems/logging/config";
 import { createLogEntry } from "@fluxcore/systems/logging/persistence";
 import { sendLogEmbed } from "@fluxcore/systems/logging/sender";
 import { formatMemberLeave } from "@fluxcore/systems/logging/formatter";
 import { getWelcomeConfig } from "@fluxcore/systems/welcome/config";
 import { deliverWelcomeMessage } from "@fluxcore/systems/welcome/send";
+
+/** How recent an audit log entry must be to explain a departure just now. */
+const KICK_WINDOW_MS = 10_000;
+
+/** Discord reports a kick as a member leaving; only the audit log tells them apart. */
+async function findKick(
+  guild: Guild,
+  userId: string,
+): Promise<{ executorId: string | null; reason: string | null } | null> {
+  try {
+    const logs = await guild.fetchAuditLogs({ type: AuditLogEvent.MemberKick, limit: 5 });
+    const entry = logs.entries.find(
+      (e) => e.targetId === userId && Date.now() - e.createdTimestamp < KICK_WINDOW_MS,
+    );
+    return entry ? { executorId: entry.executorId, reason: entry.reason } : null;
+  } catch {
+    // The bot may not be allowed to read the audit log.
+    return null;
+  }
+}
 
 const event: Event<"guildMemberRemove"> = {
   name: "guildMemberRemove",
@@ -14,7 +34,14 @@ const event: Event<"guildMemberRemove"> = {
     if (!member.user.bot) {
       const config = await getLogConfig(member.guild.id, "member");
       if (config?.enabled) {
+        const kick = await findKick(member.guild, member.id);
         const embed = formatMemberLeave(member as GuildMember);
+        if (kick) {
+          embed.setTitle("Member Kicked").addFields(
+            { name: "Kicked by", value: kick.executorId ? `<@${kick.executorId}>` : "Unknown", inline: true },
+            { name: "Reason", value: kick.reason?.slice(0, 1024) || "No reason provided" },
+          );
+        }
         await sendLogEmbed(member.guild, config.channelId, embed);
 
         const roles = member.roles.cache
@@ -24,12 +51,14 @@ const event: Event<"guildMemberRemove"> = {
         await createLogEntry({
           guildId: member.guild.id,
           category: "member",
-          eventType: "memberLeave",
+          eventType: kick ? "memberKick" : "memberLeave",
           targetId: member.id,
+          executorId: kick?.executorId ?? undefined,
           content: {
             tag: member.user.tag,
             roles,
             memberCount: member.guild.memberCount,
+            ...(kick?.reason && { reason: kick.reason }),
           },
         });
       }

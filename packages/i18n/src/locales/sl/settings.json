@@ -10,7 +10,8 @@
     "saving": "Shranjevanje...",
     "save": "Shrani nastavitve",
     "saved": "Nastavitve shranjene",
-    "maxRulesError": "Največje število pravil mora biti med 1 in 100"
+    "maxRulesError": "Največje število pravil mora biti med 1 in 100",
+    "logChannelDesc": "FluxCore objavi tukaj, ko pravilo spodleti."
   },
   "notifications": {
     "title": "Nastavitve obvestil",

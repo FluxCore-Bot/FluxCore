@@ -77,7 +77,6 @@ export function WarningsPage() {
   const [newAction, setNewAction] = useState("timeout");
   const [newDuration, setNewDuration] = useState("");
   const [thresholdError, setThresholdError] = useState<string | null>(null);
-  const [maxWarningsError, setMaxWarningsError] = useState<string | null>(null);
 
   const totalPages = warningsData ? Math.max(1, Math.ceil(warningsData.total / 10)) : 1;
 
@@ -153,22 +152,6 @@ export function WarningsPage() {
   function handleToggleSetting(key: "dmOnWarn" | "reasonRequired", value: boolean) {
     updateSettings.mutate(
       { [key]: value },
-      {
-        onError: (err) =>
-          toast.error(err instanceof ApiError ? err.message : t("toast.settingFailed")),
-      },
-    );
-  }
-
-  function handleMaxWarningsChange(value: string) {
-    const num = parseInt(value, 10);
-    if (!Number.isFinite(num) || num < 0) {
-      setMaxWarningsError(t("toast.thresholdInvalid"));
-      return;
-    }
-    setMaxWarningsError(null);
-    updateSettings.mutate(
-      { maxWarnings: num },
       {
         onError: (err) =>
           toast.error(err instanceof ApiError ? err.message : t("toast.settingFailed")),
@@ -481,33 +464,6 @@ export function WarningsPage() {
                     checked={settings.reasonRequired}
                     onCheckedChange={(checked) => handleToggleSetting("reasonRequired", checked)}
                   />
-                </div>
-
-                <Separator />
-
-                <div className="flex items-center justify-between">
-                  <div>
-                    <p className="font-medium">{t("settings.maxWarnings")}</p>
-                    <p className="text-sm text-text-muted">
-                      {t("settings.maxWarningsDesc")}
-                    </p>
-                  </div>
-                  <div>
-                    <Input
-                      type="number"
-                      min={0}
-                      value={settings.maxWarnings}
-                      onChange={(e) => handleMaxWarningsChange(e.target.value)}
-                      className="w-24"
-                      aria-invalid={maxWarningsError ? true : undefined}
-                      aria-describedby={maxWarningsError ? "max-warnings-error" : undefined}
-                    />
-                    {maxWarningsError && (
-                      <p id="max-warnings-error" className="mt-1 text-xs text-danger">
-                        {maxWarningsError}
-                      </p>
-                    )}
-                  </div>
                 </div>
               </div>
             ) : (

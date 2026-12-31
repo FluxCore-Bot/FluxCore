@@ -10,7 +10,8 @@
     "saving": "Salvestamine...",
     "save": "Salvesta seaded",
     "saved": "Seaded salvestatud",
-    "maxRulesError": "Maksimaalne reeglite arv peab olema vahemikus 1–100"
+    "maxRulesError": "Maksimaalne reeglite arv peab olema vahemikus 1–100",
+    "logChannelDesc": "FluxCore postitab siia, kui reegel ebaõnnestub."
   },
   "notifications": {
     "title": "Teavituste eelistused",

@@ -10,7 +10,8 @@
     "saving": "Speichern...",
     "save": "Einstellungen speichern",
     "saved": "Einstellungen gespeichert",
-    "maxRulesError": "Die maximale Regelanzahl muss zwischen 1 und 100 liegen"
+    "maxRulesError": "Die maximale Regelanzahl muss zwischen 1 und 100 liegen",
+    "logChannelDesc": "FluxCore schreibt hier, wenn eine Regel fehlschlägt."
   },
   "notifications": {
     "title": "Benachrichtigungseinstellungen",

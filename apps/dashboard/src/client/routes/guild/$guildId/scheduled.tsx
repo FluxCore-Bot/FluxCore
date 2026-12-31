@@ -24,7 +24,7 @@ import {
   VariableBrowser,
   DiscordMessagePreview,
   usePreviewContext,
-  welcomeVariables,
+  scheduledVariables,
 } from "../../../shared/ui/variable-field";
 import {
   Select,
@@ -604,7 +604,7 @@ export function ScheduledMessagesPage() {
                   <div className="mb-1 flex items-center justify-between">
                     <Label htmlFor="msg-content">{t("form.messageContent")}</Label>
                     <VariableBrowser
-                      variables={welcomeVariables}
+                      variables={scheduledVariables}
                       onInsert={(tok) => updateForm({ textContent: form.textContent + tok })}
                     />
                   </div>
@@ -613,7 +613,7 @@ export function ScheduledMessagesPage() {
                     placeholder={t("form.messageContent")}
                     value={form.textContent}
                     onChange={(v) => updateForm({ textContent: v })}
-                    variables={welcomeVariables}
+                    variables={scheduledVariables}
                     multiline
                     rows={5}
                     maxLength={2000}
@@ -632,7 +632,7 @@ export function ScheduledMessagesPage() {
                     placeholder={t("embed.title")}
                     value={form.embedTitle}
                     onChange={(v) => updateForm({ embedTitle: v })}
-                    variables={welcomeVariables}
+                    variables={scheduledVariables}
                   />
                 </div>
                 <div>
@@ -642,7 +642,7 @@ export function ScheduledMessagesPage() {
                     placeholder={t("embed.description")}
                     value={form.embedDescription}
                     onChange={(v) => updateForm({ embedDescription: v })}
-                    variables={welcomeVariables}
+                    variables={scheduledVariables}
                     multiline
                     rows={4}
                   />
@@ -662,7 +662,7 @@ export function ScheduledMessagesPage() {
                       placeholder={t("embed.footer")}
                       value={form.embedFooter}
                       onChange={(v) => updateForm({ embedFooter: v })}
-                      variables={welcomeVariables}
+                      variables={scheduledVariables}
                     />
                   </div>
                 </div>
@@ -674,7 +674,7 @@ export function ScheduledMessagesPage() {
                       placeholder="https://..."
                       value={form.embedThumbnail}
                       onChange={(v) => updateForm({ embedThumbnail: v })}
-                      variables={welcomeVariables}
+                      variables={scheduledVariables}
                     />
                   </div>
                   <div>
@@ -693,7 +693,7 @@ export function ScheduledMessagesPage() {
 
             {/* Live Discord-style preview */}
             <DiscordMessagePreview
-              variables={welcomeVariables}
+              variables={scheduledVariables}
               real={real}
               content={form.messageType === "text" ? form.textContent : undefined}
               embed={

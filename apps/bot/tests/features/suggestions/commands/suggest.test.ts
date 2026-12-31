@@ -29,11 +29,6 @@ vi.mock("@fluxcore/systems/suggestions/persistence", () => ({
   updateSuggestionMessageId: (...args: unknown[]) => mockUpdateSuggestionMessageId(...args),
 }));
 
-vi.mock("@fluxcore/systems/suggestions/constants", () => ({
-  STATUS_COLORS: { pending: 0xffa500, approved: 0x57f287, denied: 0xed4245, implemented: 0x5865f2 },
-  MAX_SUGGESTION_LENGTH: 2000,
-}));
-
 const suggestModule = await import("../../../../src/features/suggestions/commands/suggest.js");
 const command = suggestModule.default;
 
@@ -92,7 +87,6 @@ describe("suggest command", () => {
       guildId: "guild-123",
       enabled: true,
       channelId: "channel-789",
-      reviewChannelId: null,
       dmOnStatusChange: true,
       autoThread: false,
       anonymousMode: false,
@@ -170,7 +164,6 @@ describe("suggest command", () => {
       guildId: "guild-123",
       enabled: true,
       channelId: "channel-789",
-      reviewChannelId: null,
       dmOnStatusChange: true,
       autoThread: true,
       anonymousMode: false,

@@ -10,7 +10,8 @@
     "saving": "Saglabā...",
     "save": "Saglabāt iestatījumus",
     "saved": "Iestatījumi saglabāti",
-    "maxRulesError": "Maksimālajam noteikumu skaitam jābūt no 1 līdz 100"
+    "maxRulesError": "Maksimālajam noteikumu skaitam jābūt no 1 līdz 100",
+    "logChannelDesc": "FluxCore šeit publicē, kad kārtula neizdodas."
   },
   "notifications": {
     "title": "Paziņojumu preferences",

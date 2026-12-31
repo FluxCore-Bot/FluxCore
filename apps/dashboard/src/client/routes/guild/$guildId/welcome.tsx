@@ -2,6 +2,7 @@ import { useState, useEffect, useMemo } from "react";
 import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
+import { toastOutcome } from "../../../shared/lib/toastOutcome";
 import { ApiError } from "../../../shared/lib/client";
 import { PageHeader } from "../../../shared/components/PageHeader";
 import {
@@ -327,8 +328,7 @@ export function WelcomePage() {
 
   function handleTest() {
     testWelcome.mutate(undefined, {
-      onSuccess: (data) =>
-        toast.success(t("toast.testSent", { channelId: data.channelId })),
+      onSuccess: (done) => toastOutcome(t("toast.testSent"), done),
       onError: (err) =>
         toast.error(err instanceof ApiError ? err.message : t("toast.testFailed")),
     });

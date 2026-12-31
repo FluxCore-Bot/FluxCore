@@ -120,8 +120,8 @@ messages closed receives nothing and you are not told.
 Two details worth knowing before you announce prize counts:
 
 - If fewer members entered than there are winner slots, everyone who entered
-  wins — the draw never invents entries. When a giveaway reaches the end of
-  its own timer with no entries at all, the channel gets *Giveaway for
+  wins — the draw never invents entries. When a giveaway ends with no entries
+  at all, the channel gets *Giveaway for
   **prize** ended with no valid entries.*
 - Winners are drawn only from members who were entered when the giveaway
   ended. Nobody can enter afterwards.
@@ -129,24 +129,16 @@ Two details worth knowing before you announce prize counts:
 **`/giveaway reroll`** draws a fresh set of winners from the entrants,
 skipping the winners currently recorded, and replaces the recorded winners
 with the new ones. It edits the ended message, announces the new winners in
-the channel, and replies privately with them. It does not send direct
-messages. With nobody left to draw from it replies *There are no remaining
+the channel, sends each of them a direct message, and replies privately with
+them. With nobody left to draw from it replies *There are no remaining
 eligible entrants to reroll.* and changes nothing. Because each reroll
 replaces the recorded winners, a second reroll skips only the most recent
 set — someone who won an earlier round can be drawn again.
 
-`/giveaway end` draws the winners, replaces the message with the *GIVEAWAY
-ENDED* embed, and removes the button the same way the timer does, and it
-replies privately to you with the winners — or with *No valid entries* when
-nobody entered. It differs from the timer in two ways:
-
-- It never sends winners a direct message. Only a giveaway that runs its
-  full timer messages its winners.
-- When the draw produces no winners, it posts nothing in the channel. The
-  *ended with no valid entries* notice comes only from the timer, so a
-  giveaway you end early with no entries leaves the channel with only the
-  edited *GIVEAWAY ENDED* embed, and your private reply as the sole record
-  of the outcome.
+`/giveaway end` does what the timer does: it draws the winners, replaces the
+message with the *GIVEAWAY ENDED* embed, removes the button, announces the
+result in the channel, and messages each winner. It also replies privately to
+you with the winners, or with *No valid entries* when nobody entered.
 
 ### Where the dashboard page is
 
@@ -204,16 +196,12 @@ dashboard account that created it.
 | **Required Role (Optional)** | A picker over your server's roles, with a *None* choice. Members who do not hold the role you pick are told so privately when they press Enter Giveaway, and are not entered. |
 | **Create Giveaway** | Saves it. A server already holding 25 running giveaways is refused with *Maximum of 25 active giveaways reached*. |
 
-### One difference between ending in Discord and ending in the dashboard
+### Ending and rerolling from the dashboard
 
-Ending or rerolling from the dashboard records the winners and moves the
-giveaway between the Active and Ended tabs, but it does not touch the
-message in Discord: the original giveaway embed stays up with its Enter
-Giveaway button, no winners are announced in the channel, and no winner is
-messaged. Members who press the button then get *This giveaway has already
-ended.* To have the message updated and the winners announced in Discord,
-end or reroll with `/giveaway end` or `/giveaway reroll`, or let the timer
-run out on its own.
+Both buttons do exactly what `/giveaway end` and `/giveaway reroll` do: the
+message in Discord is updated, the winners are announced in the channel and
+each one gets a direct message. If the winners were saved but could not be
+announced, for example because the channel was deleted, the toast says so.
 
 ## Related features
 

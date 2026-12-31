@@ -36,5 +36,15 @@
   },
   "csrf": {
     "invalidToken": "CSRF token baliogabea edo falta da"
+  },
+  "bot": {
+    "unreachable": "Botak ez du erantzun. Begiratu Discord eta saiatu berriro.",
+    "notFound": "Hau ez dago jada.",
+    "channelMissing": "Kanala ez dago jada edo ez da testu-kanala.",
+    "cannotPost": "FluxCorek ez du baimenik kanal horretan argitaratzeko.",
+    "messageMissing": "Ez da aurkitu argitaratutako mezua. Argitaratu berriro.",
+    "nothingToSend": "Oraindik ez dago bidaltzeko ezer.",
+    "notAllowedNow": "Hau eginda dago jada, edo orain ez da posible.",
+    "failed": "Discordek ezin izan du osatu. Saiatu berriro."
   }
 }

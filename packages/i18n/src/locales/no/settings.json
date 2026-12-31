@@ -10,7 +10,8 @@
     "saving": "Lagrer...",
     "save": "Lagre innstillinger",
     "saved": "Innstillinger lagret",
-    "maxRulesError": "Maksimalt antall regler må være mellom 1 og 100"
+    "maxRulesError": "Maksimalt antall regler må være mellom 1 og 100",
+    "logChannelDesc": "FluxCore skriver her når en regel feiler."
   },
   "notifications": {
     "title": "Varselinnstillinger",

@@ -1,92 +1,13 @@
 import {
   SlashCommandBuilder,
   PermissionFlagsBits,
-  EmbedBuilder,
   type ChatInputCommandInteraction,
-  type TextChannel,
-  ChannelType,
 } from "discord.js";
 import type { Command } from "@fluxcore/types";
 import { errorEmbed, successEmbed, checkPermissions, logger } from "@fluxcore/utils";
-import { getSuggestionSettings } from "@fluxcore/systems/suggestions/config";
-import { getSuggestion, updateSuggestionStatus } from "@fluxcore/systems/suggestions/persistence";
-import { STATUS_COLORS, STATUS_LABELS } from "@fluxcore/systems/suggestions/constants";
+import { decideSuggestion } from "@fluxcore/systems/suggestions/decide";
+import { STATUS_LABELS } from "@fluxcore/systems/suggestions/constants";
 import type { SuggestionStatus } from "@fluxcore/systems/suggestions/types";
-
-async function updateSuggestionEmbed(
-  interaction: ChatInputCommandInteraction,
-  suggestionId: number,
-  messageId: string | null,
-  channelId: string | null,
-  status: SuggestionStatus,
-  statusReason: string | null,
-  content: string,
-  userId: string,
-  anonymousMode: boolean,
-  createdAt: Date,
-): Promise<void> {
-  if (!messageId || !channelId) return;
-
-  const channel = interaction.guild?.channels.cache.get(channelId) as TextChannel | undefined;
-  if (!channel || channel.type !== ChannelType.GuildText) return;
-
-  try {
-    const message = await channel.messages.fetch(messageId);
-    const displayName = anonymousMode ? "Anonymous" : `<@${userId}>`;
-
-    const embed = new EmbedBuilder()
-      .setTitle(`Suggestion #${suggestionId}`)
-      .setDescription(content)
-      .setColor(STATUS_COLORS[status] ?? STATUS_COLORS.pending)
-      .setTimestamp(createdAt);
-
-    const footerParts = [`Status: ${STATUS_LABELS[status] ?? status}`];
-    if (statusReason) {
-      footerParts.push(`Reason: ${statusReason}`);
-    }
-    footerParts.push(`By ${anonymousMode ? "Anonymous" : displayName}`);
-    embed.setFooter({ text: footerParts.join(" | ") });
-
-    if (statusReason) {
-      embed.addFields({
-        name: `${STATUS_LABELS[status] ?? status} by ${interaction.user.displayName}`,
-        value: statusReason,
-      });
-    }
-
-    await message.edit({ embeds: [embed] });
-  } catch (error) {
-    logger.error(
-      `Failed to update suggestion embed #${suggestionId}`,
-      error instanceof Error ? error : new Error(String(error)),
-    );
-  }
-}
-
-async function dmSuggestionAuthor(
-  interaction: ChatInputCommandInteraction,
-  userId: string,
-  suggestionId: number,
-  status: SuggestionStatus,
-  reason: string | null,
-  guildName: string,
-): Promise<void> {
-  try {
-    const user = await interaction.client.users.fetch(userId);
-    const embed = new EmbedBuilder()
-      .setTitle("Suggestion Update")
-      .setDescription(
-        `Your suggestion (#${suggestionId}) in **${guildName}** has been **${STATUS_LABELS[status] ?? status}**.` +
-          (reason ? `\n\n**Reason:** ${reason}` : ""),
-      )
-      .setColor(STATUS_COLORS[status] ?? STATUS_COLORS.pending)
-      .setTimestamp();
-
-    await user.send({ embeds: [embed] });
-  } catch {
-    // DMs may be disabled, silently ignore
-  }
-}
 
 const command: Command = {
   data: new SlashCommandBuilder()
@@ -146,16 +67,6 @@ const command: Command = {
     await interaction.deferReply({ ephemeral: true });
 
     try {
-      const settings = await getSuggestionSettings(guildId);
-      const existing = await getSuggestion(suggestionId, guildId);
-
-      if (!existing) {
-        await interaction.editReply({
-          embeds: [errorEmbed("Not Found", `Suggestion #${suggestionId} was not found.`)],
-        });
-        return;
-      }
-
       let newStatus: SuggestionStatus;
       switch (subcommand) {
         case "approve":
@@ -174,45 +85,19 @@ const command: Command = {
           return;
       }
 
-      const updated = await updateSuggestionStatus(
-        suggestionId,
+      const decision = await decideSuggestion(interaction.client, {
+        id: suggestionId,
         guildId,
-        newStatus,
-        interaction.user.id,
-        reason ?? undefined,
-      );
+        status: newStatus,
+        userId: interaction.user.id,
+        reason: reason ?? undefined,
+      });
 
-      if (!updated) {
+      if (!decision) {
         await interaction.editReply({
-          embeds: [errorEmbed("Error", "Failed to update suggestion.")],
+          embeds: [errorEmbed("Not Found", `Suggestion #${suggestionId} was not found.`)],
         });
         return;
-      }
-
-      // Update the embed in the suggestions channel
-      await updateSuggestionEmbed(
-        interaction,
-        suggestionId,
-        existing.messageId,
-        settings.channelId,
-        newStatus,
-        reason,
-        existing.content,
-        existing.userId,
-        settings.anonymousMode,
-        existing.createdAt,
-      );
-
-      // DM the suggestion author if enabled
-      if (settings.dmOnStatusChange) {
-        await dmSuggestionAuthor(
-          interaction,
-          existing.userId,
-          suggestionId,
-          newStatus,
-          reason,
-          interaction.guild?.name ?? "Unknown Server",
-        );
       }
 
       await interaction.editReply({

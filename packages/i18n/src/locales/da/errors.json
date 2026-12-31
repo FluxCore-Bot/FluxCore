@@ -36,5 +36,15 @@
   },
   "csrf": {
     "invalidToken": "Ugyldig eller manglende CSRF-token"
+  },
+  "bot": {
+    "unreachable": "Botten svarede ikke. Tjek Discord, og prøv så igen.",
+    "notFound": "Dette findes ikke længere.",
+    "channelMissing": "Kanalen findes ikke længere eller er ikke en tekstkanal.",
+    "cannotPost": "FluxCore må ikke skrive i den kanal.",
+    "messageMissing": "Den sendte besked blev ikke fundet. Udgiv den igen.",
+    "nothingToSend": "Der er ikke noget at sende endnu.",
+    "notAllowedNow": "Dette er allerede gjort eller er ikke muligt lige nu.",
+    "failed": "Discord kunne ikke fuldføre dette. Prøv igen."
   }
 }

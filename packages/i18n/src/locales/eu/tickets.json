@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Txartelak ixten direnean transkripzioak gordetzen diren kanala.",
     "maxTicketsPerUser": "Erabiltzaileko Gehienezko Txartelak",
     "maxTicketsPerUserDesc": "Erabiltzaile bakar batek eduki dezakeen irekitako txartel kopuru maximoa.",
-    "closeConfirmation": "Itxiera Berrespena",
-    "closeConfirmationDesc": "Txartela ixtean berrespena eskatu.",
     "dmTranscript": "DM Transkripzioa",
     "dmTranscriptDesc": "Bidali transkripzioaren kopia txartel sortzaileari DM bidez.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Itxi automatikoki (ordu) ondoren",
+    "autoCloseDesc": "Hainbeste denboran inork idatzi ez duen tiketa ixten du. 0k desaktibatzen du."
   },
   "actions": {
     "claim": "Erreklamatu",

@@ -10,7 +10,8 @@
     "saving": "Spremanje...",
     "save": "Spremi postavke",
     "saved": "Postavke spremljene",
-    "maxRulesError": "Maksimalan broj pravila mora biti između 1 i 100"
+    "maxRulesError": "Maksimalan broj pravila mora biti između 1 i 100",
+    "logChannelDesc": "FluxCore ovdje objavljuje kada pravilo ne uspije."
   },
   "notifications": {
     "title": "Postavke obavijesti",

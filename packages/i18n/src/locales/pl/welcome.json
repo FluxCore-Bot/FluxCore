@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Konfiguracja powitań zapisana",
     "saveFailed": "Nie udało się zapisać konfiguracji",
-    "testSent": "Wiadomość testowa zostanie wysłana na <#{{channelId}}>",
+    "testSent": "Wiadomość testowa wysłana",
     "testFailed": "Nie udało się wysłać wiadomości testowej"
   },
   "defaults": {

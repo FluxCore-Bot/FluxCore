@@ -93,7 +93,11 @@ export function SettingsForm() {
             allowNone
             noneLabel={t("actionSystem.noLogChannel")}
             placeholder={t("actionSystem.noLogChannel")}
+            describedBy="settings-log-channel-desc"
           />
+          <p id="settings-log-channel-desc" className="mt-1 text-xs text-text-muted">
+            {t("actionSystem.logChannelDesc")}
+          </p>
         </div>
 
         <div className="flex items-center gap-3">

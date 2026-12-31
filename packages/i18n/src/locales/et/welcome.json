@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Tervitusseadistus salvestatud",
     "saveFailed": "Seadistuse salvestamine ebaõnnestus",
-    "testSent": "Testisõnum saadetakse kanalile <#{{channelId}}>",
+    "testSent": "Testisõnum saadetud",
     "testFailed": "Testisõnumi saatmine ebaõnnestus"
   },
   "defaults": {

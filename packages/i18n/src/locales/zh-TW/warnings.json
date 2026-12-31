@@ -65,9 +65,7 @@
     "dmOnWarn": "警告時傳送私訊",
     "dmOnWarnDesc": "使用者收到警告時向其傳送私訊。",
     "requireReason": "必須填寫原因",
-    "requireReasonDesc": "管理員發出警告時必須提供原因。",
-    "maxWarnings": "最大警告數",
-    "maxWarningsDesc": "每位使用者的最大警告數（0 = 無限制）。"
+    "requireReasonDesc": "管理員發出警告時必須提供原因。"
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",

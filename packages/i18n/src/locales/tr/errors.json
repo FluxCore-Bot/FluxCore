@@ -36,5 +36,15 @@
   },
   "csrf": {
     "invalidToken": "Geçersiz veya eksik CSRF token"
+  },
+  "bot": {
+    "unreachable": "Bot yanıt vermedi. Discord'u kontrol edip tekrar deneyin.",
+    "notFound": "Bu artık mevcut değil.",
+    "channelMissing": "Kanal artık yok veya bir metin kanalı değil.",
+    "cannotPost": "FluxCore'un o kanala mesaj gönderme izni yok.",
+    "messageMissing": "Gönderilen mesaj bulunamadı. Yeniden yayınlayın.",
+    "nothingToSend": "Henüz gönderilecek bir şey yok.",
+    "notAllowedNow": "Bu zaten yapıldı veya şu anda mümkün değil.",
+    "failed": "Discord bunu tamamlayamadı. Tekrar deneyin."
   }
 }

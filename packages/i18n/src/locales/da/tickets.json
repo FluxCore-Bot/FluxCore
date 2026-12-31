@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Kanal, hvor sagstransskriptioner gemmes ved lukning.",
     "maxTicketsPerUser": "Maks. sager per bruger",
     "maxTicketsPerUserDesc": "Maksimalt antal åbne sager en enkelt bruger kan have.",
-    "closeConfirmation": "Lukningsbekræftelse",
-    "closeConfirmationDesc": "Kræv bekræftelse før lukning af en sag.",
     "dmTranscript": "DM-transskription",
     "dmTranscriptDesc": "Send en kopi af transskriptionen til sagsopretter via DM.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Luk automatisk efter (timer)",
+    "autoCloseDesc": "Lukker en sag, som ingen har skrevet i så længe. 0 slår det fra."
   },
   "actions": {
     "claim": "Tildel",

@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Willkommenskonfiguration gespeichert",
     "saveFailed": "Konfiguration konnte nicht gespeichert werden",
-    "testSent": "Testnachricht wird an <#{{channelId}}> gesendet",
+    "testSent": "Testnachricht gesendet",
     "testFailed": "Testnachricht konnte nicht gesendet werden"
   },
   "defaults": {

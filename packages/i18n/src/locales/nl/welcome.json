@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Welkomstconfiguratie opgeslagen",
     "saveFailed": "Configuratie opslaan mislukt",
-    "testSent": "Testbericht wordt verzonden naar <#{{channelId}}>",
+    "testSent": "Testbericht verzonden",
     "testFailed": "Testbericht versturen mislukt"
   },
   "defaults": {

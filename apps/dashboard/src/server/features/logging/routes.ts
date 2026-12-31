@@ -1,5 +1,6 @@
 import type { FastifyInstance } from "fastify";
 import { requireAuth, requireGuildAdmin, requirePermission } from "../../shared/middleware.js";
+import { notifyCacheInvalidation } from "@fluxcore/systems/actions/persistence";
 import { loadLogConfigs, upsertLogConfig } from "@fluxcore/systems/logging/config";
 import { getLogEntries, cleanOldLogEntries } from "@fluxcore/systems/logging/persistence";
 import { LOG_CATEGORIES, EVENT_TYPES_BY_CATEGORY } from "@fluxcore/systems/logging/constants";
@@ -124,6 +125,7 @@ export function registerLoggingRoutes(app: FastifyInstance): void {
         ignoredRoles: body.ignoredRoles,
         enabledEvents: body.enabledEvents,
       });
+      await notifyCacheInvalidation(guildId, "reloadLogging");
 
       reply.send(config);
     },

@@ -145,3 +145,8 @@ export function isIgnored(
 
   return false;
 }
+
+/** Read this guild's configuration from the database again next time. */
+export function invalidateLogConfigCache(guildId: string): void {
+  configCache.delete(guildId);
+}

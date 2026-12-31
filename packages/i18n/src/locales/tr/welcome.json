@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Hoş geldin yapılandırması kaydedildi",
     "saveFailed": "Yapılandırma kaydedilemedi",
-    "testSent": "Test mesajı <#{{channelId}}> kanalına gönderilecek",
+    "testSent": "Test mesajı gönderildi",
     "testFailed": "Test mesajı gönderilemedi"
   },
   "defaults": {

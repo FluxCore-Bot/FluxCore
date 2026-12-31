@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
+import { toastOutcome } from "../../../shared/lib/toastOutcome";
 import { ApiError } from "../../../shared/lib/client";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
 import { EmptyState } from "../../../shared/components/EmptyState";
@@ -134,7 +135,7 @@ export function TicketsPage() {
 
   function handleSendPanel(panelId: number) {
     sendPanel.mutate(panelId, {
-      onSuccess: () => toast.success(t("toast.panelDeployed")),
+      onSuccess: (done) => toastOutcome(t("toast.panelDeployed"), done),
       onError: (err) =>
         toast.error(err instanceof ApiError ? err.message : t("toast.panelDeployFailed")),
     });
@@ -528,17 +529,31 @@ export function TicketsPage() {
 
                 <div className="flex items-center justify-between">
                   <div>
-                    <p className="font-medium">{t("settings.closeConfirmation")}</p>
-                    <p className="text-sm text-text-muted">
-                      {t("settings.closeConfirmationDesc")}
+                    <Label htmlFor="ticket-auto-close" className="mb-0 text-base font-medium">
+                      {t("settings.autoClose")}
+                    </Label>
+                    <p id="ticket-auto-close-desc" className="text-sm text-text-muted">
+                      {t("settings.autoCloseDesc")}
                     </p>
                   </div>
                   <Input
+                    // Saved on leaving the field: closing deletes channels, so
+                    // typing "24" must not pass through "2".
+                    key={settings.autoCloseHours}
+                    id="ticket-auto-close"
+                    aria-describedby="ticket-auto-close-desc"
                     type="number"
                     min={0}
                     max={720}
-                    value={settings.autoCloseHours}
-                    onChange={(e) => handleNumberSetting("autoCloseHours", e.target.value)}
+                    defaultValue={settings.autoCloseHours}
+                    onBlur={(e) => {
+                      if (e.target.value !== String(settings.autoCloseHours)) {
+                        handleNumberSetting("autoCloseHours", e.target.value);
+                      }
+                    }}
+                    onKeyDown={(e) => {
+                      if (e.key === "Enter") e.currentTarget.blur();
+                    }}
                     className="w-24"
                   />
                 </div>

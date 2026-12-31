@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Välkomstkonfiguration sparad",
     "saveFailed": "Misslyckades med att spara konfiguration",
-    "testSent": "Testmeddelande skickas till <#{{channelId}}>",
+    "testSent": "Testmeddelande skickat",
     "testFailed": "Misslyckades med att skicka testmeddelande"
   },
   "defaults": {

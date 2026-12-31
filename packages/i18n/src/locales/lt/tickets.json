@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Kanalas, kuriame issaugomi bilietu transkriptai uzdarant.",
     "maxTicketsPerUser": "Maks. bilietu naudotojui",
     "maxTicketsPerUserDesc": "Maksimalus atviriu bilietu skaicius, kuri gali tureti vienas naudotojas.",
-    "closeConfirmation": "Uzdarymo patvirtinimas",
-    "closeConfirmationDesc": "Reikalauti patvirtinimo pries uzdarant bilieta.",
     "dmTranscript": "Transkriptas privatia zinute",
     "dmTranscriptDesc": "Siusti transkripto kopija bilieto autoriui privatia zinute.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Automatiškai uždaryti po (valandų)",
+    "autoCloseDesc": "Uždaro užklausą, kurioje tiek laiko niekas nerašė. 0 tai išjungia."
   },
   "actions": {
     "claim": "Paimti",

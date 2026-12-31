@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Canal onde se gardan as transcricións dos tickets ao pecharse.",
     "maxTicketsPerUser": "Máx. Tickets por Usuario",
     "maxTicketsPerUserDesc": "Número máximo de tickets abertos que pode ter un único usuario.",
-    "closeConfirmation": "Confirmación de Peche",
-    "closeConfirmationDesc": "Requirir confirmación antes de pechar un ticket.",
     "dmTranscript": "Transcrición por DM",
     "dmTranscriptDesc": "Enviar unha copia da transcrición ao creador do ticket por DM.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Peche automático tras (horas)",
+    "autoCloseDesc": "Pecha un tícket no que ninguén escribiu durante este tempo. 0 desactívao."
   },
   "actions": {
     "claim": "Reclamar",

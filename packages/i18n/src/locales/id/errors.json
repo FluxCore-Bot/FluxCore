@@ -36,5 +36,15 @@
   },
   "csrf": {
     "invalidToken": "Token CSRF tidak valid atau tidak ditemukan"
+  },
+  "bot": {
+    "unreachable": "Bot tidak menjawab. Periksa Discord, lalu coba lagi.",
+    "notFound": "Ini sudah tidak ada.",
+    "channelMissing": "Saluran sudah tidak ada atau bukan saluran teks.",
+    "cannotPost": "FluxCore tidak diizinkan memposting di saluran itu.",
+    "messageMissing": "Pesan yang diposting tidak ditemukan. Terapkan lagi.",
+    "nothingToSend": "Belum ada yang bisa dikirim.",
+    "notAllowedNow": "Ini sudah dilakukan, atau tidak memungkinkan saat ini.",
+    "failed": "Discord tidak dapat menyelesaikan ini. Coba lagi."
   }
 }

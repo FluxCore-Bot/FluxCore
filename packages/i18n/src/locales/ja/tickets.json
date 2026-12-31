@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "チケットクローズ時にトランスクリプトが保存されるチャンネル。",
     "maxTicketsPerUser": "ユーザーあたりの最大チケット数",
     "maxTicketsPerUserDesc": "1人のユーザーが持てるオープンチケットの最大数。",
-    "closeConfirmation": "クローズ確認",
-    "closeConfirmationDesc": "チケットをクローズする前に確認を求めます。",
     "dmTranscript": "DMトランスクリプト",
     "dmTranscriptDesc": "チケット作成者にDMでトランスクリプトのコピーを送信します。",
     "staffRolesPlaceholder": "スタッフロール",
-    "namingFormatHint": "変数: {number}（ゼロ埋め）、{username}"
+    "namingFormatHint": "変数: {number}（ゼロ埋め）、{username}",
+    "autoClose": "自動で閉じるまでの時間（時間）",
+    "autoCloseDesc": "この時間、誰も書き込んでいないチケットを閉じます。0で無効になります。"
   },
   "actions": {
     "claim": "対応する",

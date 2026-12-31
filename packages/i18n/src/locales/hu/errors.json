@@ -36,5 +36,15 @@
   },
   "csrf": {
     "invalidToken": "Invalid or missing CSRF token"
+  },
+  "bot": {
+    "unreachable": "A bot nem válaszolt. Nézd meg a Discordot, majd próbáld újra.",
+    "notFound": "Ez már nem létezik.",
+    "channelMissing": "A csatorna már nem létezik, vagy nem szöveges csatorna.",
+    "cannotPost": "A FluxCore nem írhat abba a csatornába.",
+    "messageMissing": "A közzétett üzenet nem található. Tedd közzé újra.",
+    "nothingToSend": "Még nincs mit elküldeni.",
+    "notAllowedNow": "Ez már megtörtént, vagy most nem lehetséges.",
+    "failed": "A Discord nem tudta ezt végrehajtani. Próbáld újra."
   }
 }

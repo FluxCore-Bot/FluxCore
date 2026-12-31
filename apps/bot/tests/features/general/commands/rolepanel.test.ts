@@ -23,21 +23,15 @@ vi.mock("@fluxcore/utils", async (importOriginal) => {
 // Mock persistence
 const mockGetRolePanels = vi.fn().mockResolvedValue([]);
 const mockGetRolePanelByName = vi.fn().mockResolvedValue(null);
-const mockUpdatePanelMessageId = vi.fn().mockResolvedValue(undefined);
 vi.mock("@fluxcore/systems/rolePanel/persistence", () => ({
   getRolePanels: (...args: unknown[]) => mockGetRolePanels(...args),
   getRolePanelByName: (...args: unknown[]) => mockGetRolePanelByName(...args),
-  updatePanelMessageId: (...args: unknown[]) => mockUpdatePanelMessageId(...args),
 }));
 
-// Mock builder
-const mockBuildButtonComponents = vi.fn().mockReturnValue([]);
-const mockBuildDropdownComponent = vi.fn().mockReturnValue({});
-const mockBuildPanelEmbed = vi.fn().mockReturnValue({});
-vi.mock("@fluxcore/systems/rolePanel/builder", () => ({
-  buildButtonComponents: (...args: unknown[]) => mockBuildButtonComponents(...args),
-  buildDropdownComponent: (...args: unknown[]) => mockBuildDropdownComponent(...args),
-  buildPanelEmbed: (...args: unknown[]) => mockBuildPanelEmbed(...args),
+// What gets posted is covered in packages/systems/tests/unit/bridge.
+const mockPublish = vi.fn().mockResolvedValue(undefined);
+vi.mock("@fluxcore/systems/rolePanel/publish", () => ({
+  publishRolePanel: (...args: unknown[]) => mockPublish(...args),
 }));
 
 const rolepanelModule = await import("../../../../src/features/general/commands/rolepanel.js");
@@ -134,9 +128,7 @@ describe("rolepanel command", () => {
 
     expect(interaction.deferReply).toHaveBeenCalledWith({ ephemeral: true });
     expect(mockGetRolePanelByName).toHaveBeenCalledWith("guild-789", "Test Panel");
-    expect(mockBuildPanelEmbed).toHaveBeenCalledWith(panel);
-    expect(mockBuildButtonComponents).toHaveBeenCalledWith(panel);
-    expect(mockUpdatePanelMessageId).toHaveBeenCalledWith(1, "msg-999");
+    expect(mockPublish).toHaveBeenCalledWith(interaction.guild, panel, "channel-123");
     expect(interaction.editReply).toHaveBeenCalled();
   });
 
@@ -203,54 +195,22 @@ describe("rolepanel command", () => {
   it("uses channel override when provided", async () => {
     const panel = createMockPanel();
     mockGetRolePanelByName.mockResolvedValueOnce(panel);
-
-    const overrideChannel = {
-      id: "channel-123",
-      send: vi.fn().mockResolvedValue({ id: "msg-override" }),
-    };
-
-    const interaction = createMockInteraction({ channel: { id: "channel-123" } });
-    // The override channel id matches what's in the guild cache
-    interaction.guild.channels.cache.set("channel-123", overrideChannel as never);
+    const interaction = createMockInteraction({ channel: { id: "channel-456" } });
+    interaction.guild.channels.cache.set("channel-456", { id: "channel-456" } as never);
 
     await command.execute(interaction as never);
 
-    expect(mockUpdatePanelMessageId).toHaveBeenCalledWith(1, "msg-override");
+    expect(mockPublish).toHaveBeenCalledWith(interaction.guild, panel, "channel-456");
   });
 
-  it("sends dropdown panel with dropdown component", async () => {
-    const panel = createMockPanel({ type: "dropdown" });
-    mockGetRolePanelByName.mockResolvedValueOnce(panel);
+  it("does not claim success when Discord refuses the message", async () => {
+    mockGetRolePanelByName.mockResolvedValueOnce(createMockPanel());
+    mockPublish.mockRejectedValueOnce(new Error("Missing Permissions"));
     const interaction = createMockInteraction();
 
     await command.execute(interaction as never);
 
-    expect(mockBuildDropdownComponent).toHaveBeenCalledWith(panel);
-    expect(mockBuildButtonComponents).not.toHaveBeenCalled();
-  });
-
-  it("adds reactions for reaction-type panels", async () => {
-    const panel = createMockPanel({
-      type: "reaction",
-      roles: [
-        { roleId: "role-1", label: "Red", emoji: "red_circle" },
-        { roleId: "role-2", label: "Blue", emoji: "blue_circle" },
-      ],
-    });
-    mockGetRolePanelByName.mockResolvedValueOnce(panel);
-
-    const sentMessage = { id: "msg-react", react: vi.fn() };
-    const mockChannel = {
-      id: "channel-123",
-      send: vi.fn().mockResolvedValue(sentMessage),
-    };
-    const interaction = createMockInteraction();
-    interaction.guild.channels.cache.set("channel-123", mockChannel as never);
-
-    await command.execute(interaction as never);
-
-    expect(sentMessage.react).toHaveBeenCalledTimes(2);
-    expect(sentMessage.react).toHaveBeenCalledWith("red_circle");
-    expect(sentMessage.react).toHaveBeenCalledWith("blue_circle");
+    const [{ embeds }] = interaction.editReply.mock.calls[0];
+    expect(embeds[0].data.title).toBe("Send Failed");
   });
 });

@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Kanaal waar kaartjietranskripsies gestoor word by sluiting.",
     "maxTicketsPerUser": "Maks Kaartjies per Gebruiker",
     "maxTicketsPerUserDesc": "Maksimum aantal oop kaartjies wat 'n enkele gebruiker kan he.",
-    "closeConfirmation": "Sluitbevestiging",
-    "closeConfirmationDesc": "Vereis bevestiging voor die sluiting van 'n kaartjie.",
     "dmTranscript": "DM-transkripsie",
     "dmTranscriptDesc": "Stuur 'n kopie van die transkripsie na die kaartjieskepper via DM.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Sluit outomaties ná (ure)",
+    "autoCloseDesc": "Sluit 'n kaartjie waarin niemand vir so lank geskryf het nie. 0 skakel dit af."
   },
   "actions": {
     "claim": "Eis",

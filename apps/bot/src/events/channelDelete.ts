@@ -8,7 +8,7 @@ import { formatChannelEvent } from "@fluxcore/systems/logging/formatter";
 import { getAntiRaidConfig } from "@fluxcore/systems/antiraid/config";
 import { recordNukeAction } from "@fluxcore/systems/antiraid/tracker";
 import { quarantineExecutor, lockdownGuild } from "@fluxcore/systems/antiraid/actions";
-import { createRaidEvent } from "@fluxcore/systems/antiraid/persistence";
+import { recordRaidEvent } from "@fluxcore/systems/antiraid/alert";
 
 const event: Event<"channelDelete"> = {
   name: "channelDelete",
@@ -36,7 +36,7 @@ const event: Event<"channelDelete"> = {
 
           if (isNuke) {
             await quarantineExecutor(guildChannel.guild, entry.executor.id, "Mass channel deletion detected");
-            await createRaidEvent(guildChannel.guild.id, "nuke_attempt", {
+            await recordRaidEvent(guildChannel.guild, "nuke_attempt", {
               executorId: entry.executor.id,
               action: "quarantine",
               reason: "Mass channel deletion",

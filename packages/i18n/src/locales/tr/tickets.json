@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Talep transkriptlerinin kapanışta kaydedildiği kanal.",
     "maxTicketsPerUser": "Kullanıcı Başına Maksimum Talep",
     "maxTicketsPerUserDesc": "Tek bir kullanıcının sahip olabileceği maksimum açık talep sayısı.",
-    "closeConfirmation": "Kapatma Onayı",
-    "closeConfirmationDesc": "Talebi kapatmadan önce onay isteyin.",
     "dmTranscript": "DM Transkripti",
     "dmTranscriptDesc": "Talep oluşturucuya DM ile transkript kopyası gönderin.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Otomatik kapatma süresi (saat)",
+    "autoCloseDesc": "Bu süre boyunca kimsenin yazmadığı talebi kapatır. 0 bunu kapatır."
   },
   "actions": {
     "claim": "Üstlen",

@@ -65,9 +65,7 @@
     "dmOnWarn": "MP lors d'un avertissement",
     "dmOnWarnDesc": "Envoyer un message prive a l'utilisateur lorsqu'il recoit un avertissement.",
     "requireReason": "Raison obligatoire",
-    "requireReasonDesc": "Les moderateurs doivent fournir une raison lorsqu'ils emettent un avertissement.",
-    "maxWarnings": "Avertissements maximum",
-    "maxWarningsDesc": "Nombre maximum d'avertissements par utilisateur (0 = illimite)."
+    "requireReasonDesc": "Les moderateurs doivent fournir une raison lorsqu'ils emettent un avertissement."
   },
   "noWarningsDesc": "Aucun avertissement n'a encore été émis",
   "confirmDelete": "Voulez-vous vraiment supprimer cet élément ? Cette action est irréversible.",

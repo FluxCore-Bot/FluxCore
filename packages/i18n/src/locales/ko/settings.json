@@ -10,7 +10,8 @@
     "saving": "저장 중...",
     "save": "설정 저장",
     "saved": "설정이 저장되었습니다",
-    "maxRulesError": "최대 규칙 수는 1에서 100 사이여야 합니다"
+    "maxRulesError": "최대 규칙 수는 1에서 100 사이여야 합니다",
+    "logChannelDesc": "규칙이 실패하면 FluxCore가 여기에 게시합니다."
   },
   "notifications": {
     "title": "알림 설정",

@@ -36,5 +36,15 @@
   },
   "csrf": {
     "invalidToken": "Nederigs vai trukstoss CSRF zymeklis"
+  },
+  "bot": {
+    "unreachable": "Bots neatbildēja. Pārbaudiet Discord un mēģiniet vēlreiz.",
+    "notFound": "Tā vairs nav.",
+    "channelMissing": "Kanāla vairs nav vai tas nav teksta kanāls.",
+    "cannotPost": "FluxCore nedrīkst publicēt šajā kanālā.",
+    "messageMissing": "Publicētā ziņa netika atrasta. Publicējiet to vēlreiz.",
+    "nothingToSend": "Vēl nav ko sūtīt.",
+    "notAllowedNow": "Tas jau ir izdarīts vai pašlaik nav iespējams.",
+    "failed": "Discord nevarēja to pabeigt. Mēģiniet vēlreiz."
   }
 }

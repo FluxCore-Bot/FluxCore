@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Usanidi wa karibu umehifadhiwa",
     "saveFailed": "Imeshindwa kuhifadhi usanidi",
-    "testSent": "Ujumbe wa majaribio utatumwa kwa <#{{channelId}}>",
+    "testSent": "Ujumbe wa majaribio umetumwa",
     "testFailed": "Imeshindwa kutuma ujumbe wa majaribio"
   },
   "defaults": {

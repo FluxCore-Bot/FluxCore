@@ -36,5 +36,15 @@
   },
   "csrf": {
     "invalidToken": "טוקן CSRF לא תקין או חסר"
+  },
+  "bot": {
+    "unreachable": "הבוט לא הגיב. יש לבדוק ב-Discord ואז לנסות שוב.",
+    "notFound": "זה כבר לא קיים.",
+    "channelMissing": "הערוץ כבר לא קיים או שאינו ערוץ טקסט.",
+    "cannotPost": "ל-FluxCore אין הרשאה לפרסם בערוץ הזה.",
+    "messageMissing": "ההודעה שפורסמה לא נמצאה. יש לפרסם אותה שוב.",
+    "nothingToSend": "עדיין אין מה לשלוח.",
+    "notAllowedNow": "זה כבר בוצע, או שלא ניתן כרגע.",
+    "failed": "Discord לא הצליח להשלים את זה. יש לנסות שוב."
   }
 }

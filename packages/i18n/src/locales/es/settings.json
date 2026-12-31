@@ -10,7 +10,8 @@
     "saving": "Guardando...",
     "save": "Guardar ajustes",
     "saved": "Ajustes guardados",
-    "maxRulesError": "El máximo de reglas debe estar entre 1 y 100"
+    "maxRulesError": "El máximo de reglas debe estar entre 1 y 100",
+    "logChannelDesc": "FluxCore publica aquí cuando falla una regla."
   },
   "notifications": {
     "title": "Preferencias de notificaciones",

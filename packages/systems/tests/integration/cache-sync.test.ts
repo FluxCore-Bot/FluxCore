@@ -11,6 +11,9 @@
  */
 
 import { describe, it, expect, vi, beforeAll, beforeEach, afterAll } from "vitest";
+import { applyInvalidation } from "../../src/actions/cacheSync.js";
+import { getAntiRaidConfig } from "../../src/antiraid/config.js";
+import { getLogConfig } from "../../src/logging/config.js";
 import { setupTestDatabase, cleanTestData, teardownTestDatabase } from "../helpers/db.js";
 import { createActionRule, createCacheInvalidation } from "../helpers/factories.js";
 import { getPrisma } from "@fluxcore/database";
@@ -156,6 +159,34 @@ describe("Cache invalidation pipeline", () => {
       // Fresh record should still exist
       const remaining = await prisma.actionCacheInvalidation.findMany();
       expect(remaining).toHaveLength(1);
+    });
+  });
+
+  // ─── applyInvalidation() ─────────────────────────────────
+
+  describe("applyInvalidation()", () => {
+    it("makes the bot use security settings saved in the dashboard", async () => {
+      const prisma = getPrisma();
+      await prisma.antiRaidConfig.create({ data: { guildId: GUILD_ID, enabled: true, joinThreshold: 10 } });
+      expect((await getAntiRaidConfig(GUILD_ID)).joinThreshold).toBe(10);
+
+      // The dashboard is another process, so it changes the row, not our cache.
+      await prisma.antiRaidConfig.update({ where: { guildId: GUILD_ID }, data: { joinThreshold: 4 } });
+      expect((await getAntiRaidConfig(GUILD_ID)).joinThreshold).toBe(10);
+
+      await applyInvalidation(GUILD_ID, "reloadAntiRaid");
+      expect((await getAntiRaidConfig(GUILD_ID)).joinThreshold).toBe(4);
+    });
+
+    it("makes the bot use a log channel saved in the dashboard", async () => {
+      expect(await getLogConfig(GUILD_ID, "member")).toBeNull();
+      await getPrisma().logGuildConfig.create({
+        data: { guildId: GUILD_ID, category: "member", channelId: "log-1", enabled: true },
+      });
+      expect(await getLogConfig(GUILD_ID, "member")).toBeNull();
+
+      await applyInvalidation(GUILD_ID, "reloadLogging");
+      expect(await getLogConfig(GUILD_ID, "member")).toMatchObject({ channelId: "log-1", enabled: true });
     });
   });
 });

@@ -1,8 +1,8 @@
 import type { Client, TextChannel } from "discord.js";
 import { logger } from "@fluxcore/utils";
-import { getDueGiveaways, endGiveaway, getPendingGiveaways, setGiveawayMessageId } from "./persistence.js";
-import { selectWinners } from "./winner.js";
-import { buildEndedGiveawayEmbed, buildGiveawayEmbed, buildGiveawayButton } from "./embed.js";
+import { getDueGiveaways, getPendingGiveaways, setGiveawayMessageId } from "./persistence.js";
+import { finishGiveaway } from "./finish.js";
+import { buildGiveawayEmbed, buildGiveawayButton } from "./embed.js";
 import { GIVEAWAY_CHECK_INTERVAL_MS } from "./constants.js";
 
 let schedulerInterval: ReturnType<typeof setInterval> | null = null;
@@ -12,58 +12,7 @@ export async function processEndedGiveaways(client: Client<true>): Promise<void>
 
   for (const giveaway of dueGiveaways) {
     try {
-      const winners = selectWinners(giveaway);
-      const ended = await endGiveaway(giveaway.id, winners);
-
-      // Try to update the giveaway message
-      try {
-        const guild = client.guilds.cache.get(giveaway.guildId);
-        if (!guild) continue;
-
-        const channel = guild.channels.cache.get(giveaway.channelId) as TextChannel | undefined;
-        if (!channel) continue;
-
-        if (giveaway.messageId) {
-          try {
-            const message = await channel.messages.fetch(giveaway.messageId);
-            await message.edit({
-              embeds: [buildEndedGiveawayEmbed(ended)],
-              components: [],
-            });
-          } catch {
-            // Message may have been deleted
-          }
-        }
-
-        // Announce winners in channel
-        if (winners.length > 0) {
-          const winnerMentions = winners.map((id) => `<@${id}>`).join(", ");
-          await channel.send({
-            content: `\uD83C\uDF89 Congratulations ${winnerMentions}! You won **${giveaway.prize}**!`,
-          });
-        } else {
-          await channel.send({
-            content: `\uD83C\uDF89 Giveaway for **${giveaway.prize}** ended with no valid entries.`,
-          });
-        }
-
-        // DM winners
-        for (const winnerId of winners) {
-          try {
-            const user = await client.users.fetch(winnerId);
-            await user.send({
-              content: `\uD83C\uDF89 You won **${giveaway.prize}** in **${guild.name}**! Contact <@${giveaway.hostId}> to claim your prize.`,
-            });
-          } catch {
-            // DMs may be disabled
-          }
-        }
-      } catch (err) {
-        logger.error(
-          `Failed to announce giveaway ${giveaway.id} results`,
-          err instanceof Error ? err : new Error(String(err)),
-        );
-      }
+      await finishGiveaway(client, giveaway);
     } catch (err) {
       logger.error(
         `Failed to process giveaway ${giveaway.id}`,

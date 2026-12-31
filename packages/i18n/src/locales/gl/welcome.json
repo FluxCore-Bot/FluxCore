@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Configuración de benvida gardada",
     "saveFailed": "Non se puido gardar a configuración",
-    "testSent": "A mensaxe de proba enviarase a <#{{channelId}}>",
+    "testSent": "Mensaxe de proba enviada",
     "testFailed": "Non se puido enviar a mensaxe de proba"
   },
   "defaults": {

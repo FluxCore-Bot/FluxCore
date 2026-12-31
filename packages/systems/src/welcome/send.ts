@@ -100,6 +100,12 @@ interface MessageSink {
   send(payload: SendPayload<EmbedBuilder, AttachmentBuilder>): Promise<unknown>;
 }
 
+/** What happened: how many messages were posted, and the first refusal. */
+export interface WelcomeDelivery {
+  sent: number;
+  error?: unknown;
+}
+
 export interface DeliverOptions {
   channel: MessageSink;
   member: WelcomeMember;
@@ -122,7 +128,7 @@ export interface DeliverOptions {
  * drift — notably in name sanitisation, which the farewell path previously
  * skipped entirely.
  */
-export async function deliverWelcomeMessage(options: DeliverOptions): Promise<void> {
+export async function deliverWelcomeMessage(options: DeliverOptions): Promise<WelcomeDelivery> {
   const {
     channel, member, style, content, embedConfig,
     imageEnabled, imageSettings, attachmentName, label,
@@ -173,12 +179,18 @@ export async function deliverWelcomeMessage(options: DeliverOptions): Promise<vo
     memberId: member.id,
   });
 
+  const delivery: WelcomeDelivery = { sent: 0 };
   for (const payload of payloads) {
-    await channel.send(payload).catch((err) =>
+    try {
+      await channel.send(payload);
+      delivery.sent++;
+    } catch (err) {
+      delivery.error ??= err;
       logger.error(
         `Failed to send ${label} message in guild ${member.guild.id}`,
         err instanceof Error ? err : new Error(String(err)),
-      ),
-    );
+      );
+    }
   }
+  return delivery;
 }

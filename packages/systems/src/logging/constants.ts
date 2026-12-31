@@ -28,7 +28,7 @@ export const EVENT_TYPES_BY_CATEGORY: Record<LogCategory, LogEventType[]> = {
   channel: ["channelCreate", "channelDelete", "channelUpdate"],
   role: ["roleCreate", "roleDelete", "roleUpdate"],
   server: ["serverUpdate", "emojiUpdate"],
-  moderation: ["modWarn", "modKick", "modBan", "modTempban", "modTimeout", "modSoftban", "modNote", "modPurge", "modTempbanLiftFailed"],
+  moderation: ["modWarn", "modKick", "modBan", "modTempban", "modTimeout", "modSoftban", "modTempbanLiftFailed"],
 };
 
 /** Number of days to retain log entries before cleanup. */

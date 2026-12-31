@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Configurație bun venit salvată",
     "saveFailed": "Salvarea configurației a eșuat",
-    "testSent": "Mesajul de test va fi trimis în <#{{channelId}}>",
+    "testSent": "Mesaj de test trimis",
     "testFailed": "Trimiterea mesajului de test a eșuat"
   },
   "defaults": {

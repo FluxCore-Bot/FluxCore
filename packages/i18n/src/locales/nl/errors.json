@@ -36,5 +36,15 @@
   },
   "csrf": {
     "invalidToken": "Ongeldig of ontbrekend CSRF-token"
+  },
+  "bot": {
+    "unreachable": "De bot antwoordde niet. Controleer Discord en probeer het dan opnieuw.",
+    "notFound": "Dit bestaat niet meer.",
+    "channelMissing": "Het kanaal bestaat niet meer of is geen tekstkanaal.",
+    "cannotPost": "FluxCore mag niet in dat kanaal plaatsen.",
+    "messageMissing": "Het geplaatste bericht is niet gevonden. Plaats het opnieuw.",
+    "nothingToSend": "Er is nog niets om te versturen.",
+    "notAllowedNow": "Dit is al gedaan of is nu niet mogelijk.",
+    "failed": "Discord kon dit niet voltooien. Probeer het opnieuw."
   }
 }

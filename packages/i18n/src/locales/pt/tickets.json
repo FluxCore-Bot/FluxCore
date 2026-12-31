@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Canal onde as transcricoes de tickets sao guardadas ao fechar.",
     "maxTicketsPerUser": "Tickets maximos por utilizador",
     "maxTicketsPerUserDesc": "Numero maximo de tickets abertos que um utilizador pode ter.",
-    "closeConfirmation": "Confirmacao de fecho",
-    "closeConfirmationDesc": "Exigir confirmacao antes de fechar um ticket.",
     "dmTranscript": "Transcricao por MD",
     "dmTranscriptDesc": "Enviar uma copia da transcricao ao criador do ticket por MD.",
     "staffRolesPlaceholder": "Cargos da equipe",
-    "namingFormatHint": "Variáveis: {number} (com zeros à esquerda), {username}"
+    "namingFormatHint": "Variáveis: {number} (com zeros à esquerda), {username}",
+    "autoClose": "Fecho automático após (horas)",
+    "autoCloseDesc": "Fecha um ticket em que ninguém escreveu durante este tempo. 0 desativa."
   },
   "actions": {
     "claim": "Reivindicar",

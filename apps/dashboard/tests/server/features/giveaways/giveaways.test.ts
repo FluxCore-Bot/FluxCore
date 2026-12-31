@@ -1,5 +1,10 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
 
+const mockAskBot = vi.fn();
+vi.mock("@fluxcore/systems/bridge/client", () => ({
+  askBot: (...args: unknown[]) => mockAskBot(...args),
+}));
+
 vi.mock("@fluxcore/config", () => ({
   config: {
     token: "test-token",
@@ -93,6 +98,7 @@ import { registerGiveawayRoutes } from "../../../../src/server/features/giveaway
 
 async function buildApp() {
   const app = Fastify();
+  app.decorateRequest("t", (key: string) => key);
   await app.register(fastifyCookie, { secret: "test-secret" });
   registerGiveawayRoutes(app);
   await app.ready();
@@ -262,11 +268,12 @@ describe("giveaway routes", () => {
         winnerIds: [],
         winners: 1,
       });
-      mockEndGiveaway.mockResolvedValueOnce({
+      mockGetGiveaway.mockResolvedValueOnce({
         id: 1,
         ended: true,
         winnerIds: ["winner-1"],
       });
+      mockAskBot.mockResolvedValueOnce({ ok: true });
 
       const res = await app.inject({
         method: "PUT",
@@ -275,7 +282,8 @@ describe("giveaway routes", () => {
       });
 
       expect(res.statusCode).toBe(200);
-      expect(mockEndGiveaway).toHaveBeenCalled();
+      expect(res.json().winnerIds).toEqual(["winner-1"]);
+      expect(mockAskBot).toHaveBeenCalledWith({ type: "giveaway.end", guildId: "guild-1", id: 1 });
     });
 
     it("returns 404 for non-existent giveaway", async () => {
@@ -334,11 +342,12 @@ describe("giveaway routes", () => {
         winnerIds: ["u1"],
         winners: 1,
       });
-      mockEndGiveaway.mockResolvedValueOnce({
+      mockGetGiveaway.mockResolvedValueOnce({
         id: 1,
         ended: true,
         winnerIds: ["winner-2"],
       });
+      mockAskBot.mockResolvedValueOnce({ ok: true });
 
       const res = await app.inject({
         method: "POST",
@@ -347,7 +356,8 @@ describe("giveaway routes", () => {
       });
 
       expect(res.statusCode).toBe(200);
-      expect(mockRerollWinners).toHaveBeenCalled();
+      expect(res.json().winnerIds).toEqual(["winner-2"]);
+      expect(mockAskBot).toHaveBeenCalledWith({ type: "giveaway.reroll", guildId: "guild-1", id: 1 });
     });
 
     it("returns 400 for not-ended giveaway", async () => {

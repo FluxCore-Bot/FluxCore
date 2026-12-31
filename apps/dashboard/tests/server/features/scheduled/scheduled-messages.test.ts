@@ -1,5 +1,10 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
 
+const mockAskBot = vi.fn();
+vi.mock("@fluxcore/systems/bridge/client", () => ({
+  askBot: (...args: unknown[]) => mockAskBot(...args),
+}));
+
 vi.mock("@fluxcore/config", () => ({
   config: {
     token: "test-token",
@@ -99,6 +104,7 @@ import { registerScheduledMessageRoutes } from "../../../../src/server/features/
 
 async function buildApp() {
   const app = Fastify();
+  app.decorateRequest("t", (key: string) => key);
   await app.register(fastifyCookie, { secret: "test-secret" });
   registerScheduledMessageRoutes(app);
   await app.ready();
@@ -427,7 +433,7 @@ describe("scheduled-messages routes", () => {
       expect(res.statusCode).toBe(401);
     });
 
-    it("returns message data for test send", async () => {
+    it("has the bot send it", async () => {
       mockGetScheduledMessageById.mockResolvedValueOnce({
         id: 1,
         guildId: "guild-1",
@@ -442,6 +448,8 @@ describe("scheduled-messages routes", () => {
         createdBy: "user-1",
         createdAt: new Date(),
       });
+
+      mockAskBot.mockResolvedValueOnce({ ok: true, channelId: "ch-1" });
 
       const res = await app.inject({
         method: "POST",

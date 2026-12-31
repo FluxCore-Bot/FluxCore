@@ -10,7 +10,8 @@
     "saving": "Inahifadhi...",
     "save": "Hifadhi Mipangilio",
     "saved": "Mipangilio imehifadhiwa",
-    "maxRulesError": "Sheria za juu lazima ziwe kati ya 1 na 100"
+    "maxRulesError": "Sheria za juu lazima ziwe kati ya 1 na 100",
+    "logChannelDesc": "FluxCore huchapisha hapa kanuni inaposhindwa."
   },
   "notifications": {
     "title": "Mapendeleo ya Arifa",

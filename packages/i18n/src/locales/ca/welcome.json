@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Configuració de benvinguda desada",
     "saveFailed": "No s'ha pogut desar la configuració",
-    "testSent": "El missatge de prova s'enviara a <#{{channelId}}>",
+    "testSent": "Missatge de prova enviat",
     "testFailed": "No s'ha pogut enviar el missatge de prova"
   },
   "defaults": {

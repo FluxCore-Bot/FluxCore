@@ -1,5 +1,10 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
 
+const mockAskBot = vi.fn();
+vi.mock("@fluxcore/systems/bridge/client", () => ({
+  askBot: (...args: unknown[]) => mockAskBot(...args),
+}));
+
 vi.mock("@fluxcore/config", () => ({
   config: {
     token: "test-token",
@@ -88,6 +93,7 @@ import { registerRolePanelRoutes } from "../../../../src/server/features/roles/r
 
 async function buildApp() {
   const app = Fastify();
+  app.decorateRequest("t", (key: string) => key);
   await app.register(fastifyCookie, { secret: "test-secret" });
   registerRolePanelRoutes(app);
   await app.ready();
@@ -319,8 +325,9 @@ describe("rolePanel routes", () => {
       expect(res.statusCode).toBe(401);
     });
 
-    it("returns panel data for sending", async () => {
+    it("has the bot post the panel", async () => {
       mockGetRolePanel.mockResolvedValueOnce(mockPanel);
+      mockAskBot.mockResolvedValueOnce({ ok: true, channelId: "ch-1" });
 
       const res = await app.inject({
         method: "POST",
@@ -329,7 +336,22 @@ describe("rolePanel routes", () => {
       });
 
       expect(res.statusCode).toBe(200);
-      expect(res.json().success).toBe(true);
+      expect(res.json()).toEqual({ success: true, channelId: "ch-1" });
+      expect(mockAskBot).toHaveBeenCalledWith({ type: "rolePanel.publish", guildId: "guild-1", id: 1 });
+    });
+
+    it("does not report success when the bot could not post it", async () => {
+      mockGetRolePanel.mockResolvedValueOnce(mockPanel);
+      mockAskBot.mockResolvedValueOnce({ ok: false, reason: "cannotPost" });
+
+      const res = await app.inject({
+        method: "POST",
+        url: "/api/guilds/guild-1/role-panels/1/send",
+        cookies: { session: app.signCookie("valid") },
+      });
+
+      expect(res.statusCode).toBe(409);
+      expect(res.json()).toMatchObject({ errorKey: "errors:bot.cannotPost" });
     });
 
     it("returns 404 when panel not found", async () => {

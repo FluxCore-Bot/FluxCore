@@ -38,8 +38,9 @@ the panel in the dashboard and post it in Discord with `/rolepanel send`.
   and the role never arrives, which looks identical to nothing having
   happened.
 - **A panel does nothing until it is posted.** Creating a panel in the
-  dashboard stores it and nothing else. Until you run `/rolepanel send`, the
-  panel's Status stays **Draft** and no member can use it.
+  dashboard stores it and nothing else. Until you press **Deploy** or run
+  `/rolepanel send`, the panel's Status stays **Draft** and no member can use
+  it.
 
 ## How to build and post a panel
 
@@ -59,14 +60,11 @@ dropdowns, or reactions.*, three cards across the top — **Total Panels**,
    heading above the list counts them as *Roles (n/25)*, and **Add Role** is
    greyed out once the list holds 25 entries.
 5. Click **Create**. The panel appears in the table with Status **Draft**.
-6. In Discord, run `/rolepanel send` and choose your panel from the
-   `panel_name` autocomplete, which lists each panel as its name followed by
-   its type and role count. The bot posts the panel and replies, only to you,
-   *Panel Sent — Role panel **name** has been sent to #channel.* The panel's
-   Status becomes **Deployed** once the dashboard fetches the panel list
-   again. It treats a list it fetched in the last 30 seconds as current, so
-   after that window returning to the browser window, revisiting the page, or
-   reloading it brings the new Status in.
+6. Press **Deploy** on the panel's row. The bot posts the panel in its
+   channel, a toast reads *Role panel deployed to channel*, and the Status
+   becomes **Deployed**. You can also run `/rolepanel send` in Discord and
+   choose the panel from the `panel_name` autocomplete, which lists each
+   panel as its name followed by its type and role count.
 
 `/rolepanel send` takes an optional `channel` option, restricted to text
 channels, which posts the panel to that channel instead of the one saved on
@@ -93,8 +91,7 @@ want to be certain which one you are posting.
 ### The three cards
 
 **Total Panels** counts every panel saved for this server, draft or posted.
-**Deployed** counts the panels that have been posted with `/rolepanel send`
-at least once. **Total Roles** adds up the role entries across all panels.
+**Deployed** counts the panels that have been posted at least once. **Total Roles** adds up the role entries across all panels.
 
 ### The panel table
 
@@ -103,7 +100,7 @@ at least once. **Total Roles** adds up the role entries across all panels.
 | **Name**, **Type**, **Mode**, **Roles** | The panel's name, its type and mode as badges, and how many role entries it holds. |
 | **Status** | **Deployed** once the panel has been posted in Discord, **Draft** until then. |
 | Edit | Reopens the panel in the dialog with its saved values filled in. |
-| **Deploy** | Checks the panel and reports *Panel is ready to send. Use /rolepanel send in Discord.* It does not post anything — posting is always `/rolepanel send`. The button is greyed out for a panel with no role entries. |
+| **Deploy** | Posts the panel in its channel. A panel that is already posted there is updated in place, or posted again if its message was deleted. If Discord refuses, or the bot does not answer, an error says why and nothing is reported as done. The button is greyed out for a panel with no role entries. |
 | Delete | Asks *Are you sure you want to delete this role panel? This action cannot be undone.* before removing the panel. Any message already posted for it stays in the channel; its buttons then answer *This role panel no longer exists.*, and its reactions stop doing anything. |
 
 ### The create and edit dialog
@@ -111,7 +108,7 @@ at least once. **Total Roles** adds up the role entries across all panels.
 | Control | Effect |
 | --- | --- |
 | **Name** | Up to 100 characters. Used as the embed title when you leave the embed Title empty, and it is the name `/rolepanel send` matches on. |
-| **Channel** | The channel `/rolepanel send` posts to when you do not override it with the command's `channel` option. The list offers standard text channels only. |
+| **Channel** | The channel the panel is posted in. `/rolepanel send` can post it somewhere else with its `channel` option, which then becomes the panel's channel. The list offers standard text channels only. |
 | **Type** | **Button** gives one button per role, laid out five to a row. **Dropdown** gives a single select menu. **Reaction** posts the embed with no controls and has the bot add each entry's emoji as a reaction. |
 | **Mode** | **Toggle (add/remove)**, **Unique (one at a time)**, or **Verify (add only)** — see the table below for what each does. |
 | **Min Roles** | Dropdown panels only. The fewest options a member must choose before the menu accepts their selection. Left empty, the menu accepts an empty selection. |
@@ -127,12 +124,10 @@ at least once. **Total Roles** adds up the role entries across all panels.
 | Remove (bin, per entry) | Deletes that entry. It is greyed out when only one entry is left. |
 | **Create** / **Update** | Saves the panel. Entries missing a role or a label are dropped without warning, so an entry you half-filled is not saved and does not appear when you reopen the panel. |
 
-An edit does not change a message that is already posted. The posted message
-keeps the embed, buttons, and options it had when it was sent until you run
-`/rolepanel send` again, which posts a fresh message. Buttons and dropdowns
-on the older message go on working, because they carry the panel's identity
-and read its current settings; reactions on the older message stop working,
-because only the most recently posted message is recognised as the panel.
+Saving an edit also updates the message already posted in Discord. If that is
+not possible, for example because the message was deleted or you picked a
+different channel, the edit is still saved and the toast says what went
+wrong; press **Deploy** to post the panel again.
 
 ### What each Mode does
 

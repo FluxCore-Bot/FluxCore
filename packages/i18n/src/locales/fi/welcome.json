@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Tervetulomääritys tallennettu",
     "saveFailed": "Määrityksen tallentaminen epäonnistui",
-    "testSent": "Testiviesti lähetetään kanavalle <#{{channelId}}>",
+    "testSent": "Testiviesti lähetetty",
     "testFailed": "Testiviestin lähettäminen epäonnistui"
   },
   "defaults": {

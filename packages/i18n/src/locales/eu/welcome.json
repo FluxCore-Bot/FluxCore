@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Ongi etorriaren konfigurazioa gordeta",
     "saveFailed": "Ezin izan da konfigurazioa gorde",
-    "testSent": "Proba mezua <#{{channelId}}> kanalera bidaliko da",
+    "testSent": "Proba mezua bidalia",
     "testFailed": "Ezin izan da proba mezua bidali"
   },
   "defaults": {

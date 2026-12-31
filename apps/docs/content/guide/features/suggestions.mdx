@@ -95,21 +95,18 @@ opens a thread on it named *Discussion: Suggestion #N*.
 
 ### What a status change does
 
-Running `/suggestion` does four things: it records the new status and the
-moderator who set it, rewrites the embed in the suggestions channel, DMs the
-author when **DM on Status Change** is on, and confirms to the moderator.
+Whether you use `/suggestion` or the dashboard, a decision does three things:
+it records the new status and the moderator who set it, rewrites the message
+in the suggestions channel, and DMs the author when **DM on Status Change** is
+on.
 
-The rewritten embed keeps the number, the text, and the original submission
-time, and changes colour to match the status — green for Approved, red for
-Denied, blurple for Implemented. Its footer becomes *Status: Approved*, plus
-*Reason: …* when you gave one, plus *By* the author. Two details differ from
-the original post: the author's name and avatar header is not re-added, so
-the footer carries the author's raw mention text rather than their display
-name, and with Anonymous Mode on it reads *By Anonymous* — Anonymous Mode is
-read at the moment of the rewrite, so switching it on later hides the author
-on every suggestion whose status you change afterwards. When you gave a
-reason, it is also added as a field headed *Approved by* (or *Denied by*,
-*Implemented by*) and your display name.
+The rewritten message keeps the number, the text, the author and the original
+submission time, and changes colour to match the status: green for Approved,
+red for Denied, blurple for Implemented. Its footer becomes *Status:
+Approved*. When you gave a reason, it is added as a field headed *Approved
+by* (or *Denied by*, *Implemented by*) and your display name. Anonymous Mode
+is read at the moment of the rewrite, so switching it on later hides the
+author on every suggestion whose status you change afterwards.
 
 The DM to the author names the suggestion number, your server, the new
 status, and the reason if there was one. An author whose direct messages are
@@ -150,17 +147,14 @@ Not Set* whenever the page could not load your settings.
 | --- | --- |
 | **Filter by Status** | *All*, *Pending*, *Approved*, *Rejected*, *Implemented*. *Rejected* is the label this dropdown gives the Denied status — they are the same thing. Changing the filter returns you to page 1. |
 | Table columns | ID, Content (with the author's Discord user ID underneath — members are identified by ID here, not by name), Status, Votes, Date, and a final column of action buttons whose header repeats *Status*. |
-| Votes | Shows the stored counts as *+0 / -0*. The 👍 and 👎 reactions on the Discord message are not counted back into these numbers, so this column stays at zero however members vote. Read the reaction counts in Discord instead. |
+| Votes | The 👍 and 👎 reactions on the Discord message, as *+3 / -1*, without the bot's own two. The counts follow each vote as it is cast. Votes cast while the bot was offline are counted at the next vote. |
 | **Approve** / **Reject** | Shown on Pending rows. Each opens a dialog with an optional **Reason** box; **Confirm** applies it and **Cancel** closes it unchanged. |
 | **Mark Implemented** | Shown on Pending and Approved rows, through the same dialog. |
 | **Delete** | Shown on every row. Asks *Are you sure you want to delete this suggestion? This action cannot be undone.* and then removes the record. The message in the suggestions channel is left where it is, so the suggestion goes on being visible and votable in Discord after it has left the dashboard. |
 | **Previous** / **Next** | Move through the list ten suggestions at a time. They appear only when there is more than one page. |
 
-A status set from the dashboard is recorded, and that is all it does: it
-does not rewrite the embed in the suggestions channel and it does not DM the
-author, both of which `/suggestion` does. A suggestion approved here still
-reads Pending in Discord, and its author is never told. Use `/suggestion` in
-Discord when you want the message updated and the author notified.
+If the decision was saved but the message in Discord could not be updated, for
+example because it was deleted, the toast says so.
 
 Nothing on this page or in Discord returns a suggestion to Pending once its
 status has changed.
@@ -175,8 +169,7 @@ settings*.
 | --- | --- |
 | **Enable** | Off makes `/suggest` refuse with *The suggestions system is not enabled on this server.* Suggestions already recorded are untouched, and `/suggestion` goes on working — switching the system off stops new submissions, it does not freeze the ones you have. The line under this switch reads *The channel where suggestions are posted for voting.*, which describes the channel picker below rather than this switch. |
 | **Suggestions Channel** | A picker over your server's standard text channels, with a *None* option. This is where new suggestions are posted and where `/suggestion` looks for the message it rewrites. Clearing it stops `/suggest` from posting anything. |
-| **Channel (Optional)** | A second channel picker, stored as a moderator review channel. Nothing reads it: choosing a channel here changes nothing the bot or the dashboard does. Its hint repeats the suggestions-channel wording. |
-| **DM on Status Change** | *Notify the author via DM when their suggestion status changes.* On by default. Applies to `/suggestion` only — a status set from the dashboard never DMs anyone whatever this is set to. |
+| **DM on Status Change** | *Notify the author via DM when their suggestion status changes.* On by default. |
 | **Auto-Create Thread** | *Automatically create a discussion thread on each new suggestion.* Off by default. On, each posted suggestion gets a thread named *Discussion: Suggestion #N*. |
 | **Anonymous Mode** | *Hide the identity of members who submit suggestions.* Off by default. On, posted suggestions read *Anonymous* in place of the submitter's name and carry no avatar header. It hides the name in Discord only — the dashboard table goes on showing every author's Discord user ID. |
 

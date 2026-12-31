@@ -10,7 +10,8 @@
     "saving": "Menyimpan...",
     "save": "Simpan Pengaturan",
     "saved": "Pengaturan disimpan",
-    "maxRulesError": "Aturan maksimal harus antara 1 dan 100"
+    "maxRulesError": "Aturan maksimal harus antara 1 dan 100",
+    "logChannelDesc": "FluxCore memposting di sini saat aturan gagal."
   },
   "notifications": {
     "title": "Preferensi Notifikasi",

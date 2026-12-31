@@ -65,9 +65,7 @@
     "dmOnWarn": "MD ao avisar",
     "dmOnWarnDesc": "Enviar uma mensagem direta ao utilizador quando recebe um aviso.",
     "requireReason": "Motivo obrigatorio",
-    "requireReasonDesc": "Os moderadores devem fornecer um motivo ao emitir um aviso.",
-    "maxWarnings": "Avisos maximos",
-    "maxWarningsDesc": "Maximo de avisos por utilizador (0 = ilimitado)."
+    "requireReasonDesc": "Os moderadores devem fornecer um motivo ao emitir um aviso."
   },
   "noWarningsDesc": "Nenhuma advertência foi emitida ainda",
   "confirmDelete": "Tem certeza de que deseja excluir este item? Esta ação não pode ser desfeita.",

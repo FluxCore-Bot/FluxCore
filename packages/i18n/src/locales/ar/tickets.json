@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "القناة التي يتم فيها حفظ نسخ التذاكر عند الإغلاق.",
     "maxTicketsPerUser": "الحد الأقصى للتذاكر لكل مستخدم",
     "maxTicketsPerUserDesc": "الحد الأقصى لعدد التذاكر المفتوحة التي يمكن لمستخدم واحد امتلاكها.",
-    "closeConfirmation": "تأكيد الإغلاق",
-    "closeConfirmationDesc": "طلب تأكيد قبل إغلاق التذكرة.",
     "dmTranscript": "إرسال النسخة عبر رسالة خاصة",
     "dmTranscriptDesc": "إرسال نسخة من المحادثة إلى منشئ التذكرة عبر رسالة خاصة.",
     "staffRolesPlaceholder": "رتب الطاقم",
-    "namingFormatHint": "المتغيرات: {number} (مضبوط بأصفار)، {username}"
+    "namingFormatHint": "المتغيرات: {number} (مضبوط بأصفار)، {username}",
+    "autoClose": "إغلاق تلقائي بعد (ساعات)",
+    "autoCloseDesc": "يغلق التذكرة التي لم يكتب فيها أحد طوال هذه المدة. القيمة 0 توقف ذلك."
   },
   "actions": {
     "claim": "المطالبة",

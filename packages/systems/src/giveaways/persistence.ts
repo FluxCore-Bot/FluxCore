@@ -140,6 +140,17 @@ export async function endGiveaway(id: number, winnerIds: string[]): Promise<Give
   return rowToGiveaway(updated);
 }
 
+/** End a giveaway unless something else already has. Null when it was too late. */
+export async function claimGiveawayEnd(id: number, winnerIds: string[]): Promise<Giveaway | null> {
+  const prisma = getPrisma();
+  const { count } = await prisma.giveaway.updateMany({
+    where: { id, ended: false },
+    data: { ended: true, winnerIds: JSON.stringify(winnerIds) },
+  });
+  if (count === 0) return null;
+  return rowToGiveaway(await prisma.giveaway.findUniqueOrThrow({ where: { id } }));
+}
+
 export async function getDueGiveaways(): Promise<Giveaway[]> {
   const prisma = getPrisma();
   const rows = await prisma.giveaway.findMany({

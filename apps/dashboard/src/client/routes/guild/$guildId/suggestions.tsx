@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
+import { toastOutcome } from "../../../shared/lib/toastOutcome";
 import { ApiError } from "../../../shared/lib/client";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
 import { EmptyState } from "../../../shared/components/EmptyState";
@@ -112,7 +113,7 @@ export function SuggestionsPage() {
     );
   }
 
-  function handleChannelSetting(key: "channelId" | "reviewChannelId", value: string | null) {
+  function handleChannelSetting(key: "channelId", value: string | null) {
     updateSettings.mutate(
       { [key]: value },
       {
@@ -135,8 +136,10 @@ export function SuggestionsPage() {
         reason: statusReason || undefined,
       },
       {
-        onSuccess: () => {
-          toast.success(t(`toast.${statusDialog.action}`));
+        onSuccess: (done) => {
+          // "Denied" in the data, "rejected" in the wording.
+          const outcome = statusDialog.action === "denied" ? "rejected" : statusDialog.action;
+          toastOutcome(t(`toast.${outcome}`), done);
           setStatusDialog({ open: false, id: 0, action: "" });
         },
         onError: (err) =>
@@ -377,23 +380,6 @@ export function SuggestionsPage() {
                     onValueChange={(v) => handleChannelSetting("channelId", v)}
                     allowNone
                     placeholder={t("settings.channel")}
-                  />
-                  <p className="text-xs text-text-muted">
-                    {t("settings.channelDesc")}
-                  </p>
-                </div>
-
-                <Separator />
-
-                <div className="space-y-2">
-                  <Label>{t("common:labels.channel")} ({t("common:labels.optional")})</Label>
-                  <DiscordSelect
-                    guildId={guildId}
-                    type="text"
-                    value={settings.reviewChannelId ?? null}
-                    onValueChange={(v) => handleChannelSetting("reviewChannelId", v)}
-                    allowNone
-                    placeholder={t("common:labels.channel")}
                   />
                   <p className="text-xs text-text-muted">
                     {t("settings.channelDesc")}

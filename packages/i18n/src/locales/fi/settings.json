@@ -10,7 +10,8 @@
     "saving": "Tallennetaan...",
     "save": "Tallenna asetukset",
     "saved": "Asetukset tallennettu",
-    "maxRulesError": "Sääntöjen enimmäismäärän on oltava välillä 1–100"
+    "maxRulesError": "Sääntöjen enimmäismäärän on oltava välillä 1–100",
+    "logChannelDesc": "FluxCore julkaisee tänne, kun sääntö epäonnistuu."
   },
   "notifications": {
     "title": "Ilmoitusasetukset",

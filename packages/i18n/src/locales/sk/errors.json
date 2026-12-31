@@ -36,5 +36,15 @@
   },
   "csrf": {
     "invalidToken": "Invalid or missing CSRF token"
+  },
+  "bot": {
+    "unreachable": "Bot neodpovedal. Skontrolujte Discord a skúste to znova.",
+    "notFound": "Toto už neexistuje.",
+    "channelMissing": "Kanál už neexistuje alebo nie je textový.",
+    "cannotPost": "FluxCore nesmie v tomto kanáli písať.",
+    "messageMissing": "Odoslaná správa sa nenašla. Nasaďte ju znova.",
+    "nothingToSend": "Zatiaľ nie je čo odoslať.",
+    "notAllowedNow": "Toto sa už vykonalo alebo to teraz nie je možné.",
+    "failed": "Discord to nedokázal dokončiť. Skúste to znova."
   }
 }

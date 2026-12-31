@@ -36,5 +36,15 @@
   },
   "csrf": {
     "invalidToken": "Tokeni ya CSRF batili au haipo"
+  },
+  "bot": {
+    "unreachable": "Boti haikujibu. Angalia Discord, kisha ujaribu tena.",
+    "notFound": "Hii haipo tena.",
+    "channelMissing": "Chaneli haipo tena au si chaneli ya maandishi.",
+    "cannotPost": "FluxCore hairuhusiwi kuchapisha kwenye chaneli hiyo.",
+    "messageMissing": "Ujumbe uliochapishwa haukupatikana. Uchapishe tena.",
+    "nothingToSend": "Bado hakuna cha kutuma.",
+    "notAllowedNow": "Hii tayari imefanywa, au haiwezekani kwa sasa.",
+    "failed": "Discord haikuweza kukamilisha hili. Jaribu tena."
   }
 }

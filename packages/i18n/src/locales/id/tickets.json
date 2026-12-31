@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Saluran tempat transkip tiket disimpan saat ditutup.",
     "maxTicketsPerUser": "Maks Tiket per Pengguna",
     "maxTicketsPerUserDesc": "Jumlah maksimum tiket terbuka yang dapat dimiliki satu pengguna.",
-    "closeConfirmation": "Konfirmasi Tutup",
-    "closeConfirmationDesc": "Minta konfirmasi sebelum menutup tiket.",
     "dmTranscript": "Transkip DM",
     "dmTranscriptDesc": "Kirim salinan transkip ke pembuat tiket melalui DM.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Tutup otomatis setelah (jam)",
+    "autoCloseDesc": "Menutup tiket yang tidak ditulisi siapa pun selama ini. 0 menonaktifkannya."
   },
   "actions": {
     "claim": "Klaim",

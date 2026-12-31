@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Configuration de bienvenue enregistree",
     "saveFailed": "Echec de l'enregistrement de la configuration",
-    "testSent": "Le message de test sera envoye dans <#{{channelId}}>",
+    "testSent": "Message de test envoye",
     "testFailed": "Echec de l'envoi du message de test"
   },
   "defaults": {

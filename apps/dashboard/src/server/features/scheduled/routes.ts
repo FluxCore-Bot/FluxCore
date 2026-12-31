@@ -1,4 +1,5 @@
 import type { FastifyInstance } from "fastify";
+import { performBotTask } from "../../shared/botTasks.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
 import { requireAuth, requireGuildAdmin, requirePermission } from "../../shared/middleware.js";
 import { rateLimits } from "../../shared/rateLimit.js";
@@ -224,7 +225,7 @@ export function registerScheduledMessageRoutes(app: FastifyInstance): void {
               properties: {
                 success: { type: "boolean" },
                 channelId: { type: "string" },
-                message: {},
+                warning: { type: "string" },
               },
             },
           },
@@ -245,12 +246,8 @@ export function registerScheduledMessageRoutes(app: FastifyInstance): void {
         return;
       }
 
-      // Return the message data for the bot to send (test send is informational)
-      reply.send({
-        success: true,
-        channelId: msg.channelId,
-        message: msg.message,
-      });
+      const done = await performBotTask(request, reply, { type: "scheduled.test", guildId, id: msgId });
+      if (done) reply.send({ success: true, ...done });
     },
   );
 

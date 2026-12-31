@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
+import { toastOutcome } from "../../../shared/lib/toastOutcome";
 import { ApiError } from "../../../shared/lib/client";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
 import { EmptyState } from "../../../shared/components/EmptyState";
@@ -155,7 +156,7 @@ export function GiveawaysPage() {
 
   function handleEnd(id: number) {
     endGiveaway.mutate(id, {
-      onSuccess: () => toast.success(t("toast.ended")),
+      onSuccess: (done) => toastOutcome(t("toast.ended"), done),
       onError: (err) =>
         toast.error(err instanceof ApiError ? err.message : t("toast.endFailed")),
     });
@@ -163,7 +164,7 @@ export function GiveawaysPage() {
 
   function handleReroll(id: number) {
     rerollGiveaway.mutate(id, {
-      onSuccess: () => toast.success(t("toast.rerolled")),
+      onSuccess: (done) => toastOutcome(t("toast.rerolled"), done),
       onError: (err) =>
         toast.error(err instanceof ApiError ? err.message : t("toast.rerollFailed")),
     });

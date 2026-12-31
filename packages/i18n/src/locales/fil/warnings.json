@@ -65,9 +65,7 @@
     "dmOnWarn": "DM sa Babala",
     "dmOnWarnDesc": "Magpadala ng direktang mensahe sa user kapag nakatanggap sila ng babala.",
     "requireReason": "Mangailangan ng Dahilan",
-    "requireReasonDesc": "Kailangang magbigay ng dahilan ang mga moderator kapag nagbibigay ng babala.",
-    "maxWarnings": "Max na Mga Babala",
-    "maxWarningsDesc": "Maximum na babala bawat user (0 = walang limitasyon)."
+    "requireReasonDesc": "Kailangang magbigay ng dahilan ang mga moderator kapag nagbibigay ng babala."
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",

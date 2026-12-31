@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Kanal där ärendetranskript sparas vid stängning.",
     "maxTicketsPerUser": "Max ärenden per användare",
     "maxTicketsPerUserDesc": "Maximalt antal öppna ärenden en enskild användare kan ha.",
-    "closeConfirmation": "Stängningsbekräftelse",
-    "closeConfirmationDesc": "Kräv bekräftelse innan ett ärende stängs.",
     "dmTranscript": "DM-transkript",
     "dmTranscriptDesc": "Skicka en kopia av transkriptet till ärendeskaparen via DM.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Stäng automatiskt efter (timmar)",
+    "autoCloseDesc": "Stänger ett ärende som ingen har skrivit i så länge. 0 stänger av detta."
   },
   "actions": {
     "claim": "Tilldela",

@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Channel kung saan sino-save ang mga transcript ng tiket kapag sarado.",
     "maxTicketsPerUser": "Max na Tiket bawat User",
     "maxTicketsPerUserDesc": "Maximum na bilang ng mga bukas na tiket na maaaring mayroon ang isang user.",
-    "closeConfirmation": "Kumpirmasyon ng Pagsasara",
-    "closeConfirmationDesc": "Mangailangan ng kumpirmasyon bago isara ang tiket.",
     "dmTranscript": "DM Transcript",
     "dmTranscriptDesc": "Magpadala ng kopya ng transcript sa lumikhang user ng tiket sa pamamagitan ng DM.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Awtomatikong isara pagkatapos ng (oras)",
+    "autoCloseDesc": "Isinasara ang ticket na walang sumulat nang ganito katagal. Pinapatay ito ng 0."
   },
   "actions": {
     "claim": "Kunin",

@@ -1,4 +1,5 @@
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
+import type { BotOutcome } from "../../../shared/lib/toastOutcome";
 import { apiFetch } from "../../../shared/lib/client";
 import {
   GiveawayListResponseSchema,
@@ -60,11 +61,11 @@ export function useEndGiveaway(guildId: string) {
   const queryClient = useQueryClient();
   return useMutation({
     mutationFn: async (id: number) => {
-      const result = await apiFetch<unknown>(
+      const result = await apiFetch<BotOutcome>(
         `/api/guilds/${guildId}/giveaways/${id}/end`,
         { method: "PUT" },
       );
-      return GiveawaySchema.parse(result);
+      return { ...GiveawaySchema.parse(result), warning: result.warning };
     },
     onSuccess: () => {
       queryClient.invalidateQueries({
@@ -78,11 +79,11 @@ export function useRerollGiveaway(guildId: string) {
   const queryClient = useQueryClient();
   return useMutation({
     mutationFn: async (id: number) => {
-      const result = await apiFetch<unknown>(
+      const result = await apiFetch<BotOutcome>(
         `/api/guilds/${guildId}/giveaways/${id}/reroll`,
         { method: "POST" },
       );
-      return GiveawaySchema.parse(result);
+      return { ...GiveawaySchema.parse(result), warning: result.warning };
     },
     onSuccess: () => {
       queryClient.invalidateQueries({

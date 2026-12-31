@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Nai-save ang configuration ng pagbati",
     "saveFailed": "Hindi na-save ang configuration",
-    "testSent": "Ang test na mensahe ay ipapadala sa <#{{channelId}}>",
+    "testSent": "Napadala ang test na mensahe",
     "testFailed": "Hindi napadala ang test na mensahe"
   },
   "defaults": {

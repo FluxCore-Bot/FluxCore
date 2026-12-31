@@ -151,7 +151,7 @@
   "toast": {
     "saved": "Welcome configuration saved",
     "saveFailed": "Failed to save configuration",
-    "testSent": "Test message will be sent to <#{{channelId}}>",
+    "testSent": "Test message sent",
     "testFailed": "Failed to send test message"
   }
 }

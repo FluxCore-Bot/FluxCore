@@ -10,7 +10,8 @@
     "saving": "Zapisywanie...",
     "save": "Zapisz ustawienia",
     "saved": "Ustawienia zapisane",
-    "maxRulesError": "Maksymalna liczba reguł musi być między 1 a 100"
+    "maxRulesError": "Maksymalna liczba reguł musi być między 1 a 100",
+    "logChannelDesc": "FluxCore pisze tutaj, gdy reguła zawiedzie."
   },
   "notifications": {
     "title": "Preferencje powiadomień",

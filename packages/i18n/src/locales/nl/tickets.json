@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "Kanaal waar tickettranscripties worden opgeslagen bij sluiting.",
     "maxTicketsPerUser": "Max. tickets per gebruiker",
     "maxTicketsPerUserDesc": "Maximaal aantal open tickets dat een enkele gebruiker kan hebben.",
-    "closeConfirmation": "Sluitingsbevestiging",
-    "closeConfirmationDesc": "Vereist bevestiging voordat een ticket wordt gesloten.",
     "dmTranscript": "DM-transcriptie",
     "dmTranscriptDesc": "Stuur een kopie van de transcriptie naar de ticketmaker via DM.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "Automatisch sluiten na (uren)",
+    "autoCloseDesc": "Sluit een ticket waarin zo lang niemand heeft geschreven. 0 schakelt dit uit."
   },
   "actions": {
     "claim": "Claimen",

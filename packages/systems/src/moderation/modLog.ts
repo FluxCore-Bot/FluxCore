@@ -1,6 +1,9 @@
 import { EmbedBuilder } from "discord.js";
 import { logger } from "@fluxcore/utils";
+import { getLogConfig } from "../logging/config.js";
 import { LOG_COLORS } from "../logging/constants.js";
+import { createLogEntry } from "../logging/persistence.js";
+import type { LogEventType } from "../logging/types.js";
 import { sendLogEmbed, type LogGuild } from "../logging/sender.js";
 import { getModSettings } from "./persistence.js";
 import type { ModAction } from "./types.js";
@@ -25,16 +28,41 @@ const TITLES: Record<ModLogEntry["action"], string> = {
   warn: "Member Warned",
 };
 
+const EVENT_TYPES: Record<ModLogEntry["action"], LogEventType> = {
+  ban: "modBan",
+  tempban: "modTempban",
+  softban: "modSoftban",
+  kick: "modKick",
+  timeout: "modTimeout",
+  warn: "modWarn",
+};
+
 /**
- * Post an action to the server's Mod Log Channel, if one is set.
+ * Post an action to the server's Mod Log Channel and Moderation event log.
  *
  * Never throws: the punishment has already happened by the time this runs, so
  * a logging problem must not make the command report failure.
  */
 export async function postToModLog(guild: LogGuild, entry: ModLogEntry): Promise<void> {
   try {
-    const { modLogChannelId } = await getModSettings(guild.id);
-    if (!modLogChannelId) return;
+    const [{ modLogChannelId }, logConfig] = await Promise.all([
+      getModSettings(guild.id),
+      getLogConfig(guild.id, "moderation"),
+    ]);
+    // The Event Logs page has its own Moderation category. A server may use
+    // either, or point both at one channel, which should then get one message.
+    const channelIds = new Set([modLogChannelId]);
+    if (logConfig?.enabled) {
+      channelIds.add(logConfig.channelId);
+      await createLogEntry({
+        guildId: guild.id,
+        category: "moderation",
+        eventType: EVENT_TYPES[entry.action],
+        targetId: entry.targetId,
+        executorId: entry.moderatorId,
+        content: { reason: entry.reason, reference: entry.reference },
+      });
+    }
 
     const embed = new EmbedBuilder()
       .setColor(LOG_COLORS.moderation)
@@ -50,7 +78,9 @@ export async function postToModLog(guild: LogGuild, entry: ModLogEntry): Promise
       const seconds = Math.floor(entry.expiresAt.getTime() / 1000);
       embed.addFields({ name: "Expires", value: `<t:${seconds}:f> (<t:${seconds}:R>)` });
     }
-    await sendLogEmbed(guild, modLogChannelId, embed);
+    for (const channelId of channelIds) {
+      if (channelId) await sendLogEmbed(guild, channelId, embed);
+    }
   } catch (error) {
     logger.error(
       `Failed to post ${entry.action} to the mod log in ${guild.id}`,

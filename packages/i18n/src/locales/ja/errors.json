@@ -36,5 +36,15 @@
   },
   "csrf": {
     "invalidToken": "無効または欠落しているCSRFトークン"
+  },
+  "bot": {
+    "unreachable": "ボットが応答しませんでした。Discordを確認してから、もう一度お試しください。",
+    "notFound": "これはもう存在しません。",
+    "channelMissing": "チャンネルが存在しないか、テキストチャンネルではありません。",
+    "cannotPost": "FluxCoreにはそのチャンネルへの投稿権限がありません。",
+    "messageMissing": "投稿済みのメッセージが見つかりません。もう一度デプロイしてください。",
+    "nothingToSend": "送信する内容がまだありません。",
+    "notAllowedNow": "すでに完了しているか、現在は実行できません。",
+    "failed": "Discordが処理を完了できませんでした。もう一度お試しください。"
   }
 }

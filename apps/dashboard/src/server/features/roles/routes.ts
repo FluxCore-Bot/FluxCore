@@ -1,4 +1,6 @@
 import type { FastifyInstance } from "fastify";
+import { askBot } from "@fluxcore/systems/bridge/client";
+import { botFailureMessage, performBotTask } from "../../shared/botTasks.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
 import { requireAuth, requireGuildAdmin, requirePermission } from "../../shared/middleware.js";
 import {
@@ -187,6 +189,7 @@ export function registerRolePanelRoutes(app: FastifyInstance): void {
                 maxRoles: { type: ["integer", "null"] },
                 minRoles: { type: ["integer", "null"] },
                 createdBy: { type: "string" },
+                warning: { type: "string" },
               },
             },
           },
@@ -234,7 +237,14 @@ export function registerRolePanelRoutes(app: FastifyInstance): void {
         return;
       }
 
-      reply.send(updated);
+      // Members see the posted message, so an edit has to reach it too.
+      const synced = updated.messageId
+        ? await askBot({ type: "rolePanel.refresh", guildId, id })
+        : null;
+      reply.send({
+        ...updated,
+        ...(synced && !synced.ok && { warning: botFailureMessage(request, synced.reason).error }),
+      });
     },
   );
 
@@ -277,8 +287,8 @@ export function registerRolePanelRoutes(app: FastifyInstance): void {
               type: "object",
               properties: {
                 success: { type: "boolean" },
-                message: { type: "string" },
-                panel: {},
+                channelId: { type: "string" },
+                warning: { type: "string" },
               },
             },
           },
@@ -304,14 +314,8 @@ export function registerRolePanelRoutes(app: FastifyInstance): void {
         return;
       }
 
-      // Return panel data for the bot to handle sending
-      // The actual Discord message sending requires the bot client,
-      // which is not available in the dashboard server.
-      reply.send({
-        success: true,
-        message: "Panel is ready to send. Use /rolepanel send in Discord.",
-        panel,
-      });
+      const done = await performBotTask(request, reply, { type: "rolePanel.publish", guildId, id });
+      if (done) reply.send({ success: true, ...done });
     },
   );
 }

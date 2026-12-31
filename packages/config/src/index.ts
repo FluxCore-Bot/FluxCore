@@ -1,4 +1,4 @@
-import { randomBytes } from "node:crypto";
+import { createHmac, randomBytes } from "node:crypto";
 import dotenv from "dotenv";
 import { resolveSecretFiles } from "./secret-files.js";
 
@@ -127,8 +127,10 @@ function loadConfig(): Config {
       );
     }
   }
+  // In development both processes must arrive at the same secret on their own,
+  // or the bot would refuse everything the dashboard asks of it.
   const botSyncSecret =
-    rawBotSyncSecret || randomBytes(32).toString("hex");
+    rawBotSyncSecret || createHmac("sha256", token).update("bot-sync").digest("hex");
   const botSyncUrl = process.env.BOT_SYNC_URL || undefined;
 
   const rawDocsUrl = process.env.DOCS_URL;

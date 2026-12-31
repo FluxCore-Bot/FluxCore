@@ -41,12 +41,12 @@
     "transcriptChannelDesc": "הערוץ שבו נשמרים תמלילי הפניות בעת סגירה.",
     "maxTicketsPerUser": "מקסימום פניות למשתמש",
     "maxTicketsPerUserDesc": "מספר מקסימלי של פניות פתוחות שמשתמש יחיד יכול להחזיק.",
-    "closeConfirmation": "אישור סגירה",
-    "closeConfirmationDesc": "דרוש אישור לפני סגירת פנייה.",
     "dmTranscript": "תמליל בהודעה פרטית",
     "dmTranscriptDesc": "שלח עותק של התמליל ליוצר הפנייה בהודעה פרטית.",
     "staffRolesPlaceholder": "Staff roles",
-    "namingFormatHint": "Variables: {number} (zero-padded), {username}"
+    "namingFormatHint": "Variables: {number} (zero-padded), {username}",
+    "autoClose": "סגירה אוטומטית אחרי (שעות)",
+    "autoCloseDesc": "סוגר פנייה שאף אחד לא כתב בה במשך הזמן הזה. 0 מכבה זאת."
   },
   "actions": {
     "claim": "תפוס",

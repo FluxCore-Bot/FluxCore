@@ -2,6 +2,7 @@ import { useState, useMemo } from "react";
 import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
+import { toastOutcome } from "../../../shared/lib/toastOutcome";
 import { ApiError } from "../../../shared/lib/client";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
 import { EmptyState } from "../../../shared/components/EmptyState";
@@ -183,8 +184,8 @@ export function RolesPage() {
           },
         },
         {
-          onSuccess: () => {
-            toast.success(t("toast.updated"));
+          onSuccess: (saved) => {
+            toastOutcome(t("toast.updated"), saved);
             setDialogOpen(false);
             resetForm();
           },
@@ -232,7 +233,7 @@ export function RolesPage() {
 
   function handleSend(panelId: number) {
     sendPanel.mutate(panelId, {
-      onSuccess: (res) => toast.success(res.message),
+      onSuccess: (done) => toastOutcome(t("toast.deployed"), done),
       onError: (err) =>
         toast.error(err instanceof ApiError ? err.message : t("toast.deployFailed")),
     });

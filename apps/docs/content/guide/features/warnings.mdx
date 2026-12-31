@@ -15,8 +15,8 @@ automatically the moment their warning count reaches one.
 - **The bot is in your server.** The dashboard refuses every warnings
   request for a server the bot has not joined.
 - **Nothing has to be switched on first.** A server that has never opened
-  the Warnings page behaves as though DM on Warn is on, Require Reason is
-  off, and Max Warnings is 0. `/warn` works as soon as the bot is in the
+  the Warnings page behaves as though DM on Warn is on and Require Reason
+  is off. `/warn` works as soon as the bot is in the
   server; there is no enable switch for warnings.
 - **Your moderators hold Manage Messages.** All three commands — `/warn`,
   `/warnings`, and `/clearwarnings` — are gated on **Manage Messages**, and
@@ -188,12 +188,6 @@ The **Add Escalation Rule** form below it creates one:
 - **Require Reason** — off by default. Switching it on makes `/warn` refuse
   any warning issued without a reason instead of recording it as *No reason
   provided*.
-- **Max Warnings** — 0 by default, and the field accepts 0 or any positive
-  number. The number you type is saved, and the field shows it again when
-  you reopen the tab — but nothing in the bot acts on it: it does not cap
-  how many warnings a member can receive, and it does not punish anyone on
-  its own. Use an Escalation rule
-  when you want a warning count to have a consequence.
 
 Every control on this tab saves the moment you change it — there is no Save
 button. A change the server refuses shows the message the server sent back:

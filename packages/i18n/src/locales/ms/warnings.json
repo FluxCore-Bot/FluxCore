@@ -65,9 +65,7 @@
     "dmOnWarn": "DM semasa Diberi Amaran",
     "dmOnWarnDesc": "Hantar mesej terus kepada pengguna apabila mereka menerima amaran.",
     "requireReason": "Wajibkan Sebab",
-    "requireReasonDesc": "Moderator mesti memberikan sebab apabila mengeluarkan amaran.",
-    "maxWarnings": "Maks Amaran",
-    "maxWarningsDesc": "Amaran maksimum setiap pengguna (0 = tidak terhad)."
+    "requireReasonDesc": "Moderator mesti memberikan sebab apabila mengeluarkan amaran."
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",

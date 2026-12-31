@@ -62,7 +62,7 @@
   "toast": {
     "saved": "환영 설정이 저장되었습니다",
     "saveFailed": "설정 저장에 실패했습니다",
-    "testSent": "테스트 메시지가 <#{{channelId}}>로 전송됩니다",
+    "testSent": "테스트 메시지가 전송되었습니다",
     "testFailed": "테스트 메시지 전송에 실패했습니다"
   },
   "defaults": {

@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Konfigurasi sambutan disimpan",
     "saveFailed": "Gagal menyimpan konfigurasi",
-    "testSent": "Pesan uji akan dikirim ke <#{{channelId}}>",
+    "testSent": "Pesan uji dikirim",
     "testFailed": "Gagal mengirim pesan uji"
   },
   "defaults": {

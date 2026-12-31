@@ -36,5 +36,15 @@
   },
   "csrf": {
     "invalidToken": "Hindi wasto o nawawalang CSRF token"
+  },
+  "bot": {
+    "unreachable": "Hindi sumagot ang bot. Tingnan ang Discord, saka subukan muli.",
+    "notFound": "Wala na ito.",
+    "channelMissing": "Wala na ang channel o hindi ito text channel.",
+    "cannotPost": "Hindi pinapayagan ang FluxCore na mag-post sa channel na iyon.",
+    "messageMissing": "Hindi nahanap ang na-post na mensahe. I-deploy itong muli.",
+    "nothingToSend": "Wala pang maipapadala.",
+    "notAllowedNow": "Nagawa na ito, o hindi posible sa ngayon.",
+    "failed": "Hindi ito natapos ng Discord. Subukan muli."
   }
 }
