@@ -4,8 +4,8 @@
   "stats": {
     "actionRules": "Pravila radnji",
     "activeNow": "Trenutno aktivno",
-    "executions": "Izvrsenja",
-    "successRate": "Stopa uspjesnosti"
+    "executions": "Izvršenja",
+    "successRate": "Stopa uspješnosti"
   },
   "recentActivity": {
     "title": "Nedavna aktivnost",

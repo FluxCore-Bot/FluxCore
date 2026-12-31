@@ -10,7 +10,7 @@
     "exploreFeatures": "Explorar funcionalitats"
   },
   "stats": {
-    "modules": "Moduls",
+    "modules": "Mòduls",
     "languages": "Idiomes",
     "triggers": "Activadors d'automatització",
     "actions": "Accions d'automatització"
@@ -21,19 +21,19 @@
     "subtitle": "Un conjunt d'eines modular dissenyat per a comunitats que exigeixen fiabilitat, flexibilitat i control.",
     "automation": {
       "title": "Regles d'automatització",
-      "description": "Crea fluxos de treball complexos basats en esdeveniments sense codi. Activadors si-aixo-llavors-allo amb {{triggers}} tipus d'esdeveniments i {{actions}} tipus d'accions."
+      "description": "Crea fluxos de treball complexos basats en esdeveniments sense codi. Activadors si-això-llavors-allò amb {{triggers}} tipus d'esdeveniments i {{actions}} tipus d'accions."
     },
     "tempVoice": {
       "title": "TempVoice",
-      "description": "Gestió dinamica de canals de veu. Creació automatica amb plantilles de noms personalitzats, permisos i neteja."
+      "description": "Gestió dinàmica de canals de veu. Creació automàtica amb plantilles de noms personalitzats, permisos i neteja."
     },
     "moderation": {
       "title": "Moderació",
       "description": "Visualitza i gestiona els casos de moderació, configura els ajustos de sancions."
     },
     "warnings": {
-      "title": "Advertencies",
-      "description": "Segueix i gestiona les advertencies dels membres amb escalat automatic."
+      "title": "Advertències",
+      "description": "Segueix i gestiona les advertències dels membres amb escalat automàtic."
     },
     "tickets": {
       "title": "Sistema de tiquets",
@@ -49,7 +49,7 @@
     },
     "welcome": {
       "title": "Benvinguda i comiat",
-      "description": "Configura missatges de benvinguda i comiat, imatges i rols automatics."
+      "description": "Configura missatges de benvinguda i comiat, imatges i rols automàtics."
     },
     "roles": {
       "title": "Panells de rols",
@@ -65,7 +65,7 @@
     },
     "permissions": {
       "title": "Rols i permisos",
-      "description": "Controla qui pot accedir i gestionar cada modul del panell de control."
+      "description": "Controla qui pot accedir i gestionar cada mòdul del panell de control."
     }
   },
   "ctaSection": {

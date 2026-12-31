@@ -1,41 +1,41 @@
 {
   "title": "Starboard",
-  "subtitle": "Isryskinkite geriausias zinutes rinkdami zvaizdziu reakcijas i dedikuota kanala.",
+  "subtitle": "Išryškinkite geriausias žinutes rinkdami žvaigždžių reakcijas į dedikuotą kanalą.",
   "tabs": {
     "settings": "Nustatymai",
-    "starredMessages": "Pażymetos zinutes"
+    "starredMessages": "Pažymėtos žinutės"
   },
   "settings": {
-    "title": "Starboard konfiguracija",
+    "title": "Starboard konfigūracija",
     "channelId": "Starboard kanalas",
-    "channelIdDesc": "Kanalas, kuriame skelbiamos pazymetos zinutes.",
-    "starEmoji": "Zvaizdutes emodzis",
-    "starEmojiDesc": "Emodzis naudojamas zinuciu zymejimui. Numatytasis yra zvaizdutes emodzis.",
-    "threshold": "Zvaizdziu riba",
-    "thresholdDesc": "Minimalus reakciju skaicius, reikalingas zinutes paskelbimui starboard'e.",
-    "selfStar": "Savyzymejimas",
-    "selfStarDesc": "Leisti zinuciu autoriams pazymeti savo pačiu zinutes.",
+    "channelIdDesc": "Kanalas, kuriame skelbiamos pažymėtos žinutės.",
+    "starEmoji": "Žvaigždutės emodžis",
+    "starEmojiDesc": "Emodžis, naudojamas žinučių žymėjimui. Numatytasis yra žvaigždutės emodžis.",
+    "threshold": "Žvaigždžių riba",
+    "thresholdDesc": "Minimalus reakcijų skaičius, reikalingas žinutės paskelbimui starboard'e.",
+    "selfStar": "Savęs žymėjimas",
+    "selfStarDesc": "Leisti žinučių autoriams pažymėti savo pačių žinutes.",
     "nsfwAllowed": "NSFW leistinas",
-    "nsfwAllowedDesc": "Leisti zinucias is NSFW kanalu pasirodyti starboard'e.",
+    "nsfwAllowedDesc": "Leisti žinutėms iš NSFW kanalų pasirodyti starboard'e.",
     "ignoredChannels": "Ignoruojami kanalai",
-    "ignoredChannelsDesc": "Zinutes is siu kanalu niekada nepasirodys starboard'e."
+    "ignoredChannelsDesc": "Žinutės iš šių kanalų niekada nepasirodys starboard'e."
   },
   "messages": {
     "table": {
-      "original": "Originali zinute",
-      "stars": "Zvaizdutes",
+      "original": "Originali žinutė",
+      "stars": "Žvaigždutės",
       "channel": "Kanalas",
       "date": "Data",
       "author": "Autorius"
     },
-    "noMessages": "Pazymetu zinuciu nera."
+    "noMessages": "Pažymėtų žinučių nėra."
   },
   "toast": {
-    "saved": "Starboard nustatymai issaugoti",
-    "saveFailed": "Nepavyko issaugoti starboard nustatymu"
+    "saved": "Starboard nustatymai išsaugoti",
+    "saveFailed": "Nepavyko išsaugoti starboard nustatymų"
   },
   "actions": {
-    "save": "Issaugoti",
-    "saving": "Issaugoma..."
+    "save": "Išsaugoti",
+    "saving": "Išsaugoma..."
   }
 }

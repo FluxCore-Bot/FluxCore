@@ -1,9 +1,9 @@
 {
-  "title": "Pasirinktines komandos",
-  "subtitle": "Kurkite automatinus atsakytuvus ir prefikso komandas, kurias paleidzio zinutes.",
+  "title": "Pasirinktinės komandos",
+  "subtitle": "Kurkite automatinius atsakytuvus ir prefikso komandas, kurias paleidžia žinutės.",
   "stats": {
-    "totalCommands": "Viso komandu",
-    "enabled": "Ijungta",
+    "totalCommands": "Viso komandų",
+    "enabled": "Įjungta",
     "limit": "{{count}} / 50"
   },
   "tabs": {
@@ -14,70 +14,70 @@
     "name": "Pavadinimas",
     "trigger": "Trigeris",
     "response": "Atsakymas",
-    "cooldown": "Atvelsinimas",
-    "status": "Busena"
+    "cooldown": "Atvėsinimas",
+    "status": "Būsena"
   },
   "triggerTypes": {
     "command": "!komanda",
-    "keyword": "Raktazodis",
+    "keyword": "Raktažodis",
     "startsWith": "Prasideda nuo",
     "regex": "Reguliarusis reiškinys",
     "prefixCommand": "Prefikso komanda (!pavadinimas)",
-    "keywordContains": "Raktazodis (turi)"
+    "keywordContains": "Raktažodis (turi)"
   },
   "dialog": {
-    "createCommand": "Sukurti komanda",
-    "editCommand": "Redaguoti komanda"
+    "createCommand": "Sukurti komandą",
+    "editCommand": "Redaguoti komandą"
   },
   "form": {
     "commandName": "Komandos pavadinimas",
     "triggerText": "Trigerio tekstas",
-    "regexPattern": "Regex sablonas",
+    "regexPattern": "Regex šablonas",
     "triggerType": "Trigerio tipas",
     "response": "Atsakymas",
-    "message": "Zinute",
+    "message": "Žinutė",
     "embedTitle": "Embed pavadinimas",
-    "embedDescription": "Embed aprasymas"
+    "embedDescription": "Embed aprašymas"
   },
   "options": {
-    "cooldown": "Atvelsinimas (sekundes)",
-    "enabled": "Ijungta",
-    "enabledDesc": "Ar si komanda yra aktyvi",
-    "deleteTrigger": "Istrinti trigerio zinute",
-    "deleteTriggerDesc": "Automatiskai istrinti zinute, kuri paleido sia komanda.",
-    "dmResponse": "Atsakymas privatia zinute",
-    "dmResponseDesc": "Siusti atsakyma privatia zinute vietoj kanalo."
+    "cooldown": "Atvėsinimas (sekundės)",
+    "enabled": "Įjungta",
+    "enabledDesc": "Ar ši komanda yra aktyvi",
+    "deleteTrigger": "Ištrinti trigerio žinutę",
+    "deleteTriggerDesc": "Automatiškai ištrinti žinutę, kuri paleido šią komandą.",
+    "dmResponse": "Atsakymas privačia žinute",
+    "dmResponseDesc": "Siųsti atsakymą privačia žinute vietoj kanalo."
   },
   "restrictions": {
     "title": "Apribojimai",
-    "allowedChannels": "Leistini kanalai (tuscia = visi)",
-    "allowedRoles": "Leistinos roles (tuscia = visi)"
+    "allowedChannels": "Leistini kanalai (tuščia = visi)",
+    "allowedRoles": "Leistinos rolės (tuščia = visos)"
   },
   "actions": {
     "create": "Sukurti",
     "update": "Atnaujinti",
-    "cancel": "Atsaukti",
-    "addAction": "Prideti veiksma",
-    "addRole": "Prideti role",
-    "removeRole": "Pasalinti role"
+    "cancel": "Atšaukti",
+    "addAction": "Pridėti veiksmą",
+    "addRole": "Pridėti rolę",
+    "removeRole": "Pašalinti rolę"
   },
   "actionsSection": {
     "title": "Veiksmai ({{count}}/5)"
   },
   "variables": {
-    "description": "Naudokite siuos kintamuosius savo komandu atsakymuose. Jie bus pakeisti tikrosiomis reikszemis, kai komanda bus paleista.",
+    "description": "Naudokite šiuos kintamuosius savo komandų atsakymuose. Jie bus pakeisti tikrosiomis reikšmėmis, kai komanda bus paleista.",
     "table": {
       "variable": "Kintamasis",
-      "description": "Aprasymas"
+      "description": "Aprašymas"
     },
     "entries": {
-      "user": "{user} — Pamini naudotoja, kuris paleido komanda",
+      "user": "{user} — Pamini naudotoją, kuris paleido komandą",
       "username": "{username} — Naudotojo rodomas vardas",
       "userId": "{userId} — Naudotojo ID",
       "server": "{server} — Serverio pavadinimas",
-      "channel": "{channel} — Pamini dabartini kanala",
+      "channel": "{channel} — Pamini dabartinį kanalą",
       "channelName": "{channelName} — Kanalo pavadinimas",
-      "memberCount": "{memberCount} — Bendras serverio nariu skaicius"
+      "memberCount": "{memberCount} — Bendras serverio narių skaičius"
     }
   },
   "toast": {
@@ -85,13 +85,13 @@
     "createFailed": "Nepavyko sukurti komandos",
     "updated": "Komanda atnaujinta",
     "updateFailed": "Nepavyko atnaujinti komandos",
-    "deleted": "Komanda istrinta",
-    "deleteFailed": "Nepavyko istrinti komandos",
-    "toggleEnabled": "Komanda ijungta",
-    "toggleDisabled": "Komanda isjungta",
+    "deleted": "Komanda ištrinta",
+    "deleteFailed": "Nepavyko ištrinti komandos",
+    "toggleEnabled": "Komanda įjungta",
+    "toggleDisabled": "Komanda išjungta",
     "toggleFailed": "Nepavyko perjungti komandos"
   },
-  "empty": "Pasirintiniu komandu nesukurta.",
+  "empty": "Pasirinktinių komandų nesukurta.",
   "loading": "Kraunamos komandos...",
   "badge": {
     "text": "Tekstas",

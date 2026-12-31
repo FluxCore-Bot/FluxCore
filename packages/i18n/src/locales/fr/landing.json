@@ -7,7 +7,7 @@
   "cta": {
     "addToServer": "Ajouter au serveur",
     "openDashboard": "Ouvrir le tableau de bord",
-    "exploreFeatures": "Decouvrir les fonctionnalites"
+    "exploreFeatures": "Découvrir les fonctionnalités"
   },
   "stats": {
     "modules": "Modules",
@@ -16,32 +16,32 @@
     "actions": "Actions d'automatisation"
   },
   "features": {
-    "label": "Fonctionnalites",
+    "label": "Fonctionnalités",
     "title": "Tout ce dont votre serveur a besoin",
-    "subtitle": "Une boite a outils modulaire concue pour les communautes qui exigent fiabilite, flexibilite et controle.",
+    "subtitle": "Une boîte à outils modulaire conçue pour les communautés qui exigent fiabilité, flexibilité et contrôle.",
     "automation": {
-      "title": "Regles d'automatisation",
-      "description": "Creez des workflows complexes bases sur les evenements sans coder. Des declencheurs si-ceci-alors-cela avec {{triggers}} types d'evenements et {{actions}} types d'actions."
+      "title": "Règles d'automatisation",
+      "description": "Créez des workflows complexes basés sur les événements sans coder. Des déclencheurs si-ceci-alors-cela avec {{triggers}} types d'événements et {{actions}} types d'actions."
     },
     "tempVoice": {
       "title": "TempVoice",
-      "description": "Gestion dynamique des salons vocaux. Creation automatique avec modeles de noms personnalises, permissions et nettoyage."
+      "description": "Gestion dynamique des salons vocaux. Création automatique avec modèles de noms personnalisés, permissions et nettoyage."
     },
     "moderation": {
       "title": "Modération",
-      "description": "Consultez et gerez les cas de moderation, configurez les parametres de sanctions."
+      "description": "Consultez et gérez les cas de modération, configurez les paramètres de sanctions."
     },
     "warnings": {
       "title": "Avertissements",
-      "description": "Suivez et gerez les avertissements des membres avec escalade automatique."
+      "description": "Suivez et gérez les avertissements des membres avec escalade automatique."
     },
     "tickets": {
-      "title": "Systeme de tickets",
-      "description": "Creez des panneaux de tickets de support et gerez les tickets ouverts depuis le tableau de bord."
+      "title": "Système de tickets",
+      "description": "Créez des panneaux de tickets de support et gérez les tickets ouverts depuis le tableau de bord."
     },
     "security": {
-      "title": "Securite",
-      "description": "Configurez la protection anti-raid et les parametres de securite du serveur."
+      "title": "Sécurité",
+      "description": "Configurez la protection anti-raid et les paramètres de sécurité du serveur."
     },
     "logs": {
       "title": "Journaux",
@@ -49,27 +49,27 @@
     },
     "welcome": {
       "title": "Bienvenue et adieu",
-      "description": "Configurez les messages de bienvenue et d'adieu, les images et les roles automatiques."
+      "description": "Configurez les messages de bienvenue et d'adieu, les images et les rôles automatiques."
     },
     "roles": {
-      "title": "Panneaux de roles",
-      "description": "Creez des panneaux de roles auto-assignables avec des boutons, des menus deroulants ou des reactions."
+      "title": "Panneaux de rôles",
+      "description": "Créez des panneaux de rôles auto-assignables avec des boutons, des menus déroulants ou des réactions."
     },
     "leveling": {
-      "title": "Systeme de niveaux",
-      "description": "Configurez le gain d'XP, les annonces de montee de niveau, les recompenses de roles et les multiplicateurs."
+      "title": "Système de niveaux",
+      "description": "Configurez le gain d'XP, les annonces de montée de niveau, les récompenses de rôles et les multiplicateurs."
     },
     "giveaways": {
       "title": "Concours",
-      "description": "Organisez des concours avec une duree, des conditions de participation et une selection de gagnants personnalisables."
+      "description": "Organisez des concours avec une durée, des conditions de participation et une sélection de gagnants personnalisables."
     },
     "permissions": {
-      "title": "Roles et permissions",
-      "description": "Controlez qui peut acceder et gerer chaque module du tableau de bord."
+      "title": "Rôles et permissions",
+      "description": "Contrôlez qui peut accéder et gérer chaque module du tableau de bord."
     }
   },
   "ctaSection": {
-    "title": "Pret a ameliorer votre communaute ?",
+    "title": "Prêt à améliorer votre communauté ?",
     "subtitle": "Ajoutez le bot, connectez-vous avec Discord et choisissez ce que vous voulez activer."
   },
   "footer": {

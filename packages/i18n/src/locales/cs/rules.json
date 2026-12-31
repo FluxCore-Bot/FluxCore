@@ -144,7 +144,7 @@
     "excludeChannels": "Nikdy v těchto kanálech",
     "excludeRoles": "Nikdy členové s těmito rolemi",
     "excludeUsers": "Nikdy tito členové",
-    "unsupportedWarning": "Tato spouštěč nedokáže vyhodnotit tyto filtry ({{filters}}), takže se pravidlo nikdy nespustí, dokud jsou nastavené.",
+    "unsupportedWarning": "Tento spouštěč nedokáže vyhodnotit tyto filtry ({{filters}}), takže se pravidlo nikdy nespustí, dokud jsou nastavené.",
     "removeUnsupported": "Odebrat filtry, které nelze použít",
     "addMember": "Přidat člena...",
     "memberSearchHint": "Zadejte jméno a vyhledejte členy"

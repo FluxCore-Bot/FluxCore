@@ -1,6 +1,6 @@
 {
   "title": "Paneles de roles",
-  "subtitle": "Crea paneles de roles autoasignables usando botones, menus desplegables o reacciones.",
+  "subtitle": "Crea paneles de roles autoasignables usando botones, menús desplegables o reacciones.",
   "stats": {
     "totalPanels": "Total de paneles",
     "deployed": "Desplegados",
@@ -18,18 +18,18 @@
     "status": "Estado"
   },
   "panelTypes": {
-    "reaction": "Reaccion",
-    "button": "Boton",
+    "reaction": "Reacción",
+    "button": "Botón",
     "dropdown": "Menu desplegable"
   },
   "panelModes": {
     "toggle": "Alternar",
-    "unique": "Unico",
+    "unique": "Único",
     "verify": "Verificar"
   },
   "panelModeDescriptions": {
     "toggle": "Alternar (agregar/quitar)",
-    "unique": "Unico (uno a la vez)",
+    "unique": "Único (uno a la vez)",
     "verify": "Verificar (solo agregar)"
   },
   "status": {
@@ -46,15 +46,15 @@
     "type": "Tipo",
     "mode": "Modo",
     "channel": "Canal",
-    "minRoles": "Roles minimos",
+    "minRoles": "Roles mínimos",
     "minRolesPlaceholder": "0",
-    "maxRoles": "Roles maximos",
+    "maxRoles": "Roles máximos",
     "maxRolesPlaceholder": "Todos",
     "embedSection": "Embed",
-    "embedTitle": "Titulo",
-    "embedTitlePlaceholder": "Titulo del panel (por defecto el nombre del panel)",
-    "embedDescription": "Descripcion",
-    "embedDescriptionPlaceholder": "Texto de descripcion",
+    "embedTitle": "Título",
+    "embedTitlePlaceholder": "Título del panel (por defecto el nombre del panel)",
+    "embedDescription": "Descripción",
+    "embedDescriptionPlaceholder": "Texto de descripción",
     "rolesCount": "Roles ({{count}}/25)",
     "addRole": "Agregar rol"
   },
@@ -62,13 +62,13 @@
     "role": "Rol",
     "label": "Etiqueta",
     "emoji": "Emoji",
-    "description": "Descripcion",
+    "description": "Descripción",
     "style": "Estilo"
   },
   "buttonStyles": {
     "primary": "Principal",
     "secondary": "Secundario",
-    "success": "Exito",
+    "success": "Éxito",
     "danger": "Peligro"
   },
   "actions": {
@@ -84,7 +84,7 @@
     "title": "Vista previa en vivo",
     "selectRoles": "Seleccionar roles..."
   },
-  "empty": "Aun no se han creado paneles de roles. Haz clic en \"Crear panel\" para comenzar.",
+  "empty": "Aún no se han creado paneles de roles. Haz clic en \"Crear panel\" para comenzar.",
   "toast": {
     "created": "Panel creado",
     "createFailed": "Error al crear el panel",
@@ -96,7 +96,7 @@
     "deployFailed": "Error al enviar el panel",
     "nameRequired": "El nombre del panel es obligatorio",
     "channelRequired": "El canal es obligatorio",
-    "maxRolesReached": "Maximo 25 roles por panel",
+    "maxRolesReached": "Máximo 25 roles por panel",
     "roleRequired": "Elige un rol para cada entrada."
   },
   "loading": "Cargando paneles...",

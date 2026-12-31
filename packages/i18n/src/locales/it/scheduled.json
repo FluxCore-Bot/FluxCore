@@ -26,14 +26,14 @@
     "text": "Testo",
     "embed": "Embed",
     "enabled": "Attivato",
-    "enabledDesc": "Se questo messaggio programmato e attivo."
+    "enabledDesc": "Se questo messaggio programmato è attivo."
   },
   "cronPresets": {
     "everyHour": "Ogni ora",
     "every6Hours": "Ogni 6 ore",
     "daily9am": "Giornaliero alle 9",
     "dailyMidnight": "Giornaliero a mezzanotte",
-    "weeklyMonday": "Settimanale il lunedi",
+    "weeklyMonday": "Settimanale il lunedì",
     "monthly1st": "Mensile il 1°",
     "custom": "Personalizzato"
   },
@@ -41,7 +41,7 @@
     "title": "Titolo",
     "description": "Descrizione",
     "color": "Colore (hex)",
-    "footer": "Pie di pagina",
+    "footer": "Piè di pagina",
     "thumbnail": "URL miniatura",
     "image": "URL immagine"
   },
@@ -74,8 +74,8 @@
     "cancel": "Annulla"
   },
   "validation": {
-    "nameRequired": "Il nome del messaggio e obbligatorio",
-    "channelRequired": "Il canale e obbligatorio"
+    "nameRequired": "Il nome del messaggio è obbligatorio",
+    "channelRequired": "Il canale è obbligatorio"
   },
   "cronPreview": {
     "nextRuns": "Prossime esecuzioni"

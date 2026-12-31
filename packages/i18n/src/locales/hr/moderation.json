@@ -1,12 +1,12 @@
 {
   "title": "Moderacija",
-  "subtitle": "Pregledajte i upravljajte moderacijskim slucajevima, konfigurirajte postavke kazni.",
+  "subtitle": "Pregledajte i upravljajte moderacijskim slučajevima, konfigurirajte postavke kazni.",
   "stats": {
-    "totalCases": "Ukupno slucajeva",
+    "totalCases": "Ukupno slučajeva",
     "activeTempbans": "Aktivne privremene zabrane",
     "last24h": "Zadnjih 24h"
   },
-  "cases": "Slucajevi",
+  "cases": "Slučajevi",
   "actions": {
     "ban": "Zabrana",
     "tempban": "Privremena zabrana",
@@ -14,7 +14,7 @@
     "timeout": "Istek vremena",
     "softban": "Meka zabrana",
     "warn": "Upozorenje",
-    "note": "Biljeska"
+    "note": "Bilješka"
   },
   "table": {
     "id": "ID",
@@ -23,7 +23,7 @@
     "moderator": "Moderator",
     "reason": "Razlog",
     "date": "Datum",
-    "noCases": "Nisu pronadeni slucajevi.",
+    "noCases": "Nisu pronađeni slučajevi.",
     "noReason": "Bez razloga",
     "noCasesDesc": "Nijedan slučaj ne odgovara vašim filtrima",
     "controls": "Radnje slučaja"
@@ -41,11 +41,11 @@
   },
   "pagination": {
     "previous": "Prethodna",
-    "next": "Sljedeca",
+    "next": "Sljedeća",
     "page": "Stranica {{page}} od {{total}}"
   },
   "editDialog": {
-    "title": "Uredi razlog slucaja #{{id}}",
+    "title": "Uredi razlog slučaja #{{id}}",
     "placeholder": "Unesite novi razlog...",
     "saving": "Spremanje...",
     "required": "Unesite razlog.",
@@ -53,7 +53,7 @@
     "restored": "Vaše nespremljene promjene su vraćene."
   },
   "editReason": "Uredi razlog",
-  "deleteCase": "Obrisi slucaj",
+  "deleteCase": "Obriši slučaj",
   "settings": {
     "title": "Postavke",
     "dmOnPunishment": "Poruka pri kazni",
@@ -69,7 +69,7 @@
     "caseUpdated": "Slučaj ažuriran",
     "deleteFailed": "Brisanje slučaja nije uspjelo",
     "updateFailed": "Ažuriranje slučaja nije uspjelo",
-    "settingFailed": "Azuriranje postavke nije uspjelo"
+    "settingFailed": "Ažuriranje postavke nije uspjelo"
   },
   "loadError": {
     "title": "Slučajevi se nisu mogli učitati",

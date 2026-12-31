@@ -1,10 +1,10 @@
 {
-  "title": "Moderacao",
-  "subtitle": "Consulte e gira os casos de moderacao, configure as definicoes de punicoes.",
+  "title": "Moderação",
+  "subtitle": "Consulte e gira os casos de moderação, configure as definições de punições.",
   "stats": {
     "totalCases": "Total de casos",
     "activeTempbans": "Tempbans ativos",
-    "last24h": "Ultimas 24h"
+    "last24h": "Últimas 24h"
   },
   "cases": "Casos",
   "actions": {
@@ -18,7 +18,7 @@
   },
   "table": {
     "id": "ID",
-    "action": "Acao",
+    "action": "Ação",
     "target": "Alvo",
     "moderator": "Moderador",
     "reason": "Motivo",
@@ -29,7 +29,7 @@
     "controls": "Ações do caso"
   },
   "filter": {
-    "allActions": "Todas as acoes",
+    "allActions": "Todas as ações",
     "anyMember": "Todos os membros",
     "memberHint": "Pesquise pelo nome ou cole um ID de utilizador para encontrar alguém que saiu.",
     "searchFailed": "Não foi possível pesquisar membros. Tente novamente.",
@@ -42,7 +42,7 @@
   "pagination": {
     "previous": "Anterior",
     "next": "Seguinte",
-    "page": "Pagina {{page}} de {{total}}"
+    "page": "Página {{page}} de {{total}}"
   },
   "editDialog": {
     "title": "Editar motivo do caso #{{id}}",
@@ -55,11 +55,11 @@
   "editReason": "Editar motivo",
   "deleteCase": "Eliminar caso",
   "settings": {
-    "title": "Definicoes",
+    "title": "Definições",
     "dmOnPunishment": "MD ao punir",
     "dmOnPunishmentDesc": "Enviar uma DM aos utilizadores quando recebem um ban, tempban, softban, expulsão ou timeout.",
-    "modLogChannel": "Canal de registo de moderacao",
-    "modLogChannelDesc": "Canal onde as acoes de moderacao sao registadas.",
+    "modLogChannel": "Canal de registo de moderação",
+    "modLogChannelDesc": "Canal onde as ações de moderação são registadas.",
     "loadFailed": "Não foi possível carregar as definições.",
     "noAccess": "Não tem permissão para ver ou alterar estas definições.",
     "channelMissing": "Este canal já não existe. Escolha outro."
@@ -69,7 +69,7 @@
     "caseUpdated": "Caso atualizado",
     "deleteFailed": "Falha ao excluir o caso",
     "updateFailed": "Falha ao atualizar o caso",
-    "settingFailed": "Falha ao atualizar a definicao"
+    "settingFailed": "Falha ao atualizar a definição"
   },
   "loadError": {
     "title": "Não foi possível carregar os casos",

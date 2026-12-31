@@ -1,6 +1,6 @@
 {
   "title": "Ruoli e permessi",
-  "subtitle": "Controlla chi puo accedere e gestire ogni modulo del pannello.",
+  "subtitle": "Controlla chi può accedere e gestire ogni modulo del pannello.",
   "actions": {
     "createRole": "Crea ruolo"
   },
@@ -132,7 +132,7 @@
   },
   "confirm": {
     "deleteTitle": "Eliminare il ruolo \"{{name}}\"?",
-    "deleteMessage": "Questo rimuovera il ruolo e disassegnera tutti i membri. Questa azione non puo essere annullata."
+    "deleteMessage": "Questo rimuoverà il ruolo e disassegnerà tutti i membri. Questa azione non può essere annullata."
   },
   "deleteButton": {
     "delete": "Elimina"

@@ -1,41 +1,41 @@
 {
   "title": "Starboard",
-  "subtitle": "Istaknite najbolje poruke prikupljanjem zvezdanih reakcija u namenski kanal.",
+  "subtitle": "Истакните најбоље поруке прикупљањем звезданих реакција у наменски канал.",
   "tabs": {
-    "settings": "Podesavanja",
-    "starredMessages": "Poruke sa zvezdama"
+    "settings": "Подешавања",
+    "starredMessages": "Поруке са звездама"
   },
   "settings": {
-    "title": "Konfiguracija Starboarda",
-    "channelId": "Starboard kanal",
-    "channelIdDesc": "Kanal u koji se objavljuju poruke sa zvezdama.",
-    "starEmoji": "Emotikon zvezdice",
-    "starEmojiDesc": "Emotikon koji se koristi za oznacavanje poruka. Podrazumevano je emotikon zvezdice.",
-    "threshold": "Prag zvezdica",
-    "thresholdDesc": "Minimalan broj reakcija potreban za objavu poruke na starboard.",
-    "selfStar": "Sopstvena zvezdica",
-    "selfStarDesc": "Dozvolite autorima poruka da oznace sopstvene poruke.",
-    "nsfwAllowed": "NSFW dozvoljeno",
-    "nsfwAllowedDesc": "Dozvolite porukama iz NSFW kanala da se pojave na starboardu.",
-    "ignoredChannels": "Ignorisani kanali",
-    "ignoredChannelsDesc": "Poruke iz ovih kanala se nikada nece pojaviti na starboardu."
+    "title": "Конфигурација Starboard-а",
+    "channelId": "Starboard канал",
+    "channelIdDesc": "Канал у који се објављују поруке са звездама.",
+    "starEmoji": "Емотикон звездице",
+    "starEmojiDesc": "Емотикон који се користи за означавање порука. Подразумевано је емотикон звездице.",
+    "threshold": "Праг звездица",
+    "thresholdDesc": "Минималан број реакција потребан за објаву поруке на starboard.",
+    "selfStar": "Сопствена звездица",
+    "selfStarDesc": "Дозволите ауторима порука да означе сопствене поруке.",
+    "nsfwAllowed": "NSFW дозвољено",
+    "nsfwAllowedDesc": "Дозволите порукама из NSFW канала да се појаве на starboard-у.",
+    "ignoredChannels": "Игнорисани канали",
+    "ignoredChannelsDesc": "Поруке из ових канала се никада неће појавити на starboard-у."
   },
   "messages": {
     "table": {
-      "original": "Originalna poruka",
-      "stars": "Zvezdice",
-      "channel": "Kanal",
-      "date": "Datum",
-      "author": "Autor"
+      "original": "Оригинална порука",
+      "stars": "Звездице",
+      "channel": "Канал",
+      "date": "Датум",
+      "author": "Аутор"
     },
-    "noMessages": "Nema poruka sa zvezdama."
+    "noMessages": "Нема порука са звездама."
   },
   "toast": {
-    "saved": "Podesavanja starboarda sacuvana",
-    "saveFailed": "Cuvanje podesavanja starboarda nije uspelo"
+    "saved": "Подешавања starboard-а сачувана",
+    "saveFailed": "Чување подешавања starboard-а није успело"
   },
   "actions": {
-    "save": "Sacuvaj",
-    "saving": "Cuvanje..."
+    "save": "Сачувај",
+    "saving": "Чување..."
   }
 }

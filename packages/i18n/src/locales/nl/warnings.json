@@ -57,7 +57,7 @@
   "settings": {
     "title": "Waarschuwingsinstellingen",
     "dmOnWarn": "DM bij waarschuwing",
-    "dmOnWarnDesc": "Stuur een directe berichtgeving naar de gebruiker wanneer hij een waarschuwing ontvangt.",
+    "dmOnWarnDesc": "Stuur een direct bericht naar de gebruiker wanneer hij een waarschuwing ontvangt.",
     "requireReason": "Reden vereisen",
     "requireReasonDesc": "Moderators moeten een reden opgeven bij het geven van een waarschuwing."
   },

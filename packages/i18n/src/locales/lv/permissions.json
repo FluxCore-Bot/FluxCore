@@ -1,37 +1,37 @@
 {
-  "title": "Lomas un atlaujas",
-  "subtitle": "Kontrolejiet, kas var piekluut un parvalddit katru vadibas panela moduli.",
+  "title": "Lomas un atļaujas",
+  "subtitle": "Kontrolējiet, kas var piekļūt katram vadības paneļa modulim un to pārvaldīt.",
   "actions": {
     "createRole": "Izveidot lomu"
   },
   "permissionSystem": {
-    "title": "Atlauju sistema",
-    "active": "Aktiva — administratori ir ierobezoti ar piesskiritajam atlaujam.",
-    "inactive": "Neaktiva — visi administratori ar MANAGE_GUILD ir pilna piekluve.",
-    "enabledToast": "Atlauju sistema iespejota",
-    "disabledToast": "Atlauju sistema atspejota — visiem administratoriem ir pilna piekluve",
+    "title": "Atļauju sistēma",
+    "active": "Aktīva — administratori ir ierobežoti ar piešķirtajām atļaujām.",
+    "inactive": "Neaktīva — visiem administratoriem ar MANAGE_GUILD ir pilna piekļuve.",
+    "enabledToast": "Atļauju sistēma iespējota",
+    "disabledToast": "Atļauju sistēma atspējota — visiem administratoriem ir pilna piekļuve",
     "enableTitle": "Ieslēgt atļauju sistēmu?",
     "enableDesc": "Visi, izņemot servera īpašnieku, varēs piekļūt tikai tam, ko atļauj viņu paneļa lomas. Cilvēki bez lomas zaudē piekļuvi, līdz to saņem."
   },
   "tabs": {
     "roles": "Lomas",
-    "auditLog": "Audita zurnals"
+    "auditLog": "Audita žurnāls"
   },
   "roleList": {
-    "title": "Vadibas panela lomas",
+    "title": "Vadības paneļa lomas",
     "empty": "Lomas nav izveidotas.",
-    "default": "Noklusetais",
-    "delete": "Dzest"
+    "default": "Noklusētais",
+    "delete": "Dzēst"
   },
   "presets": {
-    "title": "Atra pievienosana no veidnes",
+    "title": "Ātra pievienošana no veidnes",
     "createdToast": "Loma \"{{name}}\" izveidota"
   },
   "roleEditor": {
     "name": "Lomas nosaukums",
-    "color": "Krasa",
-    "defaultRole": "Noklusetaa loma",
-    "permissions": "Atlaujas",
+    "color": "Krāsa",
+    "defaultRole": "Noklusētā loma",
+    "permissions": "Atļaujas",
     "allBadge": "Visas",
     "permissionLabel": "{{action}} {{resource}}",
     "registryError": "Neizdevās ielādēt atļauju sarakstu. Mēģiniet atsvaidzināt lapu.",
@@ -54,28 +54,28 @@
     }
   },
   "createDialog": {
-    "title": "Izveidot vadibas panela lomu",
+    "title": "Izveidot vadības paneļa lomu",
     "name": "Nosaukums",
     "namePlaceholder": "piem. Moderators",
-    "color": "Krasa"
+    "color": "Krāsa"
   },
   "permissionCategories": {
     "dashboard": "Vadības panelis",
-    "actions": "Darbibas un automatizacija",
+    "actions": "Darbības un automatizācija",
     "tempvoice": "TempVoice",
     "welcome": "Sveiciens un atvadas",
-    "moderation": "Moderacija",
-    "logging": "Zurnalosana",
-    "leveling": "Limeni",
-    "roles": "Lomu paneli",
-    "tickets": "Biletes",
-    "suggestions": "Ierosinajumi",
+    "moderation": "Moderācija",
+    "logging": "Žurnālošana",
+    "leveling": "Līmeņi",
+    "roles": "Lomu paneļi",
+    "tickets": "Biļetes",
+    "suggestions": "Ierosinājumi",
     "starboard": "Starboard",
     "giveaways": "Izlozes",
-    "security": "Drosiba",
-    "scheduled": "Ieplanotie zinojumi",
-    "commands": "Pieelagotas komandas",
-    "settings": "Servera iestatijumi"
+    "security": "Drošība",
+    "scheduled": "Ieplānotie ziņojumi",
+    "commands": "Pielāgotas komandas",
+    "settings": "Servera iestatījumi"
   },
   "resources": {
     "roles": "Lomas",
@@ -106,41 +106,41 @@
   },
   "audit": {
     "table": {
-      "user": "Lietotajs",
-      "action": "Darbiba",
-      "target": "Merkis",
+      "user": "Lietotājs",
+      "action": "Darbība",
+      "target": "Mērķis",
       "timestamp": "Kad"
     },
-    "noEntries": "Audita zurnala ierakstu nav.",
+    "noEntries": "Audita žurnāla ierakstu nav.",
     "ownOnly": "Tiek rādītas tikai jūsu darbības. Servera īpašnieks redz visu darbības."
   },
   "pagination": {
-    "previous": "Iepriekssejais",
-    "next": "Nakamais",
+    "previous": "Iepriekšējais",
+    "next": "Nākamais",
     "page": "Lapa {{current}} no {{total}}"
   },
   "toast": {
     "roleCreated": "Loma \"{{name}}\" izveidota",
-    "roleCreateFailed": "Neizdevas izveidot lomu",
+    "roleCreateFailed": "Neizdevās izveidot lomu",
     "roleUpdated": "Loma atjaunota",
-    "roleUpdateFailed": "Neizdevas atjaunot lomu",
-    "roleDeleted": "Loma dzesta",
-    "roleDeleteFailed": "Neizdevas dzest lomu",
+    "roleUpdateFailed": "Neizdevās atjaunot lomu",
+    "roleDeleted": "Loma dzēsta",
+    "roleDeleteFailed": "Neizdevās dzēst lomu",
     "memberAdded": "{{name}} pievienots lomai",
     "memberRemoved": "{{name}} noņemts no lomas",
     "memberRestored": "{{name}} atjaunots lomā"
   },
   "confirm": {
-    "deleteTitle": "Dzest lomu \"{{name}}\"?",
-    "deleteMessage": "Tas noneems lomu un atcels piesskirssanu visiem dalibniekiem. So darbibu nevar atsaukt."
+    "deleteTitle": "Dzēst lomu \"{{name}}\"?",
+    "deleteMessage": "Tas noņems lomu un atcels piešķiršanu visiem dalībniekiem. Šo darbību nevar atsaukt."
   },
   "deleteButton": {
-    "delete": "Dzest"
+    "delete": "Dzēst"
   },
   "createButton": {
     "create": "Izveidot"
   },
-  "loading": "Iellade atlaujas...",
+  "loading": "Ielādē atļaujas...",
   "guard": {
     "deniedTitle": "Piekļuve liegta",
     "deniedMessage": "Jums nav atļaujas piekļūt modulim <1>{{module}}</1>.",

@@ -3,7 +3,7 @@
   "subtitle": "Volg en bestuur ledewaarskuwings met outomatiese eskalasie.",
   "stats": {
     "totalWarnings": "Totale Waarskuwings",
-    "escalationRules": "Eskalasie-reels"
+    "escalationRules": "Eskalasie-reëls"
   },
   "tabs": {
     "warnings": "Waarskuwingslogboek",
@@ -42,9 +42,9 @@
     "threshold": "Drempel",
     "action": "Aksie",
     "duration": "Duur",
-    "noRules": "Geen eskalasie-reels opgestel nie.",
-    "addRule": "Voeg Eskalasie-reel By",
-    "addButton": "Voeg Reel By",
+    "noRules": "Geen eskalasie-reëls opgestel nie.",
+    "addRule": "Voeg Eskalasie-reël By",
+    "addButton": "Voeg Reël By",
     "warnings": "{{count}} waarskuwings",
     "min": "{{count}} min",
     "timeout": "Tyduit",

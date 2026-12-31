@@ -1,9 +1,9 @@
 {
-  "title": "Sorteios",
-  "subtitle": "Organiza sorteios con duración personalizable, requisitos de participación e selección de gañadores.",
+  "title": "Sorteos",
+  "subtitle": "Organiza sorteos con duración personalizable, requisitos de participación e selección de gañadores.",
   "stats": {
-    "activeGiveaways": "Sorteios Activos",
-    "pastGiveaways": "Sorteios Pasados"
+    "activeGiveaways": "Sorteos Activos",
+    "pastGiveaways": "Sorteos Pasados"
   },
   "table": {
     "prize": "Premio",
@@ -18,7 +18,7 @@
     "cancelled": "Cancelado"
   },
   "actions": {
-    "create": "Crear Sorteio",
+    "create": "Crear Sorteo",
     "edit": "Editar",
     "end": "Rematar",
     "reroll": "Novo sorteo",
@@ -32,19 +32,19 @@
     "requiredRole": "Rol Requirido"
   },
   "toast": {
-    "created": "Sorteio creado",
-    "createFailed": "Non se puido crear o sorteio",
-    "updated": "Sorteio actualizado",
-    "updateFailed": "Non se puido actualizar o sorteio",
-    "ended": "Sorteio rematado",
-    "endFailed": "Non se puido rematar o sorteio",
+    "created": "Sorteo creado",
+    "createFailed": "Non se puido crear o sorteo",
+    "updated": "Sorteo actualizado",
+    "updateFailed": "Non se puido actualizar o sorteo",
+    "ended": "Sorteo rematado",
+    "endFailed": "Non se puido rematar o sorteo",
     "rerolled": "Gañadores sorteados de novo",
     "rerollFailed": "Non se puideron sortear de novo os gañadores",
-    "deleted": "Sorteio eliminado",
-    "deleteFailed": "Non se puido eliminar o sorteio"
+    "deleted": "Sorteo eliminado",
+    "deleteFailed": "Non se puido eliminar o sorteo"
   },
-  "empty": "Aínda non hai sorteios. Crea un para comezar.",
-  "loading": "Cargando sorteios...",
+  "empty": "Aínda non hai sorteos. Crea un para comezar.",
+  "loading": "Cargando sorteos...",
   "rerollTitle": "Sortear novos gañadores de {{prize}}?",
   "rerollDesc": "Isto substitúe os gañadores actuais e anuncia os novos en Discord."
 }

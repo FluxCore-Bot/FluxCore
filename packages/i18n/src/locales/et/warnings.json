@@ -43,7 +43,7 @@
     "action": "Toiming",
     "duration": "Kestus",
     "noRules": "Eskalatsioonireegleid pole seadistatud.",
-    "addRule": "Lisa eskalaatsioonireegel",
+    "addRule": "Lisa eskalatsioonireegel",
     "addButton": "Lisa reegel",
     "warnings": "{{count}} hoiatust",
     "min": "{{count}} min",

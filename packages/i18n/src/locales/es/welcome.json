@@ -1,17 +1,17 @@
 {
   "title": "Bienvenida y despedida",
-  "subtitle": "Configura mensajes de bienvenida y despedida, imagenes y roles automaticos.",
+  "subtitle": "Configura mensajes de bienvenida y despedida, imágenes y roles automáticos.",
   "tabs": {
     "welcome": "Bienvenida",
     "welcomeImage": "Imagen de bienvenida",
     "farewell": "Despedida",
     "farewellImage": "Imagen de despedida",
     "dm": "MD de bienvenida",
-    "autorole": "Rol automatico"
+    "autorole": "Rol automático"
   },
   "welcome": {
     "title": "Mensaje de bienvenida",
-    "description": "Envia un embed personalizado cuando un nuevo miembro se une.",
+    "description": "Envía un embed personalizado cuando un nuevo miembro se une.",
     "embedBuilder": "Editor de embed"
   },
   "welcomeImage": {
@@ -20,7 +20,7 @@
   },
   "farewell": {
     "title": "Mensaje de despedida",
-    "description": "Envia un mensaje cuando un miembro abandona el servidor."
+    "description": "Envía un mensaje cuando un miembro abandona el servidor."
   },
   "farewellImage": {
     "title": "Imagen de despedida",
@@ -28,17 +28,17 @@
   },
   "dm": {
     "title": "MD de bienvenida",
-    "description": "Envia un mensaje directo a los nuevos miembros. Fallara silenciosamente si los MD estan desactivados."
+    "description": "Envía un mensaje directo a los nuevos miembros. Fallará silenciosamente si los MD están desactivados."
   },
   "autorole": {
-    "title": "Rol automatico",
-    "description": "Asigna roles automaticamente a los nuevos miembros cuando se unen. Los bots estan excluidos. El bot debe tener un rol superior a los roles listados aqui."
+    "title": "Rol automático",
+    "description": "Asigna roles automáticamente a los nuevos miembros cuando se unen. Los bots están excluidos. El bot debe tener un rol superior a los roles listados aquí."
   },
   "embed": {
-    "title": "Titulo",
-    "description": "Descripcion",
+    "title": "Título",
+    "description": "Descripción",
     "color": "Color (hex)",
-    "footer": "Pie de pagina",
+    "footer": "Pie de página",
     "thumbnail": "URL de miniatura",
     "image": "URL de imagen",
     "variables": "Variables:",
@@ -145,8 +145,8 @@
   "sendTest": "Enviar mensaje de prueba",
   "sending": "Enviando...",
   "toast": {
-    "saved": "Configuracion de bienvenida guardada",
-    "saveFailed": "Error al guardar la configuracion",
+    "saved": "Configuración de bienvenida guardada",
+    "saveFailed": "Error al guardar la configuración",
     "testSent": "Mensaje de prueba enviado",
     "testFailed": "Error al enviar el mensaje de prueba"
   }

@@ -3,7 +3,7 @@
   "subtitle": "Configura la protecció anti-raid i els ajustos de seguretat del servidor.",
   "antiRaid": {
     "title": "Protecció anti-raid",
-    "description": "Activa la detecció automatica i la resposta a atacs coordinats, comptes sospitosos i accions destructives."
+    "description": "Activa la detecció automàtica i la resposta a atacs coordinats, comptes sospitosos i accions destructives."
   },
   "sections": {
     "antiNuke": "Anti-destrucció",
@@ -27,9 +27,9 @@
   },
   "accountAge": {
     "title": "Filtre d'antiguitat del compte",
-    "description": "Actua automaticament contra comptes mes joves que una edat minima. Posa 0 per desactivar.",
-    "minAge": "Antiguitat minima del compte (dies)",
-    "minAgeHint": "0 = desactivat. Els comptes mes joves que aixo seran sancionats.",
+    "description": "Actua automàticament contra comptes més joves que una edat mínima. Posa 0 per desactivar.",
+    "minAge": "Antiguitat mínima del compte (dies)",
+    "minAgeHint": "0 = desactivat. Els comptes més joves que això seran sancionats.",
     "action": "Acció"
   },
   "antiNuke": {
@@ -39,8 +39,8 @@
     "thresholdHint": "Nombre d'eliminacions en 10 segons per activar la quarantena"
   },
   "lockdown": {
-    "title": "Bloqueig automatic per raid",
-    "description": "Bloqueja automaticament tots els canals quan es detecta un raid.",
+    "title": "Bloqueig automàtic per raid",
+    "description": "Bloqueja automàticament tots els canals quan es detecta un raid.",
     "whitelistedRolesHint": "Els membres amb aquests rols estaran exempts de la detecció de raids.",
     "disableButton": "Desactivar bloqueig",
     "active": "Bloqueig actiu",
@@ -48,7 +48,7 @@
   },
   "events": {
     "title": "Esdeveniments de raid recents",
-    "empty": "Encara no s'han registrat esdeveniments de raid. Els esdeveniments apareixeran aqui quan s'activi la detecció de raids.",
+    "empty": "Encara no s'han registrat esdeveniments de raid. Els esdeveniments apareixeran aquí quan s'activi la detecció de raids.",
     "accountAgeLabel": "Antiguitat del compte: {{days}}d",
     "table": {
       "type": "Tipus",
@@ -71,8 +71,8 @@
   },
   "pagination": {
     "previous": "Anterior",
-    "next": "Seguent",
-    "page": "Pagina {{current}} de {{total}}"
+    "next": "Següent",
+    "page": "Pàgina {{current}} de {{total}}"
   },
   "toast": {
     "saved": "Configuració anti-raid desada",

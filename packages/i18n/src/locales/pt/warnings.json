@@ -1,6 +1,6 @@
 {
   "title": "Avisos",
-  "subtitle": "Acompanhe e gira os avisos dos membros com escalamento automatico.",
+  "subtitle": "Acompanhe e gira os avisos dos membros com escalamento automático.",
   "stats": {
     "totalWarnings": "Total de avisos",
     "escalationRules": "Regras de escalamento"
@@ -8,7 +8,7 @@
   "tabs": {
     "warnings": "Registo de avisos",
     "escalation": "Escalamento",
-    "settings": "Definicoes"
+    "settings": "Definições"
   },
   "table": {
     "id": "ID",
@@ -20,7 +20,7 @@
   "pagination": {
     "previous": "Anterior",
     "next": "Seguinte",
-    "page": "Pagina {{page}} de {{total}} ({{count}} no total)"
+    "page": "Página {{page}} de {{total}} ({{count}} no total)"
   },
   "loading": "A carregar avisos...",
   "noWarnings": "Nenhum aviso encontrado.",
@@ -29,36 +29,36 @@
     "warningsFailed": "Falha ao eliminar o aviso",
     "allCleared": "Todos os avisos limpos para o utilizador",
     "clearFailed": "Falha ao limpar os avisos",
-    "thresholdAdded": "Limiar de punicao adicionado",
-    "thresholdFailed": "Falha ao adicionar a punicao",
-    "thresholdRemoved": "Punicao removida",
-    "removeFailed": "Falha ao remover a punicao",
-    "settingFailed": "Falha ao atualizar a definicao",
-    "thresholdInvalid": "O limiar deve ser um numero positivo"
+    "thresholdAdded": "Limiar de punição adicionado",
+    "thresholdFailed": "Falha ao adicionar a punição",
+    "thresholdRemoved": "Punição removida",
+    "removeFailed": "Falha ao remover a punição",
+    "settingFailed": "Falha ao atualizar a definição",
+    "thresholdInvalid": "O limiar deve ser um número positivo"
   },
   "escalation": {
-    "title": "Escalamento de punicoes",
-    "description": "Configure acoes automaticas quando um utilizador atinge um certo numero de avisos.",
+    "title": "Escalamento de punições",
+    "description": "Configure ações automáticas quando um utilizador atinge um certo número de avisos.",
     "threshold": "Limiar",
-    "action": "Acao",
-    "duration": "Duracao",
+    "action": "Ação",
+    "duration": "Duração",
     "noRules": "Nenhuma regra de escalamento configurada.",
     "addRule": "Adicionar regra de escalamento",
     "addButton": "Adicionar regra",
     "warnings": "{{count}} avisos",
     "min": "{{count}} min",
     "timeout": "Timeout",
-    "kick": "Expulsao",
+    "kick": "Expulsão",
     "ban": "Banimento",
-    "durationLabel": "Duracao (segundos)",
+    "durationLabel": "Duração (segundos)",
     "thresholdPlaceholder": "ex. 3",
     "durationPlaceholder": "ex. 3600"
   },
   "settings": {
-    "title": "Definicoes de avisos",
+    "title": "Definições de avisos",
     "dmOnWarn": "MD ao avisar",
     "dmOnWarnDesc": "Enviar uma mensagem direta ao utilizador quando recebe um aviso.",
-    "requireReason": "Motivo obrigatorio",
+    "requireReason": "Motivo obrigatório",
     "requireReasonDesc": "Os moderadores devem fornecer um motivo ao emitir um aviso."
   },
   "noWarningsDesc": "Nenhuma advertência foi emitida ainda",

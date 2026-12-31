@@ -5,7 +5,7 @@
   },
   "permissions": {
     "noGuildPermission": "Nessun permesso per questo server",
-    "botNotInGuild": "Il bot non e in questo server",
+    "botNotInGuild": "Il bot non è in questo server",
     "insufficientPermissions": "Permessi insufficienti",
     "permissionsNotResolved": "Permessi non risolti"
   },
@@ -15,14 +15,14 @@
   },
   "resources": {
     "notFound": "Non trovato",
-    "alreadyExists": "{{resource}} esiste gia",
+    "alreadyExists": "{{resource}} esiste già",
     "limitReached": "Massimo {{max}} {{resource}} per server",
     "createFailed": "Impossibile creare {{resource}}",
     "updateFailed": "Impossibile aggiornare {{resource}}",
     "deleteFailed": "Impossibile eliminare {{resource}}"
   },
   "server": {
-    "rateLimited": "Troppe richieste. Riprova piu tardi."
+    "rateLimited": "Troppe richieste. Riprova più tardi."
   },
   "bot": {
     "unreachable": "Il bot non ha risposto. Controlla Discord, poi riprova.",

@@ -1,6 +1,6 @@
 {
   "title": "Mensagens agendadas",
-  "subtitle": "Crie mensagens recorrentes publicadas automaticamente com horarios configuraveis.",
+  "subtitle": "Crie mensagens recorrentes publicadas automaticamente com horários configuráveis.",
   "stats": {
     "totalMessages": "Total de mensagens",
     "active": "Ativas"
@@ -8,8 +8,8 @@
   "table": {
     "name": "Nome",
     "channel": "Canal",
-    "schedule": "Horario",
-    "nextRun": "Proxima execucao",
+    "schedule": "Horário",
+    "nextRun": "Próxima execução",
     "status": "Estado"
   },
   "dialog": {
@@ -19,29 +19,29 @@
   "form": {
     "name": "Nome",
     "channel": "Canal",
-    "schedulePreset": "Modelo de horario",
-    "cronExpression": "Expressao Cron",
-    "timezone": "Fuso horario",
-    "messageContent": "Conteudo da mensagem",
+    "schedulePreset": "Modelo de horário",
+    "cronExpression": "Expressão Cron",
+    "timezone": "Fuso horário",
+    "messageContent": "Conteúdo da mensagem",
     "text": "Texto",
     "embed": "Embed",
     "enabled": "Ativada",
-    "enabledDesc": "Se esta mensagem agendada esta ativa."
+    "enabledDesc": "Se esta mensagem agendada está ativa."
   },
   "cronPresets": {
     "everyHour": "A cada hora",
     "every6Hours": "A cada 6 horas",
-    "daily9am": "Diariamente as 9h",
-    "dailyMidnight": "Diariamente a meia-noite",
-    "weeklyMonday": "Semanalmente a segunda-feira",
+    "daily9am": "Diariamente às 9h",
+    "dailyMidnight": "Diariamente à meia-noite",
+    "weeklyMonday": "Semanalmente à segunda-feira",
     "monthly1st": "Mensalmente no dia 1",
     "custom": "Personalizado"
   },
   "embed": {
-    "title": "Titulo",
-    "description": "Descricao",
+    "title": "Título",
+    "description": "Descrição",
     "color": "Cor (hex)",
-    "footer": "Rodape",
+    "footer": "Rodapé",
     "thumbnail": "URL da miniatura",
     "image": "URL da imagem"
   },
@@ -57,13 +57,13 @@
   },
   "empty": {
     "title": "Ainda sem mensagens agendadas",
-    "description": "Crie uma mensagem agendada para publicar conteudo automaticamente de forma recorrente.",
+    "description": "Crie uma mensagem agendada para publicar conteúdo automaticamente de forma recorrente.",
     "createButton": "Criar mensagem"
   },
   "pagination": {
     "previous": "Anterior",
     "next": "Seguinte",
-    "page": "Pagina {{page}} de {{total}}"
+    "page": "Página {{page}} de {{total}}"
   },
   "actions": {
     "newMessage": "Nova mensagem",
@@ -74,11 +74,11 @@
     "cancel": "Cancelar"
   },
   "validation": {
-    "nameRequired": "O nome da mensagem e obrigatorio",
-    "channelRequired": "O canal e obrigatorio"
+    "nameRequired": "O nome da mensagem é obrigatório",
+    "channelRequired": "O canal é obrigatório"
   },
   "cronPreview": {
-    "nextRuns": "Proximas execucoes"
+    "nextRuns": "Próximas execuções"
   },
   "characters": "{{count}}/2000 caracteres",
   "never": "Nunca"

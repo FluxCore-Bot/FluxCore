@@ -9,27 +9,27 @@
     "disabled": "Desactivado"
   },
   "tabs": {
-    "leaderboard": "Clasificacion",
-    "settings": "Configuracion",
+    "leaderboard": "Clasificación",
+    "settings": "Configuración",
     "roleRewards": "Recompensas de roles",
     "exclusions": "Exclusiones",
     "multipliers": "Multiplicadores"
   },
   "table": {
-    "rank": "Posicion",
+    "rank": "Posición",
     "level": "Nivel",
     "xp": "XP",
     "messages": "Mensajes",
     "voiceTime": "Tiempo en voz"
   },
   "settings": {
-    "title": "Configuracion de niveles",
+    "title": "Configuración de niveles",
     "enabled": "Activar niveles",
     "enabledDesc": "Activar o desactivar todo el sistema de niveles.",
     "xpPerMessage": "XP por mensaje",
     "xpPerMessageDesc": "XP base otorgada por mensaje (se agrega un aleatorio de 0-9).",
     "xpCooldown": "Tiempo de espera de XP (segundos)",
-    "xpCooldownDesc": "Tiempo minimo entre otorgamientos de XP por usuario.",
+    "xpCooldownDesc": "Tiempo mínimo entre otorgamientos de XP por usuario.",
     "voiceXpEnabled": "XP de voz",
     "voiceXpEnabledDesc": "Otorgar XP por tiempo en canales de voz.",
     "voiceXpPerMinute": "XP de voz por minuto",
@@ -40,11 +40,11 @@
     "announceDestSameChannel": "Mismo canal",
     "announceDestDM": "Mensaje directo",
     "announceMessage": "Mensaje de anuncio",
-    "announceMessagePlaceholder": "{user} acaba de alcanzar el **Nivel {level}**!",
+    "announceMessagePlaceholder": "¡{user} acaba de alcanzar el **Nivel {level}**!",
     "announceDestChannel": "Un canal concreto"
   },
   "roleRewards": {
-    "description": "Asigna roles automaticamente cuando los miembros alcanzan ciertos niveles.",
+    "description": "Asigna roles automáticamente cuando los miembros alcanzan ciertos niveles.",
     "addReward": "Agregar recompensa",
     "addRewardTitle": "Agregar recompensa de rol",
     "level": "Nivel",
@@ -73,11 +73,11 @@
     "previous": "Anterior",
     "next": "Siguiente"
   },
-  "loading": "Cargando clasificacion...",
-  "emptyLeaderboard": "Ningun miembro ha ganado XP todavia.",
+  "loading": "Cargando clasificación...",
+  "emptyLeaderboard": "Ningún miembro ha ganado XP todavía.",
   "toast": {
-    "saved": "Configuracion de niveles guardada",
-    "saveFailed": "Error al actualizar la configuracion",
+    "saved": "Configuración de niveles guardada",
+    "saveFailed": "Error al actualizar la configuración",
     "rewardAdded": "Recompensa agregada",
     "rewardAddFailed": "Error al agregar la recompensa",
     "rewardRemoved": "Recompensa eliminada",

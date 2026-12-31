@@ -1,6 +1,6 @@
 {
   "title": "Sustav tiketa",
-  "subtitle": "Stvorite panele za tikete podrske i upravljajte otvorenim tiketima s nadzorne ploce.",
+  "subtitle": "Stvorite panele za tikete podrške i upravljajte otvorenim tiketima s nadzorne ploče.",
   "stats": {
     "totalTickets": "Ukupno tiketa",
     "open": "Otvoreno",
@@ -37,7 +37,7 @@
     "transcriptChannel": "Kanal za prijepise",
     "transcriptChannelDesc": "Kanal u koji se spremaju prijepisi tiketa pri zatvaranju.",
     "maxTicketsPerUser": "Maks. tiketa po korisniku",
-    "maxTicketsPerUserDesc": "Maksimalan broj otvorenih tiketa koje jedan korisnik moze imati.",
+    "maxTicketsPerUserDesc": "Maksimalan broj otvorenih tiketa koje jedan korisnik može imati.",
     "staffRolesPlaceholder": "Uloge osoblja",
     "namingFormatHint": "Varijable: {number} (s vodećim nulama), {username}",
     "autoClose": "Automatski zatvori nakon (sati)",
@@ -48,14 +48,14 @@
   "actions": {
     "claim": "Preuzmi",
     "close": "Zatvori",
-    "delete": "Obrisi",
+    "delete": "Obriši",
     "reopen": "Ponovo otvori"
   },
   "toast": {
     "panelCreated": "Panel tiketa stvoren",
     "panelCreateFailed": "Stvaranje panela tiketa nije uspjelo",
-    "panelUpdated": "Panel tiketa azuriran",
-    "panelUpdateFailed": "Azuriranje panela tiketa nije uspjelo",
+    "panelUpdated": "Panel tiketa ažuriran",
+    "panelUpdateFailed": "Ažuriranje panela tiketa nije uspjelo",
     "panelDeployed": "Panel tiketa postavljen",
     "panelDeployFailed": "Postavljanje panela tiketa nije uspjelo",
     "ticketClaimed": "Tiket preuzet",
@@ -73,7 +73,7 @@
     "tickets": "Nema aktivnih tiketa.",
     "panels": "Nema stvorenih panela tiketa."
   },
-  "loading": "Ucitavanje tiketa...",
+  "loading": "Učitavanje tiketa...",
   "details": "Tiket #{{id}}",
   "closeTitle": "Zatvoriti tiket #{{id}}?",
   "closeDesc": "Zapis se sprema ako je postavljen kanal za zapise. Zatim se kanal briše."

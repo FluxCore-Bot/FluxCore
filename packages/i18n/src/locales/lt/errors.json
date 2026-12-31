@@ -1,13 +1,13 @@
 {
   "auth": {
-    "notAuthenticated": "Neprisijunges",
-    "sessionExpired": "Sesija pasibaige"
+    "notAuthenticated": "Neprisijungęs",
+    "sessionExpired": "Sesija pasibaigė"
   },
   "permissions": {
-    "noGuildPermission": "Neturite leidimo siam serveriui",
-    "botNotInGuild": "Botas nera siame serveryje",
-    "insufficientPermissions": "Nepakankamos teises",
-    "permissionsNotResolved": "Leidimai neissiaiskinti"
+    "noGuildPermission": "Neturite leidimo šiam serveriui",
+    "botNotInGuild": "Boto nėra šiame serveryje",
+    "insufficientPermissions": "Nepakankamos teisės",
+    "permissionsNotResolved": "Leidimai neišsiaiškinti"
   },
   "validation": {
     "invalidFormat": "Netinkamas formatas laukui {{field}}",
@@ -19,10 +19,10 @@
     "limitReached": "Maksimaliai {{max}} {{resource}} vienam serveriui",
     "createFailed": "Nepavyko sukurti {{resource}}",
     "updateFailed": "Nepavyko atnaujinti {{resource}}",
-    "deleteFailed": "Nepavyko istrinti {{resource}}"
+    "deleteFailed": "Nepavyko ištrinti {{resource}}"
   },
   "server": {
-    "rateLimited": "Per daug uzklausi. Bandykite veliau."
+    "rateLimited": "Per daug užklausų. Bandykite vėliau."
   },
   "bot": {
     "unreachable": "Botas neatsakė. Patikrinkite „Discord“ ir bandykite dar kartą.",

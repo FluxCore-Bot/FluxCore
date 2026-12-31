@@ -40,7 +40,7 @@
   },
   "lockdown": {
     "title": "Peche Automático por Raid",
-    "description": "Bloquear automaticamente todos os canles cando se detecta un raid.",
+    "description": "Bloquear automaticamente todas as canles cando se detecta un raid.",
     "whitelistedRolesHint": "Os membros con estes roles estarán exentos da detección de raid.",
     "disableButton": "Desactivar Peche",
     "active": "Peche Activo",

@@ -38,7 +38,7 @@
     "levelUpAnnouncementsDesc": "Meld wanneer een lid een hoger niveau bereikt.",
     "announceDest": "Aankondigingsbestemming",
     "announceDestSameChannel": "Hetzelfde kanaal",
-    "announceDestDM": "Directe berichtgeving",
+    "announceDestDM": "Direct bericht",
     "announceMessage": "Aankondigingsbericht",
     "announceMessagePlaceholder": "{user} heeft zojuist **Niveau {level}** bereikt!",
     "announceDestChannel": "Een bepaald kanaal"

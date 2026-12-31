@@ -1,6 +1,6 @@
 {
-  "title": "Sistema de niveis",
-  "subtitle": "Configure o ganho de XP, anuncios de subida de nivel, recompensas de cargos e multiplicadores.",
+  "title": "Sistema de níveis",
+  "subtitle": "Configure o ganho de XP, anúncios de subida de nível, recompensas de cargos e multiplicadores.",
   "stats": {
     "rankedMembers": "Membros classificados",
     "roleRewards": "Recompensas de cargos",
@@ -9,52 +9,52 @@
     "disabled": "Desativado"
   },
   "tabs": {
-    "leaderboard": "Classificacao",
-    "settings": "Definicoes",
+    "leaderboard": "Classificação",
+    "settings": "Definições",
     "roleRewards": "Recompensas de cargos",
-    "exclusions": "Exclusoes",
+    "exclusions": "Exclusões",
     "multipliers": "Multiplicadores"
   },
   "table": {
-    "rank": "Posicao",
-    "level": "Nivel",
+    "rank": "Posição",
+    "level": "Nível",
     "xp": "XP",
     "messages": "Mensagens",
     "voiceTime": "Tempo de voz"
   },
   "settings": {
-    "title": "Definicoes de niveis",
-    "enabled": "Ativar niveis",
-    "enabledDesc": "Ativar ou desativar todo o sistema de niveis.",
+    "title": "Definições de níveis",
+    "enabled": "Ativar níveis",
+    "enabledDesc": "Ativar ou desativar todo o sistema de níveis.",
     "xpPerMessage": "XP por mensagem",
-    "xpPerMessageDesc": "XP base atribuida por mensagem (um aleatorio de 0-9 e adicionado).",
+    "xpPerMessageDesc": "XP base atribuída por mensagem (um aleatório de 0-9 é adicionado).",
     "xpCooldown": "Tempo de espera de XP (segundos)",
-    "xpCooldownDesc": "Tempo minimo entre atribuicoes de XP por utilizador.",
+    "xpCooldownDesc": "Tempo mínimo entre atribuições de XP por utilizador.",
     "voiceXpEnabled": "XP de voz",
     "voiceXpEnabledDesc": "Atribuir XP pelo tempo passado em canais de voz.",
     "voiceXpPerMinute": "XP de voz por minuto",
-    "voiceXpPerMinuteDesc": "XP atribuida por minuto em voz.",
-    "levelUpAnnouncements": "Anuncios de subida de nivel",
-    "levelUpAnnouncementsDesc": "Anunciar quando um membro sobe de nivel.",
-    "announceDest": "Destino do anuncio",
+    "voiceXpPerMinuteDesc": "XP atribuída por minuto em voz.",
+    "levelUpAnnouncements": "Anúncios de subida de nível",
+    "levelUpAnnouncementsDesc": "Anunciar quando um membro sobe de nível.",
+    "announceDest": "Destino do anúncio",
     "announceDestSameChannel": "Mesmo canal",
     "announceDestDM": "Mensagem direta",
-    "announceMessage": "Mensagem de anuncio",
-    "announceMessagePlaceholder": "{user} acabou de alcancar o **Nivel {level}**!",
+    "announceMessage": "Mensagem de anúncio",
+    "announceMessagePlaceholder": "{user} acabou de alcançar o **Nível {level}**!",
     "announceDestChannel": "Um canal específico"
   },
   "roleRewards": {
-    "description": "Atribuir cargos automaticamente quando os membros atingem certos niveis.",
+    "description": "Atribuir cargos automaticamente quando os membros atingem certos níveis.",
     "addReward": "Adicionar recompensa",
     "addRewardTitle": "Adicionar recompensa de cargo",
-    "level": "Nivel",
-    "levelPrefix": "Nivel {{level}}",
+    "level": "Nível",
+    "levelPrefix": "Nível {{level}}",
     "levelPlaceholder": "ex. 5",
     "noRewards": "Nenhuma recompensa de cargo configurada."
   },
   "exclusions": {
-    "title": "Exclusoes de XP",
-    "description": "Canais e cargos que nao ganham XP."
+    "title": "Exclusões de XP",
+    "description": "Canais e cargos que não ganham XP."
   },
   "multipliers": {
     "description": "Defina multiplicadores de XP por canal ou cargo. Um multiplicador de 2 duplica o XP ganho.",
@@ -73,11 +73,11 @@
     "previous": "Anterior",
     "next": "Seguinte"
   },
-  "loading": "A carregar classificacao...",
+  "loading": "A carregar classificação...",
   "emptyLeaderboard": "Nenhum membro ganhou XP ainda.",
   "toast": {
-    "saved": "Definicoes de niveis guardadas",
-    "saveFailed": "Falha ao atualizar a definicao",
+    "saved": "Definições de níveis guardadas",
+    "saveFailed": "Falha ao atualizar a definição",
     "rewardAdded": "Recompensa adicionada",
     "rewardAddFailed": "Falha ao adicionar a recompensa",
     "rewardRemoved": "Recompensa removida",
@@ -86,11 +86,11 @@
     "multiplierAddFailed": "Falha ao adicionar o multiplicador",
     "multiplierRemoved": "Multiplicador removido",
     "multiplierRemoveFailed": "Falha ao remover o multiplicador",
-    "exclusionUpdated": "Exclusoes guardadas",
-    "exclusionFailed": "Falha ao guardar as exclusoes",
-    "levelValidation": "O nivel deve estar entre 1 e 100",
-    "roleIdRequired": "O ID do cargo e obrigatorio",
-    "multiplierIdRequired": "O ID e o valor do multiplicador sao obrigatorios",
+    "exclusionUpdated": "Exclusões guardadas",
+    "exclusionFailed": "Falha ao guardar as exclusões",
+    "levelValidation": "O nível deve estar entre 1 e 100",
+    "roleIdRequired": "O ID do cargo é obrigatório",
+    "multiplierIdRequired": "O ID e o valor do multiplicador são obrigatórios",
     "multiplierRange": "O multiplicador deve estar entre 0 e 10"
   },
   "formatters": {

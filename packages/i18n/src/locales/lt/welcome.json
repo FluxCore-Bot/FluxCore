@@ -1,46 +1,46 @@
 {
   "title": "Pasisveikinimas ir atsisveikinimai",
-  "subtitle": "Konfigurukite pasisveikinimo ir atsisveikinimu zinutes, paveikslus ir automatines roles.",
+  "subtitle": "Konfigūruokite pasisveikinimo ir atsisveikinimų žinutes, paveikslus ir automatines roles.",
   "tabs": {
     "welcome": "Pasisveikinimas",
     "welcomeImage": "Pasisveikinimo paveikslas",
     "farewell": "Atsisveikinimai",
-    "farewellImage": "Atsisveikinimu paveikslas",
-    "dm": "Pasisveikinimo privatui zinute",
-    "autorole": "Automatine role"
+    "farewellImage": "Atsisveikinimų paveikslas",
+    "dm": "Pasisveikinimo privati žinutė",
+    "autorole": "Automatinė rolė"
   },
   "welcome": {
-    "title": "Pasisveikinimo zinute",
-    "description": "Issiuskite pritaikyta embed, kai prisijungia naujas narys.",
+    "title": "Pasisveikinimo žinutė",
+    "description": "Išsiųskite pritaikytą embed, kai prisijungia naujas narys.",
     "embedBuilder": "Embed konstruktorius"
   },
   "welcomeImage": {
     "title": "Pasisveikinimo paveikslas",
-    "description": "Generuokite pritaikyta vaizdo kortele su nario avataru, kai jis prisijungia."
+    "description": "Generuokite pritaikytą vaizdo kortelę su nario avataru, kai jis prisijungia."
   },
   "farewell": {
-    "title": "Atsisveikinimu zinute",
-    "description": "Issiuskite zinute, kai narys palieka serveri."
+    "title": "Atsisveikinimų žinutė",
+    "description": "Išsiųskite žinutę, kai narys palieka serverį."
   },
   "farewellImage": {
-    "title": "Atsisveikinimu paveikslas",
-    "description": "Generuokite pritaikyta atsisveikinimu kortele, kai narys palieka."
+    "title": "Atsisveikinimų paveikslas",
+    "description": "Generuokite pritaikytą atsisveikinimų kortelę, kai narys palieka."
   },
   "dm": {
-    "title": "Pasisveikinimo privatui zinute",
-    "description": "Issiuskite privatia zinute naujiems nariams. Tyliai nepavyks, jei privatuos zinutes isjungtos."
+    "title": "Pasisveikinimo privati žinutė",
+    "description": "Išsiųskite privačią žinutę naujiems nariams. Tyliai nepavyks, jei privačios žinutės išjungtos."
   },
   "autorole": {
-    "title": "Automatine role",
-    "description": "Automatiskai priskirkite roles naujiems nariams prisijungus. Botai yra isklyčiami. Botas privalo tureti aukstesne role nei čia nurodytos roles."
+    "title": "Automatinė rolė",
+    "description": "Automatiškai priskirkite roles naujiems nariams prisijungus. Botai yra neįtraukiami. Botas privalo turėti aukštesnę rolę nei čia nurodytos rolės."
   },
   "embed": {
     "title": "Pavadinimas",
-    "description": "Aprasymas",
+    "description": "Aprašymas",
     "color": "Spalva (hex)",
-    "footer": "Porastine",
-    "thumbnail": "Miniatiuros URL",
-    "image": "Paveikslelo URL",
+    "footer": "Poraštinė",
+    "thumbnail": "Miniatiūros URL",
+    "image": "Paveikslėlio URL",
     "variables": "Kintamieji:",
     "titlePlaceholder": "Sveiki atvykę į {server}!",
     "descriptionPlaceholder": "Sveiki, {user}! Džiaugiamės, kad prisijungėte prie **{server}**! Esate narys Nr. {membercount}.",
@@ -142,12 +142,12 @@
       "starter": "Klasikinis centruotas išdėstymas. Švarus ir universalus, tinka bet kuriam serveriui."
     }
   },
-  "sendTest": "Siusti testine zinute",
-  "sending": "Siunciama...",
+  "sendTest": "Siųsti testinę žinutę",
+  "sending": "Siunčiama...",
   "toast": {
-    "saved": "Pasisveikinimo konfiguracija issaugota",
-    "saveFailed": "Nepavyko issaugoti konfiguracijos",
-    "testSent": "Testine zinute issiusta",
-    "testFailed": "Nepavyko issiusti testines zinutes"
+    "saved": "Pasisveikinimo konfigūracija išsaugota",
+    "saveFailed": "Nepavyko išsaugoti konfigūracijos",
+    "testSent": "Testinė žinutė išsiųsta",
+    "testFailed": "Nepavyko išsiųsti testinės žinutės"
   }
 }

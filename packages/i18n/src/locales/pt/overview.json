@@ -1,10 +1,10 @@
 {
-  "title": "Visao geral",
+  "title": "Visão geral",
   "subtitle": "O que precisa da atenção da sua equipa e como está a automatização.",
   "stats": {
-    "actionRules": "Regras de acao",
+    "actionRules": "Regras de ação",
     "activeNow": "Ativas agora",
-    "executions": "Execucoes",
+    "executions": "Execuções",
     "successRate": "Taxa de sucesso"
   },
   "recentActivity": {

@@ -10,7 +10,7 @@
   "tabs": {
     "activeTickets": "Tickets activos",
     "panelBuilder": "Editor de paneles",
-    "settings": "Configuracion"
+    "settings": "Configuración"
   },
   "table": {
     "id": "ID",
@@ -26,18 +26,18 @@
     "closed": "Cerrado"
   },
   "panelBuilder": {
-    "title": "Titulo del panel",
+    "title": "Título del panel",
     "channel": "Canal",
-    "category": "Categoria del ticket",
+    "category": "Categoría del ticket",
     "create": "Crear panel",
     "deploy": "Desplegar panel",
     "openTicket": "Abrir ticket"
   },
   "settings": {
-    "transcriptChannel": "Canal de transcripcion",
+    "transcriptChannel": "Canal de transcripción",
     "transcriptChannelDesc": "Canal donde se guardan las transcripciones de tickets al cerrar.",
-    "maxTicketsPerUser": "Tickets maximos por usuario",
-    "maxTicketsPerUserDesc": "Numero maximo de tickets abiertos que un usuario puede tener.",
+    "maxTicketsPerUser": "Tickets máximos por usuario",
+    "maxTicketsPerUserDesc": "Número máximo de tickets abiertos que un usuario puede tener.",
     "staffRolesPlaceholder": "Roles del staff",
     "namingFormatHint": "Variables: {number} (con ceros), {username}",
     "autoClose": "Cierre automático tras (horas)",
@@ -66,12 +66,12 @@
     "ticketReopenFailed": "Error al reabrir el ticket",
     "ticketDeleted": "Ticket eliminado",
     "ticketDeleteFailed": "Error al eliminar el ticket",
-    "settingsSaved": "Configuracion de tickets guardada",
-    "settingsFailed": "Error al guardar la configuracion de tickets"
+    "settingsSaved": "Configuración de tickets guardada",
+    "settingsFailed": "Error al guardar la configuración de tickets"
   },
   "empty": {
     "tickets": "No hay tickets activos.",
-    "panels": "Aun no se han creado paneles de tickets."
+    "panels": "Aún no se han creado paneles de tickets."
   },
   "loading": "Cargando tickets...",
   "details": "Ticket n.º {{id}}",

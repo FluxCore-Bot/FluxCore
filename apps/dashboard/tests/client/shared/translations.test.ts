@@ -115,3 +115,16 @@ it("has a text for every name the code asks for", () => {
   const built = kinds.flatMap((kind) => [`welcome:${kind}.title`, `welcome:${kind}.description`]);
   expect(built.filter((name) => !known(name))).toEqual([]);
 });
+
+/** Serbian can be written both ways. One page in each is worse than either. */
+it("writes Serbian in Cyrillic throughout", () => {
+  // Names, codes and keys stay as they are everywhere.
+  const names =
+    /\b(FluxCore|Discord|TempVoice|starboard|Anti-Nuke|nuke|NSFW|XP|DM|ID|URL|HTTP|JSON|JPG|PNG|WebP|MB|Regex|Cron|Hex|Unicode|Enter|Escape|Delete|Del|MANAGE_GUILD|name#0001|User#0001|min)\b/gi;
+  const latin = [...load("sr")].filter(
+    ([key, text]) =>
+      key !== "tempvoice:fields.templatePlaceholder" &&
+      /[a-z]{2}/i.test(text.replace(/\{[^}]*\}|https?:\S*|@everyone|\/[a-z]+/g, "").replace(names, "")),
+  );
+  expect(latin).toEqual([]);
+});

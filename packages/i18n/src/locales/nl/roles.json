@@ -42,7 +42,7 @@
   },
   "form": {
     "name": "Naam",
-    "namePlaceholder": "bijv. Kleurrollan",
+    "namePlaceholder": "bijv. Kleurrollen",
     "type": "Type",
     "mode": "Modus",
     "channel": "Kanaal",

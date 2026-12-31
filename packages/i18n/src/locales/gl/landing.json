@@ -60,8 +60,8 @@
       "description": "Configura a obtención de XP, anuncios de subida de nivel, recompensas de roles e multiplicadores."
     },
     "giveaways": {
-      "title": "Sorteios",
-      "description": "Organiza sorteios con duración personalizable, requisitos de participación e selección de gañadores."
+      "title": "Sorteos",
+      "description": "Organiza sorteos con duración personalizable, requisitos de participación e selección de gañadores."
     },
     "permissions": {
       "title": "Roles e Permisos",

@@ -350,8 +350,8 @@
       "description": "Quan un membre surt del servidor"
     },
     "memberBanned": {
-      "label": "Membre expulsat",
-      "description": "Quan s'expulsa un membre"
+      "label": "Membre bandejat",
+      "description": "Quan es bandeja un membre"
     },
     "memberUnbanned": {
       "label": "Membre readmès",

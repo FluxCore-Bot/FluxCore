@@ -38,8 +38,8 @@
   "settings": {
     "channel": "Canal de suggeriments",
     "channelDesc": "El canal on es publiquen els suggeriments per votar.",
-    "autoThread": "Crear fil automaticament",
-    "autoThreadDesc": "Crea automaticament un fil de discussió a cada nou suggeriment.",
+    "autoThread": "Crear fil automàticament",
+    "autoThreadDesc": "Crea automàticament un fil de discussió a cada nou suggeriment.",
     "dmOnStatusChange": "DM en canvi d'estat",
     "dmOnStatusChangeDesc": "Notifica l'autor per DM quan canvia l'estat del seu suggeriment.",
     "anonymousMode": "Mode anònim",
@@ -59,8 +59,8 @@
   "loading": "Carregant suggeriments...",
   "pagination": {
     "previous": "Anterior",
-    "next": "Seguent",
-    "page": "Pagina {{page}} de {{total}}"
+    "next": "Següent",
+    "page": "Pàgina {{page}} de {{total}}"
   },
   "confirmDelete": "Segur que vols eliminar aquest suggeriment? Aquesta acció no es pot desfer.",
   "details": "Suggeriment #{{id}}"

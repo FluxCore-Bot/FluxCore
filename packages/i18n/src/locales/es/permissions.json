@@ -1,12 +1,12 @@
 {
   "title": "Roles y permisos",
-  "subtitle": "Controla quien puede acceder y gestionar cada modulo del panel.",
+  "subtitle": "Controla quién puede acceder y gestionar cada módulo del panel.",
   "actions": {
     "createRole": "Crear rol"
   },
   "permissionSystem": {
     "title": "Sistema de permisos",
-    "active": "Activo — los administradores estan limitados a sus permisos asignados.",
+    "active": "Activo — los administradores están limitados a sus permisos asignados.",
     "inactive": "Inactivo — todos los administradores con MANAGE_GUILD tienen acceso completo.",
     "enabledToast": "Sistema de permisos activado",
     "disabledToast": "Sistema de permisos desactivado — todos los administradores tienen acceso completo",
@@ -15,16 +15,16 @@
   },
   "tabs": {
     "roles": "Roles",
-    "auditLog": "Registro de auditoria"
+    "auditLog": "Registro de auditoría"
   },
   "roleList": {
     "title": "Roles del panel",
-    "empty": "Aun no se han creado roles.",
+    "empty": "Aún no se han creado roles.",
     "default": "Predeterminado",
     "delete": "Eliminar"
   },
   "presets": {
-    "title": "Agregar rapido desde plantilla",
+    "title": "Agregar rápido desde plantilla",
     "createdToast": "Rol \"{{name}}\" creado"
   },
   "roleEditor": {
@@ -61,10 +61,10 @@
   },
   "permissionCategories": {
     "dashboard": "Panel de control",
-    "actions": "Acciones y automatizacion",
+    "actions": "Acciones y automatización",
     "tempvoice": "TempVoice",
     "welcome": "Bienvenida y despedida",
-    "moderation": "Moderacion",
+    "moderation": "Moderación",
     "logging": "Registro",
     "leveling": "Niveles",
     "roles": "Paneles de roles",
@@ -75,7 +75,7 @@
     "security": "Seguridad",
     "scheduled": "Mensajes programados",
     "commands": "Comandos personalizados",
-    "settings": "Configuracion del servidor"
+    "settings": "Configuración del servidor"
   },
   "resources": {
     "roles": "Roles",
@@ -107,17 +107,17 @@
   "audit": {
     "table": {
       "user": "Usuario",
-      "action": "Accion",
+      "action": "Acción",
       "target": "Objetivo",
-      "timestamp": "Cuando"
+      "timestamp": "Cuándo"
     },
-    "noEntries": "Aun no hay entradas en el registro de auditoria.",
+    "noEntries": "Aún no hay entradas en el registro de auditoría.",
     "ownOnly": "Solo se muestran tus acciones. El propietario del servidor ve las de todos."
   },
   "pagination": {
     "previous": "Anterior",
     "next": "Siguiente",
-    "page": "Pagina {{current}} de {{total}}"
+    "page": "Página {{current}} de {{total}}"
   },
   "toast": {
     "roleCreated": "Rol \"{{name}}\" creado",
@@ -131,8 +131,8 @@
     "memberRestored": "Se restauró a {{name}} al rol"
   },
   "confirm": {
-    "deleteTitle": "Eliminar rol \"{{name}}\"?",
-    "deleteMessage": "Esto eliminara el rol y desasignara a todos los miembros. Esta accion no se puede deshacer."
+    "deleteTitle": "¿Eliminar rol \"{{name}}\"?",
+    "deleteMessage": "Esto eliminará el rol y desasignará a todos los miembros. Esta acción no se puede deshacer."
   },
   "deleteButton": {
     "delete": "Eliminar"

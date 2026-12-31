@@ -1,22 +1,22 @@
 {
   "auth": {
-    "notAuthenticated": "Nao autenticado",
-    "sessionExpired": "Sessao expirada"
+    "notAuthenticated": "Não autenticado",
+    "sessionExpired": "Sessão expirada"
   },
   "permissions": {
-    "noGuildPermission": "Sem permissao para este servidor",
-    "botNotInGuild": "O bot nao esta neste servidor",
-    "insufficientPermissions": "Permissoes insuficientes",
-    "permissionsNotResolved": "Permissoes nao resolvidas"
+    "noGuildPermission": "Sem permissão para este servidor",
+    "botNotInGuild": "O bot não está neste servidor",
+    "insufficientPermissions": "Permissões insuficientes",
+    "permissionsNotResolved": "Permissões não resolvidas"
   },
   "validation": {
-    "invalidFormat": "Formato invalido para {{field}}",
+    "invalidFormat": "Formato inválido para {{field}}",
     "emptyMessage": "Escreva algo primeiro. Não é possível enviar uma mensagem vazia."
   },
   "resources": {
-    "notFound": "Nao encontrado",
-    "alreadyExists": "{{resource}} ja existe",
-    "limitReached": "Maximo de {{max}} {{resource}} por servidor",
+    "notFound": "Não encontrado",
+    "alreadyExists": "{{resource}} já existe",
+    "limitReached": "Máximo de {{max}} {{resource}} por servidor",
     "createFailed": "Falha ao criar {{resource}}",
     "updateFailed": "Falha ao atualizar {{resource}}",
     "deleteFailed": "Falha ao eliminar {{resource}}"

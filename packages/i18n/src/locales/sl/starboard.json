@@ -16,9 +16,9 @@
     "selfStar": "Samoznačevanje",
     "selfStarDesc": "Avtorjem sporočil dovolite označevanje lastnih sporočil.",
     "nsfwAllowed": "NSFW dovoljeno",
-    "nsfwAllowedDesc": "Dovolite sporočilom iz NSFW kanalov, da se pojavijo na Starbordu.",
+    "nsfwAllowedDesc": "Dovolite sporočilom iz NSFW kanalov, da se pojavijo na Starboardu.",
     "ignoredChannels": "Prezrti kanali",
-    "ignoredChannelsDesc": "Sporočila iz teh kanalov se nikoli ne bodo pojavila na Starbordu."
+    "ignoredChannelsDesc": "Sporočila iz teh kanalov se nikoli ne bodo pojavila na Starboardu."
   },
   "messages": {
     "table": {

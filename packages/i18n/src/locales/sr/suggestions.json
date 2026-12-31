@@ -1,67 +1,67 @@
 {
-  "title": "Predlozi",
-  "subtitle": "Omogucite clanovima da salju ideje i glasaju o njima. Upravljajte statusom i povratnim informacijama.",
+  "title": "Предлози",
+  "subtitle": "Омогућите члановима да шаљу идеје и гласају о њима. Управљајте статусом и повратним информацијама.",
   "stats": {
-    "totalSuggestions": "Ukupno predloga",
-    "systemStatus": "Status sistema",
+    "totalSuggestions": "Укупно предлога",
+    "systemStatus": "Статус система",
     "channel": {
-      "notSet": "Kanal nije postavljen"
+      "notSet": "Канал није постављен"
     }
   },
   "tabs": {
-    "suggestions": "Predlozi",
-    "settings": "Podesavanja"
+    "suggestions": "Предлози",
+    "settings": "Подешавања"
   },
   "filter": {
-    "filterByStatus": "Filtriraj po statusu",
-    "all": "Sve",
-    "pending": "Na cekanju",
-    "approved": "Odobreno",
-    "rejected": "Odbijeno",
-    "implemented": "Implementirano"
+    "filterByStatus": "Филтрирај по статусу",
+    "all": "Све",
+    "pending": "На чекању",
+    "approved": "Одобрено",
+    "rejected": "Одбијено",
+    "implemented": "Имплементирано"
   },
   "table": {
     "id": "ID",
-    "author": "Autor",
-    "content": "Sadrzaj",
-    "status": "Status",
-    "votes": "Glasovi",
-    "date": "Datum"
+    "author": "Аутор",
+    "content": "Садржај",
+    "status": "Статус",
+    "votes": "Гласови",
+    "date": "Датум"
   },
   "actions": {
-    "approve": "Odobri",
-    "reject": "Odbij",
-    "implement": "Oznaci kao implementirano",
-    "consider": "Razmotri",
-    "delete": "Obrisi"
+    "approve": "Одобри",
+    "reject": "Одбиј",
+    "implement": "Означи као имплементирано",
+    "consider": "Размотри",
+    "delete": "Обриши"
   },
   "settings": {
-    "channel": "Kanal za predloge",
-    "channelDesc": "Kanal u koji se objavljuju predlozi za glasanje.",
-    "autoThread": "Automatsko kreiranje niti",
-    "autoThreadDesc": "Automatski kreirajte nit za diskusiju uz svaki novi predlog.",
-    "dmOnStatusChange": "Poruka pri promeni statusa",
-    "dmOnStatusChangeDesc": "Obavestite autora privatnom porukom kada se status njihovog predloga promeni.",
-    "anonymousMode": "Anonimni režim",
-    "anonymousModeDesc": "Sakrijte identitet članova koji šalju predloge."
+    "channel": "Канал за предлоге",
+    "channelDesc": "Канал у који се објављују предлози за гласање.",
+    "autoThread": "Аутоматско креирање нити",
+    "autoThreadDesc": "Аутоматски креирајте нит за дискусију уз сваки нови предлог.",
+    "dmOnStatusChange": "Порука при промени статуса",
+    "dmOnStatusChangeDesc": "Обавестите аутора приватном поруком када се статус њиховог предлога промени.",
+    "anonymousMode": "Анонимни режим",
+    "anonymousModeDesc": "Сакријте идентитет чланова који шаљу предлоге."
   },
   "toast": {
-    "approved": "Predlog odobren",
-    "rejected": "Predlog odbijen",
-    "implemented": "Predlog oznacen kao implementiran",
-    "considered": "Predlog oznacen kao u razmatranju",
-    "deleted": "Predlog obrisan",
-    "actionFailed": "Azuriranje predloga nije uspelo",
-    "settingsSaved": "Podesavanja predloga sacuvana",
-    "settingsFailed": "Cuvanje podesavanja predloga nije uspelo"
+    "approved": "Предлог одобрен",
+    "rejected": "Предлог одбијен",
+    "implemented": "Предлог означен као имплементиран",
+    "considered": "Предлог означен као у разматрању",
+    "deleted": "Предлог обрисан",
+    "actionFailed": "Ажурирање предлога није успело",
+    "settingsSaved": "Подешавања предлога сачувана",
+    "settingsFailed": "Чување подешавања предлога није успело"
   },
-  "empty": "Nema predloga.",
-  "loading": "Ucitavanje predloga...",
+  "empty": "Нема предлога.",
+  "loading": "Учитавање предлога...",
   "pagination": {
-    "previous": "Prethodna",
-    "next": "Sledeca",
-    "page": "Stranica {{page}} od {{total}}"
+    "previous": "Претходна",
+    "next": "Следећа",
+    "page": "Страница {{page}} од {{total}}"
   },
-  "confirmDelete": "Da li ste sigurni da želite da obrišete ovaj predlog? Ova radnja se ne može poništiti.",
-  "details": "Predlog #{{id}}"
+  "confirmDelete": "Да ли сте сигурни да желите да обришете овај предлог? Ова радња се не може поништити.",
+  "details": "Предлог #{{id}}"
 }

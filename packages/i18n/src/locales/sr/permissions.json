@@ -1,151 +1,151 @@
 {
-  "title": "Uloge i dozvole",
-  "subtitle": "Kontrolisite ko moze pristupiti i upravljati svakim modulom kontrolne table.",
+  "title": "Улоге и дозволе",
+  "subtitle": "Контролишите ко може приступити и управљати сваким модулом контролне табле.",
   "actions": {
-    "createRole": "Kreiraj ulogu"
+    "createRole": "Креирај улогу"
   },
   "permissionSystem": {
-    "title": "Sistem dozvola",
-    "active": "Aktivno — administratori su ograniceni na dodeljene dozvole.",
-    "inactive": "Neaktivno — svi administratori sa MANAGE_GUILD imaju pun pristup.",
-    "enabledToast": "Sistem dozvola omogucen",
-    "disabledToast": "Sistem dozvola onemogucen — svi administratori imaju pun pristup",
-    "enableTitle": "Uključiti sistem dozvola?",
-    "enableDesc": "Svi osim vlasnika servera moći će da pristupe samo onome što dozvoljavaju njihove uloge na kontrolnoj tabli. Osobe bez uloge gube pristup dok je ne dobiju."
+    "title": "Систем дозвола",
+    "active": "Активно — администратори су ограничени на додељене дозволе.",
+    "inactive": "Неактивно — сви администратори са MANAGE_GUILD имају пун приступ.",
+    "enabledToast": "Систем дозвола омогућен",
+    "disabledToast": "Систем дозвола онемогућен — сви администратори имају пун приступ",
+    "enableTitle": "Укључити систем дозвола?",
+    "enableDesc": "Сви осим власника сервера моћи ће да приступе само ономе што дозвољавају њихове улоге на контролној табли. Особе без улоге губе приступ док је не добију."
   },
   "tabs": {
-    "roles": "Uloge",
-    "auditLog": "Revizijski zapis"
+    "roles": "Улоге",
+    "auditLog": "Ревизијски запис"
   },
   "roleList": {
-    "title": "Uloge kontrolne table",
-    "empty": "Nema kreiranih uloga.",
-    "default": "Podrazumevano",
-    "delete": "Obrisi"
+    "title": "Улоге контролне табле",
+    "empty": "Нема креираних улога.",
+    "default": "Подразумевано",
+    "delete": "Обриши"
   },
   "presets": {
-    "title": "Brzo dodavanje iz sablona",
-    "createdToast": "Uloga \"{{name}}\" kreirana"
+    "title": "Брзо додавање из шаблона",
+    "createdToast": "Улога \"{{name}}\" креирана"
   },
   "roleEditor": {
-    "name": "Naziv uloge",
-    "color": "Boja",
-    "defaultRole": "Podrazumevana uloga",
-    "permissions": "Dozvole",
-    "allBadge": "Sve",
+    "name": "Назив улоге",
+    "color": "Боја",
+    "defaultRole": "Подразумевана улога",
+    "permissions": "Дозволе",
+    "allBadge": "Све",
     "permissionLabel": "{{action}} {{resource}}",
-    "registryError": "Lista dozvola nije mogla da se ucita. Pokusajte da osvezite stranicu.",
-    "registryEmpty": "Trenutno nema dostupnih dozvola za dodelu.",
-    "lookupsWarning": "Ova uloga moze da konfigurise module, ali ne moze da pretrazuje kanale, uloge ili clanove — njeni biraci ce biti prazni.",
-    "grantLookups": "Dodeli pristup biracima",
-    "admissionNote": "Takodje omogucava nosiocima da dodele drugim clanovima pristup kontrolnoj tabli.",
-    "cannotGrantTooltip": "Ne mozete dodeliti dozvolu koju sami nemate.",
+    "registryError": "Листа дозвола није могла да се учита. Покушајте да освежите страницу.",
+    "registryEmpty": "Тренутно нема доступних дозвола за доделу.",
+    "lookupsWarning": "Ова улога може да конфигурише модуле, али не може да претражује канале, улоге или чланове — њени бирачи ће бити празни.",
+    "grantLookups": "Додели приступ бирачима",
+    "admissionNote": "Такође омогућава носиоцима да доделе другим члановима приступ контролној табли.",
+    "cannotGrantTooltip": "Не можете доделити дозволу коју сами немате.",
     "membersSection": {
-      "title": "Clanovi",
-      "empty": "Ovoj ulozi jos nisu dodeljeni clanovi.",
-      "error": "Clanovi ove uloge nisu mogli da se ucitaju. Pokusajte da osvezite stranicu.",
-      "addPlaceholder": "Dodaj clana",
-      "searchPlaceholder": "Pretrazi clanove...",
-      "searchHint": "Unesite ime da biste pretrazili clanove",
-      "searchLoading": "Ucitavanje...",
-      "searchNoResults": "Nema rezultata",
-      "assignedBy": "Dodao/la {{name}} dana {{date}}",
-      "removeAria": "Ukloni {{name}} iz ove uloge"
+      "title": "Чланови",
+      "empty": "Овој улози још нису додељени чланови.",
+      "error": "Чланови ове улоге нису могли да се учитају. Покушајте да освежите страницу.",
+      "addPlaceholder": "Додај члана",
+      "searchPlaceholder": "Претражи чланове...",
+      "searchHint": "Унесите име да бисте претражили чланове",
+      "searchLoading": "Учитавање...",
+      "searchNoResults": "Нема резултата",
+      "assignedBy": "Додао/ла {{name}} дана {{date}}",
+      "removeAria": "Уклони {{name}} из ове улоге"
     }
   },
   "createDialog": {
-    "title": "Kreiraj ulogu kontrolne table",
-    "name": "Naziv",
-    "namePlaceholder": "npr. Moderator",
-    "color": "Boja"
+    "title": "Креирај улогу контролне табле",
+    "name": "Назив",
+    "namePlaceholder": "нпр. Модератор",
+    "color": "Боја"
   },
   "permissionCategories": {
-    "dashboard": "Kontrolna tabla",
-    "actions": "Radnje i automatizacija",
+    "dashboard": "Контролна табла",
+    "actions": "Радње и аутоматизација",
     "tempvoice": "TempVoice",
-    "welcome": "Dobrodoslica i oprostaj",
-    "moderation": "Moderacija",
-    "logging": "Evidentiranje",
-    "leveling": "Napredovanje",
-    "roles": "Paneli uloga",
-    "tickets": "Tiketi",
-    "suggestions": "Predlozi",
+    "welcome": "Добродошлица и опроштај",
+    "moderation": "Модерација",
+    "logging": "Евидентирање",
+    "leveling": "Напредовање",
+    "roles": "Панели улога",
+    "tickets": "Тикети",
+    "suggestions": "Предлози",
     "starboard": "Starboard",
-    "giveaways": "Nagradne igre",
-    "security": "Bezbednost",
-    "scheduled": "Zakazane poruke",
-    "commands": "Prilagodene komande",
-    "settings": "Podesavanja servera"
+    "giveaways": "Наградне игре",
+    "security": "Безбедност",
+    "scheduled": "Заказане поруке",
+    "commands": "Прилагођене команде",
+    "settings": "Подешавања сервера"
   },
   "resources": {
-    "roles": "Uloge",
-    "audit": "Revizijski zapis",
-    "settings": "Podesavanja",
-    "lookups": "Selektori",
-    "cases": "Slucajevi",
-    "warnings": "Upozorenja",
-    "punishments": "Kazne",
-    "rules": "Pravila",
-    "analytics": "Analitika",
-    "entries": "Zapisi",
-    "config": "Konfiguracija",
-    "test": "Test poruke",
-    "leaderboard": "Rang lista",
-    "users": "Korisnici",
-    "rewards": "Nagrade",
-    "list": "Lista",
-    "panels": "Paneli",
-    "messages": "Poruke",
-    "events": "Dogadaji"
+    "roles": "Улоге",
+    "audit": "Ревизијски запис",
+    "settings": "Подешавања",
+    "lookups": "Селектори",
+    "cases": "Случајеви",
+    "warnings": "Упозорења",
+    "punishments": "Казне",
+    "rules": "Правила",
+    "analytics": "Аналитика",
+    "entries": "Записи",
+    "config": "Конфигурација",
+    "test": "Тест поруке",
+    "leaderboard": "Ранг листа",
+    "users": "Корисници",
+    "rewards": "Награде",
+    "list": "Листа",
+    "panels": "Панели",
+    "messages": "Поруке",
+    "events": "Догађаји"
   },
   "permissionActions": {
-    "view": "Pregled",
-    "manage": "Upravljanje",
-    "execute": "Izvrsavanje",
-    "purge": "Brisanje"
+    "view": "Преглед",
+    "manage": "Управљање",
+    "execute": "Извршавање",
+    "purge": "Брисање"
   },
   "audit": {
     "table": {
-      "user": "Korisnik",
-      "action": "Radnja",
-      "target": "Cilj",
-      "timestamp": "Kada"
+      "user": "Корисник",
+      "action": "Радња",
+      "target": "Циљ",
+      "timestamp": "Када"
     },
-    "noEntries": "Nema zapisa revizije.",
-    "ownOnly": "Prikazane su samo vaše radnje. Vlasnik servera vidi svačije."
+    "noEntries": "Нема записа ревизије.",
+    "ownOnly": "Приказане су само ваше радње. Власник сервера види свачије."
   },
   "pagination": {
-    "previous": "Prethodna",
-    "next": "Sledeca",
-    "page": "Stranica {{current}} od {{total}}"
+    "previous": "Претходна",
+    "next": "Следећа",
+    "page": "Страница {{current}} од {{total}}"
   },
   "toast": {
-    "roleCreated": "Uloga \"{{name}}\" kreirana",
-    "roleCreateFailed": "Kreiranje uloge nije uspelo",
-    "roleUpdated": "Uloga azurirana",
-    "roleUpdateFailed": "Azuriranje uloge nije uspelo",
-    "roleDeleted": "Uloga obrisana",
-    "roleDeleteFailed": "Brisanje uloge nije uspelo",
-    "memberAdded": "{{name}} je dodat/a u ulogu",
-    "memberRemoved": "{{name}} je uklonjen/a iz uloge",
-    "memberRestored": "{{name}} je vracen/a u ulogu"
+    "roleCreated": "Улога \"{{name}}\" креирана",
+    "roleCreateFailed": "Креирање улоге није успело",
+    "roleUpdated": "Улога ажурирана",
+    "roleUpdateFailed": "Ажурирање улоге није успело",
+    "roleDeleted": "Улога обрисана",
+    "roleDeleteFailed": "Брисање улоге није успело",
+    "memberAdded": "{{name}} је додат/а у улогу",
+    "memberRemoved": "{{name}} је уклоњен/а из улоге",
+    "memberRestored": "{{name}} је враћен/а у улогу"
   },
   "confirm": {
-    "deleteTitle": "Obrisati ulogu \"{{name}}\"?",
-    "deleteMessage": "Ovo ce ukloniti ulogu i ponistiti dodelu svim clanovima. Ova radnja se ne moze ponistiti."
+    "deleteTitle": "Обрисати улогу \"{{name}}\"?",
+    "deleteMessage": "Ово ће уклонити улогу и поништити доделу свим члановима. Ова радња се не може поништити."
   },
   "deleteButton": {
-    "delete": "Obrisi"
+    "delete": "Обриши"
   },
   "createButton": {
-    "create": "Kreiraj"
+    "create": "Креирај"
   },
-  "loading": "Ucitavanje dozvola...",
+  "loading": "Учитавање дозвола...",
   "guard": {
-    "deniedTitle": "Pristup odbijen",
-    "deniedMessage": "Nemate dozvolu za pristup modulu <1>{{module}}</1>.",
-    "requiredPermission": "Potrebna dozvola:",
-    "yourRoles": "Vaše uloge:",
-    "contactOwner": "Obratite se vlasniku servera da biste zatražili pristup."
+    "deniedTitle": "Приступ одбијен",
+    "deniedMessage": "Немате дозволу за приступ модулу <1>{{module}}</1>.",
+    "requiredPermission": "Потребна дозвола:",
+    "yourRoles": "Ваше улоге:",
+    "contactOwner": "Обратите се власнику сервера да бисте затражили приступ."
   }
 }

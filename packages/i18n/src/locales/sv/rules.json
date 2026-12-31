@@ -167,7 +167,7 @@
     "issues_other": "{{count}} problem",
     "draftRestored": "Utkast återställt från en tidigare session",
     "discardDraftAction": "Kasta utkast",
-    "discardChangesTitle": "Kasta ogesparade ändringar?",
+    "discardChangesTitle": "Kasta osparade ändringar?",
     "discardChangesDescription": "Den här regeln har ändringar som inte sparats. Om du stänger redigeraren går de förlorade.",
     "discardChanges": "Kasta ändringar",
     "issuesErrorHint": "Åtgärda dessa innan regeln kan sparas. Välj ett problem för att gå till det.",

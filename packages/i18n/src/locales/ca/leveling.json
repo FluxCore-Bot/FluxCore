@@ -29,7 +29,7 @@
     "xpPerMessage": "XP per missatge",
     "xpPerMessageDesc": "XP base atorgada per missatge (s'afegeix un aleatori de 0-9).",
     "xpCooldown": "Temps d'espera d'XP (segons)",
-    "xpCooldownDesc": "Temps minim entre atorgaments d'XP per usuari.",
+    "xpCooldownDesc": "Temps mínim entre atorgaments d'XP per usuari.",
     "voiceXpEnabled": "XP de veu",
     "voiceXpEnabledDesc": "Atorga XP pel temps passat als canals de veu.",
     "voiceXpPerMinute": "XP de veu per minut",
@@ -44,7 +44,7 @@
     "announceDestChannel": "Un canal concret"
   },
   "roleRewards": {
-    "description": "Assigna automaticament rols quan els membres arriben a certs nivells.",
+    "description": "Assigna automàticament rols quan els membres arriben a certs nivells.",
     "addReward": "Afegir recompensa",
     "addRewardTitle": "Afegir recompensa de rol",
     "level": "Nivell",
@@ -71,7 +71,7 @@
   },
   "pagination": {
     "previous": "Anterior",
-    "next": "Seguent"
+    "next": "Següent"
   },
   "loading": "Carregant classificació...",
   "emptyLeaderboard": "Encara cap membre ha guanyat XP.",
@@ -89,8 +89,8 @@
     "exclusionUpdated": "Exclusions desades",
     "exclusionFailed": "No s'han pogut desar les exclusions",
     "levelValidation": "El nivell ha d'estar entre 1 i 100",
-    "roleIdRequired": "L'ID del rol es obligatori",
-    "multiplierIdRequired": "L'ID i el valor del multiplicador son obligatoris",
+    "roleIdRequired": "L'ID del rol és obligatori",
+    "multiplierIdRequired": "L'ID i el valor del multiplicador són obligatoris",
     "multiplierRange": "El multiplicador ha d'estar entre 0 i 10"
   },
   "formatters": {

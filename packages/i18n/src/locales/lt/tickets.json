@@ -1,43 +1,43 @@
 {
-  "title": "Bilietu sistema",
-  "subtitle": "Kurkite pagalbos bilietu panelius ir valdykite atvirus bilietus is valdymo skydelio.",
+  "title": "Bilietų sistema",
+  "subtitle": "Kurkite pagalbos bilietų panelius ir valdykite atvirus bilietus iš valdymo skydelio.",
   "stats": {
-    "totalTickets": "Viso bilietu",
+    "totalTickets": "Viso bilietų",
     "open": "Atviri",
     "claimed": "Paimti",
     "panels": "Paneliai"
   },
   "tabs": {
-    "activeTickets": "Aktyvus bilietai",
-    "panelBuilder": "Paneliu konstruktorius",
+    "activeTickets": "Aktyvūs bilietai",
+    "panelBuilder": "Panelių konstruktorius",
     "settings": "Nustatymai"
   },
   "table": {
     "id": "ID",
     "user": "Naudotojas",
     "subject": "Tema",
-    "status": "Busena",
+    "status": "Būsena",
     "assignee": "Priskirtas",
     "created": "Sukurtas"
   },
   "statuses": {
     "open": "Atviras",
     "claimed": "Paimtas",
-    "closed": "Uzdarytas"
+    "closed": "Uždarytas"
   },
   "panelBuilder": {
     "title": "Panelio pavadinimas",
     "channel": "Kanalas",
     "category": "Bilieto kategorija",
-    "create": "Sukurti paneli",
-    "deploy": "Patalpinti paneli",
+    "create": "Sukurti panelį",
+    "deploy": "Patalpinti panelį",
     "openTicket": "Atidaryti bilietą"
   },
   "settings": {
     "transcriptChannel": "Transkripto kanalas",
-    "transcriptChannelDesc": "Kanalas, kuriame issaugomi bilietu transkriptai uzdarant.",
-    "maxTicketsPerUser": "Maks. bilietu naudotojui",
-    "maxTicketsPerUserDesc": "Maksimalus atviriu bilietu skaicius, kuri gali tureti vienas naudotojas.",
+    "transcriptChannelDesc": "Kanalas, kuriame išsaugomi bilietų transkriptai uždarant.",
+    "maxTicketsPerUser": "Maks. bilietų naudotojui",
+    "maxTicketsPerUserDesc": "Maksimalus atvirų bilietų skaičius, kurį gali turėti vienas naudotojas.",
     "staffRolesPlaceholder": "Komandos rolės",
     "namingFormatHint": "Kintamieji: {number} (su nuliais priekyje), {username}",
     "autoClose": "Automatiškai uždaryti po (valandų)",
@@ -47,31 +47,31 @@
   },
   "actions": {
     "claim": "Paimti",
-    "close": "Uzdaryti",
-    "delete": "Istrinti",
-    "reopen": "Atidaryti is naujo"
+    "close": "Uždaryti",
+    "delete": "Ištrinti",
+    "reopen": "Atidaryti iš naujo"
   },
   "toast": {
-    "panelCreated": "Bilietu panelis sukurtas",
-    "panelCreateFailed": "Nepavyko sukurti bilietu panelio",
-    "panelUpdated": "Bilietu panelis atnaujintas",
-    "panelUpdateFailed": "Nepavyko atnaujinti bilietu panelio",
-    "panelDeployed": "Bilietu panelis patalpintas",
-    "panelDeployFailed": "Nepavyko patalpinti bilietu panelio",
+    "panelCreated": "Bilietų panelis sukurtas",
+    "panelCreateFailed": "Nepavyko sukurti bilietų panelio",
+    "panelUpdated": "Bilietų panelis atnaujintas",
+    "panelUpdateFailed": "Nepavyko atnaujinti bilietų panelio",
+    "panelDeployed": "Bilietų panelis patalpintas",
+    "panelDeployFailed": "Nepavyko patalpinti bilietų panelio",
     "ticketClaimed": "Bilietas paimtas",
     "ticketClaimFailed": "Nepavyko paimti bilieto",
-    "ticketClosed": "Bilietas uzdarytas",
-    "ticketCloseFailed": "Nepavyko uzdaryti bilieto",
-    "ticketReopened": "Bilietas atidarytas is naujo",
-    "ticketReopenFailed": "Nepavyko atidaryti bilieto is naujo",
-    "ticketDeleted": "Bilietas istrintas",
-    "ticketDeleteFailed": "Nepavyko istrinti bilieto",
-    "settingsSaved": "Bilietu nustatymai issaugoti",
-    "settingsFailed": "Nepavyko issaugoti bilietu nustatymu"
+    "ticketClosed": "Bilietas uždarytas",
+    "ticketCloseFailed": "Nepavyko uždaryti bilieto",
+    "ticketReopened": "Bilietas atidarytas iš naujo",
+    "ticketReopenFailed": "Nepavyko atidaryti bilieto iš naujo",
+    "ticketDeleted": "Bilietas ištrintas",
+    "ticketDeleteFailed": "Nepavyko ištrinti bilieto",
+    "settingsSaved": "Bilietų nustatymai išsaugoti",
+    "settingsFailed": "Nepavyko išsaugoti bilietų nustatymų"
   },
   "empty": {
-    "tickets": "Nera aktyviu bilietu.",
-    "panels": "Bilietu paneliu nesukurta."
+    "tickets": "Nėra aktyvių bilietų.",
+    "panels": "Bilietų panelių nesukurta."
   },
   "loading": "Kraunami bilietai...",
   "details": "Užklausa #{{id}}",

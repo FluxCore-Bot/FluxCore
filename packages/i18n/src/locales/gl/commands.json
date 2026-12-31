@@ -50,7 +50,7 @@
   },
   "restrictions": {
     "title": "Restricións",
-    "allowedChannels": "Canles permitidos (baleiro = todos)",
+    "allowedChannels": "Canles permitidas (baleiro = todas)",
     "allowedRoles": "Roles permitidos (baleiro = todos)"
   },
   "actions": {

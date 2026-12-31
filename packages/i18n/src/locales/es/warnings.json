@@ -1,6 +1,6 @@
 {
   "title": "Advertencias",
-  "subtitle": "Rastrea y gestiona las advertencias de miembros con escalado automatico.",
+  "subtitle": "Rastrea y gestiona las advertencias de miembros con escalado automático.",
   "stats": {
     "totalWarnings": "Total de advertencias",
     "escalationRules": "Reglas de escalado"
@@ -8,19 +8,19 @@
   "tabs": {
     "warnings": "Registro de advertencias",
     "escalation": "Escalado",
-    "settings": "Configuracion"
+    "settings": "Configuración"
   },
   "table": {
     "id": "ID",
     "user": "Usuario",
     "moderator": "Moderador",
-    "reason": "Razon",
+    "reason": "Razón",
     "date": "Fecha"
   },
   "pagination": {
     "previous": "Anterior",
     "next": "Siguiente",
-    "page": "Pagina {{page}} de {{total}} ({{count}} en total)"
+    "page": "Página {{page}} de {{total}} ({{count}} en total)"
   },
   "loading": "Cargando advertencias...",
   "noWarnings": "No se encontraron advertencias.",
@@ -29,37 +29,37 @@
     "warningsFailed": "Error al eliminar la advertencia",
     "allCleared": "Todas las advertencias eliminadas para el usuario",
     "clearFailed": "Error al limpiar las advertencias",
-    "thresholdAdded": "Umbral de sancion agregado",
-    "thresholdFailed": "Error al agregar la sancion",
-    "thresholdRemoved": "Sancion eliminada",
-    "removeFailed": "Error al eliminar la sancion",
-    "settingFailed": "Error al actualizar la configuracion",
-    "thresholdInvalid": "El umbral debe ser un numero positivo"
+    "thresholdAdded": "Umbral de sanción agregado",
+    "thresholdFailed": "Error al agregar la sanción",
+    "thresholdRemoved": "Sanción eliminada",
+    "removeFailed": "Error al eliminar la sanción",
+    "settingFailed": "Error al actualizar la configuración",
+    "thresholdInvalid": "El umbral debe ser un número positivo"
   },
   "escalation": {
     "title": "Escalado de sanciones",
-    "description": "Configura acciones automaticas cuando un usuario alcanza cierto numero de advertencias.",
+    "description": "Configura acciones automáticas cuando un usuario alcanza cierto número de advertencias.",
     "threshold": "Umbral",
-    "action": "Accion",
-    "duration": "Duracion",
+    "action": "Acción",
+    "duration": "Duración",
     "noRules": "No hay reglas de escalado configuradas.",
     "addRule": "Agregar regla de escalado",
     "addButton": "Agregar regla",
     "warnings": "{{count}} advertencias",
     "min": "{{count}} min",
     "timeout": "Silencio temporal",
-    "kick": "Expulsion",
+    "kick": "Expulsión",
     "ban": "Baneo",
-    "durationLabel": "Duracion (segundos)",
+    "durationLabel": "Duración (segundos)",
     "thresholdPlaceholder": "ej. 3",
     "durationPlaceholder": "ej. 3600"
   },
   "settings": {
-    "title": "Configuracion de advertencias",
+    "title": "Configuración de advertencias",
     "dmOnWarn": "MD al advertir",
     "dmOnWarnDesc": "Enviar un mensaje directo al usuario cuando recibe una advertencia.",
-    "requireReason": "Razon obligatoria",
-    "requireReasonDesc": "Los moderadores deben proporcionar una razon al emitir una advertencia."
+    "requireReason": "Razón obligatoria",
+    "requireReasonDesc": "Los moderadores deben proporcionar una razón al emitir una advertencia."
   },
   "noWarningsDesc": "Aún no se ha emitido ninguna advertencia",
   "confirmDelete": "¿Seguro que quieres eliminar este elemento? Esta acción no se puede deshacer.",

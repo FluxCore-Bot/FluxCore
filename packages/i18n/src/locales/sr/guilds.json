@@ -1,21 +1,21 @@
 {
-  "title": "Vaši serveri",
-  "subtitle": "Izaberite server za upravljanje i konfiguraciju.",
-  "loading": "Učitavanje servera...",
-  "refresh": "Osveži servere",
+  "title": "Ваши сервери",
+  "subtitle": "Изаберите сервер за управљање и конфигурацију.",
+  "loading": "Учитавање сервера...",
+  "refresh": "Освежи сервере",
   "empty": {
-    "title": "Nisu pronađeni serveri",
-    "description": "Uverite se da imate dozvolu Upravljanje serverom na bar jednom Discord serveru, a zatim osvežite."
+    "title": "Нису пронађени сервери",
+    "description": "Уверите се да имате дозволу Управљање сервером на бар једном Discord серверу, а затим освежите."
   },
   "badge": {
-    "delegated": "Delegirani pristup",
-    "botNotAdded": "Bot nije dodat"
+    "delegated": "Делегирани приступ",
+    "botNotAdded": "Бот није додат"
   },
-  "addBot": "Dodaj FluxCore",
-  "addBotTo": "Dodaj FluxCore na {{name}}",
+  "addBot": "Додај FluxCore",
+  "addBotTo": "Додај FluxCore на {{name}}",
   "search": {
-    "placeholder": "Pretraži servere...",
-    "noResults": "Nijedan server ne odgovara upitu „{{query}}”.",
-    "resultCount": "Pronađeni serveri: {{total}}"
+    "placeholder": "Претражи сервере...",
+    "noResults": "Ниједан сервер не одговара упиту „{{query}}”.",
+    "resultCount": "Пронађени сервери: {{total}}"
   }
 }

@@ -1,24 +1,24 @@
 {
   "title": "Starboard",
-  "subtitle": "Destaque as melhores mensagens recolhendo reacoes de estrela num canal dedicado.",
+  "subtitle": "Destaque as melhores mensagens recolhendo reações de estrela num canal dedicado.",
   "tabs": {
-    "settings": "Definicoes",
+    "settings": "Definições",
     "starredMessages": "Mensagens com estrela"
   },
   "settings": {
-    "title": "Configuracao do Starboard",
+    "title": "Configuração do Starboard",
     "channelId": "Canal do Starboard",
-    "channelIdDesc": "O canal onde as mensagens com estrela sao publicadas.",
+    "channelIdDesc": "O canal onde as mensagens com estrela são publicadas.",
     "starEmoji": "Emoji de estrela",
     "starEmojiDesc": "O emoji usado para destacar mensagens. Por defeito o emoji de estrela.",
     "threshold": "Limiar de estrelas",
-    "thresholdDesc": "Numero minimo de reacoes necessarias para publicar uma mensagem no starboard.",
+    "thresholdDesc": "Número mínimo de reações necessárias para publicar uma mensagem no starboard.",
     "selfStar": "Auto-estrela",
-    "selfStarDesc": "Permitir que os autores das mensagens destaquem as suas proprias mensagens.",
+    "selfStarDesc": "Permitir que os autores das mensagens destaquem as suas próprias mensagens.",
     "nsfwAllowed": "NSFW permitido",
-    "nsfwAllowedDesc": "Permitir que mensagens de canais NSFW aparecam no starboard.",
+    "nsfwAllowedDesc": "Permitir que mensagens de canais NSFW apareçam no starboard.",
     "ignoredChannels": "Canais ignorados",
-    "ignoredChannelsDesc": "Mensagens destes canais nunca aparecerao no starboard."
+    "ignoredChannelsDesc": "Mensagens destes canais nunca aparecerão no starboard."
   },
   "messages": {
     "table": {
@@ -31,8 +31,8 @@
     "noMessages": "Ainda sem mensagens com estrela."
   },
   "toast": {
-    "saved": "Definicoes do starboard guardadas",
-    "saveFailed": "Falha ao guardar as definicoes do starboard"
+    "saved": "Definições do starboard guardadas",
+    "saveFailed": "Falha ao guardar as definições do starboard"
   },
   "actions": {
     "save": "Guardar",

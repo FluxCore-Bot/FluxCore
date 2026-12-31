@@ -14,13 +14,13 @@
   },
   "statuses": {
     "active": "Aktief",
-    "ended": "Beeindig",
+    "ended": "Beëindig",
     "cancelled": "Gekanselleer"
   },
   "actions": {
     "create": "Skep Weggeeaksie",
     "edit": "Wysig",
-    "end": "Beeindig",
+    "end": "Beëindig",
     "reroll": "Hertrek",
     "delete": "Verwyder"
   },
@@ -36,8 +36,8 @@
     "createFailed": "Kon nie weggeeaksie skep nie",
     "updated": "Weggeeaksie bygewerk",
     "updateFailed": "Kon nie weggeeaksie bywerk nie",
-    "ended": "Weggeeaksie beeindig",
-    "endFailed": "Kon nie weggeeaksie beeindig nie",
+    "ended": "Weggeeaksie beëindig",
+    "endFailed": "Kon nie weggeeaksie beëindig nie",
     "rerolled": "Wenners hertrek",
     "rerollFailed": "Kon nie wenners hertrek nie",
     "deleted": "Weggeeaksie verwyder",

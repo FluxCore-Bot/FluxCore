@@ -5,9 +5,9 @@
     "subtitle": "Moderiranje, tiketi, razine, automatizacija i više. Jedan bot i jedna nadzorna ploča za cijeli vaš poslužitelj."
   },
   "cta": {
-    "addToServer": "Dodaj na posluzitelj",
-    "openDashboard": "Otvori nadzornu plocu",
-    "exploreFeatures": "Istrazite mogucnosti"
+    "addToServer": "Dodaj na poslužitelj",
+    "openDashboard": "Otvori nadzornu ploču",
+    "exploreFeatures": "Istražite mogućnosti"
   },
   "stats": {
     "modules": "Moduli",
@@ -16,48 +16,48 @@
     "actions": "Radnje automatizacije"
   },
   "features": {
-    "label": "Mogucnosti",
-    "title": "Sve sto vas posluzitelj treba",
+    "label": "Mogućnosti",
+    "title": "Sve što vaš poslužitelj treba",
     "subtitle": "Modularni alat dizajniran za zajednice koje zahtijevaju pouzdanost, fleksibilnost i kontrolu.",
     "automation": {
       "title": "Pravila automatizacije",
-      "description": "Stvorite slozene radne tokove temeljene na dogadajima bez koda. Okidaci tipa ako-ovo-onda-to s {{triggers}} vrste dogadaja i {{actions}} vrsta radnji."
+      "description": "Stvorite složene radne tokove temeljene na događajima bez koda. Okidači tipa ako-ovo-onda-to s {{triggers}} vrste događaja i {{actions}} vrsta radnji."
     },
     "tempVoice": {
       "title": "TempVoice",
-      "description": "Dinamicko upravljanje glasovnim kanalima. Automatsko stvaranje s prilagodenim predloscima naziva, dozvolama i ciscenjem."
+      "description": "Dinamičko upravljanje glasovnim kanalima. Automatsko stvaranje s prilagođenim predlošcima naziva, dozvolama i čišćenjem."
     },
     "moderation": {
       "title": "Moderacija",
-      "description": "Pregledajte i upravljajte moderacijskim slucajevima, konfigurirajte postavke kazni."
+      "description": "Pregledajte i upravljajte moderacijskim slučajevima, konfigurirajte postavke kazni."
     },
     "warnings": {
       "title": "Upozorenja",
-      "description": "Pratite i upravljajte upozorenjima clanova s automatskom eskalacijom."
+      "description": "Pratite i upravljajte upozorenjima članova s automatskom eskalacijom."
     },
     "tickets": {
       "title": "Sustav tiketa",
-      "description": "Stvorite panele za tikete podrske i upravljajte otvorenim tiketima s nadzorne ploce."
+      "description": "Stvorite panele za tikete podrške i upravljajte otvorenim tiketima s nadzorne ploče."
     },
     "security": {
       "title": "Sigurnost",
-      "description": "Konfigurirajte zastitu od napada i sigurnosne postavke posluzitelja."
+      "description": "Konfigurirajte zaštitu od napada i sigurnosne postavke poslužitelja."
     },
     "logs": {
       "title": "Zapisi",
       "description": "Pratite izvršenja pravila i zapisivanje događaja."
     },
     "welcome": {
-      "title": "Dobrodoslica i oprostaj",
-      "description": "Konfigurirajte poruke dobrodoslice i oprostaja, slike i automatske uloge."
+      "title": "Dobrodošlica i oproštaj",
+      "description": "Konfigurirajte poruke dobrodošlice i oproštaja, slike i automatske uloge."
     },
     "roles": {
       "title": "Paneli uloga",
-      "description": "Stvorite panele za samododjeljivanje uloga pomocu gumba, padajucih izbornika ili reakcija."
+      "description": "Stvorite panele za samododjeljivanje uloga pomoću gumba, padajućih izbornika ili reakcija."
     },
     "leveling": {
       "title": "Sustav napredovanja",
-      "description": "Konfigurirajte zaradu XP-a, obavijesti o napredovanju, nagrade uloga i mnozitelje."
+      "description": "Konfigurirajte zaradu XP-a, obavijesti o napredovanju, nagrade uloga i množitelje."
     },
     "giveaways": {
       "title": "Nagradne igre",
@@ -65,11 +65,11 @@
     },
     "permissions": {
       "title": "Uloge i dozvole",
-      "description": "Kontrolirajte tko moze pristupiti i upravljati svakim modulom nadzorne ploce."
+      "description": "Kontrolirajte tko može pristupiti i upravljati svakim modulom nadzorne ploče."
     }
   },
   "ctaSection": {
-    "title": "Spremni za nadogradnju vase zajednice?",
+    "title": "Spremni za nadogradnju vaše zajednice?",
     "subtitle": "Dodajte bota, prijavite se putem Discorda i odaberite što uključiti."
   },
   "footer": {

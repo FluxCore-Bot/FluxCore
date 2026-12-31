@@ -1,26 +1,26 @@
 {
-  "title": "Roliu paneliai",
-  "subtitle": "Kurkite savitarnaimo roliu panelius naudojant mygtukus, isplesiamuosius sarasus arba reakcijas.",
+  "title": "Rolių paneliai",
+  "subtitle": "Kurkite savitarnos rolių panelius naudodami mygtukus, išplečiamuosius sąrašus arba reakcijas.",
   "stats": {
-    "totalPanels": "Viso paneliu",
+    "totalPanels": "Viso panelių",
     "deployed": "Patalpinta",
-    "totalRoles": "Viso roliu"
+    "totalRoles": "Viso rolių"
   },
   "tabs": {
     "panels": "Paneliai",
-    "preview": "Perzilra"
+    "preview": "Peržiūra"
   },
   "table": {
     "name": "Pavadinimas",
     "type": "Tipas",
-    "mode": "Rezimas",
+    "mode": "Režimas",
     "roles": "Rolės",
-    "status": "Busena"
+    "status": "Būsena"
   },
   "panelTypes": {
     "reaction": "Reakcija",
     "button": "Mygtukas",
-    "dropdown": "Isplesiamasis sarasas"
+    "dropdown": "Išplečiamasis sąrašas"
   },
   "panelModes": {
     "toggle": "Perjungimas",
@@ -28,75 +28,75 @@
     "verify": "Verifikacija"
   },
   "panelModeDescriptions": {
-    "toggle": "Perjungimas (prideti/pasalinti)",
-    "unique": "Unikalus (po viena)",
-    "verify": "Verifikacija (tik prideti)"
+    "toggle": "Perjungimas (pridėti/pašalinti)",
+    "unique": "Unikalus (po vieną)",
+    "verify": "Verifikacija (tik pridėti)"
   },
   "status": {
     "deployed": "Patalpinta",
-    "draft": "Juodrastis"
+    "draft": "Juodraštis"
   },
   "dialog": {
-    "createPanel": "Sukurti paneli",
-    "editPanel": "Redaguoti paneli"
+    "createPanel": "Sukurti panelį",
+    "editPanel": "Redaguoti panelį"
   },
   "form": {
     "name": "Pavadinimas",
-    "namePlaceholder": "pvz. Spalvu roles",
+    "namePlaceholder": "pvz. Spalvų rolės",
     "type": "Tipas",
-    "mode": "Rezimas",
+    "mode": "Režimas",
     "channel": "Kanalas",
-    "minRoles": "Min roliu",
+    "minRoles": "Min rolių",
     "minRolesPlaceholder": "0",
-    "maxRoles": "Maks roliu",
+    "maxRoles": "Maks rolių",
     "maxRolesPlaceholder": "Visos",
     "embedSection": "Embed",
     "embedTitle": "Pavadinimas",
     "embedTitlePlaceholder": "Panelio pavadinimas (numatytasis — panelio pavadinimas)",
-    "embedDescription": "Aprasymas",
-    "embedDescriptionPlaceholder": "Aprasymo tekstas",
+    "embedDescription": "Aprašymas",
+    "embedDescriptionPlaceholder": "Aprašymo tekstas",
     "rolesCount": "Rolės ({{count}}/25)",
-    "addRole": "Prideti role"
+    "addRole": "Pridėti rolę"
   },
   "entry": {
     "role": "Rolė",
-    "label": "Etikete",
-    "emoji": "Emodzis",
-    "description": "Aprasymas",
+    "label": "Etiketė",
+    "emoji": "Emodžis",
+    "description": "Aprašymas",
     "style": "Stilius"
   },
   "buttonStyles": {
     "primary": "Pagrindinis",
     "secondary": "Antrinis",
-    "success": "Sekme",
+    "success": "Sėkmė",
     "danger": "Pavojus"
   },
   "actions": {
     "create": "Sukurti",
     "update": "Atnaujinti",
-    "cancel": "Atsaukti",
+    "cancel": "Atšaukti",
     "deploy": "Patalpinti",
-    "delete": "Istrinti",
-    "addEntry": "Prideti irasa",
-    "removeEntry": "Pasalinti irasa"
+    "delete": "Ištrinti",
+    "addEntry": "Pridėti įrašą",
+    "removeEntry": "Pašalinti įrašą"
   },
   "preview": {
-    "title": "Tiesioginei perzilra",
-    "selectRoles": "Pasirinkite roles..."
+    "title": "Tiesioginė peržiūra",
+    "selectRoles": "Pasirinkite rolės..."
   },
-  "empty": "Roliu paneliu nesukurta. Spauskite \"Sukurti paneli\" pradziai.",
+  "empty": "Rolių panelių nesukurta. Spauskite \"Sukurti panelį\" pradžiai.",
   "toast": {
     "created": "Panelis sukurtas",
     "createFailed": "Nepavyko sukurti panelio",
     "updated": "Panelis atnaujintas",
     "updateFailed": "Nepavyko atnaujinti panelio",
-    "deleted": "Panelis istrintas",
-    "deleteFailed": "Nepavyko istrinti panelio",
-    "deployed": "Roliu panelis patalpintas i kanala",
-    "deployFailed": "Nepavyko issiusti panelio",
+    "deleted": "Panelis ištrintas",
+    "deleteFailed": "Nepavyko ištrinti panelio",
+    "deployed": "Rolių panelis patalpintas į kanalą",
+    "deployFailed": "Nepavyko išsiųsti panelio",
     "nameRequired": "Panelio pavadinimas privalomas",
     "channelRequired": "Kanalas privalomas",
-    "maxRolesReached": "Maksimaliai 25 roles panelye",
+    "maxRolesReached": "Maksimaliai 25 rolės panelyje",
     "roleRequired": "Kiekvienam įrašui pasirinkite rolę."
   },
   "loading": "Kraunami paneliai...",

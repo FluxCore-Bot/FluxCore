@@ -32,32 +32,32 @@
   "form": {
     "commandName": "Nombre del comando",
     "triggerText": "Texto activador",
-    "regexPattern": "Patron Regex",
+    "regexPattern": "Patrón Regex",
     "triggerType": "Tipo de activador",
     "response": "Respuesta",
     "message": "Mensaje",
-    "embedTitle": "Titulo del embed",
-    "embedDescription": "Descripcion del embed"
+    "embedTitle": "Título del embed",
+    "embedDescription": "Descripción del embed"
   },
   "options": {
     "cooldown": "Tiempo de espera (segundos)",
     "enabled": "Activado",
-    "enabledDesc": "Si este comando esta activo",
+    "enabledDesc": "Si este comando está activo",
     "deleteTrigger": "Eliminar mensaje activador",
-    "deleteTriggerDesc": "Eliminar automaticamente el mensaje que activo este comando.",
+    "deleteTriggerDesc": "Eliminar automáticamente el mensaje que activó este comando.",
     "dmResponse": "Respuesta por MD",
     "dmResponseDesc": "Enviar la respuesta como mensaje directo en lugar de en el canal."
   },
   "restrictions": {
     "title": "Restricciones",
-    "allowedChannels": "Canales permitidos (vacio = todos)",
-    "allowedRoles": "Roles permitidos (vacio = todos)"
+    "allowedChannels": "Canales permitidos (vacío = todos)",
+    "allowedRoles": "Roles permitidos (vacío = todos)"
   },
   "actions": {
     "create": "Crear",
     "update": "Actualizar",
     "cancel": "Cancelar",
-    "addAction": "Agregar accion",
+    "addAction": "Agregar acción",
     "addRole": "Agregar rol",
     "removeRole": "Quitar rol"
   },
@@ -65,19 +65,19 @@
     "title": "Acciones ({{count}}/5)"
   },
   "variables": {
-    "description": "Usa estas variables en tus respuestas de comando. Seran reemplazadas por los valores reales cuando se active el comando.",
+    "description": "Usa estas variables en tus respuestas de comando. Serán reemplazadas por los valores reales cuando se active el comando.",
     "table": {
       "variable": "Variable",
-      "description": "Descripcion"
+      "description": "Descripción"
     },
     "entries": {
-      "user": "{user} — Menciona al usuario que activo el comando",
+      "user": "{user} — Menciona al usuario que activó el comando",
       "username": "{username} — El nombre visible del usuario",
       "userId": "{userId} — El ID del usuario",
       "server": "{server} — El nombre del servidor",
       "channel": "{channel} — Menciona el canal actual",
       "channelName": "{channelName} — El nombre del canal",
-      "memberCount": "{memberCount} — Numero total de miembros del servidor"
+      "memberCount": "{memberCount} — Número total de miembros del servidor"
     }
   },
   "toast": {
@@ -91,7 +91,7 @@
     "toggleDisabled": "Comando desactivado",
     "toggleFailed": "Error al cambiar el estado del comando"
   },
-  "empty": "Aun no se han creado comandos personalizados.",
+  "empty": "Aún no se han creado comandos personalizados.",
   "loading": "Cargando comandos...",
   "badge": {
     "text": "Texto",

@@ -1,50 +1,50 @@
 {
-  "title": "Nagradne igre",
-  "subtitle": "Pokrenite nagradne igre sa prilagodljivim trajanjem, uslovima za ucesce i izborom pobednika.",
+  "title": "Наградне игре",
+  "subtitle": "Покрените наградне игре са прилагодљивим трајањем, условима за учешће и избором победника.",
   "stats": {
-    "activeGiveaways": "Aktivne nagradne igre",
-    "pastGiveaways": "Prosle nagradne igre"
+    "activeGiveaways": "Активне наградне игре",
+    "pastGiveaways": "Прошле наградне игре"
   },
   "table": {
-    "prize": "Nagrada",
-    "winners": "Pobednici",
-    "entries": "Prijave",
-    "endsIn": "Zavrsava za",
-    "status": "Status"
+    "prize": "Награда",
+    "winners": "Победници",
+    "entries": "Пријаве",
+    "endsIn": "Завршава за",
+    "status": "Статус"
   },
   "statuses": {
-    "active": "Aktivno",
-    "ended": "Zavrseno",
-    "cancelled": "Otkazano"
+    "active": "Активно",
+    "ended": "Завршено",
+    "cancelled": "Отказано"
   },
   "actions": {
-    "create": "Kreiraj nagradnu igru",
-    "edit": "Uredi",
-    "end": "Zavrsi",
-    "reroll": "Ponovno izvuci",
-    "delete": "Obrisi"
+    "create": "Креирај наградну игру",
+    "edit": "Уреди",
+    "end": "Заврши",
+    "reroll": "Поновно извуци",
+    "delete": "Обриши"
   },
   "form": {
-    "prize": "Nagrada",
-    "winnersCount": "Broj pobednika",
-    "duration": "Trajanje",
-    "channel": "Kanal",
-    "requiredRole": "Potrebna uloga"
+    "prize": "Награда",
+    "winnersCount": "Број победника",
+    "duration": "Трајање",
+    "channel": "Канал",
+    "requiredRole": "Потребна улога"
   },
   "toast": {
-    "created": "Nagradna igra kreirana",
-    "createFailed": "Kreiranje nagradne igre nije uspelo",
-    "updated": "Nagradna igra azurirana",
-    "updateFailed": "Azuriranje nagradne igre nije uspelo",
-    "ended": "Nagradna igra zavrsena",
-    "endFailed": "Zavrsavanje nagradne igre nije uspelo",
-    "rerolled": "Pobednici ponovo izvuceni",
-    "rerollFailed": "Ponovno izvlacenje pobednika nije uspelo",
-    "deleted": "Nagradna igra obrisana",
-    "deleteFailed": "Brisanje nagradne igre nije uspelo"
+    "created": "Наградна игра креирана",
+    "createFailed": "Креирање наградне игре није успело",
+    "updated": "Наградна игра ажурирана",
+    "updateFailed": "Ажурирање наградне игре није успело",
+    "ended": "Наградна игра завршена",
+    "endFailed": "Завршавање наградне игре није успело",
+    "rerolled": "Победници поново извучени",
+    "rerollFailed": "Поновно извлачење победника није успело",
+    "deleted": "Наградна игра обрисана",
+    "deleteFailed": "Брисање наградне игре није успело"
   },
-  "empty": "Nema nagradnih igara. Kreirajte jednu za pocetak.",
-  "loading": "Ucitavanje nagradnih igara...",
-  "rerollTitle": "Izvući nove dobitnike za {{prize}}?",
-  "rerollDesc": "Ovo zamenjuje trenutne dobitnike i objavljuje nove na Discordu."
+  "empty": "Нема наградних игара. Креирајте једну за почетак.",
+  "loading": "Учитавање наградних игара...",
+  "rerollTitle": "Извући нове добитнике за {{prize}}?",
+  "rerollDesc": "Ово замењује тренутне добитнике и објављује нове на Discord-у."
 }

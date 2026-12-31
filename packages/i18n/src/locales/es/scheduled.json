@@ -1,6 +1,6 @@
 {
   "title": "Mensajes programados",
-  "subtitle": "Crea mensajes recurrentes publicados automaticamente con horarios configurables.",
+  "subtitle": "Crea mensajes recurrentes publicados automáticamente con horarios configurables.",
   "stats": {
     "totalMessages": "Total de mensajes",
     "active": "Activos"
@@ -9,7 +9,7 @@
     "name": "Nombre",
     "channel": "Canal",
     "schedule": "Horario",
-    "nextRun": "Proxima ejecucion",
+    "nextRun": "Próxima ejecución",
     "status": "Estado"
   },
   "dialog": {
@@ -20,13 +20,13 @@
     "name": "Nombre",
     "channel": "Canal",
     "schedulePreset": "Plantilla de horario",
-    "cronExpression": "Expresion Cron",
+    "cronExpression": "Expresión Cron",
     "timezone": "Zona horaria",
     "messageContent": "Contenido del mensaje",
     "text": "Texto",
     "embed": "Embed",
     "enabled": "Activado",
-    "enabledDesc": "Si este mensaje programado esta activo."
+    "enabledDesc": "Si este mensaje programado está activo."
   },
   "cronPresets": {
     "everyHour": "Cada hora",
@@ -34,14 +34,14 @@
     "daily9am": "Diario a las 9 AM",
     "dailyMidnight": "Diario a medianoche",
     "weeklyMonday": "Semanal el lunes",
-    "monthly1st": "Mensual el dia 1",
+    "monthly1st": "Mensual el día 1",
     "custom": "Personalizado"
   },
   "embed": {
-    "title": "Titulo",
-    "description": "Descripcion",
+    "title": "Título",
+    "description": "Descripción",
     "color": "Color (hex)",
-    "footer": "Pie de pagina",
+    "footer": "Pie de página",
     "thumbnail": "URL de miniatura",
     "image": "URL de imagen"
   },
@@ -56,18 +56,18 @@
     "testFailed": "Error al enviar el mensaje de prueba"
   },
   "empty": {
-    "title": "Aun no hay mensajes programados",
-    "description": "Crea un mensaje programado para publicar contenido automaticamente de forma recurrente.",
+    "title": "Aún no hay mensajes programados",
+    "description": "Crea un mensaje programado para publicar contenido automáticamente de forma recurrente.",
     "createButton": "Crear mensaje"
   },
   "pagination": {
     "previous": "Anterior",
     "next": "Siguiente",
-    "page": "Pagina {{page}} de {{total}}"
+    "page": "Página {{page}} de {{total}}"
   },
   "actions": {
     "newMessage": "Nuevo mensaje",
-    "testSend": "Envio de prueba",
+    "testSend": "Envío de prueba",
     "edit": "Editar",
     "delete": "Eliminar",
     "save": "Guardar",
@@ -78,7 +78,7 @@
     "channelRequired": "El canal es obligatorio"
   },
   "cronPreview": {
-    "nextRuns": "Proximas ejecuciones"
+    "nextRuns": "Próximas ejecuciones"
   },
   "characters": "{{count}}/2000 caracteres",
   "never": "Nunca"

@@ -29,7 +29,7 @@
     "title": "Accountleeftijdsfilter",
     "description": "Actie ondernemen op accounts die jonger zijn dan een minimumleeftijd. Stel in op 0 om uit te schakelen.",
     "minAge": "Minimale accountleeftijd (dagen)",
-    "minAgeHint": "0 = uitgeschakeld. Accounts jonger dan dit worden geactioneerd.",
+    "minAgeHint": "0 = uitgeschakeld. Tegen accounts jonger dan dit wordt actie ondernomen.",
     "action": "Actie"
   },
   "antiNuke": {

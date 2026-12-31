@@ -1,13 +1,13 @@
 {
   "hero": {
     "titleLine1": "Viskas viename",
-    "titleLine2": "Discord botu platforma",
+    "titleLine2": "Discord botų platforma",
     "subtitle": "Moderavimas, užklausos, lygiai, automatizavimas ir dar daugiau. Vienas botas ir vienas skydelis visam jūsų serveriui."
   },
   "cta": {
-    "addToServer": "Prideti i serveri",
-    "openDashboard": "Atidaryti valdymo skydeli",
-    "exploreFeatures": "Suzinokite galimybes"
+    "addToServer": "Pridėti į serverį",
+    "openDashboard": "Atidaryti valdymo skydelį",
+    "exploreFeatures": "Sužinokite galimybes"
   },
   "stats": {
     "modules": "Moduliai",
@@ -16,32 +16,32 @@
     "actions": "Automatizavimo veiksmai"
   },
   "features": {
-    "label": "Galimybes",
-    "title": "Viskas, ko reikia jusu serveriui",
-    "subtitle": "Modulinis irankiu rinkinys, sukurtas bendruomenems, kurios reikalauja patikimumo, lankstumo ir kontroles.",
+    "label": "Galimybės",
+    "title": "Viskas, ko reikia jūsų serveriui",
+    "subtitle": "Modulinis įrankių rinkinys, sukurtas bendruomenėms, kurios reikalauja patikimumo, lankstumo ir kontrolės.",
     "automation": {
-      "title": "Automatizavimo taisykles",
-      "description": "Kurkite sudtingus ivykiais grindziamus darbo eigos procesus be kodo. Jei-si-tai-tai trigeriai su {{triggers}} ivykiu tipais ir {{actions}} veiksmu tipu."
+      "title": "Automatizavimo taisyklės",
+      "description": "Kurkite sudėtingus įvykiais grindžiamus darbo eigos procesus be kodo. „Jei tai, tada tai“ trigeriai su {{triggers}} įvykių tipais ir {{actions}} veiksmų tipų."
     },
     "tempVoice": {
       "title": "TempVoice",
-      "description": "Dinaminis balso kanalu valdymas. Automatinis kurimas su pasirinktiniais pavadinimu sablonais, teisemis ir valymu."
+      "description": "Dinaminis balso kanalų valdymas. Automatinis kūrimas su pasirinktiniais pavadinimų šablonais, teisėmis ir valymu."
     },
     "moderation": {
       "title": "Moderavimas",
-      "description": "Perziurekite ir valdykite moderavimo atvejus, konfigurukite bausniu nustatymus."
+      "description": "Peržiūrėkite ir valdykite moderavimo atvejus, konfigūruokite bausmių nustatymus."
     },
     "warnings": {
-      "title": "Ispejimai",
-      "description": "Sekite ir valdykite nariu ispejimus su automatiniu eskalavimo."
+      "title": "Įspėjimai",
+      "description": "Sekite ir valdykite narių įspėjimus su automatiniu eskalavimu."
     },
     "tickets": {
-      "title": "Bilietu sistema",
-      "description": "Kurkite pagalbos bilietu panelius ir valdykite atvirus bilietus is valdymo skydelio."
+      "title": "Bilietų sistema",
+      "description": "Kurkite pagalbos bilietų panelius ir valdykite atvirus bilietus iš valdymo skydelio."
     },
     "security": {
       "title": "Saugumas",
-      "description": "Konfigurukite apsauga nuo uzpuolimu ir serverio saugumo nustatymus."
+      "description": "Konfigūruokite apsaugą nuo užpuolimų ir serverio saugumo nustatymus."
     },
     "logs": {
       "title": "Žurnalas",
@@ -49,27 +49,27 @@
     },
     "welcome": {
       "title": "Pasisveikinimas ir atsisveikinimai",
-      "description": "Konfigurukite pasisveikinimo ir atsisveikinimu zinutes, paveikslus ir automatines roles."
+      "description": "Konfigūruokite pasisveikinimo ir atsisveikinimų žinutes, paveikslus ir automatines roles."
     },
     "roles": {
-      "title": "Roliu paneliai",
-      "description": "Kurkite savitarnaimo roliu panelius naudojant mygtukus, isplesiamuosius sarasus arba reakcijas."
+      "title": "Rolių paneliai",
+      "description": "Kurkite savitarnos rolių panelius naudodami mygtukus, išplečiamuosius sąrašus arba reakcijas."
     },
     "leveling": {
       "title": "Lygiavimo sistema",
-      "description": "Konfigurukite XP uzdarbio, lygio pakelimo pranesomu, roliu apdovanojimu ir daugikliu nustatymus."
+      "description": "Konfigūruokite XP uždarbio, lygio pakėlimo pranešimų, rolių apdovanojimų ir daugiklių nustatymus."
     },
     "giveaways": {
-      "title": "Dovanojimal",
-      "description": "Renkite dovanojimus su pritaikomu trukme, dalyvavimo reikalavimais ir laimetojo parinkimu."
+      "title": "Dovanojimai",
+      "description": "Renkite dovanojimus su pritaikoma trukme, dalyvavimo reikalavimais ir laimėtojo parinkimu."
     },
     "permissions": {
-      "title": "Roles ir leidimai",
-      "description": "Kontroliukite, kas gali pasiekti ir valdyti kiekviena valdymo skydelio moduli."
+      "title": "Rolės ir leidimai",
+      "description": "Kontroliuokite, kas gali pasiekti ir valdyti kiekvieną valdymo skydelio modulį."
     }
   },
   "ctaSection": {
-    "title": "Pasiruose atnaujinti savo bendruomene?",
+    "title": "Pasiruošę atnaujinti savo bendruomenę?",
     "subtitle": "Pridėkite botą, prisijunkite per „Discord“ ir pasirinkite, ką įjungti."
   },
   "footer": {

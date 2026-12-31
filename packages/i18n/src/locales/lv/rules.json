@@ -98,7 +98,7 @@
     "deleteFailed": "Neizdevās dzēst noteikumu",
     "enabled": "Noteikums iespējots",
     "disabled": "Noteikums atspējots",
-    "toggleFailed": "Neizdevās pārlikt noteikumu",
+    "toggleFailed": "Neizdevās pārslēgt noteikumu",
     "duplicated": "Noteikums dublicēts",
     "duplicateFailed": "Neizdevās dublicēt noteikumu",
     "bulkEnabled": "{{count}} noteikumi iespējoti",

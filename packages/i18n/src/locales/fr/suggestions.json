@@ -1,24 +1,24 @@
 {
   "title": "Suggestions",
-  "subtitle": "Permettez aux membres de soumettre des idees et de voter. Gerez le statut et les retours.",
+  "subtitle": "Permettez aux membres de soumettre des idées et de voter. Gérez le statut et les retours.",
   "stats": {
     "totalSuggestions": "Total des suggestions",
-    "systemStatus": "Etat du systeme",
+    "systemStatus": "État du système",
     "channel": {
-      "notSet": "Salon non defini"
+      "notSet": "Salon non défini"
     }
   },
   "tabs": {
     "suggestions": "Suggestions",
-    "settings": "Parametres"
+    "settings": "Paramètres"
   },
   "filter": {
     "filterByStatus": "Filtrer par statut",
     "all": "Toutes",
     "pending": "En attente",
-    "approved": "Approuvees",
-    "rejected": "Rejetees",
-    "implemented": "Implementees"
+    "approved": "Approuvées",
+    "rejected": "Rejetées",
+    "implemented": "Implémentées"
   },
   "table": {
     "id": "ID",
@@ -31,34 +31,34 @@
   "actions": {
     "approve": "Approuver",
     "reject": "Rejeter",
-    "implement": "Marquer comme implementee",
-    "consider": "Considerer",
+    "implement": "Marquer comme implémentée",
+    "consider": "Considérer",
     "delete": "Supprimer"
   },
   "settings": {
     "channel": "Salon des suggestions",
-    "channelDesc": "Le salon ou les suggestions sont publiees pour le vote.",
-    "autoThread": "Creation automatique de fil",
-    "autoThreadDesc": "Creer automatiquement un fil de discussion pour chaque nouvelle suggestion.",
+    "channelDesc": "Le salon où les suggestions sont publiées pour le vote.",
+    "autoThread": "Création automatique de fil",
+    "autoThreadDesc": "Créer automatiquement un fil de discussion pour chaque nouvelle suggestion.",
     "dmOnStatusChange": "MP lors d'un changement de statut",
     "dmOnStatusChangeDesc": "Notifier l'auteur par MP lorsque le statut de sa suggestion change.",
     "anonymousMode": "Mode anonyme",
     "anonymousModeDesc": "Masquer l'identité des membres qui soumettent des suggestions."
   },
   "toast": {
-    "approved": "Suggestion approuvee",
-    "rejected": "Suggestion rejetee",
-    "implemented": "Suggestion marquee comme implementee",
-    "considered": "Suggestion mise en consideration",
-    "deleted": "Suggestion supprimee",
-    "actionFailed": "Echec de la mise a jour de la suggestion",
-    "settingsSaved": "Parametres de suggestions enregistres",
-    "settingsFailed": "Echec de l'enregistrement des parametres de suggestions"
+    "approved": "Suggestion approuvée",
+    "rejected": "Suggestion rejetée",
+    "implemented": "Suggestion marquée comme implémentée",
+    "considered": "Suggestion mise en considération",
+    "deleted": "Suggestion supprimée",
+    "actionFailed": "Échec de la mise à jour de la suggestion",
+    "settingsSaved": "Paramètres de suggestions enregistrés",
+    "settingsFailed": "Échec de l'enregistrement des paramètres de suggestions"
   },
   "empty": "Aucune suggestion pour l'instant.",
   "loading": "Chargement des suggestions...",
   "pagination": {
-    "previous": "Precedent",
+    "previous": "Précédent",
     "next": "Suivant",
     "page": "Page {{page}} sur {{total}}"
   },

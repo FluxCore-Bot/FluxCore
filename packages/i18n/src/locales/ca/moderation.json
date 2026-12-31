@@ -41,8 +41,8 @@
   },
   "pagination": {
     "previous": "Anterior",
-    "next": "Seguent",
-    "page": "Pagina {{page}} de {{total}}"
+    "next": "Següent",
+    "page": "Pàgina {{page}} de {{total}}"
   },
   "editDialog": {
     "title": "Editar motiu del cas #{{id}}",

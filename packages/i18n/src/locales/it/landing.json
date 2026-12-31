@@ -7,7 +7,7 @@
   "cta": {
     "addToServer": "Aggiungi al server",
     "openDashboard": "Apri pannello",
-    "exploreFeatures": "Esplora le funzionalita"
+    "exploreFeatures": "Esplora le funzionalità"
   },
   "stats": {
     "modules": "Moduli",
@@ -16,9 +16,9 @@
     "actions": "Azioni di automazione"
   },
   "features": {
-    "label": "Funzionalita",
-    "title": "Tutto cio di cui il tuo server ha bisogno",
-    "subtitle": "Un toolkit modulare progettato per comunita che richiedono affidabilita, flessibilita e controllo.",
+    "label": "Funzionalità",
+    "title": "Tutto ciò di cui il tuo server ha bisogno",
+    "subtitle": "Un toolkit modulare progettato per comunità che richiedono affidabilità, flessibilità e controllo.",
     "automation": {
       "title": "Regole di automazione",
       "description": "Crea workflow complessi basati su eventi senza codice. Trigger se-questo-allora-quello con {{triggers}} tipi di eventi e {{actions}} tipi di azioni."
@@ -65,11 +65,11 @@
     },
     "permissions": {
       "title": "Ruoli e permessi",
-      "description": "Controlla chi puo accedere e gestire ogni modulo del pannello."
+      "description": "Controlla chi può accedere e gestire ogni modulo del pannello."
     }
   },
   "ctaSection": {
-    "title": "Pronto a migliorare la tua comunita?",
+    "title": "Pronto a migliorare la tua comunità?",
     "subtitle": "Aggiungi il bot, accedi con Discord e scegli cosa attivare."
   },
   "footer": {

@@ -1,16 +1,16 @@
 {
-  "title": "Sugestoes",
-  "subtitle": "Permita que os membros submetam ideias e votem nelas. Gira estados e comentarios.",
+  "title": "Sugestões",
+  "subtitle": "Permita que os membros submetam ideias e votem nelas. Gira estados e comentários.",
   "stats": {
-    "totalSuggestions": "Total de sugestoes",
+    "totalSuggestions": "Total de sugestões",
     "systemStatus": "Estado do sistema",
     "channel": {
-      "notSet": "Canal nao definido"
+      "notSet": "Canal não definido"
     }
   },
   "tabs": {
-    "suggestions": "Sugestoes",
-    "settings": "Definicoes"
+    "suggestions": "Sugestões",
+    "settings": "Definições"
   },
   "filter": {
     "filterByStatus": "Filtrar por estado",
@@ -23,7 +23,7 @@
   "table": {
     "id": "ID",
     "author": "Autor",
-    "content": "Conteudo",
+    "content": "Conteúdo",
     "status": "Estado",
     "votes": "Votos",
     "date": "Data"
@@ -36,31 +36,31 @@
     "delete": "Eliminar"
   },
   "settings": {
-    "channel": "Canal de sugestoes",
-    "channelDesc": "O canal onde as sugestoes sao publicadas para votacao.",
-    "autoThread": "Criar topico automaticamente",
-    "autoThreadDesc": "Criar automaticamente um topico de discussao em cada nova sugestao.",
+    "channel": "Canal de sugestões",
+    "channelDesc": "O canal onde as sugestões são publicadas para votação.",
+    "autoThread": "Criar tópico automaticamente",
+    "autoThreadDesc": "Criar automaticamente um tópico de discussão em cada nova sugestão.",
     "dmOnStatusChange": "MD ao alterar estado",
-    "dmOnStatusChangeDesc": "Notificar o autor por MD quando o estado da sugestao mudar.",
+    "dmOnStatusChangeDesc": "Notificar o autor por MD quando o estado da sugestão mudar.",
     "anonymousMode": "Modo Anônimo",
     "anonymousModeDesc": "Ocultar a identidade dos membros que enviam sugestões."
   },
   "toast": {
-    "approved": "Sugestao aprovada",
-    "rejected": "Sugestao rejeitada",
-    "implemented": "Sugestao marcada como implementada",
-    "considered": "Sugestao colocada em consideracao",
-    "deleted": "Sugestao eliminada",
-    "actionFailed": "Falha ao atualizar a sugestao",
-    "settingsSaved": "Definicoes de sugestoes guardadas",
-    "settingsFailed": "Falha ao guardar as definicoes de sugestoes"
+    "approved": "Sugestão aprovada",
+    "rejected": "Sugestão rejeitada",
+    "implemented": "Sugestão marcada como implementada",
+    "considered": "Sugestão colocada em consideração",
+    "deleted": "Sugestão eliminada",
+    "actionFailed": "Falha ao atualizar a sugestão",
+    "settingsSaved": "Definições de sugestões guardadas",
+    "settingsFailed": "Falha ao guardar as definições de sugestões"
   },
-  "empty": "Ainda sem sugestoes.",
-  "loading": "A carregar sugestoes...",
+  "empty": "Ainda sem sugestões.",
+  "loading": "A carregar sugestões...",
   "pagination": {
     "previous": "Anterior",
     "next": "Seguinte",
-    "page": "Pagina {{page}} de {{total}}"
+    "page": "Página {{page}} de {{total}}"
   },
   "confirmDelete": "Tem certeza de que deseja excluir esta sugestão? Esta ação não pode ser desfeita.",
   "details": "Sugestão #{{id}}"

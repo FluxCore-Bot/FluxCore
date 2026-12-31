@@ -1,10 +1,10 @@
 {
   "title": "Modération",
-  "subtitle": "Consultez et gerez les cas de moderation, configurez les parametres de sanctions.",
+  "subtitle": "Consultez et gérez les cas de modération, configurez les paramètres de sanctions.",
   "stats": {
     "totalCases": "Total des cas",
     "activeTempbans": "Bannissements temporaires actifs",
-    "last24h": "Dernieres 24h"
+    "last24h": "Dernières 24h"
   },
   "cases": "Cas",
   "actions": {
@@ -12,7 +12,7 @@
     "tempban": "Bannissement temporaire",
     "kick": "Expulser",
     "timeout": "Exclusion temporaire",
-    "softban": "Bannissement leger",
+    "softban": "Bannissement léger",
     "warn": "Avertir",
     "note": "Note"
   },
@@ -20,10 +20,10 @@
     "id": "ID",
     "action": "Action",
     "target": "Cible",
-    "moderator": "Moderateur",
+    "moderator": "Modérateur",
     "reason": "Raison",
     "date": "Date",
-    "noCases": "Aucun cas trouve.",
+    "noCases": "Aucun cas trouvé.",
     "noReason": "Aucune raison",
     "noCasesDesc": "Aucun dossier de modération ne correspond à vos filtres",
     "controls": "Actions du cas"
@@ -40,7 +40,7 @@
     "from": "Du"
   },
   "pagination": {
-    "previous": "Precedent",
+    "previous": "Précédent",
     "next": "Suivant",
     "page": "Page {{page}} sur {{total}}"
   },
@@ -55,11 +55,11 @@
   "editReason": "Modifier la raison",
   "deleteCase": "Supprimer le cas",
   "settings": {
-    "title": "Parametres",
+    "title": "Paramètres",
     "dmOnPunishment": "MP lors d'une sanction",
     "dmOnPunishmentDesc": "Envoyer un MP aux utilisateurs lorsqu'ils sont bannis, bannis temporairement, softbannis, expulsés ou mis en timeout.",
-    "modLogChannel": "Salon de journal de moderation",
-    "modLogChannelDesc": "Salon ou les actions de moderation sont enregistrees.",
+    "modLogChannel": "Salon de journal de modération",
+    "modLogChannelDesc": "Salon où les actions de modération sont enregistrées.",
     "loadFailed": "Impossible de charger les paramètres.",
     "noAccess": "Vous n'avez pas l'autorisation de voir ou de modifier ces paramètres.",
     "channelMissing": "Ce salon n'existe plus. Choisissez-en un autre."
@@ -69,7 +69,7 @@
     "caseUpdated": "Dossier mis à jour",
     "deleteFailed": "Échec de la suppression du dossier",
     "updateFailed": "Échec de la mise à jour du dossier",
-    "settingFailed": "Echec de la mise a jour du parametre"
+    "settingFailed": "Échec de la mise à jour du paramètre"
   },
   "loadError": {
     "title": "Impossible de charger les cas",

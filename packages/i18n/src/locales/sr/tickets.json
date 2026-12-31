@@ -1,80 +1,80 @@
 {
-  "title": "Sistem tiketa",
-  "subtitle": "Kreirajte panele za tikete podrske i upravljajte otvorenim tiketima sa kontrolne table.",
+  "title": "Систем тикета",
+  "subtitle": "Креирајте панеле за тикете подршке и управљајте отвореним тикетима са контролне табле.",
   "stats": {
-    "totalTickets": "Ukupno tiketa",
-    "open": "Otvoreno",
-    "claimed": "Preuzeto",
-    "panels": "Paneli"
+    "totalTickets": "Укупно тикета",
+    "open": "Отворено",
+    "claimed": "Преузето",
+    "panels": "Панели"
   },
   "tabs": {
-    "activeTickets": "Aktivni tiketi",
-    "panelBuilder": "Graditelj panela",
-    "settings": "Podesavanja"
+    "activeTickets": "Активни тикети",
+    "panelBuilder": "Градитељ панела",
+    "settings": "Подешавања"
   },
   "table": {
     "id": "ID",
-    "user": "Korisnik",
-    "subject": "Predmet",
-    "status": "Status",
-    "assignee": "Dodeljeno",
-    "created": "Kreirano"
+    "user": "Корисник",
+    "subject": "Предмет",
+    "status": "Статус",
+    "assignee": "Додељено",
+    "created": "Креирано"
   },
   "statuses": {
-    "open": "Otvoreno",
-    "claimed": "Preuzeto",
-    "closed": "Zatvoreno"
+    "open": "Отворено",
+    "claimed": "Преузето",
+    "closed": "Затворено"
   },
   "panelBuilder": {
-    "title": "Naslov panela",
-    "channel": "Kanal",
-    "category": "Kategorija tiketa",
-    "create": "Kreiraj panel",
-    "deploy": "Postavi panel",
-    "openTicket": "Otvori tiket"
+    "title": "Наслов панела",
+    "channel": "Канал",
+    "category": "Категорија тикета",
+    "create": "Креирај панел",
+    "deploy": "Постави панел",
+    "openTicket": "Отвори тикет"
   },
   "settings": {
-    "transcriptChannel": "Kanal za transkripte",
-    "transcriptChannelDesc": "Kanal u koji se cuvaju transkripti tiketa pri zatvaranju.",
-    "maxTicketsPerUser": "Maks. tiketa po korisniku",
-    "maxTicketsPerUserDesc": "Maksimalan broj otvorenih tiketa koje jedan korisnik moze imati.",
-    "staffRolesPlaceholder": "Uloge osoblja",
-    "namingFormatHint": "Promenljive: {number} (sa vodećim nulama), {username}",
-    "autoClose": "Automatski zatvori posle (sati)",
-    "autoCloseDesc": "Zatvara tiket u koji niko nije pisao toliko dugo. 0 to isključuje.",
-    "staffRolesDesc": "Mogu da vide i preuzmu tikete.",
-    "namingFormat": "Format imena kanala"
+    "transcriptChannel": "Канал за транскрипте",
+    "transcriptChannelDesc": "Канал у који се чувају транскрипти тикета при затварању.",
+    "maxTicketsPerUser": "Макс. тикета по кориснику",
+    "maxTicketsPerUserDesc": "Максималан број отворених тикета које један корисник може имати.",
+    "staffRolesPlaceholder": "Улоге особља",
+    "namingFormatHint": "Променљиве: {number} (са водећим нулама), {username}",
+    "autoClose": "Аутоматски затвори после (сати)",
+    "autoCloseDesc": "Затвара тикет у који нико није писао толико дуго. 0 то искључује.",
+    "staffRolesDesc": "Могу да виде и преузму тикете.",
+    "namingFormat": "Формат имена канала"
   },
   "actions": {
-    "claim": "Preuzmi",
-    "close": "Zatvori",
-    "delete": "Obrisi",
-    "reopen": "Ponovo otvori"
+    "claim": "Преузми",
+    "close": "Затвори",
+    "delete": "Обриши",
+    "reopen": "Поново отвори"
   },
   "toast": {
-    "panelCreated": "Panel tiketa kreiran",
-    "panelCreateFailed": "Kreiranje panela tiketa nije uspelo",
-    "panelUpdated": "Panel tiketa azuriran",
-    "panelUpdateFailed": "Azuriranje panela tiketa nije uspelo",
-    "panelDeployed": "Panel tiketa postavljen",
-    "panelDeployFailed": "Postavljanje panela tiketa nije uspelo",
-    "ticketClaimed": "Tiket preuzet",
-    "ticketClaimFailed": "Preuzimanje tiketa nije uspelo",
-    "ticketClosed": "Tiket zatvoren",
-    "ticketCloseFailed": "Zatvaranje tiketa nije uspelo",
-    "ticketReopened": "Tiket ponovo otvoren",
-    "ticketReopenFailed": "Ponovno otvaranje tiketa nije uspelo",
-    "ticketDeleted": "Tiket obrisan",
-    "ticketDeleteFailed": "Brisanje tiketa nije uspelo",
-    "settingsSaved": "Podesavanja tiketa sacuvana",
-    "settingsFailed": "Cuvanje podesavanja tiketa nije uspelo"
+    "panelCreated": "Панел тикета креиран",
+    "panelCreateFailed": "Креирање панела тикета није успело",
+    "panelUpdated": "Панел тикета ажуриран",
+    "panelUpdateFailed": "Ажурирање панела тикета није успело",
+    "panelDeployed": "Панел тикета постављен",
+    "panelDeployFailed": "Постављање панела тикета није успело",
+    "ticketClaimed": "Тикет преузет",
+    "ticketClaimFailed": "Преузимање тикета није успело",
+    "ticketClosed": "Тикет затворен",
+    "ticketCloseFailed": "Затварање тикета није успело",
+    "ticketReopened": "Тикет поново отворен",
+    "ticketReopenFailed": "Поновно отварање тикета није успело",
+    "ticketDeleted": "Тикет обрисан",
+    "ticketDeleteFailed": "Брисање тикета није успело",
+    "settingsSaved": "Подешавања тикета сачувана",
+    "settingsFailed": "Чување подешавања тикета није успело"
   },
   "empty": {
-    "tickets": "Nema aktivnih tiketa.",
-    "panels": "Nema kreiranih panela tiketa."
+    "tickets": "Нема активних тикета.",
+    "panels": "Нема креираних панела тикета."
   },
-  "loading": "Ucitavanje tiketa...",
-  "details": "Tiket #{{id}}",
-  "closeTitle": "Zatvoriti tiket #{{id}}?",
-  "closeDesc": "Transkript se čuva ako je podešen kanal za transkripte. Zatim se kanal briše."
+  "loading": "Учитавање тикета...",
+  "details": "Тикет #{{id}}",
+  "closeTitle": "Затворити тикет #{{id}}?",
+  "closeDesc": "Транскрипт се чува ако је подешен канал за транскрипте. Затим се канал брише."
 }

@@ -10,7 +10,7 @@
     "exploreFeatures": "Explorar funcionalidades"
   },
   "stats": {
-    "modules": "Modulos",
+    "modules": "Módulos",
     "languages": "Idiomas",
     "triggers": "Acionadores de automatização",
     "actions": "Ações de automatização"
@@ -20,28 +20,28 @@
     "title": "Tudo o que o seu servidor precisa",
     "subtitle": "Um kit de ferramentas modular concebido para comunidades que exigem fiabilidade, flexibilidade e controlo.",
     "automation": {
-      "title": "Regras de automatizacao",
-      "description": "Crie workflows complexos baseados em eventos sem codigo. Gatilhos se-isto-entao-aquilo com {{triggers}} tipos de eventos e {{actions}} tipos de acoes."
+      "title": "Regras de automatização",
+      "description": "Crie workflows complexos baseados em eventos sem código. Gatilhos se-isto-então-aquilo com {{triggers}} tipos de eventos e {{actions}} tipos de ações."
     },
     "tempVoice": {
       "title": "TempVoice",
-      "description": "Gestao dinamica de canais de voz. Criacao automatica com modelos de nomes personalizados, permissoes e limpeza."
+      "description": "Gestão dinâmica de canais de voz. Criação automática com modelos de nomes personalizados, permissões e limpeza."
     },
     "moderation": {
-      "title": "Moderacao",
-      "description": "Consulte e gira os casos de moderacao, configure as definicoes de punicoes."
+      "title": "Moderação",
+      "description": "Consulte e gira os casos de moderação, configure as definições de punições."
     },
     "warnings": {
       "title": "Avisos",
-      "description": "Acompanhe e gira os avisos dos membros com escalamento automatico."
+      "description": "Acompanhe e gira os avisos dos membros com escalamento automático."
     },
     "tickets": {
       "title": "Sistema de tickets",
-      "description": "Crie paineis de tickets de suporte e gira os tickets abertos a partir do painel."
+      "description": "Crie painéis de tickets de suporte e gira os tickets abertos a partir do painel."
     },
     "security": {
-      "title": "Seguranca",
-      "description": "Configure a protecao anti-raid e as definicoes de seguranca do servidor."
+      "title": "Segurança",
+      "description": "Configure a proteção anti-raid e as definições de segurança do servidor."
     },
     "logs": {
       "title": "Registos",
@@ -49,23 +49,23 @@
     },
     "welcome": {
       "title": "Boas-vindas e despedida",
-      "description": "Configure mensagens de boas-vindas e despedida, imagens e cargos automaticos."
+      "description": "Configure mensagens de boas-vindas e despedida, imagens e cargos automáticos."
     },
     "roles": {
-      "title": "Paineis de cargos",
-      "description": "Crie paineis de cargos autoatribuiveis usando botoes, menus suspensos ou reacoes."
+      "title": "Painéis de cargos",
+      "description": "Crie painéis de cargos autoatribuíveis usando botões, menus suspensos ou reações."
     },
     "leveling": {
-      "title": "Sistema de niveis",
-      "description": "Configure o ganho de XP, anuncios de subida de nivel, recompensas de cargos e multiplicadores."
+      "title": "Sistema de níveis",
+      "description": "Configure o ganho de XP, anúncios de subida de nível, recompensas de cargos e multiplicadores."
     },
     "giveaways": {
       "title": "Sorteios",
-      "description": "Realize sorteios com duracao, requisitos de participacao e selecao de vencedores personalizaveis."
+      "description": "Realize sorteios com duração, requisitos de participação e seleção de vencedores personalizáveis."
     },
     "permissions": {
-      "title": "Cargos e permissoes",
-      "description": "Controle quem pode aceder e gerir cada modulo do painel."
+      "title": "Cargos e permissões",
+      "description": "Controle quem pode aceder e gerir cada módulo do painel."
     }
   },
   "ctaSection": {
@@ -76,7 +76,7 @@
     "brand": "FluxCore",
     "copyright": "© {{year}} FluxCore",
     "links": {
-      "documentation": "Documentacao"
+      "documentation": "Documentação"
     }
   }
 }

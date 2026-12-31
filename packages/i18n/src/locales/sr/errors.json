@@ -1,37 +1,37 @@
 {
   "auth": {
-    "notAuthenticated": "Niste prijavljeni",
-    "sessionExpired": "Sesija je istekla"
+    "notAuthenticated": "Нисте пријављени",
+    "sessionExpired": "Сесија је истекла"
   },
   "permissions": {
-    "noGuildPermission": "Nemate dozvolu za ovaj server",
-    "botNotInGuild": "Bot nije na ovom serveru",
-    "insufficientPermissions": "Nedovoljne dozvole",
-    "permissionsNotResolved": "Dozvole nisu razresene"
+    "noGuildPermission": "Немате дозволу за овај сервер",
+    "botNotInGuild": "Бот није на овом серверу",
+    "insufficientPermissions": "Недовољне дозволе",
+    "permissionsNotResolved": "Дозволе нису разрешене"
   },
   "validation": {
-    "invalidFormat": "Neispravan format za {{field}}",
-    "emptyMessage": "Prvo nešto napišite. Prazna poruka ne može da se pošalje."
+    "invalidFormat": "Неисправан формат за {{field}}",
+    "emptyMessage": "Прво нешто напишите. Празна порука не може да се пошаље."
   },
   "resources": {
-    "notFound": "Nije pronadeno",
-    "alreadyExists": "{{resource}} vec postoji",
-    "limitReached": "Maksimalno {{max}} {{resource}} po serveru",
-    "createFailed": "Kreiranje {{resource}} nije uspelo",
-    "updateFailed": "Azuriranje {{resource}} nije uspelo",
-    "deleteFailed": "Brisanje {{resource}} nije uspelo"
+    "notFound": "Није пронађено",
+    "alreadyExists": "{{resource}} већ постоји",
+    "limitReached": "Максимално {{max}} {{resource}} по серверу",
+    "createFailed": "Креирање {{resource}} није успело",
+    "updateFailed": "Ажурирање {{resource}} није успело",
+    "deleteFailed": "Брисање {{resource}} није успело"
   },
   "server": {
-    "rateLimited": "Previse zahteva. Pokusajte ponovo kasnije."
+    "rateLimited": "Превише захтева. Покушајте поново касније."
   },
   "bot": {
-    "unreachable": "Bot nije odgovorio. Proverite Discord, pa pokušajte ponovo.",
-    "notFound": "Ovo više ne postoji.",
-    "channelMissing": "Kanal više ne postoji ili nije tekstualni.",
-    "cannotPost": "FluxCore ne sme da objavljuje u tom kanalu.",
-    "messageMissing": "Objavljena poruka nije pronađena. Objavite je ponovo.",
-    "nothingToSend": "Još nema ničega za slanje.",
-    "notAllowedNow": "Ovo je već urađeno ili trenutno nije moguće.",
-    "failed": "Discord nije mogao da dovrši ovo. Pokušajte ponovo."
+    "unreachable": "Бот није одговорио. Проверите Discord, па покушајте поново.",
+    "notFound": "Ово више не постоји.",
+    "channelMissing": "Канал више не постоји или није текстуални.",
+    "cannotPost": "FluxCore не сме да објављује у том каналу.",
+    "messageMissing": "Објављена порука није пронађена. Објавите је поново.",
+    "nothingToSend": "Још нема ничега за слање.",
+    "notAllowedNow": "Ово је већ урађено или тренутно није могуће.",
+    "failed": "Discord није могао да доврши ово. Покушајте поново."
   }
 }

@@ -1,19 +1,19 @@
 {
   "title": "Sustav napredovanja",
-  "subtitle": "Konfigurirajte zaradu XP-a, obavijesti o napredovanju, nagrade uloga i mnozitelje.",
+  "subtitle": "Konfigurirajte zaradu XP-a, obavijesti o napredovanju, nagrade uloga i množitelje.",
   "stats": {
-    "rankedMembers": "Rangirani clanovi",
+    "rankedMembers": "Rangirani članovi",
     "roleRewards": "Nagrade uloga",
     "systemStatus": "Status sustava",
-    "enabled": "Omoguceno",
-    "disabled": "Onemoguceno"
+    "enabled": "Omogućeno",
+    "disabled": "Onemogućeno"
   },
   "tabs": {
     "leaderboard": "Ljestvica",
     "settings": "Postavke",
     "roleRewards": "Nagrade uloga",
-    "exclusions": "Iskljucenja",
-    "multipliers": "Mnozitelji"
+    "exclusions": "Isključenja",
+    "multipliers": "Množitelji"
   },
   "table": {
     "rank": "Rang",
@@ -24,19 +24,19 @@
   },
   "settings": {
     "title": "Postavke napredovanja",
-    "enabled": "Omoguci napredovanje",
-    "enabledDesc": "Ukljucite ili iskljucite cijeli sustav napredovanja.",
+    "enabled": "Omogući napredovanje",
+    "enabledDesc": "Uključite ili isključite cijeli sustav napredovanja.",
     "xpPerMessage": "XP po poruci",
-    "xpPerMessageDesc": "Osnovni XP dodijeljen po poruci (dodaje se nasumicnost od 0-9).",
-    "xpCooldown": "Hladenje XP-a (sekunde)",
-    "xpCooldownDesc": "Minimalno vrijeme izmedu dodjela XP-a po korisniku.",
+    "xpPerMessageDesc": "Osnovni XP dodijeljen po poruci (dodaje se nasumičnost od 0-9).",
+    "xpCooldown": "Hlađenje XP-a (sekunde)",
+    "xpCooldownDesc": "Minimalno vrijeme između dodjela XP-a po korisniku.",
     "voiceXpEnabled": "Glasovni XP",
     "voiceXpEnabledDesc": "Dodijelite XP za vrijeme provedeno u glasovnim kanalima.",
     "voiceXpPerMinute": "Glasovni XP po minuti",
     "voiceXpPerMinuteDesc": "XP dodijeljen po minuti u glasovnom kanalu.",
     "levelUpAnnouncements": "Obavijesti o napredovanju",
-    "levelUpAnnouncementsDesc": "Obavijestite kada clan napreduje na sljedecu razinu.",
-    "announceDest": "Odrediste obavijesti",
+    "levelUpAnnouncementsDesc": "Obavijestite kada član napreduje na sljedeću razinu.",
+    "announceDest": "Odredište obavijesti",
     "announceDestSameChannel": "Isti kanal",
     "announceDestDM": "Privatna poruka",
     "announceMessage": "Poruka obavijesti",
@@ -44,7 +44,7 @@
     "announceDestChannel": "Određeni kanal"
   },
   "roleRewards": {
-    "description": "Automatski dodijelite uloge kada clanovi dosegnu odredene razine.",
+    "description": "Automatski dodijelite uloge kada članovi dosegnu određene razine.",
     "addReward": "Dodaj nagradu",
     "addRewardTitle": "Dodaj nagradu uloge",
     "level": "Razina",
@@ -53,45 +53,45 @@
     "noRewards": "Nema konfiguriranih nagrada uloga."
   },
   "exclusions": {
-    "title": "Iskljucenja XP-a",
-    "description": "Kanali i uloge koji ne zaraduju XP."
+    "title": "Isključenja XP-a",
+    "description": "Kanali i uloge koji ne zarađuju XP."
   },
   "multipliers": {
-    "description": "Postavite mnozitelje XP-a po kanalu ili ulozi. Mnozitelj 2 udvostucuje zaradeni XP.",
-    "multiplier": "Mnozitelj",
+    "description": "Postavite množitelje XP-a po kanalu ili ulozi. Množitelj 2 udvostučuje zarađeni XP.",
+    "multiplier": "Množitelj",
     "type": "Vrsta",
     "typeChannel": "Kanal",
     "typeRole": "Uloga",
-    "value": "Mnozitelj",
+    "value": "Množitelj",
     "valuePlaceholder": "npr. 2",
-    "add": "Dodaj mnozitelj",
-    "addTitle": "Dodaj mnozitelj",
+    "add": "Dodaj množitelj",
+    "addTitle": "Dodaj množitelj",
     "multiplierSuffix": "{{value}}x",
-    "noMultipliers": "Nema konfiguriranih mnozitelja XP-a."
+    "noMultipliers": "Nema konfiguriranih množitelja XP-a."
   },
   "pagination": {
     "previous": "Prethodna",
-    "next": "Sljedeca"
+    "next": "Sljedeća"
   },
-  "loading": "Ucitavanje ljestvice...",
-  "emptyLeaderboard": "Niti jedan clan jos nije zaradio XP.",
+  "loading": "Učitavanje ljestvice...",
+  "emptyLeaderboard": "Niti jedan član još nije zaradio XP.",
   "toast": {
     "saved": "Postavke napredovanja spremljene",
-    "saveFailed": "Azuriranje postavke nije uspjelo",
+    "saveFailed": "Ažuriranje postavke nije uspjelo",
     "rewardAdded": "Nagrada dodana",
     "rewardAddFailed": "Dodavanje nagrade nije uspjelo",
     "rewardRemoved": "Nagrada uklonjena",
     "rewardRemoveFailed": "Uklanjanje nagrade nije uspjelo",
-    "multiplierAdded": "Mnozitelj dodan",
-    "multiplierAddFailed": "Dodavanje mnozitelja nije uspjelo",
-    "multiplierRemoved": "Mnozitelj uklonjen",
-    "multiplierRemoveFailed": "Uklanjanje mnozitelja nije uspjelo",
-    "exclusionUpdated": "Iskljucenja spremljena",
-    "exclusionFailed": "Spremanje iskljucenja nije uspjelo",
-    "levelValidation": "Razina mora biti izmedu 1 i 100",
+    "multiplierAdded": "Množitelj dodan",
+    "multiplierAddFailed": "Dodavanje množitelja nije uspjelo",
+    "multiplierRemoved": "Množitelj uklonjen",
+    "multiplierRemoveFailed": "Uklanjanje množitelja nije uspjelo",
+    "exclusionUpdated": "Isključenja spremljena",
+    "exclusionFailed": "Spremanje isključenja nije uspjelo",
+    "levelValidation": "Razina mora biti između 1 i 100",
     "roleIdRequired": "ID uloge je obavezan",
-    "multiplierIdRequired": "ID i vrijednost mnozitelja su obavezni",
-    "multiplierRange": "Mnozitelj mora biti izmedu 0 i 10"
+    "multiplierIdRequired": "ID i vrijednost množitelja su obavezni",
+    "multiplierRange": "Množitelj mora biti između 0 i 10"
   },
   "formatters": {
     "voiceTime": "{{hours}}h {{minutes}}m",

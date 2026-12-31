@@ -1,10 +1,10 @@
 {
-  "title": "Moderacion",
-  "subtitle": "Consulta y gestiona los casos de moderacion, configura los ajustes de sanciones.",
+  "title": "Moderación",
+  "subtitle": "Consulta y gestiona los casos de moderación, configura los ajustes de sanciones.",
   "stats": {
     "totalCases": "Total de casos",
     "activeTempbans": "Tempbans activos",
-    "last24h": "Ultimas 24h"
+    "last24h": "Últimas 24h"
   },
   "cases": "Casos",
   "actions": {
@@ -18,13 +18,13 @@
   },
   "table": {
     "id": "ID",
-    "action": "Accion",
+    "action": "Acción",
     "target": "Objetivo",
     "moderator": "Moderador",
-    "reason": "Razon",
+    "reason": "Razón",
     "date": "Fecha",
     "noCases": "No se encontraron casos.",
-    "noReason": "Sin razon",
+    "noReason": "Sin razón",
     "noCasesDesc": "Ningún caso de moderación coincide con tus filtros",
     "controls": "Acciones del caso"
   },
@@ -42,24 +42,24 @@
   "pagination": {
     "previous": "Anterior",
     "next": "Siguiente",
-    "page": "Pagina {{page}} de {{total}}"
+    "page": "Página {{page}} de {{total}}"
   },
   "editDialog": {
-    "title": "Editar razon del caso #{{id}}",
-    "placeholder": "Ingresa la nueva razon...",
+    "title": "Editar razón del caso #{{id}}",
+    "placeholder": "Ingresa la nueva razón...",
     "saving": "Guardando...",
     "required": "Introduce un motivo.",
     "tooLong": "Acorta el motivo a {{max}} caracteres como máximo.",
     "restored": "Se restauraron tus cambios sin guardar."
   },
-  "editReason": "Editar razon",
+  "editReason": "Editar razón",
   "deleteCase": "Eliminar caso",
   "settings": {
-    "title": "Configuracion",
+    "title": "Configuración",
     "dmOnPunishment": "MD al sancionar",
     "dmOnPunishmentDesc": "Enviar un MD a los usuarios cuando reciben un ban, tempban, softban, expulsión o timeout.",
-    "modLogChannel": "Canal de registro de moderacion",
-    "modLogChannelDesc": "Canal donde se registran las acciones de moderacion.",
+    "modLogChannel": "Canal de registro de moderación",
+    "modLogChannelDesc": "Canal donde se registran las acciones de moderación.",
     "loadFailed": "No se pudo cargar la configuración.",
     "noAccess": "No tienes permiso para ver ni cambiar esta configuración.",
     "channelMissing": "Este canal ya no existe. Elige otro."
@@ -69,7 +69,7 @@
     "caseUpdated": "Caso actualizado",
     "deleteFailed": "No se pudo eliminar el caso",
     "updateFailed": "No se pudo actualizar el caso",
-    "settingFailed": "Error al actualizar la configuracion"
+    "settingFailed": "Error al actualizar la configuración"
   },
   "loadError": {
     "title": "No se pudieron cargar los casos",

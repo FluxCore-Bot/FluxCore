@@ -8,7 +8,7 @@
   },
   "tabs": {
     "panels": "Panells",
-    "preview": "Vista previa"
+    "preview": "Vista prèvia"
   },
   "table": {
     "name": "Nom",
@@ -30,7 +30,7 @@
   "panelModeDescriptions": {
     "toggle": "Alternar (afegir/eliminar)",
     "unique": "Únic (un a la vegada)",
-    "verify": "Verificar (nomes afegir)"
+    "verify": "Verificar (només afegir)"
   },
   "status": {
     "deployed": "Desplegat",
@@ -46,9 +46,9 @@
     "type": "Tipus",
     "mode": "Mode",
     "channel": "Canal",
-    "minRoles": "Rols minims",
+    "minRoles": "Rols mínims",
     "minRolesPlaceholder": "0",
-    "maxRoles": "Rols maxims",
+    "maxRoles": "Rols màxims",
     "maxRolesPlaceholder": "Tots",
     "embedSection": "Embed",
     "embedTitle": "Títol",
@@ -68,7 +68,7 @@
   "buttonStyles": {
     "primary": "Primari",
     "secondary": "Secundari",
-    "success": "Exit",
+    "success": "Èxit",
     "danger": "Perill"
   },
   "actions": {
@@ -81,10 +81,10 @@
     "removeEntry": "Eliminar entrada"
   },
   "preview": {
-    "title": "Vista previa en directe",
+    "title": "Vista prèvia en directe",
     "selectRoles": "Selecciona rols..."
   },
-  "empty": "Encara no s'han creat panells de rols. Fes clic a \"Crear panell\" per comencar.",
+  "empty": "Encara no s'han creat panells de rols. Fes clic a \"Crear panell\" per començar.",
   "toast": {
     "created": "Panell creat",
     "createFailed": "No s'ha pogut crear el panell",
@@ -94,9 +94,9 @@
     "deleteFailed": "No s'ha pogut eliminar el panell",
     "deployed": "Panell de rols desplegat al canal",
     "deployFailed": "No s'ha pogut enviar el panell",
-    "nameRequired": "El nom del panell es obligatori",
-    "channelRequired": "El canal es obligatori",
-    "maxRolesReached": "Maxim 25 rols per panell",
+    "nameRequired": "El nom del panell és obligatori",
+    "channelRequired": "El canal és obligatori",
+    "maxRolesReached": "Màxim 25 rols per panell",
     "roleRequired": "Tria un rol per a cada entrada."
   },
   "loading": "Carregant panells...",

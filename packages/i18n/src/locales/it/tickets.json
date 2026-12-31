@@ -37,7 +37,7 @@
     "transcriptChannel": "Canale trascrizioni",
     "transcriptChannelDesc": "Canale dove le trascrizioni dei ticket vengono salvate alla chiusura.",
     "maxTicketsPerUser": "Ticket massimi per utente",
-    "maxTicketsPerUserDesc": "Numero massimo di ticket aperti che un singolo utente puo avere.",
+    "maxTicketsPerUserDesc": "Numero massimo di ticket aperti che un singolo utente può avere.",
     "staffRolesPlaceholder": "Ruoli dello staff",
     "namingFormatHint": "Variabili: {number} (con zeri iniziali), {username}",
     "autoClose": "Chiusura automatica dopo (ore)",

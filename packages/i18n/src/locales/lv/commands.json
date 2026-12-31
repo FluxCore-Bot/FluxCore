@@ -1,33 +1,33 @@
 {
-  "title": "Pieelagotas komandas",
-  "subtitle": "Izveidojiet automatiskos atbildetajus un prefiksu komandas, ko aktivize zinojumi.",
+  "title": "Pielāgotas komandas",
+  "subtitle": "Izveidojiet automātiskos atbildētājus un prefiksu komandas, ko aktivizē ziņojumi.",
   "stats": {
-    "totalCommands": "Kopejais komandu skaits",
-    "enabled": "Iespejots",
+    "totalCommands": "Kopējais komandu skaits",
+    "enabled": "Iespējots",
     "limit": "{{count}} / 50"
   },
   "tabs": {
     "commands": "Komandas",
-    "variables": "Maingie"
+    "variables": "Mainīgie"
   },
   "table": {
     "name": "Nosaukums",
     "trigger": "Trigeris",
     "response": "Atbilde",
-    "cooldown": "Atdzesesana",
+    "cooldown": "Atdzesēšana",
     "status": "Statuss"
   },
   "triggerTypes": {
     "command": "!komanda",
-    "keyword": "Atslegvards",
-    "startsWith": "Sacas ar",
+    "keyword": "Atslēgvārds",
+    "startsWith": "Sākas ar",
     "regex": "Regulārā izteiksme",
     "prefixCommand": "Prefiksu komanda (!nosaukums)",
-    "keywordContains": "Atslegvards (satur)"
+    "keywordContains": "Atslēgvārds (satur)"
   },
   "dialog": {
     "createCommand": "Izveidot komandu",
-    "editCommand": "Rediget komandu"
+    "editCommand": "Rediģēt komandu"
   },
   "form": {
     "commandName": "Komandas nosaukums",
@@ -35,70 +35,70 @@
     "regexPattern": "Regex paraugs",
     "triggerType": "Trigera tips",
     "response": "Atbilde",
-    "message": "Zinojums",
+    "message": "Ziņojums",
     "embedTitle": "Embed virsraksts",
     "embedDescription": "Embed apraksts"
   },
   "options": {
-    "cooldown": "Atdzesesana (sekundes)",
-    "enabled": "Iespejots",
-    "enabledDesc": "Vai si komanda ir aktiva",
-    "deleteTrigger": "Dzest trigera zinojumu",
-    "deleteTriggerDesc": "Automatiski dzest zinojumu, kas aktivizeja so komandu.",
-    "dmResponse": "Atbilde privataja zinojuma",
-    "dmResponseDesc": "Sutit atbildi ka privatu zinojumu, nevis kanala."
+    "cooldown": "Atdzesēšana (sekundes)",
+    "enabled": "Iespējots",
+    "enabledDesc": "Vai šī komanda ir aktīva",
+    "deleteTrigger": "Dzēst trigera ziņojumu",
+    "deleteTriggerDesc": "Automātiski dzēst ziņojumu, kas aktivizēja šo komandu.",
+    "dmResponse": "Atbilde privātajā ziņojumā",
+    "dmResponseDesc": "Sūtīt atbildi kā privātu ziņojumu, nevis kanālā."
   },
   "restrictions": {
-    "title": "Ierobezojumi",
-    "allowedChannels": "Atlauti kanali (tukss = visi)",
-    "allowedRoles": "Atlautas lomas (tukss = visi)"
+    "title": "Ierobežojumi",
+    "allowedChannels": "Atļauti kanāli (tukšs = visi)",
+    "allowedRoles": "Atļautas lomas (tukšs = visas)"
   },
   "actions": {
     "create": "Izveidot",
     "update": "Atjaunot",
     "cancel": "Atcelt",
-    "addAction": "Pievienot darbibu",
+    "addAction": "Pievienot darbību",
     "addRole": "Pievienot lomu",
-    "removeRole": "Nonemt lomu"
+    "removeRole": "Noņemt lomu"
   },
   "actionsSection": {
-    "title": "Darbibas ({{count}}/5)"
+    "title": "Darbības ({{count}}/5)"
   },
   "variables": {
-    "description": "Izmantojiet sos mainigos savu komandu atbildes. Tie tiks aizstatiti ar faktiskajam vertibam, kad komanda tiks aktivizeta.",
+    "description": "Izmantojiet šos mainīgos savu komandu atbildēs. Tie tiks aizstāti ar faktiskajām vērtībām, kad komanda tiks aktivizēta.",
     "table": {
-      "variable": "Mainigais",
+      "variable": "Mainīgais",
       "description": "Apraksts"
     },
     "entries": {
-      "user": "{user} — Piemin lietotaju, kurss aktivizeja komandu",
-      "username": "{username} — Lietotaja paradzamais vards",
-      "userId": "{userId} — Lietotaja ID",
+      "user": "{user} — Piemin lietotāju, kurš aktivizēja komandu",
+      "username": "{username} — Lietotāja parādāmais vārds",
+      "userId": "{userId} — Lietotāja ID",
       "server": "{server} — Servera nosaukums",
-      "channel": "{channel} — Piemin pasreizejo kanalu",
-      "channelName": "{channelName} — Kanala nosaukums",
-      "memberCount": "{memberCount} — Kopejais servera dalibnieku skaits"
+      "channel": "{channel} — Piemin pašreizējo kanālu",
+      "channelName": "{channelName} — Kanāla nosaukums",
+      "memberCount": "{memberCount} — Kopējais servera dalībnieku skaits"
     }
   },
   "toast": {
     "created": "Komanda izveidota",
-    "createFailed": "Neizdevas izveidot komandu",
+    "createFailed": "Neizdevās izveidot komandu",
     "updated": "Komanda atjaunota",
-    "updateFailed": "Neizdevas atjaunot komandu",
-    "deleted": "Komanda dzesta",
-    "deleteFailed": "Neizdevas dzest komandu",
-    "toggleEnabled": "Komanda iespejota",
-    "toggleDisabled": "Komanda atspejota",
-    "toggleFailed": "Neizdevas parlikt komandu"
+    "updateFailed": "Neizdevās atjaunot komandu",
+    "deleted": "Komanda dzēsta",
+    "deleteFailed": "Neizdevās dzēst komandu",
+    "toggleEnabled": "Komanda iespējota",
+    "toggleDisabled": "Komanda atspējota",
+    "toggleFailed": "Neizdevās pārslēgt komandu"
   },
-  "empty": "Pieelagotas komandas nav izveidotas.",
-  "loading": "Iellade komandas...",
+  "empty": "Pielāgotas komandas nav izveidotas.",
+  "loading": "Ielādē komandas...",
   "badge": {
     "text": "Teksts",
     "embed": "Embed"
   },
   "validation": {
-    "nameRequired": "Komandas nosaukums ir obligats"
+    "nameRequired": "Komandas nosaukums ir obligāts"
   },
   "triggerPrefix": "Trigeris: !{{name}}",
   "confirmDelete": "Vai tiešām vēlaties dzēst šo komandu? Šo darbību nevar atsaukt."

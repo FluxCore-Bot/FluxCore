@@ -1,14 +1,14 @@
 {
-  "title": "Panneaux de roles",
-  "subtitle": "Creez des panneaux de roles auto-assignables avec des boutons, des menus deroulants ou des reactions.",
+  "title": "Panneaux de rôles",
+  "subtitle": "Créez des panneaux de rôles auto-assignables avec des boutons, des menus déroulants ou des réactions.",
   "stats": {
     "totalPanels": "Total des panneaux",
-    "deployed": "Deployes",
-    "totalRoles": "Total des roles"
+    "deployed": "Déployés",
+    "totalRoles": "Total des rôles"
   },
   "tabs": {
     "panels": "Panneaux",
-    "preview": "Apercu"
+    "preview": "Aperçu"
   },
   "table": {
     "name": "Nom",
@@ -20,47 +20,47 @@
   "panelTypes": {
     "reaction": "Réaction",
     "button": "Bouton",
-    "dropdown": "Menu deroulant"
+    "dropdown": "Menu déroulant"
   },
   "panelModes": {
     "toggle": "Basculer",
     "unique": "Unique",
-    "verify": "Verification"
+    "verify": "Vérification"
   },
   "panelModeDescriptions": {
     "toggle": "Basculer (ajouter/retirer)",
-    "unique": "Unique (un a la fois)",
-    "verify": "Verification (ajout uniquement)"
+    "unique": "Unique (un à la fois)",
+    "verify": "Vérification (ajout uniquement)"
   },
   "status": {
-    "deployed": "Deploye",
+    "deployed": "Déployé",
     "draft": "Brouillon"
   },
   "dialog": {
-    "createPanel": "Creer un panneau",
+    "createPanel": "Créer un panneau",
     "editPanel": "Modifier le panneau"
   },
   "form": {
     "name": "Nom",
-    "namePlaceholder": "ex. Roles de couleur",
+    "namePlaceholder": "ex. Rôles de couleur",
     "type": "Type",
     "mode": "Mode",
     "channel": "Salon",
-    "minRoles": "Roles minimum",
+    "minRoles": "Rôles minimum",
     "minRolesPlaceholder": "0",
-    "maxRoles": "Roles maximum",
+    "maxRoles": "Rôles maximum",
     "maxRolesPlaceholder": "Tous",
     "embedSection": "Embed",
     "embedTitle": "Titre",
-    "embedTitlePlaceholder": "Titre du panneau (par defaut le nom du panneau)",
+    "embedTitlePlaceholder": "Titre du panneau (par défaut le nom du panneau)",
     "embedDescription": "Description",
     "embedDescriptionPlaceholder": "Texte de description",
     "rolesCount": "Rôles ({{count}}/25)",
-    "addRole": "Ajouter un role"
+    "addRole": "Ajouter un rôle"
   },
   "entry": {
     "role": "Rôle",
-    "label": "Libelle",
+    "label": "Libellé",
     "emoji": "Emoji",
     "description": "Description",
     "style": "Style"
@@ -68,35 +68,35 @@
   "buttonStyles": {
     "primary": "Principal",
     "secondary": "Secondaire",
-    "success": "Succes",
+    "success": "Succès",
     "danger": "Danger"
   },
   "actions": {
-    "create": "Creer",
-    "update": "Mettre a jour",
+    "create": "Créer",
+    "update": "Mettre à jour",
     "cancel": "Annuler",
-    "deploy": "Deployer",
+    "deploy": "Déployer",
     "delete": "Supprimer",
-    "addEntry": "Ajouter une entree",
-    "removeEntry": "Supprimer l'entree"
+    "addEntry": "Ajouter une entrée",
+    "removeEntry": "Supprimer l'entrée"
   },
   "preview": {
-    "title": "Apercu en direct",
-    "selectRoles": "Selectionner les roles..."
+    "title": "Aperçu en direct",
+    "selectRoles": "Sélectionner les rôles..."
   },
-  "empty": "Aucun panneau de roles cree pour l'instant. Cliquez sur \"Creer un panneau\" pour commencer.",
+  "empty": "Aucun panneau de rôles créé pour l'instant. Cliquez sur \"Créer un panneau\" pour commencer.",
   "toast": {
-    "created": "Panneau cree",
-    "createFailed": "Echec de la creation du panneau",
-    "updated": "Panneau mis a jour",
-    "updateFailed": "Echec de la mise a jour du panneau",
-    "deleted": "Panneau supprime",
-    "deleteFailed": "Echec de la suppression du panneau",
-    "deployed": "Panneau de roles deploye dans le salon",
-    "deployFailed": "Echec de l'envoi du panneau",
+    "created": "Panneau créé",
+    "createFailed": "Échec de la création du panneau",
+    "updated": "Panneau mis à jour",
+    "updateFailed": "Échec de la mise à jour du panneau",
+    "deleted": "Panneau supprimé",
+    "deleteFailed": "Échec de la suppression du panneau",
+    "deployed": "Panneau de rôles déployé dans le salon",
+    "deployFailed": "Échec de l'envoi du panneau",
     "nameRequired": "Le nom du panneau est requis",
     "channelRequired": "Le salon est requis",
-    "maxRolesReached": "Maximum 25 roles par panneau",
+    "maxRolesReached": "Maximum 25 rôles par panneau",
     "roleRequired": "Choisissez un rôle pour chaque entrée."
   },
   "loading": "Chargement des panneaux...",

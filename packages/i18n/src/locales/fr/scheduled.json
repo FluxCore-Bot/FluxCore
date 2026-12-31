@@ -1,6 +1,6 @@
 {
-  "title": "Messages programmes",
-  "subtitle": "Creez des messages recurrents publies automatiquement selon des horaires configurables.",
+  "title": "Messages programmés",
+  "subtitle": "Créez des messages récurrents publiés automatiquement selon des horaires configurables.",
   "stats": {
     "totalMessages": "Total des messages",
     "active": "Actifs"
@@ -9,33 +9,33 @@
     "name": "Nom",
     "channel": "Salon",
     "schedule": "Horaire",
-    "nextRun": "Prochaine execution",
+    "nextRun": "Prochaine exécution",
     "status": "Statut"
   },
   "dialog": {
-    "editTitle": "Modifier le message programme",
-    "createTitle": "Nouveau message programme"
+    "editTitle": "Modifier le message programmé",
+    "createTitle": "Nouveau message programmé"
   },
   "form": {
     "name": "Nom",
     "channel": "Salon",
-    "schedulePreset": "Modele d'horaire",
+    "schedulePreset": "Modèle d'horaire",
     "cronExpression": "Expression Cron",
     "timezone": "Fuseau horaire",
     "messageContent": "Contenu du message",
     "text": "Texte",
     "embed": "Embed",
-    "enabled": "Active",
-    "enabledDesc": "Indique si ce message programme est actif."
+    "enabled": "Activé",
+    "enabledDesc": "Indique si ce message programmé est actif."
   },
   "cronPresets": {
     "everyHour": "Toutes les heures",
     "every6Hours": "Toutes les 6 heures",
-    "daily9am": "Quotidien a 9h",
-    "dailyMidnight": "Quotidien a minuit",
+    "daily9am": "Quotidien à 9h",
+    "dailyMidnight": "Quotidien à minuit",
     "weeklyMonday": "Hebdomadaire le lundi",
     "monthly1st": "Mensuel le 1er",
-    "custom": "Personnalise"
+    "custom": "Personnalisé"
   },
   "embed": {
     "title": "Titre",
@@ -46,22 +46,22 @@
     "image": "URL de l'image"
   },
   "toast": {
-    "created": "Message programme cree",
-    "createFailed": "Echec de la creation du message programme",
-    "updated": "Message programme mis a jour",
-    "updateFailed": "Echec de la mise a jour du message programme",
-    "deleted": "Message programme supprime",
-    "deleteFailed": "Echec de la suppression du message programme",
-    "testSent": "Message de test envoye",
-    "testFailed": "Echec de l'envoi du message de test"
+    "created": "Message programmé créé",
+    "createFailed": "Échec de la création du message programmé",
+    "updated": "Message programmé mis à jour",
+    "updateFailed": "Échec de la mise à jour du message programmé",
+    "deleted": "Message programmé supprimé",
+    "deleteFailed": "Échec de la suppression du message programmé",
+    "testSent": "Message de test envoyé",
+    "testFailed": "Échec de l'envoi du message de test"
   },
   "empty": {
-    "title": "Aucun message programme pour l'instant",
-    "description": "Creez un message programme pour publier automatiquement du contenu de maniere recurrente.",
-    "createButton": "Creer un message"
+    "title": "Aucun message programmé pour l'instant",
+    "description": "Créez un message programmé pour publier automatiquement du contenu de manière récurrente.",
+    "createButton": "Créer un message"
   },
   "pagination": {
-    "previous": "Precedent",
+    "previous": "Précédent",
     "next": "Suivant",
     "page": "Page {{page}} sur {{total}}"
   },
@@ -78,8 +78,8 @@
     "channelRequired": "Le salon est requis"
   },
   "cronPreview": {
-    "nextRuns": "Prochaines executions"
+    "nextRuns": "Prochaines exécutions"
   },
-  "characters": "{{count}}/2000 caracteres",
+  "characters": "{{count}}/2000 caractères",
   "never": "Jamais"
 }

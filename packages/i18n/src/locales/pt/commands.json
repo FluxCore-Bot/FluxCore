@@ -1,6 +1,6 @@
 {
   "title": "Comandos personalizados",
-  "subtitle": "Crie respostas automaticas e comandos com prefixo acionados por mensagens.",
+  "subtitle": "Crie respostas automáticas e comandos com prefixo acionados por mensagens.",
   "stats": {
     "totalCommands": "Total de comandos",
     "enabled": "Ativados",
@@ -8,7 +8,7 @@
   },
   "tabs": {
     "commands": "Comandos",
-    "variables": "Variaveis"
+    "variables": "Variáveis"
   },
   "table": {
     "name": "Nome",
@@ -20,10 +20,10 @@
   "triggerTypes": {
     "command": "!comando",
     "keyword": "Palavra-chave",
-    "startsWith": "Comeca com",
+    "startsWith": "Começa com",
     "regex": "Regex",
     "prefixCommand": "Comando com prefixo (!nome)",
-    "keywordContains": "Palavra-chave (contem)"
+    "keywordContains": "Palavra-chave (contém)"
   },
   "dialog": {
     "createCommand": "Criar comando",
@@ -32,24 +32,24 @@
   "form": {
     "commandName": "Nome do comando",
     "triggerText": "Texto do gatilho",
-    "regexPattern": "Padrao Regex",
+    "regexPattern": "Padrão Regex",
     "triggerType": "Tipo de gatilho",
     "response": "Resposta",
     "message": "Mensagem",
-    "embedTitle": "Titulo do embed",
-    "embedDescription": "Descricao do embed"
+    "embedTitle": "Título do embed",
+    "embedDescription": "Descrição do embed"
   },
   "options": {
     "cooldown": "Tempo de espera (segundos)",
     "enabled": "Ativado",
-    "enabledDesc": "Se este comando esta ativo",
+    "enabledDesc": "Se este comando está ativo",
     "deleteTrigger": "Apagar mensagem do gatilho",
     "deleteTriggerDesc": "Apagar automaticamente a mensagem que acionou este comando.",
     "dmResponse": "Resposta por MD",
     "dmResponseDesc": "Enviar a resposta como mensagem direta em vez de no canal."
   },
   "restrictions": {
-    "title": "Restricoes",
+    "title": "Restrições",
     "allowedChannels": "Canais permitidos (vazio = todos)",
     "allowedRoles": "Cargos permitidos (vazio = todos)"
   },
@@ -57,27 +57,27 @@
     "create": "Criar",
     "update": "Atualizar",
     "cancel": "Cancelar",
-    "addAction": "Adicionar acao",
+    "addAction": "Adicionar ação",
     "addRole": "Adicionar cargo",
     "removeRole": "Remover cargo"
   },
   "actionsSection": {
-    "title": "Acoes ({{count}}/5)"
+    "title": "Ações ({{count}}/5)"
   },
   "variables": {
-    "description": "Use estas variaveis nas respostas dos seus comandos. Elas serao substituidas pelos valores reais quando o comando for acionado.",
+    "description": "Use estas variáveis nas respostas dos seus comandos. Elas serão substituídas pelos valores reais quando o comando for acionado.",
     "table": {
-      "variable": "Variavel",
-      "description": "Descricao"
+      "variable": "Variável",
+      "description": "Descrição"
     },
     "entries": {
       "user": "{user} — Menciona o utilizador que acionou o comando",
-      "username": "{username} — O nome de exibicao do utilizador",
+      "username": "{username} — O nome de exibição do utilizador",
       "userId": "{userId} — O ID do utilizador",
       "server": "{server} — O nome do servidor",
       "channel": "{channel} — Menciona o canal atual",
       "channelName": "{channelName} — O nome do canal",
-      "memberCount": "{memberCount} — Numero total de membros do servidor"
+      "memberCount": "{memberCount} — Número total de membros do servidor"
     }
   },
   "toast": {
@@ -98,7 +98,7 @@
     "embed": "Embed"
   },
   "validation": {
-    "nameRequired": "O nome do comando e obrigatorio"
+    "nameRequired": "O nome do comando é obrigatório"
   },
   "triggerPrefix": "Gatilho: !{{name}}",
   "confirmDelete": "Tem certeza de que deseja excluir este comando? Esta ação não pode ser desfeita."

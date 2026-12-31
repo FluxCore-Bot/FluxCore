@@ -1,36 +1,36 @@
 {
-  "title": "Roles ir leidimai",
-  "subtitle": "Kontroliukite, kas gali pasiekti ir valdyti kiekviena valdymo skydelio moduli.",
+  "title": "Rolės ir leidimai",
+  "subtitle": "Kontroliuokite, kas gali pasiekti ir valdyti kiekvieną valdymo skydelio modulį.",
   "actions": {
-    "createRole": "Sukurti role"
+    "createRole": "Sukurti rolę"
   },
   "permissionSystem": {
-    "title": "Leidimu sistema",
+    "title": "Leidimų sistema",
     "active": "Aktyvi — administratoriai apriboti priskirtais leidimais.",
-    "inactive": "Neaktyvi — visi administratoriai su MANAGE_GUILD turi pilna priega.",
-    "enabledToast": "Leidimu sistema ijungta",
-    "disabledToast": "Leidimu sistema isjungta — visi administratoriai turi pilna priega",
+    "inactive": "Neaktyvi — visi administratoriai su MANAGE_GUILD turi pilną prieigą.",
+    "enabledToast": "Leidimų sistema įjungta",
+    "disabledToast": "Leidimų sistema išjungta — visi administratoriai turi pilną prieigą",
     "enableTitle": "Įjungti leidimų sistemą?",
     "enableDesc": "Visi, išskyrus serverio savininką, pasieks tik tai, ką leidžia jų skydelio rolės. Žmonės be rolės praras prieigą, kol ją gaus."
   },
   "tabs": {
     "roles": "Rolės",
-    "auditLog": "Audito zurnalas"
+    "auditLog": "Audito žurnalas"
   },
   "roleList": {
-    "title": "Valdymo skydelio roles",
-    "empty": "Roliu nesukurta.",
+    "title": "Valdymo skydelio rolės",
+    "empty": "Rolių nesukurta.",
     "default": "Numatytoji",
-    "delete": "Istrinti"
+    "delete": "Ištrinti"
   },
   "presets": {
-    "title": "Greitas pridejimas is sablono",
-    "createdToast": "Role \"{{name}}\" sukurta"
+    "title": "Greitas pridėjimas iš šablono",
+    "createdToast": "Rolė \"{{name}}\" sukurta"
   },
   "roleEditor": {
-    "name": "Roles pavadinimas",
+    "name": "Rolės pavadinimas",
     "color": "Spalva",
-    "defaultRole": "Numatytoji role",
+    "defaultRole": "Numatytoji rolė",
     "permissions": "Leidimai",
     "allBadge": "Visi",
     "permissionLabel": "{{action}} {{resource}}",
@@ -54,7 +54,7 @@
     }
   },
   "createDialog": {
-    "title": "Sukurti valdymo skydelio role",
+    "title": "Sukurti valdymo skydelio rolę",
     "name": "Pavadinimas",
     "namePlaceholder": "pvz. Moderatorius",
     "color": "Spalva"
@@ -65,16 +65,16 @@
     "tempvoice": "TempVoice",
     "welcome": "Pasisveikinimas ir atsisveikinimas",
     "moderation": "Moderavimas",
-    "logging": "Zurnalavimas",
+    "logging": "Žurnalavimas",
     "leveling": "Lygiai",
-    "roles": "Roliu paneliai",
+    "roles": "Rolių paneliai",
     "tickets": "Bilietai",
-    "suggestions": "Pasiulymai",
+    "suggestions": "Pasiūlymai",
     "starboard": "Starboard",
     "giveaways": "Dovanojimai",
     "security": "Saugumas",
-    "scheduled": "Suplanuotos zinutes",
-    "commands": "Pasirinktines komandos",
+    "scheduled": "Suplanuotos žinutės",
+    "commands": "Pasirinktinės komandos",
     "settings": "Serverio nustatymai"
   },
   "resources": {
@@ -111,31 +111,31 @@
       "target": "Tikslas",
       "timestamp": "Kada"
     },
-    "noEntries": "Audito zurnalo irasu nera.",
+    "noEntries": "Audito žurnalo įrašų nėra.",
     "ownOnly": "Rodomi tik jūsų veiksmai. Serverio savininkas mato visų."
   },
   "pagination": {
     "previous": "Ankstesnis",
     "next": "Kitas",
-    "page": "Puslapis {{current}} is {{total}}"
+    "page": "Puslapis {{current}} iš {{total}}"
   },
   "toast": {
-    "roleCreated": "Role \"{{name}}\" sukurta",
-    "roleCreateFailed": "Nepavyko sukurti roles",
-    "roleUpdated": "Role atnaujinta",
-    "roleUpdateFailed": "Nepavyko atnaujinti roles",
-    "roleDeleted": "Role istrinta",
-    "roleDeleteFailed": "Nepavyko istrinti roles",
+    "roleCreated": "Rolė \"{{name}}\" sukurta",
+    "roleCreateFailed": "Nepavyko sukurti rolės",
+    "roleUpdated": "Rolė atnaujinta",
+    "roleUpdateFailed": "Nepavyko atnaujinti rolės",
+    "roleDeleted": "Rolė ištrinta",
+    "roleDeleteFailed": "Nepavyko ištrinti rolės",
     "memberAdded": "{{name}} pridėtas prie vaidmens",
     "memberRemoved": "{{name}} pašalintas iš vaidmens",
     "memberRestored": "{{name}} atkurtas vaidmenyje"
   },
   "confirm": {
-    "deleteTitle": "Istrinti role \"{{name}}\"?",
-    "deleteMessage": "Tai pasalins role ir atskyrs visus narius. Sio veiksmo negalima atsiaukti."
+    "deleteTitle": "Ištrinti rolę \"{{name}}\"?",
+    "deleteMessage": "Tai pašalins rolę ir atskirs visus narius. Šio veiksmo negalima atšaukti."
   },
   "deleteButton": {
-    "delete": "Istrinti"
+    "delete": "Ištrinti"
   },
   "createButton": {
     "create": "Sukurti"

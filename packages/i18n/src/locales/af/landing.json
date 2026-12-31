@@ -16,11 +16,11 @@
     "actions": "Outomatiseringsaksies"
   },
   "features": {
-    "label": "Vermoens",
+    "label": "Vermoëns",
     "title": "Alles wat jou bediener nodig het",
     "subtitle": "'n Modulere gereedskapstel ontwerp vir gemeenskappe wat betroubaarheid, buigsaamheid en beheer vereis.",
     "automation": {
-      "title": "Outomatiseringsreels",
+      "title": "Outomatiseringsreëls",
       "description": "Skep komplekse gebeurtenisgedrewe werkvloeie sonder kode. As-dit-dan-dat-snellers met {{triggers}} gebeurtenistipes en {{actions}} aksietipes."
     },
     "tempVoice": {

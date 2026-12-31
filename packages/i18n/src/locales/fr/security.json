@@ -1,23 +1,23 @@
 {
-  "title": "Securite",
-  "subtitle": "Configurez la protection anti-raid et les parametres de securite du serveur.",
+  "title": "Sécurité",
+  "subtitle": "Configurez la protection anti-raid et les paramètres de sécurité du serveur.",
   "antiRaid": {
     "title": "Protection anti-raid",
-    "description": "Activez la detection et la reponse automatiques aux raids coordonnes, aux comptes suspects et aux actions destructrices."
+    "description": "Activez la détection et la réponse automatiques aux raids coordonnés, aux comptes suspects et aux actions destructrices."
   },
   "sections": {
     "antiNuke": "Anti-Nuke",
-    "events": "Evenements"
+    "events": "Événements"
   },
   "joinRate": {
-    "title": "Detection du taux d'arrivees",
-    "description": "Detectez les arrivees massives en surveillant le taux de nouveaux membres.",
-    "threshold": "Seuil d'arrivees",
-    "thresholdHint": "Nombre d'arrivees pour declencher la detection",
-    "window": "Fenetre de temps (secondes)",
-    "windowHint": "Fenetre durant laquelle les arrivees sont comptees",
-    "action": "Action lors de la detection",
-    "actionHint": "Action a effectuer sur les membres suspects de raid",
+    "title": "Détection du taux d'arrivées",
+    "description": "Détectez les arrivées massives en surveillant le taux de nouveaux membres.",
+    "threshold": "Seuil d'arrivées",
+    "thresholdHint": "Nombre d'arrivées pour déclencher la détection",
+    "window": "Fenêtre de temps (secondes)",
+    "windowHint": "Fenêtre durant laquelle les arrivées sont comptées",
+    "action": "Action lors de la détection",
+    "actionHint": "Action à effectuer sur les membres suspects de raid",
     "actions": {
       "ban": "Bannir",
       "kick": "Expulser",
@@ -26,59 +26,59 @@
     }
   },
   "accountAge": {
-    "title": "Filtre d'age du compte",
-    "description": "Appliquer automatiquement une action aux comptes plus jeunes qu'un age minimum. Mettez 0 pour desactiver.",
-    "minAge": "Age minimum du compte (jours)",
-    "minAgeHint": "0 = desactive. Les comptes plus jeunes seront sanctionnes.",
+    "title": "Filtre d'âge du compte",
+    "description": "Appliquer automatiquement une action aux comptes plus jeunes qu'un âge minimum. Mettez 0 pour désactiver.",
+    "minAge": "Âge minimum du compte (jours)",
+    "minAgeHint": "0 = désactivé. Les comptes plus jeunes seront sanctionnés.",
     "action": "Action"
   },
   "antiNuke": {
     "title": "Protection Anti-Nuke",
-    "description": "Detectez les suppressions massives de salons/roles et mettez en quarantaine l'utilisateur responsable en lui retirant tous ses roles.",
+    "description": "Détectez les suppressions massives de salons/rôles et mettez en quarantaine l'utilisateur responsable en lui retirant tous ses rôles.",
     "threshold": "Seuil de suppression",
-    "thresholdHint": "Nombre de suppressions en 10 secondes pour declencher la quarantaine"
+    "thresholdHint": "Nombre de suppressions en 10 secondes pour déclencher la quarantaine"
   },
   "lockdown": {
     "title": "Verrouillage automatique en cas de raid",
-    "description": "Verrouiller automatiquement tous les salons lorsqu'un raid est detecte.",
-    "whitelistedRolesHint": "Les membres avec ces roles seront exemptes de la detection de raid.",
-    "disableButton": "Desactiver le verrouillage",
+    "description": "Verrouiller automatiquement tous les salons lorsqu'un raid est détecté.",
+    "whitelistedRolesHint": "Les membres avec ces rôles seront exemptés de la détection de raid.",
+    "disableButton": "Désactiver le verrouillage",
     "active": "Verrouillage actif",
     "liftDesc": "Les membres pourront de nouveau écrire. Cela réinitialise l'envoi de messages pour @everyone dans tous les salons textuels, y compris ceux que vous avez verrouillés vous-même."
   },
   "events": {
-    "title": "Evenements de raid recents",
-    "empty": "Aucun evenement de raid enregistre pour l'instant. Les evenements apparaitront ici lorsque la detection de raid se declenchera.",
-    "accountAgeLabel": "Age du compte : {{days}}j",
+    "title": "Événements de raid récents",
+    "empty": "Aucun événement de raid enregistré pour l'instant. Les événements apparaîtront ici lorsque la détection de raid se déclenchera.",
+    "accountAgeLabel": "Âge du compte : {{days}}j",
     "table": {
       "type": "Type",
       "description": "Description",
       "time": "Heure",
-      "action": "Action effectuee"
+      "action": "Action effectuée"
     },
     "failed": "Le bot n'a pas pu le faire. Vérifiez son rôle et ses permissions."
   },
   "raidEventTypes": {
-    "join_spike": "Pic d'arrivees",
-    "account_age": "Age du compte",
+    "join_spike": "Pic d'arrivées",
+    "account_age": "Âge du compte",
     "nuke_attempt": "Tentative de nuke",
     "lockdown": "Verrouillage",
-    "massJoin": "Arrivees massives",
+    "massJoin": "Arrivées massives",
     "suspiciousAccounts": "Comptes suspects",
     "channelDeletion": "Suppression de salons",
-    "roleDeletion": "Suppression de roles",
+    "roleDeletion": "Suppression de rôles",
     "massBan": "Bannissements massifs"
   },
   "pagination": {
-    "previous": "Precedent",
+    "previous": "Précédent",
     "next": "Suivant",
     "page": "Page {{current}} sur {{total}}"
   },
   "toast": {
-    "saved": "Configuration anti-raid enregistree",
-    "saveFailed": "Echec de l'enregistrement de la configuration",
-    "lockdownEnabled": "Verrouillage du serveur active",
-    "lockdownDisabled": "Verrouillage du serveur desactive",
-    "lockdownFailed": "Echec du changement d'etat du verrouillage"
+    "saved": "Configuration anti-raid enregistrée",
+    "saveFailed": "Échec de l'enregistrement de la configuration",
+    "lockdownEnabled": "Verrouillage du serveur activé",
+    "lockdownDisabled": "Verrouillage du serveur désactivé",
+    "lockdownFailed": "Échec du changement d'état du verrouillage"
   }
 }

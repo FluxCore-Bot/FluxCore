@@ -10,15 +10,15 @@
     "channelId": "Starboard kanal",
     "channelIdDesc": "Kanal u koji se objavljuju zvjezdane poruke.",
     "starEmoji": "Emotikon zvjezdice",
-    "starEmojiDesc": "Emotikon koji se koristi za oznacavanje poruka. Zadano je emotikon zvjezdice.",
+    "starEmojiDesc": "Emotikon koji se koristi za označavanje poruka. Zadano je emotikon zvjezdice.",
     "threshold": "Prag zvjezdica",
     "thresholdDesc": "Minimalan broj reakcija potreban za objavu poruke na starboard.",
     "selfStar": "Vlastita zvjezdica",
-    "selfStarDesc": "Dozvolite autorima poruka da oznace vlastite poruke.",
+    "selfStarDesc": "Dozvolite autorima poruka da označe vlastite poruke.",
     "nsfwAllowed": "NSFW dozvoljeno",
     "nsfwAllowedDesc": "Dozvolite porukama iz NSFW kanala da se pojave na starboardu.",
     "ignoredChannels": "Ignorirani kanali",
-    "ignoredChannelsDesc": "Poruke iz ovih kanala se nikada nece pojaviti na starboardu."
+    "ignoredChannelsDesc": "Poruke iz ovih kanala se nikada neće pojaviti na starboardu."
   },
   "messages": {
     "table": {

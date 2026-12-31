@@ -1,19 +1,19 @@
 {
   "title": "Moderavimas",
-  "subtitle": "Perziurekite ir valdykite moderavimo atvejus, konfigurukite bausniu nustatymus.",
+  "subtitle": "Peržiūrėkite ir valdykite moderavimo atvejus, konfigūruokite bausmių nustatymus.",
   "stats": {
-    "totalCases": "Viso atveju",
-    "activeTempbans": "Aktyvus laik. draudimai",
+    "totalCases": "Viso atvejų",
+    "activeTempbans": "Aktyvūs laik. draudimai",
     "last24h": "Per 24 val."
   },
   "cases": "Atvejai",
   "actions": {
     "ban": "Draudimas",
     "tempban": "Laikinas draudimas",
-    "kick": "Ismetimas",
+    "kick": "Išmetimas",
     "timeout": "Laikinas nutildymas",
-    "softban": "Minkstasis draudimas",
-    "warn": "Ispejimas",
+    "softban": "Minkštasis draudimas",
+    "warn": "Įspėjimas",
     "note": "Pastaba"
   },
   "table": {
@@ -21,10 +21,10 @@
     "action": "Veiksmas",
     "target": "Tikslas",
     "moderator": "Moderatorius",
-    "reason": "Priezastis",
+    "reason": "Priežastis",
     "date": "Data",
-    "noCases": "Atveju nerasta.",
-    "noReason": "Be priezasties",
+    "noCases": "Atvejų nerasta.",
+    "noReason": "Be priežasties",
     "noCasesDesc": "Joks atvejis neatitinka filtrų",
     "controls": "Atvejo veiksmai"
   },
@@ -42,23 +42,23 @@
   "pagination": {
     "previous": "Ankstesnis",
     "next": "Kitas",
-    "page": "Puslapis {{page}} is {{total}}"
+    "page": "Puslapis {{page}} iš {{total}}"
   },
   "editDialog": {
-    "title": "Redaguoti atvejo #{{id}} priezasti",
-    "placeholder": "Iveskite nauja priezasti...",
-    "saving": "Issaugoma...",
+    "title": "Redaguoti atvejo #{{id}} priežastį",
+    "placeholder": "Įveskite naują priežastį...",
+    "saving": "Išsaugoma...",
     "required": "Įveskite priežastį.",
     "tooLong": "Sutrumpinkite priežastį iki {{max}} simbolių.",
     "restored": "Neišsaugoti pakeitimai atkurti."
   },
-  "editReason": "Redaguoti priezasti",
-  "deleteCase": "Istrinti atvej",
+  "editReason": "Redaguoti priežastį",
+  "deleteCase": "Ištrinti atvejį",
   "settings": {
     "title": "Nustatymai",
-    "dmOnPunishment": "Pranesimas apie bausme",
+    "dmOnPunishment": "Pranešimas apie bausmę",
     "dmOnPunishmentDesc": "Siųsti naudotojams asmeninę žinutę, kai jie gauna draudimą, laikiną draudimą, softban, išmetimą ar timeout.",
-    "modLogChannel": "Moderavimo zurnalas",
+    "modLogChannel": "Moderavimo žurnalas",
     "modLogChannelDesc": "Kanalas, kuriame registruojami moderavimo veiksmai.",
     "loadFailed": "Nepavyko įkelti nustatymų.",
     "noAccess": "Neturite leidimo peržiūrėti ar keisti šių nustatymų.",
