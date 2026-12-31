@@ -69,5 +69,6 @@
   "deleteTitle": "Burahin ang babala #{{id}}?",
   "deleteAll": "Burahin ang lahat ng {{total}} babala",
   "deleteAllTitle": "Burahin ang lahat ng {{total}} babala ni {{name}}?",
-  "removeRuleTitle": "Alisin ang panuntunan sa {{threshold}} babala?"
+  "removeRuleTitle": "Alisin ang panuntunan sa {{threshold}} babala?",
+  "details": "Babala #{{id}}"
 }

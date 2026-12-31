@@ -69,5 +69,6 @@
   "deleteTitle": "#{{id}} abisua ezabatu?",
   "deleteAll": "Ezabatu {{total}} abisuak",
   "deleteAllTitle": "{{name}} kidearen {{total}} abisuak ezabatu?",
-  "removeRuleTitle": "{{threshold}} abisuko araua kendu?"
+  "removeRuleTitle": "{{threshold}} abisuko araua kendu?",
+  "details": "#{{id}} abisua"
 }

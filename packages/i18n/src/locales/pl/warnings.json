@@ -69,5 +69,6 @@
   "deleteTitle": "Usunąć ostrzeżenie #{{id}}?",
   "deleteAll": "Usuń wszystkie ostrzeżenia ({{total}})",
   "deleteAllTitle": "Usunąć wszystkie ostrzeżenia użytkownika {{name}} ({{total}})?",
-  "removeRuleTitle": "Usunąć regułę przy {{threshold}} ostrzeżeniach?"
+  "removeRuleTitle": "Usunąć regułę przy {{threshold}} ostrzeżeniach?",
+  "details": "Ostrzeżenie #{{id}}"
 }

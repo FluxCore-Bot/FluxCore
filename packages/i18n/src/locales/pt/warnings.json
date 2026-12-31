@@ -69,5 +69,6 @@
   "deleteTitle": "Eliminar o aviso #{{id}}?",
   "deleteAll": "Eliminar todos os {{total}} avisos",
   "deleteAllTitle": "Eliminar todos os {{total}} avisos de {{name}}?",
-  "removeRuleTitle": "Remover a regra dos {{threshold}} avisos?"
+  "removeRuleTitle": "Remover a regra dos {{threshold}} avisos?",
+  "details": "Aviso #{{id}}"
 }

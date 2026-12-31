@@ -31,7 +31,10 @@ vi.mock("../../../../src/client/shared/ui/discord-multi-select", () => ({
   ),
 }));
 
-const mocks = vi.hoisted(() => ({ save: vi.fn(), close: vi.fn(), tickets: vi.fn() }));
+const mocks = vi.hoisted(() => ({ save: vi.fn(), close: vi.fn(), tickets: vi.fn(), can: vi.fn() }));
+vi.mock("../../../../src/client/features/permissions/hooks/usePermissions", () => ({
+  usePermissions: () => ({ can: mocks.can }),
+}));
 // One object, as React Query returns: the form follows it whenever it changes.
 const settings = vi.hoisted(() => ({
   guildId: "g1",
@@ -83,6 +86,7 @@ beforeAll(() => {
 });
 beforeEach(() => {
   vi.clearAllMocks();
+  mocks.can.mockReturnValue(true);
   mocks.tickets.mockReturnValue({
     data: { tickets: [ticket], total: 1, counts: { total: 18, open: 4, claimed: 3 } },
     isLoading: false,
@@ -115,6 +119,16 @@ describe("the ticket list", () => {
     );
   });
 
+  it("lets staff who may only read tickets open one, but not close it", () => {
+    mocks.can.mockReturnValue(false);
+    render(<TicketsPage />);
+    fireEvent.click(screen.getByRole("button", { name: "details:7" }));
+    expect(screen.getByRole("dialog", { name: "details:7" })).toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: /^closeTitle/ })).not.toBeInTheDocument();
+    // The one left closes the panel.
+    expect(screen.getAllByRole("button", { name: "actions.close" })).toHaveLength(1);
+  });
+
   it("says whose ticket is being closed and what happens to it", () => {
     render(<TicketsPage />);
     fireEvent.click(screen.getByRole("button", { name: "closeTitle:7" }));
@@ -130,8 +144,8 @@ describe("the ticket list", () => {
 describe("the ticket settings", () => {
   it("saves every change together, and only when asked", () => {
     openSettings();
-    const save = screen.getByRole("button", { name: "common:actions.save" });
-    expect(save).toBeDisabled();
+    const save = () => screen.getByRole("button", { name: "common:actions.save" });
+    expect(screen.queryByRole("button", { name: "common:actions.save" })).not.toBeInTheDocument();
 
     fireEvent.click(screen.getByRole("button", { name: "pick role" }));
     // Closing deletes channels, so "2" must never be saved on the way to "24".
@@ -139,7 +153,7 @@ describe("the ticket settings", () => {
       fireEvent.change(screen.getByLabelText("settings.autoClose"), { target: { value } });
     }
     expect(mocks.save).not.toHaveBeenCalled();
-    fireEvent.click(save);
+    fireEvent.click(save());
     expect(mocks.save).toHaveBeenCalledTimes(1);
     expect(mocks.save.mock.calls[0][0]).toEqual({
       staffRoleIds: ["helper"],
@@ -148,6 +162,15 @@ describe("the ticket settings", () => {
       autoCloseHours: 24,
       namingFormat: "ticket-{number}",
     });
+  });
+
+  it("puts everything back when the changes are discarded", () => {
+    openSettings();
+    fireEvent.change(screen.getByLabelText("settings.autoClose"), { target: { value: "24" } });
+    fireEvent.click(screen.getByRole("button", { name: "rules:editor.discardChanges" }));
+    expect(screen.getByLabelText("settings.autoClose")).toHaveValue(0);
+    expect(screen.queryByRole("button", { name: "common:actions.save" })).not.toBeInTheDocument();
+    expect(mocks.save).not.toHaveBeenCalled();
   });
 
   it("does not send a value the server would refuse", () => {

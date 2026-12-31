@@ -69,5 +69,6 @@
   "deleteTitle": "Poistetaanko varoitus #{{id}}?",
   "deleteAll": "Poista kaikki {{total}} varoitusta",
   "deleteAllTitle": "Poistetaanko käyttäjän {{name}} kaikki {{total}} varoitusta?",
-  "removeRuleTitle": "Poistetaanko {{threshold}} varoituksen sääntö?"
+  "removeRuleTitle": "Poistetaanko {{threshold}} varoituksen sääntö?",
+  "details": "Varoitus #{{id}}"
 }

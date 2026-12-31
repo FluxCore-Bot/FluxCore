@@ -69,5 +69,6 @@
   "deleteTitle": "எச்சரிக்கை #{{id}} ஐ நீக்கவா?",
   "deleteAll": "அனைத்து {{total}} எச்சரிக்கைகளையும் நீக்கு",
   "deleteAllTitle": "{{name}} இன் அனைத்து {{total}} எச்சரிக்கைகளையும் நீக்கவா?",
-  "removeRuleTitle": "{{threshold}} எச்சரிக்கைகளுக்கான விதியை அகற்றவா?"
+  "removeRuleTitle": "{{threshold}} எச்சரிக்கைகளுக்கான விதியை அகற்றவா?",
+  "details": "எச்சரிக்கை #{{id}}"
 }

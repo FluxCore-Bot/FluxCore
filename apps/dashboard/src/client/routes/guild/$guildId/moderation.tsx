@@ -24,6 +24,7 @@ import {
 import { usePermissions } from "../../../features/permissions/hooks/usePermissions";
 import { Icon } from "../../../shared/components/Icon";
 import { PageHeader } from "../../../shared/components/PageHeader";
+import { Pagination } from "../../../shared/components/Pagination";
 import { StatLine } from "../../../shared/components/StatLine";
 import { useBotInfo } from "../../../shared/hooks/useBotInfo";
 import { useMembersByIds } from "../../../shared/hooks/useMembers";
@@ -262,31 +263,7 @@ function Cases({ guildId }: { guildId: string }) {
         </div>
       )}
 
-      {totalPages > 1 && (
-        <div className="flex items-center justify-end gap-3">
-          <Button
-            variant="outline"
-            size="sm"
-            className="pointer-coarse:h-11"
-            onClick={() => goTo(page - 1)}
-            disabled={page <= 1}
-          >
-            {t("pagination.previous")}
-          </Button>
-          <span className="text-sm text-text-muted" aria-live="polite">
-            {t("pagination.page", { page, total: totalPages })}
-          </span>
-          <Button
-            variant="outline"
-            size="sm"
-            className="pointer-coarse:h-11"
-            onClick={() => goTo(page + 1)}
-            disabled={page >= totalPages}
-          >
-            {t("pagination.next")}
-          </Button>
-        </div>
-      )}
+      <Pagination page={page} totalPages={totalPages} onPage={goTo} />
 
       <CasePanel
         guildId={guildId}

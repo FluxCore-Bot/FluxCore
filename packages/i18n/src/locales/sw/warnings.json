@@ -69,5 +69,6 @@
   "deleteTitle": "Futa onyo #{{id}}?",
   "deleteAll": "Futa maonyo yote {{total}}",
   "deleteAllTitle": "Futa maonyo yote {{total}} ya {{name}}?",
-  "removeRuleTitle": "Ondoa kanuni ya maonyo {{threshold}}?"
+  "removeRuleTitle": "Ondoa kanuni ya maonyo {{threshold}}?",
+  "details": "Onyo #{{id}}"
 }

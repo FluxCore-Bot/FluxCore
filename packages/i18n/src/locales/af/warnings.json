@@ -69,5 +69,6 @@
   "deleteTitle": "Skrap waarskuwing #{{id}}?",
   "deleteAll": "Skrap al {{total}} waarskuwings",
   "deleteAllTitle": "Skrap al {{total}} waarskuwings van {{name}}?",
-  "removeRuleTitle": "Verwyder die reël by {{threshold}} waarskuwings?"
+  "removeRuleTitle": "Verwyder die reël by {{threshold}} waarskuwings?",
+  "details": "Waarskuwing #{{id}}"
 }

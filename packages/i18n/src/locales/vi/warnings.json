@@ -69,5 +69,6 @@
   "deleteTitle": "Xóa cảnh cáo #{{id}}?",
   "deleteAll": "Xóa tất cả {{total}} cảnh cáo",
   "deleteAllTitle": "Xóa tất cả {{total}} cảnh cáo của {{name}}?",
-  "removeRuleTitle": "Xóa quy tắc ở mức {{threshold}} cảnh cáo?"
+  "removeRuleTitle": "Xóa quy tắc ở mức {{threshold}} cảnh cáo?",
+  "details": "Cảnh cáo #{{id}}"
 }

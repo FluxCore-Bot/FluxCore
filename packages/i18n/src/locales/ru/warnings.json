@@ -69,5 +69,6 @@
   "deleteTitle": "Удалить предупреждение #{{id}}?",
   "deleteAll": "Удалить все предупреждения ({{total}})",
   "deleteAllTitle": "Удалить все предупреждения участника {{name}} ({{total}})?",
-  "removeRuleTitle": "Удалить правило для {{threshold}} предупреждений?"
+  "removeRuleTitle": "Удалить правило для {{threshold}} предупреждений?",
+  "details": "Предупреждение #{{id}}"
 }

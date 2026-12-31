@@ -69,5 +69,6 @@
   "deleteTitle": "警告 #{{id}} を削除しますか？",
   "deleteAll": "警告{{total}}件をすべて削除",
   "deleteAllTitle": "{{name}}の警告{{total}}件をすべて削除しますか？",
-  "removeRuleTitle": "警告{{threshold}}件のルールを削除しますか？"
+  "removeRuleTitle": "警告{{threshold}}件のルールを削除しますか？",
+  "details": "警告 #{{id}}"
 }

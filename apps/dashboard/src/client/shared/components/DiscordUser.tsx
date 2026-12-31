@@ -45,10 +45,13 @@ export function DiscordUser({ id, user, showId = false, action, wrapName }: Disc
         width={28}
         height={28}
         loading="lazy"
-        className="h-7 w-7 shrink-0 rounded-full bg-surface-high"
+        // max-w-none: otherwise Firefox and Safari leave the picture out when
+        // sizing a table column, and the name runs into the next one.
+        className="h-7 w-7 max-w-none shrink-0 rounded-full bg-surface-high"
       />
-      <span className="min-w-0">
-        <Hint text={`@${user.username}`}><span className="block max-w-40 truncate font-medium text-text">
+      {/* Capped by max-w-40 below, so it never needs to shrink. */}
+      <span className="shrink-0">
+        <Hint text={`@${user.username}`}><span className="block w-max max-w-40 truncate font-medium text-text">
           {clickable(<bdi>{user.displayName}</bdi>)}
         </span></Hint>
         {showId && (

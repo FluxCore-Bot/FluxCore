@@ -1,10 +1,11 @@
 import { useTranslation } from "react-i18next";
 import { DiscordUser } from "../../../shared/components/DiscordUser";
 import { Icon } from "../../../shared/components/Icon";
+import { ListRow, OpenButton, openOnClick } from "../../../shared/components/ListTable";
 import type { GuildMember, ModCase } from "../../../shared/lib/schemas";
 import { Badge, type BadgeProps } from "../../../shared/ui/badge";
 import { Button } from "../../../shared/ui/button";
-import { TableCell, TableRow } from "../../../shared/ui/table";
+import { TableCell } from "../../../shared/ui/table";
 import { caseStatus, formatTimeUntil } from "../lib/caseStatus";
 import { formatDate, formatDateTime, formatTime } from "../../../shared/lib/format";
 
@@ -32,25 +33,15 @@ interface CaseProps {
   onDelete: (modCase: ModCase) => void;
 }
 
-/** Opens the case from anywhere on it, except from its own links and buttons. */
-function openOnClick({ modCase, onOpen }: CaseProps) {
-  return (event: React.MouseEvent<HTMLElement>) => {
-    if (event.target instanceof Element && event.target.closest("a, button")) return;
-    // Someone copying an id or a reason is not asking for details.
-    if (window.getSelection()?.toString()) return;
-    onOpen(modCase);
-  };
-}
-
 /** One case as a table row. */
 export function CaseRow(props: CaseProps) {
-  const { modCase, people, canManage, open } = props;
+  const { modCase, people, canManage, open, onOpen } = props;
   const created = new Date(modCase.createdAt);
 
   return (
-    <TableRow onClick={openOnClick(props)} className={`cursor-pointer ${open ? "bg-surface-high" : ""}`}>
-      <TableCell className="px-2">
-        <OpenButton {...props} />
+    <ListRow open={open} onOpen={() => onOpen(modCase)}>
+      <TableCell>
+        <CaseNumber {...props} />
       </TableCell>
       <TableCell className="px-3">
         <Action modCase={modCase} />
@@ -75,7 +66,7 @@ export function CaseRow(props: CaseProps) {
           <CaseActions {...props} />
         </TableCell>
       )}
-    </TableRow>
+    </ListRow>
   );
 }
 
@@ -85,7 +76,7 @@ export function CaseCard(props: CaseProps) {
   const { t } = useTranslation("moderation");
 
   return (
-    <li onClick={openOnClick(props)} className="cursor-pointer space-y-3 rounded-lg bg-surface-low p-4 glass-edge">
+    <li onClick={openOnClick(() => props.onOpen(modCase))} className="cursor-pointer space-y-3 rounded-lg bg-surface-low p-4 glass-edge">
       <div className="flex items-start justify-between gap-3">
         <Action modCase={modCase} />
         <time dateTime={modCase.createdAt} className="text-end text-xs text-text-muted">
@@ -101,7 +92,7 @@ export function CaseCard(props: CaseProps) {
         <DiscordUser id={modCase.moderatorId} user={people.get(modCase.moderatorId)} />
       </div>
       <div className="flex items-center justify-between">
-        <OpenButton {...props} large />
+        <CaseNumber {...props} large />
         {canManage && <CaseActions {...props} large />}
       </div>
     </li>
@@ -154,20 +145,17 @@ function Reason({ modCase }: { modCase: ModCase }) {
   );
 }
 
-function OpenButton({ modCase, open, onOpen, large }: CaseProps & { large?: boolean }) {
+function CaseNumber({ modCase, open, onOpen, large }: CaseProps & { large?: boolean }) {
   const { t } = useTranslation("moderation");
   return (
-    <Button
-      variant="ghost"
-      size="sm"
-      className={`px-2 font-mono text-text-muted ${large ? "h-11" : ""}`}
-      aria-haspopup="dialog"
-      aria-expanded={open}
-      aria-label={t("details", { id: modCase.number })}
-      onClick={() => onOpen(modCase)}
+    <OpenButton
+      open={open}
+      onOpen={() => onOpen(modCase)}
+      label={t("details", { id: modCase.number })}
+      className={large ? "h-11" : ""}
     >
       #{modCase.number}
-    </Button>
+    </OpenButton>
   );
 }
 

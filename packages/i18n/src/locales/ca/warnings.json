@@ -69,5 +69,6 @@
   "deleteTitle": "Vols suprimir l'advertiment #{{id}}?",
   "deleteAll": "Suprimeix els {{total}} advertiments",
   "deleteAllTitle": "Vols suprimir els {{total}} advertiments de {{name}}?",
-  "removeRuleTitle": "Vols eliminar la regla dels {{threshold}} advertiments?"
+  "removeRuleTitle": "Vols eliminar la regla dels {{threshold}} advertiments?",
+  "details": "Advertiment #{{id}}"
 }

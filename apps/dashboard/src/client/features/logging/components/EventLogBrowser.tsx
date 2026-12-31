@@ -11,12 +11,14 @@ import { useRoles } from "../../../shared/hooks/useRoles";
 import type { LogEntryItem } from "../../../shared/lib/schemas";
 import { LogDetails } from "./LogDetails";
 import { LoadError } from "../../../shared/components/LoadError";
+import { DetailPanel, Fact, Facts } from "../../../shared/components/DetailPanel";
+import { ListRow, ListTable, OpenButton } from "../../../shared/components/ListTable";
+import { Pagination } from "../../../shared/components/Pagination";
 import { Icon } from "../../../shared/components/Icon";
-import { Button } from "../../../shared/ui/button";
 import { Badge } from "../../../shared/ui/badge";
 import { EmptyState } from "../../../shared/components/EmptyState";
 import { TableSkeleton } from "../../../shared/ui/skeletons";
-import { Table, TableHeader, TableBody, TableRow, TableHead, TableCell } from "../../../shared/ui/table";
+import { TableHeader, TableBody, TableRow, TableHead, TableCell } from "../../../shared/ui/table";
 import {
   Select,
   SelectContent,
@@ -62,6 +64,7 @@ export function EventLogBrowser() {
   const [category, setCategory] = useState(ALL_CATEGORIES);
   const [targetId, setTargetId] = useState("");
   const [page, setPage] = useState(1);
+  const [openId, setOpenId] = useState<LogEntryItem["id"]>();
 
   const filters: LogFilters = {
     page,
@@ -90,19 +93,23 @@ export function EventLogBrowser() {
 
   const totalPages = data ? Math.max(1, Math.ceil(data.total / PAGE_SIZE)) : 1;
 
+  const categoryBadge = (entry: LogEntryItem) => (
+    <Badge variant="secondary" className={`gap-1 ${CATEGORY_COLORS[entry.category] ?? ""}`}>
+      <Icon name={CATEGORY_ICONS[entry.category] ?? "circle"} size={12} />
+      {t(`events.categories.${entry.category}`, { defaultValue: entry.category })}
+    </Badge>
+  );
+  const executor = (entry: LogEntryItem) =>
+    entry.executorId ? (
+      <MemberName guildId={guildId} id={entry.executorId} people={people} />
+    ) : (
+      <span className="text-text-muted">{"\u2014"}</span>
+    );
+
   return (
     <div className="space-y-4">
-      <div className="flex items-center gap-2">
-        <Icon name="list" size={20} className="text-accent" />
-        <h2 className="text-lg font-semibold font-display">{t("events.title")}</h2>
-        {data && (
-          <Badge variant="outline" className="ms-auto text-xs font-mono">
-            {t("events.filter.entries", { count: formatNumber(data.total) })}
-          </Badge>
-        )}
-      </div>
+      <h2 className="sr-only">{t("events.title")}</h2>
 
-      {/* Filters */}
       <div className="flex flex-wrap items-center gap-3">
         <Select
           value={category}
@@ -111,7 +118,7 @@ export function EventLogBrowser() {
             setPage(1);
           }}
         >
-          <SelectTrigger className="w-44" aria-label={t("events.table.category")}>
+          <SelectTrigger className="w-full pointer-coarse:h-11 sm:w-44" aria-label={t("events.table.category")}>
             <SelectValue placeholder={t("events.filter.allCategories")} />
           </SelectTrigger>
           <SelectContent>
@@ -135,6 +142,11 @@ export function EventLogBrowser() {
             setPage(1);
           }}
         />
+        {data && (
+          <p className="ms-auto text-sm text-text-muted">
+            {t("events.filter.entries", { count: formatNumber(data.total) })}
+          </p>
+        )}
       </div>
 
       {isLoading ? (
@@ -148,83 +160,63 @@ export function EventLogBrowser() {
           description={t("events.empty.description")}
         />
       ) : (
-        <>
-          <div className="overflow-x-auto rounded-lg bg-surface-low shadow-2xl glass-edge">
-            <Table className="min-w-160">
-              <TableHeader>
-                <TableRow className="hover:bg-transparent">
-                  <TableHead>{t("events.table.timestamp")}</TableHead>
-                  <TableHead>{t("events.table.category")}</TableHead>
-                  <TableHead>{t("events.table.event")}</TableHead>
-                  <TableHead>{t("events.table.target")}</TableHead>
-                  <TableHead>{t("events.table.details")}</TableHead>
-                  <TableHead>{t("events.table.executor")}</TableHead>
-                </TableRow>
-              </TableHeader>
-              <TableBody>
-                {data.entries.map((entry) => (
-                  <TableRow key={entry.id}>
-                    <TableCell className="text-xs font-mono text-text-muted whitespace-nowrap">
-                      {formatDateTime(entry.createdAt)}
-                    </TableCell>
-                    <TableCell>
-                      <Badge
-                        variant="secondary"
-                        className={`inline-flex items-center gap-1 text-xs ${CATEGORY_COLORS[entry.category] ?? ""}`}
-                      >
-                        <Icon
-                          name={CATEGORY_ICONS[entry.category] ?? "circle"}
-                          size={12}
-                        />
-                        {t(`events.categories.${entry.category}`, { defaultValue: entry.category })}
-                      </Badge>
-                    </TableCell>
-                    <TableCell className="text-sm font-mono">
-                      {entry.eventType}
-                    </TableCell>
-                    <TableCell className="text-sm">{target(entry)}</TableCell>
-                    <TableCell>
-                      <LogDetails guildId={guildId} entry={entry} />
-                    </TableCell>
-                    <TableCell className="text-sm">
-                      {entry.executorId ? (
-                        <MemberName guildId={guildId} id={entry.executorId} people={people} />
-                      ) : (
-                        "\u2014"
-                      )}
-                    </TableCell>
-                  </TableRow>
-                ))}
-              </TableBody>
-            </Table>
-          </div>
-
-          {/* Pagination */}
-          <div className="flex flex-col gap-2 text-sm text-text-muted sm:flex-row sm:items-center sm:justify-between">
-            <span className="text-xs sm:text-sm">
-              {t("events.pagination.page", { page, total: totalPages, count: formatNumber(data.total) })}
-            </span>
-            <div className="flex gap-1">
-              <Button
-                variant="ghost"
-                size="sm"
-                disabled={page <= 1}
-                onClick={() => setPage((p) => p - 1)}
-              >
-                {t("events.pagination.previous")}
-              </Button>
-              <Button
-                variant="ghost"
-                size="sm"
-                disabled={page >= totalPages}
-                onClick={() => setPage((p) => p + 1)}
-              >
-                {t("events.pagination.next")}
-              </Button>
-            </div>
-          </div>
-        </>
+        <ListTable>
+          <TableHeader>
+            <TableRow>
+              <TableHead>{t("events.table.event")}</TableHead>
+              <TableHead className="hidden md:table-cell">{t("events.table.category")}</TableHead>
+              <TableHead>{t("events.table.target")}</TableHead>
+              <TableHead className="hidden lg:table-cell">{t("events.table.details")}</TableHead>
+              <TableHead className="hidden md:table-cell">{t("events.table.executor")}</TableHead>
+              <TableHead className="hidden md:table-cell">{t("events.table.timestamp")}</TableHead>
+            </TableRow>
+          </TableHeader>
+          <TableBody>
+            {data.entries.map((entry) => (
+              <ListRow key={entry.id} open={entry.id === openId} onOpen={() => setOpenId(entry.id)}>
+                <TableCell>
+                  <OpenButton open={entry.id === openId} onOpen={() => setOpenId(entry.id)} className="text-text">
+                    {entry.eventType}
+                  </OpenButton>
+                </TableCell>
+                <TableCell className="hidden md:table-cell">{categoryBadge(entry)}</TableCell>
+                <TableCell>{target(entry)}</TableCell>
+                <TableCell className="hidden w-full min-w-48 lg:table-cell">
+                  <LogDetails guildId={guildId} entry={entry} />
+                </TableCell>
+                <TableCell className="hidden md:table-cell">{executor(entry)}</TableCell>
+                <TableCell className="hidden whitespace-nowrap text-text-muted md:table-cell">
+                  {formatDateTime(entry.createdAt)}
+                </TableCell>
+              </ListRow>
+            ))}
+          </TableBody>
+        </ListTable>
       )}
+
+      <Pagination page={page} totalPages={totalPages} onPage={setPage} />
+
+      <DetailPanel
+        item={data?.entries.find((entry) => entry.id === openId)}
+        items={data?.entries ?? []}
+        onOpen={(entry) => setOpenId(entry.id)}
+        onClose={() => setOpenId(undefined)}
+        title={(entry) => entry.eventType}
+      >
+        {(entry) => (
+          <>
+            {categoryBadge(entry)}
+            <Facts>
+              <Fact label={t("events.table.target")}>{target(entry)}</Fact>
+              <Fact label={t("events.table.details")}>
+                <LogDetails guildId={guildId} entry={entry} full />
+              </Fact>
+              <Fact label={t("events.table.executor")}>{executor(entry)}</Fact>
+              <Fact label={t("events.table.timestamp")}>{formatDateTime(entry.createdAt)}</Fact>
+            </Facts>
+          </>
+        )}
+      </DetailPanel>
     </div>
   );
 }

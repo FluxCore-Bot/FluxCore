@@ -54,11 +54,13 @@ const TempVoicePage = lazyPage(() =>
 const SettingsPage = lazyPage(() =>
   import("./routes/guild/$guildId/settings").then((m) => ({ default: m.SettingsPage })),
 );
-const LogsPage = lazyPage(() =>
-  import("./routes/guild/$guildId/logs").then((m) => ({ default: m.LogsPage })),
+const LogsPage = lazyPage(
+  () => import("./routes/guild/$guildId/logs").then((m) => ({ default: m.LogsPage })),
+  <PageSkeleton stats={0} tabCount={3} />,
 );
-const WarningsPage = lazyPage(() =>
-  import("./routes/guild/$guildId/warnings").then((m) => ({ default: m.WarningsPage })),
+const WarningsPage = lazyPage(
+  () => import("./routes/guild/$guildId/warnings").then((m) => ({ default: m.WarningsPage })),
+  <PageSkeleton stats={0} tabCount={3} />,
 );
 const ModerationPage = lazyPage(
   () => import("./routes/guild/$guildId/moderation").then((m) => ({ default: m.ModerationPage })),
@@ -79,14 +81,16 @@ const ScheduledMessagesPage = lazyPage(() =>
 const SecurityPage = lazyPage(() =>
   import("./routes/guild/$guildId/security").then((m) => ({ default: m.SecurityPage })),
 );
-const TicketsPage = lazyPage(() =>
-  import("./routes/guild/$guildId/tickets").then((m) => ({ default: m.TicketsPage })),
+const TicketsPage = lazyPage(
+  () => import("./routes/guild/$guildId/tickets").then((m) => ({ default: m.TicketsPage })),
+  <PageSkeleton stats={0} tabCount={3} />,
 );
 const GiveawaysPage = lazyPage(() =>
   import("./routes/guild/$guildId/giveaways").then((m) => ({ default: m.GiveawaysPage })),
 );
-const SuggestionsPage = lazyPage(() =>
-  import("./routes/guild/$guildId/suggestions").then((m) => ({ default: m.SuggestionsPage })),
+const SuggestionsPage = lazyPage(
+  () => import("./routes/guild/$guildId/suggestions").then((m) => ({ default: m.SuggestionsPage })),
+  <PageSkeleton stats={0} tabCount={2} />,
 );
 const StarboardPage = lazyPage(() =>
   import("./routes/guild/$guildId/starboard").then((m) => ({ default: m.StarboardPage })),

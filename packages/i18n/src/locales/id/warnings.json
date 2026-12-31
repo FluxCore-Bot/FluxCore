@@ -69,5 +69,6 @@
   "deleteTitle": "Hapus peringatan #{{id}}?",
   "deleteAll": "Hapus semua {{total}} peringatan",
   "deleteAllTitle": "Hapus semua {{total}} peringatan {{name}}?",
-  "removeRuleTitle": "Hapus aturan pada {{threshold}} peringatan?"
+  "removeRuleTitle": "Hapus aturan pada {{threshold}} peringatan?",
+  "details": "Peringatan #{{id}}"
 }

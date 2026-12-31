@@ -69,5 +69,6 @@
   "deleteTitle": "Dzēst brīdinājumu #{{id}}?",
   "deleteAll": "Dzēst visus brīdinājumus ({{total}})",
   "deleteAllTitle": "Dzēst visus dalībnieka {{name}} brīdinājumus ({{total}})?",
-  "removeRuleTitle": "Noņemt kārtulu pie {{threshold}} brīdinājumiem?"
+  "removeRuleTitle": "Noņemt kārtulu pie {{threshold}} brīdinājumiem?",
+  "details": "Brīdinājums #{{id}}"
 }

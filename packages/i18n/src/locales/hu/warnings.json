@@ -69,5 +69,6 @@
   "deleteTitle": "Törlöd a(z) #{{id}} figyelmeztetést?",
   "deleteAll": "Mind a(z) {{total}} figyelmeztetés törlése",
   "deleteAllTitle": "Törlöd {{name}} mind a(z) {{total}} figyelmeztetését?",
-  "removeRuleTitle": "Eltávolítod a(z) {{threshold}} figyelmeztetésnél érvényes szabályt?"
+  "removeRuleTitle": "Eltávolítod a(z) {{threshold}} figyelmeztetésnél érvényes szabályt?",
+  "details": "#{{id}}. figyelmeztetés"
 }

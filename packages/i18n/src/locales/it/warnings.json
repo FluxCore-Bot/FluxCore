@@ -69,5 +69,6 @@
   "deleteTitle": "Eliminare l'avvertimento #{{id}}?",
   "deleteAll": "Elimina tutti i {{total}} avvertimenti",
   "deleteAllTitle": "Eliminare tutti i {{total}} avvertimenti di {{name}}?",
-  "removeRuleTitle": "Rimuovere la regola a {{threshold}} avvertimenti?"
+  "removeRuleTitle": "Rimuovere la regola a {{threshold}} avvertimenti?",
+  "details": "Avvertimento #{{id}}"
 }

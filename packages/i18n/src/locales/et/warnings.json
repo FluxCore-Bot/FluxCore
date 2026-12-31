@@ -69,5 +69,6 @@
   "deleteTitle": "Kas kustutada hoiatus #{{id}}?",
   "deleteAll": "Kustuta kõik {{total}} hoiatust",
   "deleteAllTitle": "Kas kustutada kõik liikme {{name}} {{total}} hoiatust?",
-  "removeRuleTitle": "Kas eemaldada {{threshold}} hoiatuse reegel?"
+  "removeRuleTitle": "Kas eemaldada {{threshold}} hoiatuse reegel?",
+  "details": "Hoiatus #{{id}}"
 }

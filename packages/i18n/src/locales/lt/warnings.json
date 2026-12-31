@@ -69,5 +69,6 @@
   "deleteTitle": "Ištrinti įspėjimą #{{id}}?",
   "deleteAll": "Ištrinti visus įspėjimus ({{total}})",
   "deleteAllTitle": "Ištrinti visus {{name}} įspėjimus ({{total}})?",
-  "removeRuleTitle": "Pašalinti taisyklę, taikomą pasiekus {{threshold}} įspėj.?"
+  "removeRuleTitle": "Pašalinti taisyklę, taikomą pasiekus {{threshold}} įspėj.?",
+  "details": "Įspėjimas #{{id}}"
 }

@@ -116,6 +116,14 @@ describe("WarningsPage", () => {
     expect(mocks.removeOne).toHaveBeenCalledWith(7, expect.anything());
   });
 
+  it("opens a warning to its full reason beside the list", () => {
+    render(<WarningsPage />);
+    fireEvent.click(screen.getByRole("button", { name: "details:7" }));
+    const panel = screen.getByRole("dialog", { name: "details:7" });
+    expect(panel).toHaveTextContent("Spamming invite links");
+    expect(within(panel).getByRole("button", { name: "common:actions.delete" })).toBeInTheDocument();
+  });
+
   it("offers no deleting to staff who may not", () => {
     mocks.can.mockReturnValue(false);
     render(<WarningsPage />);

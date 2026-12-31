@@ -69,5 +69,6 @@
   "deleteTitle": "Verwarnung #{{id}} löschen?",
   "deleteAll": "Alle {{total}} Verwarnungen löschen",
   "deleteAllTitle": "Alle {{total}} Verwarnungen von {{name}} löschen?",
-  "removeRuleTitle": "Regel bei {{threshold}} Verwarnungen entfernen?"
+  "removeRuleTitle": "Regel bei {{threshold}} Verwarnungen entfernen?",
+  "details": "Verwarnung #{{id}}"
 }

@@ -744,6 +744,7 @@ export const SuggestionSchema = z.object({
   createdAt: z.string(),
   updatedAt: z.string(),
 });
+export type Suggestion = z.infer<typeof SuggestionSchema>;
 export type SuggestionItem = z.infer<typeof SuggestionSchema>;
 
 export const SuggestionListResponseSchema = z.object({

@@ -69,5 +69,6 @@
   "deleteTitle": "حذف التحذير #{{id}}؟",
   "deleteAll": "حذف كل التحذيرات ({{total}})",
   "deleteAllTitle": "حذف كل تحذيرات {{name}} ({{total}})؟",
-  "removeRuleTitle": "إزالة القاعدة عند {{threshold}} تحذيرات؟"
+  "removeRuleTitle": "إزالة القاعدة عند {{threshold}} تحذيرات؟",
+  "details": "التحذير #{{id}}"
 }

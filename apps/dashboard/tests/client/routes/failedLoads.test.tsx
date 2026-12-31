@@ -187,7 +187,7 @@ describe("staff who can see the list but not the settings", () => {
   it("counts it can't see are a dash, and ones it can are real", async () => {
     open(WarningsPage);
     expect(await screen.findByText("4")).toBeInTheDocument();
-    await waitFor(() => expect(screen.getAllByText("\u2014")).toHaveLength(2));
+    await waitFor(() => expect(screen.getAllByText("\u2014")).toHaveLength(1));
   });
 });
 

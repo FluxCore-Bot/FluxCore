@@ -69,5 +69,6 @@
   "deleteTitle": "למחוק את אזהרה #{{id}}?",
   "deleteAll": "מחיקת כל {{total}} האזהרות",
   "deleteAllTitle": "למחוק את כל {{total}} האזהרות של {{name}}?",
-  "removeRuleTitle": "להסיר את הכלל של {{threshold}} אזהרות?"
+  "removeRuleTitle": "להסיר את הכלל של {{threshold}} אזהרות?",
+  "details": "אזהרה #{{id}}"
 }

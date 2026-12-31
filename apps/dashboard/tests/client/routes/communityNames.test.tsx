@@ -110,8 +110,27 @@ it("shows a whole suggestion and who made it, also when deciding", async () => {
   await open(SuggestionsPage);
   expect(await screen.findByText("Ada")).toBeInTheDocument();
   expect(screen.getByText(/The end\.$/)).toBeInTheDocument();
-  fireEvent.click(screen.getByRole("button", { name: "actions.approve" }));
+  fireEvent.click(await screen.findByRole("button", { name: "actions.approve #1" }));
   expect(within(screen.getByRole("dialog")).getByText(/The end\.$/)).toBeInTheDocument();
+});
+
+it("opens a suggestion beside the list and decides on it from there", async () => {
+  await open(SuggestionsPage);
+  fireEvent.click(await screen.findByRole("button", { name: "details" }));
+  const panel = screen.getByRole("dialog", { name: "details" });
+  expect(within(panel).getByText(/The end\.$/)).toBeInTheDocument();
+  fireEvent.click(await within(panel).findByRole("button", { name: "actions.implement" }));
+  expect(screen.getByRole("dialog", { name: "actions.implement" })).toBeInTheDocument();
+});
+
+it("offers no decisions to staff who may only read suggestions", async () => {
+  replies["my-permissions"] = {
+    permissions: ["suggestions.list.view"], effectivePermissions: [], roles: [], isOwner: false, requirePermissions: true,
+  };
+  await open(SuggestionsPage);
+  fireEvent.click(await screen.findByRole("button", { name: "details" }));
+  expect(screen.queryByRole("button", { name: /actions\.(approve|reject|implement|delete)/ })).not.toBeInTheDocument();
+  delete replies["my-permissions"];
 });
 
 it("names giveaway winners and asks before replacing them", async () => {

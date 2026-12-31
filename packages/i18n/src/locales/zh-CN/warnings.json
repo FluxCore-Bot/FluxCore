@@ -69,5 +69,6 @@
   "deleteTitle": "删除警告 #{{id}}？",
   "deleteAll": "删除全部 {{total}} 条警告",
   "deleteAllTitle": "删除 {{name}} 的全部 {{total}} 条警告？",
-  "removeRuleTitle": "移除 {{threshold}} 次警告的规则？"
+  "removeRuleTitle": "移除 {{threshold}} 次警告的规则？",
+  "details": "警告 #{{id}}"
 }

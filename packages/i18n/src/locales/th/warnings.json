@@ -69,5 +69,6 @@
   "deleteTitle": "ลบคำเตือน #{{id}} หรือไม่",
   "deleteAll": "ลบคำเตือนทั้งหมด {{total}} รายการ",
   "deleteAllTitle": "ลบคำเตือนทั้งหมด {{total}} รายการของ {{name}} หรือไม่",
-  "removeRuleTitle": "ลบกฎเมื่อครบ {{threshold}} คำเตือนหรือไม่"
+  "removeRuleTitle": "ลบกฎเมื่อครบ {{threshold}} คำเตือนหรือไม่",
+  "details": "คำเตือน #{{id}}"
 }

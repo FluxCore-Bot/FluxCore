@@ -66,5 +66,6 @@
     "next": "Suivant",
     "page": "Page {{page}} sur {{total}}"
   },
-  "confirmDelete": "Voulez-vous vraiment supprimer cette suggestion ? Cette action est irréversible."
+  "confirmDelete": "Voulez-vous vraiment supprimer cette suggestion ? Cette action est irréversible.",
+  "details": "Suggestion #{{id}}"
 }

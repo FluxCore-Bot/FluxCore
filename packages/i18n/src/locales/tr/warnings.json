@@ -69,5 +69,6 @@
   "deleteTitle": "#{{id}} numaralı uyarı silinsin mi?",
   "deleteAll": "{{total}} uyarının tümünü sil",
   "deleteAllTitle": "{{name}} için {{total}} uyarının tümü silinsin mi?",
-  "removeRuleTitle": "{{threshold}} uyarıdaki kural kaldırılsın mı?"
+  "removeRuleTitle": "{{threshold}} uyarıdaki kural kaldırılsın mı?",
+  "details": "Uyarı #{{id}}"
 }

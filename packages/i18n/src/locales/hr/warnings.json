@@ -69,5 +69,6 @@
   "deleteTitle": "Izbrisati upozorenje #{{id}}?",
   "deleteAll": "Izbriši sva upozorenja ({{total}})",
   "deleteAllTitle": "Izbrisati sva upozorenja člana {{name}} ({{total}})?",
-  "removeRuleTitle": "Ukloniti pravilo za {{threshold}} upozorenja?"
+  "removeRuleTitle": "Ukloniti pravilo za {{threshold}} upozorenja?",
+  "details": "Upozorenje #{{id}}"
 }

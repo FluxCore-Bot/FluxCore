@@ -69,5 +69,6 @@
   "deleteTitle": "Smazat varování #{{id}}?",
   "deleteAll": "Smazat všechna varování ({{total}})",
   "deleteAllTitle": "Smazat všechna varování člena {{name}} ({{total}})?",
-  "removeRuleTitle": "Odebrat pravidlo při {{threshold}} varováních?"
+  "removeRuleTitle": "Odebrat pravidlo při {{threshold}} varováních?",
+  "details": "Varování #{{id}}"
 }
