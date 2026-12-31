@@ -2,6 +2,7 @@ import { useState, useEffect, useMemo } from "react";
 import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
+import { useDiscardPrompt } from "../../../shared/hooks/useDiscardPrompt";
 import { toastOutcome } from "../../../shared/lib/toastOutcome";
 import { ApiError } from "../../../shared/lib/client";
 import { PageHeader } from "../../../shared/components/PageHeader";
@@ -297,27 +298,49 @@ export function WelcomePage() {
     }
   }, [config, defaultWelcomeImage, defaultFarewellImage]);
 
+  const form = {
+    welcomeEnabled,
+    welcomeChannelId: welcomeChannelId,
+    welcomeMessage,
+    welcomeMessageStyle,
+    welcomeContent,
+    farewellEnabled,
+    farewellChannelId: farewellChannelId,
+    farewellMessage,
+    farewellMessageStyle,
+    farewellContent,
+    dmEnabled,
+    dmMessage,
+    autoRoleIds: autoRoleIds,
+    welcomeImageEnabled,
+    welcomeImageConfig,
+    farewellImageEnabled,
+    farewellImageConfig,
+  };
+  const saved = config && {
+    welcomeEnabled: config.welcomeEnabled,
+    welcomeChannelId: config.welcomeChannelId ?? null,
+    welcomeMessage: config.welcomeMessage,
+    welcomeMessageStyle: config.welcomeMessageStyle,
+    welcomeContent: config.welcomeContent,
+    farewellEnabled: config.farewellEnabled,
+    farewellChannelId: config.farewellChannelId ?? null,
+    farewellMessage: config.farewellMessage,
+    farewellMessageStyle: config.farewellMessageStyle,
+    farewellContent: config.farewellContent,
+    dmEnabled: config.dmEnabled,
+    dmMessage: config.dmMessage,
+    autoRoleIds: config.autoRoleIds,
+    welcomeImageEnabled: config.welcomeImageEnabled,
+    welcomeImageConfig: config.welcomeImageConfig ?? defaultWelcomeImage,
+    farewellImageEnabled: config.farewellImageEnabled,
+    farewellImageConfig: config.farewellImageConfig ?? defaultFarewellImage,
+  };
+  const { prompt } = useDiscardPrompt(saved !== undefined && JSON.stringify(form) !== JSON.stringify(saved));
+
   function handleSave() {
     updateConfig.mutate(
-      {
-        welcomeEnabled,
-        welcomeChannelId: welcomeChannelId,
-        welcomeMessage,
-        welcomeMessageStyle,
-        welcomeContent,
-        farewellEnabled,
-        farewellChannelId: farewellChannelId,
-        farewellMessage,
-        farewellMessageStyle,
-        farewellContent,
-        dmEnabled,
-        dmMessage,
-        autoRoleIds: autoRoleIds,
-        welcomeImageEnabled,
-        welcomeImageConfig,
-        farewellImageEnabled,
-        farewellImageConfig,
-      },
+      form,
       {
         onSuccess: () => toast.success(t("toast.saved")),
         onError: (err) =>
@@ -348,6 +371,7 @@ export function WelcomePage() {
 
   return (
     <div className="space-y-8">
+      {prompt}
       <PageHeader
         title={t("title")}
         subtitle={t("subtitle")}

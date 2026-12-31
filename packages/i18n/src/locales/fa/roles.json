@@ -106,7 +106,8 @@
     "deployFailed": "ارسال پنل ناموفق بود",
     "nameRequired": "نام پنل الزامی است",
     "channelRequired": "کانال الزامی است",
-    "maxRolesReached": "حداکثر ۲۵ نقش برای هر پنل"
+    "maxRolesReached": "حداکثر ۲۵ نقش برای هر پنل",
+    "roleRequired": "برای هر مورد یک نقش انتخاب کنید."
   },
   "loading": "در حال بارگذاری پنل‌ها...",
   "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."

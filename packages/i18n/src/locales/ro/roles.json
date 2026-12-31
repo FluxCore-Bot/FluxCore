@@ -106,7 +106,8 @@
     "deployFailed": "Trimiterea panoului a eșuat",
     "nameRequired": "Numele panoului este obligatoriu",
     "channelRequired": "Canalul este obligatoriu",
-    "maxRolesReached": "Maximum 25 roluri per panou"
+    "maxRolesReached": "Maximum 25 roluri per panou",
+    "roleRequired": "Alege un rol pentru fiecare intrare."
   },
   "loading": "Se încarcă panourile...",
   "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."

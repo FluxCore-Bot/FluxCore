@@ -212,13 +212,3 @@ export function useUploadBackground(guildId: string) {
   });
 }
 
-export function useDeleteBackground(guildId: string) {
-  return useMutation({
-    mutationFn: async (key: string) => {
-      return apiFetch<{ success: boolean }>(
-        `/api/guilds/${guildId}/welcome/image/background`,
-        { method: "DELETE", body: JSON.stringify({ key }) },
-      );
-    },
-  });
-}

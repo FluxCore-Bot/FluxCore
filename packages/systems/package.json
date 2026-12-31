@@ -429,6 +429,10 @@
     "./moderation/history": {
       "types": "./dist/moderation/history.d.ts",
       "import": "./dist/moderation/history.js"
+    },
+    "./messageBody": {
+      "types": "./dist/messageBody.d.ts",
+      "import": "./dist/messageBody.js"
     }
   },
   "scripts": {

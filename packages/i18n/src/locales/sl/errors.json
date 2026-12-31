@@ -19,7 +19,8 @@
     "invalidFormat": "Neveljavna oblika za {{field}}",
     "tooLong": "{{field}} presega največjo dolžino {{max}} znakov",
     "tooShort": "{{field}} mora imeti vsaj {{min}} znakov",
-    "outOfRange": "{{field}} mora biti med {{min}} in {{max}}"
+    "outOfRange": "{{field}} mora biti med {{min}} in {{max}}",
+    "emptyMessage": "Najprej nekaj napišite. Praznega sporočila ni mogoče poslati."
   },
   "resources": {
     "notFound": "Ni najdeno",

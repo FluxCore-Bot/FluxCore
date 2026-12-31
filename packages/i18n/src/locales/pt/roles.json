@@ -106,7 +106,8 @@
     "deployFailed": "Falha ao enviar o painel",
     "nameRequired": "O nome do painel e obrigatorio",
     "channelRequired": "O canal e obrigatorio",
-    "maxRolesReached": "Maximo de 25 cargos por painel"
+    "maxRolesReached": "Maximo de 25 cargos por painel",
+    "roleRequired": "Escolha um cargo para cada entrada."
   },
   "loading": "A carregar paineis...",
   "confirmDeletePanel": "Tem certeza de que deseja excluir este painel de cargos? Esta ação não pode ser desfeita."

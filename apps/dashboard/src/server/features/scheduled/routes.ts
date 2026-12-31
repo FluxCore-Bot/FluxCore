@@ -10,6 +10,7 @@ import {
   updateScheduledMessage,
   deleteScheduledMessage,
 } from "@fluxcore/systems/scheduled-messages/persistence";
+import { isEmptyMessage } from "@fluxcore/systems/messageBody";
 import { validateCronExpression, getNextCronRun } from "@fluxcore/systems/scheduled-messages/cron";
 
 function parseIntParam(value: string): number | null {
@@ -86,6 +87,14 @@ export function registerScheduledMessageRoutes(app: FastifyInstance): void {
         timezone?: string;
         enabled?: boolean;
       };
+
+      if (isEmptyMessage(body.message)) {
+        reply.code(400).send({
+          error: request.t("errors:validation.emptyMessage"),
+          errorKey: "errors:validation.emptyMessage",
+        });
+        return;
+      }
 
       // Validate cron expression
       const cronError = validateCronExpression(body.cronExpr);
@@ -167,6 +176,14 @@ export function registerScheduledMessageRoutes(app: FastifyInstance): void {
         timezone?: string;
         enabled?: boolean;
       };
+
+      if (body.message && isEmptyMessage(body.message)) {
+        reply.code(400).send({
+          error: request.t("errors:validation.emptyMessage"),
+          errorKey: "errors:validation.emptyMessage",
+        });
+        return;
+      }
 
       // Validate cron expression if provided
       if (body.cronExpr) {

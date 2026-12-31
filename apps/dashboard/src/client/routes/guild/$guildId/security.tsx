@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
+import { useDiscardPrompt } from "../../../shared/hooks/useDiscardPrompt";
 import { ApiError } from "../../../shared/lib/client";
 import { usePermissions } from "../../../features/permissions/hooks/usePermissions";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
@@ -189,21 +190,37 @@ export function SecurityPage() {
     }
   }, [config]);
 
+  const form = {
+    enabled,
+    joinThreshold: parseInt(joinThreshold, 10) || 10,
+    joinWindow: parseInt(joinWindow, 10) || 10,
+    joinAction,
+    accountAgeMinDays: parseInt(accountAgeMinDays, 10) || 0,
+    accountAgeAction,
+    antiNukeEnabled,
+    antiNukeThreshold: parseInt(antiNukeThreshold, 10) || 3,
+    lockdownOnRaid,
+    whitelistedRoleIds: whitelistedRoleIds,
+    logChannelId: logChannelId,
+  };
+  const saved = config && {
+    enabled: config.enabled,
+    joinThreshold: config.joinThreshold,
+    joinWindow: config.joinWindow,
+    joinAction: config.joinAction,
+    accountAgeMinDays: config.accountAgeMinDays,
+    accountAgeAction: config.accountAgeAction,
+    antiNukeEnabled: config.antiNukeEnabled,
+    antiNukeThreshold: config.antiNukeThreshold,
+    lockdownOnRaid: config.lockdownOnRaid,
+    whitelistedRoleIds: config.whitelistedRoleIds,
+    logChannelId: config.logChannelId ?? null,
+  };
+  const { prompt } = useDiscardPrompt(saved !== undefined && JSON.stringify(form) !== JSON.stringify(saved));
+
   function handleSave() {
     updateConfig.mutate(
-      {
-        enabled,
-        joinThreshold: parseInt(joinThreshold, 10) || 10,
-        joinWindow: parseInt(joinWindow, 10) || 10,
-        joinAction,
-        accountAgeMinDays: parseInt(accountAgeMinDays, 10) || 0,
-        accountAgeAction,
-        antiNukeEnabled,
-        antiNukeThreshold: parseInt(antiNukeThreshold, 10) || 3,
-        lockdownOnRaid,
-        whitelistedRoleIds: whitelistedRoleIds,
-        logChannelId: logChannelId,
-      },
+      form,
       {
         onSuccess: () => toast.success(t("toast.saved")),
         onError: (err) =>
@@ -220,6 +237,7 @@ export function SecurityPage() {
 
   return (
     <div className="space-y-8">
+      {prompt}
       <PageHeader
         title={t("title")}
         subtitle={t("subtitle")}

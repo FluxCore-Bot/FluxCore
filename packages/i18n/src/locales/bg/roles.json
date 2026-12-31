@@ -106,7 +106,8 @@
     "deployFailed": "Неуспешно изпращане на панел",
     "nameRequired": "Името на панела е задължително",
     "channelRequired": "Каналът е задължителен",
-    "maxRolesReached": "Максимум 25 роли на панел"
+    "maxRolesReached": "Максимум 25 роли на панел",
+    "roleRequired": "Изберете роля за всеки запис."
   },
   "loading": "Зареждане на панели...",
   "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."

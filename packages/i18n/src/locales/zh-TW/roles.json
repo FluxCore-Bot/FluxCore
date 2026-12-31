@@ -106,7 +106,8 @@
     "deployFailed": "傳送面板失敗",
     "nameRequired": "面板名稱為必填",
     "channelRequired": "頻道為必填",
-    "maxRolesReached": "每個面板最多 25 個角色"
+    "maxRolesReached": "每個面板最多 25 個角色",
+    "roleRequired": "請為每個項目選擇身分組。"
   },
   "loading": "正在載入面板...",
   "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."

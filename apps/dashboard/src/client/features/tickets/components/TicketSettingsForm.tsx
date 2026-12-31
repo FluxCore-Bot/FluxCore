@@ -1,6 +1,7 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
+import { useDiscardPrompt } from "../../../shared/hooks/useDiscardPrompt";
 import { ApiError } from "../../../shared/lib/client";
 import type { TicketSettingsItem } from "../../../shared/lib/schemas";
 import { Button } from "../../../shared/ui/button";
@@ -36,6 +37,8 @@ export function TicketSettingsForm({
   const set = (change: Partial<typeof form>) => setForm((now) => ({ ...now, ...change }));
   const dirty = JSON.stringify(form) !== JSON.stringify(toForm(settings));
 
+  const { prompt } = useDiscardPrompt(dirty);
+
   const save = (event: FormEvent) => {
     event.preventDefault();
     update.mutate(
@@ -60,6 +63,7 @@ export function TicketSettingsForm({
 
   return (
     <form onSubmit={save} className="space-y-6">
+      {prompt}
       <div>
         <Label htmlFor="staff-roles">{t("settings.staffRolesPlaceholder")}</Label>
         <DiscordMultiSelect

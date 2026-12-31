@@ -173,7 +173,7 @@ selection. A single bulk operation covers at most 50 rules.
 
 | Control | Effect |
 | --- | --- |
-| **Rules** (back arrow) | Leaves the editor. With unsaved changes it asks to discard first. |
+| **Rules** (back arrow) | Leaves the editor. With unsaved changes it asks to discard first, and so does opening another page. |
 | Rule name | 1 to 50 characters. Markdown characters, mention syntax, and invisible characters are rejected when you save. Two rules in the same server cannot share a name — saving a duplicate reports *A rule with that name already exists*. |
 | Priority | 0 to 100. Higher runs first when several rules answer the same event. |
 | Enabled switch | Whether the rule starts firing once saved. |
@@ -263,8 +263,9 @@ down the *Yes* branch when the test passes and the *No* branch when it does
 not. Operators are Equals, Not Equals, Contains, Not Contains, Starts With,
 Ends With, Greater Than, Less Than, Has Role, Not Has Role, In List, and Not
 In List. Text comparisons ignore letter case; In List and Not In List read the
-value as a comma-separated list. Has Role and Not Has Role test the member's
-roles and ignore the Field entirely — give them a role ID as the value.
+value as a comma-separated list, or let you pick several when the field is a
+channel, role or user. Channels, roles and members are picked by name. Has Role and Not Has Role test the member's
+roles and ignore the Field entirely; pick the role as the value.
 
 A **Delay** step waits before continuing: 1 to 300 seconds (five minutes is
 the maximum). If 50 delays are already waiting across the whole bot, the wait

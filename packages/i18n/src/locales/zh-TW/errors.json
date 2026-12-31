@@ -19,7 +19,8 @@
     "invalidFormat": "{{field}} 格式無效",
     "tooLong": "{{field}} 超過最大長度 {{max}} 個字元",
     "tooShort": "{{field}} 至少需要 {{min}} 個字元",
-    "outOfRange": "{{field}} 必須在 {{min}} 和 {{max}} 之間"
+    "outOfRange": "{{field}} 必須在 {{min}} 和 {{max}} 之間",
+    "emptyMessage": "請先輸入內容。無法傳送空白訊息。"
   },
   "resources": {
     "notFound": "找不到",

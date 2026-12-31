@@ -19,7 +19,8 @@
     "invalidFormat": "Nederigs formats laukam {{field}}",
     "tooLong": "{{field}} parsniiedz maksimalo garumu {{max}} rakstzimes",
     "tooShort": "{{field}} jabutir vismaz {{min}} rakstzimju",
-    "outOfRange": "{{field}} jabutir starp {{min}} un {{max}}"
+    "outOfRange": "{{field}} jabutir starp {{min}} un {{max}}",
+    "emptyMessage": "Vispirms kaut ko uzrakstiet. Tukšu ziņu nevar nosūtīt."
   },
   "resources": {
     "notFound": "Nav atrasts",

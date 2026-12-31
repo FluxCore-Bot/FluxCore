@@ -17,6 +17,10 @@ vi.mock("react-i18next", () => ({
 vi.mock("../../../../src/client/shared/hooks/useChannels", () => ({
   useChannels: () => ({ data: [{ id: "c1", name: "general", type: 0 }] }),
 }));
+vi.mock("../../../../src/client/shared/hooks/useMembers", () => ({
+  useMembersByIds: () => ({ data: [{ id: "u1", username: "ada", displayName: "Ada", avatar: null }] }),
+  useMemberSearch: () => ({ data: [], isError: false, isFetching: false }),
+}));
 vi.mock("../../../../src/client/shared/hooks/useRoles", () => ({
   useRoles: () => ({ data: [{ id: "r1", name: "Members" }] }),
 }));
@@ -246,5 +250,51 @@ describe("NodeDetailPanel — step-mode actions keep variables and preview", () 
     renderStep();
 
     expect(screen.getByText("hi @User")).toBeInTheDocument();
+  });
+});
+
+describe("NodeDetailPanel — a condition's value is picked by name", () => {
+  const open = (condition: Extract<RuleStep, { type: "condition" }>["condition"]) => {
+    const onStepChange = vi.fn();
+    render(
+      <NodeDetailPanel
+        type="step"
+        stepId="s1"
+        steps={[{ id: "s1", type: "condition", condition, thenNext: null, elseNext: null }]}
+        constants={constants}
+        guildId="g1"
+        eventType="memberJoin"
+        onStepChange={onStepChange}
+        onStepRemove={noop}
+        onClose={noop}
+      />,
+    );
+    return onStepChange;
+  };
+
+  it.each([
+    ["the channel", { field: "channelId", operator: "equals", value: "c1" }, "general"],
+    // The role operators ignore the field, which starts out as the channel.
+    ["the role", { field: "channelId", operator: "hasRole", value: "r1" }, "Members"],
+    ["the member", { field: "userId", operator: "equals", value: "u1" }, "Ada"],
+  ] as const)("shows %s", (_what, condition, name) => {
+    open(condition);
+    expect(screen.queryByRole("textbox", { name: "panel.value" })).not.toBeInTheDocument();
+    expect(screen.getAllByText(new RegExp(name)).length).toBeGreaterThan(0);
+  });
+
+  it("keeps a text box where text is compared", () => {
+    open({ field: "messageContent", operator: "contains", value: "hello" });
+    expect(screen.getByLabelText("panel.value")).toHaveValue("hello");
+  });
+
+  it("forgets a channel when the condition becomes about a role", async () => {
+    const onStepChange = open({ field: "channelId", operator: "equals", value: "c1" });
+    await userEvent.click(screen.getByLabelText("panel.operator"));
+    await userEvent.click(await screen.findByText("conditionOperators.hasRole"));
+    expect(onStepChange).toHaveBeenCalledWith(
+      "s1",
+      expect.objectContaining({ condition: { field: "channelId", operator: "hasRole", value: "" } }),
+    );
   });
 });

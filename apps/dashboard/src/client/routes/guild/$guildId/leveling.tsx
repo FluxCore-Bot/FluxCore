@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
+import { useDiscardPrompt } from "../../../shared/hooks/useDiscardPrompt";
 import { ApiError } from "../../../shared/lib/client";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
 import { EmptyState } from "../../../shared/components/EmptyState";
@@ -211,6 +212,12 @@ export function LevelingPage() {
     setRewardDeleteId(null);
   }
 
+  const { prompt } = useDiscardPrompt(
+    settings !== undefined &&
+      JSON.stringify([noXpChannels, noXpRoles]) !==
+        JSON.stringify([settings.noXpChannels ?? [], settings.noXpRoles ?? []]),
+  );
+
   function handleSaveExclusions() {
     updateSettings.mutate(
       { noXpChannels: noXpChannels, noXpRoles: noXpRoles },
@@ -288,6 +295,7 @@ export function LevelingPage() {
 
   return (
     <div className="space-y-8">
+      {prompt}
       <PageHeader
         title={t("title")}
         subtitle={t("subtitle")}

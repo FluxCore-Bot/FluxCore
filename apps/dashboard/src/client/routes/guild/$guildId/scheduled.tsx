@@ -2,6 +2,8 @@ import { useMemo, useState } from "react";
 import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
+import { isEmptyMessage } from "@fluxcore/systems/messageBody";
+import { useDiscardPrompt } from "../../../shared/hooks/useDiscardPrompt";
 import { ApiError } from "../../../shared/lib/client";
 import { PageHeader } from "../../../shared/components/PageHeader";
 import {
@@ -179,10 +181,19 @@ export function ScheduledMessagesPage() {
     return new Date(dateStr).toLocaleString();
   }
 
+  const [opened, setOpened] = useState(form);
+  const dirty = dialogOpen && JSON.stringify(form) !== JSON.stringify(opened);
+  const { guard, prompt } = useDiscardPrompt(dirty);
+
+  function startEditing(values: MessageFormState) {
+    setForm(values);
+    setOpened(values);
+    setDialogOpen(true);
+  }
+
   function openCreate() {
     setEditingId(null);
-    setForm(emptyForm);
-    setDialogOpen(true);
+    startEditing(emptyForm);
   }
 
   function openEdit(msg: {
@@ -195,7 +206,7 @@ export function ScheduledMessagesPage() {
     message: ScheduledMessageContent;
   }) {
     setEditingId(msg.id);
-    setForm({
+    startEditing({
       name: msg.name,
       channelId: msg.channelId,
       cronExpr: msg.cronExpr,
@@ -212,7 +223,6 @@ export function ScheduledMessagesPage() {
       embedThumbnail: msg.message.embed?.thumbnail ?? "",
       embedImage: msg.message.embed?.image ?? "",
     });
-    setDialogOpen(true);
   }
 
   function handleSubmit() {
@@ -226,6 +236,10 @@ export function ScheduledMessagesPage() {
     }
 
     const content = formToContent(form);
+    if (isEmptyMessage(content)) {
+      toast.error(t("errors:validation.emptyMessage"));
+      return;
+    }
 
     if (editingId !== null) {
       updateMsg.mutate(
@@ -465,8 +479,13 @@ export function ScheduledMessagesPage() {
         )}
       </Card>
 
+      {prompt}
+
       {/* Create/Edit Dialog */}
-      <Dialog open={dialogOpen} onOpenChange={setDialogOpen}>
+      <Dialog
+        open={dialogOpen}
+        onOpenChange={(open) => (open ? setDialogOpen(true) : guard(() => setDialogOpen(false)))}
+      >
         <DialogContent className="max-w-2xl">
           <DialogHeader>
             <DialogTitle>
@@ -729,7 +748,7 @@ export function ScheduledMessagesPage() {
 
           {/* Stays in view while a long form scrolls behind it. */}
           <DialogFooter className="sticky -bottom-6 -mx-6 -mb-6 gap-2 border-t border-border bg-surface-high px-6 py-4">
-            <Button variant="outline" onClick={() => setDialogOpen(false)}>
+            <Button variant="outline" onClick={() => guard(() => setDialogOpen(false))}>
               {t("actions.cancel")}
             </Button>
             <Button

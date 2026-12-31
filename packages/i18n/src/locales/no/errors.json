@@ -19,7 +19,8 @@
     "invalidFormat": "Ugyldig format for {{field}}",
     "tooLong": "{{field}} overskrider maksimal lengde på {{max}} tegn",
     "tooShort": "{{field}} må være minst {{min}} tegn",
-    "outOfRange": "{{field}} må være mellom {{min}} og {{max}}"
+    "outOfRange": "{{field}} må være mellom {{min}} og {{max}}",
+    "emptyMessage": "Skriv noe først. En tom melding kan ikke sendes."
   },
   "resources": {
     "notFound": "Ikke funnet",

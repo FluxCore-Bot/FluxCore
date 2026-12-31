@@ -106,7 +106,8 @@
     "deployFailed": "No s'ha pogut enviar el panell",
     "nameRequired": "El nom del panell es obligatori",
     "channelRequired": "El canal es obligatori",
-    "maxRolesReached": "Maxim 25 rols per panell"
+    "maxRolesReached": "Maxim 25 rols per panell",
+    "roleRequired": "Tria un rol per a cada entrada."
   },
   "loading": "Carregant panells...",
   "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."

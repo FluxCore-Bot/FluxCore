@@ -106,7 +106,8 @@
     "deployFailed": "Kunne ikke sende panel",
     "nameRequired": "Panelnavn er påkrævet",
     "channelRequired": "Kanal er påkrævet",
-    "maxRolesReached": "Maksimalt 25 roller per panel"
+    "maxRolesReached": "Maksimalt 25 roller per panel",
+    "roleRequired": "Vælg en rolle til hver post."
   },
   "loading": "Indlæser paneler...",
   "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."

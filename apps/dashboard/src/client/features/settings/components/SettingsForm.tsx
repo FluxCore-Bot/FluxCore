@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { useParams } from "@tanstack/react-router";
 import { useSettings, useUpdateSettings } from "../hooks/useSettings";
 import { toast } from "sonner";
+import { useDiscardPrompt } from "../../../shared/hooks/useDiscardPrompt";
 import { ApiError } from "../../../shared/lib/client";
 import { Button } from "../../../shared/ui/button";
 import { Input } from "../../../shared/ui/input";
@@ -35,6 +36,13 @@ export function SettingsForm() {
     }
   }, [settings]);
 
+  const { prompt } = useDiscardPrompt(
+    settings !== undefined &&
+      (maxRules !== settings.maxRules ||
+        globalEnabled !== settings.globalEnabled ||
+        logChannelId !== settings.logChannelId),
+  );
+
   // Never offer a form of defaults: saving it would overwrite the real settings.
   if (!settings) return <FormSkeleton />;
 
@@ -56,6 +64,7 @@ export function SettingsForm() {
 
   return (
     <Card className="p-6">
+      {prompt}
       <h3 className="mb-6 font-label text-lg font-semibold">{t("actionSystem.title")}</h3>
 
       {error && (

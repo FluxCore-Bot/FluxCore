@@ -19,7 +19,8 @@
     "invalidFormat": "Vigane vorming väljal {{field}}",
     "tooLong": "{{field}} ületab maksimaalse pikkuse {{max}} tähemärki",
     "tooShort": "{{field}} peab olema vähemalt {{min}} tähemärki",
-    "outOfRange": "{{field}} peab jääma vahemikku {{min}} ja {{max}}"
+    "outOfRange": "{{field}} peab jääma vahemikku {{min}} ja {{max}}",
+    "emptyMessage": "Kirjuta kõigepealt midagi. Tühja sõnumit ei saa saata."
   },
   "resources": {
     "notFound": "Ei leitud",

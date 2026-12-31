@@ -71,12 +71,10 @@ with your server's details when the message is posted, in the text and in
 every part of an embed. There is no member to mention in a scheduled message,
 so `{user}` and its variants are not offered and stay as typed.
 
-A text message saved with the content box left empty is accepted, and it posts
-nothing. The schedule still moves on: each time the message comes due the bot
-sends nothing to the channel and then advances **Next Run** to the next time the
-cron expression comes round, exactly as it would after a real post. Nothing on
-the Scheduled page marks the silence — the row keeps cycling and keeps looking
-healthy, indefinitely. Give it content, switch it off, or delete it.
+A message needs some content. Saving one with nothing in it is refused with
+*Write something first. An empty message can't be sent.* An embed needs more
+than a colour. Closing the dialog, or leaving the page, with unsaved changes
+asks first.
 
 ## What each dashboard control does
 

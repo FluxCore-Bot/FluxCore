@@ -19,7 +19,8 @@
     "invalidFormat": "{{field}} के लिए अमान्य प्रारूप",
     "tooLong": "{{field}} अधिकतम {{max}} वर्णों की सीमा से अधिक है",
     "tooShort": "{{field}} कम से कम {{min}} वर्णों का होना चाहिए",
-    "outOfRange": "{{field}} {{min}} और {{max}} के बीच होना चाहिए"
+    "outOfRange": "{{field}} {{min}} और {{max}} के बीच होना चाहिए",
+    "emptyMessage": "पहले कुछ लिखें। खाली संदेश नहीं भेजा जा सकता।"
   },
   "resources": {
     "notFound": "नहीं मिला",

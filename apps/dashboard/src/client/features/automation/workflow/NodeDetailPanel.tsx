@@ -1,6 +1,10 @@
 import { useState, useMemo, useRef, useEffect, useId } from "react";
 import { useTranslation } from "react-i18next";
 import type { TFunction } from "i18next";
+import { MemberFilter } from "../../moderation/components/MemberFilter";
+import { DiscordSelect } from "../../../shared/ui/discord-select";
+import { DiscordMultiSelect } from "../../../shared/ui/discord-multi-select";
+import { MemberMultiSelect } from "../../../shared/ui/member-multi-select";
 import { useChannels } from "../../../shared/hooks/useChannels";
 import { useRoles } from "../../../shared/hooks/useRoles";
 import { ActionFields } from "../components/ActionFields";
@@ -554,6 +558,89 @@ function ActionPanel({
   );
 }
 
+/** What a condition's value refers to, when that is something Discord knows by name. */
+function conditionTarget({ field, operator }: StepConditionConfig): "channel" | "role" | "user" | null {
+  // These two look only at the member's roles, whatever field is chosen.
+  if (operator === "hasRole" || operator === "notHasRole") return "role";
+  if (!["equals", "notEquals", "inList", "notInList"].includes(operator)) return null;
+  if (field === "channelId") return "channel";
+  if (field === "roleId") return "role";
+  return field === "userId" ? "user" : null;
+}
+
+function ConditionValue({
+  guildId,
+  condition,
+  onChange,
+}: {
+  guildId: string;
+  condition: StepConditionConfig;
+  onChange: (value: string) => void;
+}) {
+  const { t } = useTranslation(["rules", "moderation"]);
+  const isList = condition.operator === "inList" || condition.operator === "notInList";
+  const target = conditionTarget(condition);
+  const ids = condition.value.split(",").map((id) => id.trim()).filter(Boolean);
+  const setIds = (next: string[]) => onChange(next.join(","));
+
+  if (target === "user" && isList) {
+    return (
+      <MemberMultiSelect
+        guildId={guildId}
+        selectedIds={ids}
+        onChange={setIds}
+        label={t("panel.value")}
+        placeholder={t("moderation:filter.anyMember")}
+      />
+    );
+  }
+  if (target === "user") {
+    return (
+      <MemberFilter
+        guildId={guildId}
+        label={t("panel.value")}
+        anyLabel={t("panel.valuePlaceholder")}
+        value={condition.value}
+        onChange={onChange}
+      />
+    );
+  }
+  if (target && isList) {
+    return (
+      <DiscordMultiSelect
+        id="cond-value"
+        guildId={guildId}
+        type={target === "role" ? "role" : "any"}
+        selectedIds={ids}
+        onChange={setIds}
+      />
+    );
+  }
+  if (target) {
+    return (
+      <DiscordSelect
+        id="cond-value"
+        guildId={guildId}
+        type={target === "role" ? "role" : "any"}
+        value={condition.value || null}
+        onValueChange={(id) => onChange(id ?? "")}
+      />
+    );
+  }
+  return (
+    <>
+      <Input
+        id="cond-value"
+        type="text"
+        value={condition.value}
+        onChange={(e) => onChange(e.target.value)}
+        placeholder={t("panel.valuePlaceholder")}
+      />
+      {isList && <p className="mt-1 text-xs text-text-muted">{t("panel.commaSeparated")}</p>}
+    </>
+  );
+}
+
 const CONDITION_FIELDS: Array<{ value: string; labelKey: string }> = [
   { value: "channelId", labelKey: "conditionFields.channelId" },
   { value: "channelName", labelKey: "conditionFields.channelName" },
@@ -709,10 +796,10 @@ function StepPanel({
 
   if (step.type === "condition") {
     const updateCondition = (patch: Partial<StepConditionConfig>) => {
-      onStepChange(stepId, {
-        ...step,
-        condition: { ...step.condition, ...patch },
-      });
+      const next = { ...step.condition, ...patch };
+      // A channel left over from the last choice is never the right role.
+      if (!("value" in patch) && conditionTarget(next) !== conditionTarget(step.condition)) next.value = "";
+      onStepChange(stepId, { ...step, condition: next });
     };
 
     return (
@@ -745,16 +832,11 @@ function StepPanel({
 
         <div>
           <Label htmlFor="cond-value">{t("panel.value")}</Label>
-          <Input
-            id="cond-value"
-            type="text"
-            value={step.condition.value}
-            onChange={(e) => updateCondition({ value: e.target.value })}
-            placeholder={t("panel.valuePlaceholder")}
+          <ConditionValue
+            guildId={guildId}
+            condition={step.condition}
+            onChange={(value) => updateCondition({ value })}
           />
-          {step.condition.operator === "inList" || step.condition.operator === "notInList" ? (
-            <p className="mt-1 text-xs text-text-muted">{t("panel.commaSeparated")}</p>
-          ) : null}
         </div>
 
         <div className="rounded-lg bg-surface-lowest p-3">

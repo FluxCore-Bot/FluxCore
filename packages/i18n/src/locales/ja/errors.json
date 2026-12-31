@@ -19,7 +19,8 @@
     "invalidFormat": "{{field}}の形式が無効です",
     "tooLong": "{{field}}は最大{{max}}文字を超えています",
     "tooShort": "{{field}}は{{min}}文字以上である必要があります",
-    "outOfRange": "{{field}}は{{min}}から{{max}}の間である必要があります"
+    "outOfRange": "{{field}}は{{min}}から{{max}}の間である必要があります",
+    "emptyMessage": "先に内容を入力してください。空のメッセージは送信できません。"
   },
   "resources": {
     "notFound": "見つかりません",

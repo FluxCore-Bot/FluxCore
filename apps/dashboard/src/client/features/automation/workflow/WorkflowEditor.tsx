@@ -22,6 +22,7 @@ import {
   type Connection,
 } from "@xyflow/react";
 import "@xyflow/react/dist/style.css";
+import { useDiscardPrompt } from "../../../shared/hooks/useDiscardPrompt";
 import { useConstants } from "../../../shared/hooks/useConstants";
 import { useCreateRule, useUpdateRule } from "../hooks/useRules";
 import { useRuleDraft } from "../hooks/useRuleDraft";
@@ -210,14 +211,9 @@ function WorkflowEditorInner({ rule, draft, onClose }: WorkflowEditorProps) {
     saveDraftToStorage({ name, eventType, actions, steps, entryStepId, conditions, priority, enabled });
   }, [rule, isDirty, name, eventType, actions, steps, entryStepId, conditions, priority, enabled, saveDraftToStorage]);
 
-  // Browser-level guard for a tab close or reload, which no in-app dialog can
-  // intercept.
-  useEffect(() => {
-    if (!isDirty) return;
-    const onBeforeUnload = (e: BeforeUnloadEvent) => e.preventDefault();
-    window.addEventListener("beforeunload", onBeforeUnload);
-    return () => window.removeEventListener("beforeunload", onBeforeUnload);
-  }, [isDirty]);
+  // Leaving by the sidebar, the back button or closing the tab. Closing the
+  // editor itself has its own question, because a new rule keeps a draft.
+  const { prompt: leavePrompt } = useDiscardPrompt(isDirty);
 
   /** Close, but never silently drop unsaved work. */
   const requestClose = useCallback(() => {
@@ -907,6 +903,7 @@ function WorkflowEditorInner({ rule, draft, onClose }: WorkflowEditorProps) {
           </Panel>
         </ReactFlow>
 
+        {leavePrompt}
         <ConfirmDialog
           open={confirmDiscard}
           onOpenChange={setConfirmDiscard}

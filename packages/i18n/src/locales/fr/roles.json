@@ -106,7 +106,8 @@
     "deployFailed": "Echec de l'envoi du panneau",
     "nameRequired": "Le nom du panneau est requis",
     "channelRequired": "Le salon est requis",
-    "maxRolesReached": "Maximum 25 roles par panneau"
+    "maxRolesReached": "Maximum 25 roles par panneau",
+    "roleRequired": "Choisissez un rôle pour chaque entrée."
   },
   "loading": "Chargement des panneaux...",
   "confirmDeletePanel": "Voulez-vous vraiment supprimer ce panneau de rôles ? Cette action est irréversible."

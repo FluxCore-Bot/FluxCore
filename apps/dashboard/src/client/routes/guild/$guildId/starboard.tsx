@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
+import { useDiscardPrompt } from "../../../shared/hooks/useDiscardPrompt";
 import { ApiError } from "../../../shared/lib/client";
 import { ChannelName } from "../../../shared/components/ChannelName";
 import { MemberName } from "../../../shared/components/MemberName";
@@ -74,17 +75,29 @@ export function StarboardPage() {
     }
   }, [settings]);
 
+  const form = {
+    enabled,
+    channelId: channelId,
+    emoji,
+    threshold,
+    selfStar,
+    ignoredChannels: ignoredChannels,
+    nsfwHandling,
+  };
+  const saved = settings && {
+    enabled: settings.enabled,
+    channelId: settings.channelId ?? null,
+    emoji: settings.emoji,
+    threshold: settings.threshold,
+    selfStar: settings.selfStar,
+    ignoredChannels: settings.ignoredChannels,
+    nsfwHandling: settings.nsfwHandling,
+  };
+  const { prompt } = useDiscardPrompt(saved !== undefined && JSON.stringify(form) !== JSON.stringify(saved));
+
   function handleSave() {
     updateSettings.mutate(
-      {
-        enabled,
-        channelId: channelId,
-        emoji,
-        threshold,
-        selfStar,
-        ignoredChannels: ignoredChannels,
-        nsfwHandling,
-      },
+      form,
       {
         onSuccess: () => toast.success(t("toast.saved")),
         onError: (err) =>
@@ -101,6 +114,7 @@ export function StarboardPage() {
 
   return (
     <div className="space-y-8">
+      {prompt}
       <PageHeader
         title={t("title")}
         subtitle={t("subtitle")}

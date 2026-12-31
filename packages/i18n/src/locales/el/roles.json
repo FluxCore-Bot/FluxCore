@@ -106,7 +106,8 @@
     "deployFailed": "Αποτυχία αποστολής πάνελ",
     "nameRequired": "Το όνομα πάνελ είναι υποχρεωτικό",
     "channelRequired": "Το κανάλι είναι υποχρεωτικό",
-    "maxRolesReached": "Μέγιστο 25 ρόλοι ανά πάνελ"
+    "maxRolesReached": "Μέγιστο 25 ρόλοι ανά πάνελ",
+    "roleRequired": "Επιλέξτε ρόλο για κάθε καταχώριση."
   },
   "loading": "Φόρτωση πάνελ...",
   "confirmDeletePanel": "Are you sure you want to delete this role panel? This action cannot be undone."

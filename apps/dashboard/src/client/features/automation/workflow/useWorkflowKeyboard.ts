@@ -95,6 +95,12 @@ export function useWorkflowKeyboard({
         onFitView();
         return;
       }
+      // The remaining keys edit the workflow itself, so they only count on the
+      // canvas. Pressed on a picker or button in the side panel, Backspace is
+      // someone correcting a choice, not deleting the step they are editing.
+      const onCanvas = !target || target === document.body || target.closest(".react-flow") !== null;
+      if (!onCanvas) return;
+
       if ((e.key === "Delete" || e.key === "Backspace") && selectedNode) {
         e.preventDefault();
         if (selectedNode.type === "action" && !isStepMode && selectedNode.index !== undefined) {

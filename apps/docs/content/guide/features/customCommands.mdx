@@ -83,7 +83,8 @@ slot.
 | Delete (bin) | Asks *Are you sure you want to delete this command? This action cannot be undone.* before removing it. |
 
 Closing the create or edit dialog after changing anything asks you to confirm
-before discarding. Nothing in the dialog is saved until you press **Create**
+before discarding, and so does leaving the page. A command must reply with
+something or change a role; otherwise saving is refused. Nothing in the dialog is saved until you press **Create**
 or **Update**.
 
 ### Trigger

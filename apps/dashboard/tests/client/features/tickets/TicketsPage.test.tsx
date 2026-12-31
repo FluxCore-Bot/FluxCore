@@ -7,6 +7,7 @@ vi.mock("react-i18next", () => {
   return { useTranslation: () => ({ t, i18n: { language: "en" } }) };
 });
 vi.mock("@tanstack/react-router", () => ({
+  useBlocker: () => ({ status: "idle" }),
   useParams: () => ({ guildId: "g1" }),
   Link: ({ children }: { children: React.ReactNode }) => <a href="/member">{children}</a>,
 }));

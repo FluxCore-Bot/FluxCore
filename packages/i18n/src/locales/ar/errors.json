@@ -19,7 +19,8 @@
     "invalidFormat": "تنسيق غير صالح لـ {{field}}",
     "tooLong": "{{field}} يتجاوز الحد الأقصى البالغ {{max}} حرفًا",
     "tooShort": "{{field}} يجب أن يكون {{min}} حرفًا على الأقل",
-    "outOfRange": "{{field}} يجب أن يكون بين {{min}} و {{max}}"
+    "outOfRange": "{{field}} يجب أن يكون بين {{min}} و {{max}}",
+    "emptyMessage": "اكتب شيئًا أولًا. لا يمكن إرسال رسالة فارغة."
   },
   "resources": {
     "notFound": "غير موجود",

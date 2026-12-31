@@ -8,7 +8,8 @@ vi.mock("react-i18next", () => ({
     t: (k: string, o?: Record<string, unknown>) => (o ? `${k}:${JSON.stringify(o)}` : k),
   }),
 }));
-vi.mock("@tanstack/react-router", () => ({ useParams: () => ({ guildId: "g1" }) }));
+vi.mock("@tanstack/react-router", () => ({
+  useBlocker: () => ({ status: "idle" }), useParams: () => ({ guildId: "g1" }) }));
 vi.mock("sonner", () => ({ toast: { success: vi.fn(), error: vi.fn() } }));
 
 // Shared shape for the seeded rows and the ones the "create" mock appends.

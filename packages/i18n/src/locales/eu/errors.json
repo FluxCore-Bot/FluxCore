@@ -19,7 +19,8 @@
     "invalidFormat": "Formatu baliogabea {{field}} eremurako",
     "tooLong": "{{field}} gehieneko luzera gainditzen du, {{max}} karaktere",
     "tooShort": "{{field}} gutxienez {{min}} karaktere izan behar ditu",
-    "outOfRange": "{{field}} {{min}} eta {{max}} artean egon behar du"
+    "outOfRange": "{{field}} {{min}} eta {{max}} artean egon behar du",
+    "emptyMessage": "Idatzi zerbait lehenbizi. Ezin da mezu hutsik bidali."
   },
   "resources": {
     "notFound": "Ez da aurkitu",

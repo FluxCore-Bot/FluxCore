@@ -2,6 +2,7 @@ import { useState, useEffect, useMemo } from "react";
 import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
+import { useDiscardPrompt } from "../../../shared/hooks/useDiscardPrompt";
 import { LoadError } from "../../../shared/components/LoadError";
 import { PageHeader } from "../../../shared/components/PageHeader";
 import { PageSkeleton } from "../../../shared/ui/skeletons";
@@ -59,6 +60,8 @@ export function PermissionsPage() {
 
   const [selectedRoleId, setSelectedRoleId] = useState<string | null>(null);
   const [showCreateDialog, setShowCreateDialog] = useState(false);
+  const [roleDirty, setRoleDirty] = useState(false);
+  const { guard, prompt } = useDiscardPrompt(roleDirty);
 
   const selectedRole = useMemo(
     () => roles?.find((r) => r.id === selectedRoleId) ?? null,
@@ -76,11 +79,12 @@ export function PermissionsPage() {
 
   return (
     <div className="space-y-8">
+      {prompt}
       <PageHeader
         title={t("title")}
         subtitle={t("subtitle")}
         actions={
-          <Button onClick={() => setShowCreateDialog(true)} size="sm">
+          <Button onClick={() => guard(() => setShowCreateDialog(true))} size="sm">
             <Icon name="add" size={16} className="me-1" />
             {t("actions.createRole")}
           </Button>
@@ -144,7 +148,10 @@ export function PermissionsPage() {
                 {roles?.map((role) => (
                   <button
                     key={role.id}
-                    onClick={() => setSelectedRoleId(role.id)}
+                    aria-pressed={selectedRoleId === role.id}
+                    onClick={() => {
+                      if (role.id !== selectedRoleId) guard(() => setSelectedRoleId(role.id));
+                    }}
                     className={`flex w-full items-center gap-2 rounded-md px-3 py-2 text-start text-sm transition-colors ${
                       selectedRoleId === role.id
                         ? "bg-surface-high text-text"
@@ -182,6 +189,7 @@ export function PermissionsPage() {
                   guildId={guildId}
                   role={selectedRole}
                   onDelete={() => setSelectedRoleId(null)}
+                  onDirtyChange={setRoleDirty}
                 />
               ) : (
                 <div className="flex h-64 items-center justify-center text-sm text-text-muted">
@@ -216,10 +224,13 @@ function RoleEditor({
   guildId,
   role,
   onDelete,
+  onDirtyChange,
 }: {
   guildId: string;
   role: DashboardRole;
   onDelete: () => void;
+  /** Lets the page ask before another role replaces this one. */
+  onDirtyChange: (dirty: boolean) => void;
 }) {
   const { t } = useTranslation("permissions");
   const updateRole = useUpdateDashboardRole(guildId);
@@ -235,6 +246,11 @@ function RoleEditor({
     color !== (role.color ?? "#a3a6ff") ||
     isDefault !== role.isDefault ||
     !setsEqual(permissions, new Set(role.permissions));
+
+  useEffect(() => {
+    onDirtyChange(dirty);
+    return () => onDirtyChange(false);
+  }, [dirty, onDirtyChange]);
 
   function handleSave() {
     updateRole.mutate(

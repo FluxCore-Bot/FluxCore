@@ -1,7 +1,8 @@
-import { useState, useMemo } from "react";
+import { useEffect, useState, useMemo } from "react";
 import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
+import { useDiscardPrompt } from "../../../shared/hooks/useDiscardPrompt";
 import { toastOutcome } from "../../../shared/lib/toastOutcome";
 import { ApiError } from "../../../shared/lib/client";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
@@ -95,6 +96,18 @@ export function RolesPage() {
   const [formMaxRoles, setFormMaxRoles] = useState("");
   const [formMinRoles, setFormMinRoles] = useState("");
 
+  const values = JSON.stringify([
+    formName, formType, formMode, formChannelId, formEmbedTitle, formEmbedDescription, formRoles, formMaxRoles,
+    formMinRoles,
+  ]);
+  const [opened, setOpened] = useState(values);
+  // Opening fills the form in the same render, so this is what it started with.
+  useEffect(() => {
+    if (dialogOpen) setOpened(values);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- only when it opens
+  }, [dialogOpen]);
+  const { guard, prompt } = useDiscardPrompt(dialogOpen && values !== opened);
+
   function resetForm() {
     setFormName("");
     setFormType("button");
@@ -161,7 +174,17 @@ export function RolesPage() {
       return;
     }
 
-    const validRoles = formRoles.filter((r) => r.roleId && r.label);
+    // An untouched row means nothing; one without its role cannot be saved.
+    const filled = formRoles.filter((r) => r.roleId || r.label.trim());
+    if (filled.some((r) => !r.roleId)) {
+      toast.error(t("toast.roleRequired"));
+      return;
+    }
+    // Members would otherwise lose the entry without a word: use the role's name.
+    const validRoles = filled.map((r) => ({
+      ...r,
+      label: (r.label.trim() || roles?.find((role) => role.id === r.roleId)?.name || r.roleId).slice(0, 80),
+    }));
 
     const embed = JSON.stringify({
       title: formEmbedTitle || undefined,
@@ -247,6 +270,7 @@ export function RolesPage() {
 
   return (
     <div className="space-y-8">
+      {prompt}
       <PageHeader
         title={t("title")}
         subtitle={t("subtitle")}
@@ -285,7 +309,10 @@ export function RolesPage() {
           <Card className="bg-surface-container p-6 glass-edge">
             <div className="mb-4 flex items-center justify-between">
               <h3 className="font-label text-lg font-semibold">{t("panelList.title")}</h3>
-              <Dialog open={dialogOpen} onOpenChange={setDialogOpen}>
+              <Dialog
+                open={dialogOpen}
+                onOpenChange={(open) => (open ? setDialogOpen(true) : guard(() => setDialogOpen(false)))}
+              >
                 <DialogTrigger asChild>
                   <Button onClick={openCreateDialog}>
                     <Icon name="add" size={16} className="me-1" />
@@ -516,7 +543,7 @@ export function RolesPage() {
                     </div>
 
                     <div className="flex justify-end gap-2">
-                      <Button variant="outline" onClick={() => setDialogOpen(false)}>
+                      <Button variant="outline" onClick={() => guard(() => setDialogOpen(false))}>
                         {t("actions.cancel")}
                       </Button>
                       <Button

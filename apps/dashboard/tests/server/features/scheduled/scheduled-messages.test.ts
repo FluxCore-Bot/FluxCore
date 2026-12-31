@@ -217,6 +217,28 @@ describe("scheduled-messages routes", () => {
       });
     });
 
+    it("refuses a message that would post nothing, when creating and editing", async () => {
+      const cookies = { session: app.signCookie("valid") };
+      const message = { type: "text", content: "   " };
+      const created = await app.inject({
+        method: "POST",
+        url: "/api/guilds/guild-1/scheduled-messages",
+        cookies,
+        payload: { channelId: "ch-1", name: "Empty", message, cronExpr: "0 9 * * *" },
+      });
+      const edited = await app.inject({
+        method: "PUT",
+        url: "/api/guilds/guild-1/scheduled-messages/1",
+        cookies,
+        payload: { message },
+      });
+      for (const res of [created, edited]) {
+        expect(res.statusCode).toBe(400);
+        expect(res.json()).toMatchObject({ errorKey: "errors:validation.emptyMessage" });
+      }
+      expect(mockCreateScheduledMessage).not.toHaveBeenCalled();
+    });
+
     it("returns 400 for invalid cron expression", async () => {
       mockValidateCronExpression.mockReturnValueOnce("Invalid cron");
 

@@ -19,7 +19,8 @@
     "invalidFormat": "Netinkamas formatas laukui {{field}}",
     "tooLong": "{{field}} virsija maksimalu {{max}} simboliu ilgi",
     "tooShort": "{{field}} turi buti bent {{min}} simboliu",
-    "outOfRange": "{{field}} turi buti tarp {{min}} ir {{max}}"
+    "outOfRange": "{{field}} turi buti tarp {{min}} ir {{max}}",
+    "emptyMessage": "Pirmiausia ką nors parašykite. Tuščios žinutės siųsti negalima."
   },
   "resources": {
     "notFound": "Nerasta",

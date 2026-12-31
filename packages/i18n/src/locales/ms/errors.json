@@ -19,7 +19,8 @@
     "invalidFormat": "Format tidak sah untuk {{field}}",
     "tooLong": "{{field}} melebihi panjang maksimum {{max}} aksara",
     "tooShort": "{{field}} mesti sekurang-kurangnya {{min}} aksara",
-    "outOfRange": "{{field}} mesti berada antara {{min}} dan {{max}}"
+    "outOfRange": "{{field}} mesti berada antara {{min}} dan {{max}}",
+    "emptyMessage": "Tulis sesuatu dahulu. Mesej kosong tidak boleh dihantar."
   },
   "resources": {
     "notFound": "Tidak dijumpai",

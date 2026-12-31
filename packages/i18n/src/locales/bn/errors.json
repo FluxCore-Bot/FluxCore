@@ -19,7 +19,8 @@
     "invalidFormat": "{{field}} এর জন্য অবৈধ ফরম্যাট",
     "tooLong": "{{field}} সর্বোচ্চ {{max}} অক্ষরের সীমা অতিক্রম করেছে",
     "tooShort": "{{field}} কমপক্ষে {{min}} অক্ষরের হতে হবে",
-    "outOfRange": "{{field}} {{min}} এবং {{max}} এর মধ্যে হতে হবে"
+    "outOfRange": "{{field}} {{min}} এবং {{max}} এর মধ্যে হতে হবে",
+    "emptyMessage": "আগে কিছু লিখুন। খালি বার্তা পাঠানো যায় না।"
   },
   "resources": {
     "notFound": "পাওয়া যায়নি",

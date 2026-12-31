@@ -19,7 +19,8 @@
     "invalidFormat": "{{field}}의 형식이 올바르지 않습니다",
     "tooLong": "{{field}}이(가) 최대 {{max}}자를 초과했습니다",
     "tooShort": "{{field}}은(는) 최소 {{min}}자 이상이어야 합니다",
-    "outOfRange": "{{field}}은(는) {{min}}에서 {{max}} 사이여야 합니다"
+    "outOfRange": "{{field}}은(는) {{min}}에서 {{max}} 사이여야 합니다",
+    "emptyMessage": "먼저 내용을 입력하세요. 빈 메시지는 보낼 수 없습니다."
   },
   "resources": {
     "notFound": "찾을 수 없습니다",
