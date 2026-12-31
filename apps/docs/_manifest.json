@@ -1,6 +1,6 @@
 {
-  "generatedFromCommit": "2f51b100ca4c4fb29eb783d9128a14ca1b201937",
-  "generatedAt": "2026-12-31T13:13:03.010Z",
+  "generatedFromCommit": "6b3f6dab762810b289c649f6ab04a832236b905b",
+  "generatedAt": "2026-12-31T13:29:08.617Z",
   "features": [
     {
       "id": "antiraid",
@@ -40,6 +40,19 @@
         "commands": [
           "actions"
         ],
+        "spec": null
+      }
+    },
+    {
+      "id": "bridge",
+      "status": "partial",
+      "audience": "developer",
+      "evidence": {
+        "system": "packages/systems/src/bridge",
+        "botFeature": null,
+        "serverFeature": null,
+        "clientRoute": null,
+        "commands": [],
         "spec": null
       }
     },
@@ -1832,6 +1845,18 @@
       "file": "apps/bot/src/events/customCommands.ts"
     },
     {
+      "name": "emojiCreate",
+      "file": "apps/bot/src/events/emojiCreate.ts"
+    },
+    {
+      "name": "emojiDelete",
+      "file": "apps/bot/src/events/emojiDelete.ts"
+    },
+    {
+      "name": "emojiUpdate",
+      "file": "apps/bot/src/events/emojiUpdate.ts"
+    },
+    {
       "name": "guildBanAdd",
       "file": "apps/bot/src/events/guildBanAdd.ts"
     },
@@ -2064,6 +2089,10 @@
     {
       "id": "antiraid",
       "dir": "packages/systems/src/antiraid"
+    },
+    {
+      "id": "bridge",
+      "dir": "packages/systems/src/bridge"
     },
     {
       "id": "customCommands",
