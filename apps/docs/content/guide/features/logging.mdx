@@ -111,7 +111,7 @@ all at the same one.
 | Category dropdown | Narrows the table to one category. **All Categories** clears it. Changing it returns you to page 1. |
 | **All members** | Narrows the table to events about one person. Search by name, or paste a user ID to find someone who has left. Changing it returns you to page 1. |
 | Entries | The number of entries matching the current filters, not the number stored. |
-| Table columns | Event, Category, Target, Details, Executor, Timestamp. Target is the member, channel or role the event is about, by name; a member's name opens their [history](/guide/features/moderation#member-history). Details shows what happened: the message that was deleted, the text before and after an edit, the roles added or removed, or the reason. Executor is who did it, where Discord says so, and an em dash otherwise. Event shows the internal name (`messageDelete`). |
+| Table columns | Event, Category, Target, Details, Executor, Timestamp. Target is the member, channel or role the event is about, by name; a member's name opens their [history](/guide/features/moderation#member-history). Details shows what happened: the message that was deleted, the text before and after an edit, the roles added or removed, or the reason. Executor is who did it, where Discord says so, and an em dash otherwise. Event shows the internal name (*Message deleted*). |
 | Clicking a row | Opens the event in a panel at the side, with everything it recorded instead of the first lines. The table stays usable, so you can click the next one or use the arrows at the top of the panel. **Esc** closes it. On narrower screens the panel covers the page. |
 | **Previous** / **Next** | Move through the results 25 rows at a time. |
 
@@ -125,22 +125,22 @@ the Event column and on the Settings tab.
 
 | Category | Recorded |
 | --- | --- |
-| Message Events | `messageDelete`, `messageUpdate`, `messageBulkDelete`, `messagePin`, `messageUnpin` |
-| Member Events | `memberJoin`, `memberLeave`, `memberBan`, `memberUnban`, `memberKick`, `memberNicknameChange`, `memberRoleChange` |
-| Voice Events | `voiceJoin`, `voiceLeave`, `voiceSwitch`, `voiceMute`, `voiceDeafen` |
-| Channel Events | `channelCreate`, `channelDelete`, `channelUpdate` |
-| Role Events | `roleCreate`, `roleDelete`, `roleUpdate` |
-| Server Events | `serverUpdate`, `emojiUpdate` |
-| Moderation Events | `modWarn`, `modKick`, `modBan`, `modTempban`, `modTimeout`, `modSoftban`, `modTempbanLiftFailed` |
+| Message Events | *Message deleted*, *Message edited*, *Messages deleted in bulk*, *Message pinned*, *Message unpinned* |
+| Member Events | *Member joined*, *Member left*, *Member banned*, *Member unbanned*, *Member kicked*, *Nickname changed*, *Member roles changed* |
+| Voice Events | *Voice channel joined*, *Voice channel left*, *Voice channel switched*, *Muted or unmuted in voice*, *Deafened or undeafened in voice* |
+| Channel Events | *Channel created*, *Channel deleted*, *Channel changed* |
+| Role Events | *Role created*, *Role deleted*, *Role changed* |
+| Server Events | *Server settings changed*, *Emoji changed* |
+| Moderation Events | *Warning given*, *Kick by a moderator*, *Ban by a moderator*, *Temporary ban by a moderator*, *Timeout by a moderator*, *Softban by a moderator*, *Temporary ban could not be lifted* |
 
 A few of these need explaining:
 
-- **`memberKick`** needs the bot to have Discord's **View Audit Log**
-  permission. Without it a kick is recorded as `memberLeave`, because that is
+- ***Member kicked*** needs the bot to have Discord's **View Audit Log**
+  permission. Without it a kick is recorded as *Member left*, because that is
   all Discord reports.
-- **`messagePin` and `messageUnpin`** are recorded only for messages the bot
+- ***Message pinned* and *Message unpinned*** are recorded only for messages the bot
   has seen since it last started.
-- **`voiceMute` and `voiceDeafen`** cover staff muting or deafening someone,
+- ***Muted or unmuted in voice* and *Deafened or undeafened in voice*** cover staff muting or deafening someone,
   not members doing it to themselves.
 - **Moderation Events** covers actions taken with the bot's commands, and the
   bot giving up on lifting an expired tempban, which is recorded even when the
@@ -153,27 +153,27 @@ Two exclusions apply without any setting of yours:
 - **Bots are skipped** for message deletions and edits, for joins and
   leaves, for nickname and role changes, and for voice moves. A bot's
   deleted message never appears in your message log, and adding or removing
-  a bot produces no `memberJoin` or `memberLeave` entry. Bulk deletions,
+  a bot produces no *Member joined* or *Member left* entry. Bulk deletions,
   bans, and unbans have no such exclusion.
 - **Edits that changed no text are skipped**, so a message gaining a link
-  preview does not produce a `messageUpdate`.
+  preview does not produce a *Message edited*.
 
 ### What the Discord embed shows
 
 | Event | The embed contains |
 | --- | --- |
-| `messageDelete` | *Message Deleted* — the author with their avatar, the channel, the author as a mention, the message text, links to any attachments, and the message ID in the footer. |
-| `messageUpdate` | *Message Edited* — the channel, the author, a **Jump to Message** link, and **Before** and **After** blocks of the text. |
-| `messageBulkDelete` | *Messages Bulk Deleted* — the channel and how many messages went. Not the messages themselves. |
-| `memberJoin` | *Member Joined* — the member, how many days ago their Discord account was created, and the server's new member count. |
-| `memberLeave` | *Member Left* — the member, the member count, and the roles they held on the way out. |
-| `memberBan` / `memberUnban` | *Member Banned* with the ban reason, or *Member Unbanned*. |
-| `memberNicknameChange` | *Nickname Changed* — **Before** and **After**, each reading *None* where there was no nickname. |
-| `memberRoleChange` | *Member Roles Updated* — the roles **Added** and **Removed**. |
-| `voiceJoin` / `voiceLeave` / `voiceSwitch` | *Voice Channel Joined*, *Left*, or *Switched* — the channel, or **From** and **To** for a switch. |
-| `channelCreate` / `channelDelete` / `channelUpdate` | *Channel Created*, *Deleted*, or *Updated* — the channel, its type, and its ID. A deleted channel is named as plain text, since there is nothing left to link to. |
-| `roleCreate` / `roleDelete` / `roleUpdate` | *Role Created*, *Deleted*, or *Updated* — the role, its colour, and its ID. |
-| `serverUpdate` | *Server Settings Updated* — a line per change among the server name, icon, verification level, and AFK channel. A change to anything else posts *Settings were updated* with no detail. |
+| *Message deleted* | *Message Deleted* — the author with their avatar, the channel, the author as a mention, the message text, links to any attachments, and the message ID in the footer. |
+| *Message edited* | *Message Edited* — the channel, the author, a **Jump to Message** link, and **Before** and **After** blocks of the text. |
+| *Messages deleted in bulk* | *Messages Bulk Deleted* — the channel and how many messages went. Not the messages themselves. |
+| *Member joined* | *Member Joined* — the member, how many days ago their Discord account was created, and the server's new member count. |
+| *Member left* | *Member Left* — the member, the member count, and the roles they held on the way out. |
+| *Member banned* / *Member unbanned* | *Member Banned* with the ban reason, or *Member Unbanned*. |
+| *Nickname changed* | *Nickname Changed* — **Before** and **After**, each reading *None* where there was no nickname. |
+| *Member roles changed* | *Member Roles Updated* — the roles **Added** and **Removed**. |
+| *Voice channel joined* / *Voice channel left* / *Voice channel switched* | *Voice Channel Joined*, *Left*, or *Switched* — the channel, or **From** and **To** for a switch. |
+| *Channel created* / *Channel deleted* / *Channel changed* | *Channel Created*, *Deleted*, or *Updated* — the channel, its type, and its ID. A deleted channel is named as plain text, since there is nothing left to link to. |
+| *Role created* / *Role deleted* / *Role changed* | *Role Created*, *Deleted*, or *Updated* — the role, its colour, and its ID. |
+| *Server settings changed* | *Server Settings Updated* — a line per change among the server name, icon, verification level, and AFK channel. A change to anything else posts *Settings were updated* with no detail. |
 
 ## Related features
 
