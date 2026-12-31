@@ -66,14 +66,19 @@ export async function executeCustomCommand(
         if ("send" in message.channel) await message.channel.send({ embeds: [embed] });
       }
     } else if (cmd.response.content) {
-      const text = replaceVariables(cmd.response.content, context);
+      // {user} puts the member's own display name in the text, so without this
+      // a member called "@everyone" could ping the whole server.
+      const reply = {
+        content: replaceVariables(cmd.response.content, context),
+        allowedMentions: { parse: [], users: [message.author.id] },
+      };
 
       if (cmd.dmResponse) {
-        await message.author.send(text).catch(() => {
+        await message.author.send(reply).catch(() => {
           // DMs may be disabled
         });
       } else {
-        if ("send" in message.channel) await message.channel.send(text);
+        if ("send" in message.channel) await message.channel.send(reply);
       }
     }
 
