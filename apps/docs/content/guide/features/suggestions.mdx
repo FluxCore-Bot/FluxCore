@@ -42,12 +42,9 @@ dashboard.
   implemented, and deleting need **Manage Suggestions**; the Settings tab
   needs **Manage Settings** to read *and* to change anything. The
   **Suggestions** entry in the guild sidebar is shown only to admins holding
-  View Suggestions. A missing permission produces an empty area rather than
-  a message saying you lack it: without Manage Settings, the Settings tab
-  shows its heading with no controls under it, the **System Status** card
-  reads *Disabled* and the **Channel** card reads *Channel Not Set* whatever
-  your server is really set to. Read those two cards as "not shown to me,"
-  never as "nothing is configured." Acting without the permission fails with
+  View Suggestions. Without Manage Settings, the
+  Settings tab reads *You don't have permission to view this.* and the **System
+  Status** and **Channel** cards show a dash. Acting without the permission fails with
   an *Insufficient permissions* message. While the permission system is off,
   every admin with Manage Server has full access to both tabs.
 
