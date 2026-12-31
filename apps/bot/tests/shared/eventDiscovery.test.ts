@@ -7,6 +7,7 @@ vi.mock("@fluxcore/config", () => ({
   config: { token: "t", clientId: "c", guildId: undefined, logLevel: "error" },
 }));
 
+import { isModuleFile } from "@fluxcore/utils";
 import { loadEvents } from "../../src/shared/handlers/eventHandler.js";
 import customCommands from "../../src/events/customCommands.js";
 
@@ -20,6 +21,10 @@ describe("event loading", () => {
     client.emit("messageCreate", { guild: null, author: { bot: true } });
     expect(execute).toHaveBeenCalledTimes(1);
   }, 20_000);
+
+  it("tells code from the type declarations a build puts beside it", () => {
+    expect(["ready.js", "ready.ts", "ready.d.ts", "ready.js.map"].filter(isModuleFile)).toEqual(["ready.js", "ready.ts"]);
+  });
 
   it("finds every event handler in the folder the loader reads", () => {
     // Custom commands were dead for months: a refactor moved their handler out

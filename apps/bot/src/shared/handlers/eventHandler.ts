@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import type { ExtendedClient } from "../client/ExtendedClient.js";
 import type { Event } from "@fluxcore/types";
-import { logger } from "@fluxcore/utils";
+import { isModuleFile, logger } from "@fluxcore/utils";
 
 export async function loadEvents(client: ExtendedClient): Promise<void> {
   const dirname = fileURLToPath(new URL(".", import.meta.url));
@@ -14,7 +14,7 @@ export async function loadEvents(client: ExtendedClient): Promise<void> {
 
   for (const entry of entries) {
     if (!entry.isFile()) continue;
-    if (!entry.name.endsWith(".ts") && !entry.name.endsWith(".js")) continue;
+    if (!isModuleFile(entry.name)) continue;
 
     const filePath = join(eventsDir, entry.name);
     const fileUrl = pathToFileURL(filePath).href;

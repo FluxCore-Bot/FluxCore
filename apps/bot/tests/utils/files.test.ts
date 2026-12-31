@@ -9,7 +9,9 @@ vi.mock("@fluxcore/config", () => ({
 }));
 
 import { getFiles } from "@fluxcore/utils";
-import { join } from "node:path";
+import { mkdtempSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { basename, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const dirname = fileURLToPath(new URL(".", import.meta.url));
@@ -34,6 +36,14 @@ describe("getFiles", () => {
     expect(files.some((f) => f.includes("general"))).toBe(true);
     expect(files.some((f) => f.includes("moderation"))).toBe(true);
     expect(files.some((f) => f.includes("utility"))).toBe(true);
+  });
+
+  it("leaves out type declarations, which a build puts beside the code", async () => {
+    const dir = mkdtempSync(join(tmpdir(), "fluxcore-files-"));
+    for (const name of ["help.js", "help.d.ts", "help.js.map", "help.d.ts.map", "ping.ts"]) {
+      writeFileSync(join(dir, name), "");
+    }
+    expect((await getFiles(dir)).map((file) => basename(file)).sort()).toEqual(["help.js", "ping.ts"]);
   });
 
   it("throws for non-existent directory", async () => {
