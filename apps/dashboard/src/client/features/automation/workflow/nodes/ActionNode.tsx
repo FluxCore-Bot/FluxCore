@@ -77,12 +77,6 @@ function ActionNodeComponent({ data, selected }: NodeProps) {
             {t("nodes.action", { index: index + 1 })}
           </span>
           <ValidationBadge state={validationState} />
-          {validationState === "error" && (
-            <Icon name="error" size={14} className="ms-auto text-danger" />
-          )}
-          {validationState === "warning" && (
-            <Icon name="warning" size={14} className="ms-auto text-warning" />
-          )}
           {!isConfigured && !validationState && (
             <Hint text={t("workflow.status.notConfigured")}><span
               role="img"

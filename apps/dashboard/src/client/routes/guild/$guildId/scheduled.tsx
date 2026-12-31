@@ -43,7 +43,7 @@ export function ScheduledMessagesPage() {
   const [editing, setEditing] = useState<ScheduledMessage | "new" | null>(null);
   const [deleting, setDeleting] = useState<ScheduledMessage | null>(null);
 
-  if (!data && page === 1) return <PageSkeleton stats={0} tabs={false} />;
+  if (!data && page === 1) return <PageSkeleton tabs={false} />;
 
   const failed = (key: string) => (err: Error) => toast.error(err instanceof ApiError ? err.message : t(key));
   const messages = data?.messages ?? [];

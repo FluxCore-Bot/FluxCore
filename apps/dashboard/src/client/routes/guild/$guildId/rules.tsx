@@ -1,7 +1,6 @@
 import { useState, useMemo, useEffect } from "react";
 import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
-import type { TFunction } from "i18next";
 import {
   useRules,
   useCreateRule,
@@ -11,13 +10,16 @@ import {
 } from "../../../features/automation/hooks/useRules";
 import { useConstants } from "../../../shared/hooks/useConstants";
 import { useAnalytics } from "../../../features/overview/hooks/useAnalytics";
-import { Zap, ToggleRight, BarChart3, Target } from "lucide-react";
 import { toast } from "sonner";
 import { RuleList } from "../../../features/automation/components/RuleList";
+import { TemplateGallery } from "../../../features/automation/components/TemplateGallery";
+import type { RuleTemplate } from "../../../features/automation/lib/templates";
 import { WorkflowEditor, type RuleDraft } from "../../../features/automation/workflow/WorkflowEditor";
+import { usePermissions } from "../../../features/permissions/hooks/usePermissions";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
+import { EmptyState } from "../../../shared/components/EmptyState";
 import { PageHeader } from "../../../shared/components/PageHeader";
-import { StatsCard } from "../../../shared/components/StatsCard";
+import { StatLine } from "../../../shared/components/StatLine";
 import { PageSkeleton } from "../../../shared/ui/skeletons";
 import { Icon } from "../../../shared/components/Icon";
 import { Button } from "../../../shared/ui/button";
@@ -29,110 +31,19 @@ import {
   SelectTrigger,
   SelectValue,
 } from "../../../shared/ui/select";
+import { Sheet } from "../../../shared/ui/sheet";
+import { formatNumber } from "../../../shared/lib/format";
 import type { ActionRule } from "../../../shared/lib/schemas";
 import { useAutomationLabels } from "../../../features/automation/lib/labels";
 
-// ── Preset templates ──────────────────────────────────────────────────
-
-interface RuleTemplate {
-  icon: string;
-  labelKey: string;
-  descriptionKey: string;
-  color: string;
-  /** Builds the draft with translated, user-facing default name/message values. */
-  buildDraft: (t: TFunction) => RuleDraft;
-}
-
-const RULE_TEMPLATES: RuleTemplate[] = [
-  {
-    icon: "waving_hand",
-    labelKey: "templates.welcomeMessage",
-    descriptionKey: "templates.welcomeMessageDesc",
-    color: "text-secondary",
-    buildDraft: (t) => ({
-      name: t("templates.welcomeMessageName"),
-      eventType: "memberJoin",
-      actions: [{ type: "sendMessage", message: t("templates.welcomeMessageDefault") }],
-      conditions: {},
-      priority: 0,
-      enabled: true,
-    }),
-  },
-  {
-    icon: "shield_person",
-    labelKey: "templates.autoRole",
-    descriptionKey: "templates.autoRoleDesc",
-    color: "text-accent",
-    buildDraft: (t) => ({
-      name: t("templates.autoRoleName"),
-      eventType: "memberJoin",
-      actions: [{ type: "addRole" }],
-      conditions: {},
-      priority: 0,
-      enabled: true,
-    }),
-  },
-  {
-    icon: "delete_sweep",
-    labelKey: "templates.logDeleted",
-    descriptionKey: "templates.logDeletedDesc",
-    color: "text-warning",
-    buildDraft: (t) => ({
-      name: t("templates.logDeletedName"),
-      eventType: "messageDeleted",
-      actions: [{ type: "logToChannel" }],
-      conditions: {},
-      priority: 0,
-      enabled: true,
-    }),
-  },
-  {
-    icon: "rocket_launch",
-    labelKey: "templates.boostThankYou",
-    descriptionKey: "templates.boostThankYouDesc",
-    color: "text-tertiary",
-    buildDraft: (t) => ({
-      name: t("templates.boostThankYouName"),
-      eventType: "boostStart",
-      actions: [{ type: "sendDM", message: t("templates.boostThankYouDefault") }],
-      conditions: {},
-      priority: 0,
-      enabled: true,
-    }),
-  },
-  {
-    icon: "gavel",
-    labelKey: "templates.banLogger",
-    descriptionKey: "templates.banLoggerDesc",
-    color: "text-danger",
-    buildDraft: (t) => ({
-      name: t("templates.banLoggerName"),
-      eventType: "memberBanned",
-      actions: [{ type: "logToChannel" }],
-      conditions: {},
-      priority: 0,
-      enabled: true,
-    }),
-  },
-  {
-    icon: "forum",
-    labelKey: "templates.autoThread",
-    descriptionKey: "templates.autoThreadDesc",
-    color: "text-secondary",
-    buildDraft: (t) => ({
-      name: t("templates.autoThreadName"),
-      eventType: "messageCreated",
-      actions: [{ type: "createThread", threadName: t("templates.autoThreadDefault") }],
-      conditions: {},
-      priority: 0,
-      enabled: true,
-    }),
-  },
-];
-
-// ── Sort / Filter helpers ─────────────────────────────────────────────
-
 type SortOption = "priority" | "name" | "recent" | "status";
+
+const SORTS: { value: SortOption; label: string }[] = [
+  { value: "priority", label: "filter.priority" },
+  { value: "name", label: "filter.name" },
+  { value: "recent", label: "filter.lastFired" },
+  { value: "status", label: "filter.status" },
+];
 
 function sortRules(rules: ActionRule[], sort: SortOption): ActionRule[] {
   return [...rules].sort((a, b) => {
@@ -154,11 +65,13 @@ function sortRules(rules: ActionRule[], sort: SortOption): ActionRule[] {
   });
 }
 
-// ── Component ─────────────────────────────────────────────────────────
-
 export function RulesPage() {
-  const { t } = useTranslation("rules");
+  const { t } = useTranslation(["rules", "common"]);
   const { guildId } = useParams({ from: "/guild/$guildId" });
+  const { can } = usePermissions(guildId);
+  const canManage = can("actions.rules.manage");
+  // Changing several rules at once is a permission of its own.
+  const canBulk = can("actions.rules.execute");
   const { data: rules = [], isLoading } = useRules(guildId);
   const { data: constants } = useConstants();
   const labels = useAutomationLabels(constants);
@@ -175,17 +88,12 @@ export function RulesPage() {
   const [deleteTarget, setDeleteTarget] = useState<ActionRule | null>(null);
   const [selectedRuleIds, setSelectedRuleIds] = useState<Set<number>>(new Set());
   const [bulkDeleteConfirm, setBulkDeleteConfirm] = useState(false);
-  // The template gallery used to render only while `rules.length === 0`, so a
-  // user with one existing rule could never see the presets again.
   const [showTemplates, setShowTemplates] = useState(false);
 
-  // Filters
   const [search, setSearch] = useState("");
   const [eventFilter, setEventFilter] = useState<string>("all");
   const [statusFilter, setStatusFilter] = useState<string>("all");
   const [sortBy, setSortBy] = useState<SortOption>("priority");
-
-  // ── Filtered + sorted rules (must be before early return) ──
 
   const filteredRules = useMemo(() => {
     let result = rules;
@@ -226,18 +134,15 @@ export function RulesPage() {
     }
   }, [eventFilter, usedEventTypes]);
 
-  if (isLoading) return <PageSkeleton tabs={false} content="cards" />;
+  if (isLoading) return <PageSkeleton tabs={false} />;
 
-  // ── Handlers ──
+  // Never act on a rule that a filter has hidden since it was ticked.
+  const selectedIds = filteredRules.filter((rule) => selectedRuleIds.has(rule.id)).map((rule) => rule.id);
 
   const handleEdit = (rule: ActionRule) => {
     setEditingRule(rule);
     setEditorDraft(undefined);
     setShowEditor(true);
-  };
-
-  const handleDelete = (rule: ActionRule) => {
-    setDeleteTarget(rule);
   };
 
   const confirmDelete = async () => {
@@ -262,7 +167,7 @@ export function RulesPage() {
                 enabled: removed.enabled,
               })
               .then(() => toast.success(t("toast.ruleRestored")))
-              .catch(() => toast.error(t("toast.deleteFailed")));
+              .catch(() => toast.error(t("editor.genericError")));
           },
         },
       });
@@ -315,10 +220,10 @@ export function RulesPage() {
   const handleBulkEnable = async () => {
     try {
       await bulkAction.mutateAsync({
-        ruleIds: Array.from(selectedRuleIds),
+        ruleIds: selectedIds,
         action: "enable",
       });
-      toast.success(t("toast.bulkEnabled", { count: selectedRuleIds.size }));
+      toast.success(t("toast.bulkEnabled", { count: selectedIds.length }));
       setSelectedRuleIds(new Set());
     } catch {
       toast.error(t("toast.bulkEnableFailed"));
@@ -328,10 +233,10 @@ export function RulesPage() {
   const handleBulkDisable = async () => {
     try {
       await bulkAction.mutateAsync({
-        ruleIds: Array.from(selectedRuleIds),
+        ruleIds: selectedIds,
         action: "disable",
       });
-      toast.success(t("toast.bulkDisabled", { count: selectedRuleIds.size }));
+      toast.success(t("toast.bulkDisabled", { count: selectedIds.length }));
       setSelectedRuleIds(new Set());
     } catch {
       toast.error(t("toast.bulkDisableFailed"));
@@ -341,10 +246,10 @@ export function RulesPage() {
   const confirmBulkDelete = async () => {
     try {
       await bulkAction.mutateAsync({
-        ruleIds: Array.from(selectedRuleIds),
+        ruleIds: selectedIds,
         action: "delete",
       });
-      toast.success(t("toast.bulkDeleted", { count: selectedRuleIds.size }));
+      toast.success(t("toast.bulkDeleted", { count: selectedIds.length }));
       setSelectedRuleIds(new Set());
     } catch {
       toast.error(t("toast.bulkDeleteFailed"));
@@ -365,9 +270,20 @@ export function RulesPage() {
     setShowEditor(true);
   };
 
-  const activeRules = rules.filter((r) => r.enabled).length;
-  const executions7d = analytics?.summary.totalExecutions ?? "\u2014";
-  const successRate = analytics?.summary.successRate;
+  if (showEditor) {
+    return (
+      <WorkflowEditor rule={editingRule} draft={editorDraft} readOnly={!canManage} onClose={handleCloseEditor} />
+    );
+  }
+
+  const successRate = analytics?.summary.totalExecutions ? analytics.summary.successRate : undefined;
+  const filtering = search !== "" || eventFilter !== "all" || statusFilter !== "all";
+  const create = canManage && (
+    <Button onClick={() => setShowEditor(true)}>
+      <Icon name="add" size={16} />
+      {t("createRule")}
+    </Button>
+  );
 
   return (
     <div className="space-y-6">
@@ -375,56 +291,44 @@ export function RulesPage() {
         title={t("title")}
         subtitle={t("subtitle")}
         actions={
-          <div className="flex items-center gap-3">
-            {!showEditor && rules.length > 0 && (
-              <Button variant="ghost" onClick={() => setShowTemplates((v) => !v)}>
-                <Icon name="auto_awesome" /> {t("templates.browse")}
+          <>
+            {canManage && rules.length > 0 && (
+              <Button variant="outline" onClick={() => setShowTemplates(true)}>
+                {t("templates.browse")}
               </Button>
             )}
-            {!showEditor && (
-              <Button onClick={() => setShowEditor(true)}>
-                <Icon name="add" /> {t("createRule")}
-              </Button>
-            )}
-          </div>
+            {create}
+          </>
         }
       />
 
-      {!showEditor && (
-        <>
-          {/* Stats row */}
-          <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
-            <StatsCard label={t("stats.totalRules")} value={rules.length} icon={Zap} accent="primary" />
-            <StatsCard
-              label={t("stats.active")}
-              value={activeRules}
-              icon={ToggleRight}
-              accent="success"
-            />
-            <StatsCard
-              label={t("stats.executions7d")}
-              value={executions7d}
-              icon={BarChart3}
-              accent="secondary"
-            />
-            <StatsCard
-              label={t("stats.successRate")}
-              value={rules.length > 0 && successRate !== undefined ? `${Math.round(successRate)}%` : "\u2014"}
-              icon={Target}
-              accent={successRate === undefined ? "neutral" : successRate >= 90 ? "success" : "warning"}
-            />
-          </div>
+      {rules.length === 0 ? (
+        <div className="space-y-4">
+          <EmptyState icon="bolt" title={t("empty.title")} description={canManage ? t("empty.description") : undefined} />
+          {canManage && <TemplateGallery columns onPick={handleUseTemplate} />}
+        </div>
+      ) : (
+        <div className="space-y-4">
+          <StatLine
+            stats={[
+              { label: t("stats.totalRules"), value: rules.length },
+              { label: t("stats.active"), value: rules.filter((rule) => rule.enabled).length },
+              {
+                label: t("stats.executions7d"),
+                value: analytics ? formatNumber(analytics.summary.totalExecutions) : "\u2014",
+              },
+              { label: t("stats.successRate"), value: successRate === undefined ? "\u2014" : `${successRate}%` },
+            ]}
+          />
 
-          {/* Search / Filter bar */}
-          <div className="flex flex-wrap items-center gap-3">
-            <div className="relative w-full sm:flex-1 sm:min-w-50">
+          <div className="flex flex-wrap items-center gap-2">
+            <div className="relative w-full sm:w-64">
               <Icon
                 name="search"
                 size={16}
-                className="absolute start-3 top-1/2 -translate-y-1/2 text-text-muted"
+                className="absolute inset-s-3 top-1/2 -translate-y-1/2 text-text-muted"
               />
               <Input
-                type="text"
                 aria-label={t("filter.searchPlaceholder")}
                 placeholder={t("filter.searchPlaceholder")}
                 value={search}
@@ -432,24 +336,22 @@ export function RulesPage() {
                 className="ps-9"
               />
             </div>
-
             <Select value={eventFilter} onValueChange={setEventFilter}>
               <SelectTrigger aria-label={t("filter.eventType")} className="w-full sm:w-44">
-                <SelectValue placeholder={t("filter.eventType")} />
+                <SelectValue />
               </SelectTrigger>
               <SelectContent>
                 <SelectItem value="all">{t("filter.allEvents")}</SelectItem>
-                {usedEventTypes.map((et) => (
-                  <SelectItem key={et} value={et}>
-                    {labels.eventLabel(et)}
+                {usedEventTypes.map((eventType) => (
+                  <SelectItem key={eventType} value={eventType}>
+                    {labels.eventLabel(eventType)}
                   </SelectItem>
                 ))}
               </SelectContent>
             </Select>
-
             <Select value={statusFilter} onValueChange={setStatusFilter}>
-              <SelectTrigger aria-label={t("filter.status")} className="w-[calc(50%-6px)] sm:w-36">
-                <SelectValue placeholder={t("filter.status")} />
+              <SelectTrigger aria-label={t("filter.status")} className="w-[calc(50%-4px)] sm:w-36">
+                <SelectValue />
               </SelectTrigger>
               <SelectContent>
                 <SelectItem value="all">{t("filter.allStatus")}</SelectItem>
@@ -457,20 +359,24 @@ export function RulesPage() {
                 <SelectItem value="disabled">{t("filter.disabled")}</SelectItem>
               </SelectContent>
             </Select>
-
-            <Select value={sortBy} onValueChange={(v) => setSortBy(v as SortOption)}>
-              <SelectTrigger aria-label={t("filter.sortBy")} className="w-[calc(50%-6px)] sm:w-40">
-                <SelectValue placeholder={t("filter.sortBy")} />
+            <Select
+              value={sortBy}
+              onValueChange={(value) => setSortBy(SORTS.find((sort) => sort.value === value)?.value ?? sortBy)}
+            >
+              <SelectTrigger aria-label={t("filter.sortBy")} className="w-[calc(50%-4px)] sm:w-44">
+                <span className="truncate">
+                  <span className="text-text-muted">{t("filter.sortBy")}:</span> <SelectValue />
+                </span>
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="priority">{t("filter.priority")}</SelectItem>
-                <SelectItem value="name">{t("filter.name")}</SelectItem>
-                <SelectItem value="recent">{t("filter.lastFired")}</SelectItem>
-                <SelectItem value="status">{t("filter.status")}</SelectItem>
+                {SORTS.map((sort) => (
+                  <SelectItem key={sort.value} value={sort.value}>
+                    {t(sort.label)}
+                  </SelectItem>
+                ))}
               </SelectContent>
             </Select>
-
-            {(search || eventFilter !== "all" || statusFilter !== "all") && (
+            {filtering && (
               <Button
                 variant="ghost"
                 size="sm"
@@ -479,141 +385,78 @@ export function RulesPage() {
                   setEventFilter("all");
                   setStatusFilter("all");
                 }}
-                className="text-text-muted"
               >
-                <Icon name="close" size={14} />
                 {t("filter.clear")}
               </Button>
             )}
+            {filtering && (
+              <p role="status" className="text-sm text-text-muted sm:ms-auto">
+                {t("filter.showing", { filtered: filteredRules.length, total: rules.length })}
+              </p>
+            )}
           </div>
 
-          {/* Filter results badge */}
-          {filteredRules.length !== rules.length && rules.length > 0 && (
-            <p className="text-xs text-text-muted">
-              {t("filter.showing", { filtered: filteredRules.length, total: rules.length })}
-            </p>
-          )}
-        </>
-      )}
-
-      {/* Bulk action bar */}
-      {!showEditor && selectedRuleIds.size > 0 && (
-        <div className="flex flex-col gap-2 rounded-lg border border-accent/30 bg-accent/5 px-4 py-2.5 sm:flex-row sm:items-center sm:gap-3">
-          <span className="text-sm font-medium">
-            {t("bulk.selected", { count: selectedRuleIds.size })}
-          </span>
-          <div className="flex flex-wrap gap-2 sm:ms-auto">
-            <Button variant="ghost" size="sm" onClick={handleBulkEnable}>
-              <Icon name="check_circle" size={16} />
-              {t("bulk.enable")}
-            </Button>
-            <Button variant="ghost" size="sm" onClick={handleBulkDisable}>
-              <Icon name="cancel" size={16} />
-              {t("bulk.disable")}
-            </Button>
-            <Button
-              variant="ghost"
-              size="sm"
-              className="text-danger hover:text-danger"
-              onClick={() => setBulkDeleteConfirm(true)}
-            >
-              <Icon name="delete" size={16} />
-              {t("bulk.delete")}
-            </Button>
-            <Button
-              variant="ghost"
-              size="sm"
-              onClick={() => setSelectedRuleIds(new Set())}
-            >
-              {t("bulk.clear")}
-            </Button>
-          </div>
-        </div>
-      )}
-
-      {showEditor ? (
-        <WorkflowEditor rule={editingRule} draft={editorDraft} onClose={handleCloseEditor} />
-      ) : rules.length === 0 || showTemplates ? (
-        /* ── Template gallery (empty state) ── */
-        <div className="rounded-lg bg-surface-container p-8 glass-edge">
-          <div className="mb-6 text-center">
-            <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-accent/10">
-              <Icon name="bolt" size={24} className="text-accent" />
-            </div>
-            <h3 className="text-lg font-semibold">{t("empty.title")}</h3>
-            <p className="mt-1 text-sm text-text-muted">
-              {t("empty.description")}
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {RULE_TEMPLATES.map((template) => (
-              <button
-                key={template.labelKey}
-                onClick={() => handleUseTemplate(template)}
-                className="group flex items-start gap-3 rounded-lg border border-border bg-surface-lowest p-4 text-start transition-all hover:border-accent/40 hover:bg-surface-high/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          {selectedIds.length > 0 && (
+            <div className="flex flex-wrap items-center gap-2 rounded-lg bg-surface-high px-4 py-2 glass-edge">
+              <span role="status" className="me-auto text-sm font-medium">
+                {t("bulk.selected", { count: selectedIds.length })}
+              </span>
+              <Button variant="ghost" size="sm" onClick={handleBulkEnable} disabled={bulkAction.isPending}>
+                {t("bulk.enable")}
+              </Button>
+              <Button variant="ghost" size="sm" onClick={handleBulkDisable} disabled={bulkAction.isPending}>
+                {t("bulk.disable")}
+              </Button>
+              <Button
+                variant="ghost"
+                size="sm"
+                className="text-danger hover:text-danger"
+                onClick={() => setBulkDeleteConfirm(true)}
+                disabled={bulkAction.isPending}
               >
-                <div className={`mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-surface-high ${template.color}`}>
-                  <Icon name={template.icon} size={20} />
-                </div>
-                <div className="min-w-0">
-                  <p className="text-sm font-medium text-text group-hover:text-accent transition-colors">
-                    {t(template.labelKey)}
-                  </p>
-                  <p className="mt-0.5 text-xs leading-relaxed text-text-muted">
-                    {t(template.descriptionKey)}
-                  </p>
-                </div>
-              </button>
-            ))}
-          </div>
+                {t("bulk.delete")}
+              </Button>
+              <Button variant="ghost" size="sm" onClick={() => setSelectedRuleIds(new Set())}>
+                {t("bulk.clear")}
+              </Button>
+            </div>
+          )}
 
-          <div className="mt-6 flex justify-center">
-            <Button variant="ghost" onClick={() => setShowEditor(true)} className="gap-2">
-              <Icon name="add" size={16} />
-              {t("empty.createFromScratch")}
-            </Button>
-          </div>
+          {filteredRules.length === 0 ? (
+            <EmptyState icon="search_off" title={t("noResults.title")} description={t("noResults.description")} />
+          ) : (
+            <RuleList
+              rules={filteredRules}
+              constants={constants}
+              canManage={canManage}
+              onEdit={handleEdit}
+              onDelete={setDeleteTarget}
+              onToggle={handleToggle}
+              onDuplicate={handleDuplicate}
+              selectedIds={canBulk ? selectedRuleIds : undefined}
+              onSelectionChange={setSelectedRuleIds}
+            />
+          )}
         </div>
-      ) : filteredRules.length === 0 ? (
-        /* No results from filter */
-        <div className="flex flex-col items-center justify-center rounded-lg bg-surface-container p-12 text-center glass-edge">
-          <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-surface-high">
-            <Icon name="search_off" size={24} className="text-text-muted" />
-          </div>
-          <h3 className="text-lg font-semibold">{t("noResults.title")}</h3>
-          <p className="mt-1 max-w-sm text-sm text-text-muted">
-            {t("noResults.description")}
-          </p>
-        </div>
-      ) : (
-        <RuleList
-          rules={filteredRules}
-          constants={constants}
-          onEdit={handleEdit}
-          onDelete={handleDelete}
-          onToggle={handleToggle}
-          onDuplicate={handleDuplicate}
-          selectedIds={selectedRuleIds}
-          onSelectionChange={setSelectedRuleIds}
-        />
       )}
 
+      <Sheet open={showTemplates} modal onClose={() => setShowTemplates(false)} title={t("templates.browse")}>
+        <TemplateGallery onPick={handleUseTemplate} />
+      </Sheet>
       <ConfirmDialog
-        open={!!deleteTarget}
-        onOpenChange={(open) => !open && setDeleteTarget(null)}
+        open={deleteTarget !== null}
+        onOpenChange={(open) => { if (!open) setDeleteTarget(null); }}
         title={t("deleteDialog.title")}
         description={t("deleteDialog.description", { name: deleteTarget?.name })}
         onConfirm={confirmDelete}
         confirmLabel={t("deleteDialog.confirm")}
         destructive
       />
-
       <ConfirmDialog
         open={bulkDeleteConfirm}
-        onOpenChange={(open) => !open && setBulkDeleteConfirm(false)}
+        onOpenChange={setBulkDeleteConfirm}
         title={t("bulkDeleteDialog.title")}
-        description={t("bulkDeleteDialog.description", { count: selectedRuleIds.size })}
+        description={t("bulkDeleteDialog.description", { count: selectedIds.length })}
         onConfirm={confirmBulkDelete}
         confirmLabel={t("bulkDeleteDialog.confirm")}
         destructive

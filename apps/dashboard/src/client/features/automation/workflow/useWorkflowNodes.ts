@@ -14,7 +14,6 @@ interface WorkflowNodesInput {
   steps?: RuleStep[];
   entryStepId?: string;
   constants?: Constants;
-  maxActions?: number;
   selectedNodeId?: string | null;
   onAddAction?: () => void;
   validationIssues?: ValidationIssue[];
@@ -442,7 +441,6 @@ export function useWorkflowNodes(input: WorkflowNodesInput) {
     input.steps,
     input.entryStepId,
     input.constants,
-    input.maxActions,
     input.selectedNodeId,
     input.onAddAction,
     input.validationIssues,

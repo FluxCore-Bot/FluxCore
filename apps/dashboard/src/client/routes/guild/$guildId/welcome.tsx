@@ -70,7 +70,7 @@ export function WelcomePage() {
     },
   );
 
-  if (!config || !draft) return <PageSkeleton stats={0} tabCount={4} content="form" />;
+  if (!config || !draft) return <PageSkeleton tabCount={4} content="form" />;
 
   const save = () =>
     updateConfig.mutate(draft, {

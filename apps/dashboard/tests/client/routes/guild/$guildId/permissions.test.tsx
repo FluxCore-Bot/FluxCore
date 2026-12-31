@@ -276,6 +276,12 @@ function renderPage() {
   );
 }
 
+function renderMembers() {
+  renderPage();
+  // Radix switches tabs on mouse down.
+  fireEvent.mouseDown(screen.getByRole("tab", { name: /roleEditor\.membersSection\.title/ }));
+}
+
 const REGISTRY = [
   {
     key: "tickets",
@@ -426,7 +432,7 @@ describe("PermissionsPage — lookups warning and admission note", () => {
 });
 
 describe("PermissionsPage — an unknown setting never asserts a security posture", () => {
-  it("renders neither the status card nor the disabled banner while the setting is unknown", async () => {
+  it("says nothing about the system while the setting is unknown", async () => {
     permissionsState.box = { isOwner: false, isLoading: false, permissions: ["dashboard.roles.view"] };
     settingsState.box = { data: undefined, isLoading: false, isError: true };
     roleState.box = { ...ROLE_BASE, permissions: [] };
@@ -435,10 +441,10 @@ describe("PermissionsPage — an unknown setting never asserts a security postur
 
     await screen.findByText("permissions:permissionCategories.tickets");
     expect(screen.queryByText("permissionSystem.title")).not.toBeInTheDocument();
-    expect(screen.queryByText("warning.disabled")).not.toBeInTheDocument();
+    expect(screen.queryByText("permissionSystem.inactive")).not.toBeInTheDocument();
   });
 
-  it("renders the status card and disabled banner once the setting is known", async () => {
+  it("says that the system is off once the setting is known", async () => {
     permissionsState.box = { isOwner: true, isLoading: false, permissions: ["*"] };
     settingsState.box = {
       data: { guildId: "g1", auditRetentionDays: 30, requirePermissions: false },
@@ -450,7 +456,7 @@ describe("PermissionsPage — an unknown setting never asserts a security postur
     renderPage();
 
     expect(await screen.findByText("permissionSystem.title")).toBeInTheDocument();
-    expect(screen.getByText("warning.disabled")).toBeInTheDocument();
+    expect(screen.getByText("permissionSystem.inactive")).toBeInTheDocument();
   });
 });
 
@@ -546,7 +552,7 @@ function moduleSelectAllCheckbox(moduleLabelKey: string): HTMLElement {
 
 describe("PermissionsPage — RoleEditor disables permissions the current user cannot grant", () => {
   it("enables checkboxes within the caller's own grant and disables the rest, with a delegated (non-owner) caller", async () => {
-    permissionsState.box = { isOwner: false, isLoading: false, permissions: ["tickets.*"] };
+    permissionsState.box = { isOwner: false, isLoading: false, permissions: ["dashboard.roles.manage", "tickets.*"] };
     settingsState.box = {
       data: { guildId: "g1", auditRetentionDays: 30, requirePermissions: true },
       isLoading: false,
@@ -578,7 +584,7 @@ describe("PermissionsPage — RoleEditor disables permissions the current user c
   });
 
   it("disables the module select-all checkbox for a module the delegated caller cannot grant the wildcard for, and enables it for one they can", async () => {
-    permissionsState.box = { isOwner: false, isLoading: false, permissions: ["tickets.*"] };
+    permissionsState.box = { isOwner: false, isLoading: false, permissions: ["dashboard.roles.manage", "tickets.*"] };
     settingsState.box = {
       data: { guildId: "g1", auditRetentionDays: 30, requirePermissions: true },
       isLoading: false,
@@ -628,7 +634,7 @@ describe("PermissionsPage — RoleEditor disables permissions the current user c
     // The role already holds the tickets.* wildcard, and the caller holds it
     // too — this is the "already fully granted" case. hasWildcard is true, so
     // the click would REMOVE the wildcard, not add it; that must stay enabled.
-    permissionsState.box = { isOwner: false, isLoading: false, permissions: ["tickets.*"] };
+    permissionsState.box = { isOwner: false, isLoading: false, permissions: ["dashboard.roles.manage", "tickets.*"] };
     settingsState.box = {
       data: { guildId: "g1", auditRetentionDays: 30, requirePermissions: true },
       isLoading: false,
@@ -676,7 +682,7 @@ describe("PermissionsPage — role member assignment", () => {
       isLoading: false,
       isError: false,
     };
-    renderPage();
+    renderMembers();
 
     expect(await screen.findByTestId("role-members-list")).toBeInTheDocument();
     expect(screen.getByText("Alice")).toBeInTheDocument();
@@ -694,7 +700,7 @@ describe("PermissionsPage — role member assignment", () => {
       isLoading: false,
       isError: false,
     };
-    renderPage();
+    renderMembers();
 
     expect(await screen.findByText("Alice")).toBeInTheDocument();
     const expectedDate = formatDate("2026-01-05T00:00:00.000Z");
@@ -707,7 +713,7 @@ describe("PermissionsPage — role member assignment", () => {
 
   it("shows a skeleton while members are loading, with no empty/error/list rendered", async () => {
     roleMembersState.box = { data: undefined, isLoading: true, isError: false };
-    renderPage();
+    renderMembers();
 
     expect(await screen.findByTestId("role-members-loading")).toBeInTheDocument();
     expect(screen.queryByTestId("role-members-empty")).not.toBeInTheDocument();
@@ -717,7 +723,7 @@ describe("PermissionsPage — role member assignment", () => {
 
   it("shows an explicit empty state, distinct from the error state, when the role has no members", async () => {
     roleMembersState.box = { data: [], isLoading: false, isError: false };
-    renderPage();
+    renderMembers();
 
     const empty = await screen.findByTestId("role-members-empty");
     expect(empty).toBeInTheDocument();
@@ -727,7 +733,7 @@ describe("PermissionsPage — role member assignment", () => {
 
   it("shows an error state, not the empty state, when the member fetch fails", async () => {
     roleMembersState.box = { data: undefined, isLoading: false, isError: true };
-    renderPage();
+    renderMembers();
 
     const error = await screen.findByTestId("role-members-error");
     expect(error).toBeInTheDocument();
@@ -737,7 +743,7 @@ describe("PermissionsPage — role member assignment", () => {
 
   it("calls the assign mutation with the selected role and user id when a member is picked", async () => {
     const user = userEvent.setup();
-    renderPage();
+    renderMembers();
 
     await user.click(await addMemberButton());
     await user.click(await screen.findByText("Alice"));
@@ -754,7 +760,7 @@ describe("PermissionsPage — role member assignment", () => {
       isError: false,
     };
     const user = userEvent.setup();
-    renderPage();
+    renderMembers();
     await screen.findByText("Alice");
 
     const removeButton = screen.getByRole("button", {
@@ -772,7 +778,7 @@ describe("PermissionsPage — role member assignment", () => {
       isError: false,
     };
     const user = userEvent.setup();
-    renderPage();
+    renderMembers();
     await screen.findByText("Alice");
 
     const removeButton = screen.getByRole("button", {
@@ -796,9 +802,9 @@ describe("PermissionsPage — role member assignment", () => {
   });
 
   it("disables the add control for a delegated caller who cannot grant every permission the role holds", async () => {
-    permissionsState.box = { isOwner: false, isLoading: false, permissions: ["tickets.list.view"] };
+    permissionsState.box = { isOwner: false, isLoading: false, permissions: ["dashboard.roles.manage", "tickets.list.view"] };
     roleState.box = { ...ROLE_BASE, permissions: ["moderation.cases.view"] };
-    renderPage();
+    renderMembers();
 
     expect(await addMemberButton()).toBeDisabled();
   });
@@ -806,15 +812,15 @@ describe("PermissionsPage — role member assignment", () => {
   it("does not disable the add control for the owner, regardless of their own resolved permissions", async () => {
     permissionsState.box = { isOwner: true, isLoading: false, permissions: [] };
     roleState.box = { ...ROLE_BASE, permissions: ["moderation.cases.view"] };
-    renderPage();
+    renderMembers();
 
     expect(await addMemberButton()).not.toBeDisabled();
   });
 
   it("does not disable the add control for a delegated caller who holds every permission the role grants", async () => {
-    permissionsState.box = { isOwner: false, isLoading: false, permissions: ["tickets.*"] };
+    permissionsState.box = { isOwner: false, isLoading: false, permissions: ["dashboard.roles.manage", "tickets.*"] };
     roleState.box = { ...ROLE_BASE, permissions: ["tickets.list.view"] };
-    renderPage();
+    renderMembers();
 
     expect(await addMemberButton()).not.toBeDisabled();
   });
@@ -825,10 +831,10 @@ describe("PermissionsPage — role member assignment", () => {
     // hard reload / deep link can render with currentUser still unknown.
     // Excluding self from *results* is not enough on its own in that window
     // — the control itself must fail closed rather than assume ownership.
-    permissionsState.box = { isOwner: false, isLoading: false, permissions: ["tickets.*"] };
+    permissionsState.box = { isOwner: false, isLoading: false, permissions: ["dashboard.roles.manage", "tickets.*"] };
     roleState.box = { ...ROLE_BASE, permissions: ["tickets.list.view"] };
     authState.box = { data: null, isLoading: true };
-    renderPage();
+    renderMembers();
 
     expect(await addMemberButton()).toBeDisabled();
   });
@@ -836,7 +842,7 @@ describe("PermissionsPage — role member assignment", () => {
   it("does not disable the add control for the owner while identity is still loading, since ownership alone clears the server's self-assign check", async () => {
     permissionsState.box = { isOwner: true, isLoading: false, permissions: [] };
     authState.box = { data: null, isLoading: true };
-    renderPage();
+    renderMembers();
 
     expect(await addMemberButton()).not.toBeDisabled();
   });
@@ -849,19 +855,19 @@ describe("PermissionsPage — role member assignment", () => {
     // through to the pure permission check, and a non-owner who held every
     // permission the role grants got a usable, unfiltered add control. The
     // gate must be "do we have a confirmed id", not "are we loading".
-    permissionsState.box = { isOwner: false, isLoading: false, permissions: ["tickets.*"] };
+    permissionsState.box = { isOwner: false, isLoading: false, permissions: ["dashboard.roles.manage", "tickets.*"] };
     roleState.box = { ...ROLE_BASE, permissions: ["tickets.list.view"] };
     authState.box = { data: null, isLoading: false };
-    renderPage();
+    renderMembers();
 
     expect(await addMemberButton()).toBeDisabled();
   });
 
   it("excludes the current user from the add control's options for a non-owner caller", async () => {
-    permissionsState.box = { isOwner: false, isLoading: false, permissions: ["tickets.*"] };
+    permissionsState.box = { isOwner: false, isLoading: false, permissions: ["dashboard.roles.manage", "tickets.*"] };
     roleState.box = { ...ROLE_BASE, permissions: ["tickets.list.view"] };
     const user = userEvent.setup();
-    renderPage();
+    renderMembers();
 
     await user.click(await addMemberButton());
 
@@ -872,7 +878,7 @@ describe("PermissionsPage — role member assignment", () => {
   it("includes the current user in the add control's options for the owner", async () => {
     permissionsState.box = { isOwner: true, isLoading: false, permissions: [] };
     const user = userEvent.setup();
-    renderPage();
+    renderMembers();
 
     await user.click(await addMemberButton());
 
@@ -886,7 +892,7 @@ describe("PermissionsPage — role member assignment", () => {
       isError: false,
     };
     const user = userEvent.setup();
-    renderPage();
+    renderMembers();
 
     await user.click(await addMemberButton());
 
@@ -899,7 +905,7 @@ describe("PermissionsPage — role member assignment", () => {
   it("surfaces an error toast, not a success toast, when the assignment fails", async () => {
     assignMemberState.box = { ...freshMutationFixture(), shouldFail: true };
     const user = userEvent.setup();
-    renderPage();
+    renderMembers();
 
     await user.click(await addMemberButton());
     await user.click(await screen.findByText("Alice"));
@@ -916,7 +922,7 @@ describe("PermissionsPage — role member assignment", () => {
     };
     removeMemberState.box = { ...freshMutationFixture(), shouldFail: true };
     const user = userEvent.setup();
-    renderPage();
+    renderMembers();
     await screen.findByText("Alice");
 
     const removeButton = screen.getByRole("button", {
@@ -926,5 +932,20 @@ describe("PermissionsPage — role member assignment", () => {
 
     expect(toast.error).toHaveBeenCalled();
     expect(toast.success).not.toHaveBeenCalled();
+  });
+
+  it("shows who holds the role to someone who may only look, without any way to change it", async () => {
+    permissionsState.box = { isOwner: false, isLoading: false, permissions: ["dashboard.roles.view", "tickets.*"] };
+    roleMembersState.box = {
+      data: [{ id: "a1", userId: "u-alice", assignedBy: "u-bob", createdAt: "2026-01-05T00:00:00.000Z" }],
+      isLoading: false,
+      isError: false,
+    };
+    renderMembers();
+
+    expect(await screen.findByText("Alice")).toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: /membersSection/ })).not.toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: /roleList\.delete/ })).not.toBeInTheDocument();
+    expect(moduleSelectAllCheckbox("permissions:permissionCategories.tickets")).toBeDisabled();
   });
 });

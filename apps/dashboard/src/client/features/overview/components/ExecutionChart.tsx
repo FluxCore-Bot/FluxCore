@@ -1,92 +1,102 @@
-import {
-  AreaChart,
-  Area,
-  XAxis,
-  YAxis,
-  CartesianGrid,
-  Tooltip,
-  ResponsiveContainer,
-} from "recharts";
+import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import { useTranslation } from "react-i18next";
-import type { TFunction } from "i18next";
+import { formatDay, formatNumber } from "../../../shared/lib/format";
+import { everyDay, type TrendDay } from "../lib/trend";
 
-interface ExecutionChartProps {
-  data: Array<{ date: string; total: number; success: number; error: number }>;
+/** Told apart by people with any kind of color vision, on this background. */
+const SERIES = [
+  { key: "success", label: "executionChart.success", color: "#7c80f5" },
+  { key: "error", label: "executionChart.errors", color: "#e8566e" },
+] as const;
+
+const TICK = { fill: "var(--color-text-muted)", fontSize: 12 };
+
+interface DayTooltipProps {
+  active?: boolean;
+  payload?: { payload: TrendDay }[];
 }
 
-function CustomTooltip({ active, payload, label, t }: { active?: boolean; payload?: Array<{ value: number; dataKey: string }>; label?: string; t: TFunction }) {
-  if (!active || !payload) return null;
+function DayTooltip({ active, payload }: DayTooltipProps) {
+  const { t } = useTranslation("overview");
+  const day = payload?.[0]?.payload;
+  if (!active || !day) return null;
   return (
-    <div className="rounded-lg bg-surface-high p-3 text-xs shadow-lg glass-edge">
-      <p className="mb-1 font-label font-semibold text-text">{label}</p>
-      {payload.map((entry) => (
-        <p key={entry.dataKey} className="text-text-muted">
-          <span
-            className="me-1.5 inline-block h-2 w-2 rounded-full"
-            style={{ backgroundColor: entry.dataKey === "success" ? "#57f287" : "#ff6e84" }}
-          />
-          {entry.dataKey === "success" ? t("executionChart.success") : t("executionChart.errors")}: {entry.value}
+    <div className="rounded-md bg-surface-high px-3 py-2 text-sm shadow-lg glass-edge">
+      <p className="font-medium">{formatDay(day.date)}</p>
+      {SERIES.map(({ key, label, color }) => (
+        <p key={key} className="flex items-center gap-2 text-text-muted">
+          <span className="h-2 w-2 rounded-xs" style={{ backgroundColor: color }} />
+          {t(label)}
+          <span className="ms-auto ps-4 text-text tabular-nums">{formatNumber(day[key])}</span>
         </p>
       ))}
     </div>
   );
 }
 
-export function ExecutionChart({ data }: ExecutionChartProps) {
+/** How often rules ran each day, and how many of those runs failed. */
+export function ExecutionChart({ data, days }: { data: TrendDay[]; days: number }) {
   const { t } = useTranslation("overview");
+  const trend = everyDay(data, days);
+
   return (
-    <div className="rounded-lg bg-surface-low p-6 glass-edge">
-      <h3 className="mb-5 section-label text-text-muted">
-        {t("executionChart.title")}
-      </h3>
-      <div className="h-64">
+    <section aria-labelledby="trend-title" className="rounded-lg bg-surface-low p-5 glass-edge">
+      <div className="mb-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-1">
+        <h3 id="trend-title" className="text-sm font-semibold">
+          {t("executionChart.title")}
+        </h3>
+        <ul className="flex gap-4 text-sm text-text-muted">
+          {SERIES.map(({ key, label, color }) => (
+            <li key={key} className="flex items-center gap-2">
+              <span className="h-2 w-2 rounded-xs" style={{ backgroundColor: color }} />
+              {t(label)}
+            </li>
+          ))}
+        </ul>
+      </div>
+      {/* Left to right in every language, like the dates on its axis. */}
+      <div className="h-56" dir="ltr" aria-hidden="true">
         <ResponsiveContainer width="100%" height="100%">
-          <AreaChart data={data} margin={{ top: 4, right: 4, bottom: 0, left: -20 }}>
-            <defs>
-              <linearGradient id="successGradient" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="5%" stopColor="#57f287" stopOpacity={0.2} />
-                <stop offset="95%" stopColor="#57f287" stopOpacity={0} />
-              </linearGradient>
-              <linearGradient id="errorGradient" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="5%" stopColor="#ff6e84" stopOpacity={0.2} />
-                <stop offset="95%" stopColor="#ff6e84" stopOpacity={0} />
-              </linearGradient>
-            </defs>
-            <CartesianGrid strokeDasharray="3 3" stroke="rgba(255,255,255,0.05)" />
+          <BarChart data={trend} accessibilityLayer={false} margin={{ top: 4, right: 0, bottom: 0, left: 0 }}>
+            <CartesianGrid vertical={false} stroke="var(--color-border)" />
             <XAxis
               dataKey="date"
-              tick={{ fill: "rgba(249,245,248,0.4)", fontSize: 11 }}
+              tickFormatter={formatDay}
+              tick={TICK}
               tickLine={false}
               axisLine={false}
-              tickFormatter={(v: string) => {
-                const d = new Date(v);
-                return `${d.getMonth() + 1}/${d.getDate()}`;
-              }}
+              minTickGap={24}
             />
-            <YAxis
-              tick={{ fill: "rgba(249,245,248,0.4)", fontSize: 11 }}
-              tickLine={false}
-              axisLine={false}
-              allowDecimals={false}
-            />
-            <Tooltip content={<CustomTooltip t={t} />} />
-            <Area
-              type="monotone"
-              dataKey="success"
-              stroke="#57f287"
-              strokeWidth={2}
-              fill="url(#successGradient)"
-            />
-            <Area
-              type="monotone"
-              dataKey="error"
-              stroke="#ff6e84"
-              strokeWidth={2}
-              fill="url(#errorGradient)"
-            />
-          </AreaChart>
+            <YAxis tick={TICK} tickLine={false} axisLine={false} allowDecimals={false} width={32} />
+            <Tooltip content={<DayTooltip />} cursor={{ fill: "rgba(255,255,255,0.05)" }} />
+            {SERIES.map(({ key, color }) => (
+              <Bar
+                key={key}
+                dataKey={key}
+                stackId="runs"
+                fill={color}
+                // The background between two parts of a bar, so they stay apart.
+                stroke="var(--color-surface-low)"
+                strokeWidth={1}
+                maxBarSize={32}
+                isAnimationActive={false}
+              />
+            ))}
+          </BarChart>
         </ResponsiveContainer>
       </div>
-    </div>
+      <table className="sr-only" aria-labelledby="trend-title">
+        <tbody>
+          {trend.map((day) => (
+            <tr key={day.date}>
+              <th scope="row">{formatDay(day.date)}</th>
+              {SERIES.map(({ key, label }) => (
+                <td key={key}>{`${t(label)}: ${day[key]}`}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
   );
 }

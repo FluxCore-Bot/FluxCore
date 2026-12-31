@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { Icon } from "../../../shared/components/Icon";
+import { formatNumber } from "../../../shared/lib/format";
 import { Alert } from "../../../shared/ui/alert";
 import type { Overview } from "../hooks/useOverview";
 
@@ -20,8 +21,8 @@ export function AttentionList({ guildId, overview }: { guildId: string; overview
   if (items.length === 0) return null;
 
   return (
-    <section aria-labelledby="attention-title" className="space-y-4">
-      <h2 id="attention-title" className="font-label text-lg font-semibold">
+    <section aria-labelledby="attention-title" className="space-y-3">
+      <h2 id="attention-title" className="text-base font-semibold">
         {t("attention.title")}
       </h2>
       {overview.lockdownActive && (
@@ -31,7 +32,7 @@ export function AttentionList({ guildId, overview }: { guildId: string; overview
           </Link>
         </Alert>
       )}
-      <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="grid grid-cols-[repeat(auto-fit,minmax(9.5rem,1fr))] gap-2">
         {items.map(({ key, icon, to }) => {
           const count = overview[key] ?? 0;
           return (
@@ -39,11 +40,15 @@ export function AttentionList({ guildId, overview }: { guildId: string; overview
               <Link
                 to={to}
                 params={{ guildId }}
-                className="flex min-h-16 items-center gap-4 rounded-md border border-border bg-surface-low p-4 text-text transition-colors hover:border-accent/40 hover:bg-surface-high hover:no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                className="flex h-full flex-col gap-1 rounded-lg bg-surface-low p-4 text-text transition-colors glass-edge hover:bg-surface-high hover:no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               >
-                <Icon name={icon} size={20} className={count > 0 ? "text-accent" : "text-text-muted"} />
-                <span className="min-w-0 flex-1 text-sm">{t(`attention.${key}`)}</span>
-                <span className={`font-mono text-2xl font-bold ${count > 0 ? "" : "text-text-muted"}`}>{count}</span>
+                <span className="flex items-center justify-between">
+                  <span className={`text-2xl font-semibold tabular-nums ${count > 0 ? "" : "text-text-muted"}`}>
+                    {formatNumber(count)}
+                  </span>
+                  <Icon name={icon} size={18} className={count > 0 ? "text-accent" : "text-text-muted"} />
+                </span>
+                <span className="text-sm text-text-muted">{t(`attention.${key}`)}</span>
               </Link>
             </li>
           );

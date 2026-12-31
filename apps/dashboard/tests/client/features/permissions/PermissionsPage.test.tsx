@@ -67,7 +67,7 @@ async function open(permissions: string[]) {
   return screen.findAllByRole("checkbox", { name: /^Role \u2014/ });
 }
 const save = async () => {
-  fireEvent.click(screen.getByRole("button", { name: "saveButton.save" }));
+  fireEvent.click(screen.getByRole("button", { name: "common:actions.save" }));
   await waitFor(() => expect(writes).toHaveLength(1));
   return new Set(writes[0].body.permissions);
 };
@@ -88,6 +88,24 @@ describe("the role editor", () => {
     const saved = await save();
     expect(saved.size).toBe(ALL.length - 1);
     expect(saved.has("*")).toBe(false);
+  });
+
+  it("has nothing to save once a box is ticked and unticked again", async () => {
+    const boxes = await open(["tickets.list.view", "moderation.cases.view"]);
+    const box = boxes.find((one) => one.getAttribute("data-state") === "checked");
+    if (!box) throw new Error("nothing is ticked");
+    fireEvent.click(box);
+    expect(screen.getByRole("button", { name: "common:actions.save" })).toBeInTheDocument();
+    fireEvent.click(box);
+    expect(screen.queryByRole("button", { name: "common:actions.save" })).not.toBeInTheDocument();
+  });
+
+  it("shows that a module is only partly granted", async () => {
+    await open(["moderation.cases.view"]);
+    const box = screen.getByRole("checkbox", {
+      name: "permissions:permissionCategories.moderation \u2014 roleEditor.allBadge",
+    });
+    expect(box).toHaveAttribute("aria-checked", "mixed");
   });
 
   it("clears a module without touching the others", async () => {

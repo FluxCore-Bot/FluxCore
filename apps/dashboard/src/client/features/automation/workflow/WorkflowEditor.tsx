@@ -4,11 +4,11 @@ import { createPortal } from "react-dom";
 import { useParams } from "@tanstack/react-router";
 import {
   ReactFlow,
+  ControlButton,
   Controls,
   MiniMap,
   Background,
   BackgroundVariant,
-  Panel,
   ReactFlowProvider,
   ConnectionMode,
   useNodesState,
@@ -53,13 +53,8 @@ import { Switch } from "../../../shared/ui/switch";
 import { Alert } from "../../../shared/ui/alert";
 import { Separator } from "../../../shared/ui/separator";
 import { Icon } from "../../../shared/components/Icon";
-import {
-  Tooltip,
-  TooltipContent,
-  TooltipTrigger,
-  TooltipProvider,
-} from "../../../shared/ui/tooltip";
 import { PageSkeleton } from "../../../shared/ui/skeletons";
+import { Hint } from "../../../shared/ui/hint";
 import { Popover, PopoverContent, PopoverTrigger } from "../../../shared/ui/popover";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
 
@@ -77,6 +72,8 @@ export interface RuleDraft {
 interface WorkflowEditorProps {
   rule?: ActionRule;
   draft?: RuleDraft;
+  /** For staff who may see rules but not change them. */
+  readOnly?: boolean;
   onClose: () => void;
 }
 
@@ -92,7 +89,7 @@ type SelectedNode =
   | { type: "action"; index: number }
   | { type: "step"; stepId: string };
 
-function WorkflowEditorInner({ rule, draft, onClose }: WorkflowEditorProps) {
+function WorkflowEditorInner({ rule, draft, readOnly = false, onClose }: WorkflowEditorProps) {
   const { t } = useTranslation(["rules", "common"]);
   const { guildId } = useParams({ from: "/guild/$guildId" });
   const { data: constants } = useConstants();
@@ -248,7 +245,6 @@ function WorkflowEditorInner({ rule, draft, onClose }: WorkflowEditorProps) {
     steps,
     entryStepId,
     constants: constants ?? undefined,
-    maxActions: constants?.maxActionsPerRule,
     // The menu target owns the ring while the menu is open: with a panel
     // already open on node A, right-clicking node B must highlight B (the
     // node the menu's verbs will act on), not keep the ring on A. The panel
@@ -615,6 +611,7 @@ function WorkflowEditorInner({ rule, draft, onClose }: WorkflowEditorProps) {
     isStepMode,
     actionsLength: actions.length,
     contextMenuOpen: contextMenu.menu !== null,
+    readOnly,
     onClose: requestClose,
     onDeselectNode: () => setSelectedNode(null),
     onSubmit: handleSubmit,
@@ -650,34 +647,39 @@ function WorkflowEditorInner({ rule, draft, onClose }: WorkflowEditorProps) {
           placeholder={t("editor.ruleNamePlaceholder")}
           aria-label={t("editor.ruleNamePlaceholder")}
           maxLength={50}
-          className="w-32 sm:w-52"
+          disabled={readOnly}
+          className="min-w-44 flex-1 sm:w-64 sm:flex-none"
         />
 
-        <TooltipProvider>
-          <Tooltip>
-            <TooltipTrigger asChild>
-              <Input
-                type="number"
-                value={priority}
-                onChange={(e) => setPriority(Number(e.target.value))}
-                min={0}
-                max={100}
-                aria-label={t("editor.priorityTooltip")}
-                className="w-20"
-              />
-            </TooltipTrigger>
-            <TooltipContent>{t("editor.priorityTooltip")}</TooltipContent>
-          </Tooltip>
-        </TooltipProvider>
+        <Hint text={t("editor.priorityTooltip")}>
+          <label htmlFor="rule-priority" className="flex items-center gap-2 text-sm text-text-muted">
+            {t("filter.priority")}
+            <Input
+              id="rule-priority"
+              type="number"
+              value={priority}
+              onChange={(e) => setPriority(Number(e.target.value))}
+              min={0}
+              max={100}
+              disabled={readOnly}
+              className="w-20"
+            />
+          </label>
+        </Hint>
 
         <div className="flex items-center gap-2">
-          <Switch aria-label={t("common:labels.enabled")} checked={enabled} onCheckedChange={setEnabled} />
-          <span className="text-xs text-text-muted">
+          <Switch
+            aria-label={t("common:labels.enabled")}
+            checked={enabled}
+            disabled={readOnly}
+            onCheckedChange={setEnabled}
+          />
+          <span className="text-sm text-text-muted">
             {enabled ? t("common:labels.enabled") : t("common:labels.disabled")}
           </span>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2 sm:ms-auto">
+        {!readOnly && <div className="flex flex-wrap items-center gap-2 sm:ms-auto">
           <Button
             variant="ghost"
             size="sm"
@@ -787,7 +789,7 @@ function WorkflowEditorInner({ rule, draft, onClose }: WorkflowEditorProps) {
               })}
             </span>
           )}
-        </div>
+        </div>}
       </div>
 
       {/* Draft restored notice */}
@@ -849,20 +851,21 @@ function WorkflowEditorInner({ rule, draft, onClose }: WorkflowEditorProps) {
           connectionRadius={40}
           nodesFocusable={true}
           edgesFocusable={true}
-          edgesReconnectable={true}
+          nodesConnectable={!readOnly}
+          edgesReconnectable={!readOnly}
           elementsSelectable={true}
           onNodeClick={onNodeClick}
           onPaneClick={handlePaneClick}
           onSelectionChange={handleSelectionChange}
-          onNodeContextMenu={contextMenu.openNodeMenu}
-          onEdgeContextMenu={contextMenu.openEdgeMenu}
-          onPaneContextMenu={contextMenu.openPaneMenu}
+          onNodeContextMenu={readOnly ? undefined : contextMenu.openNodeMenu}
+          onEdgeContextMenu={readOnly ? undefined : contextMenu.openEdgeMenu}
+          onPaneContextMenu={readOnly ? undefined : contextMenu.openPaneMenu}
           onInit={(instance) => {
             reactFlowInstance.current = instance;
           }}
           defaultViewport={defaultViewport}
           fitView={false}
-          deleteKeyCode={["Backspace", "Delete"]}
+          deleteKeyCode={readOnly ? null : ["Backspace", "Delete"]}
           proOptions={{ hideAttribution: true }}
           className="!bg-surface-lowest"
           connectionLineStyle={{ stroke: "rgba(163, 166, 255, 0.4)", strokeWidth: 2 }}
@@ -875,32 +878,20 @@ function WorkflowEditorInner({ rule, draft, onClose }: WorkflowEditorProps) {
           />
           <Controls
             showInteractive={false}
-            className="!rounded-lg !border-border !bg-surface-low !shadow-lg [&>button]:!border-border [&>button]:!bg-surface-low [&>button]:!fill-text-muted [&>button:hover]:!bg-surface-high"
-          />
+            showFitView={false}
+            className="rounded-lg! border-border! bg-surface-low! shadow-lg! [&>button]:border-border! [&>button]:bg-surface-low! [&>button]:fill-text-muted! [&>button:hover]:bg-surface-high!"
+          >
+            <Hint text={t("editor.fitToView")}>
+              <ControlButton onClick={handleFitView} aria-label={t("editor.fitToView")}>
+                <Icon name="fit_screen" size={12} className="fill-none! text-text-muted" />
+              </ControlButton>
+            </Hint>
+          </Controls>
           <MiniMap
             nodeStrokeWidth={3}
-            className="!rounded-lg !border-border !bg-surface-low"
+            className="rounded-lg! border-border! bg-surface-low! max-sm:hidden!"
             maskColor="rgba(14, 14, 16, 0.8)"
           />
-          <Panel position="bottom-right" className="!mb-2 mr-2! flex gap-1.5">
-            <TooltipProvider>
-              <Tooltip>
-                <TooltipTrigger asChild>
-                  <Button
-                    variant="ghost"
-                    size="icon"
-                    onClick={handleFitView}
-                    className="h-8 w-8 rounded-lg border border-border bg-surface-low shadow-lg hover:bg-surface-high"
-                  >
-                    <Icon name="fit_screen" size={16} className="text-text-muted" />
-                  </Button>
-                </TooltipTrigger>
-                <TooltipContent>
-                  {t("editor.fitToView")} <kbd className="ms-1.5 rounded bg-surface-lowest px-1 py-0.5 font-mono text-[10px]">Ctrl+Shift+F</kbd>
-                </TooltipContent>
-              </Tooltip>
-            </TooltipProvider>
-          </Panel>
         </ReactFlow>
 
         {leavePrompt}
@@ -936,6 +927,7 @@ function WorkflowEditorInner({ rule, draft, onClose }: WorkflowEditorProps) {
             eventType={eventType}
             constants={constants}
             guildId={guildId}
+            readOnly={readOnly}
             conditions={conditions}
             onEventTypeChange={setEventType}
             onConditionsChange={setConditions}
@@ -949,6 +941,7 @@ function WorkflowEditorInner({ rule, draft, onClose }: WorkflowEditorProps) {
             action={actions[selectedNode.index]}
             constants={constants}
             guildId={guildId}
+            readOnly={readOnly}
             eventType={eventType}
             totalActions={actions.length}
             onActionChange={rawActionChange}
@@ -965,6 +958,7 @@ function WorkflowEditorInner({ rule, draft, onClose }: WorkflowEditorProps) {
             steps={steps}
             constants={constants}
             guildId={guildId}
+            readOnly={readOnly}
             eventType={eventType}
             onStepChange={handleStepChange}
             onStepRemove={handleStepRemove}
@@ -974,25 +968,27 @@ function WorkflowEditorInner({ rule, draft, onClose }: WorkflowEditorProps) {
       </div>
 
       {/* Keyboard shortcuts hint */}
-      <div className="flex items-center gap-4 border-t border-border bg-surface-low/60 px-4 py-1.5 text-[11px] text-text-muted">
+      <div className="flex items-center gap-4 border-t border-border bg-surface-low px-4 py-1.5 text-xs text-text-muted max-md:hidden pointer-coarse:hidden">
         <span>
           <kbd className="rounded bg-surface-lowest px-1 py-0.5 font-mono text-[10px]">Esc</kbd> {t("editor.shortcuts.close")}
         </span>
-        <span>
-          <kbd className="rounded bg-surface-lowest px-1 py-0.5 font-mono text-[10px]">Ctrl+S</kbd> {t("editor.shortcuts.save")}
-        </span>
-        <span>
-          <kbd className="rounded bg-surface-lowest px-1 py-0.5 font-mono text-[10px]">Del</kbd> {t("editor.shortcuts.removeNode")}
-        </span>
-        <span>
-          <kbd className="rounded bg-surface-lowest px-1 py-0.5 font-mono text-[10px]">A</kbd> {t("editor.shortcuts.addAction")}
-        </span>
+        {!readOnly && (
+          <>
+            <span>
+              <kbd className="rounded bg-surface-lowest px-1 py-0.5 font-mono text-[10px]">Ctrl+S</kbd> {t("editor.shortcuts.save")}
+            </span>
+            <span>
+              <kbd className="rounded bg-surface-lowest px-1 py-0.5 font-mono text-[10px]">Del</kbd> {t("editor.shortcuts.removeNode")}
+            </span>
+            <span>
+              <kbd className="rounded bg-surface-lowest px-1 py-0.5 font-mono text-[10px]">A</kbd> {t("editor.shortcuts.addAction")}
+            </span>
+          </>
+        )}
         <span>
           <kbd className="rounded bg-surface-lowest px-1 py-0.5 font-mono text-[10px]">Ctrl+Shift+F</kbd> {t("editor.shortcuts.fitView")}
         </span>
-        <span className="ms-auto text-text-muted/50">
-          {t("editor.disconnectHint")}
-        </span>
+        {!readOnly && <span className="ms-auto">{t("editor.disconnectHint")}</span>}
       </div>
     </div>
   );
