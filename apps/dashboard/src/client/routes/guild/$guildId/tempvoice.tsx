@@ -7,7 +7,7 @@ export function TempVoicePage() {
 
   return (
     <div className="space-y-8">
-      <PageHeader label={t("label")} title={t("title")} subtitle={t("subtitle")} />
+      <PageHeader title={t("title")} subtitle={t("subtitle")} />
       <TempVoiceHubList />
     </div>
   );

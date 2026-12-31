@@ -29,6 +29,10 @@
     "permissions": "Berechtigungen",
     "settings": "Einstellungen"
   },
+  "navGroups": {
+    "community": "Community",
+    "server": "Server"
+  },
   "actions": {
     "undo": "Rückgängig",
     "save": "Speichern",

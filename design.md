@@ -139,6 +139,14 @@ Every browser and system draws its own version of these, so use ours from `share
 
 Fonts are served by the dashboard (Fontsource), not by Google.
 
+### Page layout
+- **Sidebar:** pages in the groups of `NAV_GROUPS`; the server's name on top switches servers.
+- **`PageHeader`:** title, one line of explanation, main button at the end. No label above the title, no breadcrumb.
+- **`StatLine`:** key numbers on one line. `StatsCard` is only for pages not moved to this layout yet.
+- **Tables:** filters above, the default compact cells, row actions last.
+- **`Sheet`:** details of one row, beside the list. Use a dialog only to confirm or to edit.
+- **`SettingsGroup` / `SettingRow`:** name and explanation on one side, control on the other.
+
 ### Cards & Lists
 - No dividers between list items
 - Use 0.625rem vertical spacing

@@ -29,6 +29,10 @@
     "permissions": "அனுமதிகள்",
     "settings": "அமைப்புகள்"
   },
+  "navGroups": {
+    "community": "சமூகம்",
+    "server": "சேவையகம்"
+  },
   "actions": {
     "undo": "செயல்தவிர்",
     "save": "சேமி",

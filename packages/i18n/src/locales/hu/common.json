@@ -29,6 +29,10 @@
     "permissions": "Engedélyek",
     "settings": "Beállítások"
   },
+  "navGroups": {
+    "community": "Közösség",
+    "server": "Szerver"
+  },
   "actions": {
     "undo": "Visszavonás",
     "save": "Mentés",

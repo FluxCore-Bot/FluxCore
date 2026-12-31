@@ -1,13 +1,16 @@
 // @vitest-environment jsdom
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { render, screen, waitFor } from "@testing-library/react";
+import { render, screen, waitFor, within } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
 import { QueryClientProvider } from "@tanstack/react-query";
 
 vi.mock("react-i18next", () => ({
   useTranslation: () => ({ t: (k: string) => k, i18n: { language: "en" } }),
 }));
 vi.mock("@tanstack/react-router", () => ({
-  Link: ({ to, children }: { to: string; children: React.ReactNode }) => <a href={to}>{children}</a>,
+  Link: ({ to, params: _params, ...props }: { to: string; params?: object } & React.ComponentProps<"a">) => (
+    <a href={to} {...props} />
+  ),
   useMatchRoute: () => () => false,
 }));
 vi.mock("../../../../src/client/shared/components/LanguageSwitcher", () => ({
@@ -33,7 +36,11 @@ beforeEach(() => {
         return new Response(JSON.stringify(permissions.body), { status: permissions.status });
       }
       const body =
-        path === "/api/guilds" ? [{ id: "g1", name: "Northwind", icon: null, botPresent: true, access: "admin" }] : {};
+        path === "/api/guilds" ? [
+              { id: "g1", name: "Northwind", icon: null, botPresent: true, access: "admin" },
+              { id: "g2", name: "Harbor", icon: null, botPresent: true, access: "admin" },
+              { id: "g3", name: "No bot here", icon: null, botPresent: false, access: "admin" },
+            ] : {};
       return new Response(JSON.stringify(body));
     }),
   );
@@ -82,5 +89,25 @@ describe("Sidebar", () => {
     open();
     await screen.findByText("Northwind");
     expect(screen.queryByText("nav.tickets")).not.toBeInTheDocument();
+  });
+
+  it("groups the pages, and leaves out a group with nothing to open", async () => {
+    permissions = granted(["moderation.warnings.view", "welcome.config.view"]);
+    open();
+    const moderation = await screen.findByRole("list", { name: "nav.moderation" });
+    expect(within(moderation).getAllByRole("link").map((link) => link.textContent)).toEqual(["nav.warnings"]);
+    const community = screen.getByRole("list", { name: "navGroups.community" });
+    expect(within(community).getByText("nav.welcome")).toBeInTheDocument();
+    expect(screen.queryByText("navGroups.server")).not.toBeInTheDocument();
+  });
+
+  it("switches to another server the bot is in", async () => {
+    permissions = granted(["*"]);
+    open();
+    await userEvent.click(await screen.findByRole("button", { name: /Northwind/ }));
+    const names = (await screen.findAllByRole("menuitem")).map((item) => item.textContent);
+    expect(names.some((name) => name?.includes("Harbor"))).toBe(true);
+    expect(names.some((name) => name?.includes("No bot here"))).toBe(false);
+    expect(names).toContain("sidebar.backToServers");
   });
 });

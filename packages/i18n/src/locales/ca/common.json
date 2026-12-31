@@ -29,6 +29,10 @@
     "permissions": "Permisos",
     "settings": "Configuració"
   },
+  "navGroups": {
+    "community": "Comunitat",
+    "server": "Servidor"
+  },
   "actions": {
     "undo": "Desfer",
     "save": "Desar",

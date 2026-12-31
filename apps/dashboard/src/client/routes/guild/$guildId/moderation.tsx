@@ -2,10 +2,10 @@ import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate, useParams, useSearch } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
-import { Activity, Clock, Shield } from "lucide-react";
 import { CASES_PER_PAGE } from "@fluxcore/systems/moderation/constants";
 import { CaseFilters } from "../../../features/moderation/components/CaseFilters";
 import { CaseList } from "../../../features/moderation/components/CaseList";
+import { CasePanel } from "../../../features/moderation/components/CasePanel";
 import { DeleteCaseDialog } from "../../../features/moderation/components/DeleteCaseDialog";
 import { EditCaseDialog } from "../../../features/moderation/components/EditCaseDialog";
 import { MemberWarningsLink } from "../../../features/moderation/components/MemberWarningsLink";
@@ -24,7 +24,7 @@ import {
 import { usePermissions } from "../../../features/permissions/hooks/usePermissions";
 import { Icon } from "../../../shared/components/Icon";
 import { PageHeader } from "../../../shared/components/PageHeader";
-import { StatsCard } from "../../../shared/components/StatsCard";
+import { StatLine } from "../../../shared/components/StatLine";
 import { useBotInfo } from "../../../shared/hooks/useBotInfo";
 import { useMembersByIds } from "../../../shared/hooks/useMembers";
 import { ApiError } from "../../../shared/lib/client";
@@ -49,7 +49,7 @@ export function ModerationPage() {
   const showTabs = can("moderation.settings.manage") || tab === "settings";
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-6">
       <PageHeader
         title={t("title")}
         subtitle={t("subtitle")}
@@ -69,22 +69,6 @@ export function ModerationPage() {
         }
       />
 
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-        <StatsCard label={t("stats.totalCases")} value={statValue(stats?.total)} icon={Shield} accent="primary" />
-        <StatsCard
-          label={t("stats.activeTempbans")}
-          value={statValue(stats?.activeTempbans)}
-          icon={Clock}
-          accent="warning"
-        />
-        <StatsCard
-          label={t("stats.last24h")}
-          value={statValue(stats?.last24h)}
-          icon={Activity}
-          accent="neutral"
-        />
-      </div>
-
       <Tabs
         value={tab ?? "cases"}
         onValueChange={(value) =>
@@ -93,17 +77,26 @@ export function ModerationPage() {
           })
         }
       >
-        {showTabs && (
-          <TabsList>
-            <TabsTrigger value="cases">{t("cases")}</TabsTrigger>
-            <TabsTrigger value="settings">{t("settings.title")}</TabsTrigger>
-          </TabsList>
-        )}
-        <TabsContent value="cases" className={showTabs ? undefined : "mt-0"}>
+        <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
+          {showTabs && (
+            <TabsList>
+              <TabsTrigger value="cases">{t("cases")}</TabsTrigger>
+              <TabsTrigger value="settings">{t("settings.title")}</TabsTrigger>
+            </TabsList>
+          )}
+          <StatLine
+            stats={[
+              { label: t("stats.totalCases"), value: statValue(stats?.total) },
+              { label: t("stats.activeTempbans"), value: statValue(stats?.activeTempbans) },
+              { label: t("stats.last24h"), value: statValue(stats?.last24h) },
+            ]}
+          />
+        </div>
+        <TabsContent value="cases" className="mt-4">
           <h2 className="sr-only">{t("cases")}</h2>
           <Cases guildId={guildId} />
         </TabsContent>
-        <TabsContent value="settings">
+        <TabsContent value="settings" className="mt-4">
           <h2 className="sr-only">{t("settings.title")}</h2>
           <ModerationSettings guildId={guildId} />
         </TabsContent>
@@ -119,6 +112,7 @@ function Cases({ guildId }: { guildId: string }) {
   const { can } = usePermissions(guildId);
   const [editingCase, setEditingCase] = useState<ModCase | null>(null);
   const [deletingCase, setDeletingCase] = useState<ModCase | null>(null);
+  const [openId, setOpenId] = useState<number>();
   const listRef = useRef<HTMLDivElement>(null);
 
   const { data, error, isFetching, isPlaceholderData, refetch } = useModCases(
@@ -137,6 +131,10 @@ function Cases({ guildId }: { guildId: string }) {
     ]),
   );
   const peopleById = new Map(people.map((person) => [person.id, person]));
+
+  // Looked up in the list, so the panel follows edits and closes with its case.
+  const cases = data?.cases ?? [];
+  const openCase = cases.find((modCase) => modCase.id === openId);
 
   const page = search.page ?? 1;
   const totalPages = Math.max(1, Math.ceil((data?.total ?? 0) / CASES_PER_PAGE));
@@ -256,6 +254,8 @@ function Cases({ guildId }: { guildId: string }) {
             onOrderChange={(order) => update({ order: order === "asc" ? "asc" : undefined })}
             onClearFilters={clearFilters}
             onShowMember={(user) => update({ user })}
+            openCase={openCase}
+            onOpen={(modCase) => setOpenId(modCase.id)}
             onEdit={setEditingCase}
             onDelete={setDeletingCase}
           />
@@ -263,7 +263,7 @@ function Cases({ guildId }: { guildId: string }) {
       )}
 
       {totalPages > 1 && (
-        <div className="flex items-center justify-center gap-4">
+        <div className="flex items-center justify-end gap-3">
           <Button
             variant="outline"
             size="sm"
@@ -288,6 +288,17 @@ function Cases({ guildId }: { guildId: string }) {
         </div>
       )}
 
+      <CasePanel
+        guildId={guildId}
+        modCase={openCase}
+        cases={cases}
+        people={peopleById}
+        canManage={can("moderation.cases.manage")}
+        onOpen={(modCase) => setOpenId(modCase.id)}
+        onClose={() => setOpenId(undefined)}
+        onEdit={setEditingCase}
+        onDelete={setDeletingCase}
+      />
       <EditCaseDialog
         modCase={editingCase}
         saving={updateMutation.isPending}

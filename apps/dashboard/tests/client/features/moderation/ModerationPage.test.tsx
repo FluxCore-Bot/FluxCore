@@ -327,6 +327,58 @@ describe("ModerationPage case rows", () => {
   });
 });
 
+describe("ModerationPage details panel", () => {
+  const two = () =>
+    ok({
+      cases: [makeCase({ reason: "First" }), makeCase({ id: 9000, number: 1280, reason: "Second" })],
+      total: 2,
+    });
+
+  it("opens from anywhere on the row and moves through the list", async () => {
+    replies["GET /cases"] = two();
+    renderPage();
+    await userEvent.click(await screen.findByText("First"));
+    const panel = await screen.findByRole("dialog", { name: "details#1281" });
+    expect(within(panel).getByRole("button", { name: "pagination.previous" })).toBeDisabled();
+    await userEvent.click(within(panel).getByRole("button", { name: "pagination.next" }));
+    expect(await screen.findByRole("dialog", { name: "details#1280" })).toHaveTextContent("Second");
+  });
+
+  it("leaves the list usable, so another case is one click away", async () => {
+    replies["GET /cases"] = two();
+    renderPage();
+    await userEvent.click(await screen.findByRole("button", { name: "details#1281" }));
+    await screen.findByRole("dialog", { name: "details#1281" });
+    await userEvent.click(screen.getByRole("button", { name: "details#1280" }));
+    expect(await screen.findByRole("dialog", { name: "details#1280" })).toBeInTheDocument();
+    expect(screen.getAllByRole("dialog")).toHaveLength(1);
+  });
+
+  it("closes with Esc and returns to the case's button", async () => {
+    renderPage();
+    const button = await screen.findByRole("button", { name: "details#1281" });
+    await userEvent.click(button);
+    await screen.findByRole("dialog");
+    await userEvent.keyboard("{Escape}");
+    await waitFor(() => expect(screen.queryByRole("dialog")).not.toBeInTheDocument());
+    expect(button).toHaveFocus();
+  });
+
+  it("does not open when a row's own button is used", async () => {
+    renderPage();
+    await userEvent.click(await screen.findByRole("button", { name: `showCases#${TARGET}` }));
+    expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
+  });
+
+  it("offers view-only staff no changes there either", async () => {
+    replies["GET /my-permissions"] = permissions(["moderation.cases.view"]);
+    renderPage();
+    await userEvent.click(await screen.findByRole("button", { name: "details#1281" }));
+    const panel = await screen.findByRole("dialog");
+    expect(within(panel).queryByRole("button", { name: /editReason|deleteCase/ })).not.toBeInTheDocument();
+  });
+});
+
 describe("ModerationPage member filter", () => {
   const caseRequests = () => requests.filter((r) => r.includes("/cases?"));
   async function openFilter() {

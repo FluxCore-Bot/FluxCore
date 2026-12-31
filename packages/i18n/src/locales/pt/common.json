@@ -29,6 +29,10 @@
     "permissions": "Permissões",
     "settings": "Definições"
   },
+  "navGroups": {
+    "community": "Comunidade",
+    "server": "Servidor"
+  },
   "actions": {
     "undo": "Desfazer",
     "save": "Guardar",

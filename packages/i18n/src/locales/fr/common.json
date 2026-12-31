@@ -29,6 +29,10 @@
     "permissions": "Permissions",
     "settings": "Paramètres"
   },
+  "navGroups": {
+    "community": "Communauté",
+    "server": "Serveur"
+  },
   "actions": {
     "undo": "Annuler",
     "save": "Enregistrer",

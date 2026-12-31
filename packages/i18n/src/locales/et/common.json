@@ -29,6 +29,10 @@
     "permissions": "Õigused",
     "settings": "Seaded"
   },
+  "navGroups": {
+    "community": "Kogukond",
+    "server": "Server"
+  },
   "actions": {
     "undo": "Võta tagasi",
     "save": "Salvesta",

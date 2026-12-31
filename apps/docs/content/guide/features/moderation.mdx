@@ -191,11 +191,11 @@ tabs, **Cases** and **Settings**. The Settings tab appears only if you hold
 
 ### Case statistics
 
-Three cards across the top, each counting your whole server whatever filter
+Three numbers above the table, each counting your whole server whatever filter
 or page the table is on. **Total Cases** is every recorded case, **Active
 Tempbans** is the tempbans the bot has still to lift (one it gave up on is no
 longer counted), and **Last 24h** is the
-cases created in the past day. A card shows a dash when its number could not
+cases created in the past day. You see a dash when a number could not
 be loaded.
 
 ### Cases
@@ -208,7 +208,7 @@ be loaded.
 | **From** / **To** | Narrows the table to a range of days, both included, in your own time zone. |
 | **Clear filters** | Appears while any filter is on, and removes them all. |
 | Table columns | ID, Action, Target, Moderator, Reason, and Date, then buttons to edit and delete. Target and Moderator show the person's name and avatar, even after they leave; if Discord no longer knows the account, the user ID is shown instead. Under a tempban or timeout, the table says when it expires, that it has ended, or that the bot could not lift it. Select a member's name to see all their cases, or **Date** to switch between newest and oldest first. The buttons appear only if you hold **Manage Cases**. On narrower screens each case is a card instead of a row, with the same filters. |
-| Case number (arrow) | Opens the case in place, with the full reason, the exact date and time, and the duration and expiry if it has them. If the reason was ever changed, it also shows who changed it, when, and what it said before. |
+| Case number | Opens the case in a panel at the side, with the full reason, the exact date and time, and the duration and expiry if it has them. If the reason was ever changed, it also shows who changed it, when, and what it said before. Clicking anywhere else on the row does the same. The table stays usable, so you can click the next case, or use the arrows at the top of the panel. **Esc** closes it. On narrower screens the panel covers the page. |
 | Edit reason (pencil) | Opens *Edit Case #N Reason*, where you rewrite the reason in up to 500 characters. If you close the dialog with Esc or by clicking outside it, your text is kept until you leave the page; **Cancel** discards it. Saving keeps the old reason in the case's details, and changes what `/case` and `/cases` report for that case; nothing else about the case changes, and the member is not messaged. |
 | Delete case (bin) | Shows which case you are about to delete, then removes it permanently once you confirm. A deleted case stops appearing in the table and in `/case` and `/cases`. An active tempban's case cannot be deleted: the case is what the bot watches to lift the ban, so the dialog explains this and shows when the ban expires. You can delete the case once the ban has ended. The deletion, with the case's details, is recorded in the audit log on the **Permissions** page. |
 | **Previous** / **Next** | Move through the cases 10 at a time. They appear only when there is more than one page. |

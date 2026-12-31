@@ -29,6 +29,10 @@
     "permissions": "अनुमतियाँ",
     "settings": "सेटिंग्स"
   },
+  "navGroups": {
+    "community": "समुदाय",
+    "server": "सर्वर"
+  },
   "actions": {
     "undo": "पूर्ववत करें",
     "save": "सहेजें",

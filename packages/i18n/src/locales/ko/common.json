@@ -29,6 +29,10 @@
     "permissions": "권한",
     "settings": "설정"
   },
+  "navGroups": {
+    "community": "커뮤니티",
+    "server": "서버"
+  },
   "actions": {
     "undo": "실행 취소",
     "save": "저장",

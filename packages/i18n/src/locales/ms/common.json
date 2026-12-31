@@ -29,6 +29,10 @@
     "permissions": "Kebenaran",
     "settings": "Tetapan"
   },
+  "navGroups": {
+    "community": "Komuniti",
+    "server": "Pelayan"
+  },
   "actions": {
     "undo": "Buat Asal",
     "save": "Simpan",

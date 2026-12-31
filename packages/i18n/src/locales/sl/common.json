@@ -29,6 +29,10 @@
     "permissions": "Dovoljenja",
     "settings": "Nastavitve"
   },
+  "navGroups": {
+    "community": "Skupnost",
+    "server": "Strežnik"
+  },
   "actions": {
     "undo": "Razveljavi",
     "save": "Shrani",

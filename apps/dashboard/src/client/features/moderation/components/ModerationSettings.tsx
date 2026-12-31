@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
+import { SettingRow, SettingsGroup } from "../../../shared/components/SettingRow";
 import { Icon } from "../../../shared/components/Icon";
 import { useChannels } from "../../../shared/hooks/useChannels";
 import { ApiError } from "../../../shared/lib/client";
@@ -7,7 +8,6 @@ import type { ModSettings } from "../../../shared/lib/schemas";
 import { Alert } from "../../../shared/ui/alert";
 import { Button } from "../../../shared/ui/button";
 import { DiscordSelect } from "../../../shared/ui/discord-select";
-import { Label } from "../../../shared/ui/label";
 import { Skeleton } from "../../../shared/ui/skeleton";
 import { Switch } from "../../../shared/ui/switch";
 import { useModSettings, useUpdateModSettings } from "../hooks/useModeration";
@@ -67,52 +67,35 @@ function SettingsForm({ guildId, settings }: { guildId: string; settings: ModSet
     });
 
   return (
-    <div className="rounded-lg bg-surface-container p-6 glass-edge">
-      <div className="space-y-6">
-        {/* DM on Punishment */}
-        <div className="flex items-center justify-between gap-4">
-          <div>
-            <p id="mod-dm-label" className="font-medium">{t("settings.dmOnPunishment")}</p>
-            <p id="mod-dm-desc" className="text-sm text-text-muted">
-              {t("settings.dmOnPunishmentDesc")}
-            </p>
-          </div>
-          <Switch
-            aria-labelledby="mod-dm-label"
-            aria-describedby="mod-dm-desc"
-            checked={settings.dmOnPunishment}
-            onCheckedChange={(checked) => save({ dmOnPunishment: checked })}
-          />
-        </div>
-
-        {/* Mod Log Channel */}
-        <div>
-          <Label htmlFor="mod-log-channel" className="mb-2 font-body text-base font-medium text-text">
-            {t("settings.modLogChannel")}
-          </Label>
-          <p id="mod-log-desc" className="mb-3 text-sm text-text-muted">
-            {t("settings.modLogChannelDesc")}
-          </p>
-          <DiscordSelect
-            id="mod-log-channel"
-            guildId={guildId}
-            type="text"
-            value={settings.modLogChannelId}
-            onValueChange={(modLogChannelId) => save({ modLogChannelId })}
-            placeholder={t("common:form.selectChannel")}
-            allowNone
-            noneLabel={t("common:labels.none")}
-            describedBy={missing ? "mod-log-missing" : "mod-log-desc"}
-            invalid={missing}
-            className="sm:w-64"
-          />
-          {missing && (
-            <p id="mod-log-missing" className="mt-2 text-sm text-danger">
-              {t("settings.channelMissing")}
-            </p>
-          )}
-        </div>
-      </div>
-    </div>
+    <SettingsGroup>
+      <SettingRow id="mod-dm" label={t("settings.dmOnPunishment")} description={t("settings.dmOnPunishmentDesc")}>
+        <Switch
+          aria-labelledby="mod-dm-label"
+          aria-describedby="mod-dm-desc"
+          checked={settings.dmOnPunishment}
+          onCheckedChange={(checked) => save({ dmOnPunishment: checked })}
+        />
+      </SettingRow>
+      <SettingRow
+        id="mod-log"
+        htmlFor="mod-log-channel"
+        label={t("settings.modLogChannel")}
+        description={t("settings.modLogChannelDesc")}
+        error={missing ? t("settings.channelMissing") : undefined}
+      >
+        <DiscordSelect
+          id="mod-log-channel"
+          guildId={guildId}
+          type="text"
+          value={settings.modLogChannelId}
+          onValueChange={(modLogChannelId) => save({ modLogChannelId })}
+          placeholder={t("common:form.selectChannel")}
+          allowNone
+          noneLabel={t("common:labels.none")}
+          describedBy={missing ? "mod-log-error" : "mod-log-desc"}
+          invalid={missing}
+        />
+      </SettingRow>
+    </SettingsGroup>
   );
 }

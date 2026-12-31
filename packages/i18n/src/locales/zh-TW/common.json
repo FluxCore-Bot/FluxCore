@@ -29,6 +29,10 @@
     "permissions": "權限",
     "settings": "設定"
   },
+  "navGroups": {
+    "community": "社群",
+    "server": "伺服器"
+  },
   "actions": {
     "undo": "復原",
     "save": "儲存",

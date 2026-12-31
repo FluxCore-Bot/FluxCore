@@ -29,6 +29,10 @@
     "permissions": "Разрешения",
     "settings": "Настройки"
   },
+  "navGroups": {
+    "community": "Общност",
+    "server": "Сървър"
+  },
   "actions": {
     "undo": "Отмени",
     "save": "Запази",
