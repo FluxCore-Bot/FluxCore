@@ -1,4 +1,5 @@
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
+import type { BotOutcome } from "../../../shared/lib/toastOutcome";
 import { apiFetch, getCsrfToken, ApiError } from "../../../shared/lib/client";
 
 /** How a welcome/farewell message is delivered. Mirrors `MessageStyle` in `packages/systems/src/welcome/types.ts`. */
@@ -126,7 +127,7 @@ export function useUpdateWelcomeConfig(guildId: string) {
 export function useTestWelcome(guildId: string) {
   return useMutation({
     mutationFn: async () => {
-      return apiFetch<{ success: boolean; channelId: string }>(
+      return apiFetch<BotOutcome>(
         `/api/guilds/${guildId}/welcome/test`,
         { method: "POST" },
       );

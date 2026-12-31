@@ -1,5 +1,10 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
 
+const mockNotify = vi.fn().mockResolvedValue(undefined);
+vi.mock("@fluxcore/systems/actions/persistence", () => ({
+  notifyCacheInvalidation: (...args: unknown[]) => mockNotify(...args),
+}));
+
 vi.mock("@fluxcore/config", () => ({
   config: {
     token: "test-token",
@@ -178,6 +183,7 @@ describe("anti-raid routes", () => {
           joinThreshold: 5,
         }),
       );
+      expect(mockNotify).toHaveBeenCalledWith("guild-1", "reloadAntiRaid");
     });
 
     it("strips unknown body fields (additionalProperties: false)", async () => {

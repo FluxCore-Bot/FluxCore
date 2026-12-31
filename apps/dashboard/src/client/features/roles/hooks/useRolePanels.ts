@@ -1,4 +1,5 @@
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
+import type { BotOutcome } from "../../../shared/lib/toastOutcome";
 import { apiFetch } from "../../../shared/lib/client";
 import {
   RolePanelListSchema,
@@ -61,7 +62,7 @@ export function useUpdateRolePanel(guildId: string) {
   const queryClient = useQueryClient();
   return useMutation({
     mutationFn: async ({ panelId, data }: { panelId: number; data: UpdateRolePanelData }) => {
-      return apiFetch<RolePanelItem>(
+      return apiFetch<RolePanelItem & BotOutcome>(
         `/api/guilds/${guildId}/role-panels/${panelId}`,
         {
           method: "PUT",
@@ -94,9 +95,14 @@ export function useDeleteRolePanel(guildId: string) {
 }
 
 export function useSendRolePanel(guildId: string) {
+  const queryClient = useQueryClient();
   return useMutation({
+    onSuccess: () => {
+      // It now counts as deployed.
+      queryClient.invalidateQueries({ queryKey: ["guilds", guildId, "role-panels"] });
+    },
     mutationFn: async (panelId: number) => {
-      return apiFetch<{ success: boolean; message: string }>(
+      return apiFetch<BotOutcome>(
         `/api/guilds/${guildId}/role-panels/${panelId}/send`,
         { method: "POST" },
       );

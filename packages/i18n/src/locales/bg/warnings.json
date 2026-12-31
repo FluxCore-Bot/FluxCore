@@ -65,9 +65,7 @@
     "dmOnWarn": "DM при предупреждение",
     "dmOnWarnDesc": "Изпращайте лично съобщение на потребителя, когато получи предупреждение.",
     "requireReason": "Задължителна причина",
-    "requireReasonDesc": "Модераторите трябва да предоставят причина при издаване на предупреждение.",
-    "maxWarnings": "Макс. предупреждения",
-    "maxWarningsDesc": "Максимален брой предупреждения на потребител (0 = неограничено)."
+    "requireReasonDesc": "Модераторите трябва да предоставят причина при издаване на предупреждение."
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",

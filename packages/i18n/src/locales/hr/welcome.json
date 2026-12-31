@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Konfiguracija dobrodoslice spremljena",
     "saveFailed": "Spremanje konfiguracije nije uspjelo",
-    "testSent": "Testna poruka ce biti poslana u <#{{channelId}}>",
+    "testSent": "Testna poruka poslana",
     "testFailed": "Slanje testne poruke nije uspjelo"
   },
   "defaults": {

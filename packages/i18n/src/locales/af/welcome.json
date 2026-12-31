@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Welkomkonfigurasie gestoor",
     "saveFailed": "Kon nie konfigurasie stoor nie",
-    "testSent": "Toetsboodskap sal na <#{{channelId}}> gestuur word",
+    "testSent": "Toetsboodskap gestuur",
     "testFailed": "Kon nie toetsboodskap stuur nie"
   },
   "defaults": {

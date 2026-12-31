@@ -4,6 +4,7 @@ export { default as DiscordMessagePreview } from "./DiscordMessagePreview";
 export { usePreviewContext } from "./usePreviewContext";
 export {
   welcomeVariables,
+  scheduledVariables,
   customCommandVariables,
   levelingVariables,
   tempvoiceVariables,

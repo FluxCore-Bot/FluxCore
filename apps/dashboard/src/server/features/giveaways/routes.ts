@@ -1,4 +1,5 @@
 import type { FastifyInstance } from "fastify";
+import { performBotTask } from "../../shared/botTasks.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
 import { requireAuth, requireGuildAdmin, requirePermission } from "../../shared/middleware.js";
 import { rateLimits } from "../../shared/rateLimit.js";
@@ -6,9 +7,8 @@ import {
   createGiveaway,
   getGiveaway,
   listGiveaways,
-  endGiveaway,
 } from "@fluxcore/systems/giveaways/persistence";
-import { selectWinners, rerollWinners } from "@fluxcore/systems/giveaways/winner";
+import { rerollWinners } from "@fluxcore/systems/giveaways/winner";
 import {
   GIVEAWAY_PAGE_SIZE,
   MAX_WINNERS,
@@ -139,9 +139,8 @@ export function registerGiveawayRoutes(app: FastifyInstance): void {
         return;
       }
 
-      const winners = selectWinners(giveaway);
-      const ended = await endGiveaway(giveawayId, winners);
-      reply.send(ended);
+      const done = await performBotTask(request, reply, { type: "giveaway.end", guildId, id: giveawayId });
+      if (done) reply.send({ ...(await getGiveaway(giveawayId, guildId)), warning: done.warning });
     },
   );
 
@@ -171,14 +170,13 @@ export function registerGiveawayRoutes(app: FastifyInstance): void {
         return;
       }
 
-      const newWinners = rerollWinners(giveaway);
-      if (newWinners.length === 0) {
+      if (rerollWinners(giveaway).length === 0) {
         reply.code(400).send({ error: "No eligible entrants remaining for reroll" });
         return;
       }
 
-      const updated = await endGiveaway(giveawayId, newWinners);
-      reply.send(updated);
+      const done = await performBotTask(request, reply, { type: "giveaway.reroll", guildId, id: giveawayId });
+      if (done) reply.send({ ...(await getGiveaway(giveawayId, guildId)), warning: done.warning });
     },
   );
 }

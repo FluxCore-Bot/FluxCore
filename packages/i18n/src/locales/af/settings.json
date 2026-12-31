@@ -10,7 +10,8 @@
     "saving": "Stoor...",
     "save": "Stoor Instellings",
     "saved": "Instellings gestoor",
-    "maxRulesError": "Maksimum reëls moet tussen 1 en 100 wees"
+    "maxRulesError": "Maksimum reëls moet tussen 1 en 100 wees",
+    "logChannelDesc": "FluxCore plaas hier wanneer 'n reël misluk."
   },
   "notifications": {
     "title": "Kennisgewing-voorkeure",

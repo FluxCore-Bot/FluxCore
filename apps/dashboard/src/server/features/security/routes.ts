@@ -1,4 +1,5 @@
 import type { FastifyInstance } from "fastify";
+import { notifyCacheInvalidation } from "@fluxcore/systems/actions/persistence";
 import { withDocs } from "../../shared/openapi-schemas.js";
 import { requireAuth, requireGuildAdmin, requirePermission } from "../../shared/middleware.js";
 import {
@@ -67,6 +68,7 @@ export function registerAntiRaidRoutes(app: FastifyInstance): void {
       }>;
 
       const config = await upsertAntiRaidConfig(guildId, body);
+      await notifyCacheInvalidation(guildId, "reloadAntiRaid");
       reply.send(config);
     },
   );

@@ -10,7 +10,8 @@
     "saving": "Sparar...",
     "save": "Spara inställningar",
     "saved": "Inställningar sparade",
-    "maxRulesError": "Maximalt antal regler måste vara mellan 1 och 100"
+    "maxRulesError": "Maximalt antal regler måste vara mellan 1 och 100",
+    "logChannelDesc": "FluxCore skriver här när en regel misslyckas."
   },
   "notifications": {
     "title": "Aviseringsinställningar",

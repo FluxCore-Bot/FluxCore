@@ -10,7 +10,8 @@
     "saving": "Gordetzen...",
     "save": "Ezarpenak gorde",
     "saved": "Ezarpenak gordeta",
-    "maxRulesError": "Gehieneko arauak 1 eta 100 artean egon behar dira"
+    "maxRulesError": "Gehieneko arauak 1 eta 100 artean egon behar dira",
+    "logChannelDesc": "FluxCorek hemen argitaratzen du arau batek huts egiten duenean."
   },
   "notifications": {
     "title": "Jakinarazpen hobespenak",

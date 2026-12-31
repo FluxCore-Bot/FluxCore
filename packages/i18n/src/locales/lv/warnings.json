@@ -65,9 +65,7 @@
     "dmOnWarn": "Zinojums par bridinajumu",
     "dmOnWarnDesc": "Suutit lietotajam privatu zinojumu, kad vins sanem bridinajumu.",
     "requireReason": "Obligats iemesls",
-    "requireReasonDesc": "Moderatoriem jabut noraditam iemeslam, izssniedzot bridinajumu.",
-    "maxWarnings": "Maksimalais bridinajumu skaits",
-    "maxWarningsDesc": "Maksimalais bridinajumu skaits lietotajam (0 = neierobezots)."
+    "requireReasonDesc": "Moderatoriem jabut noraditam iemeslam, izssniedzot bridinajumu."
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",

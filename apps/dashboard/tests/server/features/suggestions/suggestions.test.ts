@@ -2,6 +2,11 @@ import { describe, it, expect, vi, beforeEach } from "vitest";
 import Fastify from "fastify";
 import fastifyCookie from "@fastify/cookie";
 
+const mockAskBot = vi.fn();
+vi.mock("@fluxcore/systems/bridge/client", () => ({
+  askBot: (...args: unknown[]) => mockAskBot(...args),
+}));
+
 vi.mock("@fluxcore/utils", async (importOriginal) => {
   const actual = await importOriginal<typeof import("@fluxcore/utils")>();
   return {
@@ -25,13 +30,11 @@ vi.mock("@fluxcore/systems/suggestions/config", () => ({
 const mockGetSuggestions = vi.fn();
 const mockGetSuggestion = vi.fn();
 const mockCreateSuggestion = vi.fn();
-const mockUpdateSuggestionStatus = vi.fn();
 const mockDeleteSuggestion = vi.fn();
 vi.mock("@fluxcore/systems/suggestions/persistence", () => ({
   getSuggestions: (...args: unknown[]) => mockGetSuggestions(...args),
   getSuggestion: (...args: unknown[]) => mockGetSuggestion(...args),
   createSuggestion: (...args: unknown[]) => mockCreateSuggestion(...args),
-  updateSuggestionStatus: (...args: unknown[]) => mockUpdateSuggestionStatus(...args),
   deleteSuggestion: (...args: unknown[]) => mockDeleteSuggestion(...args),
 }));
 
@@ -62,6 +65,7 @@ const { registerSuggestionRoutes } = await import("../../../../src/server/featur
 
 async function buildApp() {
   const app = Fastify({ logger: false });
+  app.decorateRequest("t", (key: string) => key);
   await app.register(fastifyCookie);
   registerSuggestionRoutes(app);
   await app.ready();
@@ -115,7 +119,8 @@ describe("suggestions routes", () => {
   describe("PUT /api/guilds/:guildId/suggestions/:id/status", () => {
     it("updates suggestion status", async () => {
       const app = await buildApp();
-      mockUpdateSuggestionStatus.mockResolvedValueOnce({
+      mockAskBot.mockResolvedValueOnce({ ok: true });
+      mockGetSuggestion.mockResolvedValueOnce({
         id: 1,
         status: "approved",
         statusBy: "user-123",
@@ -128,19 +133,20 @@ describe("suggestions routes", () => {
       });
 
       expect(res.statusCode).toBe(200);
-      expect(mockUpdateSuggestionStatus).toHaveBeenCalledWith(
-        1,
-        "guild-123",
-        "approved",
-        "user-123",
-        "Looks good",
-      );
+      expect(mockAskBot).toHaveBeenCalledWith({
+        type: "suggestion.setStatus",
+        guildId: "guild-123",
+        id: 1,
+        status: "approved",
+        userId: "user-123",
+        reason: "Looks good",
+      });
       await app.close();
     });
 
     it("returns 404 for non-existent suggestion", async () => {
       const app = await buildApp();
-      mockUpdateSuggestionStatus.mockResolvedValueOnce(null);
+      mockAskBot.mockResolvedValueOnce({ ok: false, reason: "notFound" });
 
       const res = await app.inject({
         method: "PUT",

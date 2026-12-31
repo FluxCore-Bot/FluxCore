@@ -36,5 +36,15 @@
   },
   "csrf": {
     "invalidToken": "无效或缺少 CSRF 令牌"
+  },
+  "bot": {
+    "unreachable": "机器人没有响应。请检查 Discord，然后重试。",
+    "notFound": "此内容已不存在。",
+    "channelMissing": "该频道已不存在或不是文字频道。",
+    "cannotPost": "FluxCore 无权在该频道发布消息。",
+    "messageMissing": "找不到已发布的消息。请重新部署。",
+    "nothingToSend": "还没有可发送的内容。",
+    "notAllowedNow": "此操作已完成，或目前无法执行。",
+    "failed": "Discord 无法完成此操作。请重试。"
   }
 }

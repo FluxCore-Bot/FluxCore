@@ -65,9 +65,7 @@
     "dmOnWarn": "DM ob opozorilu",
     "dmOnWarnDesc": "Pošljite neposredno sporočilo uporabniku, ko prejme opozorilo.",
     "requireReason": "Zahtevaj razlog",
-    "requireReasonDesc": "Moderatorji morajo navesti razlog pri izdaji opozorila.",
-    "maxWarnings": "Maks opozoril",
-    "maxWarningsDesc": "Največje število opozoril na uporabnika (0 = neomejeno)."
+    "requireReasonDesc": "Moderatorji morajo navesti razlog pri izdaji opozorila."
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",

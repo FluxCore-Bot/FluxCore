@@ -10,7 +10,8 @@
     "saving": "Opslaan...",
     "save": "Instellingen opslaan",
     "saved": "Instellingen opgeslagen",
-    "maxRulesError": "Het maximale aantal regels moet tussen 1 en 100 liggen"
+    "maxRulesError": "Het maximale aantal regels moet tussen 1 en 100 liggen",
+    "logChannelDesc": "FluxCore plaatst hier een bericht als een regel mislukt."
   },
   "notifications": {
     "title": "Meldingsvoorkeuren",

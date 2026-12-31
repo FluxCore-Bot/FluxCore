@@ -398,7 +398,6 @@ export const WarnSettingsSchema = z.object({
   guildId: z.string(),
   dmOnWarn: z.boolean(),
   reasonRequired: z.boolean(),
-  maxWarnings: z.number(),
 });
 export type WarnSettings = z.infer<typeof WarnSettingsSchema>;
 
@@ -743,7 +742,6 @@ export const SuggestionSettingsSchema = z.object({
   guildId: z.string(),
   enabled: z.boolean(),
   channelId: z.string().nullable(),
-  reviewChannelId: z.string().nullable(),
   dmOnStatusChange: z.boolean(),
   autoThread: z.boolean(),
   anonymousMode: z.boolean(),

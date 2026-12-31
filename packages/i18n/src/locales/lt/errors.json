@@ -36,5 +36,15 @@
   },
   "csrf": {
     "invalidToken": "Netinkamas arba trukstamas CSRF zymeklis"
+  },
+  "bot": {
+    "unreachable": "Botas neatsakė. Patikrinkite „Discord“ ir bandykite dar kartą.",
+    "notFound": "To nebėra.",
+    "channelMissing": "Kanalo nebėra arba jis nėra tekstinis.",
+    "cannotPost": "FluxCore neleidžiama rašyti tame kanale.",
+    "messageMissing": "Paskelbta žinutė nerasta. Paskelbkite ją iš naujo.",
+    "nothingToSend": "Kol kas nėra ko siųsti.",
+    "notAllowedNow": "Tai jau padaryta arba šiuo metu neįmanoma.",
+    "failed": "„Discord“ nepavyko to užbaigti. Bandykite dar kartą."
   }
 }

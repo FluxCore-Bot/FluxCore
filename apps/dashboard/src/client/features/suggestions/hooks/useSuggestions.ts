@@ -1,4 +1,5 @@
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
+import type { BotOutcome } from "../../../shared/lib/toastOutcome";
 import { apiFetch } from "../../../shared/lib/client";
 import {
   SuggestionListResponseSchema,
@@ -43,14 +44,14 @@ export function useUpdateSuggestionStatus(guildId: string) {
       status: string;
       reason?: string;
     }) => {
-      const data = await apiFetch<unknown>(
+      const data = await apiFetch<BotOutcome>(
         `/api/guilds/${guildId}/suggestions/${id}/status`,
         {
           method: "PUT",
           body: JSON.stringify({ status, reason }),
         },
       );
-      return SuggestionSchema.parse(data);
+      return { ...SuggestionSchema.parse(data), warning: data.warning };
     },
     onSuccess: () => {
       queryClient.invalidateQueries({

@@ -65,9 +65,7 @@
     "dmOnWarn": "DM ved advarsel",
     "dmOnWarnDesc": "Send en direktemelding til brukeren når de mottar en advarsel.",
     "requireReason": "Krev grunn",
-    "requireReasonDesc": "Moderatorer må oppgi en grunn når de gir en advarsel.",
-    "maxWarnings": "Maks advarsler",
-    "maxWarningsDesc": "Maksimalt antall advarsler per bruker (0 = ubegrenset)."
+    "requireReasonDesc": "Moderatorer må oppgi en grunn når de gir en advarsel."
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",

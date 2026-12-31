@@ -1,5 +1,10 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
 
+const mockAskBot = vi.fn();
+vi.mock("@fluxcore/systems/bridge/client", () => ({
+  askBot: (...args: unknown[]) => mockAskBot(...args),
+}));
+
 vi.mock("@fluxcore/config", () => ({
   config: {
     token: "test-token",
@@ -104,6 +109,7 @@ import { registerWelcomeRoutes } from "../../../../src/server/features/welcome/r
 
 async function buildApp() {
   const app = Fastify();
+  app.decorateRequest("t", (key: string) => key);
   await app.register(fastifyCookie, { secret: "test-secret" });
   registerWelcomeRoutes(app);
   await app.ready();
@@ -320,6 +326,8 @@ describe("welcome routes", () => {
         welcomeChannelId: "ch-1",
         welcomeMessage: { title: "Welcome!" },
       });
+
+      mockAskBot.mockResolvedValueOnce({ ok: true, channelId: "ch-1" });
 
       const res = await app.inject({
         method: "POST",

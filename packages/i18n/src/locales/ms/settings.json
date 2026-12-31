@@ -10,7 +10,8 @@
     "saving": "Menyimpan...",
     "save": "Simpan Tetapan",
     "saved": "Tetapan disimpan",
-    "maxRulesError": "Peraturan maksimum mestilah antara 1 dan 100"
+    "maxRulesError": "Peraturan maksimum mestilah antara 1 dan 100",
+    "logChannelDesc": "FluxCore menyiarkan di sini apabila peraturan gagal."
   },
   "notifications": {
     "title": "Pilihan Pemberitahuan",

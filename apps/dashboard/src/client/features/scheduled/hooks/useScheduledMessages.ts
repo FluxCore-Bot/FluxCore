@@ -1,4 +1,5 @@
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
+import type { BotOutcome } from "../../../shared/lib/toastOutcome";
 import { apiFetch } from "../../../shared/lib/client";
 import {
   ScheduledMessageListResponseSchema,
@@ -109,7 +110,7 @@ export function useDeleteScheduledMessage(guildId: string) {
 export function useTestScheduledMessage(guildId: string) {
   return useMutation({
     mutationFn: async (id: number) => {
-      return apiFetch<{ success: boolean; channelId: string; message: ScheduledMessageContent }>(
+      return apiFetch<BotOutcome>(
         `/api/guilds/${guildId}/scheduled-messages/${id}/test`,
         { method: "POST" },
       );

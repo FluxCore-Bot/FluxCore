@@ -10,7 +10,8 @@
     "saving": "Se salvează...",
     "save": "Salvează Setările",
     "saved": "Setări salvate",
-    "maxRulesError": "Numărul maxim de reguli trebuie să fie între 1 și 100"
+    "maxRulesError": "Numărul maxim de reguli trebuie să fie între 1 și 100",
+    "logChannelDesc": "FluxCore postează aici când o regulă eșuează."
   },
   "notifications": {
     "title": "Preferințe Notificări",

@@ -1,5 +1,10 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
 
+const mockAskBot = vi.fn();
+vi.mock("@fluxcore/systems/bridge/client", () => ({
+  askBot: (...args: unknown[]) => mockAskBot(...args),
+}));
+
 vi.mock("@fluxcore/config", () => ({
   config: {
     token: "test-token",
@@ -110,6 +115,7 @@ import { registerTicketRoutes } from "../../../../src/server/features/tickets/ro
 
 async function buildApp() {
   const app = Fastify();
+  app.decorateRequest("t", (key: string) => key);
   await app.register(fastifyCookie, { secret: "test-secret" });
   registerTicketRoutes(app);
   await app.ready();
@@ -235,6 +241,7 @@ describe("ticket routes", () => {
         guildId: "guild-1",
         status: "open",
       });
+      mockAskBot.mockResolvedValueOnce({ ok: true });
 
       const res = await app.inject({
         method: "DELETE",
@@ -243,7 +250,24 @@ describe("ticket routes", () => {
       });
 
       expect(res.statusCode).toBe(200);
-      expect(mockCloseTicket).toHaveBeenCalledWith(1, "Force closed from dashboard");
+      expect(mockAskBot).toHaveBeenCalledWith({
+        type: "ticket.close",
+        guildId: "guild-1",
+        id: 1,
+        userId: expect.any(String),
+      });
+    });
+
+    it("leaves the ticket open when the bot does not answer", async () => {
+      mockGetTicketById.mockResolvedValueOnce({ id: 1, guildId: "guild-1", status: "open" });
+      mockAskBot.mockResolvedValueOnce({ ok: false, reason: "unreachable" });
+      const res = await app.inject({
+        method: "DELETE",
+        url: "/api/guilds/guild-1/tickets/1",
+        cookies: { session: app.signCookie("valid") },
+      });
+      expect(res.statusCode).toBe(503);
+      expect(mockCloseTicket).not.toHaveBeenCalled();
     });
   });
 

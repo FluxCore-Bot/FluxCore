@@ -36,5 +36,15 @@
   },
   "csrf": {
     "invalidToken": "Invalid or missing CSRF token"
+  },
+  "bot": {
+    "unreachable": "The bot didn't answer. Check Discord, then try again.",
+    "notFound": "This no longer exists.",
+    "channelMissing": "The channel no longer exists or isn't a text channel.",
+    "cannotPost": "FluxCore isn't allowed to post in that channel.",
+    "messageMissing": "The posted message wasn't found. Deploy it again.",
+    "nothingToSend": "There's nothing to send yet.",
+    "notAllowedNow": "This was already done, or isn't possible right now.",
+    "failed": "Discord couldn't complete this. Try again."
   }
 }

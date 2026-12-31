@@ -10,7 +10,8 @@
     "saving": "保存中...",
     "save": "設定を保存",
     "saved": "設定を保存しました",
-    "maxRulesError": "最大ルール数は1から100の間でなければなりません"
+    "maxRulesError": "最大ルール数は1から100の間でなければなりません",
+    "logChannelDesc": "ルールが失敗すると、FluxCoreがここに投稿します。"
   },
   "notifications": {
     "title": "通知設定",

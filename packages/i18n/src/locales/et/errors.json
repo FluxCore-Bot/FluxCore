@@ -36,5 +36,15 @@
   },
   "csrf": {
     "invalidToken": "Vigane või puuduv CSRF-token"
+  },
+  "bot": {
+    "unreachable": "Bot ei vastanud. Vaata Discordi ja proovi siis uuesti.",
+    "notFound": "Seda enam ei ole.",
+    "channelMissing": "Kanalit enam ei ole või see pole tekstikanal.",
+    "cannotPost": "FluxCore ei tohi sellesse kanalisse postitada.",
+    "messageMissing": "Postitatud sõnumit ei leitud. Avalda see uuesti.",
+    "nothingToSend": "Pole veel midagi saata.",
+    "notAllowedNow": "See on juba tehtud või pole praegu võimalik.",
+    "failed": "Discord ei saanud seda lõpule viia. Proovi uuesti."
   }
 }

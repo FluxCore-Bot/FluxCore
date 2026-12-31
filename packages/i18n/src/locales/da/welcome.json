@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Velkomstkonfiguration gemt",
     "saveFailed": "Kunne ikke gemme konfiguration",
-    "testSent": "Testbesked sendes til <#{{channelId}}>",
+    "testSent": "Testbesked sendt",
     "testFailed": "Kunne ikke sende testbesked"
   },
   "defaults": {

@@ -65,9 +65,7 @@
     "dmOnWarn": "DM hoiatuse korral",
     "dmOnWarnDesc": "Saada kasutajale otse-sõnum, kui ta hoiatuse saab.",
     "requireReason": "Nõua põhjust",
-    "requireReasonDesc": "Moderaatorid peavad hoiatuse andmisel põhjuse esitama.",
-    "maxWarnings": "Maks hoiatusi",
-    "maxWarningsDesc": "Maksimaalne hoiatuste arv kasutaja kohta (0 = piiramatu)."
+    "requireReasonDesc": "Moderaatorid peavad hoiatuse andmisel põhjuse esitama."
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",

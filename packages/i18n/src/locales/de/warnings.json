@@ -65,9 +65,7 @@
     "dmOnWarn": "DM bei Verwarnung",
     "dmOnWarnDesc": "Dem Benutzer eine Direktnachricht senden, wenn er eine Verwarnung erhaelt.",
     "requireReason": "Grund erforderlich",
-    "requireReasonDesc": "Moderatoren muessen einen Grund angeben, wenn sie eine Verwarnung aussprechen.",
-    "maxWarnings": "Maximale Verwarnungen",
-    "maxWarningsDesc": "Maximale Verwarnungen pro Benutzer (0 = unbegrenzt)."
+    "requireReasonDesc": "Moderatoren muessen einen Grund angeben, wenn sie eine Verwarnung aussprechen."
   },
   "noWarningsDesc": "Es wurden noch keine Verwarnungen ausgesprochen",
   "confirmDelete": "Möchtest du dieses Element wirklich löschen? Diese Aktion kann nicht rückgängig gemacht werden.",

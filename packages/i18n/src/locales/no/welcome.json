@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Velkomstkonfigurasjon lagret",
     "saveFailed": "Kunne ikke lagre konfigurasjon",
-    "testSent": "Testmelding sendes til <#{{channelId}}>",
+    "testSent": "Testmelding sendt",
     "testFailed": "Kunne ikke sende testmelding"
   },
   "defaults": {

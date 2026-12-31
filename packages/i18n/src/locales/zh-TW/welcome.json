@@ -62,7 +62,7 @@
   "toast": {
     "saved": "歡迎設定已儲存",
     "saveFailed": "儲存設定失敗",
-    "testSent": "測試訊息將傳送到 <#{{channelId}}>",
+    "testSent": "測試訊息已傳送",
     "testFailed": "傳送測試訊息失敗"
   },
   "defaults": {

@@ -1,4 +1,5 @@
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
+import type { BotOutcome } from "../../../shared/lib/toastOutcome";
 import { apiFetch } from "../../../shared/lib/client";
 import {
   TicketListResponseSchema,
@@ -129,7 +130,7 @@ export function useSendTicketPanel(guildId: string) {
   const queryClient = useQueryClient();
   return useMutation({
     mutationFn: async (panelId: number) => {
-      return apiFetch(`/api/guilds/${guildId}/ticket-panels/${panelId}/send`, {
+      return apiFetch<BotOutcome>(`/api/guilds/${guildId}/ticket-panels/${panelId}/send`, {
         method: "POST",
       });
     },

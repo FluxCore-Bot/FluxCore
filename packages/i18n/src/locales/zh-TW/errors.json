@@ -36,5 +36,15 @@
   },
   "csrf": {
     "invalidToken": "無效或缺少 CSRF 權杖"
+  },
+  "bot": {
+    "unreachable": "機器人沒有回應。請檢查 Discord，然後重試。",
+    "notFound": "此內容已不存在。",
+    "channelMissing": "該頻道已不存在或不是文字頻道。",
+    "cannotPost": "FluxCore 無權在該頻道發布訊息。",
+    "messageMissing": "找不到已發布的訊息。請重新部署。",
+    "nothingToSend": "還沒有可傳送的內容。",
+    "notAllowedNow": "此操作已完成，或目前無法執行。",
+    "failed": "Discord 無法完成此操作。請重試。"
   }
 }

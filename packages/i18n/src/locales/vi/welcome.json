@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Đã lưu cấu hình chào mừng",
     "saveFailed": "Lưu cấu hình thất bại",
-    "testSent": "Tin nhắn kiểm tra sẽ được gửi đến <#{{channelId}}>",
+    "testSent": "Đã gửi tin nhắn kiểm tra",
     "testFailed": "Gửi tin nhắn kiểm tra thất bại"
   },
   "defaults": {

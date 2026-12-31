@@ -32,9 +32,19 @@
   "server": {
     "internalError": "Error intern del servidor",
     "serviceUnavailable": "Servei temporalment no disponible",
-    "rateLimited": "Massa sol\u00b7licituds. Si us plau, torna-ho a intentar mes tard."
+    "rateLimited": "Massa sol·licituds. Si us plau, torna-ho a intentar mes tard."
   },
   "csrf": {
     "invalidToken": "Token CSRF no valid o absent"
+  },
+  "bot": {
+    "unreachable": "El bot no ha respost. Comprova Discord i torna-ho a provar.",
+    "notFound": "Això ja no existeix.",
+    "channelMissing": "El canal ja no existeix o no és de text.",
+    "cannotPost": "FluxCore no té permís per publicar en aquest canal.",
+    "messageMissing": "No s'ha trobat el missatge publicat. Torna'l a publicar.",
+    "nothingToSend": "Encara no hi ha res per enviar.",
+    "notAllowedNow": "Això ja s'ha fet o ara no és possible.",
+    "failed": "Discord no ho ha pogut completar. Torna-ho a provar."
   }
 }

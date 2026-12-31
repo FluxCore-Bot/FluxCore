@@ -62,7 +62,7 @@
   "toast": {
     "saved": "Pasisveikinimo konfiguracija issaugota",
     "saveFailed": "Nepavyko issaugoti konfiguracijos",
-    "testSent": "Testine zinute bus issiusta i <#{{channelId}}>",
+    "testSent": "Testine zinute issiusta",
     "testFailed": "Nepavyko issiusti testines zinutes"
   },
   "defaults": {

@@ -65,9 +65,7 @@
     "dmOnWarn": "DM κατά προειδοποίηση",
     "dmOnWarnDesc": "Αποστολή προσωπικού μηνύματος στον χρήστη όταν λαμβάνει προειδοποίηση.",
     "requireReason": "Υποχρεωτική αιτιολογία",
-    "requireReasonDesc": "Οι συντονιστές πρέπει να παρέχουν αιτιολογία κατά την έκδοση προειδοποίησης.",
-    "maxWarnings": "Μέγ. προειδοποιήσεις",
-    "maxWarningsDesc": "Μέγιστος αριθμός προειδοποιήσεων ανά χρήστη (0 = απεριόριστο)."
+    "requireReasonDesc": "Οι συντονιστές πρέπει να παρέχουν αιτιολογία κατά την έκδοση προειδοποίησης."
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",

@@ -241,7 +241,6 @@ export function registerWarningRoutes(app: FastifyInstance): void {
             properties: {
               dmOnWarn: { type: "boolean" },
               reasonRequired: { type: "boolean" },
-              maxWarnings: { type: "integer", minimum: 0 },
             },
             additionalProperties: false,
           },
@@ -254,13 +253,11 @@ export function registerWarningRoutes(app: FastifyInstance): void {
       const body = request.body as {
         dmOnWarn?: boolean;
         reasonRequired?: boolean;
-        maxWarnings?: number;
       };
 
       const update: Record<string, unknown> = {};
       if (body.dmOnWarn !== undefined) update.dmOnWarn = body.dmOnWarn;
       if (body.reasonRequired !== undefined) update.reasonRequired = body.reasonRequired;
-      if (body.maxWarnings !== undefined) update.maxWarnings = body.maxWarnings;
 
       const settings = await upsertWarnSettings(guildId, update);
       reply.send(settings);

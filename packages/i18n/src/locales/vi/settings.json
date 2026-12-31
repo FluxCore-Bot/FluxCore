@@ -10,7 +10,8 @@
     "saving": "Đang lưu...",
     "save": "Lưu Cài Đặt",
     "saved": "Đã lưu cài đặt",
-    "maxRulesError": "Số quy tắc tối đa phải nằm trong khoảng từ 1 đến 100"
+    "maxRulesError": "Số quy tắc tối đa phải nằm trong khoảng từ 1 đến 100",
+    "logChannelDesc": "FluxCore đăng ở đây khi một quy tắc thất bại."
   },
   "notifications": {
     "title": "Tùy Chọn Thông Báo",

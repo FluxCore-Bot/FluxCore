@@ -1,4 +1,5 @@
 import type { FastifyInstance } from "fastify";
+import { performBotTask } from "../../shared/botTasks.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
 import { randomUUID } from "node:crypto";
 import { requireAuth, requireGuildAdmin, requirePermission } from "../../shared/middleware.js";
@@ -204,7 +205,12 @@ export function registerWelcomeRoutes(app: FastifyInstance): void {
         return;
       }
 
-      reply.send({ success: true, channelId: config.welcomeChannelId });
+      const done = await performBotTask(request, reply, {
+        type: "welcome.test",
+        guildId,
+        userId: request.session!.userId,
+      });
+      if (done) reply.send({ success: true, ...done });
     },
   );
 

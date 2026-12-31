@@ -1,4 +1,5 @@
 import type { FastifyInstance } from "fastify";
+import { botFailureMessage, performBotTask } from "../../shared/botTasks.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
 import { requireAuth, requireGuildAdmin, requirePermission } from "../../shared/middleware.js";
 import {
@@ -8,7 +9,6 @@ import {
 import {
   getTickets,
   getTicketById,
-  closeTicket,
   getTicketPanels,
   getTicketPanel,
   createTicketPanel,
@@ -109,8 +109,18 @@ export function registerTicketRoutes(app: FastifyInstance): void {
         return;
       }
 
-      await closeTicket(id, "Force closed from dashboard");
-      reply.send({ success: true });
+      if (ticket.status === "closed") {
+        reply.code(409).send(botFailureMessage(request, "notAllowedNow"));
+        return;
+      }
+
+      const done = await performBotTask(request, reply, {
+        type: "ticket.close",
+        guildId,
+        id,
+        userId: request.session!.userId,
+      });
+      if (done) reply.send({ success: true, ...done });
     },
   );
 
@@ -302,12 +312,12 @@ export function registerTicketRoutes(app: FastifyInstance): void {
     },
   );
 
-  // POST send panel message (placeholder — actual sending requires bot client)
+  // POST send panel message
   app.post(
     "/api/guilds/:guildId/ticket-panels/:panelId/send",
     {
       preHandler: [requireAuth, requireGuildAdmin, requirePermission("tickets.panels.manage")],
-      schema: withDocs({ params: { type: "object", properties: { guildId: { type: "string" } }, required: ["guildId"] } }, { tag: "Tickets", response: { 200: { type: "object", properties: { success: { type: "boolean" }, panelId: { type: "integer" } } } } }),
+      schema: withDocs({ params: { type: "object", properties: { guildId: { type: "string" } }, required: ["guildId"] } }, { tag: "Tickets", response: { 200: { type: "object", properties: { success: { type: "boolean" }, channelId: { type: "string" }, warning: { type: "string" } } } } }),
     },
     async (request, reply) => {
       const { guildId, panelId } = request.params as { guildId: string; panelId: string };
@@ -323,9 +333,8 @@ export function registerTicketRoutes(app: FastifyInstance): void {
         return;
       }
 
-      // The actual message sending is done via bot webhook/cache invalidation
-      // For now return the panel so the bot can pick it up
-      reply.send({ success: true, panelId: id });
+      const done = await performBotTask(request, reply, { type: "ticketPanel.publish", guildId, id });
+      if (done) reply.send({ success: true, ...done });
     },
   );
 

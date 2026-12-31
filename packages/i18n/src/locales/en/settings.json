@@ -10,7 +10,8 @@
     "saving": "Saving...",
     "save": "Save Settings",
     "saved": "Settings saved",
-    "maxRulesError": "Max rules must be between 1 and 100"
+    "maxRulesError": "Max rules must be between 1 and 100",
+    "logChannelDesc": "FluxCore posts here when a rule fails."
   },
   "notifications": {
     "title": "Notification Preferences",

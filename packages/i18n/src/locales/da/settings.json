@@ -10,7 +10,8 @@
     "saving": "Gemmer...",
     "save": "Gem indstillinger",
     "saved": "Indstillinger gemt",
-    "maxRulesError": "Maksimalt antal regler skal være mellem 1 og 100"
+    "maxRulesError": "Maksimalt antal regler skal være mellem 1 og 100",
+    "logChannelDesc": "FluxCore skriver her, når en regel fejler."
   },
   "notifications": {
     "title": "Notifikationsindstillinger",

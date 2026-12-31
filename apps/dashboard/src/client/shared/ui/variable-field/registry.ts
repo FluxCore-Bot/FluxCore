@@ -12,6 +12,9 @@ export const welcomeVariables: VariableDescriptor[] = [
   { token: "{server.icon}", labelKey: "variables.serverIcon", example: "https://cdn.discordapp.com/embed/avatars/0.png", group: "server", realKey: "serverIcon" },
 ];
 
+/** A scheduled message has no member to mention, so only the server applies. */
+export const scheduledVariables = welcomeVariables.filter((v) => v.group === "server");
+
 export const customCommandVariables: VariableDescriptor[] = [
   { token: "{user}", labelKey: "variables.entries.user", example: "@Ada", group: "user", realKey: "userMention" },
   { token: "{username}", labelKey: "variables.entries.username", example: "Ada", group: "user", realKey: "userName" },

@@ -36,5 +36,15 @@
   },
   "csrf": {
     "invalidToken": "Token CSRF invalid sau lipsă"
+  },
+  "bot": {
+    "unreachable": "Botul nu a răspuns. Verifică Discord, apoi încearcă din nou.",
+    "notFound": "Acesta nu mai există.",
+    "channelMissing": "Canalul nu mai există sau nu este de text.",
+    "cannotPost": "FluxCore nu are voie să posteze în acel canal.",
+    "messageMissing": "Mesajul postat nu a fost găsit. Publică-l din nou.",
+    "nothingToSend": "Încă nu este nimic de trimis.",
+    "notAllowedNow": "S-a făcut deja sau nu este posibil acum.",
+    "failed": "Discord nu a putut finaliza acțiunea. Încearcă din nou."
   }
 }

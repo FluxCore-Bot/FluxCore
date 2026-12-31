@@ -10,7 +10,8 @@
     "saving": "Enregistrement...",
     "save": "Enregistrer les paramètres",
     "saved": "Paramètres enregistrés",
-    "maxRulesError": "Le nombre maximum de règles doit être compris entre 1 et 100"
+    "maxRulesError": "Le nombre maximum de règles doit être compris entre 1 et 100",
+    "logChannelDesc": "FluxCore publie ici lorsqu'une règle échoue."
   },
   "notifications": {
     "title": "Préférences de notifications",

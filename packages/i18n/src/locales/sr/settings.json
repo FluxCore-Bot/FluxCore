@@ -10,7 +10,8 @@
     "saving": "Чување...",
     "save": "Сачувај подешавања",
     "saved": "Подешавања сачувана",
-    "maxRulesError": "Максималан број правила мора бити између 1 и 100"
+    "maxRulesError": "Максималан број правила мора бити између 1 и 100",
+    "logChannelDesc": "FluxCore objavljuje ovde kada pravilo ne uspe."
   },
   "notifications": {
     "title": "Подешавања обавештења",

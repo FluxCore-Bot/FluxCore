@@ -65,9 +65,7 @@
     "dmOnWarn": "DM vid varning",
     "dmOnWarnDesc": "Skicka ett direktmeddelande till användaren när de får en varning.",
     "requireReason": "Kräv orsak",
-    "requireReasonDesc": "Moderatorer måste ange en orsak när de utfärdar en varning.",
-    "maxWarnings": "Max varningar",
-    "maxWarningsDesc": "Maximalt antal varningar per användare (0 = obegränsat)."
+    "requireReasonDesc": "Moderatorer måste ange en orsak när de utfärdar en varning."
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",

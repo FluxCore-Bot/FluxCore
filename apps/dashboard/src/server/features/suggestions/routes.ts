@@ -1,4 +1,5 @@
 import type { FastifyInstance } from "fastify";
+import { performBotTask } from "../../shared/botTasks.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
 import { requireAuth, requireGuildAdmin, requirePermission } from "../../shared/middleware.js";
 import {
@@ -8,7 +9,7 @@ import {
 import {
   getSuggestions,
   createSuggestion,
-  updateSuggestionStatus,
+  getSuggestion,
   deleteSuggestion,
 } from "@fluxcore/systems/suggestions/persistence";
 import { SUGGESTIONS_PAGE_SIZE, VALID_STATUSES } from "@fluxcore/systems/suggestions/constants";
@@ -108,21 +109,15 @@ export function registerSuggestionRoutes(app: FastifyInstance): void {
         return;
       }
 
-      const session = request.session!;
-      const updated = await updateSuggestionStatus(
-        suggestionId,
+      const done = await performBotTask(request, reply, {
+        type: "suggestion.setStatus",
         guildId,
-        body.status,
-        session.userId,
-        body.reason,
-      );
-
-      if (!updated) {
-        reply.code(404).send({ error: "Suggestion not found" });
-        return;
-      }
-
-      reply.send(updated);
+        id: suggestionId,
+        status: body.status,
+        userId: request.session!.userId,
+        reason: body.reason,
+      });
+      if (done) reply.send({ ...(await getSuggestion(suggestionId, guildId)), warning: done.warning });
     },
   );
 
@@ -187,7 +182,6 @@ export function registerSuggestionRoutes(app: FastifyInstance): void {
             properties: {
               enabled: { type: "boolean" },
               channelId: { type: ["string", "null"] },
-              reviewChannelId: { type: ["string", "null"] },
               dmOnStatusChange: { type: "boolean" },
               autoThread: { type: "boolean" },
               anonymousMode: { type: "boolean" },
@@ -203,7 +197,6 @@ export function registerSuggestionRoutes(app: FastifyInstance): void {
       const body = request.body as Partial<{
         enabled: boolean;
         channelId: string | null;
-        reviewChannelId: string | null;
         dmOnStatusChange: boolean;
         autoThread: boolean;
         anonymousMode: boolean;

@@ -10,7 +10,8 @@
     "saving": "Mentés...",
     "save": "Beállítások mentése",
     "saved": "Beállítások mentve",
-    "maxRulesError": "A szabályok maximális száma 1 és 100 között kell legyen"
+    "maxRulesError": "A szabályok maximális száma 1 és 100 között kell legyen",
+    "logChannelDesc": "A FluxCore ide ír, ha egy szabály hibába ütközik."
   },
   "notifications": {
     "title": "Értesítési beállítások",

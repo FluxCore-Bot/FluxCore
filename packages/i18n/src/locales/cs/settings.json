@@ -10,7 +10,8 @@
     "saving": "Ukládání...",
     "save": "Uložit nastavení",
     "saved": "Nastavení uloženo",
-    "maxRulesError": "Maximální počet pravidel musí být mezi 1 a 100"
+    "maxRulesError": "Maximální počet pravidel musí být mezi 1 a 100",
+    "logChannelDesc": "FluxCore sem napíše, když některé pravidlo selže."
   },
   "notifications": {
     "title": "Předvolby oznámení",

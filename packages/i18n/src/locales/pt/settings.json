@@ -10,7 +10,8 @@
     "saving": "A guardar...",
     "save": "Guardar definições",
     "saved": "Definições guardadas",
-    "maxRulesError": "O número máximo de regras deve estar entre 1 e 100"
+    "maxRulesError": "O número máximo de regras deve estar entre 1 e 100",
+    "logChannelDesc": "O FluxCore publica aqui quando uma regra falha."
   },
   "notifications": {
     "title": "Preferências de notificações",

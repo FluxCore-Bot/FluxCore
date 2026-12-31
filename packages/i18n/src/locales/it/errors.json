@@ -36,5 +36,15 @@
   },
   "csrf": {
     "invalidToken": "Token CSRF non valido o mancante"
+  },
+  "bot": {
+    "unreachable": "Il bot non ha risposto. Controlla Discord, poi riprova.",
+    "notFound": "Questo elemento non esiste più.",
+    "channelMissing": "Il canale non esiste più o non è testuale.",
+    "cannotPost": "FluxCore non può pubblicare in quel canale.",
+    "messageMissing": "Il messaggio pubblicato non è stato trovato. Pubblicalo di nuovo.",
+    "nothingToSend": "Non c'è ancora nulla da inviare.",
+    "notAllowedNow": "È già stato fatto o non è possibile in questo momento.",
+    "failed": "Discord non è riuscito a completare l'operazione. Riprova."
   }
 }

@@ -36,5 +36,15 @@
   },
   "csrf": {
     "invalidToken": "Jeton CSRF invalide ou manquant"
+  },
+  "bot": {
+    "unreachable": "Le bot n'a pas répondu. Vérifiez Discord, puis réessayez.",
+    "notFound": "Cet élément n'existe plus.",
+    "channelMissing": "Le salon n'existe plus ou n'est pas un salon textuel.",
+    "cannotPost": "FluxCore n'est pas autorisé à publier dans ce salon.",
+    "messageMissing": "Le message publié est introuvable. Déployez-le à nouveau.",
+    "nothingToSend": "Il n'y a encore rien à envoyer.",
+    "notAllowedNow": "C'est déjà fait, ou impossible pour le moment.",
+    "failed": "Discord n'a pas pu terminer cette action. Réessayez."
   }
 }

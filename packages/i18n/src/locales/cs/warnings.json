@@ -65,9 +65,7 @@
     "dmOnWarn": "DM on Warn",
     "dmOnWarnDesc": "Send a direct message to the user when they receive a warning.",
     "requireReason": "Require Reason",
-    "requireReasonDesc": "Moderators must provide a reason when issuing a warning.",
-    "maxWarnings": "Max Warnings",
-    "maxWarningsDesc": "Maximum warnings per user (0 = unlimited)."
+    "requireReasonDesc": "Moderators must provide a reason when issuing a warning."
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",

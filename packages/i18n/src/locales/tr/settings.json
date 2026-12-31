@@ -10,7 +10,8 @@
     "saving": "Kaydediliyor...",
     "save": "Ayarları Kaydet",
     "saved": "Ayarlar kaydedildi",
-    "maxRulesError": "Maksimum kural sayısı 1 ile 100 arasında olmalıdır"
+    "maxRulesError": "Maksimum kural sayısı 1 ile 100 arasında olmalıdır",
+    "logChannelDesc": "Bir kural başarısız olduğunda FluxCore buraya yazar."
   },
   "notifications": {
     "title": "Bildirim Tercihleri",

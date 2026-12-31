@@ -10,7 +10,8 @@
     "saving": "Saugoma...",
     "save": "Išsaugoti nustatymus",
     "saved": "Nustatymai išsaugoti",
-    "maxRulesError": "Maksimalus taisyklių skaičius turi būti nuo 1 iki 100"
+    "maxRulesError": "Maksimalus taisyklių skaičius turi būti nuo 1 iki 100",
+    "logChannelDesc": "FluxCore čia parašo, kai taisyklė nepavyksta."
   },
   "notifications": {
     "title": "Pranešimų nuostatos",
