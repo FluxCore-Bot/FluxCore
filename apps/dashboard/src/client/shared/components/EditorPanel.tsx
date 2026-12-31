@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { useDiscardPrompt } from "../hooks/useDiscardPrompt";
 import { Button } from "../ui/button";
 import { Sheet } from "../ui/sheet";
+import { usePanelExit } from "./PanelPresence";
 
 interface EditorPanelProps {
   title: string;
@@ -20,7 +21,8 @@ interface EditorPanelProps {
 
 /**
  * Creates or edits one item of a list, in a panel at the side. Mount it to
- * open it, with a key per item, so its fields start from that item.
+ * open it, with a key per item, so its fields start from that item, and inside
+ * a PanelPresence, so it can slide out again.
  */
 export function EditorPanel({
   title,
@@ -34,7 +36,9 @@ export function EditorPanel({
 }: EditorPanelProps) {
   const { t } = useTranslation("common");
   const formId = useId();
-  const { guard, prompt } = useDiscardPrompt(dirty);
+  // Saved or given up already, so there is nothing left to protect.
+  const leaving = usePanelExit() !== null;
+  const { guard, prompt } = useDiscardPrompt(dirty && !leaving);
   const close = () => guard(onClose);
 
   return (
@@ -64,7 +68,7 @@ export function EditorPanel({
           noValidate
           onSubmit={(event) => {
             event.preventDefault();
-            if (!saving) onSave();
+            if (!saving && !leaving) onSave();
           }}
         >
           <fieldset disabled={readOnly} className="min-w-0 space-y-6">

@@ -26,7 +26,7 @@ export function CTASection() {
                 href={botInfo.inviteUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group inline-flex h-12 items-center gap-2.5 rounded-lg bg-accent px-8 font-semibold text-bg shadow-lg shadow-accent/20 transition-all duration-200 hover:brightness-110 active:scale-[0.98]"
+                className="group inline-flex h-12 items-center gap-2.5 rounded-lg bg-accent px-8 font-semibold text-bg shadow-lg shadow-accent/20 transition duration-200 hover:brightness-110 active:scale-[0.98]"
               >
                 <Icon name="add_circle" size={18} />
                 {t("cta.addToServer")}
@@ -34,7 +34,7 @@ export function CTASection() {
             )}
             <a
               href="/auth/login"
-              className="inline-flex h-12 items-center gap-2.5 rounded-lg border border-outline-variant/20 bg-surface-high px-8 font-semibold text-text transition-all duration-200 hover:bg-surface-hover active:scale-[0.98]"
+              className="inline-flex h-12 items-center gap-2.5 rounded-lg border border-outline-variant/20 bg-surface-high px-8 font-semibold text-text transition duration-200 hover:bg-surface-hover active:scale-[0.98]"
             >
               <Icon name="bolt" size={18} />
               {t("cta.openDashboard")}

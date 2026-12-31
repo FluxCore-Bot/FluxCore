@@ -6,6 +6,7 @@ import { usePermissions } from "../../../features/permissions/hooks/usePermissio
 import { RolePanelEditor } from "../../../features/roles/components/RolePanelEditor";
 import { useDeleteRolePanel, useRolePanels, useSendRolePanel } from "../../../features/roles/hooks/useRolePanels";
 import { ChannelName } from "../../../shared/components/ChannelName";
+import { PanelPresence } from "../../../shared/components/PanelPresence";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
 import { EmptyState } from "../../../shared/components/EmptyState";
 import { Icon } from "../../../shared/components/Icon";
@@ -143,15 +144,17 @@ export function RolesPage() {
         </div>
       )}
 
-      {editing && (
-        <RolePanelEditor
-          key={editing === "new" ? "new" : editing.id}
-          guildId={guildId}
-          panel={editing === "new" ? null : editing}
-          readOnly={!canManage}
-          onClose={() => setEditing(null)}
-        />
-      )}
+      <PanelPresence>
+        {editing && (
+          <RolePanelEditor
+            key={editing === "new" ? "new" : editing.id}
+            guildId={guildId}
+            panel={editing === "new" ? null : editing}
+            readOnly={!canManage}
+            onClose={() => setEditing(null)}
+          />
+        )}
+      </PanelPresence>
       <ConfirmDialog
         open={deleting !== null}
         onOpenChange={(open) => { if (!open) setDeleting(null); }}

@@ -29,7 +29,7 @@ function UninstalledGuildCard({
   const { t } = useTranslation("guilds");
 
   const body = (
-    <Card className="group relative h-full border border-dashed border-outline-variant/25 p-5 transition-all duration-300 hover:border-accent/40">
+    <Card className="group relative h-full border border-dashed border-outline-variant/25 p-5 transition duration-300 hover:border-accent/40">
       <div className="mb-4">
         <GuildIcon guild={guild} className="h-16 w-16 rounded-xl text-2xl opacity-50 shadow-lg" />
       </div>
@@ -91,7 +91,7 @@ export function GuildCard({
       data-testid="guild-card"
       className="hover:no-underline"
     >
-      <Card className="group relative h-full border border-transparent p-5 transition-all duration-300 hover:border-outline-variant/20">
+      <Card className="group relative h-full border border-transparent p-5 transition duration-300 hover:border-outline-variant/20">
         <div className="mb-4">
           <GuildIcon guild={guild} className="h-16 w-16 rounded-xl text-2xl shadow-lg" />
         </div>

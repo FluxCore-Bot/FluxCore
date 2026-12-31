@@ -67,7 +67,7 @@ function DelayNodeComponent({ data, selected }: NodeProps) {
         role="group"
         data-validation={validationState ?? undefined}
         aria-label={t("nodes.ariaDelay", { label })}
-        className={`min-w-[160px] max-w-[220px] rounded-lg border-2 px-4 py-3 transition-all ${getBorderClass(selected, validationState)}`}
+        className={`min-w-[160px] max-w-[220px] rounded-lg border-2 px-4 py-3 transition-[background-color,border-color,box-shadow] ${getBorderClass(selected, validationState)}`}
       >
         <div className="mb-1.5 flex items-center gap-2">
           <div className="flex h-6 w-6 items-center justify-center rounded bg-text-muted/15">

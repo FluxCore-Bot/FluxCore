@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { Reveal } from "../../../shared/components/Reveal";
 import { EmbedEditor } from "../../../shared/components/EmbedEditor";
 import { SettingRow, SettingsGroup } from "../../../shared/components/SettingRow";
 import { SettingsSection } from "../../../shared/components/SettingsForm";
@@ -122,7 +123,7 @@ export function MessageSettings({ guildId, kind, value, onChange, real }: Messag
             checked={value.imageEnabled}
             onChange={(imageEnabled) => onChange({ imageEnabled })}
           />
-          {value.imageEnabled && (
+          <Reveal when={value.imageEnabled}>
             <div className="py-5">
               <WelcomeImageEditor
                 guildId={guildId}
@@ -131,7 +132,7 @@ export function MessageSettings({ guildId, kind, value, onChange, real }: Messag
                 type={kind}
               />
             </div>
-          )}
+          </Reveal>
         </SettingsGroup>
       </SettingsSection>
     </>

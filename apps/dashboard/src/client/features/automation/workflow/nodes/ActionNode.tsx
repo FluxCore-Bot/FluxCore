@@ -67,7 +67,7 @@ function ActionNodeComponent({ data, selected }: NodeProps) {
         role="group"
         data-validation={validationState ?? undefined}
         aria-label={t("nodes.ariaAction", { index: index + 1, label })}
-        className={`min-w-[220px] max-w-[260px] rounded-lg border px-4 py-3 transition-all glass-edge ${getBorderClass(selected, validationState)}`}
+        className={`min-w-[220px] max-w-[260px] rounded-lg border px-4 py-3 transition-[background-color,border-color,box-shadow] glass-edge ${getBorderClass(selected, validationState)}`}
       >
         <div className="mb-1.5 flex items-center gap-2">
           <div className="flex h-6 w-6 items-center justify-center rounded bg-secondary/15">

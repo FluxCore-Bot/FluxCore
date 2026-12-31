@@ -78,12 +78,13 @@ export function GuildLayout() {
   return (
     <div className="flex min-h-[calc(100vh-56px)]">
       {/* Backdrop overlay for mobile */}
-      {isOpen && (
-        <div
-          className="fixed inset-0 z-40 bg-black/60 backdrop-blur-sm lg:hidden"
-          onClick={close}
-        />
-      )}
+      <div
+        aria-hidden="true"
+        className={`fixed inset-0 z-40 bg-black/60 backdrop-blur-sm transition-[opacity,visibility] lg:hidden ${
+          isOpen ? "duration-250" : "invisible opacity-0 duration-150"
+        }`}
+        onClick={close}
+      />
 
       <Sidebar guildId={guildId} isOpen={isOpen} onClose={close} />
 

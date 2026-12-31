@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from "react";
+import { Reveal } from "../../../shared/components/Reveal";
 import { LoadError } from "../../../shared/components/LoadError";
 import {
   Image,
@@ -383,7 +384,7 @@ export function WelcomeImageEditor({
                 type="button"
                 aria-pressed={selected}
                 onClick={() => update("template", tpl.name)}
-                className={`relative rounded-lg border p-3 text-start transition-all ${
+                className={`relative rounded-lg border p-3 text-start transition-[background-color,border-color,box-shadow] ${
                   selected
                     ? "border-primary bg-primary/10 ring-2 ring-primary/30"
                     : "border-border/50 hover:border-border"
@@ -461,7 +462,7 @@ export function WelcomeImageEditor({
                       preset: name,
                     })
                   }
-                  className={`relative flex h-16 items-center justify-center rounded-lg border bg-gradient-to-br transition-all ${
+                  className={`relative flex h-16 items-center justify-center rounded-lg border bg-gradient-to-br transition-[background-color,border-color,box-shadow] ${
                     PRESET_GRADIENT_COLORS[name] ?? ""
                   } ${
                     selected
@@ -541,7 +542,7 @@ export function WelcomeImageEditor({
             onCheckedChange={(v) => updateNested("overlay", "enabled", v)}
           />
         </div>
-        {settings.overlay.enabled && (
+        <Reveal when={settings.overlay.enabled}>
           <div className="flex items-center gap-4">
             <span className="text-xs text-text-muted">{t("imageEditor.overlay.opacity")}</span>
             <Slider
@@ -557,7 +558,7 @@ export function WelcomeImageEditor({
               {Math.round(settings.overlay.opacity * 100)}%
             </span>
           </div>
-        )}
+        </Reveal>
       </div>
 
       <Separator />
@@ -618,7 +619,7 @@ export function WelcomeImageEditor({
                 }
               />
             </div>
-            {settings.avatar.glowEnabled && (
+            <Reveal when={settings.avatar.glowEnabled}>
               <div className="mt-2 flex items-center gap-2">
                 <ColorPicker
                 swatchLabel={t("imageEditor.avatar.glowColorPicker")}
@@ -627,7 +628,7 @@ export function WelcomeImageEditor({
                 onChange={(color) => updateNested("avatar", "glowColor",color)}
               />
               </div>
-            )}
+            </Reveal>
           </div>
         </div>
       </div>

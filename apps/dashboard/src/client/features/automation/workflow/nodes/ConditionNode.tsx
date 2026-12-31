@@ -88,7 +88,7 @@ function ConditionNodeComponent({ data, selected }: NodeProps) {
         role="group"
         data-validation={validationState ?? undefined}
         aria-label={t("nodes.ariaCondition", { label })}
-        className={`min-w-[200px] max-w-[260px] rounded-lg border-2 px-4 py-3 transition-all ${getBorderClass(selected, validationState)}`}
+        className={`min-w-[200px] max-w-[260px] rounded-lg border-2 px-4 py-3 transition-[background-color,border-color,box-shadow] ${getBorderClass(selected, validationState)}`}
       >
         <div className="mb-1.5 flex items-center gap-2">
           <div className="flex h-6 w-6 items-center justify-center rounded bg-warning/20">

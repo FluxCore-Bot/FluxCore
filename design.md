@@ -162,6 +162,19 @@ Fonts are served by the dashboard (Fontsource), not by Google.
 
 ---
 
+## Motion
+
+Motion shows what changed and where it came from. Staff work here for hours, so it is short and never holds them up. There are no page-load effects, and no motion that only decorates.
+
+- **Arriving:** 200-250 ms with `ease-arrive`. **Leaving:** 100-150 ms. Everything that slides in also slides out.
+- **Side panels** come from the edge they are attached to. They stay solid while they move, so their text never overlaps the page's. Wrap a panel that is mounted to open it in `PanelPresence`, or it vanishes instead of leaving.
+- **Going through items in a panel:** the next one comes from below and the previous one from above, like the rows in the list.
+- **Menus** grow from the button that opened them. **Dialogs** fade and scale in place.
+- **Settings that belong to a switch** use `Reveal`.
+- **The command palette** opens in 100 ms, because it is used from the keyboard all day.
+- Name the properties in a transition; do not use `transition-all`.
+- **Reduced motion:** nothing travels, scales or loops, but fades and colour changes stay.
+
 ## Icon System
 
 ### Libraries

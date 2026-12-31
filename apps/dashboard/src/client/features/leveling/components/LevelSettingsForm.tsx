@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
+import { Reveal } from "../../../shared/components/Reveal";
 import { LoadError } from "../../../shared/components/LoadError";
 import { inRange, NumberRow } from "../../../shared/components/NumberRow";
 import { SettingRow, SettingsGroup } from "../../../shared/components/SettingRow";
@@ -115,7 +116,7 @@ export function LevelSettingsForm({ guildId }: { guildId: string }) {
           checked={draft.voiceXpEnabled}
           onChange={(voiceXpEnabled) => set({ voiceXpEnabled })}
         />
-        {draft.voiceXpEnabled && (
+        <Reveal when={draft.voiceXpEnabled}>
           <NumberRow
             id="voice-xp-per-minute"
             label={t("settings.voiceXpPerMinute")}
@@ -125,7 +126,7 @@ export function LevelSettingsForm({ guildId }: { guildId: string }) {
             value={draft.voiceXpPerMinute}
             onChange={(voiceXpPerMinute) => set({ voiceXpPerMinute })}
           />
-        )}
+        </Reveal>
       </SettingsGroup>
 
       <SettingsSection title={t("settings.levelUpAnnouncements")}>
@@ -137,72 +138,70 @@ export function LevelSettingsForm({ guildId }: { guildId: string }) {
             checked={draft.announceEnabled}
             onChange={(announceEnabled) => set({ announceEnabled })}
           />
-          {draft.announceEnabled && (
-            <>
-              <SettingRow id="announce-destination" htmlFor="announce-destination" label={t("settings.announceDest")}>
-                <Select
-                  value={destination}
-                  onValueChange={(value) => {
-                    setPickingChannel(value === "channel" && !channelId);
-                    if (value === "same") set({ announceChannel: null });
-                    if (value === "dm") set({ announceChannel: "dm" });
-                  }}
-                >
-                  <SelectTrigger id="announce-destination">
-                    <SelectValue />
-                  </SelectTrigger>
-                  <SelectContent>
-                    <SelectItem value="same">{t("settings.announceDestSameChannel")}</SelectItem>
-                    <SelectItem value="dm">{t("settings.announceDestDM")}</SelectItem>
-                    <SelectItem value="channel">{t("settings.announceDestChannel")}</SelectItem>
-                  </SelectContent>
-                </Select>
-              </SettingRow>
-              {destination === "channel" && (
-                <SettingRow id="announce-channel" htmlFor="announce-channel" label={t("common:labels.channel")}>
-                  <DiscordSelect
-                    id="announce-channel"
-                    guildId={guildId}
-                    type="text"
-                    value={channelId}
-                    onValueChange={(id) => {
-                      if (!id) return;
-                      setPickingChannel(false);
-                      set({ announceChannel: id });
-                    }}
-                  />
-                </SettingRow>
-              )}
-              <SettingRow
-                id="announce-message"
-                htmlFor="announce-message"
-                label={t("settings.announceMessage")}
-                error={
-                  noMessage ? t("common:form.fieldRequired", { field: t("settings.announceMessage") }) : undefined
-                }
-                layout="wide"
+          <Reveal when={draft.announceEnabled} className="divide-y divide-border">
+            <SettingRow id="announce-destination" htmlFor="announce-destination" label={t("settings.announceDest")}>
+              <Select
+                value={destination}
+                onValueChange={(value) => {
+                  setPickingChannel(value === "channel" && !channelId);
+                  if (value === "same") set({ announceChannel: null });
+                  if (value === "dm") set({ announceChannel: "dm" });
+                }}
               >
-                <div className="grid gap-4 lg:grid-cols-2">
-                  <div className="space-y-2">
-                    <VariableEditor
-                      id="announce-message"
-                      multiline
-                      maxLength={500}
-                      value={draft.announceMessage}
-                      onChange={(announceMessage) => set({ announceMessage })}
-                      variables={levelingVariables}
-                      placeholder={t("settings.announceMessagePlaceholder")}
-                    />
-                    <VariableBrowser
-                      variables={levelingVariables}
-                      onInsert={(token) => set({ announceMessage: draft.announceMessage + token })}
-                    />
-                  </div>
-                  <DiscordMessagePreview variables={levelingVariables} real={real} content={draft.announceMessage} />
-                </div>
+                <SelectTrigger id="announce-destination">
+                  <SelectValue />
+                </SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="same">{t("settings.announceDestSameChannel")}</SelectItem>
+                  <SelectItem value="dm">{t("settings.announceDestDM")}</SelectItem>
+                  <SelectItem value="channel">{t("settings.announceDestChannel")}</SelectItem>
+                </SelectContent>
+              </Select>
+            </SettingRow>
+            {destination === "channel" && (
+              <SettingRow id="announce-channel" htmlFor="announce-channel" label={t("common:labels.channel")}>
+                <DiscordSelect
+                  id="announce-channel"
+                  guildId={guildId}
+                  type="text"
+                  value={channelId}
+                  onValueChange={(id) => {
+                    if (!id) return;
+                    setPickingChannel(false);
+                    set({ announceChannel: id });
+                  }}
+                />
               </SettingRow>
-            </>
-          )}
+            )}
+            <SettingRow
+              id="announce-message"
+              htmlFor="announce-message"
+              label={t("settings.announceMessage")}
+              error={
+                noMessage ? t("common:form.fieldRequired", { field: t("settings.announceMessage") }) : undefined
+              }
+              layout="wide"
+            >
+              <div className="grid gap-4 lg:grid-cols-2">
+                <div className="space-y-2">
+                  <VariableEditor
+                    id="announce-message"
+                    multiline
+                    maxLength={500}
+                    value={draft.announceMessage}
+                    onChange={(announceMessage) => set({ announceMessage })}
+                    variables={levelingVariables}
+                    placeholder={t("settings.announceMessagePlaceholder")}
+                  />
+                  <VariableBrowser
+                    variables={levelingVariables}
+                    onInsert={(token) => set({ announceMessage: draft.announceMessage + token })}
+                  />
+                </div>
+                <DiscordMessagePreview variables={levelingVariables} real={real} content={draft.announceMessage} />
+              </div>
+            </SettingRow>
+          </Reveal>
         </SettingsGroup>
       </SettingsSection>
 
