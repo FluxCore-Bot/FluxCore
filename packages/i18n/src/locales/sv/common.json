@@ -29,6 +29,10 @@
     "permissions": "Behörigheter",
     "settings": "Inställningar"
   },
+  "navGroups": {
+    "community": "Community",
+    "server": "Server"
+  },
   "actions": {
     "undo": "Ångra",
     "save": "Spara",

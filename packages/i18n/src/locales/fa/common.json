@@ -29,6 +29,10 @@
     "permissions": "دسترسی‌ها",
     "settings": "تنظیمات"
   },
+  "navGroups": {
+    "community": "انجمن",
+    "server": "سرور"
+  },
   "actions": {
     "undo": "واگرد",
     "save": "ذخیره",

@@ -29,6 +29,10 @@
     "permissions": "Dozvole",
     "settings": "Postavke"
   },
+  "navGroups": {
+    "community": "Zajednica",
+    "server": "Poslužitelj"
+  },
   "actions": {
     "undo": "Poništi",
     "save": "Spremi",

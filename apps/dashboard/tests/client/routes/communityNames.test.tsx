@@ -43,6 +43,9 @@ const replies: Record<string, unknown> = {
     ],
     total: 1,
   },
+  "suggestion-settings": {
+    guildId: "g1", enabled: true, channelId: "c1", dmOnStatusChange: true, autoThread: false, anonymousMode: false,
+  },
   giveaways: {
     giveaways: [
       {

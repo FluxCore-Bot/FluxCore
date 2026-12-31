@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { DiscordUser } from "../../../shared/components/DiscordUser";
 import { Icon } from "../../../shared/components/Icon";
@@ -6,7 +5,7 @@ import type { GuildMember, ModCase } from "../../../shared/lib/schemas";
 import { Badge, type BadgeProps } from "../../../shared/ui/badge";
 import { Button } from "../../../shared/ui/button";
 import { TableCell, TableRow } from "../../../shared/ui/table";
-import { caseStatus, formatDuration, formatTimeUntil } from "../lib/caseStatus";
+import { caseStatus, formatTimeUntil } from "../lib/caseStatus";
 import { formatDate, formatDateTime, formatTime } from "../../../shared/lib/format";
 
 /** By how much the member lost: their place, their access for a while, or nothing. */
@@ -23,6 +22,9 @@ interface CaseProps {
   modCase: ModCase;
   people: ReadonlyMap<string, GuildMember>;
   canManage: boolean;
+  /** Whether this case is the one in the details panel. */
+  open: boolean;
+  onOpen: (modCase: ModCase) => void;
   /** Member the list is already filtered to, whose name need not offer it again. */
   filteredUser: string | undefined;
   onShowMember: (userId: string) => void;
@@ -30,53 +32,50 @@ interface CaseProps {
   onDelete: (modCase: ModCase) => void;
 }
 
-/** One case as a table row, expandable to its full reason and history. */
-export function CaseRow({ columns, ...props }: CaseProps & { columns: number }) {
-  const { modCase, people, canManage } = props;
-  const [open, setOpen] = useState(false);
-  const detailsId = `case-${modCase.id}-details`;
+/** Opens the case from anywhere on it, except from its own links and buttons. */
+function openOnClick({ modCase, onOpen }: CaseProps) {
+  return (event: React.MouseEvent<HTMLElement>) => {
+    if (event.target instanceof Element && event.target.closest("a, button")) return;
+    // Someone copying an id or a reason is not asking for details.
+    if (window.getSelection()?.toString()) return;
+    onOpen(modCase);
+  };
+}
+
+/** One case as a table row. */
+export function CaseRow(props: CaseProps) {
+  const { modCase, people, canManage, open } = props;
   const created = new Date(modCase.createdAt);
 
   return (
-    <>
-      <TableRow>
-        <TableCell className="px-3 py-1.5">
-          <DetailsToggle modCase={modCase} open={open} controls={detailsId} onToggle={setOpen} />
+    <TableRow onClick={openOnClick(props)} className={`cursor-pointer ${open ? "bg-surface-high" : ""}`}>
+      <TableCell className="px-2">
+        <OpenButton {...props} />
+      </TableCell>
+      <TableCell className="px-3">
+        <Action modCase={modCase} />
+      </TableCell>
+      <TableCell className="px-3">
+        <Target {...props} />
+      </TableCell>
+      <TableCell className="px-3">
+        <DiscordUser id={modCase.moderatorId} user={people.get(modCase.moderatorId)} />
+      </TableCell>
+      <TableCell className="w-full min-w-40 px-3 text-text-muted">
+        <Reason modCase={modCase} />
+      </TableCell>
+      <TableCell className="px-3 whitespace-nowrap text-text-muted">
+        <time dateTime={modCase.createdAt}>
+          <span className="block">{formatDate(created)}</span>
+          <span className="block text-xs">{formatTime(created)}</span>
+        </time>
+      </TableCell>
+      {canManage && (
+        <TableCell className="px-3">
+          <CaseActions {...props} />
         </TableCell>
-        <TableCell className="px-3 py-1.5">
-          <Action modCase={modCase} />
-        </TableCell>
-        <TableCell className="px-3 py-1.5">
-          <Target {...props} />
-        </TableCell>
-        <TableCell className="px-3 py-1.5">
-          <DiscordUser id={modCase.moderatorId} user={people.get(modCase.moderatorId)} />
-        </TableCell>
-        <TableCell className="w-full min-w-40 px-3 py-1.5 text-text-muted">
-          <Reason modCase={modCase} />
-        </TableCell>
-        <TableCell className="px-3 py-1.5 whitespace-nowrap text-text-muted">
-          <time dateTime={modCase.createdAt}>
-            <span className="block">{formatDate(created)}</span>
-            <span className="block text-xs">
-              {formatTime(created)}
-            </span>
-          </time>
-        </TableCell>
-        {canManage && (
-          <TableCell className="px-3 py-1.5">
-            <CaseActions {...props} />
-          </TableCell>
-        )}
-      </TableRow>
-      {open && (
-        <TableRow id={detailsId} className="bg-surface-low hover:bg-surface-low">
-          <TableCell colSpan={columns} className="px-5">
-            <CaseDetails modCase={modCase} people={people} />
-          </TableCell>
-        </TableRow>
       )}
-    </>
+    </TableRow>
   );
 }
 
@@ -84,11 +83,9 @@ export function CaseRow({ columns, ...props }: CaseProps & { columns: number }) 
 export function CaseCard(props: CaseProps) {
   const { modCase, people, canManage } = props;
   const { t } = useTranslation("moderation");
-  const [open, setOpen] = useState(false);
-  const detailsId = `case-${modCase.id}-details`;
 
   return (
-    <li className="space-y-3 rounded-lg bg-surface-low p-4 glass-edge">
+    <li onClick={openOnClick(props)} className="cursor-pointer space-y-3 rounded-lg bg-surface-low p-4 glass-edge">
       <div className="flex items-start justify-between gap-3">
         <Action modCase={modCase} />
         <time dateTime={modCase.createdAt} className="text-end text-xs text-text-muted">
@@ -104,19 +101,19 @@ export function CaseCard(props: CaseProps) {
         <DiscordUser id={modCase.moderatorId} user={people.get(modCase.moderatorId)} />
       </div>
       <div className="flex items-center justify-between">
-        <DetailsToggle modCase={modCase} open={open} controls={detailsId} onToggle={setOpen} large />
+        <OpenButton {...props} large />
         {canManage && <CaseActions {...props} large />}
       </div>
-      {open && (
-        <div id={detailsId} className="border-t border-border pt-3">
-          <CaseDetails modCase={modCase} people={people} />
-        </div>
-      )}
     </li>
   );
 }
 
-function Target({ modCase, people, filteredUser, onShowMember }: CaseProps) {
+export function Target({
+  modCase,
+  people,
+  filteredUser,
+  onShowMember,
+}: Pick<CaseProps, "modCase" | "people" | "filteredUser" | "onShowMember">) {
   const { t } = useTranslation("moderation");
   const user = people.get(modCase.targetId);
   return (
@@ -136,7 +133,7 @@ function Target({ modCase, people, filteredUser, onShowMember }: CaseProps) {
   );
 }
 
-function Action({ modCase }: { modCase: ModCase }) {
+export function Action({ modCase }: { modCase: ModCase }) {
   const { t } = useTranslation("moderation");
   return (
     <div>
@@ -157,31 +154,18 @@ function Reason({ modCase }: { modCase: ModCase }) {
   );
 }
 
-interface DetailsToggleProps {
-  modCase: ModCase;
-  open: boolean;
-  controls: string;
-  onToggle: (open: boolean) => void;
-  large?: boolean;
-}
-
-function DetailsToggle({ modCase, open, controls, onToggle, large }: DetailsToggleProps) {
+function OpenButton({ modCase, open, onOpen, large }: CaseProps & { large?: boolean }) {
   const { t } = useTranslation("moderation");
   return (
     <Button
       variant="ghost"
       size="sm"
-      className={`gap-1 px-2 font-mono text-text-muted ${large ? "h-11" : ""}`}
+      className={`px-2 font-mono text-text-muted ${large ? "h-11" : ""}`}
+      aria-haspopup="dialog"
       aria-expanded={open}
-      aria-controls={open ? controls : undefined}
       aria-label={t("details", { id: modCase.number })}
-      onClick={() => onToggle(!open)}
+      onClick={() => onOpen(modCase)}
     >
-      <Icon
-        name={open ? "expand_more" : "chevron_right"}
-        size={16}
-        className={open ? "" : "rtl:rotate-180"}
-      />
       #{modCase.number}
     </Button>
   );
@@ -189,9 +173,9 @@ function DetailsToggle({ modCase, open, controls, onToggle, large }: DetailsTogg
 
 function CaseActions({ modCase, onEdit, onDelete, large }: CaseProps & { large?: boolean }) {
   const { t } = useTranslation("moderation");
-  const size = large ? "h-11 w-11" : "";
+  const size = large ? "h-11 w-11" : "h-8 w-8";
   return (
-    <div className="flex gap-2">
+    <div className="flex gap-1">
       <Button
         variant="ghost"
         size="icon"
@@ -212,54 +196,6 @@ function CaseActions({ modCase, onEdit, onDelete, large }: CaseProps & { large?:
       >
         <Icon name="delete" size={16} />
       </Button>
-    </div>
-  );
-}
-
-function CaseDetails({ modCase, people }: Pick<CaseProps, "modCase" | "people">) {
-  const { t, i18n } = useTranslation("moderation");
-  return (
-    <div className="space-y-4 text-sm">
-      <dl className="grid grid-cols-[auto_minmax(0,1fr)] gap-x-6 gap-y-2">
-        <dt className="text-text-muted">{t("table.reason")}</dt>
-        <dd dir="auto" className="max-w-prose whitespace-pre-wrap wrap-break-word">
-          {modCase.reason ?? t("table.noReason")}
-        </dd>
-        <dt className="text-text-muted">{t("table.date")}</dt>
-        <dd>{formatDateTime(modCase.createdAt)}</dd>
-        {modCase.duration !== null && (
-          <>
-            <dt className="text-text-muted">{t("common:labels.duration")}</dt>
-            <dd>{formatDuration(modCase.duration, i18n.language)}</dd>
-          </>
-        )}
-        {modCase.expiresAt && (
-          <>
-            <dt className="text-text-muted">{t("deleteDialog.expires")}</dt>
-            <dd>{formatDateTime(modCase.expiresAt)}</dd>
-          </>
-        )}
-      </dl>
-      {modCase.edits.length > 0 && (
-        <ul className="space-y-3 border-t border-border pt-3">
-          {modCase.edits.map((edit) => (
-            <li key={edit.id}>
-              <p>
-                {t("edited", { name: people.get(edit.editorId)?.displayName ?? edit.editorId })}
-                <time dateTime={edit.createdAt} className="ms-2 text-text-muted">
-                  {formatDateTime(edit.createdAt)}
-                </time>
-              </p>
-              <p className="mt-1 text-text-muted">
-                {t("previousReason")}:{" "}
-                <bdi className="whitespace-pre-wrap wrap-break-word">
-                  {edit.previousReason ?? t("table.noReason")}
-                </bdi>
-              </p>
-            </li>
-          ))}
-        </ul>
-      )}
     </div>
   );
 }

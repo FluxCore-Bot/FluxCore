@@ -29,6 +29,10 @@
     "permissions": "Uprawnienia",
     "settings": "Ustawienia"
   },
+  "navGroups": {
+    "community": "Społeczność",
+    "server": "Serwer"
+  },
   "actions": {
     "undo": "Cofnij",
     "save": "Zapisz",

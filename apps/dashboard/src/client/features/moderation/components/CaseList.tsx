@@ -21,6 +21,9 @@ interface CaseListProps {
   onOrderChange: (order: "asc" | "desc") => void;
   onClearFilters: () => void;
   onShowMember: (userId: string) => void;
+  /** The case whose details are showing. */
+  openCase: ModCase | undefined;
+  onOpen: (modCase: ModCase) => void;
   onEdit: (modCase: ModCase) => void;
   onDelete: (modCase: ModCase) => void;
 }
@@ -32,6 +35,7 @@ export function CaseList({
   order,
   onOrderChange,
   onClearFilters,
+  openCase,
   ...row
 }: CaseListProps) {
   const { t } = useTranslation("moderation");
@@ -67,7 +71,7 @@ export function CaseList({
     return (
       <ul {...busy} className={`space-y-3 transition-opacity ${busy.className}`}>
         {cases.map((modCase) => (
-          <CaseCard key={modCase.id} modCase={modCase} {...row} />
+          <CaseCard key={modCase.id} modCase={modCase} open={modCase === openCase} {...row} />
         ))}
       </ul>
     );
@@ -76,21 +80,21 @@ export function CaseList({
   return (
     <div
       {...busy}
-      className={`overflow-x-auto rounded-lg border border-border glass-edge transition-opacity ${busy.className}`}
+      className={`overflow-x-auto rounded-lg bg-surface-low glass-edge transition-opacity ${busy.className}`}
     >
       <Table>
         <TableHeader>
           <TableRow>
-            <TableHead className="px-5 py-2.5">{t("table.id")}</TableHead>
-            <TableHead className="px-3 py-2.5">{t("table.action")}</TableHead>
-            <TableHead className="px-3 py-2.5">{t("table.target")}</TableHead>
-            <TableHead className="px-3 py-2.5">{t("table.moderator")}</TableHead>
-            <TableHead className="px-3 py-2.5">{t("table.reason")}</TableHead>
-            <TableHead className="px-3 py-2.5" aria-sort={order === "asc" ? "ascending" : "descending"}>
+            <TableHead className="px-4">{t("table.id")}</TableHead>
+            <TableHead className="px-3">{t("table.action")}</TableHead>
+            <TableHead className="px-3">{t("table.target")}</TableHead>
+            <TableHead className="px-3">{t("table.moderator")}</TableHead>
+            <TableHead className="px-3">{t("table.reason")}</TableHead>
+            <TableHead className="px-3" aria-sort={order === "asc" ? "ascending" : "descending"}>
               <button
                 type="button"
                 onClick={() => onOrderChange(order === "asc" ? "desc" : "asc")}
-                className="section-label inline-flex items-center gap-1 rounded-sm hover:text-text focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                className="inline-flex items-center gap-1 rounded-sm hover:text-text focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               >
                 {t("table.date")}
                 <Icon
@@ -100,14 +104,14 @@ export function CaseList({
                 />
               </button>
             </TableHead>
-            {row.canManage && <TableHead className="px-3 py-2.5">
+            {row.canManage && <TableHead className="px-3">
                 <span className="sr-only">{t("table.controls")}</span>
               </TableHead>}
           </TableRow>
         </TableHeader>
         <TableBody>
           {cases.map((modCase) => (
-            <CaseRow key={modCase.id} modCase={modCase} columns={columns} {...row} />
+            <CaseRow key={modCase.id} modCase={modCase} open={modCase === openCase} {...row} />
           ))}
         </TableBody>
       </Table>

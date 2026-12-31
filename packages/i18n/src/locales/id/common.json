@@ -29,6 +29,10 @@
     "permissions": "Izin",
     "settings": "Pengaturan"
   },
+  "navGroups": {
+    "community": "Komunitas",
+    "server": "Server"
+  },
   "actions": {
     "undo": "Urungkan",
     "save": "Simpan",

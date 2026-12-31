@@ -29,6 +29,10 @@
     "permissions": "Atļaujas",
     "settings": "Iestatījumi"
   },
+  "navGroups": {
+    "community": "Kopiena",
+    "server": "Serveris"
+  },
   "actions": {
     "undo": "Atsaukt",
     "save": "Saglabāt",

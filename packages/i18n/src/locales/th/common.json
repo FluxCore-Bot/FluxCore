@@ -29,6 +29,10 @@
     "permissions": "สิทธิ์",
     "settings": "ตั้งค่า"
   },
+  "navGroups": {
+    "community": "ชุมชน",
+    "server": "เซิร์ฟเวอร์"
+  },
   "actions": {
     "undo": "เลิกทำ",
     "save": "บันทึก",

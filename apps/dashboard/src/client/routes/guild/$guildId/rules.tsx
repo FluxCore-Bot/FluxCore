@@ -371,15 +371,6 @@ export function RulesPage() {
 
   return (
     <div className="space-y-6">
-      {/* Breadcrumb */}
-      <nav className="flex items-center gap-1.5 text-xs text-text-muted">
-        <span className="text-accent">{t("common:brand.name")}</span>
-        <Icon name="chevron_right" size={14} className="rtl:rotate-180" />
-        <span>{t("breadcrumb.guild")}</span>
-        <Icon name="chevron_right" size={14} className="rtl:rotate-180" />
-        <span className="text-text">{t("breadcrumb.automation")}</span>
-      </nav>
-
       <PageHeader
         title={t("title")}
         subtitle={t("subtitle")}

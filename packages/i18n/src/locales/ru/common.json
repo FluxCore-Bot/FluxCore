@@ -29,6 +29,10 @@
     "permissions": "Права доступа",
     "settings": "Настройки"
   },
+  "navGroups": {
+    "community": "Сообщество",
+    "server": "Сервер"
+  },
   "actions": {
     "undo": "Отменить",
     "save": "Сохранить",

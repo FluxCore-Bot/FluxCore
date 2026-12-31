@@ -29,6 +29,10 @@
     "permissions": "Permissions",
     "settings": "Settings"
   },
+  "navGroups": {
+    "community": "Community",
+    "server": "Server"
+  },
   "actions": {
     "save": "Save",
     "cancel": "Cancel",

@@ -29,6 +29,10 @@
     "permissions": "Oprávnění",
     "settings": "Nastavení"
   },
+  "navGroups": {
+    "community": "Komunita",
+    "server": "Server"
+  },
   "actions": {
     "undo": "Vrátit zpět",
     "save": "Uložit",

@@ -29,6 +29,10 @@
     "permissions": "权限",
     "settings": "设置"
   },
+  "navGroups": {
+    "community": "社区",
+    "server": "服务器"
+  },
   "actions": {
     "undo": "撤销",
     "save": "保存",

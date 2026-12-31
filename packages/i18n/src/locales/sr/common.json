@@ -29,6 +29,10 @@
     "permissions": "Дозволе",
     "settings": "Подешавања"
   },
+  "navGroups": {
+    "community": "Заједница",
+    "server": "Сервер"
+  },
   "actions": {
     "undo": "Опозови",
     "save": "Сачувај",

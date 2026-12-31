@@ -29,6 +29,10 @@
     "permissions": "Baimenak",
     "settings": "Ezarpenak"
   },
+  "navGroups": {
+    "community": "Komunitatea",
+    "server": "Zerbitzaria"
+  },
   "actions": {
     "undo": "Desegin",
     "save": "Gorde",

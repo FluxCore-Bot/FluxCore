@@ -29,6 +29,10 @@
     "permissions": "Oikeudet",
     "settings": "Asetukset"
   },
+  "navGroups": {
+    "community": "Yhteisö",
+    "server": "Palvelin"
+  },
   "actions": {
     "undo": "Kumoa",
     "save": "Tallenna",

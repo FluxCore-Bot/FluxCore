@@ -29,6 +29,10 @@
     "permissions": "অনুমতি",
     "settings": "সেটিংস"
   },
+  "navGroups": {
+    "community": "কমিউনিটি",
+    "server": "সার্ভার"
+  },
   "actions": {
     "undo": "পূর্বাবস্থায় ফিরুন",
     "save": "সংরক্ষণ",

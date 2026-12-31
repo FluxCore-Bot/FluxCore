@@ -29,6 +29,10 @@
     "permissions": "Toestemmings",
     "settings": "Instellings"
   },
+  "navGroups": {
+    "community": "Gemeenskap",
+    "server": "Bediener"
+  },
   "actions": {
     "undo": "Ontdoen",
     "save": "Stoor",

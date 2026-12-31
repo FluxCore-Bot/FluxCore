@@ -29,6 +29,10 @@
     "permissions": "Mga Pahintulot",
     "settings": "Mga Setting"
   },
+  "navGroups": {
+    "community": "Komunidad",
+    "server": "Server"
+  },
   "actions": {
     "undo": "I-undo",
     "save": "I-save",

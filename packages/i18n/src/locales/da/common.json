@@ -29,6 +29,10 @@
     "permissions": "Tilladelser",
     "settings": "Indstillinger"
   },
+  "navGroups": {
+    "community": "Fællesskab",
+    "server": "Server"
+  },
   "actions": {
     "undo": "Fortryd",
     "save": "Gem",

@@ -29,6 +29,10 @@
     "permissions": "الصلاحيات",
     "settings": "الإعدادات"
   },
+  "navGroups": {
+    "community": "المجتمع",
+    "server": "السيرفر"
+  },
   "actions": {
     "undo": "تراجع",
     "save": "حفظ",

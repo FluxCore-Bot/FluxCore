@@ -29,6 +29,10 @@
     "permissions": "Tillatelser",
     "settings": "Innstillinger"
   },
+  "navGroups": {
+    "community": "Fellesskap",
+    "server": "Server"
+  },
   "actions": {
     "undo": "Angre",
     "save": "Lagre",

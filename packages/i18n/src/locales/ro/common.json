@@ -29,6 +29,10 @@
     "permissions": "Permisiuni",
     "settings": "Setări"
   },
+  "navGroups": {
+    "community": "Comunitate",
+    "server": "Server"
+  },
   "actions": {
     "undo": "Anulează",
     "save": "Salvează",

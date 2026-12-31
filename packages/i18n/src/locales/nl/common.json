@@ -29,6 +29,10 @@
     "permissions": "Rechten",
     "settings": "Instellingen"
   },
+  "navGroups": {
+    "community": "Community",
+    "server": "Server"
+  },
   "actions": {
     "undo": "Ongedaan maken",
     "save": "Opslaan",

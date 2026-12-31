@@ -29,6 +29,10 @@
     "permissions": "Δικαιώματα",
     "settings": "Ρυθμίσεις"
   },
+  "navGroups": {
+    "community": "Κοινότητα",
+    "server": "Server"
+  },
   "actions": {
     "undo": "Αναίρεση",
     "save": "Αποθήκευση",

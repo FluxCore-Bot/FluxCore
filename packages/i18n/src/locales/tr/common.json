@@ -29,6 +29,10 @@
     "permissions": "İzinler",
     "settings": "Ayarlar"
   },
+  "navGroups": {
+    "community": "Topluluk",
+    "server": "Sunucu"
+  },
   "actions": {
     "undo": "Geri Al",
     "save": "Kaydet",

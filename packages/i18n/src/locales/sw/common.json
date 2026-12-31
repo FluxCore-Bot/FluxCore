@@ -29,6 +29,10 @@
     "permissions": "Ruhusa",
     "settings": "Mipangilio"
   },
+  "navGroups": {
+    "community": "Jumuiya",
+    "server": "Seva"
+  },
   "actions": {
     "undo": "Tendua",
     "save": "Hifadhi",

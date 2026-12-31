@@ -62,7 +62,7 @@ const WarningsPage = lazyPage(() =>
 );
 const ModerationPage = lazyPage(
   () => import("./routes/guild/$guildId/moderation").then((m) => ({ default: m.ModerationPage })),
-  <PageSkeleton stats={3} tabCount={2} />,
+  <PageSkeleton stats={0} tabCount={2} />,
 );
 const WelcomePage = lazyPage(() =>
   import("./routes/guild/$guildId/welcome").then((m) => ({ default: m.WelcomePage })),

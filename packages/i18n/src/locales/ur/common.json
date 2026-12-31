@@ -29,6 +29,10 @@
     "permissions": "اجازتیں",
     "settings": "ترتیبات"
   },
+  "navGroups": {
+    "community": "کمیونٹی",
+    "server": "سرور"
+  },
   "actions": {
     "undo": "واپس لیں",
     "save": "محفوظ کریں",

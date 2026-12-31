@@ -29,6 +29,10 @@
     "permissions": "Leidimai",
     "settings": "Nustatymai"
   },
+  "navGroups": {
+    "community": "Bendruomenė",
+    "server": "Serveris"
+  },
   "actions": {
     "undo": "Anuliuoti",
     "save": "Išsaugoti",

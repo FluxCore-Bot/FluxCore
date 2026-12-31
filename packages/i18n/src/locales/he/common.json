@@ -29,6 +29,10 @@
     "permissions": "הרשאות",
     "settings": "הגדרות"
   },
+  "navGroups": {
+    "community": "קהילה",
+    "server": "שרת"
+  },
   "actions": {
     "undo": "ביטול פעולה",
     "save": "שמירה",
