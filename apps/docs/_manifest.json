@@ -1,6 +1,6 @@
 {
-  "generatedFromCommit": "b60a0506c39c585577a97313e57873e2e2358139",
-  "generatedAt": "2026-12-31T12:26:20.403Z",
+  "generatedFromCommit": "e90ef2c345cff7283073ad33ea3ae8520d4be9a0",
+  "generatedAt": "2026-12-31T12:35:39.427Z",
   "features": [
     {
       "id": "antiraid",
@@ -1026,7 +1026,7 @@
     },
     {
       "name": "case",
-      "description": "View a moderation case by ID",
+      "description": "View a moderation case by its number",
       "module": "moderation",
       "file": "apps/bot/src/features/moderation/commands/case.ts",
       "defaultMemberPermissions": "ManageMessages",
@@ -1034,7 +1034,7 @@
         {
           "type": "integer",
           "name": "id",
-          "description": "The case ID to look up",
+          "description": "The case number to look up",
           "required": true
         }
       ],
@@ -1661,7 +1661,7 @@
     {
       "name": "DASHBOARD_SESSION_SECRET",
       "defaultValue": null,
-      "description": null
+      "description": "DOCS_URL=https://docs.example.com"
     },
     {
       "name": "POSTGRES_PASSWORD",
@@ -2158,6 +2158,7 @@
     "WarnPunishment",
     "WarnGuildSettings",
     "ModCase",
+    "ModCaseCounter",
     "ModCaseEdit",
     "ModGuildSettings",
     "WelcomeConfig",
