@@ -107,7 +107,8 @@ server and compares the new total against your escalation thresholds. When
 the total is **exactly equal** to a threshold, the bot carries out that
 threshold's action — timeout, kick, or ban — with the reason *Warn
 escalation: N warnings*, and appends a line to the `/warn` reply naming the
-action and the threshold. A total that overshoots a threshold does not
+action and the threshold. The punishment is recorded as a numbered moderation
+case with the bot as its moderator. A total that overshoots a threshold does not
 trigger it, which is why deleting warnings can bring a member back down to a
 threshold that then fires again.
 
@@ -215,8 +216,9 @@ back was not something the dashboard could read.
 
 - **Moderation** — bans, kicks, timeouts, and the numbered case history.
   Warnings are stored separately from cases: `/warn` records a warning and
-  does not open a moderation case, which is why the Moderation page's case
-  filter has nothing to show under *Warn*.
+  does not open a moderation case, but a punishment it triggers does. Picking
+  a member on the Moderation page shows how many warnings they have and links
+  back here.
 - **Permissions** — creating dashboard roles and granting View Warnings,
   Manage Warnings, and Manage Punishments, which is what the Prerequisites
   section above refers to.

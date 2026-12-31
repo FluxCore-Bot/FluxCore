@@ -118,6 +118,10 @@
       "types": "./dist/moderation/scheduler.d.ts",
       "import": "./dist/moderation/scheduler.js"
     },
+    "./moderation/modLog": {
+      "types": "./dist/moderation/modLog.d.ts",
+      "import": "./dist/moderation/modLog.js"
+    },
     "./moderation/dm": {
       "types": "./dist/moderation/dm.d.ts",
       "import": "./dist/moderation/dm.js"

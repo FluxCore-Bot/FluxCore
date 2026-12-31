@@ -32,6 +32,8 @@ vi.mock("@fluxcore/systems/moderation/persistence", () => ({
   getModSettings: (...args: unknown[]) => mockGetModSettings(...args),
   createModCase: (...args: unknown[]) => mockCreateModCase(...args),
 }));
+const mockPostToModLog = vi.hoisted(() => vi.fn());
+vi.mock("@fluxcore/systems/moderation/modLog", () => ({ postToModLog: mockPostToModLog }));
 vi.mock("@fluxcore/systems/moderation/dm", () => ({
   dmOnPunishment: (...args: unknown[]) => mockDmOnPunishment(...args),
 }));
@@ -67,6 +69,7 @@ function createMockInteraction({
     },
     user: { id: "actor-123" },
     member: { roles: { highest: { position: 10 } } },
+    guild: { name: "Test Guild" },
     client: { user: { id: "bot-456" } },
     reply: vi.fn(),
     deferReply: vi.fn(),
@@ -90,6 +93,10 @@ describe("kick command", () => {
     expect(interaction.deferReply).toHaveBeenCalled();
     expect(target.kick).toHaveBeenCalled();
     expect(interaction.editReply).toHaveBeenCalled();
+    expect(mockPostToModLog).toHaveBeenCalledWith(
+      interaction.guild,
+      expect.objectContaining({ action: "kick", targetId: target.id, reference: expect.stringContaining("Case #") }),
+    );
   });
 
   it("rejects self-kick", async () => {

@@ -33,6 +33,8 @@ vi.mock("@fluxcore/systems/warnings/persistence", () => ({
 }));
 
 const mockCheckAndExecutePunishment = vi.fn().mockResolvedValue({ triggered: false });
+const mockPostToModLog = vi.hoisted(() => vi.fn());
+vi.mock("@fluxcore/systems/moderation/modLog", () => ({ postToModLog: mockPostToModLog }));
 vi.mock("@fluxcore/systems/warnings/escalation", () => ({
   checkAndExecutePunishment: (...args: unknown[]) => mockCheckAndExecutePunishment(...args),
 }));
@@ -128,6 +130,10 @@ describe("warn command", () => {
       reason: "Spamming",
     });
     expect(interaction.editReply).toHaveBeenCalled();
+    expect(mockPostToModLog).toHaveBeenCalledWith(
+      interaction.guild,
+      expect.objectContaining({ action: "warn", targetId: target.id, reference: expect.stringContaining("Warning #") }),
+    );
   });
 
   it("returns early when user lacks permissions", async () => {

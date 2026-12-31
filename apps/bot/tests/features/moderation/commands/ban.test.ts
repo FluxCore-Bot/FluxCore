@@ -20,6 +20,8 @@ vi.mock("@fluxcore/systems/moderation/persistence", () => ({
 
 // Mock DM helper
 const mockDmOnPunishment = vi.fn().mockResolvedValue(true);
+const mockPostToModLog = vi.hoisted(() => vi.fn());
+vi.mock("@fluxcore/systems/moderation/modLog", () => ({ postToModLog: mockPostToModLog }));
 vi.mock("@fluxcore/systems/moderation/dm", () => ({
   dmOnPunishment: (...args: unknown[]) => mockDmOnPunishment(...args),
 }));
@@ -107,6 +109,10 @@ describe("ban command", () => {
         moderatorId: "actor-123",
         action: "ban",
       }),
+    );
+    expect(mockPostToModLog).toHaveBeenCalledWith(
+      interaction.guild,
+      expect.objectContaining({ action: "ban", targetId: target.id, reference: expect.stringContaining("Case #") }),
     );
   });
 

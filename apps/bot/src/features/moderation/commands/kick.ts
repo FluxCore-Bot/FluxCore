@@ -13,6 +13,7 @@ import {
   isAboveTarget,
   logger,
 } from "@fluxcore/utils";
+import { postToModLog } from "@fluxcore/systems/moderation/modLog";
 import { createModCase } from "@fluxcore/systems/moderation/persistence";
 import { getModSettings } from "@fluxcore/systems/moderation/persistence";
 import { dmOnPunishment } from "@fluxcore/systems/moderation/dm";
@@ -120,12 +121,19 @@ const command: Command = {
       return;
     }
 
-    await createModCase({
+    const modCase = await createModCase({
       guildId: interaction.guildId!,
       targetId: target.id,
       moderatorId: interaction.user.id,
       action: "kick",
       reason,
+    });
+    await postToModLog(interaction.guild!, {
+      action: "kick",
+      targetId: target.id,
+      moderatorId: interaction.user.id,
+      reason,
+      reference: `Case #${modCase.id}`,
     });
 
     await interaction.editReply({

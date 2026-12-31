@@ -19,6 +19,8 @@ vi.mock("@fluxcore/systems/moderation/persistence", () => ({
 }));
 
 // Mock DM helper
+const mockPostToModLog = vi.hoisted(() => vi.fn());
+vi.mock("@fluxcore/systems/moderation/modLog", () => ({ postToModLog: mockPostToModLog }));
 vi.mock("@fluxcore/systems/moderation/dm", () => ({
   dmOnPunishment: vi.fn().mockResolvedValue(true),
 }));
@@ -106,6 +108,10 @@ describe("softban command", () => {
       }),
     );
     expect(interaction.editReply).toHaveBeenCalled();
+    expect(mockPostToModLog).toHaveBeenCalledWith(
+      interaction.guild,
+      expect.objectContaining({ action: "softban", targetId: target.id, reference: expect.stringContaining("Case #") }),
+    );
   });
 
   it("returns early when user lacks permissions", async () => {
