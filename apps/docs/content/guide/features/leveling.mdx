@@ -33,21 +33,21 @@ everyone on a leaderboard readable in Discord and in the dashboard.
   **Permissions** page in the sidebar, where the Permission System panel
   reads *Active — admins are restricted to their assigned permissions.* —
   then each part of the Leveling page loads only for admins holding the
-  matching permission: the Leaderboard tab and the **Ranked Members** card
-  need **View Leaderboard**; the Settings, Exclusions, and Multipliers tabs
+  matching permission: the Leaderboard tab and the **Ranked Members** number
+  need **View Leaderboard**; the Settings and Multipliers tabs
   need **Manage Settings** to read *and* to change anything; the Role
-  Rewards tab and the **Role Rewards** card need **Manage Rewards**. The
+  Rewards tab and the **Role Rewards** number need **Manage Rewards**. The
   **Leveling** entry is shown only to admins holding View Leaderboard, and it
   disappears from two places at once: the guild sidebar, and the search box
   you open with ⌘K or Ctrl+K (⌘P and Ctrl+P open the same box). Hiding the
   entry does not close the page, though — an admin who reaches it by its
   address anyway, from a bookmark or a shared link, sees
   *You don't have permission to view this.* A tab whose permission you lack shows that
-  same message, and its card at the top of the page shows a dash. Changing
+  same message, and its number at the top of the page shows a dash. Changing
   something you lack the permission for fails with an *Insufficient
   permissions* message. While the Permission System panel reads *Inactive —
   all admins with MANAGE_GUILD have full access.*, every admin with Manage
-  Server has full access to all five tabs.
+  Server has full access to all four tabs.
 
 ## Using the leveling system
 
@@ -116,7 +116,7 @@ replies with the remaining wait.
 - `/rank` — **user** (optional; defaults to you). The reply shows level, XP
   earned inside the current level against what the level needs, a progress
   bar, rank out of the number of members holding a leveling record (the same
-  count the dashboard's **Ranked Members** card shows — see below for what
+  count the dashboard's **Ranked Members** number shows — see below for what
   that includes), messages counted, and voice time. Rank **#N/A** means one
   thing only: this member has no leveling record at all, and they read level 0
   alongside it. A member who *has* a record but sits at 0 XP — someone taken
@@ -148,19 +148,18 @@ from being earned, it does not hide or erase what members have.
 ### Where the settings live
 
 Open **Leveling** from the guild sidebar. The page is headed *Leveling
-System* and has three cards across the top — **Ranked Members**, **Role
-Rewards**, and **System Status** — over five tabs: **Leaderboard**,
-**Settings**, **Role Rewards**, **Exclusions**, and **Multipliers**.
+System* and has four tabs: **Leaderboard**,
+**Role Rewards**, **Multipliers**, and **Settings**.
 
 ## What each dashboard control does
 
 <ScreenshotPlaceholder
   src="/screenshots/leveling.png"
-  alt="The dashboard Leveling page: ranked-member statistics and the five leveling tabs"
+  alt="The dashboard Leveling page: the leaderboard and the four leveling tabs"
   route="/guild/$guildId/leveling"
 />
 
-### The three cards
+### The numbers beside the tabs
 
 **Ranked Members** counts the leveling records stored for this server, which
 is not the same as the number of members who currently have XP. A record is
@@ -170,8 +169,8 @@ at 0 XP that is still counted, and a member who leaves the server keeps
 their record and stays counted. So this number only ever grows, and can sit
 above the number of current members with XP to their name.
 **Role Rewards** counts the rewards configured on the Role Rewards tab.
-**System Status** reads *Enabled* or *Disabled* to match the Enable Leveling
-switch, or a dash when you are not allowed to read the settings.
+A yellow *System Status: Disabled* appears next to them while leveling is
+switched off.
 
 ### Leaderboard tab
 
@@ -185,15 +184,14 @@ Use `/xp` in Discord for that, then reload the page.
 
 ### Settings tab
 
-Switches and the destination dropdown save the moment you change them. The
-three number boxes save when you click away from them. If a number is
-rejected — blank, negative, or outside the range listed below — nothing is
-saved, and the box goes on showing what you typed. It snaps back to the
-stored value the next time the page re-reads your settings, which happens
-when you reload the page and after any successful save that writes leveling
-settings — not only on this tab, but also **Save Exclusions** on the
-Exclusions tab and adding or removing a multiplier on the Multipliers tab.
-Either way, a number on screen is not proof it was stored.
+Nothing you change takes effect until you save it. As soon as something
+differs from what is saved, a bar with **Save** and **Discard changes** appears
+at the bottom of the page, and leaving the page asks first. A number outside
+its range is explained under its box, and **Save** stays greyed out until it is
+corrected.
+
+One save covers this whole tab. Rewards and multipliers are separate lists and
+save as you add or remove them.
 
 | Control | Effect |
 | --- | --- |
@@ -203,8 +201,19 @@ Either way, a number on screen is not proof it was stored.
 | **Voice XP** | *Grant XP for time spent in voice channels.* Off stops voice XP without affecting message XP. Switching it off also hides the Voice XP per Minute box. |
 | **Voice XP per Minute** | 0 to 100, shown only while Voice XP is on. XP earned per whole minute counted in voice. Set to 0 and voice time earns nothing and is not added to the member's voice-time total either — the Voice Time column and `/rank`'s voice figure stop growing. |
 | **Level-up Announcements** | *Announce when a member levels up.* Off stops the announcement; the level, the XP, and the role rewards still happen. Only message-driven level-ups are ever announced — a level reached in voice is silent either way. |
-| **Announcement Destination** | Shown only while announcements are on. **Same Channel** posts in the channel where the member's message landed. **Direct Message** sends it to the member privately; if their direct messages are closed, nothing is sent. **A specific channel** adds a channel picker, and saves once you pick one. |
+| **Announcement Destination** | Shown only while announcements are on. **Same Channel** posts in the channel where the member's message landed. **Direct Message** sends it to the member privately; if their direct messages are closed, nothing is sent. **A specific channel** adds a channel picker; you can save once you have picked one. |
 | **Announcement Message** | Shown only while announcements are on. 1 to 500 characters. `{user}` becomes a mention of the member, `{level}` their new level, and `{username}` the display name on their Discord account — the global one, or their username if they have set no display name, and never a nickname they hold in your server — only the first occurrence of each is replaced, so writing `{user}` twice leaves the second one as literal text. The variable browser below the box lists `{user}` and `{level}`. Whatever you write, the announcement can only ever mention the member who levelled up: it cannot ping `@everyone`, `@here`, or any role. The preview underneath shows how the message will read. |
+
+**XP Exclusions**, at the bottom of this tab, lists the channels and roles that
+do not earn XP:
+
+| Control | Effect |
+| --- | --- |
+| **Channels** | Messages in the channels you select earn no XP at all. It lists standard text channels only — announcement, forum, and voice channels cannot be selected here. |
+| **Roles** | A member holding any of the selected roles earns no message XP anywhere in the server. |
+
+Neither list affects voice XP. A member excluded by role still earns voice
+XP, and a voice channel cannot be excluded here at all.
 
 ### Role Rewards tab
 
@@ -214,7 +223,7 @@ Either way, a number on screen is not proof it was stored.
 | --- | --- |
 | Table columns | Level, Role, and a remove button per row. |
 | **Level** (in *Add Role Reward*) | 1 to 100. Anything outside that replies *Level must be between 1 and 100* and nothing is added. |
-| **Role** (in *Add Role Reward*) | A picker over your server's roles. Leaving it empty replies *Role ID is required*. |
+| **Role** (in *Add Role Reward*) | A picker over your server's roles. Leaving it empty replies *Role is required*. |
 | **Add Reward** | Saves the pairing. A level and role pairing that already exists is refused with *A reward for this level and role already exists*; two different roles at the same level are allowed. |
 | Remove (bin) | Asks for confirmation, then deletes the reward. Members who already hold the role keep it — deleting a reward stops future grants, it does not strip anyone. |
 
@@ -224,19 +233,6 @@ not already have. A member who jumps from level 1 to level 10 through
 `/xp add` receives all the rewards in between. Nothing is ever removed when
 a member's level drops.
 
-### Exclusions tab
-
-*Channels and roles that do not earn XP.*
-
-| Control | Effect |
-| --- | --- |
-| **No-XP Channels (comma-separated IDs)** | Despite the label, this is a picker, not a text field. Messages in the channels you select earn no XP at all. It lists standard text channels only — announcement, forum, and voice channels cannot be selected here. |
-| **No-XP Roles (comma-separated IDs)** | Also a picker. A member holding any of the selected roles earns no message XP anywhere in the server. |
-| **Save Exclusions** | Applies both lists. Unlike the Settings tab, nothing on this tab takes effect until you press this button; leaving the page with unsaved changes asks first. |
-
-Neither list affects voice XP. A member excluded by role still earns voice
-XP, and a voice channel cannot be excluded from this tab at all.
-
 ### Multipliers tab
 
 *Set XP multipliers per channel or role. A multiplier of 2 doubles the XP
@@ -244,9 +240,9 @@ earned.*
 
 | Control | Effect |
 | --- | --- |
-| **Channel Multipliers** / **Role Multipliers** tables | Every multiplier you have set, listed by channel or role name with its value shown as e.g. *2x*, each with a remove button that asks for confirmation before deleting. |
-| **Type** (in *Add Multiplier*) | **Channel** or **Role**, which decides what the ID picker beside it offers. Channel lists standard text channels only. |
-| **ID** (in *Add Multiplier*) | The channel or role the multiplier applies to. |
+| Table | Every multiplier you have set, for channels first and then roles, by name with its value shown as e.g. *2x*, each with a remove button that asks for confirmation before deleting. |
+| **Type** (in *Add Multiplier*) | **Channel** or **Role**, which decides what the picker beside it offers. Channel lists standard text channels only. |
+| **Channel** or **Role** picker | The channel or role the multiplier applies to. |
 | **Multiplier** (in *Add Multiplier*) | Greater than 0 and at most 10. A value outside that range replies *Multiplier must be between 0 and 10* and nothing is added; an empty box replies *ID and multiplier value are required*. The box's arrows move in steps of 0.1, but the step is not a rule — a value between steps, such as 2.05, is accepted, stored, and applied to XP exactly as typed. |
 | **Add Multiplier** | Saves it. Setting a multiplier for a channel or role that already has one replaces the old value. |
 

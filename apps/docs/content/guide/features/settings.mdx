@@ -27,7 +27,7 @@ single switch that pauses every rule without deleting anything.
     from the **Dashboard** permission group. Hiding those two entries does
     not close the page: someone without it can still open the page's address,
     for example from a bookmark.
-  - Beyond the checks above, reading and saving the card itself needs
+  - Beyond the checks above, reading and saving the settings themselves needs
     **Manage Settings** from the **Actions** permission group. Without it the
     page reads *You don't have permission to view this.*
 
@@ -36,14 +36,17 @@ single switch that pauses every rule without deleting anything.
 
 ## Where the page lives
 
-Open **Settings** from the guild sidebar — it is the last entry, under
-Permissions. The page is headed *Settings* with the subtitle *Configure
+Open **Settings** from the guild sidebar — it is the last entry, in the
+**Server** group. The page is headed *Settings* with the subtitle *Configure
 global action system settings for your server.*
 
-It holds one card, **Action System Settings**, with three controls and a
-**Save Settings** button. Nothing you change takes effect until you press it;
-the button reads *Saving...* while the change is in flight and a *Settings
-saved* notice confirms it. The bot picks the change up on its own, without a
+It holds three settings. Nothing you change takes effect until you save it. As soon as something
+differs from what is saved, a bar with **Save** and **Discard changes** appears
+at the bottom of the page, and leaving the page asks first. A number outside
+its range is explained under its box, and **Save** stays greyed out until it is
+corrected.
+
+*Settings saved* confirms it. The bot picks the change up on its own, without a
 restart.
 
 The same three values can be read and changed from Discord with `/actions
@@ -64,8 +67,8 @@ one is refused: the dashboard reports *Rule limit reached* with the limit in
 brackets, and `/actions create` replies that the server has reached its
 maximum and an existing rule must be deleted first. Lowering the number below
 the number of rules you already have deletes nothing; it only stops you adding
-more. A value outside 1–100 shows *Max rules must be between 1 and 100* under
-the field and disables the Save button.
+more. A value outside 1–100 is explained under the field and cannot be
+saved.
 
 ### Log Channel (optional)
 

@@ -21,7 +21,7 @@ the star count on that copy up to date.
   with a permission error.
 - **You have chosen a starboard channel.** A server that has never opened this
   page starts with the starboard switched on, the star emoji ⭐, a threshold of
-  3, Self-Star off, no ignored channels, and NSFW Allowed set to Disable — but
+  3, Self-Star off, no ignored channels, and NSFW Allowed off — but
   with **no** starboard channel. Until you pick one, nothing is ever posted, no
   matter how many stars a message collects.
 - **The bot is running and can post in that channel.** The reposting is done by
@@ -52,7 +52,8 @@ members to run: they star a message with a reaction, and everything else
 happens on its own.
 
 Open **Starboard** from the guild sidebar. The page is headed *Starboard* over
-two tabs: **Settings** and **Starred Messages**.
+two tabs: **Starred Messages** and **Settings**. A yellow *Disabled* or *Channel
+Not Set* appears beside them when that stops messages from being posted.
 
 ### What members do
 
@@ -88,7 +89,7 @@ emoji, bots included.
 
 Messages that are never starred, however many reactions they get: messages sent
 by a bot, messages in a channel listed under **Ignored Channels**, and — while
-**NSFW Allowed** is set to Disable — messages in a channel marked age-restricted.
+**NSFW Allowed** is off — messages in a channel marked age-restricted.
 
 ### What the starboard post looks like
 
@@ -121,19 +122,21 @@ an embed with an image, that image is shown instead.
 
 ### Settings tab
 
-Nothing on this tab takes effect until you press **Save**, the button below the
-card; leaving the page with unsaved changes asks first. The card is headed
-*Starboard Configuration*.
+Nothing you change takes effect until you save it. As soon as something
+differs from what is saved, a bar with **Save** and **Discard changes** appears
+at the bottom of the page, and leaving the page asks first. A number outside
+its range is explained under its box, and **Save** stays greyed out until it is
+corrected.
 
 | Control | Effect |
 | --- | --- |
-| The switch beside *Starboard Configuration* | Turns the whole starboard off. Off, no message is posted, edited, or removed, whatever members react with. Posts already in the channel stay where they are. |
+| **Starboard** | Turns the whole starboard off. Off, no message is posted, edited, or removed, whatever members react with. Posts already in the channel stay where they are. |
 | **Starboard Channel** | Where starred messages are posted. The picker lists your server's standard text channels — announcement, forum, and voice channels are not offered — plus a **None** option. Set to None, the starboard does nothing at all, even while the switch above is on. |
 | **Star Emoji** | *The emoji used to star messages. Defaults to the star emoji.* A typed-in field accepting any text from 1 to 100 characters — nothing checks that what you type is an emoji at all, and whatever you store is what reactions are compared against. A standard emoji matches when it is exactly what members react with. A custom emoji from your server matches either as the `<:name:id>` text Discord inserts when you type it into the box, or as its bare name. Leaving the box empty makes the save fail. |
 | **Star Threshold** | *Minimum number of reactions required to post a message to the starboard.* A whole number from 1 to 100. Raising it makes the starboard more selective — and, as noted above, does not retroactively remove posts that no longer qualify. A number above 100 is refused when you press Save, and nothing is stored. |
 | **Self-Star** | *Allow message authors to star their own messages.* On, the author's own reaction counts toward the threshold like anyone else's. Off, it is subtracted from the count. |
 | **Ignored Channels** | *Messages from these channels will never appear on the starboard.* A multiple-choice picker over your server's standard text channels. Adding a channel here does not remove posts already made from it. |
-| **NSFW Allowed** | *Allow messages from NSFW channels to appear on the starboard.* Two choices, **Disable** and **Enable**. Disable skips reactions on messages in channels marked age-restricted. Enable posts them to the same starboard channel as everything else — there is no separate destination for them. |
+| **NSFW Allowed** | *Allow messages from NSFW channels to appear on the starboard.* Off by default. Off skips reactions on messages in channels marked age-restricted. Enable posts them to the same starboard channel as everything else — there is no separate destination for them. |
 | **Save** | Writes all seven settings at once and confirms with *Starboard settings saved*. A rejected value — an empty emoji, a threshold over 100 — fails the whole save, leaving every field as it was stored. |
 
 ### Starred Messages tab
