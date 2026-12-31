@@ -8,10 +8,13 @@ evidence, don't just take the rule on faith.
 
 ---
 
-## 1. Source is truth. `CLAUDE.md`, `docs/PROJECT_INDEX.md`, `docs/features/*.md`, and `docs/implementation-plan.md` are unverified inputs.
+## 1. Source is truth. `CLAUDE.md`, `docs/features/*.md`, and `docs/implementation-plan.md` are unverified inputs.
 
-All four are known wrong, as of the repo state on 2026-07-29 (commit
-`95a41fe`). Never cite any of them as fact. Never copy a path, a status, or a
+All of them were wrong as of the repo state on 2026-07-29 (commit
+`95a41fe`), which is what the evidence below describes. The paths and statuses
+in `CLAUDE.md` and `docs/implementation-plan.md` were corrected on 2026-12-31,
+and `docs/PROJECT_INDEX.md`, wrong in the same way, was deleted. The rule
+stays, because files kept up by hand drift again. Never cite any of them as fact. Never copy a path, a status, or a
 claim from them into a docs page without checking it against the actual
 source tree first.
 
@@ -337,7 +340,7 @@ reason is a lie the guard will happily accept but the next reader won't.
 
 | Situation | Rule |
 | --- | --- |
-| About to cite `CLAUDE.md`, `PROJECT_INDEX.md`, `docs/features/*.md`, or `docs/implementation-plan.md` as fact | Don't. Verify against source or the manifest instead. (Rule 1) |
+| About to cite `CLAUDE.md`, `docs/features/*.md`, or `docs/implementation-plan.md` as fact | Don't. Verify against source or the manifest instead. (Rule 1) |
 | A spec and source disagree on a shipped feature | Source wins, unconditionally. Don't mention the spec's number even as history. (Rule 1) |
 | About to state an option, default, env var, or permission | Point to the source line first, or omit the claim. (Rule 2) |
 | About to write "appears to," "likely," "probably," "seems to," or "should" about an unread fact | Don't — that's the signal to go read the source instead. (Rule 2) |

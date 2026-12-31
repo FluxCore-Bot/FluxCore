@@ -1,10 +1,10 @@
 /**
  * Source-tree scanners that feed the documentation manifest.
  *
- * These read the real repo directly — never CLAUDE.md, docs/PROJECT_INDEX.md,
- * or docs/implementation-plan.md — because those files document a pre-refactor
- * layout and mark shipped modules "Not Started". This file is the source of
- * truth instead.
+ * These read the real repo directly — never CLAUDE.md or
+ * docs/implementation-plan.md — because those are kept up by hand, and for
+ * months described an old layout and marked shipped modules "Not Started".
+ * This file is the source of truth instead.
  */
 
 import { readdirSync, readFileSync } from "node:fs";

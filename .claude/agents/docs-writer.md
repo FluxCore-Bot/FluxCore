@@ -41,9 +41,8 @@ it, it applies it. Re-read it every invocation; do not rely on a memory of
 it from a previous run, since the manifest and the rules can both change
 between invocations. Pay particular attention to:
 
-- **Rule 1** — source over `CLAUDE.md` / `PROJECT_INDEX.md` /
-  `docs/features/*.md` / `docs/implementation-plan.md`. Never cite any of
-  those four as fact. If your feature has a spec file and it disagrees with
+- **Rule 1** — source over `CLAUDE.md` / `docs/features/*.md` /
+  `docs/implementation-plan.md`. Never cite any of those three as fact. If your feature has a spec file and it disagrees with
   what you read in source, source wins — silently, not as a footnote.
 - **Rule 2** — no invention, and hedging ("appears to," "likely," "should")
   is invention wearing a disguise. If you can't point to the source line,
