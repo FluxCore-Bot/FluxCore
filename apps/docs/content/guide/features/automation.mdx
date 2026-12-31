@@ -173,7 +173,7 @@ filter hides is left alone. A single bulk operation covers at most 50 rules.
 | Control | Effect |
 | --- | --- |
 | **Rules** (back arrow) | Leaves the editor. With unsaved changes it asks to discard first, and so does opening another page. |
-| Rule name | 1 to 50 characters. Markdown characters, mention syntax, and invisible characters are rejected when you save. Two rules in the same server cannot share a name — saving a duplicate reports *A rule with that name already exists*. |
+| Rule name | 1 to 50 characters. Markdown characters, mention syntax, and invisible characters are rejected when you save. Two rules in the same server cannot share a name — saving a duplicate reports *This name is already in use. Choose another one.*. |
 | Priority | 0 to 100. Higher runs first when several rules answer the same event. |
 | Enabled switch | Whether the rule starts firing once saved. |
 | **Action** | Adds an action node. At most 5 actions per rule; the button is disabled at the limit. |
@@ -282,7 +282,7 @@ until you press it.
 
 | Control | Effect |
 | --- | --- |
-| **Max Rules Per Guild** | 1 to 100. The ceiling on how many rules this server may have. At the limit, existing rules keep running but a new one is refused: the workflow editor reports *Rule limit reached* with the limit in brackets after it, and `/actions create` replies *Rule Limit Reached — This server has reached the maximum of **N** rules. Delete an existing rule first.* A value outside the range shows *Max rules must be between 1 and 100* and blocks saving. |
+| **Max Rules Per Guild** | 1 to 100. The ceiling on how many rules this server may have. At the limit, existing rules keep running but a new one is refused: the workflow editor reports *You have reached the limit of N*, and `/actions create` replies *Rule Limit Reached — This server has reached the maximum of **N** rules. Delete an existing rule first.* A value outside the range shows *Max rules must be between 1 and 100* and blocks saving. |
 | **Log Channel (optional)** | Picks a text channel and stores it against the server. Nothing in the bot posts to it: rule executions are recorded in the execution log you read with `/actions logs` and in the Executions and Success Rate figures, not in this channel. Setting it therefore changes nothing you will see in Discord. |
 | **Global Enable (disable to pause all rules)** | Off stops every rule in the server from firing, whatever their individual switches say. Rules, their configuration, and their history are untouched, and turning it back on resumes them. |
 

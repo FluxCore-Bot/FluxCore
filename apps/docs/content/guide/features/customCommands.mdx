@@ -66,7 +66,7 @@ and deleting all happen on this page.
 
 **Total Commands** counts every command saved for this server, enabled or
 not, against the ceiling of 50, as *N / 50*. Creating a 51st is refused with
-*Maximum of 50 custom commands per guild*; deleting a command frees a slot.
+*You have reached the limit of 50. Delete one you no longer need first.*; deleting a command frees a slot.
 **Enabled** counts only the ones whose switch is on.
 
 ### The command list
@@ -94,8 +94,8 @@ editor is saved until you press **Create** or **Update**.
 | Control | Effect |
 | --- | --- |
 | **Trigger Type** | Four choices, each matching case-insensitively. **Prefix Command (!name)** matches only when the whole message is exactly `!` followed by the name — `!hello` matches, `!hello there` and `hello` do not. **Keyword (contains)** matches when the text appears anywhere in the message. **Starts With** matches when the message begins with the text. **Regex** matches when the pattern is found anywhere in the message. |
-| **Command Name** / **Trigger Text** / **Regex Pattern** | The same box under all four trigger types; the label changes to match the type you picked. Required — leaving it empty replies *Command name is required*. Up to 100 characters. Under Prefix Command, a line below the box shows the trigger you are building, as *Trigger: !name*. Two commands in one server cannot share a name: a duplicate is refused with *A command with this name already exists*. |
-| **Regex Pattern**, extra rules | A pattern is checked before it is saved, on top of the 100-character limit above. A pattern that is not valid regular-expression syntax is refused with *Invalid regex pattern*, and a pattern that could take runaway time to evaluate is refused with *Unsafe regex pattern (catastrophic backtracking risk)*. |
+| **Command Name** / **Trigger Text** / **Regex Pattern** | The same box under all four trigger types; the label changes to match the type you picked. Required — leaving it empty replies *Command name is required*. Up to 100 characters. Under Prefix Command, a line below the box shows the trigger you are building, as *Trigger: !name*. Two commands in one server cannot share a name: a duplicate is refused with *This name is already in use. Choose another one.*. |
+| **Regex Pattern**, extra rules | A pattern is checked before it is saved, on top of the 100-character limit above. A pattern that is not valid regular-expression syntax is refused with *This pattern isn't a valid regular expression.*, and a pattern that could take runaway time to evaluate is refused with *This pattern could take too long to run. Make it simpler.*. |
 
 ### Response
 
