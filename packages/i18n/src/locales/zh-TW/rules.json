@@ -14,10 +14,6 @@
     "paneMenuLabel": "畫布動作",
     "edgeMenuLabel": "連線動作"
   },
-  "breadcrumb": {
-    "guild": "伺服器",
-    "automation": "自動化"
-  },
   "title": "自動化規則",
   "subtitle": "為您的伺服器設定事件驅動觸發器和自動回應。",
   "createRule": "建立規則",
@@ -52,8 +48,7 @@
   },
   "empty": {
     "title": "開始使用自動化",
-    "description": "選擇範本快速開始，或從頭建立規則。",
-    "createFromScratch": "從頭建立"
+    "description": "選擇範本快速開始，或從頭建立規則。"
   },
   "noResults": {
     "title": "沒有符合的規則",
@@ -72,15 +67,16 @@
     "banLoggerDesc": "將封鎖事件記錄到管理頻道",
     "autoThread": "自動討論串",
     "autoThreadDesc": "訊息傳送時自動建立討論串",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "歡迎訊息",
+    "welcomeMessageDefault": "{user}，歡迎加入伺服器！很高興有你在這裡。",
+    "autoRoleName": "自動身分組",
+    "logDeletedName": "記錄已刪除的訊息",
+    "boostThankYouName": "加成感謝",
+    "boostThankYouDefault": "{user}，謝謝你為 {guild} 加成！你太棒了！",
+    "banLoggerName": "封鎖日誌",
+    "autoThreadName": "自動討論串",
+    "autoThreadDefault": "討論：{user.name}",
+    "browse": "瀏覽範本"
   },
   "deleteDialog": {
     "title": "刪除規則",
@@ -108,27 +104,17 @@
     "bulkDeleted": "{{count}} 條規則已刪除",
     "bulkDeleteFailed": "批次刪除規則失敗",
     "updated": "規則已更新",
-    "created": "規則已建立"
+    "created": "規則已建立",
+    "ruleRestored": "規則已還原"
   },
   "form": {
-    "ruleName": "規則名稱",
-    "ruleNamePlaceholder": "我的規則...",
     "eventType": "事件類型",
-    "selectEvent": "選擇事件...",
-    "priority": "優先級",
     "actions": "動作",
-    "addAction": "+ 新增動作",
     "enabled": "已啟用",
-    "editRule": "編輯規則",
-    "createRule": "建立規則",
-    "workflowView": "工作流程檢視",
-    "draftRestored": "已從上次工作階段還原草稿。",
-    "dismiss": "關閉",
     "atLeastOneAction": "至少需要設定一個具有類型的動作。",
     "saving": "儲存中...",
     "update": "更新規則",
-    "create": "建立規則",
-    "cancel": "取消"
+    "create": "建立規則"
   },
   "conditions": {
     "title": "條件",
@@ -139,17 +125,13 @@
     "addRole": "新增角色...",
     "excludeChannel": "排除頻道...",
     "excludeRole": "排除角色...",
-    "userId": "使用者ID...",
     "addConditions": "新增條件以篩選此規則觸發的時機",
     "active": "活躍",
     "description": "設定後，僅當事件符合所有包含篩選器且不符合任何排除篩選器時，此規則才會觸發。",
     "include": "包含（白名單）",
     "exclude": "排除（黑名單）",
     "clearAll": "清除所有條件",
-    "removeItem": "移除 {{label}}",
     "collapse": "收合條件",
-    "userIdInvalid": "請輸入有效的 Discord 使用者 ID（17–20 位數字）",
-    "addUserId": "新增使用者 ID",
     "includeChannels": "僅在這些頻道",
     "includeRoles": "僅擁有這些身分組的成員",
     "includeUsers": "僅這些成員",
@@ -157,189 +139,413 @@
     "excludeRoles": "從不對擁有這些身分組的成員",
     "excludeUsers": "從不對這些成員",
     "unsupportedWarning": "此觸發器無法評估這些篩選條件（{{filters}}），因此只要它們處於設定狀態，規則將永遠不會觸發。",
-    "removeUnsupported": "移除無法生效的篩選條件"
+    "removeUnsupported": "移除無法生效的篩選條件",
+    "addMember": "新增成員...",
+    "memberSearchHint": "輸入名稱來搜尋成員"
   },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "無法連線：將建立循環"
-    },
-    "labels": {
-      "rules": "規則",
-      "field": "欄位",
-      "operator": "運算子",
-      "value": "值"
-    },
-    "status": {
-      "ready": "就緒",
-      "notConfigured": "未設定"
-    },
+  "editor": {
+    "backToRules": "規則",
+    "ruleNamePlaceholder": "規則名稱...",
+    "priorityTooltip": "優先級（0–100）",
+    "addAction": "動作",
+    "addCondition": "條件",
+    "addDelay": "延遲",
+    "genericError": "發生錯誤",
+    "canvasLabel": "工作流程編輯器畫布。拖曳節點的控點即可連接步驟。",
+    "fitToView": "縮放至符合檢視",
+    "disconnectHint": "拖曳控點即可連接；點一下連線再按 Del 即可中斷",
     "shortcuts": {
       "close": "關閉",
       "save": "儲存",
       "removeNode": "移除節點",
       "addAction": "新增動作",
-      "fitView": "符合檢視"
-    }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "縮放至符合檢視",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
+      "fitView": "縮放至符合檢視"
     },
     "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
+    "issues_other": "{{count}} 個問題",
+    "draftRestored": "已從上一次工作階段還原草稿",
+    "discardDraftAction": "放棄草稿",
     "discardChangesTitle": "放棄未儲存的變更？",
     "discardChangesDescription": "此規則有尚未儲存的變更。關閉編輯器將會遺失它們。",
     "discardChanges": "放棄變更",
-    "draftRestored": "已從上一次工作階段還原草稿",
-    "discardDraftAction": "放棄草稿",
-    "discardTitle": "放棄變更？",
-    "discardDescription": "你有未儲存的變更。草稿會儲存在本機，但你將離開編輯器。",
-    "discardConfirm": "放棄並關閉"
+    "issuesErrorHint": "修正這些問題後才能儲存規則。選取任一項即可跳到該處。",
+    "issuesWarningHint": "這些問題不影響儲存，但規則的運作可能不如預期。",
+    "saveBlocked_other": "無法儲存：請先修正 {{count}} 個問題",
+    "zoomIn": "放大",
+    "zoomOut": "縮小",
+    "miniMap": "工作流程縮圖",
+    "nodeHint": "按 Enter 鍵或空白鍵選取步驟。選取後，可用方向鍵移動，按 Delete 鍵移除，按 Esc 鍵取消。",
+    "edgeHint": "按 Enter 鍵或空白鍵選取連線。選取後，按 Delete 鍵移除，按 Esc 鍵取消。"
   },
   "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
+    "trigger": "觸發器設定",
+    "condition": "條件",
+    "delay": "延遲",
+    "actionStep": "動作步驟",
+    "action": "動作 {{index}}",
+    "settings": "設定",
+    "filters": "篩選器",
+    "vars": "變數",
+    "variables": "變數",
+    "eventType": "事件類型",
+    "selectEvent": "選擇事件...",
+    "searchEvent": "搜尋事件...",
+    "noEventResults": "找不到事件",
+    "search": "搜尋...",
+    "noResults": "沒有結果",
+    "actionType": "動作類型",
+    "selectAction": "選擇動作...",
     "moveUp": "上移",
     "moveDown": "下移",
     "removeAction": "移除動作",
     "removeStep": "移除步驟",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+    "removeCondition": "移除條件",
+    "removeDelay": "移除延遲",
+    "stepNotFound": "找不到步驟",
+    "field": "欄位",
+    "selectField": "選擇欄位...",
+    "operator": "運算子",
+    "selectOperator": "選擇運算子...",
+    "value": "值",
+    "valuePlaceholder": "要比較的值...",
+    "commaSeparated": "以逗號分隔的值",
+    "yesBranchLabel": "「是」分支 →",
+    "yesBranchDesc": " 條件成立時繼續",
+    "noBranchLabel": "「否」分支 →",
+    "noBranchDesc": " 條件不成立時繼續",
+    "delaySeconds": "延遲（秒）",
+    "delayRange": "1–300 秒（最長 5 分鐘）",
+    "noVariables": "請先選擇事件類型，才能查看可用的變數。",
+    "variablesHint": "點一下變數即可複製，可用於訊息和文字欄位。",
+    "copied": "已複製！",
+    "copyVariable": "複製 {{name}}",
+    "connections": "連線",
+    "thenTarget": "條件成立時，前往",
+    "elseTarget": "條件不成立時，前往",
+    "nextTarget": "下一步",
+    "endStop": "結束（到此為止）",
+    "selectStep": "選擇步驟",
+    "removeConfirmDescription": "這將從工作流程中移除。儲存前仍可取消。"
   },
   "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+    "channelId": "頻道 ID",
+    "channelName": "頻道名稱",
+    "userId": "使用者 ID",
+    "userName": "使用者名稱",
+    "roleId": "身分組 ID",
+    "roleName": "身分組名稱",
+    "messageContent": "訊息內容",
+    "memberCount": "成員人數"
   },
   "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
+    "equals": "等於",
+    "notEquals": "不等於",
+    "contains": "包含",
+    "notContains": "不包含",
+    "startsWith": "開頭為",
+    "endsWith": "結尾為",
+    "greaterThan": "大於",
+    "lessThan": "小於",
+    "hasRole": "擁有身分組",
+    "notHasRole": "沒有身分組",
+    "inList": "在清單中",
+    "notInList": "不在清單中"
   },
   "operatorShort": {
     "equals": "=",
     "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
+    "contains": "包含",
+    "notContains": "不含",
+    "startsWith": "開頭為",
+    "endsWith": "結尾為",
     "greaterThan": ">",
     "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
+    "hasRole": "有身分組",
+    "notHasRole": "無身分組",
+    "inList": "屬於",
+    "notInList": "不屬於"
   },
   "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
+    "trigger": "觸發器",
+    "action": "動作 {{index}}",
+    "condition": "條件",
+    "delay": "延遲",
+    "selectTrigger": "選擇觸發器",
+    "selectAction": "選擇動作",
+    "ifField": "如果 {{field}}",
+    "configureCondition": "設定條件",
+    "delayLabel": "延遲",
+    "wait": "等待 {{duration}}",
+    "nextStep": "下一步",
+    "yesThen": "是（則）",
+    "noElse": "否（否則）",
+    "unconfigured": "未設定",
+    "ariaTrigger": "觸發器：{{label}}",
+    "ariaAction": "動作 {{index}}：{{label}}",
+    "ariaCondition": "條件：{{label}}",
+    "ariaDelay": "延遲：{{label}}",
+    "branchYes": "是",
+    "branchNo": "否",
+    "hasError": "有錯誤",
+    "hasWarning": "有警告",
+    "activeFilters_other": "{{count}} 個篩選器生效中"
   },
   "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
+    "never": "從未",
     "duplicate": "複製",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
+    "select": "選取",
+    "steps": "+{{count}} 個步驟",
+    "selectRule": "選取 {{name}}",
+    "enableRuleNamed": "啟用 {{name}}",
+    "disableRuleNamed": "停用 {{name}}",
+    "misconfiguredBadge": "設定未完成",
+    "misconfiguredHint": "有動作缺少必填設定，因此這條規則無法執行。開啟規則即可完成設定。"
   },
   "actionPreview": {
-    "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
+    "embed": "嵌入：{{title}}",
+    "roleId": "身分組 ID：{{id}}...",
+    "webhookConfigured": "已設定 Webhook",
+    "channelConfigured": "已設定頻道"
   },
   "validation": {
     "noEntryStep": "請將觸發器連接到某個步驟——此工作流程沒有起點",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+    "nameRequired": "請輸入規則名稱",
+    "noEventType": "尚未選擇事件類型",
+    "atLeastOneAction": "至少須設定一個動作",
+    "actionLabel": "動作 {{index}}",
+    "actionStepLabel": "動作「{{id}}」",
+    "conditionValueEmpty": "條件「{{id}}」：值是空的",
+    "conditionNoBranches": "條件「{{id}}」：尚未連接任何分支",
+    "delayOutOfRange": "延遲「{{id}}」：必須介於 1–300 秒",
+    "delayNotConnected": "延遲「{{id}}」：尚未連接到下一步",
+    "stepUnreachable": "從觸發器無法到達步驟「{{id}}」",
+    "noActionType": "{{label}}：尚未選擇動作類型",
+    "fieldRequired": "{{label}}：「{{field}}」為必填"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "無法連線：將建立循環"
+    },
+    "status": {
+      "ready": "就緒",
+      "notConfigured": "未設定"
+    }
+  },
+  "eventTypes": {
+    "memberJoin": {
+      "label": "成員加入",
+      "description": "當新成員加入伺服器時"
+    },
+    "memberLeave": {
+      "label": "成員離開",
+      "description": "當成員離開伺服器時"
+    },
+    "memberBanned": {
+      "label": "成員遭封鎖",
+      "description": "當成員遭到封鎖時"
+    },
+    "memberUnbanned": {
+      "label": "成員解除封鎖",
+      "description": "當成員被解除封鎖時"
+    },
+    "messageDeleted": {
+      "label": "訊息刪除",
+      "description": "當訊息被刪除時"
+    },
+    "roleAdded": {
+      "label": "獲得身分組",
+      "description": "當成員獲得身分組時"
+    },
+    "roleRemoved": {
+      "label": "失去身分組",
+      "description": "當成員的身分組被移除時"
+    },
+    "channelCreated": {
+      "label": "頻道建立",
+      "description": "當有新頻道建立時"
+    },
+    "channelDeleted": {
+      "label": "頻道刪除",
+      "description": "當頻道被刪除時"
+    },
+    "voiceJoin": {
+      "label": "加入語音",
+      "description": "當成員加入語音頻道時"
+    },
+    "voiceLeave": {
+      "label": "離開語音",
+      "description": "當成員離開語音頻道時"
+    },
+    "messageCreated": {
+      "label": "新訊息",
+      "description": "當有人在頻道中傳送訊息時"
+    },
+    "reactionAdded": {
+      "label": "新增反應",
+      "description": "當有人對訊息新增反應時"
+    },
+    "reactionRemoved": {
+      "label": "移除反應",
+      "description": "當訊息上的反應被移除時"
+    },
+    "nicknameChanged": {
+      "label": "暱稱變更",
+      "description": "當成員的暱稱變更時"
+    },
+    "memberTimeout": {
+      "label": "成員遭禁言",
+      "description": "當成員遭到禁言時"
+    },
+    "threadCreated": {
+      "label": "討論串建立",
+      "description": "當有新討論串建立時"
+    },
+    "boostStart": {
+      "label": "開始加成",
+      "description": "當成員開始加成伺服器時"
+    },
+    "boostEnd": {
+      "label": "停止加成",
+      "description": "當成員停止加成伺服器時"
+    }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "傳送訊息",
+      "description": "傳送訊息到頻道"
+    },
+    "sendEmbed": {
+      "label": "傳送嵌入",
+      "description": "傳送嵌入訊息到頻道"
+    },
+    "sendDM": {
+      "label": "傳送私訊",
+      "description": "傳送私人訊息給使用者"
+    },
+    "addRole": {
+      "label": "新增身分組",
+      "description": "為成員新增身分組"
+    },
+    "removeRole": {
+      "label": "移除身分組",
+      "description": "移除成員的身分組"
+    },
+    "logToChannel": {
+      "label": "記錄到頻道",
+      "description": "將事件詳細資料記錄到頻道"
+    },
+    "sendWebhook": {
+      "label": "傳送 Webhook",
+      "description": "傳送 HTTP 請求到外部網址"
+    },
+    "setNickname": {
+      "label": "設定暱稱",
+      "description": "設定成員的暱稱"
+    },
+    "createThread": {
+      "label": "建立討論串",
+      "description": "在頻道中建立新的討論串"
+    },
+    "addReaction": {
+      "label": "新增反應",
+      "description": "對觸發規則的訊息新增反應"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "頻道"
+    },
+    "sendMessage_message": {
+      "label": "訊息",
+      "placeholder": "可使用 {user}、{channel} 等變數"
+    },
+    "sendEmbed_channelId": {
+      "label": "頻道"
+    },
+    "sendEmbed_embed_title": {
+      "label": "嵌入標題",
+      "placeholder": "嵌入標題..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "嵌入描述",
+      "placeholder": "嵌入描述... 支援 {user}、{channel} 等變數"
+    },
+    "sendEmbed_embed_color": {
+      "label": "嵌入顏色"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "嵌入頁尾",
+      "placeholder": "頁尾文字..."
+    },
+    "sendDM_message": {
+      "label": "訊息",
+      "placeholder": "私訊內容... 支援 {user}、{guild} 等變數"
+    },
+    "addRole_roleId": {
+      "label": "身分組"
+    },
+    "removeRole_roleId": {
+      "label": "身分組"
+    },
+    "logToChannel_channelId": {
+      "label": "頻道"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "Webhook 網址"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "HTTP 方法"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "標頭（JSON）"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "內文範本",
+      "placeholder": "JSON 內文... 支援 {user}、{channel} 等變數"
+    },
+    "setNickname_nickname": {
+      "label": "暱稱",
+      "placeholder": "新暱稱... 支援 {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "頻道"
+    },
+    "createThread_threadName": {
+      "label": "討論串名稱",
+      "placeholder": "討論串名稱... 支援 {user.name} 等變數"
+    },
+    "addReaction_emoji": {
+      "label": "表情符號",
+      "placeholder": "Unicode 表情符號或自訂表情符號 ID"
+    }
+  },
+  "templateVariables": {
+    "user": "提及使用者（例如 @使用者）",
+    "user_name": "使用者名稱",
+    "user_tag": "使用者標籤（例如 User#0001）",
+    "user_id": "使用者 ID",
+    "channel": "提及頻道",
+    "channel_name": "頻道名稱",
+    "channel_id": "頻道 ID",
+    "role": "提及身分組",
+    "role_name": "身分組名稱",
+    "role_id": "身分組 ID",
+    "guild": "伺服器名稱",
+    "guild_memberCount": "伺服器成員人數",
+    "timestamp": "目前時間",
+    "message_content": "訊息內容",
+    "message_id": "訊息 ID",
+    "message_url": "訊息連結",
+    "emoji": "表情符號（Unicode 或自訂）",
+    "emoji_name": "表情符號名稱",
+    "ban_reason": "封鎖原因",
+    "old_nickname": "先前的暱稱",
+    "new_nickname": "新暱稱",
+    "boost_since": "加成開始時間",
+    "timeout_until": "禁言到期時間",
+    "voice_channel": "提及語音頻道",
+    "voice_channel_name": "語音頻道名稱",
+    "thread_name": "討論串名稱",
+    "thread_id": "討論串 ID"
   }
 }

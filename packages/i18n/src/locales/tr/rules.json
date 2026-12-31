@@ -14,10 +14,6 @@
     "paneMenuLabel": "Tuval eylemleri",
     "edgeMenuLabel": "Bağlantı eylemleri"
   },
-  "breadcrumb": {
-    "guild": "Sunucu",
-    "automation": "Otomasyon"
-  },
   "title": "Otomasyon Kuralları",
   "subtitle": "Sunucunuz için olay güdümlü tetikleyicileri ve otomatik yanıtları yapılandırın.",
   "createRule": "Kural Oluştur",
@@ -45,6 +41,7 @@
   "bulk": {
     "selected": "{{count}} kural seçildi",
     "selected_other": "{{count}} kural seçildi",
+    "selected_one": "{{count}} kural seçildi",
     "enable": "Etkinleştir",
     "disable": "Devre Dışı Bırak",
     "delete": "Sil",
@@ -52,8 +49,7 @@
   },
   "empty": {
     "title": "Otomasyona Başlayın",
-    "description": "Hızlı başlamak için bir şablon seçin veya sıfırdan bir kural oluşturun.",
-    "createFromScratch": "Sıfırdan Oluştur"
+    "description": "Hızlı başlamak için bir şablon seçin veya sıfırdan bir kural oluşturun."
   },
   "noResults": {
     "title": "Eşleşen kural yok",
@@ -72,15 +68,16 @@
     "banLoggerDesc": "Ban olaylarını bir moderasyon kanalına kaydedin",
     "autoThread": "Otomatik Konu",
     "autoThreadDesc": "Bir mesaj gönderildiğinde otomatik olarak konu oluşturun",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "Karşılama Mesajı",
+    "welcomeMessageDefault": "Sunucuya hoş geldin, {user}! Seni aramızda görmekten mutluyuz.",
+    "autoRoleName": "Otomatik Rol",
+    "logDeletedName": "Silinen Mesajları Kaydet",
+    "boostThankYouName": "Boost Teşekkürü",
+    "boostThankYouDefault": "{guild} sunucusuna boost yaptığın için teşekkürler, {user}! Harikasın!",
+    "banLoggerName": "Ban Kaydedici",
+    "autoThreadName": "Otomatik Konu",
+    "autoThreadDefault": "Tartışma: {user.name}",
+    "browse": "Şablonlara göz at"
   },
   "deleteDialog": {
     "title": "Kuralı Sil",
@@ -91,6 +88,7 @@
     "title": "Seçili Kuralları Sil",
     "description": "{{count}} kuralı silmek istediğinizden emin misiniz? Bu işlem geri alınamaz.",
     "description_other": "{{count}} kuralı silmek istediğinizden emin misiniz? Bu işlem geri alınamaz.",
+    "description_one": "{{count}} kuralı silmek istediğinizden emin misiniz? Bu işlem geri alınamaz.",
     "confirm": "Tümünü Sil"
   },
   "toast": {
@@ -108,27 +106,17 @@
     "bulkDeleted": "{{count}} kural silindi",
     "bulkDeleteFailed": "Kurallar silinemedi",
     "updated": "Kural güncellendi",
-    "created": "Kural oluşturuldu"
+    "created": "Kural oluşturuldu",
+    "ruleRestored": "Kural geri yüklendi"
   },
   "form": {
-    "ruleName": "Kural Adı",
-    "ruleNamePlaceholder": "Kuralım...",
     "eventType": "Olay Türü",
-    "selectEvent": "Olay seç...",
-    "priority": "Öncelik",
     "actions": "Eylemler",
-    "addAction": "+ Eylem Ekle",
     "enabled": "Etkin",
-    "editRule": "Kuralı Düzenle",
-    "createRule": "Kural Oluştur",
-    "workflowView": "İş Akışı Görünümü",
-    "draftRestored": "Taslak önceki oturumdan geri yüklendi.",
-    "dismiss": "Kapat",
     "atLeastOneAction": "En az bir eylem bir türle yapılandırılmalıdır.",
     "saving": "Kaydediliyor...",
     "update": "Kuralı Güncelle",
-    "create": "Kural Oluştur",
-    "cancel": "İptal"
+    "create": "Kural Oluştur"
   },
   "conditions": {
     "title": "Koşullar",
@@ -139,17 +127,13 @@
     "addRole": "Rol ekle...",
     "excludeChannel": "Kanal hariç tut...",
     "excludeRole": "Rol hariç tut...",
-    "userId": "Kullanıcı Kimliği...",
     "addConditions": "Bu kuralın ne zaman çalışacağını filtrelemek için koşul ekleyin",
     "active": "aktif",
     "description": "Ayarlandığında, bu kural yalnızca olay tüm dahil etme filtrelerini karşıladığında ve dışlama filtrelerinin hiçbirini karşılamadığında çalışır.",
     "include": "Dahil Et (beyaz liste)",
     "exclude": "Hariç Tut (kara liste)",
     "clearAll": "Tüm koşulları temizle",
-    "removeItem": "{{label}} öğesini kaldır",
     "collapse": "Koşulları daralt",
-    "userIdInvalid": "Geçerli bir Discord kullanıcı kimliği girin (17–20 hane)",
-    "addUserId": "Kullanıcı kimliği ekle",
     "includeChannels": "Yalnızca bu kanallarda",
     "includeRoles": "Yalnızca bu rollere sahip üyeler",
     "includeUsers": "Yalnızca bu üyeler",
@@ -157,189 +141,415 @@
     "excludeRoles": "Bu rollere sahip üyelerde asla",
     "excludeUsers": "Bu üyelerde asla",
     "unsupportedWarning": "Bu tetikleyici bu filtreleri ({{filters}}) değerlendiremez, bu nedenle filtreler ayarlı olduğu sürece kural asla çalışmaz.",
-    "removeUnsupported": "Uygulanamayan filtreleri kaldır"
+    "removeUnsupported": "Uygulanamayan filtreleri kaldır",
+    "addMember": "Üye ekle...",
+    "memberSearchHint": "Üye aramak için bir ad yazın"
   },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "Bağlanamaz: döngü oluşturur"
-    },
-    "labels": {
-      "rules": "Kurallar",
-      "field": "Alan",
-      "operator": "Operatör",
-      "value": "Değer"
-    },
-    "status": {
-      "ready": "Hazır",
-      "notConfigured": "Yapılandırılmamış"
-    },
+  "editor": {
+    "backToRules": "Kurallar",
+    "ruleNamePlaceholder": "Kural adı...",
+    "priorityTooltip": "Öncelik (0–100)",
+    "addAction": "Eylem",
+    "addCondition": "Koşul",
+    "addDelay": "Gecikme",
+    "genericError": "Bir hata oluştu",
+    "canvasLabel": "İş akışı düzenleyici tuvali. Adımları bağlamak için düğümlerin bağlantı noktalarını sürükleyin.",
+    "fitToView": "Görünüme sığdır",
+    "disconnectHint": "Bağlamak için noktaları sürükleyin. Bağlantıyı kesmek için bir çizgiye tıklayın + Del",
     "shortcuts": {
       "close": "Kapat",
       "save": "Kaydet",
       "removeNode": "Düğümü kaldır",
       "addAction": "Eylem ekle",
       "fitView": "Görünümü sığdır"
-    }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "Görünüme sığdır",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
     },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
+    "issues_one": "{{count}} sorun",
+    "issues_other": "{{count}} sorun",
+    "draftRestored": "Taslak önceki oturumdan geri yüklendi",
+    "discardDraftAction": "Taslağı at",
     "discardChangesTitle": "Kaydedilmemiş değişiklikler atılsın mı?",
     "discardChangesDescription": "Bu kuralda kaydedilmemiş değişiklikler var. Düzenleyiciyi kapatmak bunları kaybeder.",
     "discardChanges": "Değişiklikleri at",
-    "draftRestored": "Taslak önceki oturumdan geri yüklendi",
-    "discardDraftAction": "Taslağı at",
-    "discardTitle": "Değişiklikler atılsın mı?",
-    "discardDescription": "Kaydedilmemiş değişiklikleriniz var. Taslağınız yerel olarak saklanır, ancak düzenleyiciden çıkacaksınız.",
-    "discardConfirm": "At ve kapat"
+    "issuesErrorHint": "Kuralın kaydedilebilmesi için önce bunları düzeltin. Gitmek için birini seçin.",
+    "issuesWarningHint": "Bunlar kaydetmeyi engellemez, ancak kural beklediğiniz gibi çalışmayabilir.",
+    "saveBlocked_one": "Kaydedilemiyor: önce {{count}} sorun düzeltilmeli",
+    "saveBlocked_other": "Kaydedilemiyor: önce {{count}} sorun düzeltilmeli",
+    "zoomIn": "Yakınlaştır",
+    "zoomOut": "Uzaklaştır",
+    "miniMap": "İş akışının küçük haritası",
+    "nodeHint": "Bir adımı seçmek için Enter veya Boşluk tuşuna basın. Ardından ok tuşları adımı taşır, Delete kaldırır, Escape ise iptal eder.",
+    "edgeHint": "Bir bağlantıyı seçmek için Enter veya Boşluk tuşuna basın. Ardından Delete bağlantıyı kaldırır, Escape ise iptal eder."
   },
   "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
+    "trigger": "Tetikleyici Ayarları",
+    "condition": "Koşul",
+    "delay": "Gecikme",
+    "actionStep": "Eylem Adımı",
+    "action": "Eylem {{index}}",
+    "settings": "Ayarlar",
+    "filters": "Filtreler",
+    "vars": "Değişk.",
+    "variables": "Değişkenler",
+    "eventType": "Olay Türü",
+    "selectEvent": "Olay seç...",
+    "searchEvent": "Olay ara...",
+    "noEventResults": "Olay bulunamadı",
+    "search": "Ara...",
+    "noResults": "Sonuç yok",
+    "actionType": "Eylem Türü",
+    "selectAction": "Eylem seç...",
     "moveUp": "Yukarı taşı",
     "moveDown": "Aşağı taşı",
     "removeAction": "Eylemi kaldır",
     "removeStep": "Adımı kaldır",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+    "removeCondition": "Koşulu Kaldır",
+    "removeDelay": "Gecikmeyi Kaldır",
+    "stepNotFound": "Adım bulunamadı",
+    "field": "Alan",
+    "selectField": "Alan seç...",
+    "operator": "Operatör",
+    "selectOperator": "Operatör seç...",
+    "value": "Değer",
+    "valuePlaceholder": "Karşılaştırılacak değer...",
+    "commaSeparated": "Virgülle ayrılmış değerler",
+    "yesBranchLabel": "Evet dalı →",
+    "yesBranchDesc": " koşul doğru olduğunda devam eder",
+    "noBranchLabel": "Hayır dalı →",
+    "noBranchDesc": " koşul yanlış olduğunda devam eder",
+    "delaySeconds": "Gecikme (saniye)",
+    "delayRange": "1–300 saniye (en fazla 5 dakika)",
+    "noVariables": "Kullanılabilir değişkenleri görmek için önce bir olay türü seçin.",
+    "variablesHint": "Kopyalamak için bir değişkene tıklayın. Mesaj ve metin alanlarında kullanın.",
+    "copied": "Kopyalandı!",
+    "copyVariable": "{{name}} değişkenini kopyala",
+    "connections": "Bağlantılar",
+    "thenTarget": "Doğruysa şuraya git",
+    "elseTarget": "Yanlışsa şuraya git",
+    "nextTarget": "Sonraki adım",
+    "endStop": "Son (burada dur)",
+    "selectStep": "Bir adım seçin",
+    "removeConfirmDescription": "Bu, iş akışından kaldırılacak. Kaydetmeden önce yine de vazgeçebilirsiniz."
   },
   "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+    "channelId": "Kanal Kimliği",
+    "channelName": "Kanal Adı",
+    "userId": "Kullanıcı Kimliği",
+    "userName": "Kullanıcı Adı",
+    "roleId": "Rol Kimliği",
+    "roleName": "Rol Adı",
+    "messageContent": "Mesaj İçeriği",
+    "memberCount": "Üye Sayısı"
   },
   "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
+    "equals": "Eşittir",
+    "notEquals": "Eşit Değildir",
+    "contains": "İçerir",
+    "notContains": "İçermez",
+    "startsWith": "Şununla Başlar",
+    "endsWith": "Şununla Biter",
+    "greaterThan": "Büyüktür",
+    "lessThan": "Küçüktür",
+    "hasRole": "Role Sahip",
+    "notHasRole": "Role Sahip Değil",
+    "inList": "Listede Var",
+    "notInList": "Listede Yok"
   },
   "operatorShort": {
     "equals": "=",
     "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
+    "contains": "içerir",
+    "notContains": "içermez",
+    "startsWith": "başı",
+    "endsWith": "sonu",
     "greaterThan": ">",
     "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
+    "hasRole": "rolü var",
+    "notHasRole": "rolü yok",
+    "inList": "listede",
+    "notInList": "listede değil"
   },
   "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
+    "trigger": "Tetikleyici",
+    "action": "Eylem {{index}}",
+    "condition": "Koşul",
+    "delay": "Gecikme",
+    "selectTrigger": "Tetikleyici Seç",
+    "selectAction": "Eylem Seç",
+    "ifField": "Eğer {{field}}",
+    "configureCondition": "Koşulu yapılandır",
+    "delayLabel": "Gecikme",
+    "wait": "Bekle: {{duration}}",
+    "nextStep": "Sonraki adım",
+    "yesThen": "Evet (ise)",
+    "noElse": "Hayır (değilse)",
+    "unconfigured": "Yapılandırılmamış",
+    "ariaTrigger": "Tetikleyici: {{label}}",
+    "ariaAction": "Eylem {{index}}: {{label}}",
+    "ariaCondition": "Koşul: {{label}}",
+    "ariaDelay": "Gecikme: {{label}}",
+    "branchYes": "Evet",
+    "branchNo": "Hayır",
+    "hasError": "Hata var",
+    "hasWarning": "Uyarı var",
+    "activeFilters_one": "{{count}} etkin filtre",
+    "activeFilters_other": "{{count}} etkin filtre"
   },
   "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
+    "never": "Hiçbir zaman",
     "duplicate": "Çoğalt",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
+    "select": "Seç",
+    "steps": "+{{count}} adım",
+    "selectRule": "{{name}} kuralını seç",
+    "enableRuleNamed": "{{name}} kuralını etkinleştir",
+    "disableRuleNamed": "{{name}} kuralını devre dışı bırak",
+    "misconfiguredBadge": "Eksik",
+    "misconfiguredHint": "Bir eylemde zorunlu bir ayar eksik olduğu için bu kural çalışamaz. Kurulumu tamamlamak için kuralı açın."
   },
   "actionPreview": {
     "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
+    "roleId": "Rol Kimliği: {{id}}...",
+    "webhookConfigured": "Webhook yapılandırıldı",
+    "channelConfigured": "Kanal yapılandırıldı"
   },
   "validation": {
     "noEntryStep": "Tetikleyiciyi bir adıma bağlayın — bu iş akışının başlangıç noktası yok",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+    "nameRequired": "Kural adı zorunludur",
+    "noEventType": "Olay türü seçilmedi",
+    "atLeastOneAction": "En az bir eylem yapılandırılmalıdır",
+    "actionLabel": "Eylem {{index}}",
+    "actionStepLabel": "Eylem \"{{id}}\"",
+    "conditionValueEmpty": "Koşul \"{{id}}\": değer boş",
+    "conditionNoBranches": "Koşul \"{{id}}\": bağlı dal yok",
+    "delayOutOfRange": "Gecikme \"{{id}}\": 1–300 saniye olmalıdır",
+    "delayNotConnected": "Gecikme \"{{id}}\": sonraki bir adıma bağlı değil",
+    "stepUnreachable": "\"{{id}}\" adımına tetikleyiciden ulaşılamıyor",
+    "noActionType": "{{label}}: eylem türü seçilmedi",
+    "fieldRequired": "{{label}}: {{field}} alanı zorunludur"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "Bağlanamaz: döngü oluşturur"
+    },
+    "status": {
+      "ready": "Hazır",
+      "notConfigured": "Yapılandırılmamış"
+    }
+  },
+  "eventTypes": {
+    "memberJoin": {
+      "label": "Üye Katıldı",
+      "description": "Sunucuya yeni bir üye katıldığında"
+    },
+    "memberLeave": {
+      "label": "Üye Ayrıldı",
+      "description": "Bir üye sunucudan ayrıldığında"
+    },
+    "memberBanned": {
+      "label": "Üye Banlandı",
+      "description": "Bir üye banlandığında"
+    },
+    "memberUnbanned": {
+      "label": "Üyenin Banı Kaldırıldı",
+      "description": "Bir üyenin banı kaldırıldığında"
+    },
+    "messageDeleted": {
+      "label": "Mesaj Silindi",
+      "description": "Bir mesaj silindiğinde"
+    },
+    "roleAdded": {
+      "label": "Rol Eklendi",
+      "description": "Bir üyeye rol eklendiğinde"
+    },
+    "roleRemoved": {
+      "label": "Rol Kaldırıldı",
+      "description": "Bir üyeden rol kaldırıldığında"
+    },
+    "channelCreated": {
+      "label": "Kanal Oluşturuldu",
+      "description": "Yeni bir kanal oluşturulduğunda"
+    },
+    "channelDeleted": {
+      "label": "Kanal Silindi",
+      "description": "Bir kanal silindiğinde"
+    },
+    "voiceJoin": {
+      "label": "Ses Kanalına Katıldı",
+      "description": "Bir üye ses kanalına katıldığında"
+    },
+    "voiceLeave": {
+      "label": "Ses Kanalından Ayrıldı",
+      "description": "Bir üye ses kanalından ayrıldığında"
+    },
+    "messageCreated": {
+      "label": "Mesaj Gönderildi",
+      "description": "Bir kanala mesaj gönderildiğinde"
+    },
+    "reactionAdded": {
+      "label": "Tepki Eklendi",
+      "description": "Bir mesaja tepki eklendiğinde"
+    },
+    "reactionRemoved": {
+      "label": "Tepki Kaldırıldı",
+      "description": "Bir mesajdan tepki kaldırıldığında"
+    },
+    "nicknameChanged": {
+      "label": "Takma Ad Değişti",
+      "description": "Bir üyenin takma adı değiştiğinde"
+    },
+    "memberTimeout": {
+      "label": "Üyeye Zaman Aşımı",
+      "description": "Bir üyeye zaman aşımı uygulandığında"
+    },
+    "threadCreated": {
+      "label": "Konu Oluşturuldu",
+      "description": "Yeni bir konu oluşturulduğunda"
+    },
+    "boostStart": {
+      "label": "Boost Başladı",
+      "description": "Bir üye sunucuya boost yapmaya başladığında"
+    },
+    "boostEnd": {
+      "label": "Boost Bitti",
+      "description": "Bir üye sunucuya boost yapmayı bıraktığında"
+    }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Mesaj Gönder",
+      "description": "Bir kanala mesaj gönder"
+    },
+    "sendEmbed": {
+      "label": "Embed Gönder",
+      "description": "Bir kanala embed gönder"
+    },
+    "sendDM": {
+      "label": "DM Gönder",
+      "description": "Kullanıcıya direkt mesaj gönder"
+    },
+    "addRole": {
+      "label": "Rol Ekle",
+      "description": "Üyeye bir rol ekle"
+    },
+    "removeRole": {
+      "label": "Rol Kaldır",
+      "description": "Üyeden bir rol kaldır"
+    },
+    "logToChannel": {
+      "label": "Kanala Kaydet",
+      "description": "Olay ayrıntılarını bir kanala kaydet"
+    },
+    "sendWebhook": {
+      "label": "Webhook Gönder",
+      "description": "Harici bir URL'ye HTTP isteği gönder"
+    },
+    "setNickname": {
+      "label": "Takma Ad Ayarla",
+      "description": "Üyenin takma adını ayarla"
+    },
+    "createThread": {
+      "label": "Konu Oluştur",
+      "description": "Kanalda yeni bir konu oluştur"
+    },
+    "addReaction": {
+      "label": "Tepki Ekle",
+      "description": "Kuralı tetikleyen mesaja tepki ekle"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Kanal"
+    },
+    "sendMessage_message": {
+      "label": "Mesaj",
+      "placeholder": "{user}, {channel} vb. kullanın"
+    },
+    "sendEmbed_channelId": {
+      "label": "Kanal"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Embed Başlığı",
+      "placeholder": "Embed başlığı..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Embed Açıklaması",
+      "placeholder": "Embed açıklaması... {user}, {channel} vb. desteklenir"
+    },
+    "sendEmbed_embed_color": {
+      "label": "Embed Rengi"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Embed Alt Bilgisi",
+      "placeholder": "Alt bilgi metni..."
+    },
+    "sendDM_message": {
+      "label": "Mesaj",
+      "placeholder": "DM mesajı... {user}, {guild} vb. desteklenir"
+    },
+    "addRole_roleId": {
+      "label": "Rol"
+    },
+    "removeRole_roleId": {
+      "label": "Rol"
+    },
+    "logToChannel_channelId": {
+      "label": "Kanal"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "Webhook URL'si"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "HTTP Yöntemi"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Üst Bilgiler (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Gövde Şablonu",
+      "placeholder": "JSON gövdesi... {user}, {channel} vb. desteklenir"
+    },
+    "setNickname_nickname": {
+      "label": "Takma Ad",
+      "placeholder": "Yeni takma ad... {user.name} desteklenir"
+    },
+    "createThread_channelId": {
+      "label": "Kanal"
+    },
+    "createThread_threadName": {
+      "label": "Konu Adı",
+      "placeholder": "Konu adı... {user.name} vb. desteklenir"
+    },
+    "addReaction_emoji": {
+      "label": "Emoji",
+      "placeholder": "Unicode emoji veya özel emoji kimliği"
+    }
+  },
+  "templateVariables": {
+    "user": "Kullanıcı bahsetmesi (ör. @Kullanıcı)",
+    "user_name": "Kullanıcı adı",
+    "user_tag": "Kullanıcı etiketi (ör. Kullanıcı#0001)",
+    "user_id": "Kullanıcı kimliği",
+    "channel": "Kanal bahsetmesi",
+    "channel_name": "Kanal adı",
+    "channel_id": "Kanal kimliği",
+    "role": "Rol bahsetmesi",
+    "role_name": "Rol adı",
+    "role_id": "Rol kimliği",
+    "guild": "Sunucu adı",
+    "guild_memberCount": "Sunucudaki üye sayısı",
+    "timestamp": "Geçerli tarih ve saat",
+    "message_content": "Mesaj içeriği",
+    "message_id": "Mesaj kimliği",
+    "message_url": "Mesaj URL'si",
+    "emoji": "Emoji (Unicode veya özel)",
+    "emoji_name": "Emoji adı",
+    "ban_reason": "Ban nedeni",
+    "old_nickname": "Önceki takma ad",
+    "new_nickname": "Yeni takma ad",
+    "boost_since": "Boost başlangıç tarihi ve saati",
+    "timeout_until": "Zaman aşımının biteceği tarih ve saat",
+    "voice_channel": "Ses kanalı bahsetmesi",
+    "voice_channel_name": "Ses kanalı adı",
+    "thread_name": "Konu adı",
+    "thread_id": "Konu kimliği"
   }
 }

@@ -14,10 +14,6 @@
     "paneMenuLabel": "Hành động trên canvas",
     "edgeMenuLabel": "Hành động với kết nối"
   },
-  "breadcrumb": {
-    "guild": "Máy Chủ",
-    "automation": "Tự Động Hóa"
-  },
   "title": "Quy Tắc Tự Động Hóa",
   "subtitle": "Cấu hình các kích hoạt dựa trên sự kiện và phản hồi tự động cho máy chủ của bạn.",
   "createRule": "Tạo Quy Tắc",
@@ -52,8 +48,7 @@
   },
   "empty": {
     "title": "Bắt Đầu Với Tự Động Hóa",
-    "description": "Chọn một mẫu để bắt đầu nhanh chóng, hoặc tạo quy tắc từ đầu.",
-    "createFromScratch": "Tạo Từ Đầu"
+    "description": "Chọn một mẫu để bắt đầu nhanh chóng, hoặc tạo quy tắc từ đầu."
   },
   "noResults": {
     "title": "Không có quy tắc phù hợp",
@@ -72,15 +67,16 @@
     "banLoggerDesc": "Ghi lại sự kiện cấm vào kênh kiểm duyệt",
     "autoThread": "Tự Động Tạo Chủ Đề",
     "autoThreadDesc": "Tự động tạo chủ đề khi tin nhắn được gửi",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "Tin nhắn chào mừng",
+    "welcomeMessageDefault": "Chào mừng {user} đến với máy chủ! Rất vui vì có bạn ở đây.",
+    "autoRoleName": "Vai trò tự động",
+    "logDeletedName": "Ghi tin nhắn bị xóa",
+    "boostThankYouName": "Cảm ơn boost",
+    "boostThankYouDefault": "Cảm ơn {user} đã boost {guild}! Bạn thật tuyệt vời!",
+    "banLoggerName": "Ghi nhật ký cấm",
+    "autoThreadName": "Tự động tạo chủ đề",
+    "autoThreadDefault": "Thảo luận: {user.name}",
+    "browse": "Xem các mẫu"
   },
   "deleteDialog": {
     "title": "Xóa Quy Tắc",
@@ -108,27 +104,17 @@
     "bulkDeleted": "Đã xóa {{count}} quy tắc",
     "bulkDeleteFailed": "Xóa các quy tắc thất bại",
     "updated": "Đã cập nhật quy tắc",
-    "created": "Đã tạo quy tắc"
+    "created": "Đã tạo quy tắc",
+    "ruleRestored": "Đã khôi phục quy tắc"
   },
   "form": {
-    "ruleName": "Tên Quy Tắc",
-    "ruleNamePlaceholder": "Quy tắc của tôi...",
     "eventType": "Loại Sự Kiện",
-    "selectEvent": "Chọn sự kiện...",
-    "priority": "Ưu Tiên",
     "actions": "Hành Động",
-    "addAction": "+ Thêm Hành Động",
     "enabled": "Đang Bật",
-    "editRule": "Chỉnh Sửa Quy Tắc",
-    "createRule": "Tạo Quy Tắc",
-    "workflowView": "Xem Luồng Công Việc",
-    "draftRestored": "Đã khôi phục bản nháp từ phiên trước.",
-    "dismiss": "Đóng",
     "atLeastOneAction": "Cần ít nhất một hành động được cấu hình với loại.",
     "saving": "Đang lưu...",
     "update": "Cập Nhật Quy Tắc",
-    "create": "Tạo Quy Tắc",
-    "cancel": "Hủy"
+    "create": "Tạo Quy Tắc"
   },
   "conditions": {
     "title": "Điều Kiện",
@@ -139,17 +125,13 @@
     "addRole": "Thêm vai trò...",
     "excludeChannel": "Loại trừ kênh...",
     "excludeRole": "Loại trừ vai trò...",
-    "userId": "ID Người Dùng...",
     "addConditions": "Thêm điều kiện để lọc khi quy tắc này kích hoạt",
     "active": "Hoạt Động",
     "description": "Khi được thiết lập, quy tắc này chỉ kích hoạt nếu sự kiện khớp với tất cả bộ lọc bao gồm và không khớp với bất kỳ bộ lọc loại trừ nào.",
     "include": "Bao Gồm (danh sách trắng)",
     "exclude": "Loại Trừ (danh sách đen)",
     "clearAll": "Xóa tất cả điều kiện",
-    "removeItem": "Xóa {{label}}",
     "collapse": "Thu gọn điều kiện",
-    "userIdInvalid": "Nhập ID người dùng Discord hợp lệ (17–20 chữ số)",
-    "addUserId": "Thêm ID người dùng",
     "includeChannels": "Chỉ trong các kênh này",
     "includeRoles": "Chỉ thành viên có các vai trò này",
     "includeUsers": "Chỉ những thành viên này",
@@ -157,189 +139,413 @@
     "excludeRoles": "Không bao giờ thành viên có các vai trò này",
     "excludeUsers": "Không bao giờ những thành viên này",
     "unsupportedWarning": "Trình kích hoạt này không thể đánh giá các bộ lọc này ({{filters}}), nên quy tắc sẽ không bao giờ chạy khi chúng còn được đặt.",
-    "removeUnsupported": "Xóa các bộ lọc không thể áp dụng"
+    "removeUnsupported": "Xóa các bộ lọc không thể áp dụng",
+    "addMember": "Thêm thành viên...",
+    "memberSearchHint": "Nhập tên để tìm thành viên"
   },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "Không thể kết nối: sẽ tạo ra vòng lặp"
-    },
-    "labels": {
-      "rules": "Quy Tắc",
-      "field": "Trường",
-      "operator": "Toán Tử",
-      "value": "Giá Trị"
-    },
-    "status": {
-      "ready": "Sẵn Sàng",
-      "notConfigured": "Chưa Cấu Hình"
-    },
+  "editor": {
+    "backToRules": "Quy tắc",
+    "ruleNamePlaceholder": "Tên quy tắc...",
+    "priorityTooltip": "Ưu tiên (0–100)",
+    "addAction": "Hành động",
+    "addCondition": "Điều kiện",
+    "addDelay": "Độ trễ",
+    "genericError": "Đã xảy ra lỗi",
+    "canvasLabel": "Khung vẽ của trình chỉnh sửa quy trình. Kéo điểm nối trên các nút để kết nối các bước.",
+    "fitToView": "Vừa với khung nhìn",
+    "disconnectHint": "Kéo điểm nối để kết nối. Nhấp vào đường nối rồi nhấn Del để ngắt",
     "shortcuts": {
       "close": "Đóng",
       "save": "Lưu",
       "removeNode": "Xóa nút",
       "addAction": "Thêm hành động",
-      "fitView": "Vừa khung nhìn"
-    }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "Vừa với khung nhìn",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
+      "fitView": "Vừa với khung nhìn"
     },
     "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
+    "issues_other": "{{count}} vấn đề",
+    "draftRestored": "Đã khôi phục bản nháp từ phiên trước",
+    "discardDraftAction": "Bỏ bản nháp",
     "discardChangesTitle": "Bỏ các thay đổi chưa lưu?",
     "discardChangesDescription": "Quy tắc này có các thay đổi chưa được lưu. Đóng trình chỉnh sửa sẽ làm mất chúng.",
     "discardChanges": "Bỏ thay đổi",
-    "draftRestored": "Đã khôi phục bản nháp từ phiên trước",
-    "discardDraftAction": "Bỏ bản nháp",
-    "discardTitle": "Bỏ các thay đổi?",
-    "discardDescription": "Bạn có thay đổi chưa lưu. Bản nháp được lưu cục bộ, nhưng bạn sẽ rời trình chỉnh sửa.",
-    "discardConfirm": "Bỏ và đóng"
+    "issuesErrorHint": "Cần sửa các lỗi này trước khi lưu quy tắc. Chọn một mục để chuyển đến vị trí đó.",
+    "issuesWarningHint": "Bạn vẫn có thể lưu, nhưng quy tắc có thể không hoạt động như mong đợi.",
+    "saveBlocked_other": "Không thể lưu: cần sửa {{count}} vấn đề trước",
+    "zoomIn": "Phóng to",
+    "zoomOut": "Thu nhỏ",
+    "miniMap": "Bản đồ thu nhỏ của quy trình",
+    "nodeHint": "Nhấn Enter hoặc phím cách để chọn một bước. Sau đó dùng các phím mũi tên để di chuyển, Delete để xóa và Escape để hủy.",
+    "edgeHint": "Nhấn Enter hoặc phím cách để chọn một kết nối. Sau đó nhấn Delete để xóa hoặc Escape để hủy."
   },
   "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
+    "trigger": "Cài đặt trình kích hoạt",
+    "condition": "Điều kiện",
+    "delay": "Độ trễ",
+    "actionStep": "Bước hành động",
+    "action": "Hành động {{index}}",
+    "settings": "Cài đặt",
+    "filters": "Bộ lọc",
+    "vars": "Biến",
+    "variables": "Biến",
+    "eventType": "Loại sự kiện",
+    "selectEvent": "Chọn sự kiện...",
+    "searchEvent": "Tìm sự kiện...",
+    "noEventResults": "Không tìm thấy sự kiện nào",
+    "search": "Tìm kiếm...",
+    "noResults": "Không có kết quả",
+    "actionType": "Loại hành động",
+    "selectAction": "Chọn hành động...",
     "moveUp": "Di chuyển lên",
     "moveDown": "Di chuyển xuống",
     "removeAction": "Xóa hành động",
     "removeStep": "Xóa bước",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+    "removeCondition": "Xóa điều kiện",
+    "removeDelay": "Xóa độ trễ",
+    "stepNotFound": "Không tìm thấy bước",
+    "field": "Trường",
+    "selectField": "Chọn trường...",
+    "operator": "Toán tử",
+    "selectOperator": "Chọn toán tử...",
+    "value": "Giá trị",
+    "valuePlaceholder": "Giá trị cần so sánh...",
+    "commaSeparated": "Các giá trị cách nhau bằng dấu phẩy",
+    "yesBranchLabel": "Nhánh Có →",
+    "yesBranchDesc": " tiếp tục khi điều kiện đúng",
+    "noBranchLabel": "Nhánh Không →",
+    "noBranchDesc": " tiếp tục khi điều kiện sai",
+    "delaySeconds": "Độ trễ (giây)",
+    "delayRange": "1–300 giây (tối đa 5 phút)",
+    "noVariables": "Hãy chọn loại sự kiện trước để xem các biến có thể dùng.",
+    "variablesHint": "Nhấp vào một biến để sao chép. Dùng trong tin nhắn và các trường văn bản.",
+    "copied": "Đã sao chép!",
+    "copyVariable": "Sao chép {{name}}",
+    "connections": "Kết nối",
+    "thenTarget": "Nếu đúng, chuyển đến",
+    "elseTarget": "Nếu sai, chuyển đến",
+    "nextTarget": "Bước tiếp theo",
+    "endStop": "Kết thúc (dừng tại đây)",
+    "selectStep": "Chọn một bước",
+    "removeConfirmDescription": "Mục này sẽ bị xóa khỏi quy trình. Bạn vẫn có thể hủy trước khi lưu."
   },
   "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+    "channelId": "ID kênh",
+    "channelName": "Tên kênh",
+    "userId": "ID người dùng",
+    "userName": "Tên người dùng",
+    "roleId": "ID vai trò",
+    "roleName": "Tên vai trò",
+    "messageContent": "Nội dung tin nhắn",
+    "memberCount": "Số thành viên"
   },
   "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
+    "equals": "Bằng",
+    "notEquals": "Khác",
+    "contains": "Chứa",
+    "notContains": "Không chứa",
+    "startsWith": "Bắt đầu bằng",
+    "endsWith": "Kết thúc bằng",
+    "greaterThan": "Lớn hơn",
+    "lessThan": "Nhỏ hơn",
+    "hasRole": "Có vai trò",
+    "notHasRole": "Không có vai trò",
+    "inList": "Có trong danh sách",
+    "notInList": "Không có trong danh sách"
   },
   "operatorShort": {
     "equals": "=",
     "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
+    "contains": "chứa",
+    "notContains": "không chứa",
+    "startsWith": "bắt đầu bằng",
+    "endsWith": "kết thúc bằng",
     "greaterThan": ">",
     "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
+    "hasRole": "có vai trò",
+    "notHasRole": "không có vai trò",
+    "inList": "thuộc",
+    "notInList": "không thuộc"
   },
   "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
+    "trigger": "Trình kích hoạt",
+    "action": "Hành động {{index}}",
+    "condition": "Điều kiện",
+    "delay": "Độ trễ",
+    "selectTrigger": "Chọn trình kích hoạt",
+    "selectAction": "Chọn hành động",
+    "ifField": "Nếu {{field}}",
+    "configureCondition": "Cấu hình điều kiện",
+    "delayLabel": "Độ trễ",
+    "wait": "Chờ {{duration}}",
+    "nextStep": "Bước tiếp theo",
+    "yesThen": "Có (thì)",
+    "noElse": "Không (nếu không thì)",
+    "unconfigured": "Chưa cấu hình",
+    "ariaTrigger": "Trình kích hoạt: {{label}}",
+    "ariaAction": "Hành động {{index}}: {{label}}",
+    "ariaCondition": "Điều kiện: {{label}}",
+    "ariaDelay": "Độ trễ: {{label}}",
+    "branchYes": "Có",
+    "branchNo": "Không",
+    "hasError": "Có lỗi",
+    "hasWarning": "Có cảnh báo",
+    "activeFilters_other": "{{count}} bộ lọc đang hoạt động"
   },
   "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
+    "never": "Chưa bao giờ",
     "duplicate": "Nhân bản",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
+    "select": "Chọn",
+    "steps": "+{{count}} bước",
+    "selectRule": "Chọn {{name}}",
+    "enableRuleNamed": "Bật {{name}}",
+    "disableRuleNamed": "Tắt {{name}}",
+    "misconfiguredBadge": "Chưa hoàn tất",
+    "misconfiguredHint": "Có hành động còn thiếu cài đặt bắt buộc nên quy tắc này không thể chạy. Hãy mở quy tắc để hoàn tất thiết lập."
   },
   "actionPreview": {
     "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
+    "roleId": "ID vai trò: {{id}}...",
+    "webhookConfigured": "Đã cấu hình webhook",
+    "channelConfigured": "Đã cấu hình kênh"
   },
   "validation": {
     "noEntryStep": "Hãy nối trình kích hoạt với một bước — quy trình này chưa có điểm bắt đầu",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+    "nameRequired": "Cần nhập tên quy tắc",
+    "noEventType": "Chưa chọn loại sự kiện",
+    "atLeastOneAction": "Cần cấu hình ít nhất một hành động",
+    "actionLabel": "Hành động {{index}}",
+    "actionStepLabel": "Hành động \"{{id}}\"",
+    "conditionValueEmpty": "Điều kiện \"{{id}}\": giá trị đang trống",
+    "conditionNoBranches": "Điều kiện \"{{id}}\": chưa kết nối nhánh nào",
+    "delayOutOfRange": "Độ trễ \"{{id}}\": phải từ 1–300 giây",
+    "delayNotConnected": "Độ trễ \"{{id}}\": chưa kết nối với bước tiếp theo",
+    "stepUnreachable": "Không thể đi từ trình kích hoạt đến bước \"{{id}}\"",
+    "noActionType": "{{label}}: chưa chọn loại hành động",
+    "fieldRequired": "{{label}}: {{field}} là bắt buộc"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "Không thể kết nối: sẽ tạo ra vòng lặp"
+    },
+    "status": {
+      "ready": "Sẵn Sàng",
+      "notConfigured": "Chưa Cấu Hình"
+    }
+  },
+  "eventTypes": {
+    "memberJoin": {
+      "label": "Thành viên tham gia",
+      "description": "Khi có thành viên mới tham gia máy chủ"
+    },
+    "memberLeave": {
+      "label": "Thành viên rời đi",
+      "description": "Khi một thành viên rời máy chủ"
+    },
+    "memberBanned": {
+      "label": "Thành viên bị cấm",
+      "description": "Khi một thành viên bị cấm"
+    },
+    "memberUnbanned": {
+      "label": "Thành viên được bỏ cấm",
+      "description": "Khi một thành viên được bỏ cấm"
+    },
+    "messageDeleted": {
+      "label": "Tin nhắn bị xóa",
+      "description": "Khi một tin nhắn bị xóa"
+    },
+    "roleAdded": {
+      "label": "Vai trò được thêm",
+      "description": "Khi một thành viên được thêm vai trò"
+    },
+    "roleRemoved": {
+      "label": "Vai trò bị gỡ",
+      "description": "Khi một thành viên bị gỡ vai trò"
+    },
+    "channelCreated": {
+      "label": "Kênh được tạo",
+      "description": "Khi có kênh mới được tạo"
+    },
+    "channelDeleted": {
+      "label": "Kênh bị xóa",
+      "description": "Khi một kênh bị xóa"
+    },
+    "voiceJoin": {
+      "label": "Vào kênh thoại",
+      "description": "Khi một thành viên vào kênh thoại"
+    },
+    "voiceLeave": {
+      "label": "Rời kênh thoại",
+      "description": "Khi một thành viên rời kênh thoại"
+    },
+    "messageCreated": {
+      "label": "Tin nhắn mới",
+      "description": "Khi có tin nhắn được gửi trong kênh"
+    },
+    "reactionAdded": {
+      "label": "Phản ứng được thêm",
+      "description": "Khi có phản ứng được thêm vào tin nhắn"
+    },
+    "reactionRemoved": {
+      "label": "Phản ứng bị gỡ",
+      "description": "Khi một phản ứng bị gỡ khỏi tin nhắn"
+    },
+    "nicknameChanged": {
+      "label": "Biệt danh thay đổi",
+      "description": "Khi biệt danh của một thành viên thay đổi"
+    },
+    "memberTimeout": {
+      "label": "Thành viên bị timeout",
+      "description": "Khi một thành viên bị timeout"
+    },
+    "threadCreated": {
+      "label": "Chủ đề được tạo",
+      "description": "Khi có chủ đề mới được tạo"
+    },
+    "boostStart": {
+      "label": "Bắt đầu boost",
+      "description": "Khi một thành viên bắt đầu boost máy chủ"
+    },
+    "boostEnd": {
+      "label": "Ngừng boost",
+      "description": "Khi một thành viên ngừng boost máy chủ"
+    }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Gửi tin nhắn",
+      "description": "Gửi tin nhắn đến một kênh"
+    },
+    "sendEmbed": {
+      "label": "Gửi embed",
+      "description": "Gửi embed đến một kênh"
+    },
+    "sendDM": {
+      "label": "Gửi DM",
+      "description": "Gửi tin nhắn trực tiếp cho người dùng"
+    },
+    "addRole": {
+      "label": "Thêm vai trò",
+      "description": "Thêm vai trò cho thành viên"
+    },
+    "removeRole": {
+      "label": "Gỡ vai trò",
+      "description": "Gỡ vai trò khỏi thành viên"
+    },
+    "logToChannel": {
+      "label": "Ghi nhật ký vào kênh",
+      "description": "Ghi chi tiết sự kiện vào một kênh"
+    },
+    "sendWebhook": {
+      "label": "Gửi webhook",
+      "description": "Gửi yêu cầu HTTP đến một URL bên ngoài"
+    },
+    "setNickname": {
+      "label": "Đặt biệt danh",
+      "description": "Đặt biệt danh cho thành viên"
+    },
+    "createThread": {
+      "label": "Tạo chủ đề",
+      "description": "Tạo chủ đề mới trong kênh"
+    },
+    "addReaction": {
+      "label": "Thêm phản ứng",
+      "description": "Thêm phản ứng vào tin nhắn đã kích hoạt quy tắc"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Kênh"
+    },
+    "sendMessage_message": {
+      "label": "Tin nhắn",
+      "placeholder": "Dùng {user}, {channel}, v.v."
+    },
+    "sendEmbed_channelId": {
+      "label": "Kênh"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Tiêu đề embed",
+      "placeholder": "Tiêu đề embed..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Mô tả embed",
+      "placeholder": "Mô tả embed... hỗ trợ {user}, {channel}, v.v."
+    },
+    "sendEmbed_embed_color": {
+      "label": "Màu embed"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Chân trang embed",
+      "placeholder": "Nội dung chân trang..."
+    },
+    "sendDM_message": {
+      "label": "Tin nhắn",
+      "placeholder": "Nội dung DM... hỗ trợ {user}, {guild}, v.v."
+    },
+    "addRole_roleId": {
+      "label": "Vai trò"
+    },
+    "removeRole_roleId": {
+      "label": "Vai trò"
+    },
+    "logToChannel_channelId": {
+      "label": "Kênh"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "URL webhook"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "Phương thức HTTP"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Header (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Mẫu nội dung",
+      "placeholder": "Nội dung JSON... hỗ trợ {user}, {channel}, v.v."
+    },
+    "setNickname_nickname": {
+      "label": "Biệt danh",
+      "placeholder": "Biệt danh mới... hỗ trợ {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "Kênh"
+    },
+    "createThread_threadName": {
+      "label": "Tên chủ đề",
+      "placeholder": "Tên chủ đề... hỗ trợ {user.name}, v.v."
+    },
+    "addReaction_emoji": {
+      "label": "Emoji",
+      "placeholder": "Emoji Unicode hoặc ID emoji tùy chỉnh"
+    }
+  },
+  "templateVariables": {
+    "user": "Nhắc đến người dùng (ví dụ: @User)",
+    "user_name": "Tên người dùng",
+    "user_tag": "Thẻ người dùng (ví dụ: User#0001)",
+    "user_id": "ID người dùng",
+    "channel": "Nhắc đến kênh",
+    "channel_name": "Tên kênh",
+    "channel_id": "ID kênh",
+    "role": "Nhắc đến vai trò",
+    "role_name": "Tên vai trò",
+    "role_id": "ID vai trò",
+    "guild": "Tên máy chủ",
+    "guild_memberCount": "Số thành viên của máy chủ",
+    "timestamp": "Thời gian hiện tại",
+    "message_content": "Nội dung tin nhắn",
+    "message_id": "ID tin nhắn",
+    "message_url": "URL tin nhắn",
+    "emoji": "Emoji (Unicode hoặc tùy chỉnh)",
+    "emoji_name": "Tên emoji",
+    "ban_reason": "Lý do cấm",
+    "old_nickname": "Biệt danh cũ",
+    "new_nickname": "Biệt danh mới",
+    "boost_since": "Thời điểm bắt đầu boost",
+    "timeout_until": "Thời điểm hết timeout",
+    "voice_channel": "Nhắc đến kênh thoại",
+    "voice_channel_name": "Tên kênh thoại",
+    "thread_name": "Tên chủ đề",
+    "thread_id": "ID chủ đề"
   }
 }

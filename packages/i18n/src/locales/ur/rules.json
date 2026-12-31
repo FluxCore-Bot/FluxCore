@@ -14,10 +14,6 @@
     "paneMenuLabel": "کینوس کے ایکشنز",
     "edgeMenuLabel": "کنکشن کے ایکشنز"
   },
-  "breadcrumb": {
-    "guild": "سرور",
-    "automation": "آٹومیشن"
-  },
   "title": "آٹومیشن قواعد",
   "subtitle": "اپنے سرور کے لیے واقعات پر مبنی ٹرگرز اور خودکار جوابات ترتیب دیں۔",
   "createRule": "قاعدہ بنائیں",
@@ -45,6 +41,7 @@
   "bulk": {
     "selected": "{{count}} قاعدہ منتخب",
     "selected_other": "{{count}} قواعد منتخب",
+    "selected_one": "{{count}} قاعدہ منتخب",
     "enable": "فعال کریں",
     "disable": "غیر فعال کریں",
     "delete": "حذف کریں",
@@ -52,8 +49,7 @@
   },
   "empty": {
     "title": "آٹومیشن شروع کریں",
-    "description": "جلدی شروع کرنے کے لیے ٹیمپلیٹ چنیں، یا صفر سے قاعدہ بنائیں۔",
-    "createFromScratch": "صفر سے بنائیں"
+    "description": "جلدی شروع کرنے کے لیے ٹیمپلیٹ چنیں، یا صفر سے قاعدہ بنائیں۔"
   },
   "noResults": {
     "title": "کوئی مماثل قاعدہ نہیں",
@@ -80,7 +76,8 @@
     "boostThankYouDefault": "{guild} کو بوسٹ کرنے کا شکریہ، {user}! آپ لاجواب ہیں!",
     "banLoggerName": "بین لاگر",
     "autoThreadName": "آٹو تھریڈ",
-    "autoThreadDefault": "گفتگو: {user.name}"
+    "autoThreadDefault": "گفتگو: {user.name}",
+    "browse": "ٹیمپلیٹس دیکھیں"
   },
   "deleteDialog": {
     "title": "قاعدہ حذف کریں",
@@ -91,6 +88,7 @@
     "title": "منتخب قواعد حذف کریں",
     "description": "کیا آپ واقعی {{count}} قاعدہ حذف کرنا چاہتے ہیں؟ یہ عمل واپس نہیں کیا جا سکتا۔",
     "description_other": "کیا آپ واقعی {{count}} قواعد حذف کرنا چاہتے ہیں؟ یہ عمل واپس نہیں کیا جا سکتا۔",
+    "description_one": "کیا آپ واقعی {{count}} قاعدہ حذف کرنا چاہتے ہیں؟ یہ عمل واپس نہیں کیا جا سکتا۔",
     "confirm": "سب حذف کریں"
   },
   "toast": {
@@ -108,27 +106,17 @@
     "bulkDeleted": "{{count}} قواعد حذف ہو گئے",
     "bulkDeleteFailed": "قواعد حذف کرنے میں ناکامی",
     "updated": "قاعدہ اپڈیٹ ہو گیا",
-    "created": "قاعدہ بن گیا"
+    "created": "قاعدہ بن گیا",
+    "ruleRestored": "قاعدہ بحال ہو گیا"
   },
   "form": {
-    "ruleName": "قاعدے کا نام",
-    "ruleNamePlaceholder": "میرا قاعدہ...",
     "eventType": "واقعے کی قسم",
-    "selectEvent": "واقعہ چنیں...",
-    "priority": "ترجیح",
     "actions": "اعمال",
-    "addAction": "+ عمل شامل کریں",
     "enabled": "فعال",
-    "editRule": "قاعدہ ترمیم کریں",
-    "createRule": "قاعدہ بنائیں",
-    "workflowView": "ورک فلو نظارہ",
-    "draftRestored": "مسودہ پچھلے سیشن سے بحال ہو گیا۔",
-    "dismiss": "رد کریں",
     "atLeastOneAction": "کم از کم ایک عمل قسم کے ساتھ ترتیب دینا ضروری ہے۔",
     "saving": "محفوظ ہو رہا ہے...",
     "update": "قاعدہ اپڈیٹ کریں",
-    "create": "قاعدہ بنائیں",
-    "cancel": "منسوخ کریں"
+    "create": "قاعدہ بنائیں"
   },
   "conditions": {
     "title": "شرائط",
@@ -139,17 +127,13 @@
     "addRole": "کردار شامل کریں...",
     "excludeChannel": "چینل خارج کریں...",
     "excludeRole": "کردار خارج کریں...",
-    "userId": "صارف کی ID...",
     "addConditions": "اس قاعدے کے چلنے کو فلٹر کرنے کے لیے شرائط شامل کریں",
     "active": "فعال",
     "description": "جب سیٹ ہو، یہ قاعدہ صرف اس وقت چلتا ہے جب واقعہ تمام شامل فلٹرز سے مماثل ہو اور کوئی بھی خارج فلٹر سے نہ ملے۔",
     "include": "شامل کریں (سفید فہرست)",
     "exclude": "خارج کریں (کالی فہرست)",
     "clearAll": "تمام شرائط صاف کریں",
-    "removeItem": "{{label}} ہٹائیں",
     "collapse": "شرائط سمیٹیں",
-    "userIdInvalid": "درست Discord صارف شناخت درج کریں (17–20 ہندسے)",
-    "addUserId": "صارف شناخت شامل کریں",
     "includeChannels": "صرف ان چینلز میں",
     "includeRoles": "صرف ان کرداروں والے اراکین",
     "includeUsers": "صرف یہ اراکین",
@@ -157,29 +141,9 @@
     "excludeRoles": "ان کرداروں والے اراکین کبھی نہیں",
     "excludeUsers": "یہ اراکین کبھی نہیں",
     "unsupportedWarning": "یہ ٹریگر ان فلٹرز ({{filters}}) کا جائزہ نہیں لے سکتا، اس لیے جب تک یہ مقرر ہیں قاعدہ کبھی نہیں چلے گا۔",
-    "removeUnsupported": "وہ فلٹرز ہٹائیں جو لاگو نہیں ہو سکتے"
-  },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "جوڑ نہیں سکتے: ایک چکر بنے گا"
-    },
-    "labels": {
-      "rules": "قواعد",
-      "field": "فیلڈ",
-      "operator": "آپریٹر",
-      "value": "قدر"
-    },
-    "status": {
-      "ready": "تیار",
-      "notConfigured": "ترتیب نہیں دیا"
-    },
-    "shortcuts": {
-      "close": "بند کریں",
-      "save": "محفوظ کریں",
-      "removeNode": "نوڈ ہٹائیں",
-      "addAction": "عمل شامل کریں",
-      "fitView": "نظارہ فٹ کریں"
-    }
+    "removeUnsupported": "وہ فلٹرز ہٹائیں جو لاگو نہیں ہو سکتے",
+    "addMember": "رکن شامل کریں...",
+    "memberSearchHint": "اراکین تلاش کرنے کے لیے نام لکھیں"
   },
   "editor": {
     "backToRules": "رولز",
@@ -201,14 +165,20 @@
     },
     "issues_one": "{{count}} مسئلہ",
     "issues_other": "{{count}} مسائل",
+    "draftRestored": "پچھلے سیشن سے مسودہ بحال کر دیا گیا",
+    "discardDraftAction": "مسودہ رد کریں",
     "discardChangesTitle": "غیر محفوظ تبدیلیاں رد کریں؟",
     "discardChangesDescription": "اس قاعدے میں ایسی تبدیلیاں ہیں جو محفوظ نہیں ہوئیں۔ ایڈیٹر بند کرنے پر وہ ضائع ہو جائیں گی۔",
     "discardChanges": "تبدیلیاں رد کریں",
-    "draftRestored": "پچھلے سیشن سے مسودہ بحال کر دیا گیا",
-    "discardDraftAction": "مسودہ رد کریں",
-    "discardTitle": "تبدیلیاں رد کریں؟",
-    "discardDescription": "آپ کے پاس غیر محفوظ تبدیلیاں ہیں۔ مسودہ مقامی طور پر محفوظ ہے، لیکن آپ ایڈیٹر سے نکل جائیں گے۔",
-    "discardConfirm": "رد کریں اور بند کریں"
+    "issuesErrorHint": "قاعدہ محفوظ کرنے سے پہلے انہیں ٹھیک کریں۔ کسی مسئلے پر جانے کے لیے اسے منتخب کریں۔",
+    "issuesWarningHint": "ان کی وجہ سے محفوظ کرنا نہیں رکے گا، لیکن ہو سکتا ہے کہ قاعدہ آپ کی توقع کے مطابق کام نہ کرے۔",
+    "saveBlocked_one": "محفوظ نہیں ہو سکتا: پہلے {{count}} مسئلہ ٹھیک کرنا ضروری ہے",
+    "saveBlocked_other": "محفوظ نہیں ہو سکتا: پہلے {{count}} مسائل ٹھیک کرنا ضروری ہیں",
+    "zoomIn": "زوم اِن کریں",
+    "zoomOut": "زوم آؤٹ کریں",
+    "miniMap": "ورک فلو کا چھوٹا نقشہ",
+    "nodeHint": "مرحلہ منتخب کرنے کے لیے Enter یا Space دبائیں۔ پھر تیر والی کلیدیں اسے حرکت دیتی ہیں، Delete اسے ہٹاتی ہے اور Escape منسوخ کرتی ہے۔",
+    "edgeHint": "کنکشن منتخب کرنے کے لیے Enter یا Space دبائیں۔ پھر Delete اسے ہٹاتی ہے اور Escape منسوخ کرتی ہے۔"
   },
   "panel": {
     "trigger": "ٹرگر ترتیبات",
@@ -222,6 +192,10 @@
     "variables": "ویری ایبلز",
     "eventType": "ایونٹ کی قسم",
     "selectEvent": "ایونٹ منتخب کریں...",
+    "searchEvent": "ایونٹس تلاش کریں...",
+    "noEventResults": "کوئی ایونٹ نہیں ملا",
+    "search": "تلاش کریں...",
+    "noResults": "کوئی نتیجہ نہیں",
     "actionType": "ایکشن کی قسم",
     "selectAction": "ایکشن منتخب کریں...",
     "moveUp": "اوپر منتقل کریں",
@@ -238,15 +212,23 @@
     "value": "قدر",
     "valuePlaceholder": "موازنہ کے لیے قدر...",
     "commaSeparated": "کاما سے الگ شدہ اقدار",
-    "yesBranchLabel": "ہاں برانچ →",
+    "yesBranchLabel": "ہاں برانچ ←",
     "yesBranchDesc": " شرط درست ہونے پر جاری رہتا ہے",
-    "noBranchLabel": "نہیں برانچ →",
+    "noBranchLabel": "نہیں برانچ ←",
     "noBranchDesc": " شرط غلط ہونے پر جاری رہتا ہے",
     "delaySeconds": "تاخیر (سیکنڈ)",
     "delayRange": "1–300 سیکنڈ (زیادہ سے زیادہ 5 منٹ)",
     "noVariables": "دستیاب ویری ایبلز دیکھنے کے لیے پہلے کوئی ایونٹ قسم منتخب کریں۔",
     "variablesHint": "کاپی کرنے کے لیے کسی ویری ایبل پر کلک کریں۔ پیغام اور ٹیکسٹ فیلڈز میں استعمال کریں۔",
-    "copied": "کاپی ہو گیا!"
+    "copied": "کاپی ہو گیا!",
+    "copyVariable": "{{name}} کاپی کریں",
+    "connections": "کنکشنز",
+    "thenTarget": "اگر درست ہو تو یہاں جائیں",
+    "elseTarget": "اگر غلط ہو تو یہاں جائیں",
+    "nextTarget": "اگلا مرحلہ",
+    "endStop": "اختتام (یہیں رک جائیں)",
+    "selectStep": "مرحلہ منتخب کریں",
+    "removeConfirmDescription": "اسے ورک فلو سے ہٹا دیا جائے گا۔ محفوظ کرنے سے پہلے آپ اب بھی منسوخ کر سکتے ہیں۔"
   },
   "conditionFields": {
     "channelId": "چینل ID",
@@ -301,25 +283,27 @@
     "yesThen": "ہاں (پھر)",
     "noElse": "نہیں (ورنہ)",
     "unconfigured": "غیر ترتیب شدہ",
-    "triggerChip": "ٹرگر",
     "ariaTrigger": "ٹرگر: {{label}}",
     "ariaAction": "ایکشن {{index}}: {{label}}",
     "ariaCondition": "شرط: {{label}}",
-    "ariaDelay": "تاخیر: {{label}}"
+    "ariaDelay": "تاخیر: {{label}}",
+    "branchYes": "ہاں",
+    "branchNo": "نہیں",
+    "hasError": "اس میں خرابی ہے",
+    "hasWarning": "اس میں انتباہ ہے",
+    "activeFilters_one": "{{count}} فعال فلٹر",
+    "activeFilters_other": "{{count}} فعال فلٹرز"
   },
   "ruleList": {
     "never": "کبھی نہیں",
-    "neverFired": "کبھی نہیں چلا",
-    "firedAgo": "{{time}} چلا",
-    "workflowBadge": "ورک فلو",
-    "workflowTooltip": "شرائط/تاخیر کے ساتھ مرحلہ وار ورک فلو استعمال کرتا ہے",
-    "disableRule": "رول غیر فعال کریں",
-    "enableRule": "رول فعال کریں",
-    "editRule": "رول میں ترمیم کریں",
     "duplicate": "نقل بنائیں",
     "select": "منتخب کریں",
-    "deselect": "منتخب سے ہٹائیں",
-    "steps": "+{{count}} مراحل"
+    "steps": "+{{count}} مراحل",
+    "selectRule": "{{name}} منتخب کریں",
+    "enableRuleNamed": "{{name}} فعال کریں",
+    "disableRuleNamed": "{{name}} غیر فعال کریں",
+    "misconfiguredBadge": "نامکمل",
+    "misconfiguredHint": "کسی ایکشن کی ایک ضروری ترتیب باقی ہے، اس لیے یہ قاعدہ نہیں چل سکتا۔ سیٹ اپ مکمل کرنے کے لیے اسے کھولیں۔"
   },
   "actionPreview": {
     "embed": "Embed: {{title}}",
@@ -341,5 +325,231 @@
     "stepUnreachable": "مرحلہ \"{{id}}\" ٹرگر سے قابلِ رسائی نہیں",
     "noActionType": "{{label}}: کوئی ایکشن قسم منتخب نہیں کی گئی",
     "fieldRequired": "{{label}}: {{field}} ضروری ہے"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "جوڑ نہیں سکتے: ایک چکر بنے گا"
+    },
+    "status": {
+      "ready": "تیار",
+      "notConfigured": "ترتیب نہیں دیا"
+    }
+  },
+  "eventTypes": {
+    "memberJoin": {
+      "label": "ممبر کی شمولیت",
+      "description": "جب کوئی نیا ممبر سرور میں شامل ہو"
+    },
+    "memberLeave": {
+      "label": "ممبر کی روانگی",
+      "description": "جب کوئی ممبر سرور چھوڑ دے"
+    },
+    "memberBanned": {
+      "label": "ممبر پر پابندی",
+      "description": "جب کسی ممبر پر پابندی لگائی جائے"
+    },
+    "memberUnbanned": {
+      "label": "ممبر سے پابندی کا خاتمہ",
+      "description": "جب کسی ممبر سے پابندی ہٹائی جائے"
+    },
+    "messageDeleted": {
+      "label": "پیغام حذف ہوا",
+      "description": "جب کوئی پیغام حذف کیا جائے"
+    },
+    "roleAdded": {
+      "label": "کردار شامل ہوا",
+      "description": "جب کسی ممبر کو کردار دیا جائے"
+    },
+    "roleRemoved": {
+      "label": "کردار ہٹایا گیا",
+      "description": "جب کسی ممبر سے کردار ہٹایا جائے"
+    },
+    "channelCreated": {
+      "label": "چینل بنایا گیا",
+      "description": "جب کوئی نیا چینل بنایا جائے"
+    },
+    "channelDeleted": {
+      "label": "چینل حذف ہوا",
+      "description": "جب کوئی چینل حذف کیا جائے"
+    },
+    "voiceJoin": {
+      "label": "وائس میں شمولیت",
+      "description": "جب کوئی ممبر وائس چینل میں شامل ہو"
+    },
+    "voiceLeave": {
+      "label": "وائس سے روانگی",
+      "description": "جب کوئی ممبر وائس چینل چھوڑ دے"
+    },
+    "messageCreated": {
+      "label": "پیغام بھیجا گیا",
+      "description": "جب کسی چینل میں پیغام بھیجا جائے"
+    },
+    "reactionAdded": {
+      "label": "ری ایکشن شامل ہوا",
+      "description": "جب کسی پیغام پر ری ایکشن دیا جائے"
+    },
+    "reactionRemoved": {
+      "label": "ری ایکشن ہٹایا گیا",
+      "description": "جب کسی پیغام سے ری ایکشن ہٹایا جائے"
+    },
+    "nicknameChanged": {
+      "label": "عرفیت تبدیل ہوئی",
+      "description": "جب کسی ممبر کی عرفیت تبدیل ہو"
+    },
+    "memberTimeout": {
+      "label": "ممبر کا ٹائم آؤٹ",
+      "description": "جب کسی ممبر کو ٹائم آؤٹ دیا جائے"
+    },
+    "threadCreated": {
+      "label": "تھریڈ بنایا گیا",
+      "description": "جب کوئی نیا تھریڈ بنایا جائے"
+    },
+    "boostStart": {
+      "label": "بوسٹ کا آغاز",
+      "description": "جب کوئی ممبر سرور کو بوسٹ کرنا شروع کرے"
+    },
+    "boostEnd": {
+      "label": "بوسٹ کا اختتام",
+      "description": "جب کوئی ممبر سرور کو بوسٹ کرنا بند کرے"
+    }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "پیغام بھیجیں",
+      "description": "کسی چینل میں پیغام بھیجیں"
+    },
+    "sendEmbed": {
+      "label": "Embed بھیجیں",
+      "description": "کسی چینل میں Embed بھیجیں"
+    },
+    "sendDM": {
+      "label": "DM بھیجیں",
+      "description": "صارف کو براہِ راست پیغام بھیجیں"
+    },
+    "addRole": {
+      "label": "کردار شامل کریں",
+      "description": "ممبر کو کردار دیں"
+    },
+    "removeRole": {
+      "label": "کردار ہٹائیں",
+      "description": "ممبر سے کردار ہٹائیں"
+    },
+    "logToChannel": {
+      "label": "چینل میں لاگ کریں",
+      "description": "ایونٹ کی تفصیلات کسی چینل میں لاگ کریں"
+    },
+    "sendWebhook": {
+      "label": "Webhook بھیجیں",
+      "description": "کسی بیرونی URL پر HTTP درخواست بھیجیں"
+    },
+    "setNickname": {
+      "label": "عرفیت مقرر کریں",
+      "description": "ممبر کی عرفیت مقرر کریں"
+    },
+    "createThread": {
+      "label": "تھریڈ بنائیں",
+      "description": "چینل میں نیا تھریڈ بنائیں"
+    },
+    "addReaction": {
+      "label": "ری ایکشن شامل کریں",
+      "description": "ٹرگر کرنے والے پیغام پر ری ایکشن دیں"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "چینل"
+    },
+    "sendMessage_message": {
+      "label": "پیغام",
+      "placeholder": "{user}، {channel} وغیرہ استعمال کریں"
+    },
+    "sendEmbed_channelId": {
+      "label": "چینل"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Embed کا عنوان",
+      "placeholder": "Embed کا عنوان..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Embed کی تفصیل",
+      "placeholder": "Embed کی تفصیل... {user}، {channel} وغیرہ استعمال ہو سکتے ہیں"
+    },
+    "sendEmbed_embed_color": {
+      "label": "Embed کا رنگ"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Embed کا فٹر",
+      "placeholder": "فٹر متن..."
+    },
+    "sendDM_message": {
+      "label": "پیغام",
+      "placeholder": "DM کا پیغام... {user}، {guild} وغیرہ استعمال ہو سکتے ہیں"
+    },
+    "addRole_roleId": {
+      "label": "کردار"
+    },
+    "removeRole_roleId": {
+      "label": "کردار"
+    },
+    "logToChannel_channelId": {
+      "label": "چینل"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "Webhook کا URL"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "HTTP طریقہ"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "ہیڈرز (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "باڈی ٹیمپلیٹ",
+      "placeholder": "JSON باڈی... {user}، {channel} وغیرہ استعمال ہو سکتے ہیں"
+    },
+    "setNickname_nickname": {
+      "label": "عرفیت",
+      "placeholder": "نئی عرفیت... {user.name} استعمال ہو سکتا ہے"
+    },
+    "createThread_channelId": {
+      "label": "چینل"
+    },
+    "createThread_threadName": {
+      "label": "تھریڈ کا نام",
+      "placeholder": "تھریڈ کا نام... {user.name} وغیرہ استعمال ہو سکتے ہیں"
+    },
+    "addReaction_emoji": {
+      "label": "ایموجی",
+      "placeholder": "Unicode ایموجی یا کسٹم ایموجی کی ID"
+    }
+  },
+  "templateVariables": {
+    "user": "صارف کا مینشن (مثلاً @User)",
+    "user_name": "صارف کا نام",
+    "user_tag": "صارف کا ٹیگ (مثلاً User#0001)",
+    "user_id": "صارف کی ID",
+    "channel": "چینل کا مینشن",
+    "channel_name": "چینل کا نام",
+    "channel_id": "چینل کی ID",
+    "role": "کردار کا مینشن",
+    "role_name": "کردار کا نام",
+    "role_id": "کردار کی ID",
+    "guild": "سرور کا نام",
+    "guild_memberCount": "سرور کے ممبران کی تعداد",
+    "timestamp": "موجودہ تاریخ اور وقت",
+    "message_content": "پیغام کا مواد",
+    "message_id": "پیغام کی ID",
+    "message_url": "پیغام کا URL",
+    "emoji": "ایموجی (Unicode یا کسٹم)",
+    "emoji_name": "ایموجی کا نام",
+    "ban_reason": "پابندی کی وجہ",
+    "old_nickname": "پچھلی عرفیت",
+    "new_nickname": "نئی عرفیت",
+    "boost_since": "بوسٹ شروع ہونے کی تاریخ اور وقت",
+    "timeout_until": "ٹائم آؤٹ ختم ہونے کی تاریخ اور وقت",
+    "voice_channel": "وائس چینل کا مینشن",
+    "voice_channel_name": "وائس چینل کا نام",
+    "thread_name": "تھریڈ کا نام",
+    "thread_id": "تھریڈ کی ID"
   }
 }

@@ -14,10 +14,6 @@
     "paneMenuLabel": "การดำเนินการบนพื้นที่ทำงาน",
     "edgeMenuLabel": "การดำเนินการกับการเชื่อมต่อ"
   },
-  "breadcrumb": {
-    "guild": "เซิร์ฟเวอร์",
-    "automation": "ระบบอัตโนมัติ"
-  },
   "title": "กฎอัตโนมัติ",
   "subtitle": "ตั้งค่าทริกเกอร์ตามเหตุการณ์และการตอบสนองอัตโนมัติสำหรับเซิร์ฟเวอร์ของคุณ",
   "createRule": "สร้างกฎ",
@@ -52,8 +48,7 @@
   },
   "empty": {
     "title": "เริ่มต้นกับระบบอัตโนมัติ",
-    "description": "เลือกเทมเพลตเพื่อเริ่มต้นอย่างรวดเร็ว หรือสร้างกฎจากศูนย์",
-    "createFromScratch": "สร้างจากศูนย์"
+    "description": "เลือกเทมเพลตเพื่อเริ่มต้นอย่างรวดเร็ว หรือสร้างกฎจากศูนย์"
   },
   "noResults": {
     "title": "ไม่พบกฎที่ตรงกัน",
@@ -72,15 +67,16 @@
     "banLoggerDesc": "บันทึกเหตุการณ์แบนไปยังแชนเนลจัดการ",
     "autoThread": "เธรดอัตโนมัติ",
     "autoThreadDesc": "สร้างเธรดโดยอัตโนมัติเมื่อมีข้อความ",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "ข้อความต้อนรับ",
+    "welcomeMessageDefault": "ยินดีต้อนรับสู่เซิร์ฟเวอร์ {user}! ดีใจที่ได้คุณมาอยู่ด้วยกันที่นี่",
+    "autoRoleName": "บทบาทอัตโนมัติ",
+    "logDeletedName": "บันทึกข้อความที่ถูกลบ",
+    "boostThankYouName": "ขอบคุณการบูสต์",
+    "boostThankYouDefault": "ขอบคุณที่บูสต์ {guild} นะ {user}! คุณสุดยอดมาก!",
+    "banLoggerName": "บันทึกการแบน",
+    "autoThreadName": "เธรดอัตโนมัติ",
+    "autoThreadDefault": "พูดคุย: {user.name}",
+    "browse": "ดูเทมเพลต"
   },
   "deleteDialog": {
     "title": "ลบกฎ",
@@ -108,27 +104,17 @@
     "bulkDeleted": "ลบ {{count}} กฎแล้ว",
     "bulkDeleteFailed": "ไม่สามารถลบกฎได้",
     "updated": "อัปเดตกฎแล้ว",
-    "created": "สร้างกฎแล้ว"
+    "created": "สร้างกฎแล้ว",
+    "ruleRestored": "กู้คืนกฎแล้ว"
   },
   "form": {
-    "ruleName": "ชื่อกฎ",
-    "ruleNamePlaceholder": "กฎของฉัน...",
     "eventType": "ประเภทเหตุการณ์",
-    "selectEvent": "เลือกเหตุการณ์...",
-    "priority": "ลำดับความสำคัญ",
     "actions": "แอ็กชัน",
-    "addAction": "+ เพิ่มแอ็กชัน",
     "enabled": "เปิดใช้งาน",
-    "editRule": "แก้ไขกฎ",
-    "createRule": "สร้างกฎ",
-    "workflowView": "มุมมองเวิร์กโฟลว์",
-    "draftRestored": "กู้คืนแบบร่างจากเซสชันก่อนหน้าแล้ว",
-    "dismiss": "ปิด",
     "atLeastOneAction": "ต้องกำหนดแอ็กชันอย่างน้อยหนึ่งรายการพร้อมประเภท",
     "saving": "กำลังบันทึก...",
     "update": "อัปเดตกฎ",
-    "create": "สร้างกฎ",
-    "cancel": "ยกเลิก"
+    "create": "สร้างกฎ"
   },
   "conditions": {
     "title": "เงื่อนไข",
@@ -139,17 +125,13 @@
     "addRole": "เพิ่มบทบาท...",
     "excludeChannel": "ยกเว้นแชนเนล...",
     "excludeRole": "ยกเว้นบทบาท...",
-    "userId": "รหัสผู้ใช้...",
     "addConditions": "เพิ่มเงื่อนไขเพื่อกรองเมื่อกฎนี้ทำงาน",
     "active": "ใช้งาน",
     "description": "เมื่อตั้งค่าแล้ว กฎนี้จะทำงานเฉพาะเมื่อเหตุการณ์ตรงกับตัวกรองการรวมทั้งหมดและไม่ตรงกับตัวกรองการยกเว้นใดๆ",
     "include": "รวม (ไวท์ลิสต์)",
     "exclude": "ยกเว้น (แบล็กลิสต์)",
     "clearAll": "ล้างเงื่อนไขทั้งหมด",
-    "removeItem": "ลบ {{label}}",
     "collapse": "ยุบเงื่อนไข",
-    "userIdInvalid": "ป้อนรหัสผู้ใช้ Discord ที่ถูกต้อง (17–20 หลัก)",
-    "addUserId": "เพิ่มรหัสผู้ใช้",
     "includeChannels": "เฉพาะในช่องเหล่านี้",
     "includeRoles": "เฉพาะสมาชิกที่มีบทบาทเหล่านี้",
     "includeUsers": "เฉพาะสมาชิกเหล่านี้",
@@ -157,189 +139,413 @@
     "excludeRoles": "ไม่เคยสมาชิกที่มีบทบาทเหล่านี้",
     "excludeUsers": "ไม่เคยสมาชิกเหล่านี้",
     "unsupportedWarning": "ทริกเกอร์นี้ไม่สามารถประเมินตัวกรองเหล่านี้ ({{filters}}) ได้ กฎจึงจะไม่ทำงานตราบใดที่ยังตั้งค่าไว้",
-    "removeUnsupported": "ลบตัวกรองที่ใช้ไม่ได้"
+    "removeUnsupported": "ลบตัวกรองที่ใช้ไม่ได้",
+    "addMember": "เพิ่มสมาชิก...",
+    "memberSearchHint": "พิมพ์ชื่อเพื่อค้นหาสมาชิก"
   },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "ไม่สามารถเชื่อมต่อได้: จะสร้างวงจร"
-    },
-    "labels": {
-      "rules": "กฎ",
-      "field": "ฟิลด์",
-      "operator": "ตัวดำเนินการ",
-      "value": "ค่า"
-    },
-    "status": {
-      "ready": "พร้อม",
-      "notConfigured": "ยังไม่ได้ตั้งค่า"
-    },
+  "editor": {
+    "backToRules": "กฎ",
+    "ruleNamePlaceholder": "ชื่อกฎ...",
+    "priorityTooltip": "ลำดับความสำคัญ (0–100)",
+    "addAction": "แอ็กชัน",
+    "addCondition": "เงื่อนไข",
+    "addDelay": "หน่วงเวลา",
+    "genericError": "เกิดข้อผิดพลาด",
+    "canvasLabel": "พื้นที่ทำงานของตัวแก้ไขเวิร์กโฟลว์ ลากจุดเชื่อมต่อบนโหนดเพื่อเชื่อมขั้นตอนเข้าด้วยกัน",
+    "fitToView": "พอดีกับมุมมอง",
+    "disconnectHint": "ลากจุดเชื่อมต่อเพื่อเชื่อม คลิกที่เส้นแล้วกด Del เพื่อยกเลิกการเชื่อมต่อ",
     "shortcuts": {
       "close": "ปิด",
       "save": "บันทึก",
       "removeNode": "ลบโหนด",
       "addAction": "เพิ่มแอ็กชัน",
       "fitView": "ปรับมุมมอง"
-    }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "พอดีกับมุมมอง",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
     },
     "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
+    "issues_other": "{{count}} ปัญหา",
+    "draftRestored": "กู้คืนฉบับร่างจากเซสชันก่อนหน้าแล้ว",
+    "discardDraftAction": "ละทิ้งฉบับร่าง",
     "discardChangesTitle": "ละทิ้งการเปลี่ยนแปลงที่ยังไม่ได้บันทึกหรือไม่",
     "discardChangesDescription": "กฎนี้มีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก การปิดตัวแก้ไขจะทำให้สูญหาย",
     "discardChanges": "ละทิ้งการเปลี่ยนแปลง",
-    "draftRestored": "กู้คืนฉบับร่างจากเซสชันก่อนหน้าแล้ว",
-    "discardDraftAction": "ละทิ้งฉบับร่าง",
-    "discardTitle": "ละทิ้งการเปลี่ยนแปลงหรือไม่",
-    "discardDescription": "คุณมีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก ฉบับร่างถูกบันทึกไว้ในเครื่อง แต่คุณจะออกจากตัวแก้ไข",
-    "discardConfirm": "ละทิ้งและปิด"
+    "issuesErrorHint": "ต้องแก้ไขรายการเหล่านี้ก่อนจึงจะบันทึกกฎได้ เลือกรายการเพื่อไปยังจุดนั้น",
+    "issuesWarningHint": "รายการเหล่านี้ไม่ขัดขวางการบันทึก แต่กฎอาจไม่ทำงานตามที่คุณคาดไว้",
+    "saveBlocked_other": "บันทึกไม่ได้: ต้องแก้ไข {{count}} ปัญหาก่อน",
+    "zoomIn": "ซูมเข้า",
+    "zoomOut": "ซูมออก",
+    "miniMap": "แผนที่ย่อของเวิร์กโฟลว์",
+    "nodeHint": "กด Enter หรือ Space เพื่อเลือกขั้นตอน จากนั้นใช้ปุ่มลูกศรเพื่อย้าย กด Delete เพื่อลบ หรือกด Escape เพื่อยกเลิก",
+    "edgeHint": "กด Enter หรือ Space เพื่อเลือกการเชื่อมต่อ จากนั้นกด Delete เพื่อลบ หรือกด Escape เพื่อยกเลิก"
   },
   "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
+    "trigger": "ตั้งค่าทริกเกอร์",
+    "condition": "เงื่อนไข",
+    "delay": "หน่วงเวลา",
+    "actionStep": "ขั้นตอนแอ็กชัน",
+    "action": "แอ็กชัน {{index}}",
+    "settings": "ตั้งค่า",
+    "filters": "ตัวกรอง",
+    "vars": "ตัวแปร",
+    "variables": "ตัวแปร",
+    "eventType": "ประเภทเหตุการณ์",
+    "selectEvent": "เลือกเหตุการณ์...",
+    "searchEvent": "ค้นหาเหตุการณ์...",
+    "noEventResults": "ไม่พบเหตุการณ์",
+    "search": "ค้นหา...",
+    "noResults": "ไม่พบผลลัพธ์",
+    "actionType": "ประเภทแอ็กชัน",
+    "selectAction": "เลือกแอ็กชัน...",
     "moveUp": "เลื่อนขึ้น",
     "moveDown": "เลื่อนลง",
     "removeAction": "ลบการดำเนินการ",
     "removeStep": "ลบขั้นตอน",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+    "removeCondition": "ลบเงื่อนไข",
+    "removeDelay": "ลบการหน่วงเวลา",
+    "stepNotFound": "ไม่พบขั้นตอน",
+    "field": "ฟิลด์",
+    "selectField": "เลือกฟิลด์...",
+    "operator": "ตัวดำเนินการ",
+    "selectOperator": "เลือกตัวดำเนินการ...",
+    "value": "ค่า",
+    "valuePlaceholder": "ค่าที่ใช้เปรียบเทียบ...",
+    "commaSeparated": "คั่นแต่ละค่าด้วยจุลภาค",
+    "yesBranchLabel": "เส้นทาง \"ใช่\" →",
+    "yesBranchDesc": " ไปต่อเมื่อเงื่อนไขเป็นจริง",
+    "noBranchLabel": "เส้นทาง \"ไม่ใช่\" →",
+    "noBranchDesc": " ไปต่อเมื่อเงื่อนไขเป็นเท็จ",
+    "delaySeconds": "หน่วงเวลา (วินาที)",
+    "delayRange": "1–300 วินาที (สูงสุด 5 นาที)",
+    "noVariables": "เลือกประเภทเหตุการณ์ก่อนเพื่อดูตัวแปรที่ใช้ได้",
+    "variablesHint": "คลิกตัวแปรเพื่อคัดลอก แล้วนำไปใช้ในช่องข้อความต่างๆ",
+    "copied": "คัดลอกแล้ว!",
+    "copyVariable": "คัดลอก {{name}}",
+    "connections": "การเชื่อมต่อ",
+    "thenTarget": "ถ้าเป็นจริง ไปที่",
+    "elseTarget": "ถ้าเป็นเท็จ ไปที่",
+    "nextTarget": "ขั้นตอนถัดไป",
+    "endStop": "จบ (หยุดที่นี่)",
+    "selectStep": "เลือกขั้นตอน",
+    "removeConfirmDescription": "รายการนี้จะถูกลบออกจากเวิร์กโฟลว์ คุณยังยกเลิกได้ก่อนบันทึก"
   },
   "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+    "channelId": "รหัสแชนเนล",
+    "channelName": "ชื่อแชนเนล",
+    "userId": "รหัสผู้ใช้",
+    "userName": "ชื่อผู้ใช้",
+    "roleId": "รหัสบทบาท",
+    "roleName": "ชื่อบทบาท",
+    "messageContent": "เนื้อหาข้อความ",
+    "memberCount": "จำนวนสมาชิก"
   },
   "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
+    "equals": "เท่ากับ",
+    "notEquals": "ไม่เท่ากับ",
+    "contains": "มีคำว่า",
+    "notContains": "ไม่มีคำว่า",
+    "startsWith": "ขึ้นต้นด้วย",
+    "endsWith": "ลงท้ายด้วย",
+    "greaterThan": "มากกว่า",
+    "lessThan": "น้อยกว่า",
+    "hasRole": "มีบทบาท",
+    "notHasRole": "ไม่มีบทบาท",
+    "inList": "อยู่ในรายการ",
+    "notInList": "ไม่อยู่ในรายการ"
   },
   "operatorShort": {
     "equals": "=",
     "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
+    "contains": "มี",
+    "notContains": "ไม่มี",
+    "startsWith": "ขึ้นต้น",
+    "endsWith": "ลงท้าย",
     "greaterThan": ">",
     "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
+    "hasRole": "มีบทบาท",
+    "notHasRole": "ไม่มีบทบาท",
+    "inList": "อยู่ใน",
+    "notInList": "ไม่อยู่ใน"
   },
   "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
+    "trigger": "ทริกเกอร์",
+    "action": "แอ็กชัน {{index}}",
+    "condition": "เงื่อนไข",
+    "delay": "หน่วงเวลา",
+    "selectTrigger": "เลือกทริกเกอร์",
+    "selectAction": "เลือกแอ็กชัน",
+    "ifField": "ถ้า {{field}}",
+    "configureCondition": "กำหนดค่าเงื่อนไข",
+    "delayLabel": "หน่วงเวลา",
+    "wait": "รอ {{duration}}",
+    "nextStep": "ขั้นตอนถัดไป",
+    "yesThen": "ใช่ (แล้ว)",
+    "noElse": "ไม่ใช่ (มิฉะนั้น)",
+    "unconfigured": "ยังไม่ได้ตั้งค่า",
+    "ariaTrigger": "ทริกเกอร์: {{label}}",
+    "ariaAction": "แอ็กชัน {{index}}: {{label}}",
+    "ariaCondition": "เงื่อนไข: {{label}}",
+    "ariaDelay": "หน่วงเวลา: {{label}}",
+    "branchYes": "ใช่",
+    "branchNo": "ไม่ใช่",
+    "hasError": "มีข้อผิดพลาด",
+    "hasWarning": "มีคำเตือน",
+    "activeFilters_other": "ตัวกรองที่ใช้งาน {{count}} รายการ"
   },
   "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
+    "never": "ยังไม่เคย",
     "duplicate": "ทำสำเนา",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
+    "select": "เลือก",
+    "steps": "+{{count}} ขั้นตอน",
+    "selectRule": "เลือก {{name}}",
+    "enableRuleNamed": "เปิดใช้งาน {{name}}",
+    "disableRuleNamed": "ปิดใช้งาน {{name}}",
+    "misconfiguredBadge": "ยังไม่สมบูรณ์",
+    "misconfiguredHint": "มีแอ็กชันที่ยังขาดการตั้งค่าที่จำเป็น กฎนี้จึงทำงานไม่ได้ เปิดกฎเพื่อตั้งค่าให้ครบ"
   },
   "actionPreview": {
     "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
+    "roleId": "รหัสบทบาท: {{id}}...",
+    "webhookConfigured": "ตั้งค่าเว็บฮุคแล้ว",
+    "channelConfigured": "ตั้งค่าแชนเนลแล้ว"
   },
   "validation": {
     "noEntryStep": "เชื่อมต่อทริกเกอร์เข้ากับขั้นตอน — เวิร์กโฟลว์นี้ยังไม่มีจุดเริ่มต้น",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+    "nameRequired": "ต้องระบุชื่อกฎ",
+    "noEventType": "ยังไม่ได้เลือกประเภทเหตุการณ์",
+    "atLeastOneAction": "ต้องตั้งค่าแอ็กชันอย่างน้อยหนึ่งรายการ",
+    "actionLabel": "แอ็กชัน {{index}}",
+    "actionStepLabel": "แอ็กชัน \"{{id}}\"",
+    "conditionValueEmpty": "เงื่อนไข \"{{id}}\": ยังไม่ได้ใส่ค่า",
+    "conditionNoBranches": "เงื่อนไข \"{{id}}\": ยังไม่ได้เชื่อมต่อเส้นทางใด",
+    "delayOutOfRange": "หน่วงเวลา \"{{id}}\": ต้องอยู่ระหว่าง 1–300 วินาที",
+    "delayNotConnected": "หน่วงเวลา \"{{id}}\": ยังไม่ได้เชื่อมต่อกับขั้นตอนถัดไป",
+    "stepUnreachable": "ไม่มีเส้นทางจากทริกเกอร์ไปถึงขั้นตอน \"{{id}}\"",
+    "noActionType": "{{label}}: ยังไม่ได้เลือกประเภทแอ็กชัน",
+    "fieldRequired": "{{label}}: ต้องระบุ{{field}}"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "ไม่สามารถเชื่อมต่อได้: จะสร้างวงจร"
+    },
+    "status": {
+      "ready": "พร้อม",
+      "notConfigured": "ยังไม่ได้ตั้งค่า"
+    }
+  },
+  "eventTypes": {
+    "memberJoin": {
+      "label": "สมาชิกเข้าร่วม",
+      "description": "เมื่อสมาชิกใหม่เข้าร่วมเซิร์ฟเวอร์"
+    },
+    "memberLeave": {
+      "label": "สมาชิกออก",
+      "description": "เมื่อสมาชิกออกจากเซิร์ฟเวอร์"
+    },
+    "memberBanned": {
+      "label": "สมาชิกถูกแบน",
+      "description": "เมื่อสมาชิกถูกแบน"
+    },
+    "memberUnbanned": {
+      "label": "สมาชิกได้รับการปลดแบน",
+      "description": "เมื่อสมาชิกได้รับการปลดแบน"
+    },
+    "messageDeleted": {
+      "label": "ข้อความถูกลบ",
+      "description": "เมื่อข้อความถูกลบ"
+    },
+    "roleAdded": {
+      "label": "มีการเพิ่มบทบาท",
+      "description": "เมื่อมีการเพิ่มบทบาทให้สมาชิก"
+    },
+    "roleRemoved": {
+      "label": "มีการลบบทบาท",
+      "description": "เมื่อมีการลบบทบาทออกจากสมาชิก"
+    },
+    "channelCreated": {
+      "label": "มีการสร้างแชนเนล",
+      "description": "เมื่อมีการสร้างแชนเนลใหม่"
+    },
+    "channelDeleted": {
+      "label": "แชนเนลถูกลบ",
+      "description": "เมื่อแชนเนลถูกลบ"
+    },
+    "voiceJoin": {
+      "label": "เข้าห้องเสียง",
+      "description": "เมื่อสมาชิกเข้าร่วมห้องเสียง"
+    },
+    "voiceLeave": {
+      "label": "ออกจากห้องเสียง",
+      "description": "เมื่อสมาชิกออกจากห้องเสียง"
+    },
+    "messageCreated": {
+      "label": "มีข้อความใหม่",
+      "description": "เมื่อมีการส่งข้อความในแชนเนล"
+    },
+    "reactionAdded": {
+      "label": "มีการเพิ่มรีแอ็กชัน",
+      "description": "เมื่อมีการเพิ่มรีแอ็กชันในข้อความ"
+    },
+    "reactionRemoved": {
+      "label": "มีการลบรีแอ็กชัน",
+      "description": "เมื่อมีการลบรีแอ็กชันออกจากข้อความ"
+    },
+    "nicknameChanged": {
+      "label": "มีการเปลี่ยนชื่อเล่น",
+      "description": "เมื่อมีการเปลี่ยนชื่อเล่นของสมาชิก"
+    },
+    "memberTimeout": {
+      "label": "สมาชิกถูกไทม์เอาท์",
+      "description": "เมื่อสมาชิกถูกไทม์เอาท์"
+    },
+    "threadCreated": {
+      "label": "มีการสร้างเธรด",
+      "description": "เมื่อมีการสร้างเธรดใหม่"
+    },
+    "boostStart": {
+      "label": "เริ่มบูสต์",
+      "description": "เมื่อสมาชิกเริ่มบูสต์เซิร์ฟเวอร์"
+    },
+    "boostEnd": {
+      "label": "สิ้นสุดการบูสต์",
+      "description": "เมื่อสมาชิกหยุดบูสต์เซิร์ฟเวอร์"
+    }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "ส่งข้อความ",
+      "description": "ส่งข้อความไปยังแชนเนล"
+    },
+    "sendEmbed": {
+      "label": "ส่ง Embed",
+      "description": "ส่ง Embed ไปยังแชนเนล"
+    },
+    "sendDM": {
+      "label": "ส่ง DM",
+      "description": "ส่งข้อความส่วนตัวถึงผู้ใช้"
+    },
+    "addRole": {
+      "label": "เพิ่มบทบาท",
+      "description": "เพิ่มบทบาทให้สมาชิก"
+    },
+    "removeRole": {
+      "label": "ลบบทบาท",
+      "description": "ลบบทบาทออกจากสมาชิก"
+    },
+    "logToChannel": {
+      "label": "บันทึกลงแชนเนล",
+      "description": "บันทึกรายละเอียดเหตุการณ์ลงแชนเนล"
+    },
+    "sendWebhook": {
+      "label": "ส่งเว็บฮุค",
+      "description": "ส่งคำขอ HTTP ไปยัง URL ภายนอก"
+    },
+    "setNickname": {
+      "label": "ตั้งชื่อเล่น",
+      "description": "ตั้งชื่อเล่นของสมาชิก"
+    },
+    "createThread": {
+      "label": "สร้างเธรด",
+      "description": "สร้างเธรดใหม่ในแชนเนล"
+    },
+    "addReaction": {
+      "label": "เพิ่มรีแอ็กชัน",
+      "description": "เพิ่มรีแอ็กชันในข้อความที่ทำให้กฎทำงาน"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "แชนเนล"
+    },
+    "sendMessage_message": {
+      "label": "ข้อความ",
+      "placeholder": "ใช้ {user}, {channel} ฯลฯ"
+    },
+    "sendEmbed_channelId": {
+      "label": "แชนเนล"
+    },
+    "sendEmbed_embed_title": {
+      "label": "ชื่อ Embed",
+      "placeholder": "ชื่อ Embed..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "คำอธิบาย Embed",
+      "placeholder": "คำอธิบาย Embed... รองรับ {user}, {channel} ฯลฯ"
+    },
+    "sendEmbed_embed_color": {
+      "label": "สี Embed"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "ส่วนท้าย Embed",
+      "placeholder": "ข้อความส่วนท้าย..."
+    },
+    "sendDM_message": {
+      "label": "ข้อความ",
+      "placeholder": "ข้อความ DM... รองรับ {user}, {guild} ฯลฯ"
+    },
+    "addRole_roleId": {
+      "label": "บทบาท"
+    },
+    "removeRole_roleId": {
+      "label": "บทบาท"
+    },
+    "logToChannel_channelId": {
+      "label": "แชนเนล"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "URL เว็บฮุค"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "เมธอด HTTP"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "เฮดเดอร์ (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "เทมเพลตเนื้อหา",
+      "placeholder": "เนื้อหา JSON... รองรับ {user}, {channel} ฯลฯ"
+    },
+    "setNickname_nickname": {
+      "label": "ชื่อเล่น",
+      "placeholder": "ชื่อเล่นใหม่... รองรับ {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "แชนเนล"
+    },
+    "createThread_threadName": {
+      "label": "ชื่อเธรด",
+      "placeholder": "ชื่อเธรด... รองรับ {user.name} ฯลฯ"
+    },
+    "addReaction_emoji": {
+      "label": "อีโมจิ",
+      "placeholder": "อีโมจิ Unicode หรือรหัสอีโมจิกำหนดเอง"
+    }
+  },
+  "templateVariables": {
+    "user": "การกล่าวถึงผู้ใช้ (เช่น @ผู้ใช้)",
+    "user_name": "ชื่อผู้ใช้",
+    "user_tag": "แท็กผู้ใช้ (เช่น ผู้ใช้#0001)",
+    "user_id": "รหัสผู้ใช้",
+    "channel": "การกล่าวถึงแชนเนล",
+    "channel_name": "ชื่อแชนเนล",
+    "channel_id": "รหัสแชนเนล",
+    "role": "การกล่าวถึงบทบาท",
+    "role_name": "ชื่อบทบาท",
+    "role_id": "รหัสบทบาท",
+    "guild": "ชื่อเซิร์ฟเวอร์",
+    "guild_memberCount": "จำนวนสมาชิกในเซิร์ฟเวอร์",
+    "timestamp": "วันและเวลาปัจจุบัน",
+    "message_content": "เนื้อหาข้อความ",
+    "message_id": "รหัสข้อความ",
+    "message_url": "URL ของข้อความ",
+    "emoji": "อีโมจิ (Unicode หรือกำหนดเอง)",
+    "emoji_name": "ชื่ออีโมจิ",
+    "ban_reason": "เหตุผลที่แบน",
+    "old_nickname": "ชื่อเล่นเดิม",
+    "new_nickname": "ชื่อเล่นใหม่",
+    "boost_since": "วันและเวลาที่เริ่มบูสต์",
+    "timeout_until": "วันและเวลาที่ไทม์เอาท์สิ้นสุด",
+    "voice_channel": "การกล่าวถึงห้องเสียง",
+    "voice_channel_name": "ชื่อห้องเสียง",
+    "thread_name": "ชื่อเธรด",
+    "thread_id": "รหัสเธรด"
   }
 }

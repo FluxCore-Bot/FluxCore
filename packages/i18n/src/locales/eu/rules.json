@@ -14,10 +14,6 @@
     "paneMenuLabel": "Oihalaren ekintzak",
     "edgeMenuLabel": "Konexioaren ekintzak"
   },
-  "breadcrumb": {
-    "guild": "Zerbitzaria",
-    "automation": "Automatizazioa"
-  },
   "title": "Automatizazio-arauak",
   "subtitle": "Konfiguratu gertaeretan oinarritutako aktibatzaileak eta erantzun automatikoak zure zerbitzarirako.",
   "createRule": "Araua sortu",
@@ -45,6 +41,7 @@
   "bulk": {
     "selected": "Arau {{count}} hautatuta",
     "selected_other": "{{count}} arau hautatuta",
+    "selected_one": "Arau {{count}} hautatuta",
     "enable": "Gaitu",
     "disable": "Desgaitu",
     "delete": "Ezabatu",
@@ -52,8 +49,7 @@
   },
   "empty": {
     "title": "Hasi automatizazioarekin",
-    "description": "Hautatu txantiloi bat azkar hasteko, edo sortu arau bat hutsetik.",
-    "createFromScratch": "Hutsetik sortu"
+    "description": "Hautatu txantiloi bat azkar hasteko, edo sortu arau bat hutsetik."
   },
   "noResults": {
     "title": "Ez dago arau bat datorenik",
@@ -72,15 +68,16 @@
     "banLoggerDesc": "Erregistratu debeku-gertaerak moderazio-kanal batean",
     "autoThread": "Auto-haria",
     "autoThreadDesc": "Automatikoki sortu hari bat mezu bat bidaltzen denean",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "Ongi etorri mezua",
+    "welcomeMessageDefault": "Ongi etorri zerbitzarira, {user}! Pozten gara zu hemen izateaz.",
+    "autoRoleName": "Auto-rola",
+    "logDeletedName": "Ezabatutako mezuen erregistroa",
+    "boostThankYouName": "Boost eskerrak",
+    "boostThankYouDefault": "Eskerrik asko {guild} bultzatzeagatik, {user}! Itzela zara!",
+    "banLoggerName": "Debekuen erregistroa",
+    "autoThreadName": "Auto-haria",
+    "autoThreadDefault": "Eztabaida: {user.name}",
+    "browse": "Arakatu txantiloiak"
   },
   "deleteDialog": {
     "title": "Araua ezabatu",
@@ -91,6 +88,7 @@
     "title": "Hautatutako arauak ezabatu",
     "description": "Ziur zaude arau {{count}} ezabatu nahi duzula? Ekintza hau ezin da desegin.",
     "description_other": "Ziur zaude {{count}} arau ezabatu nahi dituzula? Ekintza hau ezin da desegin.",
+    "description_one": "Ziur zaude arau {{count}} ezabatu nahi duzula? Ekintza hau ezin da desegin.",
     "confirm": "Denak ezabatu"
   },
   "toast": {
@@ -108,27 +106,17 @@
     "bulkDeleted": "{{count}} arau ezabatuta",
     "bulkDeleteFailed": "Ezin izan dira arauak ezabatu",
     "updated": "Araua eguneratuta",
-    "created": "Araua sortuta"
+    "created": "Araua sortuta",
+    "ruleRestored": "Araua berreskuratuta"
   },
   "form": {
-    "ruleName": "Arauaren izena",
-    "ruleNamePlaceholder": "Nire araua...",
     "eventType": "Gertaera mota",
-    "selectEvent": "Hautatu gertaera...",
-    "priority": "Lehentasuna",
     "actions": "Ekintzak",
-    "addAction": "+ Ekintza gehitu",
     "enabled": "Gaituta",
-    "editRule": "Araua editatu",
-    "createRule": "Araua sortu",
-    "workflowView": "Lan-fluxuaren ikuspegia",
-    "draftRestored": "Zirriborroa aurreko saiotiik berreskuratu da.",
-    "dismiss": "Baztertu",
     "atLeastOneAction": "Gutxienez ekintza bat mota batekin konfiguratu behar da.",
     "saving": "Gordetzen...",
     "update": "Araua eguneratu",
-    "create": "Araua sortu",
-    "cancel": "Utzi"
+    "create": "Araua sortu"
   },
   "conditions": {
     "title": "Baldintzak",
@@ -139,17 +127,13 @@
     "addRole": "Rola gehitu...",
     "excludeChannel": "Kanala baztertu...",
     "excludeRole": "Rola baztertu...",
-    "userId": "Erabiltzaile IDa...",
     "addConditions": "Gehitu baldintzak arau hau noiz aktibatzen den iragazteko",
     "active": "aktiboa",
     "description": "Ezarrita dagoenean, arau hau soilik aktibatzen da gertaera barne-hartzeko iragazki guztiekin bat datorrenean eta baztertze-iragazkietan bat ere ez bada.",
     "include": "Barne hartu (zerrenda zuria)",
     "exclude": "Baztertu (zerrenda beltza)",
     "clearAll": "Baldintza guztiak garbitu",
-    "removeItem": "Kendu {{label}}",
     "collapse": "Tolestu baldintzak",
-    "userIdInvalid": "Sartu baliozko Discord erabiltzaile ID bat (17–20 digitu)",
-    "addUserId": "Gehitu erabiltzaile IDa",
     "includeChannels": "Kanal hauetan bakarrik",
     "includeRoles": "Rol hauek dituzten kideak bakarrik",
     "includeUsers": "Kide hauek bakarrik",
@@ -157,190 +141,199 @@
     "excludeRoles": "Inoiz ez rol hauek dituzten kideak",
     "excludeUsers": "Inoiz ez kide hauek",
     "unsupportedWarning": "Abiarazle honek ezin ditu iragazki hauek ({{filters}}) ebaluatu, beraz araua ez da inoiz exekutatuko ezarrita dauden bitartean.",
-    "removeUnsupported": "Kendu aplikatu ezin diren iragazkiak"
+    "removeUnsupported": "Kendu aplikatu ezin diren iragazkiak",
+    "addMember": "Kidea gehitu...",
+    "memberSearchHint": "Idatzi izen bat kideak bilatzeko"
+  },
+  "editor": {
+    "backToRules": "Arauak",
+    "ruleNamePlaceholder": "Arauaren izena...",
+    "priorityTooltip": "Lehentasuna (0–100)",
+    "addAction": "Ekintza",
+    "addCondition": "Baldintza",
+    "addDelay": "Atzerapena",
+    "genericError": "Errore bat gertatu da",
+    "canvasLabel": "Lan-fluxuaren editorearen oihala. Arrastatu nodoen heldulekuak urratsak konektatzeko.",
+    "fitToView": "Doitu ikuspegira",
+    "disconnectHint": "Arrastatu heldulekuak konektatzeko. Deskonektatzeko, egin klik marra batean eta sakatu Del",
+    "shortcuts": {
+      "close": "Itxi",
+      "save": "Gorde",
+      "removeNode": "Kendu nodoa",
+      "addAction": "Gehitu ekintza",
+      "fitView": "Egokitu ikuspegia"
+    },
+    "issues_one": "Arazo {{count}}",
+    "issues_other": "{{count}} arazo",
+    "draftRestored": "Zirriborroa aurreko saio batetik berreskuratu da",
+    "discardDraftAction": "Baztertu zirriborroa",
+    "discardChangesTitle": "Gorde gabeko aldaketak baztertu?",
+    "discardChangesDescription": "Arau honek gorde gabeko aldaketak ditu. Editorea ixten baduzu, galdu egingo dira.",
+    "discardChanges": "Baztertu aldaketak",
+    "issuesErrorHint": "Konpondu arazo hauek araua gorde ahal izateko. Hautatu bat bertara joateko.",
+    "issuesWarningHint": "Hauek ez dute gordetzea eragotziko, baina baliteke arauak espero bezala ez funtzionatzea.",
+    "saveBlocked_one": "Ezin da gorde: arazo {{count}} konpondu behar da lehenik",
+    "saveBlocked_other": "Ezin da gorde: {{count}} arazo konpondu behar dira lehenik",
+    "zoomIn": "Handiagotu",
+    "zoomOut": "Txikiagotu",
+    "miniMap": "Lan-fluxuaren mapa txikia",
+    "nodeHint": "Sakatu Enter edo zuriune-barra urrats bat hautatzeko. Ondoren, gezi-teklek mugitu egiten dute, Delete teklak kendu eta Escape teklak bertan behera utzi.",
+    "edgeHint": "Sakatu Enter edo zuriune-barra konexio bat hautatzeko. Ondoren, Delete teklak kendu egiten du eta Escape teklak bertan behera utzi."
+  },
+  "panel": {
+    "trigger": "Abiarazlearen ezarpenak",
+    "condition": "Baldintza",
+    "delay": "Atzerapena",
+    "actionStep": "Ekintza-urratsa",
+    "action": "{{index}}. ekintza",
+    "settings": "Ezarpenak",
+    "filters": "Iragazkiak",
+    "vars": "Ald.",
+    "variables": "Aldagaiak",
+    "eventType": "Gertaera mota",
+    "selectEvent": "Hautatu gertaera...",
+    "searchEvent": "Bilatu gertaerak...",
+    "noEventResults": "Ez da gertaerarik aurkitu",
+    "search": "Bilatu...",
+    "noResults": "Emaitzarik ez",
+    "actionType": "Ekintza mota",
+    "selectAction": "Hautatu ekintza...",
+    "moveUp": "Eraman gora",
+    "moveDown": "Eraman behera",
+    "removeAction": "Kendu ekintza",
+    "removeStep": "Kendu urratsa",
+    "removeCondition": "Kendu baldintza",
+    "removeDelay": "Kendu atzerapena",
+    "stepNotFound": "Ez da urratsa aurkitu",
+    "field": "Eremua",
+    "selectField": "Hautatu eremua...",
+    "operator": "Operadorea",
+    "selectOperator": "Hautatu operadorea...",
+    "value": "Balioa",
+    "valuePlaceholder": "Alderatu beharreko balioa...",
+    "commaSeparated": "Komaz bereizitako balioak",
+    "yesBranchLabel": "Bai adarra →",
+    "yesBranchDesc": " baldintza betetzen denean jarraitzen du",
+    "noBranchLabel": "Ez adarra →",
+    "noBranchDesc": " baldintza betetzen ez denean jarraitzen du",
+    "delaySeconds": "Atzerapena (segundoak)",
+    "delayRange": "1–300 segundo (gehienez 5 minutu)",
+    "noVariables": "Hautatu lehenik gertaera mota bat aldagai erabilgarriak ikusteko.",
+    "variablesHint": "Egin klik aldagai batean kopiatzeko. Erabili aldagaiak mezu- eta testu-eremuetan.",
+    "copied": "Kopiatuta!",
+    "copyVariable": "Kopiatu {{name}}",
+    "connections": "Konexioak",
+    "thenTarget": "Betetzen bada, joan hona",
+    "elseTarget": "Betetzen ez bada, joan hona",
+    "nextTarget": "Hurrengo urratsa",
+    "endStop": "Amaiera (gelditu hemen)",
+    "selectStep": "Hautatu urrats bat",
+    "removeConfirmDescription": "Lan-fluxutik kenduko da. Gorde aurretik oraindik bertan behera utz dezakezu."
+  },
+  "conditionFields": {
+    "channelId": "Kanalaren IDa",
+    "channelName": "Kanalaren izena",
+    "userId": "Erabiltzailearen IDa",
+    "userName": "Erabiltzailearen izena",
+    "roleId": "Rolaren IDa",
+    "roleName": "Rolaren izena",
+    "messageContent": "Mezuaren edukia",
+    "memberCount": "Kide kopurua"
+  },
+  "conditionOperators": {
+    "equals": "Berdina da",
+    "notEquals": "Ez da berdina",
+    "contains": "Dauka",
+    "notContains": "Ez dauka",
+    "startsWith": "Honela hasten da",
+    "endsWith": "Honela amaitzen da",
+    "greaterThan": "Handiagoa da",
+    "lessThan": "Txikiagoa da",
+    "hasRole": "Rola du",
+    "notHasRole": "Ez du rola",
+    "inList": "Zerrendan dago",
+    "notInList": "Ez dago zerrendan"
+  },
+  "operatorShort": {
+    "equals": "=",
+    "notEquals": "≠",
+    "contains": "dauka",
+    "notContains": "ez dauka",
+    "startsWith": "hasiera",
+    "endsWith": "amaiera",
+    "greaterThan": ">",
+    "lessThan": "<",
+    "hasRole": "rola du",
+    "notHasRole": "ez du rola",
+    "inList": "zerrendan",
+    "notInList": "ez zerrendan"
+  },
+  "nodes": {
+    "trigger": "Abiarazlea",
+    "action": "{{index}}. ekintza",
+    "condition": "Baldintza",
+    "delay": "Atzerapena",
+    "selectTrigger": "Hautatu abiarazlea",
+    "selectAction": "Hautatu ekintza",
+    "ifField": "Baldin {{field}}",
+    "configureCondition": "Konfiguratu baldintza",
+    "delayLabel": "Atzerapena",
+    "wait": "Itxaron {{duration}}",
+    "nextStep": "Hurrengo urratsa",
+    "yesThen": "Bai (orduan)",
+    "noElse": "Ez (bestela)",
+    "unconfigured": "Konfiguratu gabe",
+    "ariaTrigger": "Abiarazlea: {{label}}",
+    "ariaAction": "{{index}}. ekintza: {{label}}",
+    "ariaCondition": "Baldintza: {{label}}",
+    "ariaDelay": "Atzerapena: {{label}}",
+    "branchYes": "Bai",
+    "branchNo": "Ez",
+    "hasError": "Errore bat du",
+    "hasWarning": "Abisu bat du",
+    "activeFilters_one": "Iragazki aktibo {{count}}",
+    "activeFilters_other": "{{count}} iragazki aktibo"
+  },
+  "ruleList": {
+    "never": "Inoiz ez",
+    "duplicate": "Bikoiztu",
+    "select": "Hautatu",
+    "steps": "+{{count}} urrats",
+    "selectRule": "Hautatu {{name}}",
+    "enableRuleNamed": "Gaitu {{name}}",
+    "disableRuleNamed": "Desgaitu {{name}}",
+    "misconfiguredBadge": "Osatu gabe",
+    "misconfiguredHint": "Ekintza bati nahitaezko ezarpen bat falta zaio, eta araua ezin da exekutatu. Ireki araua konfigurazioa amaitzeko."
+  },
+  "actionPreview": {
+    "embed": "Txertatua: {{title}}",
+    "roleId": "Rolaren IDa: {{id}}...",
+    "webhookConfigured": "Webhooka konfiguratuta",
+    "channelConfigured": "Kanala konfiguratuta"
+  },
+  "validation": {
+    "noEntryStep": "Lotu abiarazlea urrats batekin — lan-fluxu honek ez du hasiera-punturik",
+    "nameRequired": "Arauaren izena nahitaezkoa da",
+    "noEventType": "Ez da gertaera motarik hautatu",
+    "atLeastOneAction": "Gutxienez ekintza bat konfiguratu behar da",
+    "actionLabel": "{{index}}. ekintza",
+    "actionStepLabel": "«{{id}}» ekintza",
+    "conditionValueEmpty": "«{{id}}» baldintza: balioa hutsik dago",
+    "conditionNoBranches": "«{{id}}» baldintza: ez dago adarrik konektatuta",
+    "delayOutOfRange": "«{{id}}» atzerapena: 1–300 segundokoa izan behar da",
+    "delayNotConnected": "«{{id}}» atzerapena: ez dago hurrengo urrats batera konektatuta",
+    "stepUnreachable": "«{{id}}» urratsera ezin da abiarazletik iritsi",
+    "noActionType": "{{label}}: ez da ekintza motarik hautatu",
+    "fieldRequired": "{{label}}: bete «{{field}}» eremua"
   },
   "workflow": {
     "errors": {
       "cyclicConnection": "Ezin konektatu: ziklo bat sortuko luke"
     },
-    "labels": {
-      "rules": "Arauak",
-      "field": "Eremua",
-      "operator": "Operadorea",
-      "value": "Balioa"
-    },
     "status": {
       "ready": "Prest",
       "notConfigured": "Konfiguratu gabe"
-    },
-    "shortcuts": {
-      "close": "Itxi",
-      "save": "Gorde",
-      "removeNode": "Nodoa kendu",
-      "addAction": "Ekintza gehitu",
-      "fitView": "Ikuspegia egokitu"
     }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "Doitu ikuspegira",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
-    },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
-    "discardChangesTitle": "Gorde gabeko aldaketak baztertu?",
-    "discardChangesDescription": "Arau honek gorde gabeko aldaketak ditu. Editorea ixten baduzu, galdu egingo dira.",
-    "discardChanges": "Baztertu aldaketak",
-    "draftRestored": "Zirriborroa aurreko saio batetik berreskuratu da",
-    "discardDraftAction": "Baztertu zirriborroa",
-    "discardTitle": "Aldaketak baztertu?",
-    "discardDescription": "Gorde gabeko aldaketak dituzu. Zirriborroa lokalean gordetzen da, baina editoretik aterako zara.",
-    "discardConfirm": "Baztertu eta itxi"
-  },
-  "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
-    "moveUp": "Eraman gora",
-    "moveDown": "Eraman behera",
-    "removeAction": "Kendu ekintza",
-    "removeStep": "Kendu urratsa",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
-  },
-  "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
-  },
-  "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
-  },
-  "operatorShort": {
-    "equals": "=",
-    "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
-    "greaterThan": ">",
-    "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
-  },
-  "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
-  },
-  "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
-    "duplicate": "Bikoiztu",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
-  },
-  "actionPreview": {
-    "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
-  },
-  "validation": {
-    "noEntryStep": "Lotu abiarazlea urrats batekin — lan-fluxu honek ez du hasiera-punturik",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
   },
   "eventTypes": {
     "memberJoin": {
@@ -419,5 +412,144 @@
       "label": "Bultzada amaitu da",
       "description": "Kide batek zerbitzaria bultzatzeari uzten dionean"
     }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Bidali mezua",
+      "description": "Bidali mezu bat kanal batera"
+    },
+    "sendEmbed": {
+      "label": "Bidali txertatua",
+      "description": "Bidali txertatu bat kanal batera"
+    },
+    "sendDM": {
+      "label": "Bidali mezu zuzena",
+      "description": "Bidali mezu zuzen bat erabiltzaileari"
+    },
+    "addRole": {
+      "label": "Gehitu rola",
+      "description": "Gehitu rol bat kideari"
+    },
+    "removeRole": {
+      "label": "Kendu rola",
+      "description": "Kendu rol bat kideari"
+    },
+    "logToChannel": {
+      "label": "Erregistratu kanalean",
+      "description": "Erregistratu gertaeraren xehetasunak kanal batean"
+    },
+    "sendWebhook": {
+      "label": "Bidali webhooka",
+      "description": "Bidali HTTP eskaera bat kanpoko URL batera"
+    },
+    "setNickname": {
+      "label": "Ezarri ezizena",
+      "description": "Ezarri kidearen ezizena"
+    },
+    "createThread": {
+      "label": "Sortu haria",
+      "description": "Sortu hari berri bat kanalean"
+    },
+    "addReaction": {
+      "label": "Gehitu erreakzioa",
+      "description": "Gehitu erreakzio bat araua abiarazi duen mezuari"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Kanala"
+    },
+    "sendMessage_message": {
+      "label": "Mezua",
+      "placeholder": "Erabili {user}, {channel}, etab."
+    },
+    "sendEmbed_channelId": {
+      "label": "Kanala"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Txertatuaren izenburua",
+      "placeholder": "Txertatuaren izenburua..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Txertatuaren deskribapena",
+      "placeholder": "Txertatuaren deskribapena... {user}, {channel}, etab. onartzen ditu"
+    },
+    "sendEmbed_embed_color": {
+      "label": "Txertatuaren kolorea"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Txertatuaren oina",
+      "placeholder": "Oinaren testua..."
+    },
+    "sendDM_message": {
+      "label": "Mezua",
+      "placeholder": "Mezu zuzena... {user}, {guild}, etab. onartzen ditu"
+    },
+    "addRole_roleId": {
+      "label": "Rola"
+    },
+    "removeRole_roleId": {
+      "label": "Rola"
+    },
+    "logToChannel_channelId": {
+      "label": "Kanala"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "Webhookaren URLa"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "HTTP metodoa"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Goiburuak (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Gorputzaren txantiloia",
+      "placeholder": "JSON gorputza... {user}, {channel}, etab. onartzen ditu"
+    },
+    "setNickname_nickname": {
+      "label": "Ezizena",
+      "placeholder": "Ezizen berria... {user.name} onartzen du"
+    },
+    "createThread_channelId": {
+      "label": "Kanala"
+    },
+    "createThread_threadName": {
+      "label": "Hariaren izena",
+      "placeholder": "Hariaren izena... {user.name}, etab. onartzen ditu"
+    },
+    "addReaction_emoji": {
+      "label": "Emojia",
+      "placeholder": "Unicode emojia edo emoji pertsonalizatuaren IDa"
+    }
+  },
+  "templateVariables": {
+    "user": "Erabiltzailearen aipamena (adib. @Erabiltzailea)",
+    "user_name": "Erabiltzaile-izena",
+    "user_tag": "Erabiltzailearen etiketa (adib. Erabiltzailea#0001)",
+    "user_id": "Erabiltzailearen IDa",
+    "channel": "Kanalaren aipamena",
+    "channel_name": "Kanalaren izena",
+    "channel_id": "Kanalaren IDa",
+    "role": "Rolaren aipamena",
+    "role_name": "Rolaren izena",
+    "role_id": "Rolaren IDa",
+    "guild": "Zerbitzariaren izena",
+    "guild_memberCount": "Zerbitzariko kide kopurua",
+    "timestamp": "Uneko data eta ordua",
+    "message_content": "Mezuaren edukia",
+    "message_id": "Mezuaren IDa",
+    "message_url": "Mezuaren URLa",
+    "emoji": "Emojia (Unicode edo pertsonalizatua)",
+    "emoji_name": "Emojiaren izena",
+    "ban_reason": "Debekuaren arrazoia",
+    "old_nickname": "Aurreko ezizena",
+    "new_nickname": "Ezizen berria",
+    "boost_since": "Bultzadaren hasiera-data",
+    "timeout_until": "Isilaraztearen amaiera-data",
+    "voice_channel": "Ahots-kanalaren aipamena",
+    "voice_channel_name": "Ahots-kanalaren izena",
+    "thread_name": "Hariaren izena",
+    "thread_id": "Hariaren IDa"
   }
 }

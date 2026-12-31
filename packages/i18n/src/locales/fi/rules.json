@@ -14,10 +14,6 @@
     "paneMenuLabel": "Piirtoalueen toiminnot",
     "edgeMenuLabel": "Yhteyden toiminnot"
   },
-  "breadcrumb": {
-    "guild": "Palvelin",
-    "automation": "Automaatio"
-  },
   "title": "Automaatiosäännöt",
   "subtitle": "Määritä tapahtumapohjaiset laukaisimet ja automatisoidut vastaukset palvelimellesi.",
   "createRule": "Luo sääntö",
@@ -45,6 +41,7 @@
   "bulk": {
     "selected": "{{count}} sääntö valittu",
     "selected_other": "{{count}} sääntöä valittu",
+    "selected_one": "{{count}} sääntö valittu",
     "enable": "Ota käyttöön",
     "disable": "Poista käytöstä",
     "delete": "Poista",
@@ -52,8 +49,7 @@
   },
   "empty": {
     "title": "Aloita automaation käyttö",
-    "description": "Valitse malli aloittaaksesi nopeasti tai luo sääntö alusta asti.",
-    "createFromScratch": "Luo alusta asti"
+    "description": "Valitse malli aloittaaksesi nopeasti tai luo sääntö alusta asti."
   },
   "noResults": {
     "title": "Ei vastaavia sääntöjä",
@@ -72,15 +68,16 @@
     "banLoggerDesc": "Kirjaa estotapahtumat moderointikanavalle",
     "autoThread": "Automaattilanka",
     "autoThreadDesc": "Luo automaattisesti lanka kun viesti lähetetään",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "Tervetuloviesti",
+    "welcomeMessageDefault": "Tervetuloa palvelimelle, {user}! Mukavaa, että olet täällä.",
+    "autoRoleName": "Automaattirooli",
+    "logDeletedName": "Poistettujen viestien kirjaus",
+    "boostThankYouName": "Boost-kiitos",
+    "boostThankYouDefault": "Kiitos, että boostaat palvelinta {guild}, {user}! Olet mahtava!",
+    "banLoggerName": "Porttikieltojen kirjaus",
+    "autoThreadName": "Automaattiketju",
+    "autoThreadDefault": "Keskustelu: {user.name}",
+    "browse": "Selaa malleja"
   },
   "deleteDialog": {
     "title": "Poista sääntö",
@@ -91,6 +88,7 @@
     "title": "Poista valitut säännöt",
     "description": "Haluatko varmasti poistaa {{count}} säännön? Tätä toimintoa ei voi kumota.",
     "description_other": "Haluatko varmasti poistaa {{count}} sääntöä? Tätä toimintoa ei voi kumota.",
+    "description_one": "Haluatko varmasti poistaa {{count}} säännön? Tätä toimintoa ei voi kumota.",
     "confirm": "Poista kaikki"
   },
   "toast": {
@@ -108,27 +106,17 @@
     "bulkDeleted": "{{count}} sääntöä poistettu",
     "bulkDeleteFailed": "Sääntöjen poistaminen epäonnistui",
     "updated": "Sääntö päivitetty",
-    "created": "Sääntö luotu"
+    "created": "Sääntö luotu",
+    "ruleRestored": "Sääntö palautettu"
   },
   "form": {
-    "ruleName": "Säännön nimi",
-    "ruleNamePlaceholder": "Sääntöni...",
     "eventType": "Tapahtumatyyppi",
-    "selectEvent": "Valitse tapahtuma...",
-    "priority": "Prioriteetti",
     "actions": "Toiminnot",
-    "addAction": "+ Lisää toiminto",
     "enabled": "Käytössä",
-    "editRule": "Muokkaa sääntöä",
-    "createRule": "Luo sääntö",
-    "workflowView": "Työnkulkunäkymä",
-    "draftRestored": "Luonnos palautettu edellisestä istunnosta.",
-    "dismiss": "Hylkää",
     "atLeastOneAction": "Vähintään yksi toiminto on määritettävä tyypillä.",
     "saving": "Tallennetaan...",
     "update": "Päivitä sääntö",
-    "create": "Luo sääntö",
-    "cancel": "Peruuta"
+    "create": "Luo sääntö"
   },
   "conditions": {
     "title": "Ehdot",
@@ -139,17 +127,13 @@
     "addRole": "Lisää rooli...",
     "excludeChannel": "Sulje pois kanava...",
     "excludeRole": "Sulje pois rooli...",
-    "userId": "Käyttäjä-ID...",
     "addConditions": "Lisää ehtoja suodattaaksesi milloin tämä sääntö laukeaa",
     "active": "aktiivinen",
     "description": "Kun tämä on asetettu, sääntö laukeaa vain jos tapahtuma vastaa kaikkia sisällyttämissuodattimia eikä yhtään poissulkemissuodatinta.",
     "include": "Sisällytä (valkolista)",
     "exclude": "Sulje pois (mustat lista)",
     "clearAll": "Tyhjennä kaikki ehdot",
-    "removeItem": "Poista {{label}}",
     "collapse": "Tiivistä ehdot",
-    "userIdInvalid": "Anna kelvollinen Discord-käyttäjätunnus (17–20 numeroa)",
-    "addUserId": "Lisää käyttäjätunnus",
     "includeChannels": "Vain näissä kanavissa",
     "includeRoles": "Vain jäsenet, joilla on nämä roolit",
     "includeUsers": "Vain nämä jäsenet",
@@ -157,190 +141,199 @@
     "excludeRoles": "Ei koskaan jäsenet, joilla on nämä roolit",
     "excludeUsers": "Ei koskaan nämä jäsenet",
     "unsupportedWarning": "Tämä liipaisin ei voi arvioida näitä suodattimia ({{filters}}), joten sääntö ei koskaan laukea niin kauan kuin ne on asetettu.",
-    "removeUnsupported": "Poista suodattimet, joita ei voi soveltaa"
+    "removeUnsupported": "Poista suodattimet, joita ei voi soveltaa",
+    "addMember": "Lisää jäsen...",
+    "memberSearchHint": "Hae jäseniä kirjoittamalla nimi"
   },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "Ei voi yhdistää: loisi silmukan"
-    },
-    "labels": {
-      "rules": "Säännöt",
-      "field": "Kenttä",
-      "operator": "Operaattori",
-      "value": "Arvo"
-    },
-    "status": {
-      "ready": "Valmis",
-      "notConfigured": "Ei määritetty"
-    },
+  "editor": {
+    "backToRules": "Säännöt",
+    "ruleNamePlaceholder": "Säännön nimi...",
+    "priorityTooltip": "Prioriteetti (0–100)",
+    "addAction": "Toiminto",
+    "addCondition": "Ehto",
+    "addDelay": "Viive",
+    "genericError": "Tapahtui virhe",
+    "canvasLabel": "Työnkulun muokkausalue. Yhdistä vaiheet vetämällä solmujen kahvoista.",
+    "fitToView": "Sovita näkymään",
+    "disconnectHint": "Yhdistä vetämällä kahvoista. Katkaise yhteys napsauttamalla viivaa ja painamalla Del",
     "shortcuts": {
       "close": "Sulje",
       "save": "Tallenna",
       "removeNode": "Poista solmu",
       "addAction": "Lisää toiminto",
       "fitView": "Sovita näkymä"
-    }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "Sovita näkymään",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
     },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
+    "issues_one": "{{count}} ongelma",
+    "issues_other": "{{count}} ongelmaa",
+    "draftRestored": "Luonnos palautettu aiemmasta istunnosta",
+    "discardDraftAction": "Hylkää luonnos",
     "discardChangesTitle": "Hylätäänkö tallentamattomat muutokset?",
     "discardChangesDescription": "Tässä säännössä on tallentamattomia muutoksia. Editorin sulkeminen hävittää ne.",
     "discardChanges": "Hylkää muutokset",
-    "draftRestored": "Luonnos palautettu aiemmasta istunnosta",
-    "discardDraftAction": "Hylkää luonnos",
-    "discardTitle": "Hylätäänkö muutokset?",
-    "discardDescription": "Sinulla on tallentamattomia muutoksia. Luonnos tallennetaan paikallisesti, mutta poistut editorista.",
-    "discardConfirm": "Hylkää ja sulje"
+    "issuesErrorHint": "Korjaa nämä, jotta säännön voi tallentaa. Siirry kohtaan valitsemalla se.",
+    "issuesWarningHint": "Nämä eivät estä tallentamista, mutta sääntö ei ehkä toimi odotetulla tavalla.",
+    "saveBlocked_one": "Ei voi tallentaa: {{count}} ongelma on korjattava ensin",
+    "saveBlocked_other": "Ei voi tallentaa: {{count}} ongelmaa on korjattava ensin",
+    "zoomIn": "Lähennä",
+    "zoomOut": "Loitonna",
+    "miniMap": "Työnkulun pienoiskartta",
+    "nodeHint": "Valitse vaihe painamalla Enter tai välilyönti. Sen jälkeen nuolinäppäimet siirtävät sitä, Delete poistaa sen ja Esc peruuttaa.",
+    "edgeHint": "Valitse yhteys painamalla Enter tai välilyönti. Sen jälkeen Delete poistaa sen ja Esc peruuttaa."
   },
   "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
+    "trigger": "Käynnistimen asetukset",
+    "condition": "Ehto",
+    "delay": "Viive",
+    "actionStep": "Toimintovaihe",
+    "action": "Toiminto {{index}}",
+    "settings": "Asetukset",
+    "filters": "Suodattimet",
+    "vars": "Muutt.",
+    "variables": "Muuttujat",
+    "eventType": "Tapahtumatyyppi",
+    "selectEvent": "Valitse tapahtuma...",
+    "searchEvent": "Hae tapahtumia...",
+    "noEventResults": "Tapahtumia ei löytynyt",
+    "search": "Hae...",
+    "noResults": "Ei tuloksia",
+    "actionType": "Toiminnon tyyppi",
+    "selectAction": "Valitse toiminto...",
     "moveUp": "Siirrä ylös",
     "moveDown": "Siirrä alas",
     "removeAction": "Poista toiminto",
     "removeStep": "Poista vaihe",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+    "removeCondition": "Poista ehto",
+    "removeDelay": "Poista viive",
+    "stepNotFound": "Vaihetta ei löytynyt",
+    "field": "Kenttä",
+    "selectField": "Valitse kenttä...",
+    "operator": "Operaattori",
+    "selectOperator": "Valitse operaattori...",
+    "value": "Arvo",
+    "valuePlaceholder": "Verrattava arvo...",
+    "commaSeparated": "Pilkuilla erotetut arvot",
+    "yesBranchLabel": "Kyllä-haara →",
+    "yesBranchDesc": " jatkuu, kun ehto täyttyy",
+    "noBranchLabel": "Ei-haara →",
+    "noBranchDesc": " jatkuu, kun ehto ei täyty",
+    "delaySeconds": "Viive (sekuntia)",
+    "delayRange": "1–300 sekuntia (enintään 5 minuuttia)",
+    "noVariables": "Valitse ensin tapahtumatyyppi, niin näet käytettävissä olevat muuttujat.",
+    "variablesHint": "Kopioi muuttuja napsauttamalla sitä. Käytä muuttujia viesti- ja tekstikentissä.",
+    "copied": "Kopioitu!",
+    "copyVariable": "Kopioi {{name}}",
+    "connections": "Yhteydet",
+    "thenTarget": "Jos ehto täyttyy, siirry vaiheeseen",
+    "elseTarget": "Jos ehto ei täyty, siirry vaiheeseen",
+    "nextTarget": "Seuraava vaihe",
+    "endStop": "Loppu (pysähdy tähän)",
+    "selectStep": "Valitse vaihe",
+    "removeConfirmDescription": "Tämä poistetaan työnkulusta. Voit vielä perua ennen tallentamista."
   },
   "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+    "channelId": "Kanavan ID",
+    "channelName": "Kanavan nimi",
+    "userId": "Käyttäjän ID",
+    "userName": "Käyttäjän nimi",
+    "roleId": "Roolin ID",
+    "roleName": "Roolin nimi",
+    "messageContent": "Viestin sisältö",
+    "memberCount": "Jäsenmäärä"
   },
   "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
+    "equals": "On yhtä kuin",
+    "notEquals": "Ei ole yhtä kuin",
+    "contains": "Sisältää",
+    "notContains": "Ei sisällä",
+    "startsWith": "Alkaa",
+    "endsWith": "Päättyy",
+    "greaterThan": "Suurempi kuin",
+    "lessThan": "Pienempi kuin",
+    "hasRole": "On rooli",
+    "notHasRole": "Ei ole roolia",
+    "inList": "On luettelossa",
+    "notInList": "Ei ole luettelossa"
   },
   "operatorShort": {
     "equals": "=",
     "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
+    "contains": "sisältää",
+    "notContains": "ei sisällä",
+    "startsWith": "alkaa",
+    "endsWith": "päättyy",
     "greaterThan": ">",
     "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
+    "hasRole": "on rooli",
+    "notHasRole": "ei roolia",
+    "inList": "joukossa",
+    "notInList": "ei joukossa"
   },
   "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
+    "trigger": "Käynnistin",
+    "action": "Toiminto {{index}}",
+    "condition": "Ehto",
+    "delay": "Viive",
+    "selectTrigger": "Valitse käynnistin",
+    "selectAction": "Valitse toiminto",
+    "ifField": "Jos {{field}}",
+    "configureCondition": "Määritä ehto",
+    "delayLabel": "Viive",
+    "wait": "Odota {{duration}}",
+    "nextStep": "Seuraava vaihe",
+    "yesThen": "Kyllä (niin)",
+    "noElse": "Ei (muuten)",
+    "unconfigured": "Ei määritetty",
+    "ariaTrigger": "Käynnistin: {{label}}",
+    "ariaAction": "Toiminto {{index}}: {{label}}",
+    "ariaCondition": "Ehto: {{label}}",
+    "ariaDelay": "Viive: {{label}}",
+    "branchYes": "Kyllä",
+    "branchNo": "Ei",
+    "hasError": "Sisältää virheen",
+    "hasWarning": "Sisältää varoituksen",
+    "activeFilters_one": "{{count}} aktiivinen suodatin",
+    "activeFilters_other": "{{count}} aktiivista suodatinta"
   },
   "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
+    "never": "Ei koskaan",
     "duplicate": "Monista",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
+    "select": "Valitse",
+    "steps": "+{{count}} vaihetta",
+    "selectRule": "Valitse {{name}}",
+    "enableRuleNamed": "Ota käyttöön {{name}}",
+    "disableRuleNamed": "Poista käytöstä {{name}}",
+    "misconfiguredBadge": "Keskeneräinen",
+    "misconfiguredHint": "Toiminnosta puuttuu pakollinen asetus, joten sääntöä ei voi suorittaa. Avaa sääntö ja viimeistele sen määritys."
   },
   "actionPreview": {
-    "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
+    "embed": "Upotus: {{title}}",
+    "roleId": "Roolin ID: {{id}}...",
+    "webhookConfigured": "Webhook määritetty",
+    "channelConfigured": "Kanava määritetty"
   },
   "validation": {
     "noEntryStep": "Yhdistä käynnistin vaiheeseen — tällä työnkululla ei ole aloituskohtaa",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+    "nameRequired": "Säännön nimi on pakollinen",
+    "noEventType": "Tapahtumatyyppiä ei ole valittu",
+    "atLeastOneAction": "Vähintään yksi toiminto on määritettävä",
+    "actionLabel": "Toiminto {{index}}",
+    "actionStepLabel": "Toiminto ”{{id}}”",
+    "conditionValueEmpty": "Ehto ”{{id}}”: arvo puuttuu",
+    "conditionNoBranches": "Ehto ”{{id}}”: yhtään haaraa ei ole yhdistetty",
+    "delayOutOfRange": "Viive ”{{id}}”: arvon on oltava 1–300 sekuntia",
+    "delayNotConnected": "Viive ”{{id}}”: ei yhdistetty seuraavaan vaiheeseen",
+    "stepUnreachable": "Vaiheeseen ”{{id}}” ei pääse käynnistimestä",
+    "noActionType": "{{label}}: toiminnon tyyppiä ei ole valittu",
+    "fieldRequired": "{{label}}: {{field}} on pakollinen"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "Ei voi yhdistää: loisi silmukan"
+    },
+    "status": {
+      "ready": "Valmis",
+      "notConfigured": "Ei määritetty"
+    }
   },
   "eventTypes": {
     "memberJoin": {
@@ -419,5 +412,144 @@
       "label": "Tehostus päättyi",
       "description": "Kun jäsen lopettaa palvelimen tehostamisen"
     }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Lähetä viesti",
+      "description": "Lähetä viesti kanavalle"
+    },
+    "sendEmbed": {
+      "label": "Lähetä upotus",
+      "description": "Lähetä upotus kanavalle"
+    },
+    "sendDM": {
+      "label": "Lähetä yksityisviesti",
+      "description": "Lähetä käyttäjälle yksityisviesti"
+    },
+    "addRole": {
+      "label": "Lisää rooli",
+      "description": "Lisää jäsenelle rooli"
+    },
+    "removeRole": {
+      "label": "Poista rooli",
+      "description": "Poista jäseneltä rooli"
+    },
+    "logToChannel": {
+      "label": "Kirjaa kanavalle",
+      "description": "Kirjaa tapahtuman tiedot kanavalle"
+    },
+    "sendWebhook": {
+      "label": "Lähetä webhook",
+      "description": "Lähetä HTTP-pyyntö ulkoiseen URL-osoitteeseen"
+    },
+    "setNickname": {
+      "label": "Aseta kutsumanimi",
+      "description": "Aseta jäsenen kutsumanimi"
+    },
+    "createThread": {
+      "label": "Luo ketju",
+      "description": "Luo kanavalle uusi ketju"
+    },
+    "addReaction": {
+      "label": "Lisää reaktio",
+      "description": "Lisää reaktio viestiin, joka laukaisi säännön"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Kanava"
+    },
+    "sendMessage_message": {
+      "label": "Viesti",
+      "placeholder": "Käytä muuttujia {user}, {channel} jne."
+    },
+    "sendEmbed_channelId": {
+      "label": "Kanava"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Upotuksen otsikko",
+      "placeholder": "Upotuksen otsikko..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Upotuksen kuvaus",
+      "placeholder": "Upotuksen kuvaus... tukee muuttujia {user}, {channel} jne."
+    },
+    "sendEmbed_embed_color": {
+      "label": "Upotuksen väri"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Upotuksen alatunniste",
+      "placeholder": "Alatunnisteen teksti..."
+    },
+    "sendDM_message": {
+      "label": "Viesti",
+      "placeholder": "Yksityisviesti... tukee muuttujia {user}, {guild} jne."
+    },
+    "addRole_roleId": {
+      "label": "Rooli"
+    },
+    "removeRole_roleId": {
+      "label": "Rooli"
+    },
+    "logToChannel_channelId": {
+      "label": "Kanava"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "Webhookin URL-osoite"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "HTTP-metodi"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Otsakkeet (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Rungon malli",
+      "placeholder": "JSON-runko... tukee muuttujia {user}, {channel} jne."
+    },
+    "setNickname_nickname": {
+      "label": "Kutsumanimi",
+      "placeholder": "Uusi kutsumanimi... tukee muuttujaa {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "Kanava"
+    },
+    "createThread_threadName": {
+      "label": "Ketjun nimi",
+      "placeholder": "Ketjun nimi... tukee muuttujaa {user.name} jne."
+    },
+    "addReaction_emoji": {
+      "label": "Emoji",
+      "placeholder": "Unicode-emoji tai mukautetun emojin ID"
+    }
+  },
+  "templateVariables": {
+    "user": "Käyttäjän maininta (esim. @Käyttäjä)",
+    "user_name": "Käyttäjänimi",
+    "user_tag": "Käyttäjän tunniste (esim. Käyttäjä#0001)",
+    "user_id": "Käyttäjän ID",
+    "channel": "Kanavan maininta",
+    "channel_name": "Kanavan nimi",
+    "channel_id": "Kanavan ID",
+    "role": "Roolin maininta",
+    "role_name": "Roolin nimi",
+    "role_id": "Roolin ID",
+    "guild": "Palvelimen nimi",
+    "guild_memberCount": "Palvelimen jäsenmäärä",
+    "timestamp": "Nykyinen aikaleima",
+    "message_content": "Viestin sisältö",
+    "message_id": "Viestin ID",
+    "message_url": "Viestin URL-osoite",
+    "emoji": "Emoji (Unicode tai mukautettu)",
+    "emoji_name": "Emojin nimi",
+    "ban_reason": "Porttikiellon syy",
+    "old_nickname": "Edellinen kutsumanimi",
+    "new_nickname": "Uusi kutsumanimi",
+    "boost_since": "Tehostuksen alkamisaika",
+    "timeout_until": "Hiljennyksen päättymisaika",
+    "voice_channel": "Puhekanavan maininta",
+    "voice_channel_name": "Puhekanavan nimi",
+    "thread_name": "Ketjun nimi",
+    "thread_id": "Ketjun ID"
   }
 }

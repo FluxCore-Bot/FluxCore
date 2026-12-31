@@ -14,10 +14,6 @@
     "paneMenuLabel": "Azioni dell'area di lavoro",
     "edgeMenuLabel": "Azioni del collegamento"
   },
-  "breadcrumb": {
-    "guild": "Server",
-    "automation": "Automazione"
-  },
   "title": "Regole di automazione",
   "subtitle": "Configura trigger basati su eventi e risposte automatizzate per il tuo server.",
   "createRule": "Crea regola",
@@ -45,6 +41,8 @@
   "bulk": {
     "selected": "{{count}} regola selezionata",
     "selected_other": "{{count}} regole selezionate",
+    "selected_one": "{{count}} regola selezionata",
+    "selected_many": "{{count}} di regole selezionate",
     "enable": "Abilita",
     "disable": "Disabilita",
     "delete": "Elimina",
@@ -52,8 +50,7 @@
   },
   "empty": {
     "title": "Inizia con l'automazione",
-    "description": "Scegli un modello per iniziare rapidamente o crea una regola da zero.",
-    "createFromScratch": "Crea da zero"
+    "description": "Scegli un modello per iniziare rapidamente o crea una regola da zero."
   },
   "noResults": {
     "title": "Nessuna regola corrispondente",
@@ -72,15 +69,16 @@
     "banLoggerDesc": "Registra gli eventi di ban in un canale di moderazione",
     "autoThread": "Thread automatico",
     "autoThreadDesc": "Crea automaticamente un thread quando viene inviato un messaggio",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "Messaggio di benvenuto",
+    "welcomeMessageDefault": "Ti diamo il benvenuto nel server, {user}! Siamo felici di averti qui.",
+    "autoRoleName": "Ruolo automatico",
+    "logDeletedName": "Registra messaggi eliminati",
+    "boostThankYouName": "Ringraziamento per boost",
+    "boostThankYouDefault": "Grazie per aver boostato {guild}, {user}! Sei una forza!",
+    "banLoggerName": "Registro ban",
+    "autoThreadName": "Thread automatico",
+    "autoThreadDefault": "Discussione: {user.name}",
+    "browse": "Sfoglia i modelli"
   },
   "deleteDialog": {
     "title": "Elimina regola",
@@ -91,6 +89,8 @@
     "title": "Elimina regole selezionate",
     "description": "Sei sicuro di voler eliminare {{count}} regola? Questa azione non può essere annullata.",
     "description_other": "Sei sicuro di voler eliminare {{count}} regole? Questa azione non può essere annullata.",
+    "description_one": "Sei sicuro di voler eliminare {{count}} regola? Questa azione non può essere annullata.",
+    "description_many": "Sei sicuro di voler eliminare {{count}} di regole? Questa azione non può essere annullata.",
     "confirm": "Elimina tutto"
   },
   "toast": {
@@ -108,27 +108,17 @@
     "bulkDeleted": "{{count}} regole eliminate",
     "bulkDeleteFailed": "Impossibile eliminare le regole",
     "updated": "Regola aggiornata",
-    "created": "Regola creata"
+    "created": "Regola creata",
+    "ruleRestored": "Regola ripristinata"
   },
   "form": {
-    "ruleName": "Nome della regola",
-    "ruleNamePlaceholder": "La mia regola...",
     "eventType": "Tipo di evento",
-    "selectEvent": "Seleziona evento...",
-    "priority": "Priorità",
     "actions": "Azioni",
-    "addAction": "+ Aggiungi azione",
     "enabled": "Abilitata",
-    "editRule": "Modifica regola",
-    "createRule": "Crea regola",
-    "workflowView": "Vista del flusso di lavoro",
-    "draftRestored": "Bozza ripristinata dalla sessione precedente.",
-    "dismiss": "Ignora",
     "atLeastOneAction": "Almeno un'azione deve essere configurata con un tipo.",
     "saving": "Salvataggio...",
     "update": "Aggiorna regola",
-    "create": "Crea regola",
-    "cancel": "Annulla"
+    "create": "Crea regola"
   },
   "conditions": {
     "title": "Condizioni",
@@ -139,17 +129,13 @@
     "addRole": "Aggiungi ruolo...",
     "excludeChannel": "Escludi canale...",
     "excludeRole": "Escludi ruolo...",
-    "userId": "ID utente...",
     "addConditions": "Aggiungi condizioni per filtrare quando questa regola si attiva",
     "active": "attiva",
     "description": "Quando impostata, questa regola si attiva solo se l'evento corrisponde a tutti i filtri di inclusione e a nessuno dei filtri di esclusione.",
     "include": "Includi (whitelist)",
     "exclude": "Escludi (blacklist)",
     "clearAll": "Cancella tutte le condizioni",
-    "removeItem": "Rimuovi {{label}}",
     "collapse": "Comprimi condizioni",
-    "userIdInvalid": "Inserisci un ID utente Discord valido (17–20 cifre)",
-    "addUserId": "Aggiungi ID utente",
     "includeChannels": "Solo in questi canali",
     "includeRoles": "Solo membri con questi ruoli",
     "includeUsers": "Solo questi membri",
@@ -157,189 +143,418 @@
     "excludeRoles": "Mai membri con questi ruoli",
     "excludeUsers": "Mai questi membri",
     "unsupportedWarning": "Questo trigger non può valutare questi filtri ({{filters}}), quindi la regola non verrà mai eseguita finché sono impostati.",
-    "removeUnsupported": "Rimuovi i filtri non applicabili"
+    "removeUnsupported": "Rimuovi i filtri non applicabili",
+    "addMember": "Aggiungi membro...",
+    "memberSearchHint": "Digita un nome per cercare i membri"
   },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "Impossibile collegare: creerebbe un ciclo"
-    },
-    "labels": {
-      "rules": "Regole",
-      "field": "Campo",
-      "operator": "Operatore",
-      "value": "Valore"
-    },
-    "status": {
-      "ready": "Pronto",
-      "notConfigured": "Non configurato"
-    },
+  "editor": {
+    "backToRules": "Regole",
+    "ruleNamePlaceholder": "Nome della regola...",
+    "priorityTooltip": "Priorità (0–100)",
+    "addAction": "Azione",
+    "addCondition": "Condizione",
+    "addDelay": "Ritardo",
+    "genericError": "Si è verificato un errore",
+    "canvasLabel": "Area di lavoro dell'editor del flusso. Trascina i connettori dei nodi per collegare i passaggi.",
+    "fitToView": "Adatta alla vista",
+    "disconnectHint": "Trascina i connettori per collegare. Fai clic su un collegamento + Del per scollegare",
     "shortcuts": {
       "close": "Chiudi",
       "save": "Salva",
       "removeNode": "Rimuovi nodo",
       "addAction": "Aggiungi azione",
       "fitView": "Adatta vista"
-    }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "Adatta alla vista",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
     },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
+    "issues_one": "{{count}} problema",
+    "issues_other": "{{count}} problemi",
+    "issues_many": "{{count}} di problemi",
+    "draftRestored": "Bozza ripristinata da una sessione precedente",
+    "discardDraftAction": "Ignora bozza",
     "discardChangesTitle": "Ignorare le modifiche non salvate?",
     "discardChangesDescription": "Questa regola ha modifiche non salvate. Chiudendo l'editor andranno perse.",
     "discardChanges": "Ignora le modifiche",
-    "draftRestored": "Bozza ripristinata da una sessione precedente",
-    "discardDraftAction": "Ignora bozza",
-    "discardTitle": "Ignorare le modifiche?",
-    "discardDescription": "Hai modifiche non salvate. La bozza viene salvata localmente, ma uscirai dall'editor.",
-    "discardConfirm": "Ignora e chiudi"
+    "issuesErrorHint": "Correggi questi errori per poter salvare la regola. Selezionane uno per raggiungerlo.",
+    "issuesWarningHint": "Non impediscono il salvataggio, ma la regola potrebbe non comportarsi come previsto.",
+    "saveBlocked_one": "Impossibile salvare: prima va risolto {{count}} problema",
+    "saveBlocked_other": "Impossibile salvare: prima vanno risolti {{count}} problemi",
+    "saveBlocked_many": "Impossibile salvare: prima vanno risolti {{count}} di problemi",
+    "zoomIn": "Ingrandisci",
+    "zoomOut": "Rimpicciolisci",
+    "miniMap": "Minimappa del flusso di lavoro",
+    "nodeHint": "Premi Invio o Spazio per selezionare un passaggio. Poi i tasti freccia lo spostano, Canc lo rimuove ed Esc annulla.",
+    "edgeHint": "Premi Invio o Spazio per selezionare un collegamento. Poi Canc lo rimuove ed Esc annulla."
   },
   "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
+    "trigger": "Impostazioni del trigger",
+    "condition": "Condizione",
+    "delay": "Ritardo",
+    "actionStep": "Passaggio azione",
+    "action": "Azione {{index}}",
+    "settings": "Impostazioni",
+    "filters": "Filtri",
+    "vars": "Var.",
+    "variables": "Variabili",
+    "eventType": "Tipo di evento",
+    "selectEvent": "Seleziona evento...",
+    "searchEvent": "Cerca eventi...",
+    "noEventResults": "Nessun evento trovato",
+    "search": "Cerca...",
+    "noResults": "Nessun risultato",
+    "actionType": "Tipo di azione",
+    "selectAction": "Seleziona azione...",
     "moveUp": "Sposta su",
     "moveDown": "Sposta giù",
     "removeAction": "Rimuovi azione",
     "removeStep": "Rimuovi passaggio",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+    "removeCondition": "Rimuovi condizione",
+    "removeDelay": "Rimuovi ritardo",
+    "stepNotFound": "Passaggio non trovato",
+    "field": "Campo",
+    "selectField": "Seleziona campo...",
+    "operator": "Operatore",
+    "selectOperator": "Seleziona operatore...",
+    "value": "Valore",
+    "valuePlaceholder": "Valore da confrontare...",
+    "commaSeparated": "Valori separati da virgole",
+    "yesBranchLabel": "Ramo Sì →",
+    "yesBranchDesc": " prosegue quando la condizione è vera",
+    "noBranchLabel": "Ramo No →",
+    "noBranchDesc": " prosegue quando la condizione è falsa",
+    "delaySeconds": "Ritardo (secondi)",
+    "delayRange": "1–300 secondi (max 5 minuti)",
+    "noVariables": "Seleziona prima un tipo di evento per vedere le variabili disponibili.",
+    "variablesHint": "Fai clic su una variabile per copiarla. Usala nei campi di messaggio e di testo.",
+    "copied": "Copiato!",
+    "copyVariable": "Copia {{name}}",
+    "connections": "Collegamenti",
+    "thenTarget": "Se vera, vai a",
+    "elseTarget": "Se falsa, vai a",
+    "nextTarget": "Passaggio successivo",
+    "endStop": "Fine (fermati qui)",
+    "selectStep": "Seleziona un passaggio",
+    "removeConfirmDescription": "Verrà rimosso dal flusso di lavoro. Puoi ancora annullare prima di salvare."
   },
   "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+    "channelId": "ID canale",
+    "channelName": "Nome del canale",
+    "userId": "ID utente",
+    "userName": "Nome utente",
+    "roleId": "ID ruolo",
+    "roleName": "Nome del ruolo",
+    "messageContent": "Contenuto del messaggio",
+    "memberCount": "Numero di membri"
   },
   "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
+    "equals": "Uguale a",
+    "notEquals": "Diverso da",
+    "contains": "Contiene",
+    "notContains": "Non contiene",
+    "startsWith": "Inizia con",
+    "endsWith": "Finisce con",
+    "greaterThan": "Maggiore di",
+    "lessThan": "Minore di",
+    "hasRole": "Ha il ruolo",
+    "notHasRole": "Non ha il ruolo",
+    "inList": "Nell'elenco",
+    "notInList": "Non nell'elenco"
   },
   "operatorShort": {
     "equals": "=",
     "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
+    "contains": "contiene",
+    "notContains": "non contiene",
+    "startsWith": "inizia con",
+    "endsWith": "finisce con",
     "greaterThan": ">",
     "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
+    "hasRole": "ha il ruolo",
+    "notHasRole": "non ha il ruolo",
     "inList": "in",
-    "notInList": "not in"
+    "notInList": "non in"
   },
   "nodes": {
     "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
+    "action": "Azione {{index}}",
+    "condition": "Condizione",
+    "delay": "Ritardo",
+    "selectTrigger": "Seleziona trigger",
+    "selectAction": "Seleziona azione",
+    "ifField": "Se {{field}}",
+    "configureCondition": "Configura condizione",
+    "delayLabel": "Ritardo",
+    "wait": "Attendi {{duration}}",
+    "nextStep": "Passaggio successivo",
+    "yesThen": "Sì (allora)",
+    "noElse": "No (altrimenti)",
+    "unconfigured": "Non configurato",
     "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
+    "ariaAction": "Azione {{index}}: {{label}}",
+    "ariaCondition": "Condizione: {{label}}",
+    "ariaDelay": "Ritardo: {{label}}",
+    "branchYes": "Sì",
+    "branchNo": "No",
+    "hasError": "Contiene un errore",
+    "hasWarning": "Contiene un avviso",
+    "activeFilters_one": "{{count}} filtro attivo",
+    "activeFilters_other": "{{count}} filtri attivi",
+    "activeFilters_many": "{{count}} di filtri attivi"
   },
   "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
+    "never": "Mai",
     "duplicate": "Duplica",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
+    "select": "Seleziona",
+    "steps": "+{{count}} passaggi",
+    "selectRule": "Seleziona {{name}}",
+    "enableRuleNamed": "Abilita {{name}}",
+    "disableRuleNamed": "Disabilita {{name}}",
+    "misconfiguredBadge": "Incompleta",
+    "misconfiguredHint": "A un'azione manca un'impostazione obbligatoria, quindi questa regola non può essere eseguita. Aprila per completare la configurazione."
   },
   "actionPreview": {
     "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
+    "roleId": "ID ruolo: {{id}}...",
+    "webhookConfigured": "Webhook configurato",
+    "channelConfigured": "Canale configurato"
   },
   "validation": {
     "noEntryStep": "Collega il trigger a un passaggio — questo flusso di lavoro non ha un punto di partenza",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+    "nameRequired": "Il nome della regola è obbligatorio",
+    "noEventType": "Nessun tipo di evento selezionato",
+    "atLeastOneAction": "Deve essere configurata almeno un'azione",
+    "actionLabel": "Azione {{index}}",
+    "actionStepLabel": "Azione \"{{id}}\"",
+    "conditionValueEmpty": "Condizione \"{{id}}\": il valore è vuoto",
+    "conditionNoBranches": "Condizione \"{{id}}\": nessun ramo collegato",
+    "delayOutOfRange": "Ritardo \"{{id}}\": deve essere di 1–300 secondi",
+    "delayNotConnected": "Ritardo \"{{id}}\": non collegato a un passaggio successivo",
+    "stepUnreachable": "Il passaggio \"{{id}}\" non è raggiungibile dal trigger",
+    "noActionType": "{{label}}: nessun tipo di azione selezionato",
+    "fieldRequired": "{{label}}: il campo {{field}} è obbligatorio"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "Impossibile collegare: creerebbe un ciclo"
+    },
+    "status": {
+      "ready": "Pronto",
+      "notConfigured": "Non configurato"
+    }
+  },
+  "eventTypes": {
+    "memberJoin": {
+      "label": "Ingresso di un membro",
+      "description": "Quando un nuovo membro entra nel server"
+    },
+    "memberLeave": {
+      "label": "Uscita di un membro",
+      "description": "Quando un membro esce dal server"
+    },
+    "memberBanned": {
+      "label": "Membro bannato",
+      "description": "Quando un membro viene bannato"
+    },
+    "memberUnbanned": {
+      "label": "Ban revocato",
+      "description": "Quando il ban di un membro viene revocato"
+    },
+    "messageDeleted": {
+      "label": "Messaggio eliminato",
+      "description": "Quando un messaggio viene eliminato"
+    },
+    "roleAdded": {
+      "label": "Ruolo aggiunto",
+      "description": "Quando un ruolo viene aggiunto a un membro"
+    },
+    "roleRemoved": {
+      "label": "Ruolo rimosso",
+      "description": "Quando un ruolo viene rimosso da un membro"
+    },
+    "channelCreated": {
+      "label": "Canale creato",
+      "description": "Quando viene creato un nuovo canale"
+    },
+    "channelDeleted": {
+      "label": "Canale eliminato",
+      "description": "Quando un canale viene eliminato"
+    },
+    "voiceJoin": {
+      "label": "Ingresso in vocale",
+      "description": "Quando un membro entra in un canale vocale"
+    },
+    "voiceLeave": {
+      "label": "Uscita dal vocale",
+      "description": "Quando un membro esce da un canale vocale"
+    },
+    "messageCreated": {
+      "label": "Messaggio inviato",
+      "description": "Quando viene inviato un messaggio in un canale"
+    },
+    "reactionAdded": {
+      "label": "Reazione aggiunta",
+      "description": "Quando una reazione viene aggiunta a un messaggio"
+    },
+    "reactionRemoved": {
+      "label": "Reazione rimossa",
+      "description": "Quando una reazione viene rimossa da un messaggio"
+    },
+    "nicknameChanged": {
+      "label": "Nickname modificato",
+      "description": "Quando il nickname di un membro viene modificato"
+    },
+    "memberTimeout": {
+      "label": "Membro in timeout",
+      "description": "Quando un membro viene messo in timeout"
+    },
+    "threadCreated": {
+      "label": "Thread creato",
+      "description": "Quando viene creato un nuovo thread"
+    },
+    "boostStart": {
+      "label": "Inizio del boost",
+      "description": "Quando un membro inizia a boostare il server"
+    },
+    "boostEnd": {
+      "label": "Fine del boost",
+      "description": "Quando un membro smette di boostare il server"
+    }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Invia messaggio",
+      "description": "Invia un messaggio in un canale"
+    },
+    "sendEmbed": {
+      "label": "Invia embed",
+      "description": "Invia un embed in un canale"
+    },
+    "sendDM": {
+      "label": "Invia DM",
+      "description": "Invia un messaggio diretto all'utente"
+    },
+    "addRole": {
+      "label": "Aggiungi ruolo",
+      "description": "Aggiungi un ruolo al membro"
+    },
+    "removeRole": {
+      "label": "Rimuovi ruolo",
+      "description": "Rimuovi un ruolo dal membro"
+    },
+    "logToChannel": {
+      "label": "Registra in un canale",
+      "description": "Registra i dettagli dell'evento in un canale"
+    },
+    "sendWebhook": {
+      "label": "Invia webhook",
+      "description": "Invia una richiesta HTTP a un URL esterno"
+    },
+    "setNickname": {
+      "label": "Imposta nickname",
+      "description": "Imposta il nickname del membro"
+    },
+    "createThread": {
+      "label": "Crea thread",
+      "description": "Crea un nuovo thread nel canale"
+    },
+    "addReaction": {
+      "label": "Aggiungi reazione",
+      "description": "Aggiungi una reazione al messaggio che ha attivato la regola"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Canale"
+    },
+    "sendMessage_message": {
+      "label": "Messaggio",
+      "placeholder": "Usa {user}, {channel}, ecc."
+    },
+    "sendEmbed_channelId": {
+      "label": "Canale"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Titolo dell'embed",
+      "placeholder": "Titolo dell'embed..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Descrizione dell'embed",
+      "placeholder": "Descrizione dell'embed... supporta {user}, {channel}, ecc."
+    },
+    "sendEmbed_embed_color": {
+      "label": "Colore dell'embed"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Piè di pagina dell'embed",
+      "placeholder": "Testo del piè di pagina..."
+    },
+    "sendDM_message": {
+      "label": "Messaggio",
+      "placeholder": "Messaggio del DM... supporta {user}, {guild}, ecc."
+    },
+    "addRole_roleId": {
+      "label": "Ruolo"
+    },
+    "removeRole_roleId": {
+      "label": "Ruolo"
+    },
+    "logToChannel_channelId": {
+      "label": "Canale"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "URL del webhook"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "Metodo HTTP"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Intestazioni (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Modello del corpo",
+      "placeholder": "Corpo JSON... supporta {user}, {channel}, ecc."
+    },
+    "setNickname_nickname": {
+      "label": "Nickname",
+      "placeholder": "Nuovo nickname... supporta {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "Canale"
+    },
+    "createThread_threadName": {
+      "label": "Nome del thread",
+      "placeholder": "Nome del thread... supporta {user.name}, ecc."
+    },
+    "addReaction_emoji": {
+      "label": "Emoji",
+      "placeholder": "Emoji Unicode o ID di un'emoji personalizzata"
+    }
+  },
+  "templateVariables": {
+    "user": "Menzione dell'utente (ad es. @Utente)",
+    "user_name": "Nome utente",
+    "user_tag": "Tag dell'utente (ad es. Utente#0001)",
+    "user_id": "ID utente",
+    "channel": "Menzione del canale",
+    "channel_name": "Nome del canale",
+    "channel_id": "ID canale",
+    "role": "Menzione del ruolo",
+    "role_name": "Nome del ruolo",
+    "role_id": "ID ruolo",
+    "guild": "Nome del server",
+    "guild_memberCount": "Numero di membri del server",
+    "timestamp": "Data e ora attuali",
+    "message_content": "Contenuto del messaggio",
+    "message_id": "ID messaggio",
+    "message_url": "URL del messaggio",
+    "emoji": "Emoji (Unicode o personalizzata)",
+    "emoji_name": "Nome dell'emoji",
+    "ban_reason": "Motivo del ban",
+    "old_nickname": "Nickname precedente",
+    "new_nickname": "Nuovo nickname",
+    "boost_since": "Data e ora di inizio del boost",
+    "timeout_until": "Data e ora di fine del timeout",
+    "voice_channel": "Menzione del canale vocale",
+    "voice_channel_name": "Nome del canale vocale",
+    "thread_name": "Nome del thread",
+    "thread_id": "ID thread"
   }
 }

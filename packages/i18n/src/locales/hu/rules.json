@@ -14,10 +14,6 @@
     "paneMenuLabel": "Vászon műveletei",
     "edgeMenuLabel": "Kapcsolat műveletei"
   },
-  "breadcrumb": {
-    "guild": "Szerver",
-    "automation": "Automatizálás"
-  },
   "title": "Automatizálási szabályok",
   "subtitle": "Konfiguráljon eseményvezérelt triggereket és automatizált válaszokat a szervere számára.",
   "createRule": "Szabály létrehozása",
@@ -45,6 +41,7 @@
   "bulk": {
     "selected": "{{count}} szabály kiválasztva",
     "selected_other": "{{count}} szabály kiválasztva",
+    "selected_one": "{{count}} szabály kiválasztva",
     "enable": "Engedélyezés",
     "disable": "Letiltás",
     "delete": "Törlés",
@@ -52,8 +49,7 @@
   },
   "empty": {
     "title": "Kezdjen az automatizálással",
-    "description": "Válasszon sablont a gyors kezdéshez, vagy hozzon létre egy szabályt nulláról.",
-    "createFromScratch": "Létrehozás nulláról"
+    "description": "Válasszon sablont a gyors kezdéshez, vagy hozzon létre egy szabályt nulláról."
   },
   "noResults": {
     "title": "Nincs egyező szabály",
@@ -72,15 +68,16 @@
     "banLoggerDesc": "Kitiltási események naplózása egy moderációs csatornára",
     "autoThread": "Automatikus szál",
     "autoThreadDesc": "Automatikusan hozzon létre egy szálat, amikor üzenetet küldenek",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "Üdvözlő üzenet",
+    "welcomeMessageDefault": "Üdv a szerveren, {user}! Örülünk, hogy itt vagy.",
+    "autoRoleName": "Automatikus szerep",
+    "logDeletedName": "Törölt üzenetek naplózása",
+    "boostThankYouName": "Köszönet a boostért",
+    "boostThankYouDefault": "Köszönjük, hogy boostolod a szervert ({guild}), {user}! Fantasztikus vagy!",
+    "banLoggerName": "Kitiltás-naplózó",
+    "autoThreadName": "Automatikus szál",
+    "autoThreadDefault": "Beszélgetés: {user.name}",
+    "browse": "Sablonok böngészése"
   },
   "deleteDialog": {
     "title": "Szabály törlése",
@@ -91,6 +88,7 @@
     "title": "Kiválasztott szabályok törlése",
     "description": "Biztosan törölni szeretné {{count}} szabályt? Ez a művelet nem vonható vissza.",
     "description_other": "Biztosan törölni szeretné {{count}} szabályt? Ez a művelet nem vonható vissza.",
+    "description_one": "Biztosan törölni szeretné {{count}} szabályt? Ez a művelet nem vonható vissza.",
     "confirm": "Összes törlése"
   },
   "toast": {
@@ -108,27 +106,17 @@
     "bulkDeleted": "{{count}} szabály törölve",
     "bulkDeleteFailed": "A szabályok törlése sikertelen",
     "updated": "Szabály frissítve",
-    "created": "Szabály létrehozva"
+    "created": "Szabály létrehozva",
+    "ruleRestored": "Szabály visszaállítva"
   },
   "form": {
-    "ruleName": "Szabály neve",
-    "ruleNamePlaceholder": "A szabályom...",
     "eventType": "Esemény típusa",
-    "selectEvent": "Esemény kiválasztása...",
-    "priority": "Prioritás",
     "actions": "Műveletek",
-    "addAction": "+ Művelet hozzáadása",
     "enabled": "Engedélyezett",
-    "editRule": "Szabály szerkesztése",
-    "createRule": "Szabály létrehozása",
-    "workflowView": "Munkafolyamat nézet",
-    "draftRestored": "Piszkozat visszaállítva az előző munkamenetből.",
-    "dismiss": "Elvetés",
     "atLeastOneAction": "Legalább egy műveletet kell konfigurálni típussal.",
     "saving": "Mentés...",
     "update": "Szabály frissítése",
-    "create": "Szabály létrehozása",
-    "cancel": "Mégse"
+    "create": "Szabály létrehozása"
   },
   "conditions": {
     "title": "Feltételek",
@@ -139,17 +127,13 @@
     "addRole": "Szerep hozzáadása...",
     "excludeChannel": "Csatorna kizárása...",
     "excludeRole": "Szerep kizárása...",
-    "userId": "Felhasználó azonosítója...",
     "addConditions": "Adjon hozzá feltételeket a szabály indítási szűréséhez",
     "active": "aktív",
     "description": "Ha beállítva, ez a szabály csak akkor indul el, ha az esemény megfelel az összes belefoglalási szűrőnek, és egyetlen kizárási szűrőnek sem.",
     "include": "Belefoglalás (fehérlista)",
     "exclude": "Kizárás (feketelista)",
     "clearAll": "Összes feltétel törlése",
-    "removeItem": "{{label}} eltávolítása",
     "collapse": "Feltételek összecsukása",
-    "userIdInvalid": "Adjon meg érvényes Discord felhasználói azonosítót (17–20 számjegy)",
-    "addUserId": "Felhasználói azonosító hozzáadása",
     "includeChannels": "Csak ezekben a csatornákban",
     "includeRoles": "Csak az ilyen szerepkörű tagok",
     "includeUsers": "Csak ezek a tagok",
@@ -157,189 +141,415 @@
     "excludeRoles": "Soha az ilyen szerepkörű tagok",
     "excludeUsers": "Soha ezek a tagok",
     "unsupportedWarning": "Ez az eseményindító nem tudja kiértékelni ezeket a szűrőket ({{filters}}), ezért a szabály soha nem fut le, amíg be vannak állítva.",
-    "removeUnsupported": "Nem alkalmazható szűrők eltávolítása"
+    "removeUnsupported": "Nem alkalmazható szűrők eltávolítása",
+    "addMember": "Tag hozzáadása...",
+    "memberSearchHint": "Írjon be egy nevet a tagok kereséséhez"
   },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "Nem lehet kapcsolni: ciklust hozna létre"
-    },
-    "labels": {
-      "rules": "Szabályok",
-      "field": "Mező",
-      "operator": "Operátor",
-      "value": "Érték"
-    },
-    "status": {
-      "ready": "Kész",
-      "notConfigured": "Nincs konfigurálva"
-    },
+  "editor": {
+    "backToRules": "Szabályok",
+    "ruleNamePlaceholder": "Szabály neve...",
+    "priorityTooltip": "Prioritás (0–100)",
+    "addAction": "Művelet",
+    "addCondition": "Feltétel",
+    "addDelay": "Késleltetés",
+    "genericError": "Hiba történt",
+    "canvasLabel": "A munkafolyamat-szerkesztő vászna. A lépések összekötéséhez húzza a csomópontok csatlakozópontjait.",
+    "fitToView": "Illesztés a nézethez",
+    "disconnectHint": "Összekötés: húzza a csatlakozópontokat. Bontás: kattintson egy vonalra + Del",
     "shortcuts": {
       "close": "Bezárás",
       "save": "Mentés",
       "removeNode": "Csomópont eltávolítása",
       "addAction": "Művelet hozzáadása",
       "fitView": "Nézet illesztése"
-    }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "Illesztés a nézethez",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
     },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
+    "issues_one": "{{count}} probléma",
+    "issues_other": "{{count}} probléma",
+    "draftRestored": "Piszkozat visszaállítva egy korábbi munkamenetből",
+    "discardDraftAction": "Piszkozat elvetése",
     "discardChangesTitle": "Elveti a nem mentett módosításokat?",
     "discardChangesDescription": "Ez a szabály nem mentett módosításokat tartalmaz. A szerkesztő bezárásával elvesznek.",
     "discardChanges": "Módosítások elvetése",
-    "draftRestored": "Piszkozat visszaállítva egy korábbi munkamenetből",
-    "discardDraftAction": "Piszkozat elvetése",
-    "discardTitle": "Elveti a módosításokat?",
-    "discardDescription": "Nem mentett módosításai vannak. A piszkozat helyben mentve marad, de elhagyja a szerkesztőt.",
-    "discardConfirm": "Elvetés és bezárás"
+    "issuesErrorHint": "A szabály mentéséhez előbb ezeket ki kell javítani. Válasszon ki egyet, hogy odaugorjon.",
+    "issuesWarningHint": "Ezek nem akadályozzák a mentést, de lehet, hogy a szabály nem a várt módon fog működni.",
+    "saveBlocked_one": "Nem menthető: előbb {{count}} problémát ki kell javítani",
+    "saveBlocked_other": "Nem menthető: előbb {{count}} problémát ki kell javítani",
+    "zoomIn": "Nagyítás",
+    "zoomOut": "Kicsinyítés",
+    "miniMap": "A munkafolyamat kis térképe",
+    "nodeHint": "Lépés kiválasztásához nyomja meg az Enter vagy a Szóköz billentyűt. Ezután a nyílbillentyűk mozgatják, a Delete eltávolítja, az Escape pedig megszakítja a műveletet.",
+    "edgeHint": "Kapcsolat kiválasztásához nyomja meg az Enter vagy a Szóköz billentyűt. Ezután a Delete eltávolítja, az Escape pedig megszakítja a műveletet."
   },
   "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
+    "trigger": "Eseményindító beállításai",
+    "condition": "Feltétel",
+    "delay": "Késleltetés",
+    "actionStep": "Műveleti lépés",
+    "action": "{{index}}. művelet",
+    "settings": "Beállítások",
+    "filters": "Szűrők",
+    "vars": "Vált.",
+    "variables": "Változók",
+    "eventType": "Esemény típusa",
+    "selectEvent": "Esemény kiválasztása...",
+    "searchEvent": "Események keresése...",
+    "noEventResults": "Nem található esemény",
+    "search": "Keresés...",
+    "noResults": "Nincs találat",
+    "actionType": "Művelet típusa",
+    "selectAction": "Művelet kiválasztása...",
     "moveUp": "Mozgatás felfelé",
     "moveDown": "Mozgatás lefelé",
     "removeAction": "Művelet eltávolítása",
     "removeStep": "Lépés eltávolítása",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+    "removeCondition": "Feltétel eltávolítása",
+    "removeDelay": "Késleltetés eltávolítása",
+    "stepNotFound": "A lépés nem található",
+    "field": "Mező",
+    "selectField": "Mező kiválasztása...",
+    "operator": "Operátor",
+    "selectOperator": "Operátor kiválasztása...",
+    "value": "Érték",
+    "valuePlaceholder": "Összehasonlítandó érték...",
+    "commaSeparated": "Vesszővel elválasztott értékek",
+    "yesBranchLabel": "Az Igen ág →",
+    "yesBranchDesc": " akkor folytatódik, ha a feltétel igaz",
+    "noBranchLabel": "A Nem ág →",
+    "noBranchDesc": " akkor folytatódik, ha a feltétel hamis",
+    "delaySeconds": "Késleltetés (másodperc)",
+    "delayRange": "1–300 másodperc (legfeljebb 5 perc)",
+    "noVariables": "Az elérhető változók megtekintéséhez először válasszon eseménytípust.",
+    "variablesHint": "Kattintson egy változóra a másolásához. Üzenet- és szövegmezőkben használható.",
+    "copied": "Másolva!",
+    "copyVariable": "{{name}} másolása",
+    "connections": "Kapcsolatok",
+    "thenTarget": "Ha igaz, ugrás ide",
+    "elseTarget": "Ha hamis, ugrás ide",
+    "nextTarget": "Következő lépés",
+    "endStop": "Vége (itt megáll)",
+    "selectStep": "Válasszon lépést",
+    "removeConfirmDescription": "Ez kikerül a munkafolyamatból. Mentés előtt még visszavonhatja."
   },
   "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+    "channelId": "Csatorna azonosítója",
+    "channelName": "Csatorna neve",
+    "userId": "Felhasználó azonosítója",
+    "userName": "Felhasználó neve",
+    "roleId": "Szerep azonosítója",
+    "roleName": "Szerep neve",
+    "messageContent": "Üzenet tartalma",
+    "memberCount": "Taglétszám"
   },
   "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
+    "equals": "Egyenlő",
+    "notEquals": "Nem egyenlő",
+    "contains": "Tartalmazza",
+    "notContains": "Nem tartalmazza",
+    "startsWith": "Ezzel kezdődik",
+    "endsWith": "Erre végződik",
+    "greaterThan": "Nagyobb, mint",
+    "lessThan": "Kisebb, mint",
+    "hasRole": "Van ilyen szerepe",
+    "notHasRole": "Nincs ilyen szerepe",
+    "inList": "Szerepel a listában",
+    "notInList": "Nem szerepel a listában"
   },
   "operatorShort": {
     "equals": "=",
     "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
+    "contains": "tartalmazza",
+    "notContains": "nem tartalmazza",
+    "startsWith": "eleje",
+    "endsWith": "vége",
     "greaterThan": ">",
     "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
+    "hasRole": "van szerepe",
+    "notHasRole": "nincs szerepe",
+    "inList": "listában",
+    "notInList": "nincs listában"
   },
   "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
+    "trigger": "Eseményindító",
+    "action": "{{index}}. művelet",
+    "condition": "Feltétel",
+    "delay": "Késleltetés",
+    "selectTrigger": "Eseményindító kiválasztása",
+    "selectAction": "Művelet kiválasztása",
+    "ifField": "Ha {{field}}",
+    "configureCondition": "Feltétel beállítása",
+    "delayLabel": "Késleltetés",
+    "wait": "Várakozás: {{duration}}",
+    "nextStep": "Következő lépés",
+    "yesThen": "Igen (akkor)",
+    "noElse": "Nem (különben)",
+    "unconfigured": "Nincs konfigurálva",
+    "ariaTrigger": "Eseményindító: {{label}}",
+    "ariaAction": "{{index}}. művelet: {{label}}",
+    "ariaCondition": "Feltétel: {{label}}",
+    "ariaDelay": "Késleltetés: {{label}}",
+    "branchYes": "Igen",
+    "branchNo": "Nem",
+    "hasError": "Hibát tartalmaz",
+    "hasWarning": "Figyelmeztetést tartalmaz",
+    "activeFilters_one": "{{count}} aktív szűrő",
+    "activeFilters_other": "{{count}} aktív szűrő"
   },
   "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
+    "never": "Soha",
     "duplicate": "Duplikálás",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
+    "select": "Kiválasztás",
+    "steps": "+{{count}} lépés",
+    "selectRule": "{{name}} kiválasztása",
+    "enableRuleNamed": "{{name}} engedélyezése",
+    "disableRuleNamed": "{{name}} letiltása",
+    "misconfiguredBadge": "Hiányos",
+    "misconfiguredHint": "Az egyik műveletből hiányzik egy kötelező beállítás, ezért ez a szabály nem tud lefutni. Nyissa meg a beállítás befejezéséhez."
   },
   "actionPreview": {
     "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
+    "roleId": "Szerep azonosítója: {{id}}...",
+    "webhookConfigured": "Webhook beállítva",
+    "channelConfigured": "Csatorna beállítva"
   },
   "validation": {
     "noEntryStep": "Kösse az eseményindítót egy lépéshez — ennek a munkafolyamatnak nincs kezdőpontja",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+    "nameRequired": "A szabály nevét kötelező megadni",
+    "noEventType": "Nincs kiválasztva eseménytípus",
+    "atLeastOneAction": "Legalább egy műveletet be kell állítani",
+    "actionLabel": "{{index}}. művelet",
+    "actionStepLabel": "Művelet (\"{{id}}\")",
+    "conditionValueEmpty": "Feltétel (\"{{id}}\"): az érték üres",
+    "conditionNoBranches": "Feltétel (\"{{id}}\"): nincs csatlakoztatott ág",
+    "delayOutOfRange": "Késleltetés (\"{{id}}\"): 1–300 másodperc lehet",
+    "delayNotConnected": "Késleltetés (\"{{id}}\"): nincs következő lépéshez kötve",
+    "stepUnreachable": "Lépés (\"{{id}}\"): nem érhető el az eseményindítótól",
+    "noActionType": "{{label}}: nincs kiválasztva művelettípus",
+    "fieldRequired": "{{label}}: hiányzó kötelező mező: {{field}}"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "Nem lehet kapcsolni: ciklust hozna létre"
+    },
+    "status": {
+      "ready": "Kész",
+      "notConfigured": "Nincs konfigurálva"
+    }
+  },
+  "eventTypes": {
+    "memberJoin": {
+      "label": "Tag csatlakozása",
+      "description": "Amikor új tag csatlakozik a szerverhez"
+    },
+    "memberLeave": {
+      "label": "Tag távozása",
+      "description": "Amikor egy tag elhagyja a szervert"
+    },
+    "memberBanned": {
+      "label": "Tag kitiltása",
+      "description": "Amikor egy tagot kitiltanak"
+    },
+    "memberUnbanned": {
+      "label": "Kitiltás feloldása",
+      "description": "Amikor feloldják egy tag kitiltását"
+    },
+    "messageDeleted": {
+      "label": "Üzenet törlése",
+      "description": "Amikor törölnek egy üzenetet"
+    },
+    "roleAdded": {
+      "label": "Szerep hozzáadása",
+      "description": "Amikor egy tag szerepet kap"
+    },
+    "roleRemoved": {
+      "label": "Szerep eltávolítása",
+      "description": "Amikor eltávolítják egy tag szerepét"
+    },
+    "channelCreated": {
+      "label": "Csatorna létrehozása",
+      "description": "Amikor új csatorna jön létre"
+    },
+    "channelDeleted": {
+      "label": "Csatorna törlése",
+      "description": "Amikor törölnek egy csatornát"
+    },
+    "voiceJoin": {
+      "label": "Belépés hangcsatornára",
+      "description": "Amikor egy tag belép egy hangcsatornára"
+    },
+    "voiceLeave": {
+      "label": "Kilépés hangcsatornáról",
+      "description": "Amikor egy tag kilép egy hangcsatornáról"
+    },
+    "messageCreated": {
+      "label": "Üzenet küldése",
+      "description": "Amikor üzenetet küldenek egy csatornára"
+    },
+    "reactionAdded": {
+      "label": "Reakció hozzáadása",
+      "description": "Amikor reakciót adnak egy üzenethez"
+    },
+    "reactionRemoved": {
+      "label": "Reakció eltávolítása",
+      "description": "Amikor eltávolítanak egy reakciót egy üzenetről"
+    },
+    "nicknameChanged": {
+      "label": "Becenév módosítása",
+      "description": "Amikor megváltozik egy tag beceneve"
+    },
+    "memberTimeout": {
+      "label": "Tag timeoutja",
+      "description": "Amikor egy tag timeoutot kap"
+    },
+    "threadCreated": {
+      "label": "Szál létrehozása",
+      "description": "Amikor új szál jön létre"
+    },
+    "boostStart": {
+      "label": "Boost kezdete",
+      "description": "Amikor egy tag elkezdi boostolni a szervert"
+    },
+    "boostEnd": {
+      "label": "Boost vége",
+      "description": "Amikor egy tag abbahagyja a szerver boostolását"
+    }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Üzenet küldése",
+      "description": "Üzenet küldése egy csatornára"
+    },
+    "sendEmbed": {
+      "label": "Embed küldése",
+      "description": "Embed küldése egy csatornára"
+    },
+    "sendDM": {
+      "label": "DM küldése",
+      "description": "Közvetlen üzenet küldése a felhasználónak"
+    },
+    "addRole": {
+      "label": "Szerep hozzáadása",
+      "description": "Szerep hozzáadása a taghoz"
+    },
+    "removeRole": {
+      "label": "Szerep eltávolítása",
+      "description": "Szerep eltávolítása a tagtól"
+    },
+    "logToChannel": {
+      "label": "Naplózás csatornára",
+      "description": "Az esemény részleteinek naplózása egy csatornára"
+    },
+    "sendWebhook": {
+      "label": "Webhook küldése",
+      "description": "HTTP-kérés küldése egy külső URL-re"
+    },
+    "setNickname": {
+      "label": "Becenév beállítása",
+      "description": "A tag becenevének beállítása"
+    },
+    "createThread": {
+      "label": "Szál létrehozása",
+      "description": "Új szál létrehozása a csatornában"
+    },
+    "addReaction": {
+      "label": "Reakció hozzáadása",
+      "description": "Reakció hozzáadása a szabályt elindító üzenethez"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Csatorna"
+    },
+    "sendMessage_message": {
+      "label": "Üzenet",
+      "placeholder": "Használható: {user}, {channel} stb."
+    },
+    "sendEmbed_channelId": {
+      "label": "Csatorna"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Embed címe",
+      "placeholder": "Embed címe..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Embed leírása",
+      "placeholder": "Embed leírása... használható: {user}, {channel} stb."
+    },
+    "sendEmbed_embed_color": {
+      "label": "Embed színe"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Embed lábléce",
+      "placeholder": "Lábléc szövege..."
+    },
+    "sendDM_message": {
+      "label": "Üzenet",
+      "placeholder": "DM szövege... használható: {user}, {guild} stb."
+    },
+    "addRole_roleId": {
+      "label": "Szerep"
+    },
+    "removeRole_roleId": {
+      "label": "Szerep"
+    },
+    "logToChannel_channelId": {
+      "label": "Csatorna"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "Webhook URL-je"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "HTTP-metódus"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Fejlécek (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Törzs sablonja",
+      "placeholder": "JSON-törzs... használható: {user}, {channel} stb."
+    },
+    "setNickname_nickname": {
+      "label": "Becenév",
+      "placeholder": "Új becenév... használható: {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "Csatorna"
+    },
+    "createThread_threadName": {
+      "label": "Szál neve",
+      "placeholder": "Szál neve... használható: {user.name} stb."
+    },
+    "addReaction_emoji": {
+      "label": "Emoji",
+      "placeholder": "Unicode emoji vagy egyéni emoji azonosítója"
+    }
+  },
+  "templateVariables": {
+    "user": "Felhasználó megemlítése (pl. @Felhasználó)",
+    "user_name": "Felhasználónév",
+    "user_tag": "Felhasználó címkéje (pl. Felhasználó#0001)",
+    "user_id": "Felhasználó azonosítója",
+    "channel": "Csatorna megemlítése",
+    "channel_name": "Csatorna neve",
+    "channel_id": "Csatorna azonosítója",
+    "role": "Szerep megemlítése",
+    "role_name": "Szerep neve",
+    "role_id": "Szerep azonosítója",
+    "guild": "Szerver neve",
+    "guild_memberCount": "Szerver taglétszáma",
+    "timestamp": "Aktuális dátum és idő",
+    "message_content": "Üzenet tartalma",
+    "message_id": "Üzenet azonosítója",
+    "message_url": "Üzenet URL-je",
+    "emoji": "Emoji (Unicode vagy egyéni)",
+    "emoji_name": "Emoji neve",
+    "ban_reason": "Kitiltás oka",
+    "old_nickname": "Előző becenév",
+    "new_nickname": "Új becenév",
+    "boost_since": "Boost kezdetének időpontja",
+    "timeout_until": "Timeout lejáratának időpontja",
+    "voice_channel": "Hangcsatorna megemlítése",
+    "voice_channel_name": "Hangcsatorna neve",
+    "thread_name": "Szál neve",
+    "thread_id": "Szál azonosítója"
   }
 }

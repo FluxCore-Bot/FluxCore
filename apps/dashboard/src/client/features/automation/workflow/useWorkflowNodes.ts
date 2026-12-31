@@ -191,7 +191,7 @@ function buildStepNodes(
         operator: step.condition.operator,
         value: step.condition.value,
         label: step.condition.field
-          ? t("nodes.ifField", { field: step.condition.field })
+          ? t("nodes.ifField", { field: makeAutomationLabels(t, input.constants).conditionField(step.condition.field) })
           : t("nodes.configureCondition"),
         validationState: getNodeValidationState(nodeId, validationIssues),
       };
@@ -263,7 +263,7 @@ function buildStepNodes(
         operator: step.condition.operator,
         value: step.condition.value,
         label: step.condition.field
-          ? t("nodes.ifField", { field: step.condition.field })
+          ? t("nodes.ifField", { field: makeAutomationLabels(t, input.constants).conditionField(step.condition.field) })
           : t("nodes.configureCondition"),
         validationState: getNodeValidationState(nodeId, validationIssues),
       };

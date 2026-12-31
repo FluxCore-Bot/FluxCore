@@ -14,10 +14,6 @@
     "paneMenuLabel": "Akce plátna",
     "edgeMenuLabel": "Akce spojení"
   },
-  "breadcrumb": {
-    "guild": "Server",
-    "automation": "Automatizace"
-  },
   "title": "Pravidla automatizace",
   "subtitle": "Nakonfigurujte spouštěče řízené událostmi a automatizované odpovědi pro váš server.",
   "createRule": "Vytvořit pravidlo",
@@ -45,6 +41,9 @@
   "bulk": {
     "selected": "{{count}} pravidlo vybráno",
     "selected_other": "{{count}} pravidel vybráno",
+    "selected_one": "{{count}} pravidlo vybráno",
+    "selected_few": "{{count}} pravidla vybrána",
+    "selected_many": "{{count}} pravidla vybráno",
     "enable": "Povolit",
     "disable": "Zakázat",
     "delete": "Smazat",
@@ -52,8 +51,7 @@
   },
   "empty": {
     "title": "Začněte s automatizací",
-    "description": "Vyberte šablonu pro rychlý start nebo vytvořte pravidlo od základu.",
-    "createFromScratch": "Vytvořit od základu"
+    "description": "Vyberte šablonu pro rychlý start nebo vytvořte pravidlo od základu."
   },
   "noResults": {
     "title": "Žádná odpovídající pravidla",
@@ -72,15 +70,16 @@
     "banLoggerDesc": "Zaznamenat ban události do kanálu moderace",
     "autoThread": "Automatické vlákno",
     "autoThreadDesc": "Automaticky vytvořit vlákno při odeslání zprávy",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "Uvítací zpráva",
+    "welcomeMessageDefault": "Vítej na serveru, {user}! Jsme rádi, že jsi tady s námi.",
+    "autoRoleName": "Automatická role",
+    "logDeletedName": "Záznam smazaných zpráv",
+    "boostThankYouName": "Poděkování za boost",
+    "boostThankYouDefault": "Děkujeme za boost serveru {guild}, {user}! Jsi super!",
+    "banLoggerName": "Logger banů",
+    "autoThreadName": "Automatické vlákno",
+    "autoThreadDefault": "Diskuze: {user.name}",
+    "browse": "Procházet šablony"
   },
   "deleteDialog": {
     "title": "Smazat pravidlo",
@@ -91,6 +90,9 @@
     "title": "Smazat vybraná pravidla",
     "description": "Opravdu chcete smazat {{count}} pravidlo? Tuto akci nelze vrátit zpět.",
     "description_other": "Opravdu chcete smazat {{count}} pravidel? Tuto akci nelze vrátit zpět.",
+    "description_one": "Opravdu chcete smazat {{count}} pravidlo? Tuto akci nelze vrátit zpět.",
+    "description_few": "Opravdu chcete smazat {{count}} pravidla? Tuto akci nelze vrátit zpět.",
+    "description_many": "Opravdu chcete smazat {{count}} pravidla? Tuto akci nelze vrátit zpět.",
     "confirm": "Smazat vše"
   },
   "toast": {
@@ -108,27 +110,17 @@
     "bulkDeleted": "{{count}} pravidel smazáno",
     "bulkDeleteFailed": "Smazání pravidel se nezdařilo",
     "updated": "Pravidlo aktualizováno",
-    "created": "Pravidlo vytvořeno"
+    "created": "Pravidlo vytvořeno",
+    "ruleRestored": "Pravidlo obnoveno"
   },
   "form": {
-    "ruleName": "Název pravidla",
-    "ruleNamePlaceholder": "Moje pravidlo...",
     "eventType": "Typ události",
-    "selectEvent": "Vybrat událost...",
-    "priority": "Priorita",
     "actions": "Akce",
-    "addAction": "+ Přidat akci",
     "enabled": "Povoleno",
-    "editRule": "Upravit pravidlo",
-    "createRule": "Vytvořit pravidlo",
-    "workflowView": "Zobrazení pracovního postupu",
-    "draftRestored": "Koncept obnoven z předchozí relace.",
-    "dismiss": "Zavřít",
     "atLeastOneAction": "Musí být nakonfigurována alespoň jedna akce s typem.",
     "saving": "Ukládání...",
     "update": "Aktualizovat pravidlo",
-    "create": "Vytvořit pravidlo",
-    "cancel": "Zrušit"
+    "create": "Vytvořit pravidlo"
   },
   "conditions": {
     "title": "Podmínky",
@@ -139,17 +131,13 @@
     "addRole": "Přidat roli...",
     "excludeChannel": "Vyloučit kanál...",
     "excludeRole": "Vyloučit roli...",
-    "userId": "ID uživatele...",
     "addConditions": "Přidejte podmínky pro filtrování, kdy se toto pravidlo spustí",
     "active": "aktivní",
     "description": "Po nastavení se toto pravidlo spustí pouze tehdy, když událost odpovídá všem filtrům zahrnutí a žádnému z filtrů vyloučení.",
     "include": "Zahrnout (bílá listina)",
     "exclude": "Vyloučit (černá listina)",
     "clearAll": "Vymazat všechny podmínky",
-    "removeItem": "Odebrat {{label}}",
     "collapse": "Sbalit podmínky",
-    "userIdInvalid": "Zadejte platné Discord ID uživatele (17–20 číslic)",
-    "addUserId": "Přidat ID uživatele",
     "includeChannels": "Pouze v těchto kanálech",
     "includeRoles": "Pouze členové s těmito rolemi",
     "includeUsers": "Pouze tito členové",
@@ -157,190 +145,205 @@
     "excludeRoles": "Nikdy členové s těmito rolemi",
     "excludeUsers": "Nikdy tito členové",
     "unsupportedWarning": "Tato spouštěč nedokáže vyhodnotit tyto filtry ({{filters}}), takže se pravidlo nikdy nespustí, dokud jsou nastavené.",
-    "removeUnsupported": "Odebrat filtry, které nelze použít"
+    "removeUnsupported": "Odebrat filtry, které nelze použít",
+    "addMember": "Přidat člena...",
+    "memberSearchHint": "Zadejte jméno a vyhledejte členy"
   },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "Nelze propojit: způsobilo by to cyklus"
-    },
-    "labels": {
-      "rules": "Pravidla",
-      "field": "Pole",
-      "operator": "Operátor",
-      "value": "Hodnota"
-    },
-    "status": {
-      "ready": "Připraveno",
-      "notConfigured": "Nenakonfigurováno"
-    },
+  "editor": {
+    "backToRules": "Pravidla",
+    "ruleNamePlaceholder": "Název pravidla...",
+    "priorityTooltip": "Priorita (0–100)",
+    "addAction": "Akce",
+    "addCondition": "Podmínka",
+    "addDelay": "Prodleva",
+    "genericError": "Došlo k chybě",
+    "canvasLabel": "Plátno editoru pracovního postupu. Kroky propojíte přetažením úchytů uzlů.",
+    "fitToView": "Přizpůsobit zobrazení",
+    "disconnectHint": "Přetažením úchytů propojíte — kliknutím na spojení + Del odpojíte",
     "shortcuts": {
       "close": "Zavřít",
       "save": "Uložit",
       "removeNode": "Odebrat uzel",
       "addAction": "Přidat akci",
       "fitView": "Přizpůsobit zobrazení"
-    }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "Přizpůsobit zobrazení",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
     },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
+    "issues_one": "{{count}} problém",
+    "issues_other": "{{count}} problémů",
+    "issues_few": "{{count}} problémy",
+    "issues_many": "{{count}} problému",
+    "draftRestored": "Koncept obnoven z předchozí relace",
+    "discardDraftAction": "Zahodit koncept",
     "discardChangesTitle": "Zahodit neuložené změny?",
     "discardChangesDescription": "Toto pravidlo obsahuje neuložené úpravy. Zavřením editoru o ně přijdete.",
     "discardChanges": "Zahodit změny",
-    "draftRestored": "Koncept obnoven z předchozí relace",
-    "discardDraftAction": "Zahodit koncept",
-    "discardTitle": "Zahodit změny?",
-    "discardDescription": "Máte neuložené změny. Koncept se ukládá lokálně, ale opustíte editor.",
-    "discardConfirm": "Zahodit a zavřít"
+    "issuesErrorHint": "Než půjde pravidlo uložit, je potřeba tyto problémy opravit. Výběrem problému na něj přejdete.",
+    "issuesWarningHint": "Tyto problémy uložení nebrání, ale pravidlo se nemusí chovat podle očekávání.",
+    "saveBlocked_one": "Nelze uložit: nejprve je nutné opravit {{count}} problém",
+    "saveBlocked_other": "Nelze uložit: nejprve je nutné opravit {{count}} problémů",
+    "saveBlocked_few": "Nelze uložit: nejprve je nutné opravit {{count}} problémy",
+    "saveBlocked_many": "Nelze uložit: nejprve je nutné opravit {{count}} problému",
+    "zoomIn": "Přiblížit",
+    "zoomOut": "Oddálit",
+    "miniMap": "Minimapa pracovního postupu",
+    "nodeHint": "Stisknutím klávesy Enter nebo mezerníku vyberete krok. Šipkami ho pak posunete, klávesou Delete odeberete a klávesou Escape akci zrušíte.",
+    "edgeHint": "Stisknutím klávesy Enter nebo mezerníku vyberete spojení. Klávesou Delete ho pak odeberete a klávesou Escape akci zrušíte."
   },
   "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
+    "trigger": "Nastavení spouštěče",
+    "condition": "Podmínka",
+    "delay": "Prodleva",
+    "actionStep": "Krok akce",
+    "action": "Akce {{index}}",
+    "settings": "Nastavení",
+    "filters": "Filtry",
+    "vars": "Prom.",
+    "variables": "Proměnné",
+    "eventType": "Typ události",
+    "selectEvent": "Vybrat událost...",
+    "searchEvent": "Hledat události...",
+    "noEventResults": "Nenalezeny žádné události",
+    "search": "Hledat...",
+    "noResults": "Žádné výsledky",
+    "actionType": "Typ akce",
+    "selectAction": "Vybrat akci...",
     "moveUp": "Posunout nahoru",
     "moveDown": "Posunout dolů",
     "removeAction": "Odebrat akci",
     "removeStep": "Odebrat krok",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+    "removeCondition": "Odebrat podmínku",
+    "removeDelay": "Odebrat prodlevu",
+    "stepNotFound": "Krok nenalezen",
+    "field": "Pole",
+    "selectField": "Vybrat pole...",
+    "operator": "Operátor",
+    "selectOperator": "Vybrat operátor...",
+    "value": "Hodnota",
+    "valuePlaceholder": "Hodnota k porovnání...",
+    "commaSeparated": "Hodnoty oddělené čárkami",
+    "yesBranchLabel": "Větev Ano →",
+    "yesBranchDesc": " pokračuje, když je podmínka splněna",
+    "noBranchLabel": "Větev Ne →",
+    "noBranchDesc": " pokračuje, když podmínka splněna není",
+    "delaySeconds": "Prodleva (v sekundách)",
+    "delayRange": "1–300 sekund (max. 5 minut)",
+    "noVariables": "Dostupné proměnné se zobrazí po výběru typu události.",
+    "variablesHint": "Kliknutím proměnnou zkopírujete. Použijte ji ve zprávách a textových polích.",
+    "copied": "Zkopírováno!",
+    "copyVariable": "Kopírovat {{name}}",
+    "connections": "Spojení",
+    "thenTarget": "Pokud platí, přejít na",
+    "elseTarget": "Pokud neplatí, přejít na",
+    "nextTarget": "Další krok",
+    "endStop": "Konec (zastavit zde)",
+    "selectStep": "Vybrat krok",
+    "removeConfirmDescription": "Tato položka bude odebrána z pracovního postupu. Před uložením můžete změny ještě zrušit."
   },
   "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+    "channelId": "ID kanálu",
+    "channelName": "Název kanálu",
+    "userId": "ID uživatele",
+    "userName": "Jméno uživatele",
+    "roleId": "ID role",
+    "roleName": "Název role",
+    "messageContent": "Obsah zprávy",
+    "memberCount": "Počet členů"
   },
   "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
+    "equals": "Rovná se",
+    "notEquals": "Nerovná se",
+    "contains": "Obsahuje",
+    "notContains": "Neobsahuje",
+    "startsWith": "Začíná na",
+    "endsWith": "Končí na",
+    "greaterThan": "Větší než",
+    "lessThan": "Menší než",
+    "hasRole": "Má roli",
+    "notHasRole": "Nemá roli",
+    "inList": "Je v seznamu",
+    "notInList": "Není v seznamu"
   },
   "operatorShort": {
     "equals": "=",
     "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
+    "contains": "obsahuje",
+    "notContains": "neobsahuje",
+    "startsWith": "začíná na",
+    "endsWith": "končí na",
     "greaterThan": ">",
     "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
+    "hasRole": "má roli",
+    "notHasRole": "nemá roli",
+    "inList": "je v",
+    "notInList": "není v"
   },
   "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
+    "trigger": "Spouštěč",
+    "action": "Akce {{index}}",
+    "condition": "Podmínka",
+    "delay": "Prodleva",
+    "selectTrigger": "Vybrat spouštěč",
+    "selectAction": "Vybrat akci",
+    "ifField": "Pokud {{field}}",
+    "configureCondition": "Konfigurovat podmínku",
+    "delayLabel": "Prodleva",
+    "wait": "Počkat {{duration}}",
+    "nextStep": "Další krok",
+    "yesThen": "Ano (pak)",
+    "noElse": "Ne (jinak)",
+    "unconfigured": "Nenakonfigurováno",
+    "ariaTrigger": "Spouštěč: {{label}}",
+    "ariaAction": "Akce {{index}}: {{label}}",
+    "ariaCondition": "Podmínka: {{label}}",
+    "ariaDelay": "Prodleva: {{label}}",
+    "branchYes": "Ano",
+    "branchNo": "Ne",
+    "hasError": "Obsahuje chybu",
+    "hasWarning": "Obsahuje varování",
+    "activeFilters_one": "{{count}} aktivní filtr",
+    "activeFilters_other": "{{count}} aktivních filtrů",
+    "activeFilters_few": "{{count}} aktivní filtry",
+    "activeFilters_many": "{{count}} aktivního filtru"
   },
   "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
+    "never": "Nikdy",
     "duplicate": "Duplikovat",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
+    "select": "Vybrat",
+    "steps": "Kroky: +{{count}}",
+    "selectRule": "Vybrat {{name}}",
+    "enableRuleNamed": "Povolit {{name}}",
+    "disableRuleNamed": "Zakázat {{name}}",
+    "misconfiguredBadge": "Neúplné",
+    "misconfiguredHint": "Jedné z akcí chybí povinné nastavení, takže se toto pravidlo nemůže spustit. Otevřete ho a dokončete nastavení."
   },
   "actionPreview": {
     "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
+    "roleId": "ID role: {{id}}...",
+    "webhookConfigured": "Webhook nakonfigurován",
+    "channelConfigured": "Kanál nakonfigurován"
   },
   "validation": {
     "noEntryStep": "Připojte spouštěč ke kroku — tento pracovní postup nemá počáteční bod",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+    "nameRequired": "Název pravidla je povinný",
+    "noEventType": "Není vybrán typ události",
+    "atLeastOneAction": "Musí být nakonfigurována alespoň jedna akce",
+    "actionLabel": "Akce {{index}}",
+    "actionStepLabel": "Akce \"{{id}}\"",
+    "conditionValueEmpty": "Podmínka \"{{id}}\": hodnota je prázdná",
+    "conditionNoBranches": "Podmínka \"{{id}}\": není připojena žádná větev",
+    "delayOutOfRange": "Prodleva \"{{id}}\": musí být 1–300 sekund",
+    "delayNotConnected": "Prodleva \"{{id}}\": není připojena k dalšímu kroku",
+    "stepUnreachable": "Ke kroku \"{{id}}\" nevede od spouštěče žádná cesta",
+    "noActionType": "{{label}}: není vybrán typ akce",
+    "fieldRequired": "{{label}}: pole {{field}} je povinné"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "Nelze propojit: způsobilo by to cyklus"
+    },
+    "status": {
+      "ready": "Připraveno",
+      "notConfigured": "Nenakonfigurováno"
+    }
   },
   "eventTypes": {
     "memberJoin": {
@@ -419,5 +422,144 @@
       "label": "Konec boostu",
       "description": "Když člen přestane boostovat server"
     }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Odeslat zprávu",
+      "description": "Odeslat zprávu do kanálu"
+    },
+    "sendEmbed": {
+      "label": "Odeslat embed",
+      "description": "Odeslat embed do kanálu"
+    },
+    "sendDM": {
+      "label": "Odeslat DM",
+      "description": "Odeslat uživateli soukromou zprávu"
+    },
+    "addRole": {
+      "label": "Přidat roli",
+      "description": "Přidat členovi roli"
+    },
+    "removeRole": {
+      "label": "Odebrat roli",
+      "description": "Odebrat členovi roli"
+    },
+    "logToChannel": {
+      "label": "Zaznamenat do kanálu",
+      "description": "Zaznamenat podrobnosti události do kanálu"
+    },
+    "sendWebhook": {
+      "label": "Odeslat webhook",
+      "description": "Odeslat HTTP požadavek na externí URL"
+    },
+    "setNickname": {
+      "label": "Nastavit přezdívku",
+      "description": "Nastavit přezdívku člena"
+    },
+    "createThread": {
+      "label": "Vytvořit vlákno",
+      "description": "Vytvořit v kanálu nové vlákno"
+    },
+    "addReaction": {
+      "label": "Přidat reakci",
+      "description": "Přidat reakci ke zprávě, která pravidlo spustila"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Kanál"
+    },
+    "sendMessage_message": {
+      "label": "Zpráva",
+      "placeholder": "Použijte {user}, {channel} atd."
+    },
+    "sendEmbed_channelId": {
+      "label": "Kanál"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Nadpis embedu",
+      "placeholder": "Nadpis embedu..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Popis embedu",
+      "placeholder": "Popis embedu... podporuje {user}, {channel} atd."
+    },
+    "sendEmbed_embed_color": {
+      "label": "Barva embedu"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Zápatí embedu",
+      "placeholder": "Text zápatí..."
+    },
+    "sendDM_message": {
+      "label": "Zpráva",
+      "placeholder": "Text DM... podporuje {user}, {guild} atd."
+    },
+    "addRole_roleId": {
+      "label": "Role"
+    },
+    "removeRole_roleId": {
+      "label": "Role"
+    },
+    "logToChannel_channelId": {
+      "label": "Kanál"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "URL webhooku"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "Metoda HTTP"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Hlavičky (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Šablona těla požadavku",
+      "placeholder": "Tělo JSON... podporuje {user}, {channel} atd."
+    },
+    "setNickname_nickname": {
+      "label": "Přezdívka",
+      "placeholder": "Nová přezdívka... podporuje {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "Kanál"
+    },
+    "createThread_threadName": {
+      "label": "Název vlákna",
+      "placeholder": "Název vlákna... podporuje {user.name} atd."
+    },
+    "addReaction_emoji": {
+      "label": "Emoji",
+      "placeholder": "Emoji Unicode nebo ID vlastního emoji"
+    }
+  },
+  "templateVariables": {
+    "user": "Zmínka uživatele (např. @Uživatel)",
+    "user_name": "Uživatelské jméno",
+    "user_tag": "Tag uživatele (např. Uživatel#0001)",
+    "user_id": "ID uživatele",
+    "channel": "Zmínka kanálu",
+    "channel_name": "Název kanálu",
+    "channel_id": "ID kanálu",
+    "role": "Zmínka role",
+    "role_name": "Název role",
+    "role_id": "ID role",
+    "guild": "Název serveru",
+    "guild_memberCount": "Počet členů serveru",
+    "timestamp": "Aktuální datum a čas",
+    "message_content": "Obsah zprávy",
+    "message_id": "ID zprávy",
+    "message_url": "URL zprávy",
+    "emoji": "Emoji (Unicode nebo vlastní)",
+    "emoji_name": "Název emoji",
+    "ban_reason": "Důvod banu",
+    "old_nickname": "Předchozí přezdívka",
+    "new_nickname": "Nová přezdívka",
+    "boost_since": "Datum a čas začátku boostu",
+    "timeout_until": "Datum a čas konce umlčení",
+    "voice_channel": "Zmínka hlasového kanálu",
+    "voice_channel_name": "Název hlasového kanálu",
+    "thread_name": "Název vlákna",
+    "thread_id": "ID vlákna"
   }
 }

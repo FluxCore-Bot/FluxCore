@@ -14,10 +14,6 @@
     "paneMenuLabel": "Drobės veiksmai",
     "edgeMenuLabel": "Jungties veiksmai"
   },
-  "breadcrumb": {
-    "guild": "Serveris",
-    "automation": "Automatizavimas"
-  },
   "title": "Automatizavimo taisyklės",
   "subtitle": "Konfigūruokite įvykiais grindžiamus trigerius ir automatizuotus atsakymus savo serveriui.",
   "createRule": "Sukurti taisyklę",
@@ -44,7 +40,10 @@
   },
   "bulk": {
     "selected": "{{count}} taisyklė pasirinkta",
-    "selected_other": "{{count}} taisyklės pasirinktos",
+    "selected_other": "{{count}} taisyklių pasirinkta",
+    "selected_one": "{{count}} taisyklė pasirinkta",
+    "selected_few": "{{count}} taisyklės pasirinktos",
+    "selected_many": "{{count}} taisyklės pasirinkta",
     "enable": "Įjungti",
     "disable": "Išjungti",
     "delete": "Ištrinti",
@@ -52,8 +51,7 @@
   },
   "empty": {
     "title": "Pradėkite su automatizavimu",
-    "description": "Pasirinkite šabloną greitam pradėjimui arba sukurkite taisyklę nuo nulio.",
-    "createFromScratch": "Sukurti nuo nulio"
+    "description": "Pasirinkite šabloną greitam pradėjimui arba sukurkite taisyklę nuo nulio."
   },
   "noResults": {
     "title": "Atitikmenų nerasta",
@@ -72,15 +70,16 @@
     "banLoggerDesc": "Registruoti draudimų įvykius moderavimo kanale",
     "autoThread": "Automatinė gija",
     "autoThreadDesc": "Automatiškai sukurti giją, kai išsiunčiama žinutė",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "Pasisveikinimo žinutė",
+    "welcomeMessageDefault": "Sveiki atvykę į serverį, {user}! Džiaugiamės, kad esate čia.",
+    "autoRoleName": "Automatinė rolė",
+    "logDeletedName": "Ištrintų žinučių registravimas",
+    "boostThankYouName": "Padėka už sustiprinimą",
+    "boostThankYouDefault": "Ačiū, kad sustiprinote serverį {guild}, {user}! Tai nuostabu!",
+    "banLoggerName": "Draudimų registravimas",
+    "autoThreadName": "Automatinė gija",
+    "autoThreadDefault": "Diskusija: {user.name}",
+    "browse": "Naršyti šablonus"
   },
   "deleteDialog": {
     "title": "Ištrinti taisyklę",
@@ -90,7 +89,10 @@
   "bulkDeleteDialog": {
     "title": "Ištrinti pasirinktas taisykles",
     "description": "Ar tikrai norite ištrinti {{count}} taisyklę? Šio veiksmo negalima atšaukti.",
-    "description_other": "Ar tikrai norite ištrinti {{count}} taisykles? Šio veiksmo negalima atšaukti.",
+    "description_other": "Ar tikrai norite ištrinti {{count}} taisyklių? Šio veiksmo negalima atšaukti.",
+    "description_one": "Ar tikrai norite ištrinti {{count}} taisyklę? Šio veiksmo negalima atšaukti.",
+    "description_few": "Ar tikrai norite ištrinti {{count}} taisykles? Šio veiksmo negalima atšaukti.",
+    "description_many": "Ar tikrai norite ištrinti {{count}} taisyklės? Šio veiksmo negalima atšaukti.",
     "confirm": "Ištrinti visas"
   },
   "toast": {
@@ -108,27 +110,17 @@
     "bulkDeleted": "{{count}} taisyklės ištrintos",
     "bulkDeleteFailed": "Nepavyko ištrinti taisyklių",
     "updated": "Taisyklė atnaujinta",
-    "created": "Taisyklė sukurta"
+    "created": "Taisyklė sukurta",
+    "ruleRestored": "Taisyklė atkurta"
   },
   "form": {
-    "ruleName": "Taisyklės pavadinimas",
-    "ruleNamePlaceholder": "Mano taisyklė...",
     "eventType": "Įvykio tipas",
-    "selectEvent": "Pasirinkite įvykį...",
-    "priority": "Prioritetas",
     "actions": "Veiksmai",
-    "addAction": "+ Pridėti veiksmą",
     "enabled": "Įjungta",
-    "editRule": "Redaguoti taisyklę",
-    "createRule": "Sukurti taisyklę",
-    "workflowView": "Darbo eigos vaizdas",
-    "draftRestored": "Juodraštis atkurtas iš ankstesnės sesijos.",
-    "dismiss": "Atmesti",
     "atLeastOneAction": "Bent vienas veiksmas turi būti sukonfigūruotas su tipu.",
     "saving": "Saugoma...",
     "update": "Atnaujinti taisyklę",
-    "create": "Sukurti taisyklę",
-    "cancel": "Atšaukti"
+    "create": "Sukurti taisyklę"
   },
   "conditions": {
     "title": "Sąlygos",
@@ -139,17 +131,13 @@
     "addRole": "Pridėti rolę...",
     "excludeChannel": "Neįtraukti kanalo...",
     "excludeRole": "Neįtraukti rolės...",
-    "userId": "Vartotojo ID...",
     "addConditions": "Pridėkite sąlygas, kad filtruotumėte, kada ši taisyklė suveikia",
     "active": "aktyvus",
     "description": "Kai nustatyta, ši taisyklė suveikia tik jei įvykis atitinka visus įtraukimo filtrus ir nė vieno pašalinimo filtro.",
     "include": "Įtraukti (baltasis sąrašas)",
     "exclude": "Neįtraukti (juodasis sąrašas)",
     "clearAll": "Išvalyti visas sąlygas",
-    "removeItem": "Pašalinti {{label}}",
     "collapse": "Suskleisti sąlygas",
-    "userIdInvalid": "Įveskite galiojantį Discord naudotojo ID (17–20 skaitmenų)",
-    "addUserId": "Pridėti naudotojo ID",
     "includeChannels": "Tik šiuose kanaluose",
     "includeRoles": "Tik nariai su šiais vaidmenimis",
     "includeUsers": "Tik šie nariai",
@@ -157,189 +145,421 @@
     "excludeRoles": "Niekada nariai su šiais vaidmenimis",
     "excludeUsers": "Niekada šie nariai",
     "unsupportedWarning": "Šis paleidiklis negali įvertinti šių filtrų ({{filters}}), todėl taisyklė niekada nebus vykdoma, kol jie nustatyti.",
-    "removeUnsupported": "Pašalinti filtrus, kurių negalima pritaikyti"
+    "removeUnsupported": "Pašalinti filtrus, kurių negalima pritaikyti",
+    "addMember": "Pridėti narį...",
+    "memberSearchHint": "Įveskite vardą, kad ieškotumėte narių"
   },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "Negalima prijungti: sukurtų ciklą"
-    },
-    "labels": {
-      "rules": "Taisyklės",
-      "field": "Laukas",
-      "operator": "Operatorius",
-      "value": "Reikšmė"
-    },
-    "status": {
-      "ready": "Paruošta",
-      "notConfigured": "Nesukonfigūruota"
-    },
+  "editor": {
+    "backToRules": "Taisyklės",
+    "ruleNamePlaceholder": "Taisyklės pavadinimas...",
+    "priorityTooltip": "Prioritetas (0–100)",
+    "addAction": "Veiksmas",
+    "addCondition": "Sąlyga",
+    "addDelay": "Delsa",
+    "genericError": "Įvyko klaida",
+    "canvasLabel": "Darbo eigos rengyklės drobė. Norėdami sujungti žingsnius, vilkite mazgų rankenėles.",
+    "fitToView": "Pritaikyti prie vaizdo",
+    "disconnectHint": "Vilkite rankenėles, kad sujungtumėte. Norėdami atjungti, spustelėkite liniją ir paspauskite Del",
     "shortcuts": {
       "close": "Uždaryti",
       "save": "Išsaugoti",
       "removeNode": "Pašalinti mazgą",
       "addAction": "Pridėti veiksmą",
       "fitView": "Pritaikyti vaizdą"
-    }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "Pritaikyti prie vaizdo",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
     },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
+    "issues_one": "{{count}} problema",
+    "issues_other": "{{count}} problemų",
+    "issues_few": "{{count}} problemos",
+    "issues_many": "{{count}} problemos",
+    "draftRestored": "Juodraštis atkurtas iš ankstesnės sesijos",
+    "discardDraftAction": "Atmesti juodraštį",
     "discardChangesTitle": "Atmesti neįrašytus pakeitimus?",
     "discardChangesDescription": "Ši taisyklė turi neįrašytų pakeitimų. Uždarius rengyklę jie bus prarasti.",
     "discardChanges": "Atmesti pakeitimus",
-    "draftRestored": "Juodraštis atkurtas iš ankstesnės sesijos",
-    "discardDraftAction": "Atmesti juodraštį",
-    "discardTitle": "Atmesti pakeitimus?",
-    "discardDescription": "Turite neįrašytų pakeitimų. Juodraštis įrašomas vietoje, bet paliksite rengyklę.",
-    "discardConfirm": "Atmesti ir uždaryti"
+    "issuesErrorHint": "Ištaisykite šias problemas, kad galėtumėte išsaugoti taisyklę. Pasirinkite problemą, kad pereitumėte prie jos.",
+    "issuesWarningHint": "Tai netrukdys išsaugoti, bet taisyklė gali veikti ne taip, kaip tikitės.",
+    "saveBlocked_one": "Negalima išsaugoti: pirmiausia reikia ištaisyti {{count}} problemą",
+    "saveBlocked_other": "Negalima išsaugoti: pirmiausia reikia ištaisyti {{count}} problemų",
+    "saveBlocked_few": "Negalima išsaugoti: pirmiausia reikia ištaisyti {{count}} problemas",
+    "saveBlocked_many": "Negalima išsaugoti: pirmiausia reikia ištaisyti {{count}} problemos",
+    "zoomIn": "Priartinti",
+    "zoomOut": "Atitolinti",
+    "miniMap": "Mažas darbo eigos žemėlapis",
+    "nodeHint": "Paspauskite Enter arba tarpo klavišą, kad pasirinktumėte žingsnį. Tada rodyklių klavišai jį perkelia, Delete pašalina, o Escape atšaukia.",
+    "edgeHint": "Paspauskite Enter arba tarpo klavišą, kad pasirinktumėte jungtį. Tada Delete ją pašalina, o Escape atšaukia."
   },
   "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
+    "trigger": "Aktyviklio nustatymai",
+    "condition": "Sąlyga",
+    "delay": "Delsa",
+    "actionStep": "Veiksmo žingsnis",
+    "action": "Veiksmas {{index}}",
+    "settings": "Nustatymai",
+    "filters": "Filtrai",
+    "vars": "Kint.",
+    "variables": "Kintamieji",
+    "eventType": "Įvykio tipas",
+    "selectEvent": "Pasirinkite įvykį...",
+    "searchEvent": "Ieškoti įvykių...",
+    "noEventResults": "Įvykių nerasta",
+    "search": "Ieškoti...",
+    "noResults": "Rezultatų nėra",
+    "actionType": "Veiksmo tipas",
+    "selectAction": "Pasirinkite veiksmą...",
     "moveUp": "Perkelti aukštyn",
     "moveDown": "Perkelti žemyn",
     "removeAction": "Pašalinti veiksmą",
     "removeStep": "Pašalinti žingsnį",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+    "removeCondition": "Pašalinti sąlygą",
+    "removeDelay": "Pašalinti delsą",
+    "stepNotFound": "Žingsnis nerastas",
+    "field": "Laukas",
+    "selectField": "Pasirinkite lauką...",
+    "operator": "Operatorius",
+    "selectOperator": "Pasirinkite operatorių...",
+    "value": "Reikšmė",
+    "valuePlaceholder": "Lyginama reikšmė...",
+    "commaSeparated": "Kableliais atskirtos reikšmės",
+    "yesBranchLabel": "Šaka „Taip“ →",
+    "yesBranchDesc": " tęsiama, kai sąlyga tenkinama",
+    "noBranchLabel": "Šaka „Ne“ →",
+    "noBranchDesc": " tęsiama, kai sąlyga netenkinama",
+    "delaySeconds": "Delsa (sekundėmis)",
+    "delayRange": "1–300 sekundžių (ne daugiau kaip 5 minutės)",
+    "noVariables": "Pirmiausia pasirinkite įvykio tipą, kad matytumėte galimus kintamuosius.",
+    "variablesHint": "Spustelėkite kintamąjį, kad jį nukopijuotumėte. Naudokite kintamuosius žinučių ir teksto laukuose.",
+    "copied": "Nukopijuota!",
+    "copyVariable": "Kopijuoti {{name}}",
+    "connections": "Jungtys",
+    "thenTarget": "Jei tenkinama, eiti į",
+    "elseTarget": "Jei netenkinama, eiti į",
+    "nextTarget": "Kitas žingsnis",
+    "endStop": "Pabaiga (sustoti čia)",
+    "selectStep": "Pasirinkite žingsnį",
+    "removeConfirmDescription": "Tai bus pašalinta iš darbo eigos. Prieš išsaugodami dar galėsite atšaukti."
   },
   "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+    "channelId": "Kanalo ID",
+    "channelName": "Kanalo pavadinimas",
+    "userId": "Naudotojo ID",
+    "userName": "Naudotojo vardas",
+    "roleId": "Rolės ID",
+    "roleName": "Rolės pavadinimas",
+    "messageContent": "Žinutės turinys",
+    "memberCount": "Narių skaičius"
   },
   "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
+    "equals": "Lygu",
+    "notEquals": "Nelygu",
+    "contains": "Apima",
+    "notContains": "Neapima",
+    "startsWith": "Prasideda",
+    "endsWith": "Baigiasi",
+    "greaterThan": "Daugiau nei",
+    "lessThan": "Mažiau nei",
+    "hasRole": "Turi rolę",
+    "notHasRole": "Neturi rolės",
+    "inList": "Yra sąraše",
+    "notInList": "Nėra sąraše"
   },
   "operatorShort": {
     "equals": "=",
     "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
+    "contains": "apima",
+    "notContains": "neapima",
+    "startsWith": "prasideda",
+    "endsWith": "baigiasi",
     "greaterThan": ">",
     "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
+    "hasRole": "turi rolę",
+    "notHasRole": "neturi rolės",
+    "inList": "sąraše",
+    "notInList": "ne sąraše"
   },
   "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
+    "trigger": "Aktyviklis",
+    "action": "Veiksmas {{index}}",
+    "condition": "Sąlyga",
+    "delay": "Delsa",
+    "selectTrigger": "Pasirinkite aktyviklį",
+    "selectAction": "Pasirinkite veiksmą",
+    "ifField": "Jei {{field}}",
+    "configureCondition": "Konfigūruoti sąlygą",
+    "delayLabel": "Delsa",
+    "wait": "Laukti {{duration}}",
+    "nextStep": "Kitas žingsnis",
+    "yesThen": "Taip (tada)",
+    "noElse": "Ne (kitaip)",
+    "unconfigured": "Nesukonfigūruota",
+    "ariaTrigger": "Aktyviklis: {{label}}",
+    "ariaAction": "Veiksmas {{index}}: {{label}}",
+    "ariaCondition": "Sąlyga: {{label}}",
+    "ariaDelay": "Delsa: {{label}}",
+    "branchYes": "Taip",
+    "branchNo": "Ne",
+    "hasError": "Yra klaida",
+    "hasWarning": "Yra įspėjimas",
+    "activeFilters_one": "{{count}} aktyvus filtras",
+    "activeFilters_other": "{{count}} aktyvių filtrų",
+    "activeFilters_few": "{{count}} aktyvūs filtrai",
+    "activeFilters_many": "{{count}} aktyvaus filtro"
   },
   "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
+    "never": "Niekada",
     "duplicate": "Dubliuoti",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
+    "select": "Pasirinkti",
+    "steps": "Žingsniai: +{{count}}",
+    "selectRule": "Pasirinkti: {{name}}",
+    "enableRuleNamed": "Įjungti: {{name}}",
+    "disableRuleNamed": "Išjungti: {{name}}",
+    "misconfiguredBadge": "Nebaigta",
+    "misconfiguredHint": "Veiksmui trūksta privalomo nustatymo, todėl ši taisyklė negali veikti. Atidarykite ją ir užbaikite konfigūruoti."
   },
   "actionPreview": {
     "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
+    "roleId": "Rolės ID: {{id}}...",
+    "webhookConfigured": "Webhook sukonfigūruotas",
+    "channelConfigured": "Kanalas sukonfigūruotas"
   },
   "validation": {
     "noEntryStep": "Sujunkite aktyviklį su žingsniu — ši darbo eiga neturi pradžios taško",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+    "nameRequired": "Būtina įvesti taisyklės pavadinimą",
+    "noEventType": "Nepasirinktas įvykio tipas",
+    "atLeastOneAction": "Turi būti sukonfigūruotas bent vienas veiksmas",
+    "actionLabel": "Veiksmas {{index}}",
+    "actionStepLabel": "Veiksmas „{{id}}“",
+    "conditionValueEmpty": "Sąlyga „{{id}}“: reikšmė tuščia",
+    "conditionNoBranches": "Sąlyga „{{id}}“: neprijungta nė viena šaka",
+    "delayOutOfRange": "Delsa „{{id}}“: turi būti 1–300 sekundžių",
+    "delayNotConnected": "Delsa „{{id}}“: nesujungta su kitu žingsniu",
+    "stepUnreachable": "Žingsnis „{{id}}“ nepasiekiamas iš aktyviklio",
+    "noActionType": "{{label}}: nepasirinktas veiksmo tipas",
+    "fieldRequired": "{{label}}: užpildykite lauką „{{field}}“"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "Negalima prijungti: sukurtų ciklą"
+    },
+    "status": {
+      "ready": "Paruošta",
+      "notConfigured": "Nesukonfigūruota"
+    }
+  },
+  "eventTypes": {
+    "memberJoin": {
+      "label": "Narys prisijungė",
+      "description": "Kai prie serverio prisijungia naujas narys"
+    },
+    "memberLeave": {
+      "label": "Narys išėjo",
+      "description": "Kai narys palieka serverį"
+    },
+    "memberBanned": {
+      "label": "Nariui skirtas draudimas",
+      "description": "Kai nariui skiriamas draudimas"
+    },
+    "memberUnbanned": {
+      "label": "Draudimas panaikintas",
+      "description": "Kai nariui panaikinamas draudimas"
+    },
+    "messageDeleted": {
+      "label": "Žinutė ištrinta",
+      "description": "Kai ištrinama žinutė"
+    },
+    "roleAdded": {
+      "label": "Rolė pridėta",
+      "description": "Kai nariui pridedama rolė"
+    },
+    "roleRemoved": {
+      "label": "Rolė pašalinta",
+      "description": "Kai iš nario pašalinama rolė"
+    },
+    "channelCreated": {
+      "label": "Kanalas sukurtas",
+      "description": "Kai sukuriamas naujas kanalas"
+    },
+    "channelDeleted": {
+      "label": "Kanalas ištrintas",
+      "description": "Kai ištrinamas kanalas"
+    },
+    "voiceJoin": {
+      "label": "Prisijungė prie balso kanalo",
+      "description": "Kai narys prisijungia prie balso kanalo"
+    },
+    "voiceLeave": {
+      "label": "Paliko balso kanalą",
+      "description": "Kai narys palieka balso kanalą"
+    },
+    "messageCreated": {
+      "label": "Žinutė išsiųsta",
+      "description": "Kai kanale išsiunčiama žinutė"
+    },
+    "reactionAdded": {
+      "label": "Reakcija pridėta",
+      "description": "Kai prie žinutės pridedama reakcija"
+    },
+    "reactionRemoved": {
+      "label": "Reakcija pašalinta",
+      "description": "Kai nuo žinutės pašalinama reakcija"
+    },
+    "nicknameChanged": {
+      "label": "Slapyvardis pakeistas",
+      "description": "Kai pakeičiamas nario slapyvardis"
+    },
+    "memberTimeout": {
+      "label": "Narys laikinai nutildytas",
+      "description": "Kai narys laikinai nutildomas"
+    },
+    "threadCreated": {
+      "label": "Gija sukurta",
+      "description": "Kai sukuriama nauja gija"
+    },
+    "boostStart": {
+      "label": "Sustiprinimas prasidėjo",
+      "description": "Kai narys pradeda stiprinti serverį"
+    },
+    "boostEnd": {
+      "label": "Sustiprinimas baigėsi",
+      "description": "Kai narys nustoja stiprinti serverį"
+    }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Siųsti žinutę",
+      "description": "Siųsti žinutę į kanalą"
+    },
+    "sendEmbed": {
+      "label": "Siųsti embed",
+      "description": "Siųsti embed į kanalą"
+    },
+    "sendDM": {
+      "label": "Siųsti asmeninę žinutę",
+      "description": "Siųsti naudotojui asmeninę žinutę"
+    },
+    "addRole": {
+      "label": "Pridėti rolę",
+      "description": "Pridėti nariui rolę"
+    },
+    "removeRole": {
+      "label": "Pašalinti rolę",
+      "description": "Pašalinti rolę iš nario"
+    },
+    "logToChannel": {
+      "label": "Registruoti kanale",
+      "description": "Registruoti įvykio informaciją kanale"
+    },
+    "sendWebhook": {
+      "label": "Siųsti webhook",
+      "description": "Siųsti HTTP užklausą išoriniu URL"
+    },
+    "setNickname": {
+      "label": "Nustatyti slapyvardį",
+      "description": "Nustatyti nario slapyvardį"
+    },
+    "createThread": {
+      "label": "Sukurti giją",
+      "description": "Sukurti kanale naują giją"
+    },
+    "addReaction": {
+      "label": "Pridėti reakciją",
+      "description": "Pridėti reakciją prie žinutės, kuri suaktyvino taisyklę"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Kanalas"
+    },
+    "sendMessage_message": {
+      "label": "Žinutė",
+      "placeholder": "Naudokite {user}, {channel} ir kt."
+    },
+    "sendEmbed_channelId": {
+      "label": "Kanalas"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Embed pavadinimas",
+      "placeholder": "Embed pavadinimas..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Embed aprašymas",
+      "placeholder": "Embed aprašymas... palaiko {user}, {channel} ir kt."
+    },
+    "sendEmbed_embed_color": {
+      "label": "Embed spalva"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Embed poraštė",
+      "placeholder": "Poraštės tekstas..."
+    },
+    "sendDM_message": {
+      "label": "Žinutė",
+      "placeholder": "Asmeninė žinutė... palaiko {user}, {guild} ir kt."
+    },
+    "addRole_roleId": {
+      "label": "Rolė"
+    },
+    "removeRole_roleId": {
+      "label": "Rolė"
+    },
+    "logToChannel_channelId": {
+      "label": "Kanalas"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "Webhook URL"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "HTTP metodas"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Antraštės (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Užklausos turinio šablonas",
+      "placeholder": "JSON turinys... palaiko {user}, {channel} ir kt."
+    },
+    "setNickname_nickname": {
+      "label": "Slapyvardis",
+      "placeholder": "Naujas slapyvardis... palaiko {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "Kanalas"
+    },
+    "createThread_threadName": {
+      "label": "Gijos pavadinimas",
+      "placeholder": "Gijos pavadinimas... palaiko {user.name} ir kt."
+    },
+    "addReaction_emoji": {
+      "label": "Jaustukas",
+      "placeholder": "Unicode jaustukas arba pasirinktinio jaustuko ID"
+    }
+  },
+  "templateVariables": {
+    "user": "Naudotojo paminėjimas (pvz., @Naudotojas)",
+    "user_name": "Naudotojo vardas",
+    "user_tag": "Naudotojo žyma (pvz., Naudotojas#0001)",
+    "user_id": "Naudotojo ID",
+    "channel": "Kanalo paminėjimas",
+    "channel_name": "Kanalo pavadinimas",
+    "channel_id": "Kanalo ID",
+    "role": "Rolės paminėjimas",
+    "role_name": "Rolės pavadinimas",
+    "role_id": "Rolės ID",
+    "guild": "Serverio pavadinimas",
+    "guild_memberCount": "Serverio narių skaičius",
+    "timestamp": "Dabartinė laiko žyma",
+    "message_content": "Žinutės turinys",
+    "message_id": "Žinutės ID",
+    "message_url": "Žinutės URL",
+    "emoji": "Jaustukas (Unicode arba pasirinktinis)",
+    "emoji_name": "Jaustuko pavadinimas",
+    "ban_reason": "Draudimo priežastis",
+    "old_nickname": "Ankstesnis slapyvardis",
+    "new_nickname": "Naujas slapyvardis",
+    "boost_since": "Sustiprinimo pradžios laikas",
+    "timeout_until": "Laikino nutildymo pabaigos laikas",
+    "voice_channel": "Balso kanalo paminėjimas",
+    "voice_channel_name": "Balso kanalo pavadinimas",
+    "thread_name": "Gijos pavadinimas",
+    "thread_id": "Gijos ID"
   }
 }

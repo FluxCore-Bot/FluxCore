@@ -625,6 +625,19 @@ function WorkflowEditorInner({ rule, draft, readOnly = false, onClose }: Workflo
   });
 
   const isPending = createRule.isPending || updateRule.isPending;
+  // React Flow brings its own English texts for these.
+  const ariaLabelConfig = useMemo(
+    () => ({
+      "node.a11yDescription.default": t("editor.nodeHint"),
+      "node.a11yDescription.keyboardDisabled": t("editor.nodeHint"),
+      "edge.a11yDescription.default": t("editor.edgeHint"),
+      "controls.ariaLabel": t("contextMenu.paneMenuLabel"),
+      "controls.zoomIn.ariaLabel": t("editor.zoomIn"),
+      "controls.zoomOut.ariaLabel": t("editor.zoomOut"),
+      "minimap.ariaLabel": t("editor.miniMap"),
+    }),
+    [t],
+  );
   const defaultViewport = useMemo(() => ({ x: 50, y: 20, zoom: 1 }), []);
 
   if (!constants) return <PageSkeleton />;
@@ -863,6 +876,7 @@ function WorkflowEditorInner({ rule, draft, readOnly = false, onClose }: Workflo
           onInit={(instance) => {
             reactFlowInstance.current = instance;
           }}
+          ariaLabelConfig={ariaLabelConfig}
           defaultViewport={defaultViewport}
           fitView={false}
           deleteKeyCode={readOnly ? null : ["Backspace", "Delete"]}

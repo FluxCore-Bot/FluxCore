@@ -14,10 +14,6 @@
     "paneMenuLabel": "캔버스 작업",
     "edgeMenuLabel": "연결 작업"
   },
-  "breadcrumb": {
-    "guild": "서버",
-    "automation": "자동화"
-  },
   "title": "자동화 규칙",
   "subtitle": "서버의 이벤트 기반 트리거와 자동 응답을 구성합니다.",
   "createRule": "규칙 만들기",
@@ -52,8 +48,7 @@
   },
   "empty": {
     "title": "자동화 시작하기",
-    "description": "템플릿을 선택하여 빠르게 시작하거나 규칙을 처음부터 만드세요.",
-    "createFromScratch": "처음부터 만들기"
+    "description": "템플릿을 선택하여 빠르게 시작하거나 규칙을 처음부터 만드세요."
   },
   "noResults": {
     "title": "일치하는 규칙 없음",
@@ -72,15 +67,16 @@
     "banLoggerDesc": "차단 이벤트를 관리 채널에 기록합니다",
     "autoThread": "자동 스레드",
     "autoThreadDesc": "메시지가 전송되면 자동으로 스레드를 생성합니다",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "환영 메시지",
+    "welcomeMessageDefault": "{user}님, 서버에 오신 것을 환영합니다! 함께하게 되어 기뻐요.",
+    "autoRoleName": "자동 역할",
+    "logDeletedName": "삭제된 메시지 로그",
+    "boostThankYouName": "부스트 감사",
+    "boostThankYouDefault": "{user}님, {guild} 서버를 부스트해 주셔서 감사합니다! 정말 최고예요!",
+    "banLoggerName": "차단 로거",
+    "autoThreadName": "자동 스레드",
+    "autoThreadDefault": "토론: {user.name}",
+    "browse": "템플릿 둘러보기"
   },
   "deleteDialog": {
     "title": "규칙 삭제",
@@ -108,27 +104,17 @@
     "bulkDeleted": "{{count}}개 규칙이 삭제되었습니다",
     "bulkDeleteFailed": "규칙 삭제에 실패했습니다",
     "updated": "규칙이 업데이트되었습니다",
-    "created": "규칙이 생성되었습니다"
+    "created": "규칙이 생성되었습니다",
+    "ruleRestored": "규칙이 복원되었습니다"
   },
   "form": {
-    "ruleName": "규칙 이름",
-    "ruleNamePlaceholder": "내 규칙...",
     "eventType": "이벤트 유형",
-    "selectEvent": "이벤트 선택...",
-    "priority": "우선순위",
     "actions": "액션",
-    "addAction": "+ 액션 추가",
     "enabled": "활성화됨",
-    "editRule": "규칙 편집",
-    "createRule": "규칙 만들기",
-    "workflowView": "워크플로 보기",
-    "draftRestored": "이전 세션에서 초안이 복원되었습니다.",
-    "dismiss": "닫기",
     "atLeastOneAction": "유형이 설정된 액션이 최소 하나 이상 필요합니다.",
     "saving": "저장 중...",
     "update": "규칙 업데이트",
-    "create": "규칙 만들기",
-    "cancel": "취소"
+    "create": "규칙 만들기"
   },
   "conditions": {
     "title": "조건",
@@ -139,17 +125,13 @@
     "addRole": "역할 추가...",
     "excludeChannel": "채널 제외...",
     "excludeRole": "역할 제외...",
-    "userId": "사용자 ID...",
     "addConditions": "이 규칙이 실행될 조건을 추가합니다",
     "active": "활성",
     "description": "설정된 경우, 이벤트가 모든 포함 필터와 일치하고 제외 필터 중 어느 것과도 일치하지 않을 때만 이 규칙이 실행됩니다.",
     "include": "포함 (화이트리스트)",
     "exclude": "제외 (블랙리스트)",
     "clearAll": "모든 조건 초기화",
-    "removeItem": "{{label}} 제거",
     "collapse": "조건 접기",
-    "userIdInvalid": "유효한 Discord 사용자 ID를 입력하세요 (17~20자리)",
-    "addUserId": "사용자 ID 추가",
     "includeChannels": "이 채널에서만",
     "includeRoles": "이 역할을 가진 멤버만",
     "includeUsers": "이 멤버만",
@@ -157,189 +139,413 @@
     "excludeRoles": "이 역할을 가진 멤버 제외",
     "excludeUsers": "이 멤버 제외",
     "unsupportedWarning": "이 트리거는 이 필터({{filters}})를 평가할 수 없으므로 필터가 설정되어 있는 동안 규칙이 실행되지 않습니다.",
-    "removeUnsupported": "적용할 수 없는 필터 제거"
+    "removeUnsupported": "적용할 수 없는 필터 제거",
+    "addMember": "멤버 추가...",
+    "memberSearchHint": "이름을 입력해 멤버를 검색하세요"
+  },
+  "editor": {
+    "backToRules": "규칙",
+    "ruleNamePlaceholder": "규칙 이름...",
+    "priorityTooltip": "우선순위 (0–100)",
+    "addAction": "작업",
+    "addCondition": "조건",
+    "addDelay": "지연",
+    "genericError": "오류가 발생했습니다",
+    "canvasLabel": "워크플로 편집기 캔버스. 노드의 핸들을 끌어 단계를 연결하세요.",
+    "fitToView": "보기에 맞추기",
+    "disconnectHint": "핸들을 끌어 연결하고, 선을 클릭한 뒤 Del 키를 눌러 연결을 해제하세요",
+    "shortcuts": {
+      "close": "닫기",
+      "save": "저장",
+      "removeNode": "노드 제거",
+      "addAction": "작업 추가",
+      "fitView": "보기에 맞추기"
+    },
+    "issues_one": "{{count}} issue",
+    "issues_other": "문제 {{count}}개",
+    "draftRestored": "이전 세션의 임시 저장본을 복원했습니다",
+    "discardDraftAction": "임시 저장본 삭제",
+    "discardChangesTitle": "저장하지 않은 변경사항을 삭제할까요?",
+    "discardChangesDescription": "이 규칙에는 저장되지 않은 변경사항이 있습니다. 편집기를 닫으면 사라집니다.",
+    "discardChanges": "변경사항 삭제",
+    "issuesErrorHint": "규칙을 저장하려면 먼저 이 문제를 해결해야 합니다. 항목을 선택하면 해당 위치로 이동합니다.",
+    "issuesWarningHint": "저장은 할 수 있지만 규칙이 예상과 다르게 동작할 수 있습니다.",
+    "saveBlocked_other": "저장할 수 없습니다: 먼저 문제 {{count}}개를 해결하세요",
+    "zoomIn": "확대",
+    "zoomOut": "축소",
+    "miniMap": "워크플로 미니맵",
+    "nodeHint": "Enter 키나 스페이스바를 눌러 단계를 선택하세요. 선택한 뒤에는 화살표 키로 이동하고, Delete 키로 제거하고, Esc 키로 취소할 수 있습니다.",
+    "edgeHint": "Enter 키나 스페이스바를 눌러 연결을 선택하세요. 선택한 뒤에는 Delete 키로 제거하고, Esc 키로 취소할 수 있습니다."
+  },
+  "panel": {
+    "trigger": "트리거 설정",
+    "condition": "조건",
+    "delay": "지연",
+    "actionStep": "작업 단계",
+    "action": "작업 {{index}}",
+    "settings": "설정",
+    "filters": "필터",
+    "vars": "변수",
+    "variables": "변수",
+    "eventType": "이벤트 유형",
+    "selectEvent": "이벤트 선택...",
+    "searchEvent": "이벤트 검색...",
+    "noEventResults": "이벤트를 찾을 수 없습니다",
+    "search": "검색...",
+    "noResults": "결과 없음",
+    "actionType": "작업 유형",
+    "selectAction": "작업 선택...",
+    "moveUp": "위로 이동",
+    "moveDown": "아래로 이동",
+    "removeAction": "작업 제거",
+    "removeStep": "단계 제거",
+    "removeCondition": "조건 제거",
+    "removeDelay": "지연 제거",
+    "stepNotFound": "단계를 찾을 수 없습니다",
+    "field": "필드",
+    "selectField": "필드 선택...",
+    "operator": "연산자",
+    "selectOperator": "연산자 선택...",
+    "value": "값",
+    "valuePlaceholder": "비교할 값...",
+    "commaSeparated": "쉼표로 구분한 값",
+    "yesBranchLabel": "예 분기 →",
+    "yesBranchDesc": " 조건이 참이면 계속됩니다",
+    "noBranchLabel": "아니요 분기 →",
+    "noBranchDesc": " 조건이 거짓이면 계속됩니다",
+    "delaySeconds": "지연 (초)",
+    "delayRange": "1–300초 (최대 5분)",
+    "noVariables": "사용 가능한 변수를 보려면 먼저 이벤트 유형을 선택하세요.",
+    "variablesHint": "변수를 클릭하면 복사됩니다. 메시지와 텍스트 필드에 사용하세요.",
+    "copied": "복사했습니다!",
+    "copyVariable": "{{name}} 복사",
+    "connections": "연결",
+    "thenTarget": "참일 때 이동할 단계",
+    "elseTarget": "거짓일 때 이동할 단계",
+    "nextTarget": "다음 단계",
+    "endStop": "종료 (여기서 중지)",
+    "selectStep": "단계 선택",
+    "removeConfirmDescription": "워크플로에서 제거됩니다. 저장하기 전에는 취소할 수 있습니다."
+  },
+  "conditionFields": {
+    "channelId": "채널 ID",
+    "channelName": "채널 이름",
+    "userId": "사용자 ID",
+    "userName": "사용자 이름",
+    "roleId": "역할 ID",
+    "roleName": "역할 이름",
+    "messageContent": "메시지 내용",
+    "memberCount": "멤버 수"
+  },
+  "conditionOperators": {
+    "equals": "같음",
+    "notEquals": "같지 않음",
+    "contains": "포함",
+    "notContains": "포함하지 않음",
+    "startsWith": "다음으로 시작",
+    "endsWith": "다음으로 끝남",
+    "greaterThan": "보다 큼",
+    "lessThan": "보다 작음",
+    "hasRole": "역할 있음",
+    "notHasRole": "역할 없음",
+    "inList": "목록에 있음",
+    "notInList": "목록에 없음"
+  },
+  "operatorShort": {
+    "equals": "=",
+    "notEquals": "≠",
+    "contains": "포함",
+    "notContains": "미포함",
+    "startsWith": "시작",
+    "endsWith": "끝",
+    "greaterThan": ">",
+    "lessThan": "<",
+    "hasRole": "역할 있음",
+    "notHasRole": "역할 없음",
+    "inList": "목록에 있음",
+    "notInList": "목록에 없음"
+  },
+  "nodes": {
+    "trigger": "트리거",
+    "action": "작업 {{index}}",
+    "condition": "조건",
+    "delay": "지연",
+    "selectTrigger": "트리거 선택",
+    "selectAction": "작업 선택",
+    "ifField": "만약 {{field}}",
+    "configureCondition": "조건 설정",
+    "delayLabel": "지연",
+    "wait": "{{duration}} 대기",
+    "nextStep": "다음 단계",
+    "yesThen": "예 (이면)",
+    "noElse": "아니요 (아니면)",
+    "unconfigured": "설정되지 않음",
+    "ariaTrigger": "트리거: {{label}}",
+    "ariaAction": "작업 {{index}}: {{label}}",
+    "ariaCondition": "조건: {{label}}",
+    "ariaDelay": "지연: {{label}}",
+    "branchYes": "예",
+    "branchNo": "아니요",
+    "hasError": "오류 있음",
+    "hasWarning": "경고 있음",
+    "activeFilters_other": "활성 필터 {{count}}개"
+  },
+  "ruleList": {
+    "never": "실행된 적 없음",
+    "duplicate": "복제",
+    "select": "선택",
+    "steps": "+{{count}}단계",
+    "selectRule": "{{name}} 선택",
+    "enableRuleNamed": "{{name}} 활성화",
+    "disableRuleNamed": "{{name}} 비활성화",
+    "misconfiguredBadge": "설정 미완료",
+    "misconfiguredHint": "작업에 필수 설정이 빠져 있어 이 규칙을 실행할 수 없습니다. 규칙을 열어 설정을 완료하세요."
+  },
+  "actionPreview": {
+    "embed": "임베드: {{title}}",
+    "roleId": "역할 ID: {{id}}...",
+    "webhookConfigured": "웹훅 설정됨",
+    "channelConfigured": "채널 설정됨"
+  },
+  "validation": {
+    "noEntryStep": "트리거를 단계에 연결하세요. 이 워크플로에는 시작 지점이 없습니다",
+    "nameRequired": "규칙 이름은 필수입니다",
+    "noEventType": "이벤트 유형이 선택되지 않았습니다",
+    "atLeastOneAction": "작업을 하나 이상 설정해야 합니다",
+    "actionLabel": "작업 {{index}}",
+    "actionStepLabel": "작업 \"{{id}}\"",
+    "conditionValueEmpty": "조건 \"{{id}}\": 값이 비어 있습니다",
+    "conditionNoBranches": "조건 \"{{id}}\": 연결된 분기가 없습니다",
+    "delayOutOfRange": "지연 \"{{id}}\": 1–300초여야 합니다",
+    "delayNotConnected": "지연 \"{{id}}\": 다음 단계에 연결되지 않았습니다",
+    "stepUnreachable": "단계 \"{{id}}\": 트리거에서 도달할 수 없습니다",
+    "noActionType": "{{label}}: 작업 유형이 선택되지 않았습니다",
+    "fieldRequired": "{{label}}: {{field}} 항목은 필수입니다"
   },
   "workflow": {
     "errors": {
       "cyclicConnection": "연결할 수 없습니다: 순환이 생성됩니다"
     },
-    "labels": {
-      "rules": "규칙",
-      "field": "필드",
-      "operator": "연산자",
-      "value": "값"
-    },
     "status": {
       "ready": "준비됨",
       "notConfigured": "설정되지 않음"
-    },
-    "shortcuts": {
-      "close": "닫기",
-      "save": "저장",
-      "removeNode": "노드 제거",
-      "addAction": "액션 추가",
-      "fitView": "보기 맞추기"
     }
   },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "보기에 맞추기",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
+  "eventTypes": {
+    "memberJoin": {
+      "label": "멤버 참여",
+      "description": "새 멤버가 서버에 참여할 때"
     },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
-    "discardChangesTitle": "저장하지 않은 변경사항을 삭제할까요?",
-    "discardChangesDescription": "이 규칙에는 저장되지 않은 변경사항이 있습니다. 편집기를 닫으면 사라집니다.",
-    "discardChanges": "변경사항 삭제",
-    "draftRestored": "이전 세션의 임시 저장본을 복원했습니다",
-    "discardDraftAction": "임시 저장본 삭제",
-    "discardTitle": "변경사항을 삭제할까요?",
-    "discardDescription": "저장하지 않은 변경사항이 있습니다. 임시 저장본은 로컬에 남지만 편집기를 벗어납니다.",
-    "discardConfirm": "삭제하고 닫기"
+    "memberLeave": {
+      "label": "멤버 퇴장",
+      "description": "멤버가 서버를 나갈 때"
+    },
+    "memberBanned": {
+      "label": "멤버 차단",
+      "description": "멤버가 차단될 때"
+    },
+    "memberUnbanned": {
+      "label": "멤버 차단 해제",
+      "description": "멤버의 차단이 해제될 때"
+    },
+    "messageDeleted": {
+      "label": "메시지 삭제",
+      "description": "메시지가 삭제될 때"
+    },
+    "roleAdded": {
+      "label": "역할 추가",
+      "description": "멤버에게 역할이 추가될 때"
+    },
+    "roleRemoved": {
+      "label": "역할 제거",
+      "description": "멤버의 역할이 제거될 때"
+    },
+    "channelCreated": {
+      "label": "채널 생성",
+      "description": "새 채널이 생성될 때"
+    },
+    "channelDeleted": {
+      "label": "채널 삭제",
+      "description": "채널이 삭제될 때"
+    },
+    "voiceJoin": {
+      "label": "음성 채널 참여",
+      "description": "멤버가 음성 채널에 참여할 때"
+    },
+    "voiceLeave": {
+      "label": "음성 채널 퇴장",
+      "description": "멤버가 음성 채널을 나갈 때"
+    },
+    "messageCreated": {
+      "label": "메시지 작성",
+      "description": "채널에 메시지가 전송될 때"
+    },
+    "reactionAdded": {
+      "label": "반응 추가",
+      "description": "메시지에 반응이 추가될 때"
+    },
+    "reactionRemoved": {
+      "label": "반응 제거",
+      "description": "메시지에서 반응이 제거될 때"
+    },
+    "nicknameChanged": {
+      "label": "별명 변경",
+      "description": "멤버의 별명이 변경될 때"
+    },
+    "memberTimeout": {
+      "label": "멤버 타임아웃",
+      "description": "멤버가 타임아웃될 때"
+    },
+    "threadCreated": {
+      "label": "스레드 생성",
+      "description": "새 스레드가 생성될 때"
+    },
+    "boostStart": {
+      "label": "부스트 시작",
+      "description": "멤버가 서버 부스트를 시작할 때"
+    },
+    "boostEnd": {
+      "label": "부스트 종료",
+      "description": "멤버가 서버 부스트를 중단할 때"
+    }
   },
-  "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
-    "moveUp": "위로 이동",
-    "moveDown": "아래로 이동",
-    "removeAction": "작업 제거",
-    "removeStep": "단계 제거",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+  "actionTypes": {
+    "sendMessage": {
+      "label": "메시지 전송",
+      "description": "채널에 메시지를 보냅니다"
+    },
+    "sendEmbed": {
+      "label": "임베드 전송",
+      "description": "채널에 임베드를 보냅니다"
+    },
+    "sendDM": {
+      "label": "DM 전송",
+      "description": "사용자에게 다이렉트 메시지를 보냅니다"
+    },
+    "addRole": {
+      "label": "역할 추가",
+      "description": "멤버에게 역할을 추가합니다"
+    },
+    "removeRole": {
+      "label": "역할 제거",
+      "description": "멤버의 역할을 제거합니다"
+    },
+    "logToChannel": {
+      "label": "채널에 기록",
+      "description": "이벤트 세부 정보를 채널에 기록합니다"
+    },
+    "sendWebhook": {
+      "label": "웹훅 전송",
+      "description": "외부 URL로 HTTP 요청을 보냅니다"
+    },
+    "setNickname": {
+      "label": "별명 설정",
+      "description": "멤버의 별명을 설정합니다"
+    },
+    "createThread": {
+      "label": "스레드 생성",
+      "description": "채널에 새 스레드를 생성합니다"
+    },
+    "addReaction": {
+      "label": "반응 추가",
+      "description": "규칙을 실행시킨 메시지에 반응을 추가합니다"
+    }
   },
-  "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "채널"
+    },
+    "sendMessage_message": {
+      "label": "메시지",
+      "placeholder": "{user}, {channel} 등을 사용할 수 있습니다"
+    },
+    "sendEmbed_channelId": {
+      "label": "채널"
+    },
+    "sendEmbed_embed_title": {
+      "label": "임베드 제목",
+      "placeholder": "임베드 제목..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "임베드 설명",
+      "placeholder": "임베드 설명... {user}, {channel} 등 사용 가능"
+    },
+    "sendEmbed_embed_color": {
+      "label": "임베드 색상"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "임베드 바닥글",
+      "placeholder": "바닥글 텍스트..."
+    },
+    "sendDM_message": {
+      "label": "메시지",
+      "placeholder": "DM 메시지... {user}, {guild} 등 사용 가능"
+    },
+    "addRole_roleId": {
+      "label": "역할"
+    },
+    "removeRole_roleId": {
+      "label": "역할"
+    },
+    "logToChannel_channelId": {
+      "label": "채널"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "웹훅 URL"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "HTTP 메서드"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "헤더 (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "본문 템플릿",
+      "placeholder": "JSON 본문... {user}, {channel} 등 사용 가능"
+    },
+    "setNickname_nickname": {
+      "label": "별명",
+      "placeholder": "새 별명... {user.name} 사용 가능"
+    },
+    "createThread_channelId": {
+      "label": "채널"
+    },
+    "createThread_threadName": {
+      "label": "스레드 이름",
+      "placeholder": "스레드 이름... {user.name} 등 사용 가능"
+    },
+    "addReaction_emoji": {
+      "label": "이모지",
+      "placeholder": "유니코드 이모지 또는 커스텀 이모지 ID"
+    }
   },
-  "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
-  },
-  "operatorShort": {
-    "equals": "=",
-    "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
-    "greaterThan": ">",
-    "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
-  },
-  "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
-  },
-  "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
-    "duplicate": "복제",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
-  },
-  "actionPreview": {
-    "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
-  },
-  "validation": {
-    "noEntryStep": "트리거를 단계에 연결하세요. 이 워크플로에는 시작 지점이 없습니다",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+  "templateVariables": {
+    "user": "사용자 멘션 (예: @사용자)",
+    "user_name": "사용자 이름",
+    "user_tag": "사용자 태그 (예: User#0001)",
+    "user_id": "사용자 ID",
+    "channel": "채널 멘션",
+    "channel_name": "채널 이름",
+    "channel_id": "채널 ID",
+    "role": "역할 멘션",
+    "role_name": "역할 이름",
+    "role_id": "역할 ID",
+    "guild": "서버 이름",
+    "guild_memberCount": "서버 멤버 수",
+    "timestamp": "현재 시각",
+    "message_content": "메시지 내용",
+    "message_id": "메시지 ID",
+    "message_url": "메시지 URL",
+    "emoji": "이모지 (유니코드 또는 커스텀)",
+    "emoji_name": "이모지 이름",
+    "ban_reason": "차단 사유",
+    "old_nickname": "이전 별명",
+    "new_nickname": "새 별명",
+    "boost_since": "부스트 시작 시각",
+    "timeout_until": "타임아웃 만료 시각",
+    "voice_channel": "음성 채널 멘션",
+    "voice_channel_name": "음성 채널 이름",
+    "thread_name": "스레드 이름",
+    "thread_id": "스레드 ID"
   }
 }

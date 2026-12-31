@@ -14,10 +14,6 @@
     "paneMenuLabel": "اقدامات بوم",
     "edgeMenuLabel": "اقدامات اتصال"
   },
-  "breadcrumb": {
-    "guild": "سرور",
-    "automation": "اتوماسیون"
-  },
   "title": "قوانین اتوماسیون",
   "subtitle": "تریگرهای مبتنی بر رویداد و پاسخ‌های خودکار را برای سرور خود پیکربندی کنید.",
   "createRule": "ایجاد قانون",
@@ -45,6 +41,7 @@
   "bulk": {
     "selected": "{{count}} قانون انتخاب شده",
     "selected_other": "{{count}} قانون انتخاب شده",
+    "selected_one": "{{count}} قانون انتخاب شده",
     "enable": "فعال‌سازی",
     "disable": "غیرفعال‌سازی",
     "delete": "حذف",
@@ -52,8 +49,7 @@
   },
   "empty": {
     "title": "شروع کار با اتوماسیون",
-    "description": "یک الگو انتخاب کنید تا سریع شروع کنید، یا از صفر قانون بسازید.",
-    "createFromScratch": "ایجاد از صفر"
+    "description": "یک الگو انتخاب کنید تا سریع شروع کنید، یا از صفر قانون بسازید."
   },
   "noResults": {
     "title": "قانون مطابقی یافت نشد",
@@ -72,15 +68,16 @@
     "banLoggerDesc": "ثبت رویدادهای مسدودیت در کانال مدیریت",
     "autoThread": "رشته خودکار",
     "autoThreadDesc": "ایجاد خودکار رشته هنگام ارسال پیام",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "پیام خوش آمدگویی",
+    "welcomeMessageDefault": "به سرور خوش آمدی، {user}! خوشحالیم که اینجایی.",
+    "autoRoleName": "نقش خودکار",
+    "logDeletedName": "ثبت پیام های حذف شده",
+    "boostThankYouName": "تشکر از بوست",
+    "boostThankYouDefault": "ممنون که {guild} را بوست کردی، {user}! فوق‌العاده‌ای!",
+    "banLoggerName": "ثبت مسدودیت ها",
+    "autoThreadName": "رشته خودکار",
+    "autoThreadDefault": "گفتگو: {user.name}",
+    "browse": "مرور الگوها"
   },
   "deleteDialog": {
     "title": "حذف قانون",
@@ -91,6 +88,7 @@
     "title": "حذف قوانین انتخاب‌شده",
     "description": "آیا مطمئن هستید که می‌خواهید {{count}} قانون را حذف کنید؟ این عمل قابل بازگشت نیست.",
     "description_other": "آیا مطمئن هستید که می‌خواهید {{count}} قانون را حذف کنید؟ این عمل قابل بازگشت نیست.",
+    "description_one": "آیا مطمئن هستید که می‌خواهید {{count}} قانون را حذف کنید؟ این عمل قابل بازگشت نیست.",
     "confirm": "حذف همه"
   },
   "toast": {
@@ -108,27 +106,17 @@
     "bulkDeleted": "{{count}} قانون حذف شد",
     "bulkDeleteFailed": "حذف قوانین ناموفق بود",
     "updated": "قانون به‌روزرسانی شد",
-    "created": "قانون ایجاد شد"
+    "created": "قانون ایجاد شد",
+    "ruleRestored": "قانون بازیابی شد"
   },
   "form": {
-    "ruleName": "نام قانون",
-    "ruleNamePlaceholder": "قانون من...",
     "eventType": "نوع رویداد",
-    "selectEvent": "یک رویداد انتخاب کنید...",
-    "priority": "اولویت",
     "actions": "اقدامات",
-    "addAction": "+ افزودن اقدام",
     "enabled": "فعال",
-    "editRule": "ویرایش قانون",
-    "createRule": "ایجاد قانون",
-    "workflowView": "نمای گردش کار",
-    "draftRestored": "پیش‌نویس از جلسه قبلی بازیابی شد.",
-    "dismiss": "بستن",
     "atLeastOneAction": "حداقل یک اقدام باید با نوع مشخص پیکربندی شود.",
     "saving": "در حال ذخیره...",
     "update": "به‌روزرسانی قانون",
-    "create": "ایجاد قانون",
-    "cancel": "لغو"
+    "create": "ایجاد قانون"
   },
   "conditions": {
     "title": "شرایط",
@@ -139,17 +127,13 @@
     "addRole": "افزودن نقش...",
     "excludeChannel": "حذف کانال...",
     "excludeRole": "حذف نقش...",
-    "userId": "شناسه کاربر...",
     "addConditions": "شرایطی برای فیلتر کردن زمان اجرای این قانون اضافه کنید",
     "active": "فعال",
     "description": "در صورت تنظیم، این قانون فقط در صورتی اجرا می‌شود که رویداد با همه فیلترهای شامل‌کردن مطابقت داشته باشد و با هیچ‌کدام از فیلترهای حذف مطابقت نداشته باشد.",
     "include": "شامل‌کردن (فهرست سفید)",
     "exclude": "حذف (فهرست سیاه)",
     "clearAll": "پاک کردن همه شرایط",
-    "removeItem": "حذف {{label}}",
     "collapse": "جمع کردن شرط‌ها",
-    "userIdInvalid": "یک شناسه کاربری معتبر Discord وارد کنید (۱۷ تا ۲۰ رقم)",
-    "addUserId": "افزودن شناسه کاربر",
     "includeChannels": "فقط در این کانال‌ها",
     "includeRoles": "فقط اعضای دارای این نقش‌ها",
     "includeUsers": "فقط این اعضا",
@@ -157,190 +141,199 @@
     "excludeRoles": "هرگز اعضای دارای این نقش‌ها",
     "excludeUsers": "هرگز این اعضا",
     "unsupportedWarning": "این راه‌انداز نمی‌تواند این فیلترها ({{filters}}) را ارزیابی کند، بنابراین تا زمانی که تنظیم شده باشند قانون هرگز اجرا نمی‌شود.",
-    "removeUnsupported": "حذف فیلترهایی که قابل اعمال نیستند"
+    "removeUnsupported": "حذف فیلترهایی که قابل اعمال نیستند",
+    "addMember": "افزودن عضو...",
+    "memberSearchHint": "برای جستجوی اعضا، نامی بنویسید"
   },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "اتصال امکان‌پذیر نیست: یک چرخه ایجاد می‌کند"
-    },
-    "labels": {
-      "rules": "قوانین",
-      "field": "فیلد",
-      "operator": "عملگر",
-      "value": "مقدار"
-    },
-    "status": {
-      "ready": "آماده",
-      "notConfigured": "پیکربندی نشده"
-    },
+  "editor": {
+    "backToRules": "قوانین",
+    "ruleNamePlaceholder": "نام قانون...",
+    "priorityTooltip": "اولویت (۰ تا ۱۰۰)",
+    "addAction": "اقدام",
+    "addCondition": "شرط",
+    "addDelay": "تأخیر",
+    "genericError": "خطایی رخ داد",
+    "canvasLabel": "بوم ویرایشگر گردش کار. برای اتصال مراحل، دستگیره‌های گره‌ها را بکشید.",
+    "fitToView": "متناسب با نما",
+    "disconnectHint": "برای اتصال، دستگیره‌ها را بکشید؛ برای قطع اتصال، روی خط کلیک کنید + Del",
     "shortcuts": {
       "close": "بستن",
       "save": "ذخیره",
       "removeNode": "حذف گره",
       "addAction": "افزودن اقدام",
       "fitView": "تنظیم نما"
-    }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "متناسب با نما",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
     },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
+    "issues_one": "{{count}} مشکل",
+    "issues_other": "{{count}} مشکل",
+    "draftRestored": "پیش‌نویس از جلسه قبلی بازیابی شد",
+    "discardDraftAction": "کنار گذاشتن پیش‌نویس",
     "discardChangesTitle": "تغییرات ذخیره‌نشده کنار گذاشته شود؟",
     "discardChangesDescription": "این قانون تغییراتی دارد که ذخیره نشده‌اند. با بستن ویرایشگر از بین می‌روند.",
     "discardChanges": "کنار گذاشتن تغییرات",
-    "draftRestored": "پیش‌نویس از جلسه قبلی بازیابی شد",
-    "discardDraftAction": "کنار گذاشتن پیش‌نویس",
-    "discardTitle": "تغییرات کنار گذاشته شود؟",
-    "discardDescription": "تغییرات ذخیره‌نشده دارید. پیش‌نویس شما به‌صورت محلی ذخیره می‌شود، اما از ویرایشگر خارج می‌شوید.",
-    "discardConfirm": "کنار گذاشتن و بستن"
+    "issuesErrorHint": "پیش از ذخیره قانون، این موارد را برطرف کنید. برای رفتن به هر مورد، آن را انتخاب کنید.",
+    "issuesWarningHint": "این موارد مانع ذخیره نمی‌شوند، اما ممکن است قانون آن‌طور که انتظار دارید عمل نکند.",
+    "saveBlocked_one": "ذخیره ممکن نیست: ابتدا باید {{count}} مشکل برطرف شود",
+    "saveBlocked_other": "ذخیره ممکن نیست: ابتدا باید {{count}} مشکل برطرف شود",
+    "zoomIn": "بزرگ‌نمایی",
+    "zoomOut": "کوچک‌نمایی",
+    "miniMap": "نقشه کوچک گردش کار",
+    "nodeHint": "برای انتخاب مرحله، Enter یا Space را فشار دهید. سپس کلیدهای جهت‌نما آن را جابه‌جا می‌کنند، Delete آن را حذف می‌کند و Escape لغو می‌کند.",
+    "edgeHint": "برای انتخاب اتصال، Enter یا Space را فشار دهید. سپس Delete آن را حذف می‌کند و Escape لغو می‌کند."
   },
   "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
+    "trigger": "تنظیمات محرک",
+    "condition": "شرط",
+    "delay": "تأخیر",
+    "actionStep": "مرحله اقدام",
+    "action": "اقدام {{index}}",
+    "settings": "تنظیمات",
+    "filters": "فیلترها",
+    "vars": "متغیرها",
+    "variables": "متغیرها",
+    "eventType": "نوع رویداد",
+    "selectEvent": "انتخاب رویداد...",
+    "searchEvent": "جستجوی رویدادها...",
+    "noEventResults": "رویدادی یافت نشد",
+    "search": "جستجو...",
+    "noResults": "نتیجه‌ای یافت نشد",
+    "actionType": "نوع اقدام",
+    "selectAction": "انتخاب اقدام...",
     "moveUp": "انتقال به بالا",
     "moveDown": "انتقال به پایین",
     "removeAction": "حذف اقدام",
     "removeStep": "حذف مرحله",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+    "removeCondition": "حذف شرط",
+    "removeDelay": "حذف تأخیر",
+    "stepNotFound": "مرحله یافت نشد",
+    "field": "فیلد",
+    "selectField": "انتخاب فیلد...",
+    "operator": "عملگر",
+    "selectOperator": "انتخاب عملگر...",
+    "value": "مقدار",
+    "valuePlaceholder": "مقدار برای مقایسه...",
+    "commaSeparated": "مقادیر جداشده با ویرگول",
+    "yesBranchLabel": "شاخه بله ←",
+    "yesBranchDesc": " وقتی شرط برقرار باشد ادامه می‌یابد",
+    "noBranchLabel": "شاخه خیر ←",
+    "noBranchDesc": " وقتی شرط برقرار نباشد ادامه می‌یابد",
+    "delaySeconds": "تأخیر (ثانیه)",
+    "delayRange": "۱ تا ۳۰۰ ثانیه (حداکثر ۵ دقیقه)",
+    "noVariables": "برای دیدن متغیرهای موجود، ابتدا نوع رویداد را انتخاب کنید.",
+    "variablesHint": "برای کپی کردن هر متغیر روی آن کلیک کنید. می‌توانید از آن در فیلدهای پیام و متن استفاده کنید.",
+    "copied": "کپی شد!",
+    "copyVariable": "کپی {{name}}",
+    "connections": "اتصال‌ها",
+    "thenTarget": "اگر برقرار بود، برو به",
+    "elseTarget": "اگر برقرار نبود، برو به",
+    "nextTarget": "مرحله بعد",
+    "endStop": "پایان (توقف در اینجا)",
+    "selectStep": "انتخاب مرحله",
+    "removeConfirmDescription": "این مورد از گردش کار حذف می‌شود. تا پیش از ذخیره هنوز می‌توانید لغو کنید."
   },
   "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+    "channelId": "شناسه کانال",
+    "channelName": "نام کانال",
+    "userId": "شناسه کاربر",
+    "userName": "نام کاربر",
+    "roleId": "شناسه نقش",
+    "roleName": "نام نقش",
+    "messageContent": "محتوای پیام",
+    "memberCount": "تعداد اعضا"
   },
   "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
+    "equals": "برابر است با",
+    "notEquals": "برابر نیست با",
+    "contains": "شامل است",
+    "notContains": "شامل نیست",
+    "startsWith": "شروع می‌شود با",
+    "endsWith": "پایان می‌یابد با",
+    "greaterThan": "بزرگ‌تر از",
+    "lessThan": "کوچک‌تر از",
+    "hasRole": "نقش را دارد",
+    "notHasRole": "نقش را ندارد",
+    "inList": "در فهرست هست",
+    "notInList": "در فهرست نیست"
   },
   "operatorShort": {
     "equals": "=",
     "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
+    "contains": "شامل",
+    "notContains": "بدون",
+    "startsWith": "شروع با",
+    "endsWith": "پایان با",
     "greaterThan": ">",
     "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
+    "hasRole": "دارای نقش",
+    "notHasRole": "بدون نقش",
+    "inList": "در",
+    "notInList": "نه در"
   },
   "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
+    "trigger": "محرک",
+    "action": "اقدام {{index}}",
+    "condition": "شرط",
+    "delay": "تأخیر",
+    "selectTrigger": "انتخاب محرک",
+    "selectAction": "انتخاب اقدام",
+    "ifField": "اگر {{field}}",
+    "configureCondition": "پیکربندی شرط",
+    "delayLabel": "تأخیر",
+    "wait": "انتظار {{duration}}",
+    "nextStep": "مرحله بعد",
+    "yesThen": "بله (آنگاه)",
+    "noElse": "خیر (وگرنه)",
+    "unconfigured": "پیکربندی نشده",
+    "ariaTrigger": "محرک: {{label}}",
+    "ariaAction": "اقدام {{index}}: {{label}}",
+    "ariaCondition": "شرط: {{label}}",
+    "ariaDelay": "تأخیر: {{label}}",
+    "branchYes": "بله",
+    "branchNo": "خیر",
+    "hasError": "خطا دارد",
+    "hasWarning": "هشدار دارد",
+    "activeFilters_one": "{{count}} فیلتر فعال",
+    "activeFilters_other": "{{count}} فیلتر فعال"
   },
   "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
+    "never": "هرگز",
     "duplicate": "تکثیر",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
+    "select": "انتخاب",
+    "steps": "+{{count}} مرحله",
+    "selectRule": "انتخاب {{name}}",
+    "enableRuleNamed": "فعال‌سازی {{name}}",
+    "disableRuleNamed": "غیرفعال‌سازی {{name}}",
+    "misconfiguredBadge": "ناقص",
+    "misconfiguredHint": "یکی از اقدامات یک تنظیم ضروری را کم دارد، بنابراین این قانون نمی‌تواند اجرا شود. برای تکمیل پیکربندی، آن را باز کنید."
   },
   "actionPreview": {
     "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
+    "roleId": "شناسه نقش: {{id}}...",
+    "webhookConfigured": "Webhook پیکربندی شده",
+    "channelConfigured": "کانال پیکربندی شده"
   },
   "validation": {
     "noEntryStep": "محرک را به یک مرحله متصل کنید — این گردش کار نقطه شروع ندارد",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+    "nameRequired": "نام قانون الزامی است",
+    "noEventType": "نوع رویداد انتخاب نشده است",
+    "atLeastOneAction": "حداقل یک اقدام باید پیکربندی شود",
+    "actionLabel": "اقدام {{index}}",
+    "actionStepLabel": "اقدام \"{{id}}\"",
+    "conditionValueEmpty": "شرط \"{{id}}\": مقدار خالی است",
+    "conditionNoBranches": "شرط \"{{id}}\": هیچ شاخه‌ای متصل نیست",
+    "delayOutOfRange": "تأخیر \"{{id}}\": باید بین ۱ تا ۳۰۰ ثانیه باشد",
+    "delayNotConnected": "تأخیر \"{{id}}\": به مرحله بعدی متصل نیست",
+    "stepUnreachable": "مرحله \"{{id}}\" از محرک قابل دسترسی نیست",
+    "noActionType": "{{label}}: نوع اقدام انتخاب نشده است",
+    "fieldRequired": "{{label}}: {{field}} الزامی است"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "اتصال امکان‌پذیر نیست: یک چرخه ایجاد می‌کند"
+    },
+    "status": {
+      "ready": "آماده",
+      "notConfigured": "پیکربندی نشده"
+    }
   },
   "eventTypes": {
     "memberJoin": {
@@ -419,5 +412,144 @@
       "label": "پایان بوست",
       "description": "وقتی عضوی بوست کردن سرور را متوقف می‌کند"
     }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "ارسال پیام",
+      "description": "ارسال پیام به یک کانال"
+    },
+    "sendEmbed": {
+      "label": "ارسال Embed",
+      "description": "ارسال Embed به یک کانال"
+    },
+    "sendDM": {
+      "label": "ارسال پیام خصوصی",
+      "description": "ارسال پیام خصوصی به کاربر"
+    },
+    "addRole": {
+      "label": "افزودن نقش",
+      "description": "افزودن نقش به عضو"
+    },
+    "removeRole": {
+      "label": "حذف نقش",
+      "description": "حذف نقش از عضو"
+    },
+    "logToChannel": {
+      "label": "ثبت در کانال",
+      "description": "ثبت جزئیات رویداد در یک کانال"
+    },
+    "sendWebhook": {
+      "label": "ارسال Webhook",
+      "description": "ارسال درخواست HTTP به یک URL خارجی"
+    },
+    "setNickname": {
+      "label": "تنظیم نام مستعار",
+      "description": "تنظیم نام مستعار عضو"
+    },
+    "createThread": {
+      "label": "ایجاد رشته",
+      "description": "ایجاد رشته جدید در کانال"
+    },
+    "addReaction": {
+      "label": "افزودن واکنش",
+      "description": "افزودن واکنش به پیامی که قانون را فعال کرده است"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "کانال"
+    },
+    "sendMessage_message": {
+      "label": "پیام",
+      "placeholder": "از {user}، {channel} و مانند آن استفاده کنید"
+    },
+    "sendEmbed_channelId": {
+      "label": "کانال"
+    },
+    "sendEmbed_embed_title": {
+      "label": "عنوان Embed",
+      "placeholder": "عنوان Embed..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "توضیحات Embed",
+      "placeholder": "توضیحات Embed... از {user}، {channel} و مانند آن پشتیبانی می‌کند"
+    },
+    "sendEmbed_embed_color": {
+      "label": "رنگ Embed"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "پاورقی Embed",
+      "placeholder": "متن پاورقی..."
+    },
+    "sendDM_message": {
+      "label": "پیام",
+      "placeholder": "متن پیام خصوصی... از {user}، {guild} و مانند آن پشتیبانی می‌کند"
+    },
+    "addRole_roleId": {
+      "label": "نقش"
+    },
+    "removeRole_roleId": {
+      "label": "نقش"
+    },
+    "logToChannel_channelId": {
+      "label": "کانال"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "نشانی Webhook"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "متد HTTP"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "هدرها (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "الگوی بدنه",
+      "placeholder": "بدنه JSON... از {user}، {channel} و مانند آن پشتیبانی می‌کند"
+    },
+    "setNickname_nickname": {
+      "label": "نام مستعار",
+      "placeholder": "نام مستعار جدید... از {user.name} پشتیبانی می‌کند"
+    },
+    "createThread_channelId": {
+      "label": "کانال"
+    },
+    "createThread_threadName": {
+      "label": "نام رشته",
+      "placeholder": "نام رشته... از {user.name} و مانند آن پشتیبانی می‌کند"
+    },
+    "addReaction_emoji": {
+      "label": "ایموجی",
+      "placeholder": "ایموجی Unicode یا شناسه ایموجی سفارشی"
+    }
+  },
+  "templateVariables": {
+    "user": "منشن کاربر (مثلاً @User)",
+    "user_name": "نام کاربری",
+    "user_tag": "تگ کاربر (مثلاً User#0001)",
+    "user_id": "شناسه کاربر",
+    "channel": "منشن کانال",
+    "channel_name": "نام کانال",
+    "channel_id": "شناسه کانال",
+    "role": "منشن نقش",
+    "role_name": "نام نقش",
+    "role_id": "شناسه نقش",
+    "guild": "نام سرور",
+    "guild_memberCount": "تعداد اعضای سرور",
+    "timestamp": "تاریخ و ساعت کنونی",
+    "message_content": "محتوای پیام",
+    "message_id": "شناسه پیام",
+    "message_url": "نشانی URL پیام",
+    "emoji": "ایموجی (Unicode یا سفارشی)",
+    "emoji_name": "نام ایموجی",
+    "ban_reason": "دلیل مسدودیت",
+    "old_nickname": "نام مستعار قبلی",
+    "new_nickname": "نام مستعار جدید",
+    "boost_since": "تاریخ و ساعت شروع بوست",
+    "timeout_until": "تاریخ و ساعت پایان سکوت",
+    "voice_channel": "منشن کانال صوتی",
+    "voice_channel_name": "نام کانال صوتی",
+    "thread_name": "نام رشته",
+    "thread_id": "شناسه رشته"
   }
 }

@@ -1,4 +1,4 @@
-import { createContext, useContext, useState, useMemo, useRef, useEffect, useId } from "react";
+import { createContext, useContext, useState, useRef, useEffect, useId } from "react";
 import { useTranslation } from "react-i18next";
 import type { TFunction } from "i18next";
 import { MemberFilter } from "../../moderation/components/MemberFilter";
@@ -279,16 +279,12 @@ function TriggerPanel({
   const labels = useAutomationLabels(constants);
   const variables = eventType ? (constants.eventTypeVariables[eventType] ?? []) : [];
 
-  const eventOptions = useMemo(
-    () =>
-      Object.entries(constants.eventTypes).map(([value, info]) => ({
-        value,
-        label: info.label,
-        keywords: info.description,
-        icon: <Icon name={EVENT_ICONS[value] ?? "bolt"} size={16} />,
-      })),
-    [constants.eventTypes],
-  );
+  const eventOptions = Object.keys(constants.eventTypes).map((value) => ({
+    value,
+    label: labels.eventLabel(value),
+    keywords: labels.eventDescription(value),
+    icon: <Icon name={EVENT_ICONS[value] ?? "bolt"} size={16} />,
+  }));
 
   const conditionCount =
     (conditions.channelIds?.length ?? 0) +
@@ -398,6 +394,7 @@ function ActionSettings({
   onFieldChange: (key: string, value: unknown) => void;
 }) {
   const { t } = useTranslation(["rules", "common"]);
+  const labels = useAutomationLabels(constants);
   const { data: channels = [] } = useChannels(guildId);
   const { data: roles = [] } = useRoles(guildId);
   const real = usePreviewContext(guildId);
@@ -415,7 +412,7 @@ function ActionSettings({
         <SearchableSelect
           id={actionTypeId}
           required
-          options={buildActionTypeOptions(constants.actionTypes)}
+          options={buildActionTypeOptions(constants.actionTypes, labels)}
           value={action.type || null}
           onValueChange={(v) => v && onTypeChange(v)}
           placeholder={t("panel.selectAction")}
@@ -524,7 +521,8 @@ function ActionPanel({
   canRemove,
 }: ActionPanelProps) {
   const { t } = useTranslation(["rules", "common"]);
-  const variables = buildAutomationVariables(constants, eventType);
+  const labels = useAutomationLabels(constants);
+  const variables = buildAutomationVariables(constants, eventType, labels.variableDescription);
 
   const handleTypeChange = (newType: string) => {
     onActionChange(
@@ -714,7 +712,7 @@ function stepShortLabel(step: RuleStep, constants: Constants, t: TFunction): str
   }
   if (step.type === "condition") {
     return step.condition.field
-      ? t("nodes.ifField", { field: step.condition.field })
+      ? t("nodes.ifField", { field: t(`conditionFields.${step.condition.field}`) })
       : t("nodes.configureCondition");
   }
   return t("nodes.delayLabel");
@@ -772,7 +770,8 @@ function StepPanel({
   onStepRemove,
 }: StepPanelProps) {
   const { t } = useTranslation(["rules", "common"]);
-  const variables = buildAutomationVariables(constants, eventType);
+  const labels = useAutomationLabels(constants);
+  const variables = buildAutomationVariables(constants, eventType, labels.variableDescription);
   const step = steps.find((s) => s.id === stepId);
   if (!step) return <p className="text-xs text-text-muted">{t("panel.stepNotFound")}</p>;
 
@@ -962,6 +961,7 @@ function VariablesTab({
   constants: Constants;
 }) {
   const { t } = useTranslation("rules");
+  const labels = useAutomationLabels(constants);
   const [copiedVar, setCopiedVar] = useState<string | null>(null);
 
   const copyVariable = async (variable: string) => {
@@ -988,7 +988,7 @@ function VariablesTab({
       </p>
       <div className="flex flex-wrap gap-1.5">
         {variables.map((v) => (
-          <Hint key={v} text={constants.templateVariables[v] ?? v}><Badge
+          <Hint key={v} text={labels.variableDescription(v)}><Badge
             variant={copiedVar === v ? "success" : "secondary"}
             role="button"
             tabIndex={0}

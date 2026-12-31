@@ -55,9 +55,9 @@ export function RuleList({
     const actions = ruleActions(rule);
     const more = Math.max(rule.steps?.length ?? 0, actions.length) - Math.min(actions.length, SHOWN_ACTIONS);
     return (
-      <span className="flex flex-wrap items-center gap-x-1.5 xl:flex-nowrap xl:whitespace-nowrap">
+      <span className="flex flex-wrap items-center gap-x-1.5">
         {actions.slice(0, SHOWN_ACTIONS).map((action, index) => (
-          <span key={index} className="flex items-center gap-1.5">
+          <span key={index} className="flex items-center gap-1.5 whitespace-nowrap">
             {index > 0 && <Icon name="arrow_forward" size={12} className="text-text-muted rtl:rotate-180" />}
             {action.type ? labels.actionLabel(action.type) : t("nodes.unconfigured")}
           </span>
@@ -101,7 +101,7 @@ export function RuleList({
                 />
               </TableCell>
             )}
-            <TableCell>
+            <TableCell className="md:min-w-52">
               <OpenButton
                 open={false}
                 onOpen={() => onEdit(rule)}
@@ -119,13 +119,13 @@ export function RuleList({
               )}
             </TableCell>
             <TableCell className="hidden md:table-cell">
-              <span className="flex items-center gap-2 xl:whitespace-nowrap">
+              <span className="flex items-center gap-2">
                 <Icon name={EVENT_ICONS[rule.eventType] ?? "bolt"} size={16} className="shrink-0 text-text-muted" />
                 {labels.eventLabel(rule.eventType)}
               </span>
             </TableCell>
             <TableCell className="hidden lg:table-cell">{what(rule)}</TableCell>
-            <TableCell className="hidden whitespace-nowrap text-text-muted md:table-cell">
+            <TableCell className="hidden text-text-muted md:table-cell">
               {rule.lastFired ? formatTimeAgo(rule.lastFired) : t("ruleList.never")}
             </TableCell>
             <TableCell className="hidden text-text-muted tabular-nums xl:table-cell">{rule.priority}</TableCell>

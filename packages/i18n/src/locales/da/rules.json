@@ -14,10 +14,6 @@
     "paneMenuLabel": "Lærredshandlinger",
     "edgeMenuLabel": "Forbindelseshandlinger"
   },
-  "breadcrumb": {
-    "guild": "Server",
-    "automation": "Automatisering"
-  },
   "title": "Automatiseringsregler",
   "subtitle": "Konfigurer hændelsesdrevne udløsere og automatiserede svar for din server.",
   "createRule": "Opret regel",
@@ -45,6 +41,7 @@
   "bulk": {
     "selected": "{{count}} regel valgt",
     "selected_other": "{{count}} regler valgt",
+    "selected_one": "{{count}} regel valgt",
     "enable": "Aktiver",
     "disable": "Deaktiver",
     "delete": "Slet",
@@ -52,8 +49,7 @@
   },
   "empty": {
     "title": "Kom i gang med automatisering",
-    "description": "Vælg en skabelon for at komme hurtigt i gang, eller opret en regel fra bunden.",
-    "createFromScratch": "Opret fra bunden"
+    "description": "Vælg en skabelon for at komme hurtigt i gang, eller opret en regel fra bunden."
   },
   "noResults": {
     "title": "Ingen matchende regler",
@@ -72,15 +68,16 @@
     "banLoggerDesc": "Log udelukkelseshændelser til en modereringskanal",
     "autoThread": "Autotråd",
     "autoThreadDesc": "Opret automatisk en tråd, når en besked sendes",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "Velkomstbesked",
+    "welcomeMessageDefault": "Velkommen til serveren, {user}! Vi er glade for at have dig med.",
+    "autoRoleName": "Autorolle",
+    "logDeletedName": "Log slettede beskeder",
+    "boostThankYouName": "Boost-tak",
+    "boostThankYouDefault": "Tak, fordi du booster {guild}, {user}! Du er fantastisk!",
+    "banLoggerName": "Udelukkelseslogger",
+    "autoThreadName": "Autotråd",
+    "autoThreadDefault": "Diskussion: {user.name}",
+    "browse": "Gennemse skabeloner"
   },
   "deleteDialog": {
     "title": "Slet regel",
@@ -91,6 +88,7 @@
     "title": "Slet valgte regler",
     "description": "Er du sikker på, at du vil slette {{count}} regel? Denne handling kan ikke fortrydes.",
     "description_other": "Er du sikker på, at du vil slette {{count}} regler? Denne handling kan ikke fortrydes.",
+    "description_one": "Er du sikker på, at du vil slette {{count}} regel? Denne handling kan ikke fortrydes.",
     "confirm": "Slet alle"
   },
   "toast": {
@@ -108,27 +106,17 @@
     "bulkDeleted": "{{count}} regler slettet",
     "bulkDeleteFailed": "Kunne ikke slette regler",
     "updated": "Regel opdateret",
-    "created": "Regel oprettet"
+    "created": "Regel oprettet",
+    "ruleRestored": "Regel gendannet"
   },
   "form": {
-    "ruleName": "Regelnavn",
-    "ruleNamePlaceholder": "Min regel...",
     "eventType": "Hændelsestype",
-    "selectEvent": "Vælg hændelse...",
-    "priority": "Prioritet",
     "actions": "Handlinger",
-    "addAction": "+ Tilføj handling",
     "enabled": "Aktiveret",
-    "editRule": "Rediger regel",
-    "createRule": "Opret regel",
-    "workflowView": "Arbejdsgangsvisning",
-    "draftRestored": "Kladde gendannet fra forrige session.",
-    "dismiss": "Afvis",
     "atLeastOneAction": "Mindst én handling skal konfigureres med en type.",
     "saving": "Gemmer...",
     "update": "Opdater regel",
-    "create": "Opret regel",
-    "cancel": "Annuller"
+    "create": "Opret regel"
   },
   "conditions": {
     "title": "Betingelser",
@@ -139,17 +127,13 @@
     "addRole": "Tilføj rolle...",
     "excludeChannel": "Ekskluder kanal...",
     "excludeRole": "Ekskluder rolle...",
-    "userId": "Bruger-ID...",
     "addConditions": "Tilføj betingelser for at filtrere, hvornår denne regel udløses",
     "active": "aktiv",
     "description": "Når dette er indstillet, udløses reglen kun, hvis hændelsen matcher alle inkluderingsfiltre og ingen af ekskluderingsfiltrene.",
     "include": "Inkluder (hvidliste)",
     "exclude": "Ekskluder (sortliste)",
     "clearAll": "Ryd alle betingelser",
-    "removeItem": "Fjern {{label}}",
     "collapse": "Skjul betingelser",
-    "userIdInvalid": "Indtast et gyldigt Discord-bruger-id (17–20 cifre)",
-    "addUserId": "Tilføj bruger-id",
     "includeChannels": "Kun i disse kanaler",
     "includeRoles": "Kun medlemmer med disse roller",
     "includeUsers": "Kun disse medlemmer",
@@ -157,190 +141,199 @@
     "excludeRoles": "Aldrig medlemmer med disse roller",
     "excludeUsers": "Aldrig disse medlemmer",
     "unsupportedWarning": "Denne udløser kan ikke evaluere disse filtre ({{filters}}), så reglen udløses aldrig, så længe de er angivet.",
-    "removeUnsupported": "Fjern filtre, der ikke kan anvendes"
+    "removeUnsupported": "Fjern filtre, der ikke kan anvendes",
+    "addMember": "Tilføj medlem...",
+    "memberSearchHint": "Skriv et navn for at søge efter medlemmer"
   },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "Kan ikke forbinde: ville skabe en cyklus"
-    },
-    "labels": {
-      "rules": "Regler",
-      "field": "Felt",
-      "operator": "Operator",
-      "value": "Værdi"
-    },
-    "status": {
-      "ready": "Klar",
-      "notConfigured": "Ikke konfigureret"
-    },
+  "editor": {
+    "backToRules": "Regler",
+    "ruleNamePlaceholder": "Regelnavn...",
+    "priorityTooltip": "Prioritet (0–100)",
+    "addAction": "Handling",
+    "addCondition": "Betingelse",
+    "addDelay": "Forsinkelse",
+    "genericError": "Der opstod en fejl",
+    "canvasLabel": "Lærred til redigering af arbejdsgangen. Træk i nodernes forbindelsespunkter for at forbinde trin.",
+    "fitToView": "Tilpas til visningen",
+    "disconnectHint": "Træk i forbindelsespunkterne for at forbinde. Klik på en linje, og tryk på Del for at afbryde forbindelsen",
     "shortcuts": {
       "close": "Luk",
       "save": "Gem",
       "removeNode": "Fjern node",
       "addAction": "Tilføj handling",
       "fitView": "Tilpas visning"
-    }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "Tilpas til visningen",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
     },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
+    "issues_one": "{{count}} problem",
+    "issues_other": "{{count}} problemer",
+    "draftRestored": "Kladde gendannet fra en tidligere session",
+    "discardDraftAction": "Kassér kladde",
     "discardChangesTitle": "Kassér ikke-gemte ændringer?",
     "discardChangesDescription": "Denne regel har ændringer, der ikke er gemt. Hvis du lukker editoren, går de tabt.",
     "discardChanges": "Kassér ændringer",
-    "draftRestored": "Kladde gendannet fra en tidligere session",
-    "discardDraftAction": "Kassér kladde",
-    "discardTitle": "Kassér ændringer?",
-    "discardDescription": "Du har ikke-gemte ændringer. Din kladde gemmes lokalt, men du forlader editoren.",
-    "discardConfirm": "Kassér og luk"
+    "issuesErrorHint": "Ret disse fejl, før reglen kan gemmes. Vælg en for at hoppe til den.",
+    "issuesWarningHint": "Du kan stadig gemme, men reglen fungerer måske ikke, som du forventer.",
+    "saveBlocked_one": "Kan ikke gemme: {{count}} problem skal løses først",
+    "saveBlocked_other": "Kan ikke gemme: {{count}} problemer skal løses først",
+    "zoomIn": "Zoom ind",
+    "zoomOut": "Zoom ud",
+    "miniMap": "Lille kort over arbejdsgangen",
+    "nodeHint": "Tryk på Enter eller mellemrum for at vælge et trin. Derefter flytter piletasterne det, Delete fjerner det, og Escape annullerer.",
+    "edgeHint": "Tryk på Enter eller mellemrum for at vælge en forbindelse. Derefter fjerner Delete den, og Escape annullerer."
   },
   "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
+    "trigger": "Indstillinger for udløser",
+    "condition": "Betingelse",
+    "delay": "Forsinkelse",
+    "actionStep": "Handlingstrin",
+    "action": "Handling {{index}}",
+    "settings": "Indstillinger",
+    "filters": "Filtre",
+    "vars": "Var.",
+    "variables": "Variabler",
+    "eventType": "Hændelsestype",
+    "selectEvent": "Vælg hændelse...",
+    "searchEvent": "Søg i hændelser...",
+    "noEventResults": "Ingen hændelser fundet",
+    "search": "Søg...",
+    "noResults": "Ingen resultater",
+    "actionType": "Handlingstype",
+    "selectAction": "Vælg handling...",
     "moveUp": "Flyt op",
     "moveDown": "Flyt ned",
     "removeAction": "Fjern handling",
     "removeStep": "Fjern trin",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
+    "removeCondition": "Fjern betingelse",
+    "removeDelay": "Fjern forsinkelse",
+    "stepNotFound": "Trinnet blev ikke fundet",
+    "field": "Felt",
+    "selectField": "Vælg felt...",
     "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+    "selectOperator": "Vælg operator...",
+    "value": "Værdi",
+    "valuePlaceholder": "Værdi at sammenligne med...",
+    "commaSeparated": "Værdier adskilt med komma",
+    "yesBranchLabel": "Ja-gren →",
+    "yesBranchDesc": " fortsætter, når betingelsen er sand",
+    "noBranchLabel": "Nej-gren →",
+    "noBranchDesc": " fortsætter, når betingelsen er falsk",
+    "delaySeconds": "Forsinkelse (sekunder)",
+    "delayRange": "1–300 sekunder (højst 5 minutter)",
+    "noVariables": "Vælg først en hændelsestype for at se de tilgængelige variabler.",
+    "variablesHint": "Klik på en variabel for at kopiere den. Brug den i besked- og tekstfelter.",
+    "copied": "Kopieret!",
+    "copyVariable": "Kopier {{name}}",
+    "connections": "Forbindelser",
+    "thenTarget": "Hvis sand, gå til",
+    "elseTarget": "Hvis falsk, gå til",
+    "nextTarget": "Næste trin",
+    "endStop": "Slut (stop her)",
+    "selectStep": "Vælg et trin",
+    "removeConfirmDescription": "Dette fjernes fra arbejdsgangen. Du kan stadig annullere, inden du gemmer."
   },
   "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+    "channelId": "Kanal-id",
+    "channelName": "Kanalnavn",
+    "userId": "Bruger-id",
+    "userName": "Brugernavn",
+    "roleId": "Rolle-id",
+    "roleName": "Rollenavn",
+    "messageContent": "Beskedens indhold",
+    "memberCount": "Antal medlemmer"
   },
   "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
+    "equals": "Er lig med",
+    "notEquals": "Er ikke lig med",
+    "contains": "Indeholder",
+    "notContains": "Indeholder ikke",
+    "startsWith": "Starter med",
+    "endsWith": "Slutter med",
+    "greaterThan": "Større end",
+    "lessThan": "Mindre end",
+    "hasRole": "Har rollen",
+    "notHasRole": "Har ikke rollen",
+    "inList": "På listen",
+    "notInList": "Ikke på listen"
   },
   "operatorShort": {
     "equals": "=",
     "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
+    "contains": "indeholder",
+    "notContains": "indeholder ikke",
+    "startsWith": "starter med",
+    "endsWith": "slutter med",
     "greaterThan": ">",
     "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
+    "hasRole": "har rollen",
+    "notHasRole": "uden rollen",
+    "inList": "i",
+    "notInList": "ikke i"
   },
   "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
+    "trigger": "Udløser",
+    "action": "Handling {{index}}",
+    "condition": "Betingelse",
+    "delay": "Forsinkelse",
+    "selectTrigger": "Vælg udløser",
+    "selectAction": "Vælg handling",
+    "ifField": "Hvis {{field}}",
+    "configureCondition": "Konfigurer betingelse",
+    "delayLabel": "Forsinkelse",
+    "wait": "Vent {{duration}}",
+    "nextStep": "Næste trin",
+    "yesThen": "Ja (så)",
+    "noElse": "Nej (ellers)",
+    "unconfigured": "Ikke konfigureret",
+    "ariaTrigger": "Udløser: {{label}}",
+    "ariaAction": "Handling {{index}}: {{label}}",
+    "ariaCondition": "Betingelse: {{label}}",
+    "ariaDelay": "Forsinkelse: {{label}}",
+    "branchYes": "Ja",
+    "branchNo": "Nej",
+    "hasError": "Har en fejl",
+    "hasWarning": "Har en advarsel",
+    "activeFilters_one": "{{count}} aktivt filter",
+    "activeFilters_other": "{{count}} aktive filtre"
   },
   "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
+    "never": "Aldrig",
     "duplicate": "Dupliker",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
+    "select": "Vælg",
+    "steps": "+{{count}} trin",
+    "selectRule": "Vælg {{name}}",
+    "enableRuleNamed": "Aktiver {{name}}",
+    "disableRuleNamed": "Deaktiver {{name}}",
+    "misconfiguredBadge": "Ufuldstændig",
+    "misconfiguredHint": "En handling mangler en påkrævet indstilling, så reglen kan ikke køre. Åbn den for at gøre opsætningen færdig."
   },
   "actionPreview": {
     "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
+    "roleId": "Rolle-id: {{id}}...",
+    "webhookConfigured": "Webhook konfigureret",
+    "channelConfigured": "Kanal konfigureret"
   },
   "validation": {
     "noEntryStep": "Forbind udløseren med et trin — dette workflow har intet startpunkt",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+    "nameRequired": "Regelnavn er påkrævet",
+    "noEventType": "Ingen hændelsestype valgt",
+    "atLeastOneAction": "Mindst én handling skal konfigureres",
+    "actionLabel": "Handling {{index}}",
+    "actionStepLabel": "Handling \"{{id}}\"",
+    "conditionValueEmpty": "Betingelse \"{{id}}\": værdien er tom",
+    "conditionNoBranches": "Betingelse \"{{id}}\": ingen grene er forbundet",
+    "delayOutOfRange": "Forsinkelse \"{{id}}\": skal være 1–300 sekunder",
+    "delayNotConnected": "Forsinkelse \"{{id}}\": ikke forbundet til et næste trin",
+    "stepUnreachable": "Trin \"{{id}}\" kan ikke nås fra udløseren",
+    "noActionType": "{{label}}: ingen handlingstype valgt",
+    "fieldRequired": "{{label}}: {{field}} er påkrævet"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "Kan ikke forbinde: ville skabe en cyklus"
+    },
+    "status": {
+      "ready": "Klar",
+      "notConfigured": "Ikke konfigureret"
+    }
   },
   "eventTypes": {
     "memberJoin": {
@@ -419,5 +412,144 @@
       "label": "Boost afsluttet",
       "description": "Når et medlem holder op med at booste serveren"
     }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Send besked",
+      "description": "Send en besked til en kanal"
+    },
+    "sendEmbed": {
+      "label": "Send embed",
+      "description": "Send en embed til en kanal"
+    },
+    "sendDM": {
+      "label": "Send DM",
+      "description": "Send en direkte besked til brugeren"
+    },
+    "addRole": {
+      "label": "Tilføj rolle",
+      "description": "Giv medlemmet en rolle"
+    },
+    "removeRole": {
+      "label": "Fjern rolle",
+      "description": "Fjern en rolle fra medlemmet"
+    },
+    "logToChannel": {
+      "label": "Log til kanal",
+      "description": "Log detaljer om hændelsen til en kanal"
+    },
+    "sendWebhook": {
+      "label": "Send webhook",
+      "description": "Send en HTTP-anmodning til en ekstern URL"
+    },
+    "setNickname": {
+      "label": "Angiv kaldenavn",
+      "description": "Angiv medlemmets kaldenavn"
+    },
+    "createThread": {
+      "label": "Opret tråd",
+      "description": "Opret en ny tråd i kanalen"
+    },
+    "addReaction": {
+      "label": "Tilføj reaktion",
+      "description": "Tilføj en reaktion til den besked, der udløste reglen"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Kanal"
+    },
+    "sendMessage_message": {
+      "label": "Besked",
+      "placeholder": "Brug {user}, {channel} osv."
+    },
+    "sendEmbed_channelId": {
+      "label": "Kanal"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Embed-titel",
+      "placeholder": "Embed-titel..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Embed-beskrivelse",
+      "placeholder": "Embed-beskrivelse... understøtter {user}, {channel} osv."
+    },
+    "sendEmbed_embed_color": {
+      "label": "Embed-farve"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Embed-sidefod",
+      "placeholder": "Tekst i sidefod..."
+    },
+    "sendDM_message": {
+      "label": "Besked",
+      "placeholder": "DM-besked... understøtter {user}, {guild} osv."
+    },
+    "addRole_roleId": {
+      "label": "Rolle"
+    },
+    "removeRole_roleId": {
+      "label": "Rolle"
+    },
+    "logToChannel_channelId": {
+      "label": "Kanal"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "Webhook-URL"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "HTTP-metode"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Headere (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Skabelon til body",
+      "placeholder": "JSON-body... understøtter {user}, {channel} osv."
+    },
+    "setNickname_nickname": {
+      "label": "Kaldenavn",
+      "placeholder": "Nyt kaldenavn... understøtter {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "Kanal"
+    },
+    "createThread_threadName": {
+      "label": "Trådnavn",
+      "placeholder": "Trådnavn... understøtter {user.name} osv."
+    },
+    "addReaction_emoji": {
+      "label": "Emoji",
+      "placeholder": "Unicode-emoji eller id på brugerdefineret emoji"
+    }
+  },
+  "templateVariables": {
+    "user": "Omtale af bruger (f.eks. @Bruger)",
+    "user_name": "Brugernavn",
+    "user_tag": "Brugertag (f.eks. Bruger#0001)",
+    "user_id": "Bruger-id",
+    "channel": "Omtale af kanal",
+    "channel_name": "Kanalnavn",
+    "channel_id": "Kanal-id",
+    "role": "Omtale af rolle",
+    "role_name": "Rollenavn",
+    "role_id": "Rolle-id",
+    "guild": "Servernavn",
+    "guild_memberCount": "Antal medlemmer på serveren",
+    "timestamp": "Aktuel dato og tid",
+    "message_content": "Beskedens indhold",
+    "message_id": "Besked-id",
+    "message_url": "Beskedens URL",
+    "emoji": "Emoji (Unicode eller brugerdefineret)",
+    "emoji_name": "Emojiens navn",
+    "ban_reason": "Årsag til udelukkelse",
+    "old_nickname": "Tidligere kaldenavn",
+    "new_nickname": "Nyt kaldenavn",
+    "boost_since": "Dato og tid for boostets start",
+    "timeout_until": "Dato og tid for timeoutens udløb",
+    "voice_channel": "Omtale af talekanal",
+    "voice_channel_name": "Talekanalens navn",
+    "thread_name": "Trådnavn",
+    "thread_id": "Tråd-id"
   }
 }

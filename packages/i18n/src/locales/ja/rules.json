@@ -14,10 +14,6 @@
     "paneMenuLabel": "キャンバスのアクション",
     "edgeMenuLabel": "接続のアクション"
   },
-  "breadcrumb": {
-    "guild": "サーバー",
-    "automation": "自動化"
-  },
   "title": "自動化ルール",
   "subtitle": "サーバーのイベント駆動トリガーと自動応答を設定します。",
   "createRule": "ルールを作成",
@@ -52,8 +48,7 @@
   },
   "empty": {
     "title": "自動化を始めよう",
-    "description": "テンプレートを選択して素早く始めるか、ルールをゼロから作成します。",
-    "createFromScratch": "ゼロから作成"
+    "description": "テンプレートを選択して素早く始めるか、ルールをゼロから作成します。"
   },
   "noResults": {
     "title": "一致するルールがありません",
@@ -80,7 +75,8 @@
     "boostThankYouDefault": "{guild}をブーストしてくれてありがとう、{user}さん！最高です！",
     "banLoggerName": "BANロガー",
     "autoThreadName": "自動スレッド",
-    "autoThreadDefault": "ディスカッション: {user.name}"
+    "autoThreadDefault": "ディスカッション: {user.name}",
+    "browse": "テンプレートを見る"
   },
   "deleteDialog": {
     "title": "ルールを削除",
@@ -108,27 +104,17 @@
     "bulkDeleted": "{{count}}件のルールを削除しました",
     "bulkDeleteFailed": "ルールの削除に失敗しました",
     "updated": "ルールを更新しました",
-    "created": "ルールを作成しました"
+    "created": "ルールを作成しました",
+    "ruleRestored": "ルールを元に戻しました"
   },
   "form": {
-    "ruleName": "ルール名",
-    "ruleNamePlaceholder": "マイルール...",
     "eventType": "イベントタイプ",
-    "selectEvent": "イベントを選択...",
-    "priority": "優先度",
     "actions": "アクション",
-    "addAction": "+ アクションを追加",
     "enabled": "有効",
-    "editRule": "ルールを編集",
-    "createRule": "ルールを作成",
-    "workflowView": "ワークフロービュー",
-    "draftRestored": "前回のセッションからドラフトを復元しました。",
-    "dismiss": "閉じる",
     "atLeastOneAction": "少なくとも1つのアクションをタイプ付きで設定する必要があります。",
     "saving": "保存中...",
     "update": "ルールを更新",
-    "create": "ルールを作成",
-    "cancel": "キャンセル"
+    "create": "ルールを作成"
   },
   "conditions": {
     "title": "条件",
@@ -139,17 +125,13 @@
     "addRole": "ロールを追加...",
     "excludeChannel": "チャンネルを除外...",
     "excludeRole": "ロールを除外...",
-    "userId": "ユーザーID...",
     "addConditions": "このルールが発動する条件を追加する",
     "active": "アクティブ",
     "description": "設定されている場合、イベントがすべての包含フィルターに一致し、除外フィルターのいずれにも一致しない場合のみこのルールが発動します。",
     "include": "含める（ホワイトリスト）",
     "exclude": "除外する（ブラックリスト）",
     "clearAll": "すべての条件をクリア",
-    "removeItem": "{{label}}を削除",
     "collapse": "条件を折りたたむ",
-    "userIdInvalid": "有効な Discord ユーザー ID を入力してください（17〜20 桁）",
-    "addUserId": "ユーザー ID を追加",
     "includeChannels": "これらのチャンネルのみ",
     "includeRoles": "これらのロールを持つメンバーのみ",
     "includeUsers": "これらのメンバーのみ",
@@ -157,29 +139,9 @@
     "excludeRoles": "これらのロールを持つメンバーでは実行しない",
     "excludeUsers": "これらのメンバーでは実行しない",
     "unsupportedWarning": "このトリガーはこれらのフィルター（{{filters}}）を評価できないため、設定されている間ルールは実行されません。",
-    "removeUnsupported": "適用できないフィルターを削除"
-  },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "接続できません：循環が発生します"
-    },
-    "labels": {
-      "rules": "ルール",
-      "field": "フィールド",
-      "operator": "演算子",
-      "value": "値"
-    },
-    "status": {
-      "ready": "準備完了",
-      "notConfigured": "未設定"
-    },
-    "shortcuts": {
-      "close": "閉じる",
-      "save": "保存",
-      "removeNode": "ノードを削除",
-      "addAction": "アクションを追加",
-      "fitView": "ビューを調整"
-    }
+    "removeUnsupported": "適用できないフィルターを削除",
+    "addMember": "メンバーを追加...",
+    "memberSearchHint": "名前を入力してメンバーを検索"
   },
   "editor": {
     "backToRules": "ルール",
@@ -201,14 +163,19 @@
     },
     "issues_one": "{{count}}件の問題",
     "issues_other": "{{count}}件の問題",
+    "draftRestored": "前回のセッションから下書きを復元しました",
+    "discardDraftAction": "下書きを破棄",
     "discardChangesTitle": "保存していない変更を破棄しますか？",
     "discardChangesDescription": "このルールには保存されていない変更があります。エディターを閉じると失われます。",
     "discardChanges": "変更を破棄",
-    "draftRestored": "前回のセッションから下書きを復元しました",
-    "discardDraftAction": "下書きを破棄",
-    "discardTitle": "変更を破棄しますか？",
-    "discardDescription": "保存していない変更があります。下書きはローカルに保存されますが、エディターを離れます。",
-    "discardConfirm": "破棄して閉じる"
+    "issuesErrorHint": "ルールを保存するには、これらの修正が必要です。選択すると該当箇所に移動します。",
+    "issuesWarningHint": "このままでも保存できますが、ルールが想定どおりに動作しない可能性があります。",
+    "saveBlocked_other": "保存できません：先に{{count}}件の問題を修正してください",
+    "zoomIn": "拡大",
+    "zoomOut": "縮小",
+    "miniMap": "ワークフローの縮小マップ",
+    "nodeHint": "EnterキーまたはSpaceキーでステップを選択します。選択後は矢印キーで移動、Deleteキーで削除、Escキーでキャンセルできます。",
+    "edgeHint": "EnterキーまたはSpaceキーで接続を選択します。選択後はDeleteキーで削除、Escキーでキャンセルできます。"
   },
   "panel": {
     "trigger": "トリガー設定",
@@ -222,6 +189,10 @@
     "variables": "変数",
     "eventType": "イベントタイプ",
     "selectEvent": "イベントを選択...",
+    "searchEvent": "イベントを検索...",
+    "noEventResults": "イベントが見つかりません",
+    "search": "検索...",
+    "noResults": "見つかりませんでした",
     "actionType": "アクションタイプ",
     "selectAction": "アクションを選択...",
     "moveUp": "上へ移動",
@@ -246,7 +217,15 @@
     "delayRange": "1–300秒（最大5分）",
     "noVariables": "利用可能な変数を表示するには、まずイベントタイプを選択してください。",
     "variablesHint": "変数をクリックしてコピーします。メッセージやテキストフィールドで使用できます。",
-    "copied": "コピーしました！"
+    "copied": "コピーしました！",
+    "copyVariable": "{{name}}をコピー",
+    "connections": "接続",
+    "thenTarget": "真の場合の移動先",
+    "elseTarget": "偽の場合の移動先",
+    "nextTarget": "次のステップ",
+    "endStop": "終了（ここで停止）",
+    "selectStep": "ステップを選択",
+    "removeConfirmDescription": "ワークフローから削除されます。保存する前なら取り消せます。"
   },
   "conditionFields": {
     "channelId": "チャンネルID",
@@ -301,25 +280,26 @@
     "yesThen": "Yes（次へ）",
     "noElse": "No（その他）",
     "unconfigured": "未設定",
-    "triggerChip": "トリガー",
     "ariaTrigger": "トリガー: {{label}}",
     "ariaAction": "アクション {{index}}: {{label}}",
     "ariaCondition": "条件: {{label}}",
-    "ariaDelay": "遅延: {{label}}"
+    "ariaDelay": "遅延: {{label}}",
+    "branchYes": "はい",
+    "branchNo": "いいえ",
+    "hasError": "エラーがあります",
+    "hasWarning": "警告があります",
+    "activeFilters_other": "有効なフィルター：{{count}}件"
   },
   "ruleList": {
     "never": "なし",
-    "neverFired": "未実行",
-    "firedAgo": "{{time}}に実行",
-    "workflowBadge": "ワークフロー",
-    "workflowTooltip": "条件／遅延を伴うステップベースのワークフローを使用します",
-    "disableRule": "ルールを無効化",
-    "enableRule": "ルールを有効化",
-    "editRule": "ルールを編集",
     "duplicate": "複製",
     "select": "選択",
-    "deselect": "選択解除",
-    "steps": "+{{count}}ステップ"
+    "steps": "+{{count}}ステップ",
+    "selectRule": "{{name}}を選択",
+    "enableRuleNamed": "{{name}}を有効にする",
+    "disableRuleNamed": "{{name}}を無効にする",
+    "misconfiguredBadge": "設定未完了",
+    "misconfiguredHint": "必須の設定が入力されていないアクションがあるため、このルールは実行できません。ルールを開いて設定を完了してください。"
   },
   "actionPreview": {
     "embed": "埋め込み: {{title}}",
@@ -341,5 +321,231 @@
     "stepUnreachable": "ステップ「{{id}}」はトリガーから到達できません",
     "noActionType": "{{label}}: アクションタイプが選択されていません",
     "fieldRequired": "{{label}}: {{field}}は必須です"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "接続できません：循環が発生します"
+    },
+    "status": {
+      "ready": "準備完了",
+      "notConfigured": "未設定"
+    }
+  },
+  "eventTypes": {
+    "memberJoin": {
+      "label": "メンバー参加",
+      "description": "新しいメンバーがサーバーに参加した時"
+    },
+    "memberLeave": {
+      "label": "メンバー退出",
+      "description": "メンバーがサーバーから退出した時"
+    },
+    "memberBanned": {
+      "label": "メンバーのBAN",
+      "description": "メンバーがBANされた時"
+    },
+    "memberUnbanned": {
+      "label": "メンバーのBAN解除",
+      "description": "メンバーのBANが解除された時"
+    },
+    "messageDeleted": {
+      "label": "メッセージ削除",
+      "description": "メッセージが削除された時"
+    },
+    "roleAdded": {
+      "label": "ロール追加",
+      "description": "メンバーにロールが追加された時"
+    },
+    "roleRemoved": {
+      "label": "ロール削除",
+      "description": "メンバーからロールが外された時"
+    },
+    "channelCreated": {
+      "label": "チャンネル作成",
+      "description": "新しいチャンネルが作成された時"
+    },
+    "channelDeleted": {
+      "label": "チャンネル削除",
+      "description": "チャンネルが削除された時"
+    },
+    "voiceJoin": {
+      "label": "ボイスチャンネル参加",
+      "description": "メンバーがボイスチャンネルに参加した時"
+    },
+    "voiceLeave": {
+      "label": "ボイスチャンネル退出",
+      "description": "メンバーがボイスチャンネルから退出した時"
+    },
+    "messageCreated": {
+      "label": "メッセージ送信",
+      "description": "チャンネルにメッセージが送信された時"
+    },
+    "reactionAdded": {
+      "label": "リアクション追加",
+      "description": "メッセージにリアクションが付けられた時"
+    },
+    "reactionRemoved": {
+      "label": "リアクション削除",
+      "description": "メッセージからリアクションが削除された時"
+    },
+    "nicknameChanged": {
+      "label": "ニックネーム変更",
+      "description": "メンバーのニックネームが変更された時"
+    },
+    "memberTimeout": {
+      "label": "メンバーのタイムアウト",
+      "description": "メンバーがタイムアウトされた時"
+    },
+    "threadCreated": {
+      "label": "スレッド作成",
+      "description": "新しいスレッドが作成された時"
+    },
+    "boostStart": {
+      "label": "ブースト開始",
+      "description": "メンバーがサーバーのブーストを始めた時"
+    },
+    "boostEnd": {
+      "label": "ブースト終了",
+      "description": "メンバーがサーバーのブーストをやめた時"
+    }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "メッセージを送信",
+      "description": "チャンネルにメッセージを送信します"
+    },
+    "sendEmbed": {
+      "label": "埋め込みを送信",
+      "description": "チャンネルに埋め込みを送信します"
+    },
+    "sendDM": {
+      "label": "DMを送信",
+      "description": "ユーザーにダイレクトメッセージを送信します"
+    },
+    "addRole": {
+      "label": "ロールを追加",
+      "description": "メンバーにロールを追加します"
+    },
+    "removeRole": {
+      "label": "ロールを削除",
+      "description": "メンバーからロールを外します"
+    },
+    "logToChannel": {
+      "label": "チャンネルに記録",
+      "description": "イベントの詳細をチャンネルに記録します"
+    },
+    "sendWebhook": {
+      "label": "ウェブフックを送信",
+      "description": "外部URLにHTTPリクエストを送信します"
+    },
+    "setNickname": {
+      "label": "ニックネームを設定",
+      "description": "メンバーのニックネームを設定します"
+    },
+    "createThread": {
+      "label": "スレッドを作成",
+      "description": "チャンネルに新しいスレッドを作成します"
+    },
+    "addReaction": {
+      "label": "リアクションを追加",
+      "description": "トリガーとなったメッセージにリアクションを付けます"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "チャンネル"
+    },
+    "sendMessage_message": {
+      "label": "メッセージ",
+      "placeholder": "{user}、{channel}などが使えます"
+    },
+    "sendEmbed_channelId": {
+      "label": "チャンネル"
+    },
+    "sendEmbed_embed_title": {
+      "label": "埋め込みタイトル",
+      "placeholder": "埋め込みタイトル..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "埋め込み説明",
+      "placeholder": "埋め込み説明... {user}、{channel}などが使えます"
+    },
+    "sendEmbed_embed_color": {
+      "label": "埋め込みの色"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "埋め込みフッター",
+      "placeholder": "フッターのテキスト..."
+    },
+    "sendDM_message": {
+      "label": "メッセージ",
+      "placeholder": "DMのメッセージ... {user}、{guild}などが使えます"
+    },
+    "addRole_roleId": {
+      "label": "ロール"
+    },
+    "removeRole_roleId": {
+      "label": "ロール"
+    },
+    "logToChannel_channelId": {
+      "label": "チャンネル"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "ウェブフックURL"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "HTTPメソッド"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "ヘッダー（JSON）"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "本文テンプレート",
+      "placeholder": "JSON形式の本文... {user}、{channel}などが使えます"
+    },
+    "setNickname_nickname": {
+      "label": "ニックネーム",
+      "placeholder": "新しいニックネーム... {user.name}が使えます"
+    },
+    "createThread_channelId": {
+      "label": "チャンネル"
+    },
+    "createThread_threadName": {
+      "label": "スレッド名",
+      "placeholder": "スレッド名... {user.name}などが使えます"
+    },
+    "addReaction_emoji": {
+      "label": "絵文字",
+      "placeholder": "Unicode絵文字またはカスタム絵文字のID"
+    }
+  },
+  "templateVariables": {
+    "user": "ユーザーのメンション（例：@ユーザー）",
+    "user_name": "ユーザー名",
+    "user_tag": "ユーザータグ（例：User#0001）",
+    "user_id": "ユーザーID",
+    "channel": "チャンネルのメンション",
+    "channel_name": "チャンネル名",
+    "channel_id": "チャンネルID",
+    "role": "ロールのメンション",
+    "role_name": "ロール名",
+    "role_id": "ロールID",
+    "guild": "サーバー名",
+    "guild_memberCount": "サーバーのメンバー数",
+    "timestamp": "現在の日時",
+    "message_content": "メッセージ内容",
+    "message_id": "メッセージID",
+    "message_url": "メッセージのURL",
+    "emoji": "絵文字（Unicodeまたはカスタム）",
+    "emoji_name": "絵文字名",
+    "ban_reason": "BANの理由",
+    "old_nickname": "以前のニックネーム",
+    "new_nickname": "新しいニックネーム",
+    "boost_since": "ブーストの開始日時",
+    "timeout_until": "タイムアウトの終了日時",
+    "voice_channel": "ボイスチャンネルのメンション",
+    "voice_channel_name": "ボイスチャンネル名",
+    "thread_name": "スレッド名",
+    "thread_id": "スレッドID"
   }
 }

@@ -1,4 +1,5 @@
 import type { ActionConfig, Constants, RuleStep } from "../../../shared/lib/schemas";
+import { makeAutomationLabels } from "./labels";
 
 /**
  * The translator shape workflow helpers actually call — structural rather
@@ -218,7 +219,10 @@ function validateAction(
       issues.push({
         nodeId,
         level: "error",
-        message: t("validation.fieldRequired", { label, field: field.label }),
+        message: t("validation.fieldRequired", {
+          label,
+          field: makeAutomationLabels(t, constants).fieldLabel(action.type, field.key, field.label),
+        }),
       });
     }
   }

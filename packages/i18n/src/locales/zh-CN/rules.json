@@ -14,10 +14,6 @@
     "paneMenuLabel": "画布操作",
     "edgeMenuLabel": "连接操作"
   },
-  "breadcrumb": {
-    "guild": "服务器",
-    "automation": "自动化"
-  },
   "title": "自动化规则",
   "subtitle": "为您的服务器配置事件驱动触发器和自动响应。",
   "createRule": "创建规则",
@@ -52,8 +48,7 @@
   },
   "empty": {
     "title": "开始使用自动化",
-    "description": "选择模板快速开始，或从头创建规则。",
-    "createFromScratch": "从头创建"
+    "description": "选择模板快速开始，或从头创建规则。"
   },
   "noResults": {
     "title": "没有匹配的规则",
@@ -80,7 +75,8 @@
     "boostThankYouDefault": "感谢你为 {guild} 助力，{user}！你太棒了！",
     "banLoggerName": "封禁记录器",
     "autoThreadName": "自动子区",
-    "autoThreadDefault": "讨论：{user.name}"
+    "autoThreadDefault": "讨论：{user.name}",
+    "browse": "浏览模板"
   },
   "deleteDialog": {
     "title": "删除规则",
@@ -108,27 +104,17 @@
     "bulkDeleted": "{{count}} 条规则已删除",
     "bulkDeleteFailed": "批量删除规则失败",
     "updated": "规则已更新",
-    "created": "规则已创建"
+    "created": "规则已创建",
+    "ruleRestored": "规则已恢复"
   },
   "form": {
-    "ruleName": "规则名称",
-    "ruleNamePlaceholder": "我的规则...",
     "eventType": "事件类型",
-    "selectEvent": "选择事件...",
-    "priority": "优先级",
     "actions": "动作",
-    "addAction": "+ 添加动作",
     "enabled": "已启用",
-    "editRule": "编辑规则",
-    "createRule": "创建规则",
-    "workflowView": "工作流视图",
-    "draftRestored": "已从上次会话恢复草稿。",
-    "dismiss": "关闭",
     "atLeastOneAction": "至少需要配置一个带有类型的动作。",
     "saving": "保存中...",
     "update": "更新规则",
-    "create": "创建规则",
-    "cancel": "取消"
+    "create": "创建规则"
   },
   "conditions": {
     "title": "条件",
@@ -139,17 +125,13 @@
     "addRole": "添加角色...",
     "excludeChannel": "排除频道...",
     "excludeRole": "排除角色...",
-    "userId": "用户ID...",
     "addConditions": "添加条件以过滤此规则的触发时机",
     "active": "活跃",
     "description": "设置后，仅当事件符合所有包含过滤器且不符合任何排除过滤器时，此规则才会触发。",
     "include": "包含（白名单）",
     "exclude": "排除（黑名单）",
     "clearAll": "清除所有条件",
-    "removeItem": "移除 {{label}}",
     "collapse": "收起条件",
-    "userIdInvalid": "请输入有效的 Discord 用户 ID（17–20 位数字）",
-    "addUserId": "添加用户 ID",
     "includeChannels": "仅在这些频道",
     "includeRoles": "仅拥有这些身份组的成员",
     "includeUsers": "仅这些成员",
@@ -157,29 +139,9 @@
     "excludeRoles": "从不对拥有这些身份组的成员",
     "excludeUsers": "从不对这些成员",
     "unsupportedWarning": "此触发器无法评估这些筛选条件（{{filters}}），因此只要它们处于设置状态，规则将永远不会触发。",
-    "removeUnsupported": "移除无法生效的筛选条件"
-  },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "无法连接：将创建循环"
-    },
-    "labels": {
-      "rules": "规则",
-      "field": "字段",
-      "operator": "运算符",
-      "value": "值"
-    },
-    "status": {
-      "ready": "就绪",
-      "notConfigured": "未配置"
-    },
-    "shortcuts": {
-      "close": "关闭",
-      "save": "保存",
-      "removeNode": "删除节点",
-      "addAction": "添加动作",
-      "fitView": "适合视图"
-    }
+    "removeUnsupported": "移除无法生效的筛选条件",
+    "addMember": "添加成员...",
+    "memberSearchHint": "输入名称以搜索成员"
   },
   "editor": {
     "backToRules": "规则",
@@ -201,14 +163,19 @@
     },
     "issues_one": "{{count}} 个问题",
     "issues_other": "{{count}} 个问题",
+    "draftRestored": "已从上一次会话恢复草稿",
+    "discardDraftAction": "放弃草稿",
     "discardChangesTitle": "放弃未保存的更改？",
     "discardChangesDescription": "此规则有尚未保存的更改。关闭编辑器将会丢失它们。",
     "discardChanges": "放弃更改",
-    "draftRestored": "已从上一次会话恢复草稿",
-    "discardDraftAction": "放弃草稿",
-    "discardTitle": "放弃更改？",
-    "discardDescription": "你有未保存的更改。草稿会保存在本地，但你将离开编辑器。",
-    "discardConfirm": "放弃并关闭"
+    "issuesErrorHint": "修复以下问题后才能保存规则。点选任意一项即可跳转到对应位置。",
+    "issuesWarningHint": "这些问题不影响保存，但规则的运行结果可能与预期不符。",
+    "saveBlocked_other": "无法保存：请先修复 {{count}} 个问题",
+    "zoomIn": "放大",
+    "zoomOut": "缩小",
+    "miniMap": "工作流缩略图",
+    "nodeHint": "按 Enter 键或空格键选择步骤。选中后，可用方向键移动，按 Delete 键移除，按 Esc 键取消。",
+    "edgeHint": "按 Enter 键或空格键选择连接。选中后，按 Delete 键移除，按 Esc 键取消。"
   },
   "panel": {
     "trigger": "触发器设置",
@@ -222,6 +189,10 @@
     "variables": "变量",
     "eventType": "事件类型",
     "selectEvent": "选择事件……",
+    "searchEvent": "搜索事件……",
+    "noEventResults": "未找到事件",
+    "search": "搜索……",
+    "noResults": "无结果",
     "actionType": "操作类型",
     "selectAction": "选择操作……",
     "moveUp": "上移",
@@ -246,7 +217,15 @@
     "delayRange": "1–300 秒（最多 5 分钟）",
     "noVariables": "请先选择事件类型以查看可用变量。",
     "variablesHint": "点击变量即可复制。可用于消息和文本字段。",
-    "copied": "已复制！"
+    "copied": "已复制！",
+    "copyVariable": "复制 {{name}}",
+    "connections": "连接",
+    "thenTarget": "条件为真时，前往",
+    "elseTarget": "条件为假时，前往",
+    "nextTarget": "下一步",
+    "endStop": "结束（到此为止）",
+    "selectStep": "选择步骤",
+    "removeConfirmDescription": "它将从工作流中移除。保存之前仍可取消。"
   },
   "conditionFields": {
     "channelId": "频道 ID",
@@ -301,25 +280,26 @@
     "yesThen": "是（则）",
     "noElse": "否（否则）",
     "unconfigured": "未配置",
-    "triggerChip": "触发器",
     "ariaTrigger": "触发器：{{label}}",
     "ariaAction": "操作 {{index}}：{{label}}",
     "ariaCondition": "条件：{{label}}",
-    "ariaDelay": "延迟：{{label}}"
+    "ariaDelay": "延迟：{{label}}",
+    "branchYes": "是",
+    "branchNo": "否",
+    "hasError": "有错误",
+    "hasWarning": "有警告",
+    "activeFilters_other": "{{count}} 个筛选器已生效"
   },
   "ruleList": {
     "never": "从不",
-    "neverFired": "从未触发",
-    "firedAgo": "{{time}}触发",
-    "workflowBadge": "工作流",
-    "workflowTooltip": "使用带条件/延迟的分步工作流",
-    "disableRule": "禁用规则",
-    "enableRule": "启用规则",
-    "editRule": "编辑规则",
     "duplicate": "复制",
     "select": "选择",
-    "deselect": "取消选择",
-    "steps": "+{{count}} 个步骤"
+    "steps": "+{{count}} 个步骤",
+    "selectRule": "选择 {{name}}",
+    "enableRuleNamed": "启用 {{name}}",
+    "disableRuleNamed": "禁用 {{name}}",
+    "misconfiguredBadge": "未完成配置",
+    "misconfiguredHint": "有操作缺少必填设置，因此此规则无法运行。打开规则即可完成配置。"
   },
   "actionPreview": {
     "embed": "嵌入：{{title}}",
@@ -341,5 +321,231 @@
     "stepUnreachable": "步骤“{{id}}”无法从触发器到达",
     "noActionType": "{{label}}：未选择操作类型",
     "fieldRequired": "{{label}}：必须填写 {{field}}"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "无法连接：将创建循环"
+    },
+    "status": {
+      "ready": "就绪",
+      "notConfigured": "未配置"
+    }
+  },
+  "eventTypes": {
+    "memberJoin": {
+      "label": "成员加入",
+      "description": "当新成员加入服务器时"
+    },
+    "memberLeave": {
+      "label": "成员离开",
+      "description": "当成员离开服务器时"
+    },
+    "memberBanned": {
+      "label": "成员被封禁",
+      "description": "当成员被封禁时"
+    },
+    "memberUnbanned": {
+      "label": "成员被解除封禁",
+      "description": "当成员被解除封禁时"
+    },
+    "messageDeleted": {
+      "label": "消息被删除",
+      "description": "当消息被删除时"
+    },
+    "roleAdded": {
+      "label": "获得身份组",
+      "description": "当成员获得身份组时"
+    },
+    "roleRemoved": {
+      "label": "失去身份组",
+      "description": "当成员的身份组被移除时"
+    },
+    "channelCreated": {
+      "label": "频道创建",
+      "description": "当新频道被创建时"
+    },
+    "channelDeleted": {
+      "label": "频道删除",
+      "description": "当频道被删除时"
+    },
+    "voiceJoin": {
+      "label": "加入语音",
+      "description": "当成员加入语音频道时"
+    },
+    "voiceLeave": {
+      "label": "离开语音",
+      "description": "当成员离开语音频道时"
+    },
+    "messageCreated": {
+      "label": "新消息",
+      "description": "当有人在频道中发送消息时"
+    },
+    "reactionAdded": {
+      "label": "添加反应",
+      "description": "当有人为消息添加反应时"
+    },
+    "reactionRemoved": {
+      "label": "移除反应",
+      "description": "当消息上的反应被移除时"
+    },
+    "nicknameChanged": {
+      "label": "昵称更改",
+      "description": "当成员的昵称被更改时"
+    },
+    "memberTimeout": {
+      "label": "成员被禁言",
+      "description": "当成员被禁言时"
+    },
+    "threadCreated": {
+      "label": "子区创建",
+      "description": "当新子区被创建时"
+    },
+    "boostStart": {
+      "label": "开始助力",
+      "description": "当成员开始助力服务器时"
+    },
+    "boostEnd": {
+      "label": "停止助力",
+      "description": "当成员停止助力服务器时"
+    }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "发送消息",
+      "description": "向频道发送消息"
+    },
+    "sendEmbed": {
+      "label": "发送嵌入",
+      "description": "向频道发送嵌入消息"
+    },
+    "sendDM": {
+      "label": "发送私信",
+      "description": "向用户发送私信"
+    },
+    "addRole": {
+      "label": "添加身份组",
+      "description": "为成员添加身份组"
+    },
+    "removeRole": {
+      "label": "移除身份组",
+      "description": "移除成员的身份组"
+    },
+    "logToChannel": {
+      "label": "记录到频道",
+      "description": "将事件详情记录到频道"
+    },
+    "sendWebhook": {
+      "label": "发送 Webhook",
+      "description": "向外部 URL 发送 HTTP 请求"
+    },
+    "setNickname": {
+      "label": "设置昵称",
+      "description": "设置成员的昵称"
+    },
+    "createThread": {
+      "label": "创建子区",
+      "description": "在频道中创建新子区"
+    },
+    "addReaction": {
+      "label": "添加反应",
+      "description": "为触发规则的消息添加反应"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "频道"
+    },
+    "sendMessage_message": {
+      "label": "消息",
+      "placeholder": "可使用 {user}、{channel} 等变量"
+    },
+    "sendEmbed_channelId": {
+      "label": "频道"
+    },
+    "sendEmbed_embed_title": {
+      "label": "嵌入标题",
+      "placeholder": "嵌入标题……"
+    },
+    "sendEmbed_embed_description": {
+      "label": "嵌入描述",
+      "placeholder": "嵌入描述……支持 {user}、{channel} 等变量"
+    },
+    "sendEmbed_embed_color": {
+      "label": "嵌入颜色"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "嵌入页脚",
+      "placeholder": "页脚文本……"
+    },
+    "sendDM_message": {
+      "label": "消息",
+      "placeholder": "私信内容……支持 {user}、{guild} 等变量"
+    },
+    "addRole_roleId": {
+      "label": "身份组"
+    },
+    "removeRole_roleId": {
+      "label": "身份组"
+    },
+    "logToChannel_channelId": {
+      "label": "频道"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "Webhook 网址"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "HTTP 方法"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "请求头（JSON）"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "请求体模板",
+      "placeholder": "JSON 请求体……支持 {user}、{channel} 等变量"
+    },
+    "setNickname_nickname": {
+      "label": "昵称",
+      "placeholder": "新昵称……支持 {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "频道"
+    },
+    "createThread_threadName": {
+      "label": "子区名称",
+      "placeholder": "子区名称……支持 {user.name} 等变量"
+    },
+    "addReaction_emoji": {
+      "label": "表情符号",
+      "placeholder": "Unicode 表情符号或自定义表情符号 ID"
+    }
+  },
+  "templateVariables": {
+    "user": "提及用户（例如 @用户）",
+    "user_name": "用户名",
+    "user_tag": "用户标签（例如 User#0001）",
+    "user_id": "用户 ID",
+    "channel": "提及频道",
+    "channel_name": "频道名称",
+    "channel_id": "频道 ID",
+    "role": "提及身份组",
+    "role_name": "身份组名称",
+    "role_id": "身份组 ID",
+    "guild": "服务器名称",
+    "guild_memberCount": "服务器成员数量",
+    "timestamp": "当前时间",
+    "message_content": "消息内容",
+    "message_id": "消息 ID",
+    "message_url": "消息链接",
+    "emoji": "表情符号（Unicode 或自定义）",
+    "emoji_name": "表情符号名称",
+    "ban_reason": "封禁原因",
+    "old_nickname": "原昵称",
+    "new_nickname": "新昵称",
+    "boost_since": "助力开始时间",
+    "timeout_until": "禁言到期时间",
+    "voice_channel": "提及语音频道",
+    "voice_channel_name": "语音频道名称",
+    "thread_name": "子区名称",
+    "thread_id": "子区 ID"
   }
 }

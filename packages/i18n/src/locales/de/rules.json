@@ -14,10 +14,6 @@
     "paneMenuLabel": "Aktionen für die Fläche",
     "edgeMenuLabel": "Aktionen für die Verbindung"
   },
-  "breadcrumb": {
-    "guild": "Server",
-    "automation": "Automatisierung"
-  },
   "title": "Automatisierungsregeln",
   "subtitle": "Konfigurieren Sie ereignisgesteuerte Auslöser und automatisierte Antworten für Ihren Server.",
   "createRule": "Regel erstellen",
@@ -45,6 +41,7 @@
   "bulk": {
     "selected": "{{count}} Regel ausgewählt",
     "selected_other": "{{count}} Regeln ausgewählt",
+    "selected_one": "{{count}} Regel ausgewählt",
     "enable": "Aktivieren",
     "disable": "Deaktivieren",
     "delete": "Löschen",
@@ -52,8 +49,7 @@
   },
   "empty": {
     "title": "Erste Schritte mit der Automatisierung",
-    "description": "Wählen Sie eine Vorlage für einen schnellen Start oder erstellen Sie eine Regel von Grund auf.",
-    "createFromScratch": "Von Grund auf erstellen"
+    "description": "Wählen Sie eine Vorlage für einen schnellen Start oder erstellen Sie eine Regel von Grund auf."
   },
   "noResults": {
     "title": "Keine passenden Regeln",
@@ -80,7 +76,8 @@
     "boostThankYouDefault": "Danke fürs Boosten von {guild}, {user}! Du bist großartig!",
     "banLoggerName": "Ban-Logger",
     "autoThreadName": "Auto-Thread",
-    "autoThreadDefault": "Diskussion: {user.name}"
+    "autoThreadDefault": "Diskussion: {user.name}",
+    "browse": "Vorlagen durchsuchen"
   },
   "deleteDialog": {
     "title": "Regel löschen",
@@ -91,6 +88,7 @@
     "title": "Ausgewählte Regeln löschen",
     "description": "Möchten Sie wirklich {{count}} Regel löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
     "description_other": "Möchten Sie wirklich {{count}} Regeln löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
+    "description_one": "Möchten Sie wirklich {{count}} Regel löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
     "confirm": "Alle löschen"
   },
   "toast": {
@@ -108,27 +106,17 @@
     "bulkDeleted": "{{count}} Regeln gelöscht",
     "bulkDeleteFailed": "Regeln konnten nicht gelöscht werden",
     "updated": "Regel aktualisiert",
-    "created": "Regel erstellt"
+    "created": "Regel erstellt",
+    "ruleRestored": "Regel wiederhergestellt"
   },
   "form": {
-    "ruleName": "Regelname",
-    "ruleNamePlaceholder": "Meine Regel...",
     "eventType": "Ereignistyp",
-    "selectEvent": "Ereignis auswählen...",
-    "priority": "Priorität",
     "actions": "Aktionen",
-    "addAction": "+ Aktion hinzufügen",
     "enabled": "Aktiviert",
-    "editRule": "Regel bearbeiten",
-    "createRule": "Regel erstellen",
-    "workflowView": "Workflow-Ansicht",
-    "draftRestored": "Entwurf aus vorheriger Sitzung wiederhergestellt.",
-    "dismiss": "Schließen",
     "atLeastOneAction": "Mindestens eine Aktion muss mit einem Typ konfiguriert sein.",
     "saving": "Speichern...",
     "update": "Regel aktualisieren",
-    "create": "Regel erstellen",
-    "cancel": "Abbrechen"
+    "create": "Regel erstellen"
   },
   "conditions": {
     "title": "Bedingungen",
@@ -139,17 +127,13 @@
     "addRole": "Rolle hinzufügen...",
     "excludeChannel": "Kanal ausschließen...",
     "excludeRole": "Rolle ausschließen...",
-    "userId": "Benutzer-ID...",
     "addConditions": "Bedingungen hinzufügen, um zu filtern, wann diese Regel ausgelöst wird",
     "active": "aktiv",
     "description": "Wenn festgelegt, wird diese Regel nur ausgelöst, wenn das Ereignis alle Einschlussfilter und keinen der Ausschlussfilter erfüllt.",
     "include": "Einschließen (Whitelist)",
     "exclude": "Ausschließen (Blacklist)",
     "clearAll": "Alle Bedingungen löschen",
-    "removeItem": "{{label}} entfernen",
     "collapse": "Bedingungen einklappen",
-    "userIdInvalid": "Gib eine gültige Discord-Benutzer-ID ein (17–20 Ziffern)",
-    "addUserId": "Benutzer-ID hinzufügen",
     "includeChannels": "Nur in diesen Kanälen",
     "includeRoles": "Nur Mitglieder mit diesen Rollen",
     "includeUsers": "Nur diese Mitglieder",
@@ -157,29 +141,9 @@
     "excludeRoles": "Nie Mitglieder mit diesen Rollen",
     "excludeUsers": "Nie diese Mitglieder",
     "unsupportedWarning": "Dieser Auslöser kann diese Filter ({{filters}}) nicht auswerten, daher wird die Regel nie ausgelöst, solange sie gesetzt sind.",
-    "removeUnsupported": "Filter entfernen, die nicht greifen können"
-  },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "Verbindung nicht möglich: würde einen Zyklus erzeugen"
-    },
-    "labels": {
-      "rules": "Regeln",
-      "field": "Feld",
-      "operator": "Operator",
-      "value": "Wert"
-    },
-    "status": {
-      "ready": "Bereit",
-      "notConfigured": "Nicht konfiguriert"
-    },
-    "shortcuts": {
-      "close": "Schließen",
-      "save": "Speichern",
-      "removeNode": "Knoten entfernen",
-      "addAction": "Aktion hinzufügen",
-      "fitView": "Ansicht anpassen"
-    }
+    "removeUnsupported": "Filter entfernen, die nicht greifen können",
+    "addMember": "Mitglied hinzufügen...",
+    "memberSearchHint": "Gib einen Namen ein, um Mitglieder zu suchen"
   },
   "editor": {
     "backToRules": "Regeln",
@@ -201,14 +165,20 @@
     },
     "issues_one": "{{count}} Problem",
     "issues_other": "{{count}} Probleme",
+    "draftRestored": "Entwurf aus einer früheren Sitzung wiederhergestellt",
+    "discardDraftAction": "Entwurf verwerfen",
     "discardChangesTitle": "Nicht gespeicherte Änderungen verwerfen?",
     "discardChangesDescription": "Diese Regel enthält nicht gespeicherte Änderungen. Beim Schließen des Editors gehen sie verloren.",
     "discardChanges": "Änderungen verwerfen",
-    "draftRestored": "Entwurf aus einer früheren Sitzung wiederhergestellt",
-    "discardDraftAction": "Entwurf verwerfen",
-    "discardTitle": "Änderungen verwerfen?",
-    "discardDescription": "Du hast nicht gespeicherte Änderungen. Dein Entwurf wird lokal gespeichert, aber du verlässt den Editor.",
-    "discardConfirm": "Verwerfen & schließen"
+    "issuesErrorHint": "Behebe diese Fehler, damit die Regel gespeichert werden kann. Wähle einen aus, um direkt dorthin zu springen.",
+    "issuesWarningHint": "Speichern ist trotzdem möglich, aber die Regel verhält sich vielleicht nicht wie erwartet.",
+    "saveBlocked_one": "Speichern nicht möglich: {{count}} Problem muss zuerst behoben werden",
+    "saveBlocked_other": "Speichern nicht möglich: {{count}} Probleme müssen zuerst behoben werden",
+    "zoomIn": "Vergrößern",
+    "zoomOut": "Verkleinern",
+    "miniMap": "Kleine Übersichtskarte des Workflows",
+    "nodeHint": "Drücke die Eingabetaste oder die Leertaste, um einen Schritt auszuwählen. Mit den Pfeiltasten verschiebst du ihn dann, Entf entfernt ihn und Esc bricht ab.",
+    "edgeHint": "Drücke die Eingabetaste oder die Leertaste, um eine Verbindung auszuwählen. Entf entfernt sie dann und Esc bricht ab."
   },
   "panel": {
     "trigger": "Auslöser-Einstellungen",
@@ -222,6 +192,10 @@
     "variables": "Variablen",
     "eventType": "Ereignistyp",
     "selectEvent": "Ereignis auswählen...",
+    "searchEvent": "Ereignisse suchen...",
+    "noEventResults": "Keine Ereignisse gefunden",
+    "search": "Suchen...",
+    "noResults": "Keine Ergebnisse",
     "actionType": "Aktionstyp",
     "selectAction": "Aktion auswählen...",
     "moveUp": "Nach oben",
@@ -246,7 +220,15 @@
     "delayRange": "1–300 Sekunden (max. 5 Minuten)",
     "noVariables": "Wähle zuerst einen Ereignistyp, um verfügbare Variablen zu sehen.",
     "variablesHint": "Klicke eine Variable an, um sie zu kopieren. In Nachrichten- und Textfeldern nutzbar.",
-    "copied": "Kopiert!"
+    "copied": "Kopiert!",
+    "copyVariable": "{{name}} kopieren",
+    "connections": "Verbindungen",
+    "thenTarget": "Wenn wahr, weiter zu",
+    "elseTarget": "Wenn falsch, weiter zu",
+    "nextTarget": "Nächster Schritt",
+    "endStop": "Ende (hier stoppen)",
+    "selectStep": "Schritt auswählen",
+    "removeConfirmDescription": "Dieser Schritt wird aus dem Workflow entfernt. Bis zum Speichern kannst du noch abbrechen."
   },
   "conditionFields": {
     "channelId": "Kanal-ID",
@@ -301,25 +283,27 @@
     "yesThen": "Ja (dann)",
     "noElse": "Nein (sonst)",
     "unconfigured": "Nicht konfiguriert",
-    "triggerChip": "Auslöser",
     "ariaTrigger": "Auslöser: {{label}}",
     "ariaAction": "Aktion {{index}}: {{label}}",
     "ariaCondition": "Bedingung: {{label}}",
-    "ariaDelay": "Verzögerung: {{label}}"
+    "ariaDelay": "Verzögerung: {{label}}",
+    "branchYes": "Ja",
+    "branchNo": "Nein",
+    "hasError": "Enthält einen Fehler",
+    "hasWarning": "Enthält eine Warnung",
+    "activeFilters_one": "{{count}} aktiver Filter",
+    "activeFilters_other": "{{count}} aktive Filter"
   },
   "ruleList": {
     "never": "Nie",
-    "neverFired": "Nie ausgelöst",
-    "firedAgo": "Ausgelöst {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Nutzt schrittbasierten Workflow mit Bedingungen/Verzögerungen",
-    "disableRule": "Regel deaktivieren",
-    "enableRule": "Regel aktivieren",
-    "editRule": "Regel bearbeiten",
     "duplicate": "Duplizieren",
     "select": "Auswählen",
-    "deselect": "Abwählen",
-    "steps": "+{{count}} Schritte"
+    "steps": "+{{count}} Schritte",
+    "selectRule": "{{name}} auswählen",
+    "enableRuleNamed": "{{name}} aktivieren",
+    "disableRuleNamed": "{{name}} deaktivieren",
+    "misconfiguredBadge": "Unvollständig",
+    "misconfiguredHint": "Bei einer Aktion fehlt eine erforderliche Einstellung, daher kann diese Regel nicht ausgeführt werden. Öffne sie, um die Einrichtung abzuschließen."
   },
   "actionPreview": {
     "embed": "Embed: {{title}}",
@@ -341,6 +325,15 @@
     "stepUnreachable": "Schritt \"{{id}}\" ist vom Auslöser aus nicht erreichbar",
     "noActionType": "{{label}}: kein Aktionstyp ausgewählt",
     "fieldRequired": "{{label}}: {{field}} ist erforderlich"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "Verbindung nicht möglich: würde einen Zyklus erzeugen"
+    },
+    "status": {
+      "ready": "Bereit",
+      "notConfigured": "Nicht konfiguriert"
+    }
   },
   "eventTypes": {
     "memberJoin": {
@@ -419,5 +412,144 @@
       "label": "Boost beendet",
       "description": "Wenn ein Mitglied aufhört, den Server zu boosten"
     }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Nachricht senden",
+      "description": "Eine Nachricht in einen Kanal senden"
+    },
+    "sendEmbed": {
+      "label": "Embed senden",
+      "description": "Ein Embed in einen Kanal senden"
+    },
+    "sendDM": {
+      "label": "DM senden",
+      "description": "Dem Benutzer eine Direktnachricht senden"
+    },
+    "addRole": {
+      "label": "Rolle hinzufügen",
+      "description": "Dem Mitglied eine Rolle hinzufügen"
+    },
+    "removeRole": {
+      "label": "Rolle entfernen",
+      "description": "Dem Mitglied eine Rolle entziehen"
+    },
+    "logToChannel": {
+      "label": "In Kanal protokollieren",
+      "description": "Ereignisdetails in einem Kanal protokollieren"
+    },
+    "sendWebhook": {
+      "label": "Webhook senden",
+      "description": "Eine HTTP-Anfrage an eine externe URL senden"
+    },
+    "setNickname": {
+      "label": "Spitznamen festlegen",
+      "description": "Den Spitznamen des Mitglieds festlegen"
+    },
+    "createThread": {
+      "label": "Thread erstellen",
+      "description": "Einen neuen Thread im Kanal erstellen"
+    },
+    "addReaction": {
+      "label": "Reaktion hinzufügen",
+      "description": "Der auslösenden Nachricht eine Reaktion hinzufügen"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Kanal"
+    },
+    "sendMessage_message": {
+      "label": "Nachricht",
+      "placeholder": "Nutze {user}, {channel} usw."
+    },
+    "sendEmbed_channelId": {
+      "label": "Kanal"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Embed-Titel",
+      "placeholder": "Embed-Titel..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Embed-Beschreibung",
+      "placeholder": "Embed-Beschreibung... unterstützt {user}, {channel} usw."
+    },
+    "sendEmbed_embed_color": {
+      "label": "Embed-Farbe"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Embed-Fußzeile",
+      "placeholder": "Text der Fußzeile..."
+    },
+    "sendDM_message": {
+      "label": "Nachricht",
+      "placeholder": "DM-Nachricht... unterstützt {user}, {guild} usw."
+    },
+    "addRole_roleId": {
+      "label": "Rolle"
+    },
+    "removeRole_roleId": {
+      "label": "Rolle"
+    },
+    "logToChannel_channelId": {
+      "label": "Kanal"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "Webhook-URL"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "HTTP-Methode"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Header (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Body-Vorlage",
+      "placeholder": "JSON-Body... unterstützt {user}, {channel} usw."
+    },
+    "setNickname_nickname": {
+      "label": "Spitzname",
+      "placeholder": "Neuer Spitzname... unterstützt {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "Kanal"
+    },
+    "createThread_threadName": {
+      "label": "Thread-Name",
+      "placeholder": "Thread-Name... unterstützt {user.name} usw."
+    },
+    "addReaction_emoji": {
+      "label": "Emoji",
+      "placeholder": "Unicode-Emoji oder ID eines benutzerdefinierten Emojis"
+    }
+  },
+  "templateVariables": {
+    "user": "Benutzer-Erwähnung (z. B. @Benutzer)",
+    "user_name": "Benutzername",
+    "user_tag": "Benutzer-Tag (z. B. Benutzer#0001)",
+    "user_id": "Benutzer-ID",
+    "channel": "Kanal-Erwähnung",
+    "channel_name": "Kanalname",
+    "channel_id": "Kanal-ID",
+    "role": "Rollen-Erwähnung",
+    "role_name": "Rollenname",
+    "role_id": "Rollen-ID",
+    "guild": "Servername",
+    "guild_memberCount": "Mitgliederzahl des Servers",
+    "timestamp": "Aktueller Zeitstempel",
+    "message_content": "Nachrichteninhalt",
+    "message_id": "Nachrichten-ID",
+    "message_url": "Nachrichten-URL",
+    "emoji": "Emoji (Unicode oder benutzerdefiniert)",
+    "emoji_name": "Emoji-Name",
+    "ban_reason": "Bann-Grund",
+    "old_nickname": "Vorheriger Spitzname",
+    "new_nickname": "Neuer Spitzname",
+    "boost_since": "Zeitstempel des Boost-Beginns",
+    "timeout_until": "Zeitstempel für das Ende der Stummschaltung",
+    "voice_channel": "Sprachkanal-Erwähnung",
+    "voice_channel_name": "Name des Sprachkanals",
+    "thread_name": "Thread-Name",
+    "thread_id": "Thread-ID"
   }
 }

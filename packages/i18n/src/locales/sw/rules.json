@@ -14,10 +14,6 @@
     "paneMenuLabel": "Vitendo vya turubai",
     "edgeMenuLabel": "Vitendo vya muunganisho"
   },
-  "breadcrumb": {
-    "guild": "Seva",
-    "automation": "Otomatiki"
-  },
   "title": "Sheria za Otomatiki",
   "subtitle": "Sanidi vichocheo vya matukio na majibu ya kiotomatiki kwa seva yako.",
   "createRule": "Unda Sheria",
@@ -45,6 +41,7 @@
   "bulk": {
     "selected": "Sheria {{count}} imechaguliwa",
     "selected_other": "Sheria {{count}} zimechaguliwa",
+    "selected_one": "Sheria {{count}} imechaguliwa",
     "enable": "Washa",
     "disable": "Zima",
     "delete": "Futa",
@@ -52,8 +49,7 @@
   },
   "empty": {
     "title": "Anza na Otomatiki",
-    "description": "Chagua kiolezo ili kuanza haraka, au unda sheria kutoka mwanzo.",
-    "createFromScratch": "Unda kutoka Mwanzo"
+    "description": "Chagua kiolezo ili kuanza haraka, au unda sheria kutoka mwanzo."
   },
   "noResults": {
     "title": "Hakuna sheria zinazolingana",
@@ -72,25 +68,27 @@
     "banLoggerDesc": "Rekodi matukio ya kuzuia kwenye chaneli ya usimamizi",
     "autoThread": "Mfululizo wa Kiotomatiki",
     "autoThreadDesc": "Unda mfululizo kiotomatiki wakati ujumbe unapotumwa",
-    "welcomeMessageName": "Welcome Message",
-    "welcomeMessageDefault": "Welcome to the server, {user}! We're glad to have you here.",
-    "autoRoleName": "Auto Role",
-    "logDeletedName": "Log Deleted Messages",
-    "boostThankYouName": "Boost Thank You",
-    "boostThankYouDefault": "Thank you for boosting {guild}, {user}! You're awesome!",
-    "banLoggerName": "Ban Logger",
-    "autoThreadName": "Auto Thread",
-    "autoThreadDefault": "Discussion: {user.name}"
+    "welcomeMessageName": "Ujumbe wa Karibu",
+    "welcomeMessageDefault": "Karibu kwenye seva, {user}! Tunafurahi kuwa nawe hapa.",
+    "autoRoleName": "Jukumu la Kiotomatiki",
+    "logDeletedName": "Rekodi Ujumbe Uliofutwa",
+    "boostThankYouName": "Shukrani za Kuimarisha",
+    "boostThankYouDefault": "Asante kwa kuimarisha {guild}, {user}! Wewe ni wa kipekee!",
+    "banLoggerName": "Rekodi za Kuzuia",
+    "autoThreadName": "Mfululizo wa Kiotomatiki",
+    "autoThreadDefault": "Majadiliano: {user.name}",
+    "browse": "Vinjari violezo"
   },
   "deleteDialog": {
     "title": "Futa Sheria",
-    "description": "Una uhakika unataka kufuta „{{name}}\"? Kitendo hiki hakiwezi kutendwa upya.",
+    "description": "Una uhakika unataka kufuta „{{name}}\"? Kitendo hiki hakiwezi kutenduliwa.",
     "confirm": "Futa"
   },
   "bulkDeleteDialog": {
     "title": "Futa Sheria Zilizochaguliwa",
-    "description": "Una uhakika unataka kufuta sheria {{count}}? Kitendo hiki hakiwezi kutendwa upya.",
-    "description_other": "Una uhakika unataka kufuta sheria {{count}}? Kitendo hiki hakiwezi kutendwa upya.",
+    "description": "Una uhakika unataka kufuta sheria {{count}}? Kitendo hiki hakiwezi kutenduliwa.",
+    "description_other": "Una uhakika unataka kufuta sheria {{count}}? Kitendo hiki hakiwezi kutenduliwa.",
+    "description_one": "Una uhakika unataka kufuta sheria {{count}}? Kitendo hiki hakiwezi kutenduliwa.",
     "confirm": "Futa Zote"
   },
   "toast": {
@@ -108,27 +106,17 @@
     "bulkDeleted": "Sheria {{count}} zimefutwa",
     "bulkDeleteFailed": "Imeshindwa kufuta sheria",
     "updated": "Sheria imesasishwa",
-    "created": "Sheria imeundwa"
+    "created": "Sheria imeundwa",
+    "ruleRestored": "Sheria imerejeshwa"
   },
   "form": {
-    "ruleName": "Jina la Sheria",
-    "ruleNamePlaceholder": "Sheria yangu...",
     "eventType": "Aina ya Tukio",
-    "selectEvent": "Chagua tukio...",
-    "priority": "Kipaumbele",
     "actions": "Vitendo",
-    "addAction": "+ Ongeza Kitendo",
     "enabled": "Imewashwa",
-    "editRule": "Hariri Sheria",
-    "createRule": "Unda Sheria",
-    "workflowView": "Muonekano wa Mtiririko wa Kazi",
-    "draftRestored": "Rasimu imerudishwa kutoka kipindi kilichopita.",
-    "dismiss": "Funga",
     "atLeastOneAction": "Angalau kitendo kimoja lazima kisanidiwe na aina.",
     "saving": "Inahifadhi...",
     "update": "Sasisha Sheria",
-    "create": "Unda Sheria",
-    "cancel": "Ghairi"
+    "create": "Unda Sheria"
   },
   "conditions": {
     "title": "Masharti",
@@ -139,17 +127,13 @@
     "addRole": "Ongeza jukumu...",
     "excludeChannel": "Tenga chaneli...",
     "excludeRole": "Tenga jukumu...",
-    "userId": "Kitambulisho cha Mtumiaji...",
     "addConditions": "Ongeza masharti ili kuchuja wakati sheria hii inatekelezwa",
     "active": "hai",
     "description": "Ikiwekwa, sheria hii inatekelezwa tu ikiwa tukio linalingana na vichujio vyote vya kujumuisha na hakuna vya kutengwa.",
     "include": "Jumuisha (orodha nyeupe)",
     "exclude": "Tenga (orodha nyeusi)",
     "clearAll": "Futa masharti yote",
-    "removeItem": "Ondoa {{label}}",
     "collapse": "Kunja masharti",
-    "userIdInvalid": "Weka kitambulisho halali cha mtumiaji wa Discord (tarakimu 17–20)",
-    "addUserId": "Ongeza kitambulisho cha mtumiaji",
     "includeChannels": "Katika chaneli hizi pekee",
     "includeRoles": "Wanachama wenye majukumu haya pekee",
     "includeUsers": "Wanachama hawa pekee",
@@ -157,189 +141,415 @@
     "excludeRoles": "Kamwe wanachama wenye majukumu haya",
     "excludeUsers": "Kamwe wanachama hawa",
     "unsupportedWarning": "Kianzishi hiki hakiwezi kutathmini vichujio hivi ({{filters}}), kwa hivyo sheria haitatekelezwa kamwe vikiwa vimewekwa.",
-    "removeUnsupported": "Ondoa vichujio visivyoweza kutumika"
+    "removeUnsupported": "Ondoa vichujio visivyoweza kutumika",
+    "addMember": "Ongeza mwanachama...",
+    "memberSearchHint": "Andika jina ili kutafuta wanachama"
   },
-  "workflow": {
-    "errors": {
-      "cyclicConnection": "Haiwezi kuunganisha: itaunda mzunguko"
-    },
-    "labels": {
-      "rules": "Sheria",
-      "field": "Sehemu",
-      "operator": "Opereta",
-      "value": "Thamani"
-    },
-    "status": {
-      "ready": "Tayari",
-      "notConfigured": "Haijasanidiwa"
-    },
+  "editor": {
+    "backToRules": "Sheria",
+    "ruleNamePlaceholder": "Jina la sheria...",
+    "priorityTooltip": "Kipaumbele (0–100)",
+    "addAction": "Kitendo",
+    "addCondition": "Sharti",
+    "addDelay": "Ucheleweshaji",
+    "genericError": "Hitilafu imetokea",
+    "canvasLabel": "Turubai ya kihariri cha mtiririko wa kazi. Buruta vishikio vya nodi ili kuunganisha hatua.",
+    "fitToView": "Rekebisha kulingana na muonekano",
+    "disconnectHint": "Buruta vishikio ili kuunganisha. Bofya mstari kisha ubonyeze Del ili kutenganisha.",
     "shortcuts": {
       "close": "Funga",
       "save": "Hifadhi",
       "removeNode": "Ondoa nodi",
       "addAction": "Ongeza kitendo",
       "fitView": "Rekebisha muonekano"
-    }
-  },
-  "editor": {
-    "backToRules": "Rules",
-    "ruleNamePlaceholder": "Rule name...",
-    "priorityTooltip": "Priority (0–100)",
-    "addAction": "Action",
-    "addCondition": "Condition",
-    "addDelay": "Delay",
-    "genericError": "An error occurred",
-    "canvasLabel": "Workflow editor canvas. Drag node handles to connect steps.",
-    "fitToView": "Rekebisha kulingana na muonekano",
-    "disconnectHint": "Drag handles to connect — click an edge + Del to disconnect",
-    "shortcuts": {
-      "close": "Close",
-      "save": "Save",
-      "removeNode": "Remove node",
-      "addAction": "Add action",
-      "fitView": "Fit view"
     },
-    "issues_one": "{{count}} issue",
-    "issues_other": "{{count}} issues",
+    "issues_one": "Tatizo {{count}}",
+    "issues_other": "Matatizo {{count}}",
+    "draftRestored": "Rasimu imerejeshwa kutoka kipindi kilichopita",
+    "discardDraftAction": "Tupa rasimu",
     "discardChangesTitle": "Tupa mabadiliko ambayo hayajahifadhiwa?",
     "discardChangesDescription": "Sheria hii ina mabadiliko ambayo hayajahifadhiwa. Kufunga kihariri kutayapoteza.",
     "discardChanges": "Tupa mabadiliko",
-    "draftRestored": "Rasimu imerejeshwa kutoka kipindi kilichopita",
-    "discardDraftAction": "Tupa rasimu",
-    "discardTitle": "Tupa mabadiliko?",
-    "discardDescription": "Una mabadiliko ambayo hayajahifadhiwa. Rasimu yako imehifadhiwa ndani, lakini utaondoka kwenye kihariri.",
-    "discardConfirm": "Tupa na ufunge"
+    "issuesErrorHint": "Rekebisha haya kabla ya sheria kuweza kuhifadhiwa. Chagua moja ili kwenda moja kwa moja hapo.",
+    "issuesWarningHint": "Haya hayatazuia kuhifadhi, lakini huenda sheria isifanye kazi unavyotarajia.",
+    "saveBlocked_one": "Haiwezi kuhifadhi: tatizo {{count}} lazima lirekebishwe kwanza",
+    "saveBlocked_other": "Haiwezi kuhifadhi: matatizo {{count}} lazima yarekebishwe kwanza",
+    "zoomIn": "Kuza",
+    "zoomOut": "Punguza",
+    "miniMap": "Ramani ndogo ya mtiririko wa kazi",
+    "nodeHint": "Bonyeza Enter au Space ili kuchagua hatua. Kisha vitufe vya mishale huisogeza, Delete huiondoa, na Escape hughairi.",
+    "edgeHint": "Bonyeza Enter au Space ili kuchagua muunganisho. Kisha Delete huuondoa, na Escape hughairi."
   },
   "panel": {
-    "trigger": "Trigger Settings",
-    "condition": "Condition",
-    "delay": "Delay",
-    "actionStep": "Action Step",
-    "action": "Action {{index}}",
-    "settings": "Settings",
-    "filters": "Filters",
-    "vars": "Vars",
-    "variables": "Variables",
-    "eventType": "Event Type",
-    "selectEvent": "Select event...",
-    "actionType": "Action Type",
-    "selectAction": "Select action...",
+    "trigger": "Mipangilio ya Kichochezi",
+    "condition": "Sharti",
+    "delay": "Ucheleweshaji",
+    "actionStep": "Hatua ya Kitendo",
+    "action": "Kitendo cha {{index}}",
+    "settings": "Mipangilio",
+    "filters": "Vichujio",
+    "vars": "Vigezo",
+    "variables": "Vigezo",
+    "eventType": "Aina ya Tukio",
+    "selectEvent": "Chagua tukio...",
+    "searchEvent": "Tafuta matukio...",
+    "noEventResults": "Hakuna matukio yaliyopatikana",
+    "search": "Tafuta...",
+    "noResults": "Hakuna matokeo",
+    "actionType": "Aina ya Kitendo",
+    "selectAction": "Chagua kitendo...",
     "moveUp": "Sogeza juu",
     "moveDown": "Sogeza chini",
     "removeAction": "Ondoa kitendo",
     "removeStep": "Ondoa hatua",
-    "removeCondition": "Remove Condition",
-    "removeDelay": "Remove Delay",
-    "stepNotFound": "Step not found",
-    "field": "Field",
-    "selectField": "Select field...",
-    "operator": "Operator",
-    "selectOperator": "Select operator...",
-    "value": "Value",
-    "valuePlaceholder": "Value to compare...",
-    "commaSeparated": "Comma-separated values",
-    "yesBranchLabel": "Yes branch →",
-    "yesBranchDesc": " continues when condition is true",
-    "noBranchLabel": "No branch →",
-    "noBranchDesc": " continues when condition is false",
-    "delaySeconds": "Delay (seconds)",
-    "delayRange": "1–300 seconds (5 minutes max)",
-    "noVariables": "Select an event type first to see available variables.",
-    "variablesHint": "Click a variable to copy it. Use in message and text fields.",
-    "copied": "Copied!"
+    "removeCondition": "Ondoa Sharti",
+    "removeDelay": "Ondoa Ucheleweshaji",
+    "stepNotFound": "Hatua haikupatikana",
+    "field": "Sehemu",
+    "selectField": "Chagua sehemu...",
+    "operator": "Opereta",
+    "selectOperator": "Chagua opereta...",
+    "value": "Thamani",
+    "valuePlaceholder": "Thamani ya kulinganisha...",
+    "commaSeparated": "Thamani zilizotenganishwa kwa koma",
+    "yesBranchLabel": "Tawi la Ndiyo →",
+    "yesBranchDesc": " huendelea sharti likitimia",
+    "noBranchLabel": "Tawi la Hapana →",
+    "noBranchDesc": " huendelea sharti lisipotimia",
+    "delaySeconds": "Ucheleweshaji (sekunde)",
+    "delayRange": "Sekunde 1–300 (hadi dakika 5)",
+    "noVariables": "Chagua aina ya tukio kwanza ili kuona vigezo vinavyopatikana.",
+    "variablesHint": "Bofya kigezo ili kukinakili. Kitumie katika sehemu za ujumbe na maandishi.",
+    "copied": "Imenakiliwa!",
+    "copyVariable": "Nakili {{name}}",
+    "connections": "Miunganisho",
+    "thenTarget": "Ikiwa kweli, nenda kwenye",
+    "elseTarget": "Ikiwa si kweli, nenda kwenye",
+    "nextTarget": "Hatua inayofuata",
+    "endStop": "Mwisho (simama hapa)",
+    "selectStep": "Chagua hatua",
+    "removeConfirmDescription": "Hii itaondolewa kwenye mtiririko wa kazi. Bado unaweza kughairi kabla ya kuhifadhi."
   },
   "conditionFields": {
-    "channelId": "Channel ID",
-    "channelName": "Channel Name",
-    "userId": "User ID",
-    "userName": "User Name",
-    "roleId": "Role ID",
-    "roleName": "Role Name",
-    "messageContent": "Message Content",
-    "memberCount": "Member Count"
+    "channelId": "Kitambulisho cha Chaneli",
+    "channelName": "Jina la Chaneli",
+    "userId": "Kitambulisho cha Mtumiaji",
+    "userName": "Jina la Mtumiaji",
+    "roleId": "Kitambulisho cha Jukumu",
+    "roleName": "Jina la Jukumu",
+    "messageContent": "Maudhui ya Ujumbe",
+    "memberCount": "Idadi ya Wanachama"
   },
   "conditionOperators": {
-    "equals": "Equals",
-    "notEquals": "Not Equals",
-    "contains": "Contains",
-    "notContains": "Not Contains",
-    "startsWith": "Starts With",
-    "endsWith": "Ends With",
-    "greaterThan": "Greater Than",
-    "lessThan": "Less Than",
-    "hasRole": "Has Role",
-    "notHasRole": "Not Has Role",
-    "inList": "In List",
-    "notInList": "Not In List"
+    "equals": "Ni Sawa na",
+    "notEquals": "Si Sawa na",
+    "contains": "Ina",
+    "notContains": "Haina",
+    "startsWith": "Inaanza na",
+    "endsWith": "Inaishia na",
+    "greaterThan": "Kubwa Kuliko",
+    "lessThan": "Ndogo Kuliko",
+    "hasRole": "Ana Jukumu",
+    "notHasRole": "Hana Jukumu",
+    "inList": "Imo Kwenye Orodha",
+    "notInList": "Haimo Kwenye Orodha"
   },
   "operatorShort": {
     "equals": "=",
     "notEquals": "≠",
-    "contains": "contains",
-    "notContains": "!contains",
-    "startsWith": "starts",
-    "endsWith": "ends",
+    "contains": "ina",
+    "notContains": "haina",
+    "startsWith": "inaanza na",
+    "endsWith": "inaishia na",
     "greaterThan": ">",
     "lessThan": "<",
-    "hasRole": "has role",
-    "notHasRole": "!has role",
-    "inList": "in",
-    "notInList": "not in"
+    "hasRole": "ana jukumu",
+    "notHasRole": "hana jukumu",
+    "inList": "imo",
+    "notInList": "haimo"
   },
   "nodes": {
-    "trigger": "Trigger",
-    "action": "Action {{index}}",
-    "condition": "Condition",
-    "delay": "Delay",
-    "selectTrigger": "Select Trigger",
-    "selectAction": "Select Action",
-    "ifField": "If {{field}}",
-    "configureCondition": "Configure condition",
-    "delayLabel": "Delay",
-    "wait": "Wait {{duration}}",
-    "nextStep": "Next step",
-    "yesThen": "Yes (then)",
-    "noElse": "No (else)",
-    "unconfigured": "Unconfigured",
-    "triggerChip": "Trigger",
-    "ariaTrigger": "Trigger: {{label}}",
-    "ariaAction": "Action {{index}}: {{label}}",
-    "ariaCondition": "Condition: {{label}}",
-    "ariaDelay": "Delay: {{label}}"
+    "trigger": "Kichochezi",
+    "action": "Kitendo cha {{index}}",
+    "condition": "Sharti",
+    "delay": "Ucheleweshaji",
+    "selectTrigger": "Chagua Kichochezi",
+    "selectAction": "Chagua Kitendo",
+    "ifField": "Ikiwa {{field}}",
+    "configureCondition": "Sanidi sharti",
+    "delayLabel": "Ucheleweshaji",
+    "wait": "Subiri {{duration}}",
+    "nextStep": "Hatua inayofuata",
+    "yesThen": "Ndiyo (basi)",
+    "noElse": "Hapana (vinginevyo)",
+    "unconfigured": "Haijasanidiwa",
+    "ariaTrigger": "Kichochezi: {{label}}",
+    "ariaAction": "Kitendo cha {{index}}: {{label}}",
+    "ariaCondition": "Sharti: {{label}}",
+    "ariaDelay": "Ucheleweshaji: {{label}}",
+    "branchYes": "Ndiyo",
+    "branchNo": "Hapana",
+    "hasError": "Ina hitilafu",
+    "hasWarning": "Ina onyo",
+    "activeFilters_one": "Kichujio {{count}} kinatumika",
+    "activeFilters_other": "Vichujio {{count}} vinatumika"
   },
   "ruleList": {
-    "never": "Never",
-    "neverFired": "Never fired",
-    "firedAgo": "Fired {{time}}",
-    "workflowBadge": "Workflow",
-    "workflowTooltip": "Uses step-based workflow with conditions/delays",
-    "disableRule": "Disable rule",
-    "enableRule": "Enable rule",
-    "editRule": "Edit Rule",
+    "never": "Bado kamwe",
     "duplicate": "Nakili",
-    "select": "Select",
-    "deselect": "Deselect",
-    "steps": "+{{count}} steps"
+    "select": "Chagua",
+    "steps": "Hatua +{{count}}",
+    "selectRule": "Chagua {{name}}",
+    "enableRuleNamed": "Washa {{name}}",
+    "disableRuleNamed": "Zima {{name}}",
+    "misconfiguredBadge": "Haijakamilika",
+    "misconfiguredHint": "Kuna kitendo kinachokosa mpangilio unaohitajika, kwa hivyo sheria hii haiwezi kutekelezwa. Ifungue ili ukamilishe kuisanidi."
   },
   "actionPreview": {
     "embed": "Embed: {{title}}",
-    "roleId": "Role ID: {{id}}...",
-    "webhookConfigured": "Webhook configured",
-    "channelConfigured": "Channel configured"
+    "roleId": "Kitambulisho cha Jukumu: {{id}}...",
+    "webhookConfigured": "Webhook imesanidiwa",
+    "channelConfigured": "Chaneli imesanidiwa"
   },
   "validation": {
     "noEntryStep": "Unganisha kichochezi na hatua — mtiririko huu wa kazi hauna mahali pa kuanzia",
-    "nameRequired": "Rule name is required",
-    "noEventType": "No event type selected",
-    "atLeastOneAction": "At least one action must be configured",
-    "actionLabel": "Action {{index}}",
-    "actionStepLabel": "Action \"{{id}}\"",
-    "conditionValueEmpty": "Condition \"{{id}}\": value is empty",
-    "conditionNoBranches": "Condition \"{{id}}\": no branches connected",
-    "delayOutOfRange": "Delay \"{{id}}\": must be 1–300 seconds",
-    "delayNotConnected": "Delay \"{{id}}\": not connected to a next step",
-    "stepUnreachable": "Step \"{{id}}\" is not reachable from the trigger",
-    "noActionType": "{{label}}: no action type selected",
-    "fieldRequired": "{{label}}: {{field}} is required"
+    "nameRequired": "Jina la sheria linahitajika",
+    "noEventType": "Hakuna aina ya tukio iliyochaguliwa",
+    "atLeastOneAction": "Angalau kitendo kimoja lazima kisanidiwe",
+    "actionLabel": "Kitendo cha {{index}}",
+    "actionStepLabel": "Kitendo \"{{id}}\"",
+    "conditionValueEmpty": "Sharti \"{{id}}\": thamani ni tupu",
+    "conditionNoBranches": "Sharti \"{{id}}\": hakuna matawi yaliyounganishwa",
+    "delayOutOfRange": "Ucheleweshaji \"{{id}}\": lazima uwe sekunde 1–300",
+    "delayNotConnected": "Ucheleweshaji \"{{id}}\": haujaunganishwa na hatua inayofuata",
+    "stepUnreachable": "Hatua \"{{id}}\" haiwezi kufikiwa kutoka kwenye kichochezi",
+    "noActionType": "{{label}}: hakuna aina ya kitendo iliyochaguliwa",
+    "fieldRequired": "{{label}}: {{field}} inahitajika"
+  },
+  "workflow": {
+    "errors": {
+      "cyclicConnection": "Haiwezi kuunganisha: itaunda mzunguko"
+    },
+    "status": {
+      "ready": "Tayari",
+      "notConfigured": "Haijasanidiwa"
+    }
+  },
+  "eventTypes": {
+    "memberJoin": {
+      "label": "Mwanachama Amejiunga",
+      "description": "Mwanachama mpya anapojiunga na seva"
+    },
+    "memberLeave": {
+      "label": "Mwanachama Ameondoka",
+      "description": "Mwanachama anapoondoka kwenye seva"
+    },
+    "memberBanned": {
+      "label": "Mwanachama Amezuiwa",
+      "description": "Mwanachama anapozuiwa"
+    },
+    "memberUnbanned": {
+      "label": "Mwanachama Ameondolewa Kizuizi",
+      "description": "Mwanachama anapoondolewa kizuizi"
+    },
+    "messageDeleted": {
+      "label": "Ujumbe Umefutwa",
+      "description": "Ujumbe unapofutwa"
+    },
+    "roleAdded": {
+      "label": "Jukumu Limeongezwa",
+      "description": "Mwanachama anapoongezewa jukumu"
+    },
+    "roleRemoved": {
+      "label": "Jukumu Limeondolewa",
+      "description": "Mwanachama anapoondolewa jukumu"
+    },
+    "channelCreated": {
+      "label": "Chaneli Imeundwa",
+      "description": "Chaneli mpya inapoundwa"
+    },
+    "channelDeleted": {
+      "label": "Chaneli Imefutwa",
+      "description": "Chaneli inapofutwa"
+    },
+    "voiceJoin": {
+      "label": "Amejiunga na Sauti",
+      "description": "Mwanachama anapojiunga na chaneli ya sauti"
+    },
+    "voiceLeave": {
+      "label": "Ameondoka kwenye Sauti",
+      "description": "Mwanachama anapoondoka kwenye chaneli ya sauti"
+    },
+    "messageCreated": {
+      "label": "Ujumbe Umetumwa",
+      "description": "Ujumbe unapotumwa kwenye chaneli"
+    },
+    "reactionAdded": {
+      "label": "Mwitikio Umeongezwa",
+      "description": "Mwitikio unapoongezwa kwenye ujumbe"
+    },
+    "reactionRemoved": {
+      "label": "Mwitikio Umeondolewa",
+      "description": "Mwitikio unapoondolewa kwenye ujumbe"
+    },
+    "nicknameChanged": {
+      "label": "Jina la Utani Limebadilishwa",
+      "description": "Jina la utani la mwanachama linapobadilishwa"
+    },
+    "memberTimeout": {
+      "label": "Mwanachama Amesimamishwa kwa Muda",
+      "description": "Mwanachama anaposimamishwa kwa muda"
+    },
+    "threadCreated": {
+      "label": "Mfululizo Umeundwa",
+      "description": "Mfululizo mpya unapoundwa"
+    },
+    "boostStart": {
+      "label": "Kuimarisha Kumeanza",
+      "description": "Mwanachama anapoanza kuimarisha seva"
+    },
+    "boostEnd": {
+      "label": "Kuimarisha Kumeisha",
+      "description": "Mwanachama anapoacha kuimarisha seva"
+    }
+  },
+  "actionTypes": {
+    "sendMessage": {
+      "label": "Tuma Ujumbe",
+      "description": "Tuma ujumbe kwenye chaneli"
+    },
+    "sendEmbed": {
+      "label": "Tuma Embed",
+      "description": "Tuma embed kwenye chaneli"
+    },
+    "sendDM": {
+      "label": "Tuma DM",
+      "description": "Tuma ujumbe wa moja kwa moja kwa mtumiaji"
+    },
+    "addRole": {
+      "label": "Ongeza Jukumu",
+      "description": "Mwongezee mwanachama jukumu"
+    },
+    "removeRole": {
+      "label": "Ondoa Jukumu",
+      "description": "Mwondolee mwanachama jukumu"
+    },
+    "logToChannel": {
+      "label": "Rekodi kwenye Chaneli",
+      "description": "Rekodi maelezo ya tukio kwenye chaneli"
+    },
+    "sendWebhook": {
+      "label": "Tuma Webhook",
+      "description": "Tuma ombi la HTTP kwa URL ya nje"
+    },
+    "setNickname": {
+      "label": "Weka Jina la Utani",
+      "description": "Weka jina la utani la mwanachama"
+    },
+    "createThread": {
+      "label": "Unda Mfululizo",
+      "description": "Unda mfululizo mpya kwenye chaneli"
+    },
+    "addReaction": {
+      "label": "Ongeza Mwitikio",
+      "description": "Ongeza mwitikio kwenye ujumbe uliochochea sheria"
+    }
+  },
+  "actionFields": {
+    "sendMessage_channelId": {
+      "label": "Chaneli"
+    },
+    "sendMessage_message": {
+      "label": "Ujumbe",
+      "placeholder": "Tumia {user}, {channel}, n.k."
+    },
+    "sendEmbed_channelId": {
+      "label": "Chaneli"
+    },
+    "sendEmbed_embed_title": {
+      "label": "Kichwa cha Embed",
+      "placeholder": "Kichwa cha embed..."
+    },
+    "sendEmbed_embed_description": {
+      "label": "Maelezo ya Embed",
+      "placeholder": "Maelezo ya embed... unaweza kutumia {user}, {channel}, n.k."
+    },
+    "sendEmbed_embed_color": {
+      "label": "Rangi ya Embed"
+    },
+    "sendEmbed_embed_footer": {
+      "label": "Kijachini cha Embed",
+      "placeholder": "Maandishi ya kijachini..."
+    },
+    "sendDM_message": {
+      "label": "Ujumbe",
+      "placeholder": "Ujumbe wa DM... unaweza kutumia {user}, {guild}, n.k."
+    },
+    "addRole_roleId": {
+      "label": "Jukumu"
+    },
+    "removeRole_roleId": {
+      "label": "Jukumu"
+    },
+    "logToChannel_channelId": {
+      "label": "Chaneli"
+    },
+    "sendWebhook_webhook_url": {
+      "label": "URL ya Webhook"
+    },
+    "sendWebhook_webhook_method": {
+      "label": "Mbinu ya HTTP"
+    },
+    "sendWebhook_webhook_headers": {
+      "label": "Vichwa (JSON)"
+    },
+    "sendWebhook_webhook_bodyTemplate": {
+      "label": "Kiolezo cha Maudhui",
+      "placeholder": "Maudhui ya JSON... unaweza kutumia {user}, {channel}, n.k."
+    },
+    "setNickname_nickname": {
+      "label": "Jina la Utani",
+      "placeholder": "Jina jipya la utani... unaweza kutumia {user.name}"
+    },
+    "createThread_channelId": {
+      "label": "Chaneli"
+    },
+    "createThread_threadName": {
+      "label": "Jina la Mfululizo",
+      "placeholder": "Jina la mfululizo... unaweza kutumia {user.name}, n.k."
+    },
+    "addReaction_emoji": {
+      "label": "Emoji",
+      "placeholder": "Emoji ya Unicode au kitambulisho cha emoji maalum"
+    }
+  },
+  "templateVariables": {
+    "user": "Mtajo wa mtumiaji (k.m. @Mtumiaji)",
+    "user_name": "Jina la mtumiaji",
+    "user_tag": "Lebo ya mtumiaji (k.m. Mtumiaji#0001)",
+    "user_id": "Kitambulisho cha mtumiaji",
+    "channel": "Mtajo wa chaneli",
+    "channel_name": "Jina la chaneli",
+    "channel_id": "Kitambulisho cha chaneli",
+    "role": "Mtajo wa jukumu",
+    "role_name": "Jina la jukumu",
+    "role_id": "Kitambulisho cha jukumu",
+    "guild": "Jina la seva",
+    "guild_memberCount": "Idadi ya wanachama wa seva",
+    "timestamp": "Tarehe na saa ya sasa",
+    "message_content": "Maudhui ya ujumbe",
+    "message_id": "Kitambulisho cha ujumbe",
+    "message_url": "URL ya ujumbe",
+    "emoji": "Emoji (ya Unicode au maalum)",
+    "emoji_name": "Jina la emoji",
+    "ban_reason": "Sababu ya kuzuiwa",
+    "old_nickname": "Jina la utani la awali",
+    "new_nickname": "Jina jipya la utani",
+    "boost_since": "Wakati kuimarisha kulipoanza",
+    "timeout_until": "Wakati kusimamishwa kutakapoisha",
+    "voice_channel": "Mtajo wa chaneli ya sauti",
+    "voice_channel_name": "Jina la chaneli ya sauti",
+    "thread_name": "Jina la mfululizo",
+    "thread_id": "Kitambulisho cha mfululizo"
   }
 }
