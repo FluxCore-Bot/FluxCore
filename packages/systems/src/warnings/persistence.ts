@@ -51,12 +51,19 @@ export async function deleteWarning(id: number, guildId: string): Promise<void> 
   });
 }
 
-export async function deleteAllWarnings(guildId: string, userId: string): Promise<number> {
+/** Returns what was deleted, so the caller can keep a record of it. */
+export async function deleteAllWarnings(guildId: string, userId: string): Promise<Warning[]> {
   const prisma = getPrisma();
-  const result = await prisma.warning.deleteMany({
-    where: { guildId, userId },
-  });
-  return result.count;
+  const where = { guildId, userId };
+  const [warnings] = await prisma.$transaction([
+    prisma.warning.findMany({ where, orderBy: { createdAt: "asc" } }),
+    prisma.warning.deleteMany({ where }),
+  ]);
+  return warnings;
+}
+
+export async function countGuildWarnings(guildId: string): Promise<number> {
+  return getPrisma().warning.count({ where: { guildId } });
 }
 
 export async function getWarningCount(guildId: string, userId: string): Promise<number> {

@@ -14,6 +14,7 @@ import {
 import { lockdownGuild, liftLockdown } from "@fluxcore/systems/antiraid/actions";
 import { isLockdownActive } from "@fluxcore/systems/antiraid/tracker";
 import { recordRaidEvent } from "@fluxcore/systems/antiraid/alert";
+import { isLockdownInForce } from "@fluxcore/systems/antiraid/persistence";
 
 const command: Command = {
   data: new SlashCommandBuilder()
@@ -75,7 +76,8 @@ const command: Command = {
         ],
       });
     } else if (subcommand === "lift") {
-      if (!isLockdownActive(interaction.guildId!)) {
+      // The bot forgets a lockdown when it restarts; the channels stay locked.
+      if (!isLockdownActive(interaction.guildId!) && !(await isLockdownInForce(interaction.guildId!))) {
         await interaction.reply({
           embeds: [errorEmbed("Not Locked", "The server is not currently in lockdown mode.")],
           ephemeral: true,

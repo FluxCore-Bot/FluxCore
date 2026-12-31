@@ -56,3 +56,15 @@ export async function getRaidEvents(
     total,
   };
 }
+
+/**
+ * Whether the latest lockdown is still in force. The bot only remembers this
+ * until it restarts; the channels stay locked, so ask the record instead.
+ */
+export async function isLockdownInForce(guildId: string): Promise<boolean> {
+  const row = await getPrisma().raidEvent.findFirst({
+    where: { guildId, eventType: "lockdown" },
+    orderBy: [{ triggeredAt: "desc" }, { id: "desc" }],
+  });
+  return row !== null && rowToEvent(row).details.action === "activate";
+}

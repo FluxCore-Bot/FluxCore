@@ -37,6 +37,7 @@ async function handleAntiRaid(member: GuildMember): Promise<boolean> {
         userIds: [member.id],
         action: config.accountAgeAction,
         ageDays: Math.floor(accountAgeDays),
+        ...(!success && { failed: true }),
       });
       logger.info(
         `Anti-raid: Account age filter triggered for ${member.id} in guild ${member.guild.id} (${Math.floor(accountAgeDays)} days, action: ${config.accountAgeAction}, success: ${success})`,
@@ -49,12 +50,13 @@ async function handleAntiRaid(member: GuildMember): Promise<boolean> {
   const isRaid = recordJoin(member.guild.id, config.joinThreshold, config.joinWindow);
   if (isRaid) {
     // Execute action on this member
-    await executeRaidAction(member, config.joinAction, "Join rate spike detected");
+    const success = await executeRaidAction(member, config.joinAction, "Join rate spike detected");
 
     await recordRaidEvent(member.guild, "join_spike", {
       userIds: [member.id],
       action: config.joinAction,
       count: config.joinThreshold,
+      ...(!success && { failed: true }),
     });
 
     // Trigger lockdown if configured

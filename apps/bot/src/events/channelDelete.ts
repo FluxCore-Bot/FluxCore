@@ -35,15 +35,17 @@ const event: Event<"channelDelete"> = {
           );
 
           if (isNuke) {
-            await quarantineExecutor(guildChannel.guild, entry.executor.id, "Mass channel deletion detected");
+            const quarantined = await quarantineExecutor(guildChannel.guild, entry.executor.id, "Mass channel deletion detected");
             await recordRaidEvent(guildChannel.guild, "nuke_attempt", {
               executorId: entry.executor.id,
               action: "quarantine",
               reason: "Mass channel deletion",
+              ...(!quarantined && { failed: true }),
             });
 
             if (antiRaidConfig.lockdownOnRaid) {
-              await lockdownGuild(guildChannel.guild, "Anti-nuke: mass channel deletion detected");
+              const count = await lockdownGuild(guildChannel.guild, "Anti-nuke: mass channel deletion detected");
+              await recordRaidEvent(guildChannel.guild, "lockdown", { action: "activate", reason: "Anti-nuke: mass channel deletion detected", count });
             }
 
             logger.warn(`Anti-nuke: Mass channel deletion detected by ${entry.executor.id} in guild ${guildChannel.guild.id}`);

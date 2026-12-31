@@ -18,6 +18,9 @@ const db = vi.hoisted(() => ({
   getSuggestionSettings: vi.fn(),
   getWelcomeConfig: vi.fn(),
   deliverWelcomeMessage: vi.fn(),
+  isLockdownInForce: vi.fn(),
+  liftLockdown: vi.fn(),
+  recordRaidEvent: vi.fn(),
 }));
 vi.mock("@fluxcore/utils", () => ({
   logger: { debug: vi.fn(), info: vi.fn(), warn: vi.fn(), error: vi.fn() },
@@ -49,6 +52,10 @@ vi.mock("../../../src/suggestions/persistence.js", () => ({
 vi.mock("../../../src/suggestions/config.js", () => ({ getSuggestionSettings: db.getSuggestionSettings }));
 vi.mock("../../../src/welcome/config.js", () => ({ getWelcomeConfig: db.getWelcomeConfig }));
 vi.mock("../../../src/welcome/send.js", () => ({ deliverWelcomeMessage: db.deliverWelcomeMessage }));
+
+vi.mock("../../../src/antiraid/actions.js", () => ({ liftLockdown: db.liftLockdown }));
+vi.mock("../../../src/antiraid/alert.js", () => ({ recordRaidEvent: db.recordRaidEvent }));
+vi.mock("../../../src/antiraid/persistence.js", () => ({ isLockdownInForce: db.isLockdownInForce }));
 
 import { runBotTask } from "../../../src/bridge/run.js";
 
@@ -293,6 +300,30 @@ describe("suggestions", () => {
     db.getSuggestionSettings.mockResolvedValue({ channelId: "c1", dmOnStatusChange: false });
     channel.messages.fetch.mockRejectedValue(discordError(10008));
     expect(await decide()).toEqual({ ok: true, warning: "messageMissing" });
+  });
+});
+
+describe("lifting a lockdown", () => {
+  it("opens the channels and records who did it", async () => {
+    db.isLockdownInForce.mockResolvedValue(true);
+    db.liftLockdown.mockResolvedValue(12);
+    expect(await run({ type: "lockdown.lift", userId: "staff" })).toEqual({ ok: true });
+    expect(db.recordRaidEvent).toHaveBeenCalledWith(guild, "lockdown", {
+      executorId: "staff",
+      action: "lift",
+      count: 12,
+    });
+  });
+
+  it("leaves channels alone without a lockdown, and admits when none could be opened", async () => {
+    db.isLockdownInForce.mockResolvedValue(false);
+    expect(await run({ type: "lockdown.lift", userId: "staff" })).toEqual({ ok: false, reason: "notAllowedNow" });
+    expect(db.liftLockdown).not.toHaveBeenCalled();
+
+    db.isLockdownInForce.mockResolvedValue(true);
+    db.liftLockdown.mockResolvedValue(0);
+    expect(await run({ type: "lockdown.lift", userId: "staff" })).toEqual({ ok: false, reason: "cannotPost" });
+    expect(db.recordRaidEvent).not.toHaveBeenCalled();
   });
 });
 

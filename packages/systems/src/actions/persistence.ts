@@ -242,6 +242,31 @@ export async function getRecentLogs(
   });
 }
 
+/** One page of executions, with totals for everything that matches. */
+export async function getLogPage(
+  guildId: string,
+  options: { rule?: string; since?: Date; page?: number; limit?: number } = {},
+) {
+  const prisma = getPrisma();
+  const { rule, since, page = 1, limit = 10 } = options;
+  const where = {
+    guildId,
+    ...(rule && { ruleName: { contains: rule, mode: "insensitive" as const } }),
+    ...(since && { executedAt: { gte: since } }),
+  };
+  const [logs, total, failed] = await Promise.all([
+    prisma.actionLog.findMany({
+      where,
+      orderBy: [{ executedAt: "desc" }, { id: "desc" }],
+      skip: (page - 1) * limit,
+      take: limit,
+    }),
+    prisma.actionLog.count({ where }),
+    prisma.actionLog.count({ where: { ...where, success: false } }),
+  ]);
+  return { logs, total, failed };
+}
+
 /** Which of the bot's in-memory copies is out of date. */
 export type CacheInvalidation =
   | "reload"

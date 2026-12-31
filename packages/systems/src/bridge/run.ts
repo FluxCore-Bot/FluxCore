@@ -1,5 +1,8 @@
 import type { Client } from "discord.js";
 import { logger } from "@fluxcore/utils";
+import { liftLockdown } from "../antiraid/actions.js";
+import { recordRaidEvent } from "../antiraid/alert.js";
+import { isLockdownInForce } from "../antiraid/persistence.js";
 import { finishGiveaway, rerollGiveaway } from "../giveaways/finish.js";
 import { getGiveaway } from "../giveaways/persistence.js";
 import { getRolePanel } from "../rolePanel/persistence.js";
@@ -85,6 +88,14 @@ async function perform(client: Client, task: BotTask): Promise<Done> {
       const outcome = giveaway.ended ? await rerollGiveaway(client, giveaway) : null;
       if (!outcome) throw new BotTaskError("notAllowedNow");
       return { warning: outcome.warning };
+    }
+    case "lockdown.lift": {
+      if (!(await isLockdownInForce(task.guildId))) throw new BotTaskError("notAllowedNow");
+      const count = await liftLockdown(guild);
+      // Nothing opened up: the bot may not change the channels' permissions.
+      if (count === 0) throw new BotTaskError("cannotPost");
+      await recordRaidEvent(guild, "lockdown", { executorId: task.userId, action: "lift", count });
+      return {};
     }
     case "suggestion.setStatus": {
       const status = VALID_STATUSES.find((s) => s === task.status);

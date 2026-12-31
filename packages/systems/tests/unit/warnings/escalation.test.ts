@@ -17,6 +17,7 @@ vi.mock("../../../src/moderation/modLog.js", () => ({ postToModLog: mocks.postTo
 import { checkAndExecutePunishment } from "../../../src/warnings/escalation.js";
 
 const member = {
+  id: "u1",
   timeout: vi.fn(),
   kick: vi.fn(),
   ban: vi.fn(),

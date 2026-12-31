@@ -421,6 +421,14 @@
     "./antiraid/alert": {
       "types": "./dist/antiraid/alert.d.ts",
       "import": "./dist/antiraid/alert.js"
+    },
+    "./moderation/autoCase": {
+      "types": "./dist/moderation/autoCase.d.ts",
+      "import": "./dist/moderation/autoCase.js"
+    },
+    "./moderation/history": {
+      "types": "./dist/moderation/history.d.ts",
+      "import": "./dist/moderation/history.js"
     }
   },
   "scripts": {

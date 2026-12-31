@@ -2,10 +2,12 @@ import type { Guild, GuildMember } from "discord.js";
 import { logger } from "@fluxcore/utils";
 import type { RaidAction } from "./types.js";
 import { DEFAULT_TIMEOUT_DURATION_MS } from "./constants.js";
+import { recordAutomaticCase } from "../moderation/autoCase.js";
 import { setLockdownState } from "./tracker.js";
 
 /**
- * Execute a raid action on a guild member.
+ * Execute a raid action on a guild member and record it as a case. Returns
+ * whether Discord allowed it.
  */
 export async function executeRaidAction(
   member: GuildMember,
@@ -17,18 +19,21 @@ export async function executeRaidAction(
       case "kick":
         if (member.kickable) {
           await member.kick(`[Anti-Raid] ${reason}`);
+          await recordAutomaticCase(member, { action: "kick", reason });
           return true;
         }
         break;
       case "ban":
         if (member.bannable) {
           await member.ban({ reason: `[Anti-Raid] ${reason}`, deleteMessageSeconds: 0 });
+          await recordAutomaticCase(member, { action: "ban", reason });
           return true;
         }
         break;
       case "timeout":
         if (member.moderatable) {
           await member.timeout(DEFAULT_TIMEOUT_DURATION_MS, `[Anti-Raid] ${reason}`);
+          await recordAutomaticCase(member, { action: "timeout", reason, duration: DEFAULT_TIMEOUT_DURATION_MS / 1000 });
           return true;
         }
         break;

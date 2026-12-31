@@ -71,7 +71,7 @@ const command: Command = {
         });
       } else {
         // Delete all warnings for user
-        const count = await deleteAllWarnings(interaction.guildId!, user.id);
+        const { length: count } = await deleteAllWarnings(interaction.guildId!, user.id);
 
         if (count === 0) {
           await interaction.editReply({
