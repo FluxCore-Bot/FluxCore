@@ -35,16 +35,31 @@ export function getGuildSettings(
   return settingsCache[guildId];
 }
 
+const DEFAULT_SETTINGS: ActionGuildSettings = {
+  maxRules: DEFAULT_MAX_RULES_PER_GUILD,
+  globalEnabled: true,
+  logChannelId: null,
+};
+
+/**
+ * Reads the in-memory cache, which only the bot fills. Anything else, such as
+ * the dashboard, gets defaults from this; use {@link fetchGuildSettings} there.
+ */
 export function getGuildSettingsOrDefault(
   guildId: string,
 ): ActionGuildSettings {
-  return (
-    settingsCache[guildId] ?? {
-      maxRules: DEFAULT_MAX_RULES_PER_GUILD,
-      globalEnabled: true,
-      logChannelId: null,
-    }
-  );
+  return settingsCache[guildId] ?? { ...DEFAULT_SETTINGS };
+}
+
+/** Reads the saved settings from the database. */
+export async function fetchGuildSettings(
+  guildId: string,
+): Promise<ActionGuildSettings> {
+  const row = await getPrisma().actionGuildSettings.findUnique({
+    where: { guildId },
+    select: { maxRules: true, globalEnabled: true, logChannelId: true },
+  });
+  return row ?? { ...DEFAULT_SETTINGS };
 }
 
 export async function setGuildSettings(

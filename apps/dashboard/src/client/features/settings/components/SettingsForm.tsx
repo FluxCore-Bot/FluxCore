@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import { useParams } from "@tanstack/react-router";
-import { useChannels } from "../../../shared/hooks/useChannels";
 import { useSettings, useUpdateSettings } from "../hooks/useSettings";
 import { toast } from "sonner";
 import { ApiError } from "../../../shared/lib/client";
@@ -11,20 +10,13 @@ import { Label } from "../../../shared/ui/label";
 import { Switch } from "../../../shared/ui/switch";
 import { Alert } from "../../../shared/ui/alert";
 import { Card } from "../../../shared/ui/card";
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from "../../../shared/ui/select";
+import { DiscordSelect } from "../../../shared/ui/discord-select";
 import { FormSkeleton } from "../../../shared/ui/skeletons";
 
 export function SettingsForm() {
   const { t } = useTranslation(["settings", "common"]);
   const { guildId } = useParams({ from: "/guild/$guildId" });
-  const { data: settings, isLoading } = useSettings(guildId);
-  const { data: channels = [] } = useChannels(guildId);
+  const { data: settings } = useSettings(guildId);
   const updateSettings = useUpdateSettings(guildId);
 
   const [maxRules, setMaxRules] = useState(25);
@@ -43,9 +35,8 @@ export function SettingsForm() {
     }
   }, [settings]);
 
-  if (isLoading) return <FormSkeleton />;
-
-  const textChannels = channels.filter((c) => c.type === 0);
+  // Never offer a form of defaults: saving it would overwrite the real settings.
+  if (!settings) return <FormSkeleton />;
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -93,22 +84,16 @@ export function SettingsForm() {
 
         <div>
           <Label htmlFor="settings-log-channel">{t("actionSystem.logChannel")}</Label>
-          <Select
-            value={logChannelId ?? "none"}
-            onValueChange={(v) => setLogChannelId(v === "none" ? null : v)}
-          >
-            <SelectTrigger id="settings-log-channel">
-              <SelectValue placeholder={t("actionSystem.noLogChannel")} />
-            </SelectTrigger>
-            <SelectContent>
-              <SelectItem value="none">{t("actionSystem.noLogChannel")}</SelectItem>
-              {textChannels.map((c) => (
-                <SelectItem key={c.id} value={c.id}>
-                  # {c.name}
-                </SelectItem>
-              ))}
-            </SelectContent>
-          </Select>
+          <DiscordSelect
+            id="settings-log-channel"
+            guildId={guildId}
+            type="text"
+            value={logChannelId}
+            onValueChange={setLogChannelId}
+            allowNone
+            noneLabel={t("actionSystem.noLogChannel")}
+            placeholder={t("actionSystem.noLogChannel")}
+          />
         </div>
 
         <div className="flex items-center gap-3">
