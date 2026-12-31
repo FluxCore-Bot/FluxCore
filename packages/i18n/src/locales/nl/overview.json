@@ -38,5 +38,10 @@
     "recentWarnings": "Waarschuwingen in 24 uur",
     "securityEvents": "Beveiligingsgebeurtenissen in 24 uur",
     "failedRules": "Mislukte regels in 24 uur"
+  },
+  "access": {
+    "title": "Jouw toegang",
+    "subtitle": "Je hebt toegang gekregen tot delen van het dashboard van deze server.",
+    "empty": "Je hebt nog geen toegang tot modules."
   }
 }

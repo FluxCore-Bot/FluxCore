@@ -6,15 +6,17 @@ import {
   MyPermissionsSchema,
   DashboardRoleListSchema,
   DashboardAuditResponseSchema,
+  PermissionRegistrySchema,
   type MyPermissions,
   type DashboardRole,
   type DashboardAuditResponse,
   type DashboardRoleMember,
+  type PermissionModuleView,
 } from "../../../shared/lib/schemas";
 
 // ─── Permission Matching (client-side mirror of server logic) ───
 
-function matchPermission(granted: Set<string>, required: string): boolean {
+export function matchPermission(granted: Set<string>, required: string): boolean {
   if (granted.has("*")) return true;
   if (granted.has(required)) return true;
 
@@ -93,6 +95,27 @@ export function usePermissions(guildId: string) {
   };
 }
 
+// ─── Permission Registry ───
+
+/**
+ * The permission vocabulary, served from the route table rather than a static
+ * list, so the grid can never offer a permission no route enforces.
+ */
+export function usePermissionRegistry(guildId: string) {
+  return useQuery<PermissionModuleView[]>({
+    queryKey: ["guilds", guildId, "permission-registry"],
+    meta: { errors: "self" },
+    queryFn: async () => {
+      const raw = await apiFetch<unknown>(
+        `/api/guilds/${guildId}/permission-registry`,
+      );
+      return PermissionRegistrySchema.parse(raw);
+    },
+    staleTime: Infinity,
+    enabled: Boolean(guildId),
+  });
+}
+
 // ─── Dashboard Roles ───
 
 export function useDashboardRoles(guildId: string) {
@@ -169,6 +192,7 @@ export function useCreateRoleFromPreset(guildId: string) {
 export function useRoleMembers(guildId: string, roleId: string | null) {
   return useQuery<DashboardRoleMember[]>({
     queryKey: ["guilds", guildId, "dashboard-roles", roleId, "members"],
+    meta: { errors: "self" },
     queryFn: async () => {
       const raw = await apiFetch<unknown>(`/api/guilds/${guildId}/dashboard-roles/${roleId}/members`);
       return raw as DashboardRoleMember[];

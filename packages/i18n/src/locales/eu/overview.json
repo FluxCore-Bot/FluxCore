@@ -38,5 +38,10 @@
     "recentWarnings": "Abisuak 24 ordutan",
     "securityEvents": "Segurtasun-gertaerak 24 ordutan",
     "failedRules": "Huts egindako arauak 24 ordutan"
+  },
+  "access": {
+    "title": "Zure sarbidea",
+    "subtitle": "Zerbitzari honen panelaren zati batzuetarako sarbidea eman zaizu.",
+    "empty": "Oraindik ez duzu modulurik erabiltzeko sarbiderik."
   }
 }

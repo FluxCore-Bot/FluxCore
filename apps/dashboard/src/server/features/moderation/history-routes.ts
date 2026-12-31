@@ -1,6 +1,6 @@
 import type { FastifyInstance } from "fastify";
 import { getMemberHistory } from "@fluxcore/systems/moderation/history";
-import { requireAuth, requireGuildAdmin } from "../../shared/middleware.js";
+import { requireAuth, requireGuildAccess } from "../../shared/middleware.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
 import { hasPermission } from "../../shared/permissions.js";
 
@@ -11,7 +11,7 @@ export function registerHistoryRoutes(app: FastifyInstance): void {
     {
       // No single permission: each kind of record is left out unless the user
       // may open the page it comes from.
-      preHandler: [requireAuth, requireGuildAdmin],
+      preHandler: [requireAuth, requireGuildAccess],
       schema: withDocs(
         {
           params: {

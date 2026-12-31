@@ -38,5 +38,10 @@
     "recentWarnings": "Advarsler på 24 t",
     "securityEvents": "Sikkerhedshændelser på 24 t",
     "failedRules": "Fejlede regler på 24 t"
+  },
+  "access": {
+    "title": "Din adgang",
+    "subtitle": "Du har fået adgang til dele af denne servers dashboard.",
+    "empty": "Du har endnu ikke adgang til nogen moduler."
   }
 }

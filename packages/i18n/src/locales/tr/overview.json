@@ -38,5 +38,10 @@
     "recentWarnings": "24 saatteki uyarılar",
     "securityEvents": "24 saatteki güvenlik olayları",
     "failedRules": "24 saatte başarısız kurallar"
+  },
+  "access": {
+    "title": "Erişiminiz",
+    "subtitle": "Bu sunucunun panosunun bazı bölümlerine erişim izni verildi.",
+    "empty": "Henüz hiçbir modüle erişiminiz yok."
   }
 }

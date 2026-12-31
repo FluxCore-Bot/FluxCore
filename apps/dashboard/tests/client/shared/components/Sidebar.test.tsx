@@ -33,7 +33,7 @@ beforeEach(() => {
         return new Response(JSON.stringify(permissions.body), { status: permissions.status });
       }
       const body =
-        path === "/api/guilds" ? [{ id: "g1", name: "Northwind", icon: null, botPresent: true }] : {};
+        path === "/api/guilds" ? [{ id: "g1", name: "Northwind", icon: null, botPresent: true, access: "admin" }] : {};
       return new Response(JSON.stringify(body));
     }),
   );

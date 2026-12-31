@@ -38,5 +38,10 @@
     "recentWarnings": "Figyelmeztetések 24 órában",
     "securityEvents": "Biztonsági események 24 órában",
     "failedRules": "Sikertelen szabályok 24 órában"
+  },
+  "access": {
+    "title": "Az Ön hozzáférése",
+    "subtitle": "Hozzáférést kapott ennek a szervernek az irányítópultja egyes részeihez.",
+    "empty": "Még egyetlen modulhoz sem fér hozzá."
   }
 }

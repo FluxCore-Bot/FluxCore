@@ -3,7 +3,7 @@ import { notifyCacheInvalidation } from "@fluxcore/systems/actions/persistence";
 import { performBotTask } from "../../shared/botTasks.js";
 import { createDashboardAuditLog } from "../../shared/permissions.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
-import { requireAuth, requireGuildAdmin, requirePermission } from "../../shared/middleware.js";
+import { requireAuth, requireGuildAccess, requirePermission } from "../../shared/middleware.js";
 import {
   getAntiRaidConfig,
   upsertAntiRaidConfig,
@@ -17,7 +17,7 @@ export function registerAntiRaidRoutes(app: FastifyInstance): void {
   app.get(
     "/api/guilds/:guildId/antiraid-config",
     {
-      preHandler: [requireAuth, requireGuildAdmin, requirePermission("security.config.view")],
+      preHandler: [requireAuth, requireGuildAccess, requirePermission("security.config.view")],
       schema: withDocs({ params: { type: "object", properties: { guildId: { type: "string" } }, required: ["guildId"] } }, { tag: "AntiRaid", response: { 200: { type: "object", additionalProperties: true } } }),
     },
     async (request, reply) => {
@@ -34,7 +34,7 @@ export function registerAntiRaidRoutes(app: FastifyInstance): void {
   app.put(
     "/api/guilds/:guildId/antiraid-config",
     {
-      preHandler: [requireAuth, requireGuildAdmin, requirePermission("security.config.manage")],
+      preHandler: [requireAuth, requireGuildAccess, requirePermission("security.config.manage")],
       schema: withDocs({
         params: { type: "object", properties: { guildId: { type: "string" } }, required: ["guildId"] },
         body: {
@@ -82,7 +82,7 @@ export function registerAntiRaidRoutes(app: FastifyInstance): void {
   app.post(
     "/api/guilds/:guildId/lockdown/lift",
     {
-      preHandler: [requireAuth, requireGuildAdmin, requirePermission("security.config.manage")],
+      preHandler: [requireAuth, requireGuildAccess, requirePermission("security.config.manage")],
       schema: withDocs(
         { params: { type: "object", properties: { guildId: { type: "string" } }, required: ["guildId"] } },
         { tag: "AntiRaid", response: { 200: { type: "object", properties: { success: { type: "boolean" } } } } },
@@ -108,7 +108,7 @@ export function registerAntiRaidRoutes(app: FastifyInstance): void {
   app.get(
     "/api/guilds/:guildId/raid-events",
     {
-      preHandler: [requireAuth, requireGuildAdmin, requirePermission("security.events.view")],
+      preHandler: [requireAuth, requireGuildAccess, requirePermission("security.events.view")],
       schema: withDocs({ params: { type: "object", properties: { guildId: { type: "string" } }, required: ["guildId"] }, querystring: { type: "object", properties: { page: { type: "integer", minimum: 1, default: 1 }, limit: { type: "integer", minimum: 1, maximum: 100, default: 20 }, sort: { type: "string" } } } }, { tag: "AntiRaid", response: { 200: { type: "object", additionalProperties: true } } }),
     },
     async (request, reply) => {

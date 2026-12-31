@@ -38,5 +38,10 @@
     "recentWarnings": "Įspėjimai per 24 val.",
     "securityEvents": "Saugumo įvykiai per 24 val.",
     "failedRules": "Nepavykusios taisyklės per 24 val."
+  },
+  "access": {
+    "title": "Jūsų prieiga",
+    "subtitle": "Jums suteikta prieiga prie šio serverio skydelio dalių.",
+    "empty": "Kol kas neturite prieigos prie jokių modulių."
   }
 }

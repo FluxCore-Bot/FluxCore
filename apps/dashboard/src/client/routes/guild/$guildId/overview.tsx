@@ -4,15 +4,15 @@ import { useTranslation } from "react-i18next";
 import { useAnalytics } from "../../../features/overview/hooks/useAnalytics";
 import { AttentionList } from "../../../features/overview/components/AttentionList";
 import { useOverview } from "../../../features/overview/hooks/useOverview";
-import { usePermissions } from "../../../features/permissions/hooks/usePermissions";
-import { EmptyState } from "../../../shared/components/EmptyState";
 import { useConstants } from "../../../shared/hooks/useConstants";
+import { usePermissions } from "../../../features/permissions/hooks/usePermissions";
 import { PageHeader } from "../../../shared/components/PageHeader";
 import { CardGridSkeleton } from "../../../shared/ui/skeletons";
 import { StatsCard } from "../../../shared/components/StatsCard";
 import { ExecutionChart } from "../../../features/overview/components/ExecutionChart";
 import { EventDistributionChart } from "../../../features/overview/components/EventDistributionChart";
 import { RecentActivityFeed } from "../../../features/overview/components/RecentActivityFeed";
+import { AccessSummary } from "../../../features/overview/components/AccessSummary";
 import { Button } from "../../../shared/ui/button";
 import { Zap, CheckCircle, BarChart3, Target, RefreshCw } from "lucide-react";
 
@@ -33,7 +33,7 @@ function AutomationSummary({ guildId }: { guildId: string }) {
         {t("common:nav.automation")}
       </h2>
 
-      <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+      <div className="grid grid-cols-2 gap-4 lg:grid-cols-4" data-testid="analytics-stats">
         <StatsCard
           label={t("stats.actionRules")}
           value={summary.totalRules}
@@ -113,15 +113,15 @@ export function OverviewPage() {
 
   if (!overview || permissionsLoading) return <CardGridSkeleton />;
 
-  const seesNothing = Object.values(overview).every((value) => value === null);
   return (
     <div className="space-y-10">
       <PageHeader title={t("title")} subtitle={t("subtitle")} />
-      {seesNothing && (
-        <EmptyState icon="lock" title={t("common:load.noAccess")} />
-      )}
       <AttentionList guildId={guildId} overview={overview} />
-      {can("actions.analytics.view") && <AutomationSummary guildId={guildId} />}
+      {can("actions.analytics.view") ? (
+        <AutomationSummary guildId={guildId} />
+      ) : (
+        <AccessSummary guildId={guildId} />
+      )}
     </div>
   );
 }

@@ -38,5 +38,10 @@
     "recentWarnings": "Upozorenja za 24 h",
     "securityEvents": "Bezbednosni događaji za 24 h",
     "failedRules": "Neuspela pravila za 24 h"
+  },
+  "access": {
+    "title": "Vaš pristup",
+    "subtitle": "Dobili ste pristup delovima kontrolne table ovog servera.",
+    "empty": "Još uvek nemate pristup nijednom modulu."
   }
 }

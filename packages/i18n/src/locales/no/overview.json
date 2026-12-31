@@ -38,5 +38,10 @@
     "recentWarnings": "Advarsler siste 24 t",
     "securityEvents": "Sikkerhetshendelser siste 24 t",
     "failedRules": "Mislykkede regler siste 24 t"
+  },
+  "access": {
+    "title": "Din tilgang",
+    "subtitle": "Du har fått tilgang til deler av dashbordet for denne serveren.",
+    "empty": "Du har ikke tilgang til noen moduler ennå."
   }
 }

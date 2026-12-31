@@ -38,5 +38,10 @@
     "recentWarnings": "Avertissements en 24 h",
     "securityEvents": "Événements de sécurité en 24 h",
     "failedRules": "Règles en échec en 24 h"
+  },
+  "access": {
+    "title": "Votre accès",
+    "subtitle": "Vous avez reçu l'accès à certaines parties du tableau de bord de ce serveur.",
+    "empty": "Vous n'avez encore accès à aucun module."
   }
 }

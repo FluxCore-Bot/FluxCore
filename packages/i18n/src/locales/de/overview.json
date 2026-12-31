@@ -38,5 +38,10 @@
     "recentWarnings": "Verwarnungen in 24 Std.",
     "securityEvents": "Sicherheitsereignisse in 24 Std.",
     "failedRules": "Fehlgeschlagene Regeln in 24 Std."
+  },
+  "access": {
+    "title": "Dein Zugriff",
+    "subtitle": "Dir wurde Zugriff auf Teile des Dashboards dieses Servers gewährt.",
+    "empty": "Du hast noch keinen Zugriff auf Module."
   }
 }

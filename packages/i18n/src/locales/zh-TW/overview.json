@@ -38,5 +38,10 @@
     "recentWarnings": "24 小時內的警告",
     "securityEvents": "24 小時內的安全事件",
     "failedRules": "24 小時內失敗的規則"
+  },
+  "access": {
+    "title": "您的權限",
+    "subtitle": "您已獲得此伺服器儀表板部分內容的存取權限。",
+    "empty": "您目前尚未擁有任何模組的存取權限。"
   }
 }

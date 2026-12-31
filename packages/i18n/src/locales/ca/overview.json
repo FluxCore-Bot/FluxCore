@@ -38,5 +38,10 @@
     "recentWarnings": "Advertiments en 24 h",
     "securityEvents": "Esdeveniments de seguretat en 24 h",
     "failedRules": "Regles fallides en 24 h"
+  },
+  "access": {
+    "title": "El teu accés",
+    "subtitle": "Se t'ha concedit accés a parts del tauler d'aquest servidor.",
+    "empty": "Encara no tens accés a cap mòdul."
   }
 }

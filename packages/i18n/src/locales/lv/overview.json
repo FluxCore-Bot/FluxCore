@@ -38,5 +38,10 @@
     "recentWarnings": "Brīdinājumi 24 stundās",
     "securityEvents": "Drošības notikumi 24 stundās",
     "failedRules": "Neizdevušās kārtulas 24 stundās"
+  },
+  "access": {
+    "title": "Jūsu piekļuve",
+    "subtitle": "Jums ir piešķirta piekļuve šī servera paneļa daļām.",
+    "empty": "Jums vēl nav piekļuves nevienam modulim."
   }
 }

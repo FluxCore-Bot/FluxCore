@@ -38,5 +38,10 @@
     "recentWarnings": "Hoiatused 24 h jooksul",
     "securityEvents": "Turvasündmused 24 h jooksul",
     "failedRules": "Ebaõnnestunud reeglid 24 h jooksul"
+  },
+  "access": {
+    "title": "Sinu juurdepääs",
+    "subtitle": "Sulle on antud juurdepääs selle serveri juhtpaneeli osadele.",
+    "empty": "Sul ei ole veel juurdepääsu ühelegi moodulile."
   }
 }

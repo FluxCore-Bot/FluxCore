@@ -1,6 +1,6 @@
 ---
 title: Permissions
-description: Split dashboard access into roles, so each admin reaches only the modules you grant them, and review every permission change in an audit log.
+description: Give members dashboard access without making them admins, hold admins to the modules you grant them, and review every permission change in an audit log.
 ---
 
 The Permissions page turns dashboard access from one blunt setting — anyone
@@ -14,18 +14,20 @@ log of the changes made to them.
   server the bot has not joined is refused with a permission error, and this
   page is no exception.
 - **You can open the dashboard for the server.** Access goes to the server
-  owner and to members whose Discord permissions include **Administrator**
-  or **Manage Server**. The dashboard re-checks that authority against
-  Discord rather than trusting your sign-in, so removing it on Discord ends
-  dashboard access without anyone signing out.
+  owner, to members whose Discord permissions include **Administrator** or
+  **Manage Server**, and to members given a dashboard role here. The dashboard
+  re-checks that authority against Discord rather than trusting your sign-in,
+  so removing it on Discord ends dashboard access without anyone signing out.
 - **Only the server owner can switch the permission system on or off.** For
   everyone else the switch on the **Permission System** panel is greyed out
   and cannot be moved at all — there is nothing to click and no error to
   read.
 - **While the permission system is off, nothing on this page limits
-  anybody.** Every admin with Administrator or Manage Server holds full
-  access to every module, whatever roles exist here. Roles you build are
-  stored and do nothing until the system is switched on.
+  an admin.** Every admin with Administrator or Manage Server holds full
+  access to every module, whatever roles exist here. Members who
+  are not admins are different: a role you assign to them works straight
+  away, whether the system is on or off, and they only ever get what it
+  grants.
 - **View Roles is what makes the page findable.** The **Permissions** entry
   in the guild sidebar is shown only to admins holding the **View Roles**
   permission, and the same filter applies to the dashboard's **Search**
@@ -52,7 +54,7 @@ log of the changes made to them.
    the right, then press **Save Changes**.
 4. With the roles you want in place, switch on the **Permission System**
    toggle at the top of the page and confirm. The question is there because
-   everyone without a role loses access until they get one. The panel then reads *Active — admins are
+   every admin without a role loses access until they get one. The panel then reads *Active — admins are
    restricted to their assigned permissions*, a toast confirms *Permission
    system enabled*, and the banner about the system being disabled
    disappears.
@@ -61,13 +63,29 @@ While the system is off, that banner sits under the panel and reads: *The
 permission system is disabled. All dashboard admins currently have full
 access. Enable it above to enforce granular permissions.*
 
-A role reaches an admin in one of two ways. Marking it **Default role**
-applies its permissions to every dashboard admin in the server — being
-assigned to some other role does not exempt anyone from it. Otherwise the
-role reaches only the members assigned to it, and the Permissions page has no
-control for assigning a member to a role: the role editor shows a member
-count and nothing else about membership. So **Default role** is the only
-switch on this page that decides who a role covers.
+A role reaches someone in one of two ways. Adding them under **Members** in
+the role editor gives them that role, whether or not they are an admin in
+Discord. Marking the role **Default role** applies its permissions to every
+admin in the server — being assigned to some other role does not exempt
+anyone from it. A default role never reaches members who are not admins.
+
+## How to give a member dashboard access
+
+The member does not need Administrator or Manage Server, and the permission
+system does not have to be on.
+
+1. Select or create a role that holds only what they need, and save it.
+2. Under **Members** in the role editor, press **Add a member**, type part of
+   their name, and pick them. This takes effect at once; there is nothing to
+   save.
+3. Ask them to sign in to the dashboard. Your server appears in their list
+   with a *Delegated access* badge, and their Overview lists the pages they can
+   open.
+
+Give the role **View Pickers** (under Dashboard) as well if its holders will
+change settings. Without it the channel, role and member pickers are empty,
+and names appear as raw IDs. The editor warns you and offers **Grant picker
+access** when a role needs it.
 
 Turning the system on never restricts the server owner, who keeps full
 access to every module regardless of the roles that exist.
@@ -115,21 +133,26 @@ access to every module regardless of the roles that exist.
 - **Color** — the dot shown beside the role in the list. Presets come with
   their own colour, which you can change here.
 - **Default role** — when on, the role's permissions are added to every
-  dashboard admin in the server, including admins who are already assigned
-  to another role. When off, the role reaches only the members assigned to
-  it, and nothing on this page assigns them.
+  admin in the server, including admins who are already assigned to another
+  role. When off, the role reaches only the members added to it.
 - **Permissions** — a scrollable list grouped by module: Dashboard,
   Moderation, Actions, Logging, Welcome, Leveling, Tickets, Giveaways,
   Starboard, Suggestions, Role Panels, Temp Voice, Security, Scheduled
   Messages and Custom Commands. Ticking an individual entry — for example
-  *View Cases*, "View moderation case history" — grants that one permission.
+  *View Cases* — grants that one permission.
   Ticking the checkbox beside a **module heading** grants the whole module at
   once, including anything added to it later, and the module gets an **All**
   badge. Unticking the heading clears the module. Every box shows what the role
   really grants, so **Full Admin** has them all ticked. Unticking one box of a
   role that holds a whole module, or everything, keeps the rest as individual
   picks.
-  A role holds at most 100 entries.
+  A role holds at most 100 entries. Unless you own the server, permissions you
+  do not hold yourself are greyed out.
+- **Members** — who holds this role, with who added them and when. **Add a
+  member** searches your server by name; the button beside a member takes the
+  role away, and the toast that follows offers **Undo**. Both take effect
+  immediately, without **Save Changes**. Unless you own the server, you cannot
+  add yourself, or add anyone to a role that grants more than you hold.
 - **Save Changes** — writes the name, colour, default flag and permission set
   together. It stays greyed out until you change something, and the new
   permissions take effect immediately for everyone the role covers, without a
@@ -176,9 +199,9 @@ has its own sidebar entry and its own page:
 
 Two things this page does not cover:
 
-- **Discord's own permissions.** Who may open the dashboard at all is decided
-  in Discord — Administrator or Manage Server — and the roles here only
-  subdivide what those admins can do once inside. Slash commands in Discord
+- **Discord's own permissions.** Administrator or Manage Server in Discord
+  opens the dashboard on its own. The roles here narrow what those admins can
+  do, and let in members who have neither. Slash commands in Discord
   are gated by Discord permissions as well, not by dashboard roles, so
   removing a module permission here does not stop that module's commands from
   being used in chat.

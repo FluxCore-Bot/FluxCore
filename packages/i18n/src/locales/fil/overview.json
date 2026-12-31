@@ -38,5 +38,10 @@
     "recentWarnings": "Mga babala sa 24h",
     "securityEvents": "Mga kaganapang pangseguridad sa 24h",
     "failedRules": "Mga pumalyang panuntunan sa 24h"
+  },
+  "access": {
+    "title": "Ang iyong access",
+    "subtitle": "Binigyan ka ng access sa ilang bahagi ng dashboard ng server na ito.",
+    "empty": "Wala ka pang access sa anumang module."
   }
 }

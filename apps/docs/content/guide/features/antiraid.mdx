@@ -15,8 +15,10 @@ server-wide lockdown, and a history of everything it caught.
 - **The bot is in your server.** The dashboard refuses every Security
   request for a server the bot has not joined.
 - **You can open the dashboard for the server.** Access goes to the server
-  owner and to members whose Discord permissions include **Administrator**
-  or **Manage Server**. Anyone else is turned away with a permission error.
+  owner, to members whose Discord permissions include **Administrator** or
+  **Manage Server**, and to members given a role on the
+  [Permissions](/guide/features/permissions) page. Anyone else is turned away
+  with a permission error.
 - **Everything starts switched off.** A server that has never opened the
   Security page has anti-raid off, anti-nuke off, auto-lockdown off, no
   whitelisted roles, and no log channel, with Join Threshold at 10, Time
@@ -45,9 +47,10 @@ server-wide lockdown, and a history of everything it caught.
   Config who follows a bookmark or a shared link sees
   *You don't have permission to view this.* The Events tab says the same to an admin
   without View Events. Saving without Manage Config fails with an *Insufficient
-  permissions* message. While the permission system is inactive, everyone who
-  can open the page at all — the server owner, and every admin holding
-  **Administrator** or **Manage Server** — has full access to all five tabs.
+  permissions* message. While the permission system is inactive, the server
+  owner and every admin holding **Administrator** or **Manage Server** have
+  full access to all five tabs; anyone else has what their dashboard role
+  grants.
 - **A saved change reaches the bot within about ten seconds.** No restart is
   needed.
 
