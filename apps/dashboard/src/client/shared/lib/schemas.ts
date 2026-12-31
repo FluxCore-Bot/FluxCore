@@ -324,7 +324,7 @@ export type TempVoiceConfig = z.infer<typeof TempVoiceConfigSchema>;
 export const TempVoiceConfigListSchema = z.array(TempVoiceConfigSchema);
 
 export const TempVoiceFormSchema = z.object({
-  hubChannelId: z.string().min(1, "Hub channel is required"),
+  hubChannelId: z.string().min(1),
   categoryId: z.string().nullable(),
   nameTemplate: z.string().max(100),
 });

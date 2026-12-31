@@ -6,6 +6,7 @@ import { getLogEntries, cleanOldLogEntries } from "@fluxcore/systems/logging/per
 import { LOG_CATEGORIES, EVENT_TYPES_BY_CATEGORY } from "@fluxcore/systems/logging/constants";
 import type { LogCategory } from "@fluxcore/systems/logging/types";
 import { withDocs } from "../../shared/openapi-schemas.js";
+import { invalidRequest } from "../../shared/problem.js";
 
 export function registerLoggingRoutes(app: FastifyInstance): void {
   // GET log entries for a guild with optional filters
@@ -106,7 +107,7 @@ export function registerLoggingRoutes(app: FastifyInstance): void {
       const { guildId, category } = request.params as { guildId: string; category: string };
 
       if (!LOG_CATEGORIES.includes(category as LogCategory)) {
-        reply.code(400).send({ error: "Invalid log category" });
+        reply.code(400).send(invalidRequest("Invalid log category"));
         return;
       }
 

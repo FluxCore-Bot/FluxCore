@@ -95,7 +95,6 @@ import { registerAntiRaidRoutes } from "../../../../src/server/features/security
 
 async function buildApp() {
   const app = Fastify();
-  app.decorateRequest("t", (key: string) => key);
   await app.register(fastifyCookie, { secret: "test-secret" });
   registerAntiRaidRoutes(app);
   await app.ready();

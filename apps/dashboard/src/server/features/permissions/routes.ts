@@ -15,6 +15,7 @@ import {
   invalidatePermissionCache,
 } from "../../shared/permissions.js";
 import { getGuildOwnerId } from "../../shared/discordApi.js";
+import { invalidRequest, problem } from "../../shared/problem.js";
 
 export function registerDashboardPermissionRoutes(app: FastifyInstance): void {
   // ─── My Permissions ───
@@ -157,20 +158,20 @@ export function registerDashboardPermissionRoutes(app: FastifyInstance): void {
       // Cannot modify owner permissions
       const ownerId = await getGuildOwnerId(guildId);
       if (ownerId === userId) {
-        reply.code(400).send({ error: "Cannot modify guild owner permissions" });
+        reply.code(400).send(problem("errors:permissions.ownerFixed", "Cannot modify guild owner permissions"));
         return;
       }
 
       // Block self-grant: a user must never grant or modify their own permission set
       if (session.userId === userId) {
-        reply.code(403).send({ error: "Cannot modify your own permissions" });
+        reply.code(403).send(problem("errors:permissions.notYourself", "Cannot modify your own permissions"));
         return;
       }
 
       // Validate keys
       for (const perm of permissions) {
         if (!isValidPermKey(perm)) {
-          reply.code(400).send({ error: `Invalid permission key: ${perm}` });
+          reply.code(400).send(invalidRequest(`Invalid permission key: ${perm}`));
           return;
         }
       }
@@ -182,11 +183,11 @@ export function registerDashboardPermissionRoutes(app: FastifyInstance): void {
         const literalCallerPerms = request.resolvedPermissions!.permissions;
         for (const perm of permissions) {
           if (perm === "*" || perm.includes("*")) {
-            reply.code(403).send({ error: "Insufficient privileges to grant this permission" });
+            reply.code(403).send(problem("permissions:roleEditor.cannotGrantTooltip", "Insufficient privileges to grant this permission"));
             return;
           }
           if (!literalCallerPerms.has(perm)) {
-            reply.code(403).send({ error: "Insufficient privileges to grant this permission" });
+            reply.code(403).send(problem("permissions:roleEditor.cannotGrantTooltip", "Insufficient privileges to grant this permission"));
             return;
           }
         }
@@ -317,7 +318,7 @@ export function registerDashboardPermissionRoutes(app: FastifyInstance): void {
 
       // Only guild owner can toggle requirePermissions
       if (body.requirePermissions !== undefined && !request.resolvedPermissions?.isOwner) {
-        reply.code(403).send({ error: "Only the guild owner can toggle the permissions system" });
+        reply.code(403).send(problem("errors:permissions.ownerOnly", "Only the guild owner can toggle the permissions system"));
         return;
       }
 
@@ -392,7 +393,7 @@ export function registerDashboardPermissionRoutes(app: FastifyInstance): void {
       }
       if (query.action) {
         if (!ALLOWED_AUDIT_ACTIONS.has(query.action)) {
-          reply.code(400).send({ error: "Unknown action filter" });
+          reply.code(400).send(invalidRequest("Unknown action filter"));
           return;
         }
         where.action = query.action;
@@ -403,7 +404,7 @@ export function registerDashboardPermissionRoutes(app: FastifyInstance): void {
         if (query.from) {
           const d = new Date(query.from);
           if (!Number.isFinite(d.getTime())) {
-            reply.code(400).send({ error: "Invalid 'from' date" });
+            reply.code(400).send(invalidRequest("Invalid 'from' date"));
             return;
           }
           createdAt.gte = d;
@@ -411,7 +412,7 @@ export function registerDashboardPermissionRoutes(app: FastifyInstance): void {
         if (query.to) {
           const d = new Date(query.to);
           if (!Number.isFinite(d.getTime())) {
-            reply.code(400).send({ error: "Invalid 'to' date" });
+            reply.code(400).send(invalidRequest("Invalid 'to' date"));
             return;
           }
           createdAt.lte = d;

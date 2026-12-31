@@ -51,7 +51,6 @@ const ADA = "284719203847561200";
 
 async function ask(method: "GET" | "DELETE", path: string, signedIn = true) {
   const app = Fastify();
-  app.decorateRequest("t", (key: string) => key);
   await app.register(fastifyCookie, { secret: "test-secret" });
   registerWarningRoutes(app);
   registerHistoryRoutes(app);

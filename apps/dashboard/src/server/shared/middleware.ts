@@ -6,6 +6,7 @@ import {
   hasPermission,
   type ResolvedPermissions,
 } from "./permissions.js";
+import { problem } from "./problem.js";
 
 declare module "fastify" {
   interface FastifyRequest {
@@ -21,28 +22,19 @@ export async function requireAuth(
 ): Promise<void> {
   const sessionCookie = request.cookies?.session;
   if (!sessionCookie) {
-    reply.code(401).send({
-      error: request.t("errors:auth.notAuthenticated"),
-      errorKey: "errors:auth.notAuthenticated",
-    });
+    reply.code(401).send(problem("errors:auth.notAuthenticated", "Not authenticated"));
     return;
   }
 
   const unsigned = request.unsignCookie(sessionCookie);
   if (!unsigned.valid || !unsigned.value) {
-    reply.code(401).send({
-      error: request.t("errors:auth.notAuthenticated"),
-      errorKey: "errors:auth.notAuthenticated",
-    });
+    reply.code(401).send(problem("errors:auth.notAuthenticated", "Not authenticated"));
     return;
   }
 
   const session = await getSession(unsigned.value);
   if (!session) {
-    reply.code(401).send({
-      error: request.t("errors:auth.sessionExpired"),
-      errorKey: "errors:auth.sessionExpired",
-    });
+    reply.code(401).send(problem("errors:auth.sessionExpired", "Session expired"));
     return;
   }
 
@@ -71,10 +63,7 @@ export async function requireGuildAccess(
   const session = request.session!;
 
   if (!(await isBotInGuild(guildId))) {
-    reply.code(403).send({
-      error: request.t("errors:permissions.botNotInGuild"),
-      errorKey: "errors:permissions.botNotInGuild",
-    });
+    reply.code(403).send(problem("errors:permissions.botNotInGuild", "Bot is not in this guild"));
     return;
   }
 
@@ -84,10 +73,7 @@ export async function requireGuildAccess(
   const authorized =
     resolved.isOwner || resolved.isGuildAdmin || resolved.permissions.size > 0;
   if (!authorized) {
-    reply.code(403).send({
-      error: request.t("errors:permissions.noGuildPermission"),
-      errorKey: "errors:permissions.noGuildPermission",
-    });
+    reply.code(403).send(problem("errors:permissions.noGuildPermission", "No permission for this guild"));
     return;
   }
 
@@ -116,18 +102,14 @@ export function requirePermission(...keys: string[]) {
   return async (request: FastifyRequest, reply: FastifyReply): Promise<void> => {
     const resolved = request.resolvedPermissions;
     if (!resolved) {
-      reply.code(500).send({
-        error: request.t("errors:permissions.permissionsNotResolved"),
-        errorKey: "errors:permissions.permissionsNotResolved",
-      });
+      reply.code(500).send(problem("errors:permissions.permissionsNotResolved", "Permissions not resolved"));
       return;
     }
 
     for (const key of keys) {
       if (!hasPermission(resolved, key)) {
         reply.code(403).send({
-          error: request.t("errors:permissions.insufficientPermissions"),
-          errorKey: "errors:permissions.insufficientPermissions",
+          ...problem("errors:permissions.insufficientPermissions", "Insufficient permissions"),
           required: key,
         });
         return;

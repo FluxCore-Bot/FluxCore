@@ -5,6 +5,7 @@ import { randomUUID } from "node:crypto";
 import { requireAuth, requireGuildAccess, requirePermission } from "../../shared/middleware.js";
 import { logger } from "@fluxcore/utils";
 import { rateLimits } from "../../shared/rateLimit.js";
+import { invalidRequest, problem } from "../../shared/problem.js";
 import { getWelcomeConfig, upsertWelcomeConfig } from "@fluxcore/systems/welcome/config";
 import type { WelcomeConfig } from "@fluxcore/systems/welcome/types";
 import {
@@ -175,7 +176,7 @@ export function registerWelcomeRoutes(app: FastifyInstance): void {
       if (body.welcomeImageConfig !== undefined) {
         const parsed = welcomeImageSettingsSchema.safeParse(body.welcomeImageConfig);
         if (!parsed.success) {
-          reply.code(400).send({ error: "Invalid welcome image config", details: parsed.error.flatten() });
+          reply.code(400).send({ ...invalidRequest("Invalid welcome image config"), details: parsed.error.flatten() });
           return;
         }
         update.welcomeImageConfig = parsed.data;
@@ -184,7 +185,7 @@ export function registerWelcomeRoutes(app: FastifyInstance): void {
       if (body.farewellImageConfig !== undefined) {
         const parsed = welcomeImageSettingsSchema.safeParse(body.farewellImageConfig);
         if (!parsed.success) {
-          reply.code(400).send({ error: "Invalid farewell image config", details: parsed.error.flatten() });
+          reply.code(400).send({ ...invalidRequest("Invalid farewell image config"), details: parsed.error.flatten() });
           return;
         }
         update.farewellImageConfig = parsed.data;
@@ -223,16 +224,16 @@ export function registerWelcomeRoutes(app: FastifyInstance): void {
       const config = await getWelcomeConfig(guildId);
 
       if (!config || !config.welcomeEnabled) {
-        reply.code(400).send({ error: "Welcome messages are not enabled" });
+        reply.code(400).send(problem("errors:welcome.notEnabled", "Welcome messages are not enabled"));
         return;
       }
 
       if (!config.welcomeChannelId) {
-        reply.code(400).send({ error: "No welcome channel configured" });
+        reply.code(400).send(problem("errors:welcome.noChannel", "No welcome channel configured"));
         return;
       }
 
-      const done = await performBotTask(request, reply, {
+      const done = await performBotTask(reply, {
         type: "welcome.test",
         guildId,
         userId: request.session!.userId,
@@ -278,7 +279,7 @@ export function registerWelcomeRoutes(app: FastifyInstance): void {
 
       const parsed = welcomeImageSettingsSchema.safeParse({ ...defaults, ...(body.settings as object) });
       if (!parsed.success) {
-        reply.code(400).send({ error: "Invalid image settings", details: parsed.error.flatten() });
+        reply.code(400).send({ ...invalidRequest("Invalid image settings"), details: parsed.error.flatten() });
         return;
       }
 
@@ -348,38 +349,32 @@ export function registerWelcomeRoutes(app: FastifyInstance): void {
       const { data, contentType } = request.body as { data: string; contentType: string };
 
       if (!ALLOWED_BACKGROUND_TYPES.includes(contentType)) {
-        reply.code(400).send({
-          error: `Invalid file type. Allowed: ${ALLOWED_BACKGROUND_TYPES.join(", ")}`,
-        });
+        reply.code(400).send(problem("welcome:imageEditor.background.fileHint", `Invalid file type. Allowed: ${ALLOWED_BACKGROUND_TYPES.join(", ")}`));
         return;
       }
 
       // Strict base64 validation (RFC 4648, optional padding)
       const base64Regex = /^[A-Za-z0-9+/]+={0,2}$/;
       if (data.length === 0 || data.length % 4 !== 0 || !base64Regex.test(data)) {
-        reply.code(400).send({ error: "Invalid base64 payload" });
+        reply.code(400).send(problem("welcome:imageEditor.background.fileHint", "Invalid base64 payload"));
         return;
       }
 
       const buffer = Buffer.from(data, "base64");
       if (buffer.length === 0) {
-        reply.code(400).send({ error: "Empty payload" });
+        reply.code(400).send(problem("welcome:imageEditor.background.fileHint", "Empty payload"));
         return;
       }
 
       if (buffer.length > MAX_BACKGROUND_SIZE) {
-        reply.code(400).send({
-          error: `File too large. Maximum size: ${MAX_BACKGROUND_SIZE / 1024 / 1024} MB`,
-        });
+        reply.code(400).send(problem("welcome:imageEditor.background.fileHint", `File too large. Maximum size: ${MAX_BACKGROUND_SIZE / 1024 / 1024} MB`));
         return;
       }
 
       // Magic byte sniffing — must match contentType
       const detected = detectImageType(buffer);
       if (!detected || detected !== contentType) {
-        reply.code(400).send({
-          error: "File content does not match the declared image type",
-        });
+        reply.code(400).send(problem("welcome:imageEditor.background.fileHint", "File content does not match the declared image type"));
         return;
       }
 
@@ -427,7 +422,7 @@ export function registerWelcomeRoutes(app: FastifyInstance): void {
 
       // Ensure the key belongs to this guild (prevent cross-guild deletion)
       if (!key.startsWith(`backgrounds/${guildId}/`)) {
-        reply.code(403).send({ error: "Cannot delete resources from another guild" });
+        reply.code(403).send(invalidRequest("Cannot delete resources from another guild"));
         return;
       }
 

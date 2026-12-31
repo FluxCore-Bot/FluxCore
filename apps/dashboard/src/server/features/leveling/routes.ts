@@ -1,6 +1,7 @@
 import type { FastifyInstance } from "fastify";
 import { withDocs } from "../../shared/openapi-schemas.js";
 import { requireAuth, requireGuildAccess, requirePermission } from "../../shared/middleware.js";
+import { invalidRequest, problem } from "../../shared/problem.js";
 import {
   getLevelSettings,
   upsertLevelSettings,
@@ -245,7 +246,7 @@ export function registerLevelingRoutes(app: FastifyInstance): void {
         const reward = await addLevelReward(guildId, body.level, body.roleId);
         reply.code(201).send(reward);
       } catch {
-        reply.code(400).send({ error: "A reward for this level and role already exists" });
+        reply.code(400).send(problem("errors:resources.duplicate", "A reward for this level and role already exists"));
       }
     },
   );
@@ -261,7 +262,7 @@ export function registerLevelingRoutes(app: FastifyInstance): void {
       const { guildId, id } = request.params as { guildId: string; id: string };
       const rewardId = parseIntParam(id);
       if (rewardId === null) {
-        reply.code(400).send({ error: "Invalid reward ID" });
+        reply.code(400).send(invalidRequest("Invalid reward ID"));
         return;
       }
       await removeLevelReward(rewardId, guildId);

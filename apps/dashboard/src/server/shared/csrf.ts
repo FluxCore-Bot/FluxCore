@@ -1,5 +1,6 @@
 import { randomBytes, timingSafeEqual } from "node:crypto";
 import type { FastifyRequest, FastifyReply } from "fastify";
+import { invalidRequest } from "./problem.js";
 
 const SAFE_METHODS = new Set(["GET", "HEAD", "OPTIONS"]);
 const TOKEN_BYTES = 32;
@@ -35,10 +36,7 @@ export async function requireCsrf(
     headerStr.length < MIN_TOKEN_LENGTH ||
     !safeEqual(cookieToken, headerStr)
   ) {
-    reply.code(403).send({
-      error: "CSRF token missing or invalid",
-      errorKey: "errors:csrf.invalid",
-    });
+    reply.code(403).send(invalidRequest("CSRF token missing or invalid"));
     return;
   }
 }

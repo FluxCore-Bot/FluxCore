@@ -7,11 +7,23 @@
     "noGuildPermission": "Ingen tilladelse til denne server",
     "botNotInGuild": "Botten er ikke på denne server",
     "insufficientPermissions": "Utilstrækkelige tilladelser",
-    "permissionsNotResolved": "Tilladelser kunne ikke løses"
+    "permissionsNotResolved": "Tilladelser kunne ikke løses",
+    "notYourself": "Du kan ikke ændre din egen adgang.",
+    "ownerFixed": "Serverejeren har altid fuld adgang.",
+    "ownerOnly": "Kun serverejeren kan gøre dette."
   },
   "validation": {
     "invalidFormat": "Ugyldigt format for {{field}}",
-    "emptyMessage": "Skriv noget først. En tom besked kan ikke sendes."
+    "emptyMessage": "Skriv noget først. En tom besked kan ikke sendes.",
+    "invalidRequest": "Det lykkedes ikke. Genindlæs siden, og prøv så igen.",
+    "tooLong": "Teksten er for lang. Brug højst {{max}} tegn.",
+    "ruleName": "Giv reglen et navn på 1 til 50 tegn uden symboler som * _ ~ ` | < > @ #.",
+    "webhookUrl": "Indtast en webhook-adresse, der starter med https://.",
+    "regex": "Dette mønster er ikke et gyldigt regulært udtryk.",
+    "regexUnsafe": "Dette mønster kan tage for lang tid at køre. Gør det enklere.",
+    "cron": "Denne tidsplan er ikke gyldig. Tjek cron-udtrykket.",
+    "color": "Indtast en farve, f.eks. #A3A6FF.",
+    "channel": "Denne kanal kan ikke bruges her. Vælg en anden."
   },
   "resources": {
     "notFound": "Ikke fundet",
@@ -19,10 +31,13 @@
     "limitReached": "Maksimalt {{max}} {{resource}} per server",
     "createFailed": "Kunne ikke oprette {{resource}}",
     "updateFailed": "Kunne ikke opdatere {{resource}}",
-    "deleteFailed": "Kunne ikke slette {{resource}}"
+    "deleteFailed": "Kunne ikke slette {{resource}}",
+    "nameTaken": "Dette navn er allerede i brug. Vælg et andet.",
+    "duplicate": "Dette er allerede tilføjet."
   },
   "server": {
-    "rateLimited": "For mange forespørgsler. Prøv igen senere."
+    "rateLimited": "For mange forespørgsler. Prøv igen senere.",
+    "internal": "Noget gik galt hos os. Prøv igen om et øjeblik."
   },
   "bot": {
     "unreachable": "Botten svarede ikke. Tjek Discord, og prøv så igen.",
@@ -33,5 +48,15 @@
     "nothingToSend": "Der er ikke noget at sende endnu.",
     "notAllowedNow": "Dette er allerede gjort eller er ikke muligt lige nu.",
     "failed": "Discord kunne ikke fuldføre dette. Prøv igen."
+  },
+  "limits": {
+    "reached": "Du har nået grænsen på {{max}}. Slet først noget, du ikke længere har brug for."
+  },
+  "giveaways": {
+    "noEntrants": "Der var ikke andre deltagere, så der er ingen tilbage at trække lod mellem."
+  },
+  "welcome": {
+    "notEnabled": "Aktivér velkomstbeskeden først.",
+    "noChannel": "Vælg først en kanal til velkomstbeskeden."
   }
 }

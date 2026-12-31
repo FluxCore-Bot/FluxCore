@@ -93,7 +93,6 @@ import { registerRolePanelRoutes } from "../../../../src/server/features/roles/r
 
 async function buildApp() {
   const app = Fastify();
-  app.decorateRequest("t", (key: string) => key);
   await app.register(fastifyCookie, { secret: "test-secret" });
   registerRolePanelRoutes(app);
   await app.ready();

@@ -7,11 +7,23 @@
     "noGuildPermission": "Ez duzu baimen hau zerbitzari honetarako",
     "botNotInGuild": "Bot-a ez dago zerbitzari honetan",
     "insufficientPermissions": "Baimen nahikorik ez",
-    "permissionsNotResolved": "Baimenak ez dira ebatzi"
+    "permissionsNotResolved": "Baimenak ez dira ebatzi",
+    "notYourself": "Ezin duzu zure sarbidea aldatu.",
+    "ownerFixed": "Zerbitzariaren jabeak beti du sarbide osoa.",
+    "ownerOnly": "Zerbitzariaren jabeak bakarrik egin dezake hau."
   },
   "validation": {
     "invalidFormat": "Formatu baliogabea {{field}} eremurako",
-    "emptyMessage": "Idatzi zerbait lehenbizi. Ezin da mezu hutsik bidali."
+    "emptyMessage": "Idatzi zerbait lehenbizi. Ezin da mezu hutsik bidali.",
+    "invalidRequest": "Ez du funtzionatu. Kargatu orria berriro eta saiatu berriz.",
+    "tooLong": "Testua luzeegia da. Erabili gehienez {{max}} karaktere.",
+    "ruleName": "Eman arauari 1 eta 50 karaktere arteko izen bat, honelako ikurrik gabe: * _ ~ ` | < > @ #.",
+    "webhookUrl": "Idatzi https:// hasiera duen webhook helbide bat.",
+    "regex": "Eredu hau ez da baliozko adierazpen erregularra.",
+    "regexUnsafe": "Eredu hau exekutatzeak denbora gehiegi har dezake. Sinplifikatu.",
+    "cron": "Programazio hau ez da baliozkoa. Egiaztatu cron adierazpena.",
+    "color": "Idatzi kolore bat, adibidez #A3A6FF.",
+    "channel": "Kanal hau ezin da hemen erabili. Aukeratu beste bat."
   },
   "resources": {
     "notFound": "Ez da aurkitu",
@@ -19,10 +31,13 @@
     "limitReached": "Gehienez {{max}} {{resource}} zerbitzariko",
     "createFailed": "Ezin izan da {{resource}} sortu",
     "updateFailed": "Ezin izan da {{resource}} eguneratu",
-    "deleteFailed": "Ezin izan da {{resource}} ezabatu"
+    "deleteFailed": "Ezin izan da {{resource}} ezabatu",
+    "nameTaken": "Izen hau erabiltzen ari da jada. Aukeratu beste bat.",
+    "duplicate": "Hau gehituta dago jada."
   },
   "server": {
-    "rateLimited": "Eskaera gehiegi. Mesedez, saiatu beranduago berriro."
+    "rateLimited": "Eskaera gehiegi. Mesedez, saiatu beranduago berriro.",
+    "internal": "Zerbait gaizki joan da gure aldetik. Saiatu berriro une bat barru."
   },
   "bot": {
     "unreachable": "Botak ez du erantzun. Begiratu Discord eta saiatu berriro.",
@@ -33,5 +48,15 @@
     "nothingToSend": "Oraindik ez dago bidaltzeko ezer.",
     "notAllowedNow": "Hau eginda dago jada, edo orain ez da posible.",
     "failed": "Discordek ezin izan du osatu. Saiatu berriro."
+  },
+  "limits": {
+    "reached": "Mugara iritsi zara ({{max}}). Ezabatu lehenbizi behar ez duzun zerbait."
+  },
+  "giveaways": {
+    "noEntrants": "Beste inork ez du parte hartu, beraz, ez da inor geratzen zozketarako."
+  },
+  "welcome": {
+    "notEnabled": "Gaitu lehenbizi ongi etorri mezua.",
+    "noChannel": "Aukeratu lehenbizi ongi etorri mezurako kanal bat."
   }
 }

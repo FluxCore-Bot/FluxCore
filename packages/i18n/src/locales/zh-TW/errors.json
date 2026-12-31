@@ -7,11 +7,23 @@
     "noGuildPermission": "沒有此伺服器的權限",
     "botNotInGuild": "機器人不在此伺服器中",
     "insufficientPermissions": "權限不足",
-    "permissionsNotResolved": "無法解析權限"
+    "permissionsNotResolved": "無法解析權限",
+    "notYourself": "您無法變更自己的存取權限。",
+    "ownerFixed": "伺服器擁有者一律擁有完整的存取權限。",
+    "ownerOnly": "只有伺服器擁有者才能執行此操作。"
   },
   "validation": {
     "invalidFormat": "{{field}} 格式無效",
-    "emptyMessage": "請先輸入內容。無法傳送空白訊息。"
+    "emptyMessage": "請先輸入內容。無法傳送空白訊息。",
+    "invalidRequest": "操作未成功。請重新整理頁面，然後再試一次。",
+    "tooLong": "內容過長。請控制在 {{max}} 個字元以內。",
+    "ruleName": "規則名稱須為 1 到 50 個字元，且不能包含 * _ ~ ` | < > @ # 等符號。",
+    "webhookUrl": "請輸入以 https:// 開頭的 Webhook 網址。",
+    "regex": "這不是有效的正規表達式。",
+    "regexUnsafe": "此表達式的執行時間可能過長。請將它簡化。",
+    "cron": "此排程無效。請檢查 Cron 運算式。",
+    "color": "請輸入顏色，例如 #A3A6FF。",
+    "channel": "這裡無法使用此頻道。請選擇其他頻道。"
   },
   "resources": {
     "notFound": "找不到",
@@ -19,10 +31,13 @@
     "limitReached": "每個伺服器最多 {{max}} 個 {{resource}}",
     "createFailed": "建立 {{resource}} 失敗",
     "updateFailed": "更新 {{resource}} 失敗",
-    "deleteFailed": "刪除 {{resource}} 失敗"
+    "deleteFailed": "刪除 {{resource}} 失敗",
+    "nameTaken": "此名稱已被使用。請換一個名稱。",
+    "duplicate": "此項目已經新增過了。"
   },
   "server": {
-    "rateLimited": "請求過多，請稍後再試。"
+    "rateLimited": "請求過多，請稍後再試。",
+    "internal": "我們這邊發生問題。請稍後再試。"
   },
   "bot": {
     "unreachable": "機器人沒有回應。請檢查 Discord，然後重試。",
@@ -33,5 +48,15 @@
     "nothingToSend": "還沒有可傳送的內容。",
     "notAllowedNow": "此操作已完成，或目前無法執行。",
     "failed": "Discord 無法完成此操作。請重試。"
+  },
+  "limits": {
+    "reached": "已達到 {{max}} 個的上限。請先刪除不再需要的項目。"
+  },
+  "giveaways": {
+    "noEntrants": "沒有其他人參加，因此無法再抽出中獎者。"
+  },
+  "welcome": {
+    "notEnabled": "請先開啟歡迎訊息。",
+    "noChannel": "請先為歡迎訊息選擇頻道。"
   }
 }

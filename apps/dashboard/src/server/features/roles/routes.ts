@@ -1,8 +1,9 @@
 import type { FastifyInstance } from "fastify";
 import { askBot } from "@fluxcore/systems/bridge/client";
-import { botFailureMessage, performBotTask } from "../../shared/botTasks.js";
+import { botFailure, performBotTask } from "../../shared/botTasks.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
 import { requireAuth, requireGuildAccess, requirePermission } from "../../shared/middleware.js";
+import { gone, invalidRequest, problem } from "../../shared/problem.js";
 import {
   getRolePanels,
   getRolePanel,
@@ -200,7 +201,7 @@ export function registerRolePanelRoutes(app: FastifyInstance): void {
       const { guildId, panelId } = request.params as { guildId: string; panelId: string };
       const id = parseIntParam(panelId);
       if (id === null) {
-        reply.code(400).send({ error: "Invalid panel ID" });
+        reply.code(400).send(invalidRequest("Invalid panel ID"));
         return;
       }
 
@@ -233,7 +234,7 @@ export function registerRolePanelRoutes(app: FastifyInstance): void {
       });
 
       if (!updated) {
-        reply.code(404).send({ error: "Panel not found" });
+        reply.code(404).send(gone("Panel not found"));
         return;
       }
 
@@ -243,7 +244,7 @@ export function registerRolePanelRoutes(app: FastifyInstance): void {
         : null;
       reply.send({
         ...updated,
-        ...(synced && !synced.ok && { warning: botFailureMessage(request, synced.reason).error }),
+        ...(synced && !synced.ok && { warning: botFailure(synced.reason).errorKey }),
       });
     },
   );
@@ -259,13 +260,13 @@ export function registerRolePanelRoutes(app: FastifyInstance): void {
       const { guildId, panelId } = request.params as { guildId: string; panelId: string };
       const id = parseIntParam(panelId);
       if (id === null) {
-        reply.code(400).send({ error: "Invalid panel ID" });
+        reply.code(400).send(invalidRequest("Invalid panel ID"));
         return;
       }
 
       const deleted = await deleteRolePanel(id, guildId);
       if (!deleted) {
-        reply.code(404).send({ error: "Panel not found" });
+        reply.code(404).send(gone("Panel not found"));
         return;
       }
 
@@ -299,22 +300,22 @@ export function registerRolePanelRoutes(app: FastifyInstance): void {
       const { guildId, panelId } = request.params as { guildId: string; panelId: string };
       const id = parseIntParam(panelId);
       if (id === null) {
-        reply.code(400).send({ error: "Invalid panel ID" });
+        reply.code(400).send(invalidRequest("Invalid panel ID"));
         return;
       }
 
       const panel = await getRolePanel(id);
       if (!panel || panel.guildId !== guildId) {
-        reply.code(404).send({ error: "Panel not found" });
+        reply.code(404).send(gone("Panel not found"));
         return;
       }
 
       if (panel.roles.length === 0) {
-        reply.code(400).send({ error: "Panel has no roles configured" });
+        reply.code(400).send(problem("errors:bot.nothingToSend", "Panel has no roles configured"));
         return;
       }
 
-      const done = await performBotTask(request, reply, { type: "rolePanel.publish", guildId, id });
+      const done = await performBotTask(reply, { type: "rolePanel.publish", guildId, id });
       if (done) reply.send({ success: true, ...done });
     },
   );

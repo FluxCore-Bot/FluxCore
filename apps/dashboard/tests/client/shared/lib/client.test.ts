@@ -1,4 +1,5 @@
 // @vitest-environment jsdom
+import i18next from "i18next";
 import { describe, it, expect, vi, afterEach } from "vitest";
 import { apiFetch, ApiError } from "../../../../src/client/shared/lib/client";
 
@@ -111,6 +112,27 @@ describe("apiFetch error handling", () => {
     expect(error.message).toBe("Bad request");
     expect(error.errorKey).toBeUndefined();
     expect(error.retryAfter).toBeUndefined();
+  });
+
+  it("speaks the language chosen in the dashboard, not the server's", async () => {
+    await i18next.init({
+      lng: "de",
+      resources: { de: { errors: { limits: { reached: "Höchstens {{max}}." } } } },
+      interpolation: { escapeValue: false },
+    });
+    stubFetchOnce(
+      jsonResponse(400, {
+        error: "Rule limit reached (25)",
+        errorKey: "errors:limits.reached",
+        errorParams: { max: 25 },
+      }),
+    );
+    expect((await captureApiError(apiFetch("/api/whatever"))).message).toBe("Höchstens 25.");
+  });
+
+  it("survives an answer that is not JSON, such as a proxy's error page", async () => {
+    stubFetchOnce(new Response("<h1>Bad gateway</h1>", { status: 502 }));
+    expect((await captureApiError(apiFetch("/api/whatever"))).status).toBe(502);
   });
 
   it("returns the parsed JSON and throws nothing on a successful response", async () => {

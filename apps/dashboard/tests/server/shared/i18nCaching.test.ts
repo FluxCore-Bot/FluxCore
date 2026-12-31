@@ -5,7 +5,7 @@ import { registerI18n } from "../../../src/server/shared/i18n.js";
 let app: FastifyInstance;
 beforeAll(async () => {
   app = Fastify();
-  await registerI18n(app);
+  registerI18n(app);
   await app.ready();
 });
 afterAll(() => app.close());

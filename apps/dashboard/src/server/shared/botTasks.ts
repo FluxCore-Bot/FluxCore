@@ -1,6 +1,7 @@
-import type { FastifyReply, FastifyRequest } from "fastify";
+import type { FastifyReply } from "fastify";
 import { askBot } from "@fluxcore/systems/bridge/client";
 import type { BotTask, BotTaskFailure } from "@fluxcore/systems/bridge/types";
+import { problem } from "./problem.js";
 
 const STATUS: Record<BotTaskFailure, number> = {
   unreachable: 503,
@@ -13,14 +14,11 @@ const STATUS: Record<BotTaskFailure, number> = {
   failed: 502,
 };
 
-export function botFailureMessage(request: FastifyRequest, reason: BotTaskFailure) {
-  const errorKey = `errors:bot.${reason}`;
-  return { error: request.t(errorKey), errorKey };
-}
+export const botFailure = (reason: BotTaskFailure) => problem(`errors:bot.${reason}`, `Bot task failed: ${reason}`);
 
 export interface BotTaskDone {
   channelId?: string;
-  /** Translated: the change was saved, but Discord could not show it. */
+  /** The key of a text for people: the change was saved, but Discord could not show it. */
   warning?: string;
 }
 
@@ -30,17 +28,16 @@ export interface BotTaskDone {
  * success that did not happen.
  */
 export async function performBotTask(
-  request: FastifyRequest,
   reply: FastifyReply,
   task: BotTask,
 ): Promise<BotTaskDone | null> {
   const result = await askBot(task);
   if (!result.ok) {
-    reply.code(STATUS[result.reason]).send(botFailureMessage(request, result.reason));
+    reply.code(STATUS[result.reason]).send(botFailure(result.reason));
     return null;
   }
   return {
     channelId: result.channelId,
-    ...(result.warning && { warning: botFailureMessage(request, result.warning).error }),
+    ...(result.warning && { warning: botFailure(result.warning).errorKey }),
   };
 }

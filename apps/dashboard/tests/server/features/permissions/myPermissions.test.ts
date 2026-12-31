@@ -40,7 +40,6 @@ import { registerDashboardPermissionRoutes } from "../../../../src/server/featur
 
 async function ask(signedIn = true) {
   const app = Fastify();
-  app.decorateRequest("t", (key: string) => key);
   await app.register(fastifyCookie, { secret: "test-secret" });
   registerDashboardPermissionRoutes(app);
   await app.ready();

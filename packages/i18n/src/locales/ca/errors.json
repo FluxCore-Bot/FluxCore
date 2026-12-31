@@ -7,11 +7,23 @@
     "noGuildPermission": "No tens permís per a aquest servidor",
     "botNotInGuild": "El bot no és en aquest servidor",
     "insufficientPermissions": "Permisos insuficients",
-    "permissionsNotResolved": "Permisos no resolts"
+    "permissionsNotResolved": "Permisos no resolts",
+    "notYourself": "No pots canviar el teu propi accés.",
+    "ownerFixed": "El propietari del servidor sempre té accés complet.",
+    "ownerOnly": "Només el propietari del servidor pot fer això."
   },
   "validation": {
     "invalidFormat": "Format no vàlid per a {{field}}",
-    "emptyMessage": "Escriu alguna cosa primer. No es pot enviar un missatge buit."
+    "emptyMessage": "Escriu alguna cosa primer. No es pot enviar un missatge buit.",
+    "invalidRequest": "No ha funcionat. Torna a carregar la pàgina i prova-ho de nou.",
+    "tooLong": "El text és massa llarg. Fes servir {{max}} caràcters com a màxim.",
+    "ruleName": "Posa a la regla un nom d'1 a 50 caràcters, sense símbols com ara * _ ~ ` | < > @ #.",
+    "webhookUrl": "Introdueix una adreça de webhook que comenci per https://.",
+    "regex": "Aquest patró no és una expressió regular vàlida.",
+    "regexUnsafe": "Aquest patró podria trigar massa a executar-se. Simplifica'l.",
+    "cron": "Aquesta programació no és vàlida. Revisa l'expressió cron.",
+    "color": "Introdueix un color com ara #A3A6FF.",
+    "channel": "Aquest canal no es pot fer servir aquí. Tria'n un altre."
   },
   "resources": {
     "notFound": "No trobat",
@@ -19,10 +31,13 @@
     "limitReached": "Màxim de {{max}} {{resource}} per servidor",
     "createFailed": "No s'ha pogut crear {{resource}}",
     "updateFailed": "No s'ha pogut actualitzar {{resource}}",
-    "deleteFailed": "No s'ha pogut eliminar {{resource}}"
+    "deleteFailed": "No s'ha pogut eliminar {{resource}}",
+    "nameTaken": "Aquest nom ja es fa servir. Tria'n un altre.",
+    "duplicate": "Això ja s'ha afegit."
   },
   "server": {
-    "rateLimited": "Massa sol·licituds. Si us plau, torna-ho a intentar més tard."
+    "rateLimited": "Massa sol·licituds. Si us plau, torna-ho a intentar més tard.",
+    "internal": "Alguna cosa ha fallat per part nostra. Torna-ho a provar d'aquí a un moment."
   },
   "bot": {
     "unreachable": "El bot no ha respost. Comprova Discord i torna-ho a provar.",
@@ -33,5 +48,15 @@
     "nothingToSend": "Encara no hi ha res per enviar.",
     "notAllowedNow": "Això ja s'ha fet o ara no és possible.",
     "failed": "Discord no ho ha pogut completar. Torna-ho a provar."
+  },
+  "limits": {
+    "reached": "Has arribat al límit de {{max}}. Elimina primer alguna cosa que ja no necessitis."
+  },
+  "giveaways": {
+    "noEntrants": "No hi ha participat ningú més, així que no queda ningú per triar."
+  },
+  "welcome": {
+    "notEnabled": "Activa primer el missatge de benvinguda.",
+    "noChannel": "Tria primer un canal per al missatge de benvinguda."
   }
 }

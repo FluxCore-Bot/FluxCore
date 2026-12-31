@@ -91,7 +91,7 @@ export function registerAntiRaidRoutes(app: FastifyInstance): void {
     async (request, reply) => {
       const { guildId } = request.params as { guildId: string };
       const { userId, username } = request.session!;
-      const done = await performBotTask(request, reply, { type: "lockdown.lift", guildId, userId });
+      const done = await performBotTask(reply, { type: "lockdown.lift", guildId, userId });
       if (!done) return;
       await createDashboardAuditLog({
         guildId,

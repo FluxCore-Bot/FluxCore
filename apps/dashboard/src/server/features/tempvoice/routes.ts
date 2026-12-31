@@ -10,6 +10,7 @@ import {
 } from "@fluxcore/systems/tempVoice/config";
 import { MAX_TEMPVOICE_CONFIGS_PER_GUILD } from "@fluxcore/systems/tempVoice/constants";
 import { channelExistsInGuild } from "../../shared/discordApi.js";
+import { gone, invalidRequest, problem } from "../../shared/problem.js";
 import { notifyCacheInvalidation } from "@fluxcore/systems/actions/persistence";
 
 /**
@@ -77,25 +78,23 @@ export function registerTempVoiceRoutes(app: FastifyInstance): void {
       };
 
       if (!body.hubChannelId || typeof body.hubChannelId !== "string") {
-        reply.code(400).send({ error: "hubChannelId is required" });
+        reply.code(400).send(invalidRequest("hubChannelId is required"));
         return;
       }
 
       if (!(await channelExistsInGuild(guildId, body.hubChannelId))) {
-        reply.code(400).send({ error: "Invalid hub channel" });
+        reply.code(400).send(problem("errors:validation.channel", "Invalid hub channel"));
         return;
       }
 
       if (await fetchConfigByHubChannel(body.hubChannelId)) {
-        reply.code(400).send({ error: "This channel is already a temp voice hub" });
+        reply.code(400).send(problem("errors:resources.duplicate", "This channel is already a temp voice hub"));
         return;
       }
 
       const existing = await fetchGuildConfigs(guildId);
       if (existing.length >= MAX_TEMPVOICE_CONFIGS_PER_GUILD) {
-        reply.code(400).send({
-          error: `Config limit reached (max ${MAX_TEMPVOICE_CONFIGS_PER_GUILD})`,
-        });
+        reply.code(400).send(problem("errors:limits.reached", `Config limit reached (max ${MAX_TEMPVOICE_CONFIGS_PER_GUILD})`, { max: MAX_TEMPVOICE_CONFIGS_PER_GUILD }));
         return;
       }
 
@@ -103,13 +102,13 @@ export function registerTempVoiceRoutes(app: FastifyInstance): void {
         body.categoryId &&
         !(await channelExistsInGuild(guildId, body.categoryId))
       ) {
-        reply.code(400).send({ error: "Invalid category channel" });
+        reply.code(400).send(problem("errors:validation.channel", "Invalid category channel"));
         return;
       }
 
       const nameTemplate = body.nameTemplate || "{user}'s Channel";
       if (nameTemplate.length > 100) {
-        reply.code(400).send({ error: "Name template too long (max 100)" });
+        reply.code(400).send(problem("errors:validation.tooLong", "Name template too long (max 100)", { max: 100 }));
         return;
       }
 
@@ -124,7 +123,7 @@ export function registerTempVoiceRoutes(app: FastifyInstance): void {
         if (isUniqueViolation(error)) {
           reply
             .code(400)
-            .send({ error: "This channel is already a temp voice hub" });
+            .send(problem("errors:resources.duplicate", "This channel is already a temp voice hub"));
           return;
         }
         throw error;
@@ -171,14 +170,14 @@ export function registerTempVoiceRoutes(app: FastifyInstance): void {
 
       if (body.hubChannelId) {
         if (!(await channelExistsInGuild(guildId, body.hubChannelId))) {
-          reply.code(400).send({ error: "Invalid hub channel" });
+          reply.code(400).send(problem("errors:validation.channel", "Invalid hub channel"));
           return;
         }
         const existingHub = await fetchConfigByHubChannel(body.hubChannelId);
         if (existingHub && existingHub.id !== Number(configId)) {
           reply
             .code(400)
-            .send({ error: "This channel is already a temp voice hub" });
+            .send(problem("errors:resources.duplicate", "This channel is already a temp voice hub"));
           return;
         }
       }
@@ -187,12 +186,12 @@ export function registerTempVoiceRoutes(app: FastifyInstance): void {
         body.categoryId &&
         !(await channelExistsInGuild(guildId, body.categoryId))
       ) {
-        reply.code(400).send({ error: "Invalid category channel" });
+        reply.code(400).send(problem("errors:validation.channel", "Invalid category channel"));
         return;
       }
 
       if (body.nameTemplate && body.nameTemplate.length > 100) {
-        reply.code(400).send({ error: "Name template too long (max 100)" });
+        reply.code(400).send(problem("errors:validation.tooLong", "Name template too long (max 100)", { max: 100 }));
         return;
       }
 
@@ -214,10 +213,10 @@ export function registerTempVoiceRoutes(app: FastifyInstance): void {
         if (isUniqueViolation(error)) {
           reply
             .code(400)
-            .send({ error: "This channel is already a temp voice hub" });
+            .send(problem("errors:resources.duplicate", "This channel is already a temp voice hub"));
           return;
         }
-        reply.code(404).send({ error: "Config not found" });
+        reply.code(404).send(gone("Config not found"));
       }
     },
   );

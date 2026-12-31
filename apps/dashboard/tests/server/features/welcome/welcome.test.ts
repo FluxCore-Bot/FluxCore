@@ -111,7 +111,6 @@ import { registerWelcomeRoutes } from "../../../../src/server/features/welcome/r
 
 async function buildApp() {
   const app = Fastify();
-  app.decorateRequest("t", (key: string) => key);
   await app.register(fastifyCookie, { secret: "test-secret" });
   registerWelcomeRoutes(app);
   await app.ready();

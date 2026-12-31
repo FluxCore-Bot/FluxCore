@@ -7,11 +7,23 @@
     "noGuildPermission": "Nemate dozvolu za ovaj poslužitelj",
     "botNotInGuild": "Bot nije na ovom poslužitelju",
     "insufficientPermissions": "Nedovoljne dozvole",
-    "permissionsNotResolved": "Dozvole nisu razriješene"
+    "permissionsNotResolved": "Dozvole nisu razriješene",
+    "notYourself": "Ne možete mijenjati vlastiti pristup.",
+    "ownerFixed": "Vlasnik poslužitelja uvijek ima puni pristup.",
+    "ownerOnly": "To može učiniti samo vlasnik poslužitelja."
   },
   "validation": {
     "invalidFormat": "Neispravan format za {{field}}",
-    "emptyMessage": "Najprije nešto napišite. Prazna poruka ne može se poslati."
+    "emptyMessage": "Najprije nešto napišite. Prazna poruka ne može se poslati.",
+    "invalidRequest": "Nije uspjelo. Ponovo učitajte stranicu pa pokušajte još jednom.",
+    "tooLong": "Tekst je predugačak. Najveći broj znakova: {{max}}.",
+    "ruleName": "Unesite naziv pravila od 1 do 50 znakova, bez simbola kao što su * _ ~ ` | < > @ #.",
+    "webhookUrl": "Unesite adresu webhooka koja počinje s https://.",
+    "regex": "Ovaj uzorak nije ispravan regularni izraz.",
+    "regexUnsafe": "Provjera po ovom uzorku mogla bi trajati predugo. Pojednostavnite ga.",
+    "cron": "Raspored nije ispravan. Provjerite cron izraz.",
+    "color": "Unesite boju, na primjer #A3A6FF.",
+    "channel": "Ovaj se kanal ne može koristiti ovdje. Odaberite drugi."
   },
   "resources": {
     "notFound": "Nije pronađeno",
@@ -19,10 +31,13 @@
     "limitReached": "Maksimalno {{max}} {{resource}} po poslužitelju",
     "createFailed": "Stvaranje {{resource}} nije uspjelo",
     "updateFailed": "Ažuriranje {{resource}} nije uspjelo",
-    "deleteFailed": "Brisanje {{resource}} nije uspjelo"
+    "deleteFailed": "Brisanje {{resource}} nije uspjelo",
+    "nameTaken": "Ovaj se naziv već koristi. Odaberite drugi.",
+    "duplicate": "Ovo je već dodano."
   },
   "server": {
-    "rateLimited": "Previše zahtjeva. Pokušajte ponovo kasnije."
+    "rateLimited": "Previše zahtjeva. Pokušajte ponovo kasnije.",
+    "internal": "Došlo je do pogreške na našoj strani. Pokušajte ponovo za koji trenutak."
   },
   "bot": {
     "unreachable": "Bot nije odgovorio. Provjerite Discord pa pokušajte ponovo.",
@@ -33,5 +48,15 @@
     "nothingToSend": "Još nema ničega za slanje.",
     "notAllowedNow": "Ovo je već učinjeno ili trenutačno nije moguće.",
     "failed": "Discord to nije mogao dovršiti. Pokušajte ponovo."
+  },
+  "limits": {
+    "reached": "Dosegnuli ste ograničenje: {{max}}. Najprije izbrišite nešto što vam više ne treba."
+  },
+  "giveaways": {
+    "noEntrants": "Nitko drugi nije sudjelovao pa se nema koga izvući."
+  },
+  "welcome": {
+    "notEnabled": "Najprije uključite poruku dobrodošlice.",
+    "noChannel": "Najprije odaberite kanal za poruku dobrodošlice."
   }
 }

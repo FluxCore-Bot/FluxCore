@@ -7,11 +7,23 @@
     "noGuildPermission": "Nemáte oprávnění pro tento server",
     "botNotInGuild": "Bot není na tomto serveru",
     "insufficientPermissions": "Nedostatečná oprávnění",
-    "permissionsNotResolved": "Oprávnění nebyla vyřešena"
+    "permissionsNotResolved": "Oprávnění nebyla vyřešena",
+    "notYourself": "Vlastní přístup si změnit nemůžete.",
+    "ownerFixed": "Vlastník serveru má vždy plný přístup.",
+    "ownerOnly": "Tohle může udělat jen vlastník serveru."
   },
   "validation": {
     "invalidFormat": "Neplatný formát pro {{field}}",
-    "emptyMessage": "Nejdřív něco napište. Prázdnou zprávu nelze odeslat."
+    "emptyMessage": "Nejdřív něco napište. Prázdnou zprávu nelze odeslat.",
+    "invalidRequest": "Nepovedlo se to. Načtěte stránku znovu a zkuste to ještě jednou.",
+    "tooLong": "Text je příliš dlouhý. Maximální počet znaků: {{max}}.",
+    "ruleName": "Zadejte název pravidla o délce 1 až 50 znaků, bez symbolů jako * _ ~ ` | < > @ #.",
+    "webhookUrl": "Zadejte adresu webhooku, která začíná na https://.",
+    "regex": "Tento vzor není platný regulární výraz.",
+    "regexUnsafe": "Vyhodnocení tohoto vzoru by mohlo trvat příliš dlouho. Zjednodušte ho.",
+    "cron": "Plán není platný. Zkontrolujte výraz cron.",
+    "color": "Zadejte barvu, například #A3A6FF.",
+    "channel": "Tento kanál tu nelze použít. Vyberte jiný."
   },
   "resources": {
     "notFound": "Nenalezeno",
@@ -19,10 +31,13 @@
     "limitReached": "Maximum {{max}} {{resource}} na server",
     "createFailed": "Nepodařilo se vytvořit {{resource}}",
     "updateFailed": "Nepodařilo se aktualizovat {{resource}}",
-    "deleteFailed": "Nepodařilo se smazat {{resource}}"
+    "deleteFailed": "Nepodařilo se smazat {{resource}}",
+    "nameTaken": "Tento název se už používá. Zvolte jiný.",
+    "duplicate": "Toto už je přidáno."
   },
   "server": {
-    "rateLimited": "Příliš mnoho požadavků. Zkuste to prosím později."
+    "rateLimited": "Příliš mnoho požadavků. Zkuste to prosím později.",
+    "internal": "Na naší straně se něco pokazilo. Zkuste to za chvíli znovu."
   },
   "bot": {
     "unreachable": "Bot neodpověděl. Zkontrolujte Discord a zkuste to znovu.",
@@ -33,5 +48,15 @@
     "nothingToSend": "Zatím není co odeslat.",
     "notAllowedNow": "Toto už bylo provedeno, nebo to teď není možné.",
     "failed": "Discord to nedokázal dokončit. Zkuste to znovu."
+  },
+  "limits": {
+    "reached": "Dosáhli jste limitu: {{max}}. Nejdřív smažte něco, co už nepotřebujete."
+  },
+  "giveaways": {
+    "noEntrants": "Nikdo další se nezúčastnil, takže není z koho losovat."
+  },
+  "welcome": {
+    "notEnabled": "Nejdřív zapněte uvítací zprávu.",
+    "noChannel": "Nejdřív vyberte kanál pro uvítací zprávu."
   }
 }

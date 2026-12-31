@@ -21,7 +21,6 @@ import { registerOverviewRoutes } from "../../../../src/server/features/overview
 
 async function ask(signedIn = true) {
   const app = Fastify();
-  app.decorateRequest("t", (key: string) => key);
   await app.register(fastifyCookie, { secret: "test-secret" });
   registerOverviewRoutes(app);
   await app.ready();

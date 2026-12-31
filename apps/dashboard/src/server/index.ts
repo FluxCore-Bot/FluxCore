@@ -46,6 +46,8 @@ import { globalRateLimitOptions } from "./shared/rateLimit.js";
 import { setClientCacheHeaders } from "./shared/clientCache.js";
 import { getDeclaredPermissions } from "./shared/middleware.js";
 import { validatePermissionRegistry } from "./shared/permissionRegistry.js";
+import { handleError } from "./shared/errorHandler.js";
+import { problem } from "./shared/problem.js";
 
 /**
  * Build the fully-configured Fastify application (plugins, routes, OpenAPI
@@ -69,6 +71,7 @@ export async function createApp(): Promise<FastifyInstance> {
   // X-Forwarded-For chain, letting a client spoof its own address. Raise this
   // if another proxy (a CDN, say) is ever put in front of Caddy.
   const app = Fastify({ logger: false, trustProxy: 1 });
+  app.setErrorHandler(handleError);
 
   await app.register(fastifyCookie, {
     secret: config.dashboardSessionSecret,
@@ -104,8 +107,7 @@ export async function createApp(): Promise<FastifyInstance> {
     });
   }
 
-  // Initialize i18n (server-side translations + /api/i18n/:lng/:ns endpoint)
-  await registerI18n(app);
+  registerI18n(app);
 
   // Public endpoint — no auth required
   app.get(
@@ -199,7 +201,7 @@ export async function createApp(): Promise<FastifyInstance> {
 
     app.setNotFoundHandler(async (request, reply) => {
       if (request.url.startsWith("/api/") || request.url.startsWith("/auth/")) {
-        reply.code(404).send({ error: "Not found" });
+        reply.code(404).send(problem("errors:resources.notFound", "Not found"));
         return;
       }
       const nonce = (reply as unknown as { cspNonce: { style: string } })

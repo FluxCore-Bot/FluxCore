@@ -7,11 +7,23 @@
     "noGuildPermission": "Aucune permission pour ce serveur",
     "botNotInGuild": "Le bot n'est pas dans ce serveur",
     "insufficientPermissions": "Permissions insuffisantes",
-    "permissionsNotResolved": "Permissions non résolues"
+    "permissionsNotResolved": "Permissions non résolues",
+    "notYourself": "Vous ne pouvez pas modifier votre propre accès.",
+    "ownerFixed": "Le propriétaire du serveur a toujours un accès complet.",
+    "ownerOnly": "Seul le propriétaire du serveur peut faire cela."
   },
   "validation": {
     "invalidFormat": "Format invalide pour {{field}}",
-    "emptyMessage": "Écrivez d'abord quelque chose. Un message vide ne peut pas être envoyé."
+    "emptyMessage": "Écrivez d'abord quelque chose. Un message vide ne peut pas être envoyé.",
+    "invalidRequest": "Cela n'a pas fonctionné. Rechargez la page, puis réessayez.",
+    "tooLong": "Ce texte est trop long. Utilisez {{max}} caractères maximum.",
+    "ruleName": "Donnez à la règle un nom de 1 à 50 caractères, sans symboles tels que * _ ~ ` | < > @ #.",
+    "webhookUrl": "Saisissez une adresse de webhook commençant par https://.",
+    "regex": "Ce motif n'est pas une expression régulière valide.",
+    "regexUnsafe": "Ce motif risque d'être trop long à exécuter. Simplifiez-le.",
+    "cron": "Cette planification n'est pas valide. Vérifiez l'expression cron.",
+    "color": "Saisissez une couleur, par exemple #A3A6FF.",
+    "channel": "Ce salon ne peut pas être utilisé ici. Choisissez-en un autre."
   },
   "resources": {
     "notFound": "Introuvable",
@@ -19,10 +31,13 @@
     "limitReached": "Maximum de {{max}} {{resource}} par serveur",
     "createFailed": "Échec de la création de {{resource}}",
     "updateFailed": "Échec de la mise à jour de {{resource}}",
-    "deleteFailed": "Échec de la suppression de {{resource}}"
+    "deleteFailed": "Échec de la suppression de {{resource}}",
+    "nameTaken": "Ce nom est déjà utilisé. Choisissez-en un autre.",
+    "duplicate": "Cet élément a déjà été ajouté."
   },
   "server": {
-    "rateLimited": "Trop de requêtes. Veuillez réessayer plus tard."
+    "rateLimited": "Trop de requêtes. Veuillez réessayer plus tard.",
+    "internal": "Une erreur est survenue de notre côté. Réessayez dans un instant."
   },
   "bot": {
     "unreachable": "Le bot n'a pas répondu. Vérifiez Discord, puis réessayez.",
@@ -33,5 +48,15 @@
     "nothingToSend": "Il n'y a encore rien à envoyer.",
     "notAllowedNow": "C'est déjà fait, ou impossible pour le moment.",
     "failed": "Discord n'a pas pu terminer cette action. Réessayez."
+  },
+  "limits": {
+    "reached": "Vous avez atteint la limite de {{max}}. Supprimez d'abord un élément dont vous n'avez plus besoin."
+  },
+  "giveaways": {
+    "noEntrants": "Personne d'autre n'a participé, il ne reste donc personne à tirer au sort."
+  },
+  "welcome": {
+    "notEnabled": "Activez d'abord le message de bienvenue.",
+    "noChannel": "Choisissez d'abord un salon pour le message de bienvenue."
   }
 }

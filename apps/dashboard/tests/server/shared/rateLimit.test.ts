@@ -28,15 +28,6 @@ vi.mock("../../../src/server/shared/session.js", () => ({
   getSession: vi.fn().mockResolvedValue(null),
 }));
 
-const { mockGetTranslation, mockDetectLanguage } = vi.hoisted(() => ({
-  mockGetTranslation: vi.fn(),
-  mockDetectLanguage: vi.fn((header?: string) => (header ? header.split(",")[0] : "en")),
-}));
-vi.mock("@fluxcore/i18n/server", () => ({
-  getTranslation: mockGetTranslation,
-  detectLanguage: mockDetectLanguage,
-}));
-
 import Fastify from "fastify";
 import fastifyCookie from "@fastify/cookie";
 import {
@@ -134,51 +125,14 @@ describe("rateLimitErrorResponse", () => {
     app = await buildApp();
   });
 
-  // Exercised through a real route so the function receives a genuine
-  // FastifyRequest. No hand-rolled fake. The response body shape is supplied
-  // as a type argument to `res.json`, not asserted onto it with `as` — an
-  // unnecessary cast is what hid the bug this whole change exists to fix.
-  async function bodyFor(acceptLanguage: string) {
-    const res = await app.inject({
-      method: "GET",
-      url: "/error-body",
-      headers: { "accept-language": acceptLanguage },
-    });
-    return res.json<{
-      statusCode: number;
-      error: string;
-      errorKey: string;
-      retryAfterHuman: string;
-    }>();
-  }
-
-  it("returns a 429 body carrying the translation key and retry hint", async () => {
-    mockGetTranslation.mockReturnValue(() => "Trop de requetes.");
-    expect(await bodyFor("fr")).toEqual({
+  it("returns a 429 body carrying the key of its text and a retry hint", async () => {
+    const res = await app.inject("/error-body");
+    expect(res.json<object>()).toEqual({
       statusCode: 429,
-      error: "Trop de requetes.",
+      error: "Too many requests",
       errorKey: RATE_LIMITED_ERROR_KEY,
       retryAfterHuman: "30 seconds",
     });
-  });
-
-  it("translates using the Accept-Language header", async () => {
-    mockGetTranslation.mockReturnValue(() => "translated");
-    await bodyFor("de-DE,de;q=0.9");
-    expect(mockDetectLanguage).toHaveBeenCalledWith("de-DE,de;q=0.9");
-    expect(mockGetTranslation).toHaveBeenCalledWith("de-DE");
-  });
-
-  it("falls back to English when i18n is not initialized", async () => {
-    mockGetTranslation.mockImplementation(() => {
-      throw new TypeError("Cannot read properties of undefined (reading 'getFixedT')");
-    });
-    expect((await bodyFor("en")).error).toBe("Too many requests. Please try again later.");
-  });
-
-  it("falls back to English when the key resolves to itself (namespace not loaded)", async () => {
-    mockGetTranslation.mockReturnValue(() => RATE_LIMITED_ERROR_KEY);
-    expect((await bodyFor("en")).error).toBe("Too many requests. Please try again later.");
   });
 });
 

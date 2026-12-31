@@ -10,6 +10,7 @@ import {
 } from "../../shared/auth.js";
 import { createSession, deleteSession, getSession } from "../../shared/session.js";
 import { generateCsrfToken } from "../../shared/csrf.js";
+import { invalidRequest, problem } from "../../shared/problem.js";
 import { signOAuthState, verifyOAuthState } from "./oauthState.js";
 import { logger } from "@fluxcore/utils";
 
@@ -45,14 +46,14 @@ export function registerAuthRoutes(app: FastifyInstance): void {
       state?: string;
     };
     if (!code) {
-      reply.code(400).send({ error: "Missing code parameter" });
+      reply.code(400).send(invalidRequest("Missing code parameter"));
       return;
     }
 
     // Validate CSRF state parameter
     const stateCookie = request.cookies?.oauth_state;
     if (!stateCookie || !state) {
-      reply.code(403).send({ error: "Missing state parameter" });
+      reply.code(403).send(invalidRequest("Missing state parameter"));
       return;
     }
 
@@ -62,7 +63,7 @@ export function registerAuthRoutes(app: FastifyInstance): void {
       reply
         .clearCookie("oauth_state", { path: "/" })
         .code(403)
-        .send({ error: "Invalid state parameter" });
+        .send(invalidRequest("Invalid state parameter"));
       return;
     }
 
@@ -101,7 +102,7 @@ export function registerAuthRoutes(app: FastifyInstance): void {
         "OAuth callback failed",
         error instanceof Error ? error : new Error(String(error)),
       );
-      reply.code(500).send({ error: "Authentication failed" });
+      reply.code(500).send(problem("errors:server.internal", "Authentication failed"));
     }
   });
 
@@ -132,19 +133,19 @@ export function registerAuthRoutes(app: FastifyInstance): void {
   app.get("/auth/me", { schema: withDocs(undefined, { tag: "Auth", secure: false, response: { 200: { type: "object", properties: { userId: { type: "string" }, username: { type: "string" }, avatar: { type: ["string", "null"] } } } } }) }, async (request, reply) => {
     const sessionCookie = request.cookies?.session;
     if (!sessionCookie) {
-      reply.code(401).send({ error: "Not authenticated" });
+      reply.code(401).send(problem("errors:auth.notAuthenticated", "Not authenticated"));
       return;
     }
 
     const unsigned = request.unsignCookie(sessionCookie);
     if (!unsigned.valid || !unsigned.value) {
-      reply.code(401).send({ error: "Not authenticated" });
+      reply.code(401).send(problem("errors:auth.notAuthenticated", "Not authenticated"));
       return;
     }
 
     const session = await getSession(unsigned.value);
     if (!session) {
-      reply.code(401).send({ error: "Session expired" });
+      reply.code(401).send(problem("errors:auth.sessionExpired", "Session expired"));
       return;
     }
 

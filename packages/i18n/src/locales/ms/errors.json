@@ -7,11 +7,23 @@
     "noGuildPermission": "Tiada kebenaran untuk pelayan ini",
     "botNotInGuild": "Bot tidak berada dalam pelayan ini",
     "insufficientPermissions": "Kebenaran tidak mencukupi",
-    "permissionsNotResolved": "Kebenaran tidak dapat diselesaikan"
+    "permissionsNotResolved": "Kebenaran tidak dapat diselesaikan",
+    "notYourself": "Anda tidak boleh mengubah akses anda sendiri.",
+    "ownerFixed": "Pemilik pelayan sentiasa mempunyai akses penuh.",
+    "ownerOnly": "Hanya pemilik pelayan boleh melakukan ini."
   },
   "validation": {
     "invalidFormat": "Format tidak sah untuk {{field}}",
-    "emptyMessage": "Tulis sesuatu dahulu. Mesej kosong tidak boleh dihantar."
+    "emptyMessage": "Tulis sesuatu dahulu. Mesej kosong tidak boleh dihantar.",
+    "invalidRequest": "Permintaan tidak berjaya. Muat semula halaman, kemudian cuba lagi.",
+    "tooLong": "Teks ini terlalu panjang. Gunakan maksimum {{max}} aksara.",
+    "ruleName": "Berikan peraturan nama sepanjang 1 hingga 50 aksara, tanpa simbol seperti * _ ~ ` | < > @ #.",
+    "webhookUrl": "Masukkan alamat webhook yang bermula dengan https://.",
+    "regex": "Corak ini bukan ungkapan nalar (regex) yang sah.",
+    "regexUnsafe": "Corak ini mungkin mengambil masa terlalu lama untuk dijalankan. Ringkaskannya.",
+    "cron": "Jadual ini tidak sah. Semak ungkapan Cron.",
+    "color": "Masukkan warna, contohnya #A3A6FF.",
+    "channel": "Saluran ini tidak boleh digunakan di sini. Pilih saluran lain."
   },
   "resources": {
     "notFound": "Tidak dijumpai",
@@ -19,10 +31,13 @@
     "limitReached": "Maksimum {{max}} {{resource}} setiap pelayan",
     "createFailed": "Gagal mencipta {{resource}}",
     "updateFailed": "Gagal mengemaskini {{resource}}",
-    "deleteFailed": "Gagal memadam {{resource}}"
+    "deleteFailed": "Gagal memadam {{resource}}",
+    "nameTaken": "Nama ini sudah digunakan. Pilih nama lain.",
+    "duplicate": "Ini sudah ditambahkan."
   },
   "server": {
-    "rateLimited": "Terlalu banyak permintaan. Sila cuba lagi kemudian."
+    "rateLimited": "Terlalu banyak permintaan. Sila cuba lagi kemudian.",
+    "internal": "Ada masalah di pihak kami. Cuba lagi sebentar lagi."
   },
   "bot": {
     "unreachable": "Bot tidak menjawab. Semak Discord, kemudian cuba lagi.",
@@ -33,5 +48,15 @@
     "nothingToSend": "Belum ada apa-apa untuk dihantar.",
     "notAllowedNow": "Ini telah dilakukan, atau tidak boleh dilakukan sekarang.",
     "failed": "Discord tidak dapat menyelesaikannya. Cuba lagi."
+  },
+  "limits": {
+    "reached": "Anda telah mencapai had {{max}}. Padam dahulu salah satu yang tidak diperlukan lagi."
+  },
+  "giveaways": {
+    "noEntrants": "Tiada peserta lain, jadi tiada sesiapa lagi untuk dicabut."
+  },
+  "welcome": {
+    "notEnabled": "Hidupkan mesej selamat datang dahulu.",
+    "noChannel": "Pilih saluran untuk mesej selamat datang dahulu."
   }
 }

@@ -7,11 +7,23 @@
     "noGuildPermission": "Geen toestemming voor deze server",
     "botNotInGuild": "Bot bevindt zich niet op deze server",
     "insufficientPermissions": "Onvoldoende rechten",
-    "permissionsNotResolved": "Rechten niet opgelost"
+    "permissionsNotResolved": "Rechten niet opgelost",
+    "notYourself": "Je kunt je eigen toegang niet wijzigen.",
+    "ownerFixed": "De servereigenaar heeft altijd volledige toegang.",
+    "ownerOnly": "Alleen de servereigenaar kan dit doen."
   },
   "validation": {
     "invalidFormat": "Ongeldig formaat voor {{field}}",
-    "emptyMessage": "Schrijf eerst iets. Een leeg bericht kan niet worden verstuurd."
+    "emptyMessage": "Schrijf eerst iets. Een leeg bericht kan niet worden verstuurd.",
+    "invalidRequest": "Dat is niet gelukt. Laad de pagina opnieuw en probeer het nog eens.",
+    "tooLong": "Deze tekst is te lang. Gebruik maximaal {{max}} tekens.",
+    "ruleName": "Geef de regel een naam van 1 tot 50 tekens, zonder symbolen zoals * _ ~ ` | < > @ #.",
+    "webhookUrl": "Voer een webhookadres in dat begint met https://.",
+    "regex": "Dit patroon is geen geldige reguliere expressie.",
+    "regexUnsafe": "Het uitvoeren van dit patroon kan te lang duren. Maak het eenvoudiger.",
+    "cron": "Dit schema is niet geldig. Controleer de cron-expressie.",
+    "color": "Voer een kleur in, zoals #A3A6FF.",
+    "channel": "Dit kanaal kan hier niet worden gebruikt. Kies een ander kanaal."
   },
   "resources": {
     "notFound": "Niet gevonden",
@@ -19,10 +31,13 @@
     "limitReached": "Maximum van {{max}} {{resource}} per server",
     "createFailed": "{{resource}} aanmaken mislukt",
     "updateFailed": "{{resource}} bijwerken mislukt",
-    "deleteFailed": "{{resource}} verwijderen mislukt"
+    "deleteFailed": "{{resource}} verwijderen mislukt",
+    "nameTaken": "Deze naam is al in gebruik. Kies een andere.",
+    "duplicate": "Dit is al toegevoegd."
   },
   "server": {
-    "rateLimited": "Te veel verzoeken. Probeer het later opnieuw."
+    "rateLimited": "Te veel verzoeken. Probeer het later opnieuw.",
+    "internal": "Er is bij ons iets misgegaan. Probeer het zo meteen opnieuw."
   },
   "bot": {
     "unreachable": "De bot antwoordde niet. Controleer Discord en probeer het dan opnieuw.",
@@ -33,5 +48,15 @@
     "nothingToSend": "Er is nog niets om te versturen.",
     "notAllowedNow": "Dit is al gedaan of is nu niet mogelijk.",
     "failed": "Discord kon dit niet voltooien. Probeer het opnieuw."
+  },
+  "limits": {
+    "reached": "Je hebt de limiet van {{max}} bereikt. Verwijder eerst iets wat je niet meer nodig hebt."
+  },
+  "giveaways": {
+    "noEntrants": "Er heeft niemand anders meegedaan, dus er valt niemand meer te trekken."
+  },
+  "welcome": {
+    "notEnabled": "Schakel eerst het welkomstbericht in.",
+    "noChannel": "Kies eerst een kanaal voor het welkomstbericht."
   }
 }

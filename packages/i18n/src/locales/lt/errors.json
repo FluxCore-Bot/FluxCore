@@ -7,11 +7,23 @@
     "noGuildPermission": "Neturite leidimo šiam serveriui",
     "botNotInGuild": "Boto nėra šiame serveryje",
     "insufficientPermissions": "Nepakankamos teisės",
-    "permissionsNotResolved": "Leidimai neišsiaiškinti"
+    "permissionsNotResolved": "Leidimai neišsiaiškinti",
+    "notYourself": "Savo prieigos keisti negalite.",
+    "ownerFixed": "Serverio savininkas visada turi pilną prieigą.",
+    "ownerOnly": "Tai gali padaryti tik serverio savininkas."
   },
   "validation": {
     "invalidFormat": "Netinkamas formatas laukui {{field}}",
-    "emptyMessage": "Pirmiausia ką nors parašykite. Tuščios žinutės siųsti negalima."
+    "emptyMessage": "Pirmiausia ką nors parašykite. Tuščios žinutės siųsti negalima.",
+    "invalidRequest": "Nepavyko. Įkelkite puslapį iš naujo ir bandykite dar kartą.",
+    "tooLong": "Tekstas per ilgas. Didžiausias simbolių skaičius: {{max}}.",
+    "ruleName": "Įveskite 1–50 simbolių taisyklės pavadinimą be tokių ženklų kaip * _ ~ ` | < > @ #.",
+    "webhookUrl": "Įveskite webhook adresą, prasidedantį https://.",
+    "regex": "Šis šablonas nėra tinkamas reguliarusis reiškinys.",
+    "regexUnsafe": "Šio šablono tikrinimas gali užtrukti per ilgai. Supaprastinkite jį.",
+    "cron": "Tvarkaraštis netinkamas. Patikrinkite cron išraišką.",
+    "color": "Įveskite spalvą, pavyzdžiui, #A3A6FF.",
+    "channel": "Šio kanalo čia naudoti negalima. Pasirinkite kitą."
   },
   "resources": {
     "notFound": "Nerasta",
@@ -19,10 +31,13 @@
     "limitReached": "Maksimaliai {{max}} {{resource}} vienam serveriui",
     "createFailed": "Nepavyko sukurti {{resource}}",
     "updateFailed": "Nepavyko atnaujinti {{resource}}",
-    "deleteFailed": "Nepavyko ištrinti {{resource}}"
+    "deleteFailed": "Nepavyko ištrinti {{resource}}",
+    "nameTaken": "Šis pavadinimas jau naudojamas. Pasirinkite kitą.",
+    "duplicate": "Tai jau pridėta."
   },
   "server": {
-    "rateLimited": "Per daug užklausų. Bandykite vėliau."
+    "rateLimited": "Per daug užklausų. Bandykite vėliau.",
+    "internal": "Įvyko klaida mūsų pusėje. Po akimirkos bandykite dar kartą."
   },
   "bot": {
     "unreachable": "Botas neatsakė. Patikrinkite „Discord“ ir bandykite dar kartą.",
@@ -33,5 +48,15 @@
     "nothingToSend": "Kol kas nėra ko siųsti.",
     "notAllowedNow": "Tai jau padaryta arba šiuo metu neįmanoma.",
     "failed": "„Discord“ nepavyko to užbaigti. Bandykite dar kartą."
+  },
+  "limits": {
+    "reached": "Pasiekėte ribą: {{max}}. Pirmiausia ištrinkite tai, ko nebereikia."
+  },
+  "giveaways": {
+    "noEntrants": "Daugiau niekas nedalyvavo, todėl nėra iš ko rinkti."
+  },
+  "welcome": {
+    "notEnabled": "Pirmiausia įjunkite pasisveikinimo žinutę.",
+    "noChannel": "Pirmiausia pasirinkite pasisveikinimo žinutės kanalą."
   }
 }
