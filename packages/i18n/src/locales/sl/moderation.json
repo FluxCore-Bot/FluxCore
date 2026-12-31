@@ -44,18 +44,32 @@
   },
   "editReason": "Uredi razlog",
   "deleteCase": "Izbriši primer",
-  "deleteConfirm": "Ali ste prepričani, da želite izbrisati ta primer?",
   "settings": {
     "title": "Nastavitve",
     "dmOnPunishment": "DM ob kazni",
     "dmOnPunishmentDesc": "Pošljite DM uporabnikom, ko so kaznovani (prepoved, izklop, odmor).",
     "modLogChannel": "Kanal dnevnika moderiranja",
-    "modLogChannelDesc": "Kanal, kjer so zabeležena dejanja moderiranja."
+    "modLogChannelDesc": "Kanal, kjer so zabeležena dejanja moderiranja.",
+    "loadFailed": "Nastavitev ni bilo mogoče naložiti.",
+    "noAccess": "Nimate dovoljenja za ogled ali spreminjanje teh nastavitev."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Posodabljanje nastavitve ni uspelo"
+  },
+  "loadError": {
+    "title": "Primerov ni bilo mogoče naložiti",
+    "desc": "To ne pomeni, da primerov ni. Preverite povezavo in poskusite znova.",
+    "noAccess": "Nimate dovoljenja za ogled primerov."
+  },
+  "deleteDialog": {
+    "title": "Želite izbrisati primer #{{id}}?",
+    "irreversible": "Tega ni mogoče razveljaviti.",
+    "blockedTitle": "Primera #{{id}} še ni mogoče izbrisati",
+    "blockedDesc": "Ta začasna prepoved je še aktivna. Z izbrisom primera bi preklicali samodejno odpravo in prepoved bi postala trajna. Izbrišete ga lahko, ko prepoved poteče.",
+    "expires": "Poteče"
   }
 }

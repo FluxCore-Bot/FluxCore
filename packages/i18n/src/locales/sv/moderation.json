@@ -44,18 +44,32 @@
   },
   "editReason": "Redigera orsak",
   "deleteCase": "Ta bort ärende",
-  "deleteConfirm": "Är du säker på att du vill ta bort detta ärende?",
   "settings": {
     "title": "Inställningar",
     "dmOnPunishment": "DM vid bestraffning",
     "dmOnPunishmentDesc": "Skicka ett DM till användare när de bestraffas (banning, spark, timeout).",
     "modLogChannel": "Modereringsloggkanal",
-    "modLogChannelDesc": "Kanal där modereringsåtgärder loggas."
+    "modLogChannelDesc": "Kanal där modereringsåtgärder loggas.",
+    "loadFailed": "Inställningarna kunde inte läsas in.",
+    "noAccess": "Du har inte behörighet att visa eller ändra de här inställningarna."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Misslyckades med att uppdatera inställning"
+  },
+  "loadError": {
+    "title": "Ärendena kunde inte läsas in",
+    "desc": "Det betyder inte att det saknas ärenden. Kontrollera anslutningen och försök igen.",
+    "noAccess": "Du har inte behörighet att visa ärenden."
+  },
+  "deleteDialog": {
+    "title": "Ta bort ärende #{{id}}?",
+    "irreversible": "Det går inte att ångra.",
+    "blockedTitle": "Ärende #{{id}} kan inte tas bort än",
+    "blockedDesc": "Den här tillfälliga banningen är fortfarande aktiv. Om du tar bort ärendet avbryts den automatiska avbanningen och banningen blir permanent. Du kan ta bort det när banningen har löpt ut.",
+    "expires": "Löper ut"
   }
 }

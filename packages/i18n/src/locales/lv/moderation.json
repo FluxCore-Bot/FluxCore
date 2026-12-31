@@ -44,18 +44,32 @@
   },
   "editReason": "Rediget iemeslu",
   "deleteCase": "Dzest gadijumu",
-  "deleteConfirm": "Vai tiessam velaties dzest so gadijumu?",
   "settings": {
     "title": "Iestatijumi",
     "dmOnPunishment": "Zinojums par sodu",
     "dmOnPunishmentDesc": "Suutit lietotajiem privatu zinojumu, kad vini tiek soditi (aizliegums, izraidisana, noildze).",
     "modLogChannel": "Moderacijas zurnala kanals",
-    "modLogChannelDesc": "Kanals, kura tiek registretas moderacijas darbibas."
+    "modLogChannelDesc": "Kanals, kura tiek registretas moderacijas darbibas.",
+    "loadFailed": "Neizdevās ielādēt iestatījumus.",
+    "noAccess": "Jums nav atļaujas skatīt vai mainīt šos iestatījumus."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Neizdevas atjaunot iestatijumu"
+  },
+  "loadError": {
+    "title": "Neizdevās ielādēt gadījumus",
+    "desc": "Tas nenozīmē, ka gadījumu nav. Pārbaudiet savienojumu un mēģiniet vēlreiz.",
+    "noAccess": "Jums nav atļaujas skatīt gadījumus."
+  },
+  "deleteDialog": {
+    "title": "Dzēst gadījumu #{{id}}?",
+    "irreversible": "Šo darbību nevar atsaukt.",
+    "blockedTitle": "Gadījumu #{{id}} vēl nevar dzēst",
+    "blockedDesc": "Šis pagaidu aizliegums joprojām ir aktīvs. Dzēšot gadījumu, automātiskā aizlieguma atcelšana nenotiktu un aizliegums kļūtu pastāvīgs. Varēsiet to dzēst, kad aizliegums beigsies.",
+    "expires": "Beidzas"
   }
 }

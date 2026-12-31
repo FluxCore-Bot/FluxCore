@@ -44,18 +44,32 @@
   },
   "editReason": "कारण संपादित करें",
   "deleteCase": "मामला हटाएं",
-  "deleteConfirm": "क्या आप सुनिश्चित हैं कि आप इस मामले को हटाना चाहते हैं?",
   "settings": {
     "title": "सेटिंग्स",
     "dmOnPunishment": "दंड पर DM",
     "dmOnPunishmentDesc": "जब उपयोगकर्ताओं को दंडित किया जाता है (प्रतिबंध, किक, टाइमआउट) तो उन्हें DM भेजें।",
     "modLogChannel": "मॉड लॉग चैनल",
-    "modLogChannelDesc": "वह चैनल जहां मॉडरेशन कार्रवाइयां लॉग की जाती हैं।"
+    "modLogChannelDesc": "वह चैनल जहां मॉडरेशन कार्रवाइयां लॉग की जाती हैं।",
+    "loadFailed": "सेटिंग्स लोड नहीं हो सकीं।",
+    "noAccess": "आपको ये सेटिंग्स देखने या बदलने की अनुमति नहीं है।"
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "सेटिंग अपडेट करने में विफल"
+  },
+  "loadError": {
+    "title": "मामले लोड नहीं हो सके",
+    "desc": "इसका मतलब यह नहीं है कि कोई मामला नहीं है। अपना कनेक्शन जांचें और पुनः प्रयास करें।",
+    "noAccess": "आपको मामले देखने की अनुमति नहीं है।"
+  },
+  "deleteDialog": {
+    "title": "मामला #{{id}} हटाएं?",
+    "irreversible": "इसे पूर्ववत नहीं किया जा सकता।",
+    "blockedTitle": "मामला #{{id}} अभी हटाया नहीं जा सकता",
+    "blockedDesc": "यह अस्थायी प्रतिबंध अभी भी सक्रिय है। इसका मामला हटाने से प्रतिबंध का अपने आप हटना रद्द हो जाएगा और प्रतिबंध स्थायी हो जाएगा। प्रतिबंध समाप्त होने के बाद आप इसे हटा सकते हैं।",
+    "expires": "समाप्ति"
   }
 }

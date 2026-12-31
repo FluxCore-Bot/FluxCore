@@ -3,12 +3,13 @@ import { requireAuth, requireGuildAdmin, requirePermission } from "../../shared/
 import {
   getModCases,
   getModCaseById,
+  getModCaseStats,
   updateModCase,
   deleteModCase,
   getModSettings,
   upsertModSettings,
 } from "@fluxcore/systems/moderation/persistence";
-import { VALID_MOD_ACTIONS, MAX_REASON_LENGTH } from "@fluxcore/systems/moderation/constants";
+import { VALID_MOD_ACTIONS, MAX_REASON_LENGTH, CASES_PER_PAGE } from "@fluxcore/systems/moderation/constants";
 import { withDocs } from "../../shared/openapi-schemas.js";
 
 function parseIntParam(value: string): number | null {
@@ -23,7 +24,7 @@ export function registerModerationRoutes(app: FastifyInstance): void {
     {
       preHandler: [requireAuth, requireGuildAdmin, requirePermission("moderation.cases.view")],
       schema: withDocs(
-        { params: { type: "object", properties: { guildId: { type: "string" } }, required: ["guildId"] }, querystring: { type: "object", properties: { page: { type: "integer", minimum: 1, default: 1 }, limit: { type: "integer", minimum: 1, maximum: 100, default: 20 }, sort: { type: "string" } } } },
+        { params: { type: "object", properties: { guildId: { type: "string" } }, required: ["guildId"] }, querystring: { type: "object", properties: { page: { type: "integer", minimum: 1, default: 1 }, limit: { type: "integer", minimum: 1, maximum: 100, default: CASES_PER_PAGE }, sort: { type: "string" } } } },
         { tag: "Moderation", response: { 200: { type: "object", additionalProperties: true } } },
       ),
     },
@@ -37,7 +38,7 @@ export function registerModerationRoutes(app: FastifyInstance): void {
       };
 
       const page = query.page ? parseInt(query.page, 10) : 1;
-      const limit = query.limit ? parseInt(query.limit, 10) : 10;
+      const limit = query.limit ? parseInt(query.limit, 10) : CASES_PER_PAGE;
 
       if (query.action && !VALID_MOD_ACTIONS.includes(query.action as (typeof VALID_MOD_ACTIONS)[number])) {
         reply.code(400).send({ error: "Invalid action filter" });
@@ -48,10 +49,26 @@ export function registerModerationRoutes(app: FastifyInstance): void {
         targetId: query.userId,
         action: query.action,
         page: Number.isFinite(page) && page > 0 ? page : 1,
-        limit: Number.isFinite(limit) && limit > 0 && limit <= 50 ? limit : 10,
+        limit: Number.isFinite(limit) && limit > 0 && limit <= 50 ? limit : CASES_PER_PAGE,
       });
 
       reply.send(result);
+    },
+  );
+
+  // GET /api/guilds/:guildId/cases/stats — guild-wide totals
+  app.get(
+    "/api/guilds/:guildId/cases/stats",
+    {
+      preHandler: [requireAuth, requireGuildAdmin, requirePermission("moderation.cases.view")],
+      schema: withDocs(
+        { params: { type: "object", properties: { guildId: { type: "string" } }, required: ["guildId"] } },
+        { tag: "Moderation", response: { 200: { type: "object", additionalProperties: true } } },
+      ),
+    },
+    async (request, reply) => {
+      const { guildId } = request.params as { guildId: string };
+      reply.send(await getModCaseStats(guildId));
     },
   );
 
@@ -145,13 +162,18 @@ export function registerModerationRoutes(app: FastifyInstance): void {
         return;
       }
 
-      const existing = await getModCaseById(caseIdNum, guildId);
-      if (!existing) {
+      const result = await deleteModCase(caseIdNum, guildId);
+      if (result === "not_found") {
         reply.code(404).send({ error: "Case not found" });
         return;
       }
+      if (result === "active_tempban") {
+        reply.code(409).send({
+          error: "This tempban is still active. Deleting its case would make the ban permanent.",
+        });
+        return;
+      }
 
-      await deleteModCase(caseIdNum, guildId);
       reply.send({ success: true });
     },
   );

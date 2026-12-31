@@ -44,18 +44,32 @@
   },
   "editReason": "Rediger grunn",
   "deleteCase": "Slett sak",
-  "deleteConfirm": "Er du sikker på at du vil slette denne saken?",
   "settings": {
     "title": "Innstillinger",
     "dmOnPunishment": "DM ved straff",
     "dmOnPunishmentDesc": "Send en DM til brukere når de straffes (utestengelse, spark, tidsavbrudd).",
     "modLogChannel": "Modereringsloggkanal",
-    "modLogChannelDesc": "Kanal der modereringshandlinger logges."
+    "modLogChannelDesc": "Kanal der modereringshandlinger logges.",
+    "loadFailed": "Innstillingene kunne ikke lastes inn.",
+    "noAccess": "Du har ikke tillatelse til å se eller endre disse innstillingene."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Kunne ikke oppdatere innstilling"
+  },
+  "loadError": {
+    "title": "Sakene kunne ikke lastes inn",
+    "desc": "Dette betyr ikke at det ikke finnes noen saker. Sjekk tilkoblingen og prøv igjen.",
+    "noAccess": "Du har ikke tillatelse til å se saker."
+  },
+  "deleteDialog": {
+    "title": "Slette sak #{{id}}?",
+    "irreversible": "Dette kan ikke angres.",
+    "blockedTitle": "Sak #{{id}} kan ikke slettes ennå",
+    "blockedDesc": "Denne midlertidige utestengelsen er fortsatt aktiv. Hvis du sletter saken, avbrytes den automatiske opphevelsen, og utestengelsen blir permanent. Du kan slette den når utestengelsen har utløpt.",
+    "expires": "Utløper"
   }
 }

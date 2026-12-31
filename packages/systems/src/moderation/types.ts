@@ -13,6 +13,14 @@ export interface ModCase {
   createdAt: Date;
 }
 
+export interface ModCaseStats {
+  total: number;
+  activeTempbans: number;
+  last24h: number;
+}
+
+export type DeleteModCaseResult = "deleted" | "not_found" | "active_tempban";
+
 export interface ModGuildSettings {
   guildId: string;
   dmOnPunishment: boolean;

@@ -421,6 +421,13 @@ export const ModCaseListSchema = z.object({
   total: z.number(),
 });
 
+export const ModCaseStatsSchema = z.object({
+  total: z.number(),
+  activeTempbans: z.number(),
+  last24h: z.number(),
+});
+export type ModCaseStats = z.infer<typeof ModCaseStatsSchema>;
+
 export const ModSettingsSchema = z.object({
   guildId: z.string(),
   dmOnPunishment: z.boolean(),

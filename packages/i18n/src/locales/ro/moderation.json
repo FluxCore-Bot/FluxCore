@@ -44,18 +44,32 @@
   },
   "editReason": "Editează motivul",
   "deleteCase": "Șterge cazul",
-  "deleteConfirm": "Ești sigur că vrei să ștergi acest caz?",
   "settings": {
     "title": "Setări",
     "dmOnPunishment": "MP la Sancțiune",
     "dmOnPunishmentDesc": "Trimite un MP utilizatorilor când sunt sancționați (ban, expulzare, timeout).",
     "modLogChannel": "Canal Jurnal Moderare",
-    "modLogChannelDesc": "Canalul unde sunt înregistrate acțiunile de moderare."
+    "modLogChannelDesc": "Canalul unde sunt înregistrate acțiunile de moderare.",
+    "loadFailed": "Setările nu au putut fi încărcate.",
+    "noAccess": "Nu ai permisiunea de a vedea sau modifica aceste setări."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Actualizarea setării a eșuat"
+  },
+  "loadError": {
+    "title": "Cazurile nu au putut fi încărcate",
+    "desc": "Asta nu înseamnă că nu există cazuri. Verifică-ți conexiunea și încearcă din nou.",
+    "noAccess": "Nu ai permisiunea de a vedea cazurile."
+  },
+  "deleteDialog": {
+    "title": "Ștergi cazul #{{id}}?",
+    "irreversible": "Această acțiune nu poate fi anulată.",
+    "blockedTitle": "Cazul #{{id}} nu poate fi șters încă",
+    "blockedDesc": "Acest ban temporar este încă activ. Ștergerea cazului ar anula ridicarea automată și ar face banul permanent. Îl poți șterge după ce banul expiră.",
+    "expires": "Expiră"
   }
 }

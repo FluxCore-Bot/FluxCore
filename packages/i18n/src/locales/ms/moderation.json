@@ -44,18 +44,32 @@
   },
   "editReason": "Edit sebab",
   "deleteCase": "Padam kes",
-  "deleteConfirm": "Adakah anda pasti mahu memadam kes ini?",
   "settings": {
     "title": "Tetapan",
     "dmOnPunishment": "DM semasa Hukuman",
     "dmOnPunishmentDesc": "Hantar DM kepada pengguna apabila mereka dihukum (ban, kick, timeout).",
     "modLogChannel": "Saluran Log Moderasi",
-    "modLogChannelDesc": "Saluran di mana tindakan moderasi direkodkan."
+    "modLogChannelDesc": "Saluran di mana tindakan moderasi direkodkan.",
+    "loadFailed": "Tetapan tidak dapat dimuatkan.",
+    "noAccess": "Anda tidak mempunyai kebenaran untuk melihat atau mengubah tetapan ini."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Gagal mengemaskini tetapan"
+  },
+  "loadError": {
+    "title": "Kes tidak dapat dimuatkan",
+    "desc": "Ini tidak bermakna tiada kes. Semak sambungan anda dan cuba semula.",
+    "noAccess": "Anda tidak mempunyai kebenaran untuk melihat kes."
+  },
+  "deleteDialog": {
+    "title": "Padam kes #{{id}}?",
+    "irreversible": "Tindakan ini tidak boleh dibuat asal.",
+    "blockedTitle": "Kes #{{id}} belum boleh dipadam",
+    "blockedDesc": "Tempban ini masih aktif. Memadam kesnya akan membatalkan nyahsekat automatik dan menjadikan sekatan itu kekal. Anda boleh memadamnya selepas sekatan tamat.",
+    "expires": "Tamat"
   }
 }

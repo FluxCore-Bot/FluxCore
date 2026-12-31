@@ -44,18 +44,32 @@
   },
   "editReason": "Modifica motivo",
   "deleteCase": "Elimina caso",
-  "deleteConfirm": "Sei sicuro di voler eliminare questo caso?",
   "settings": {
     "title": "Impostazioni",
     "dmOnPunishment": "MD alla sanzione",
     "dmOnPunishmentDesc": "Invia un MD agli utenti quando vengono sanzionati (ban, espulsione, timeout).",
     "modLogChannel": "Canale registro moderazione",
-    "modLogChannelDesc": "Canale dove vengono registrate le azioni di moderazione."
+    "modLogChannelDesc": "Canale dove vengono registrate le azioni di moderazione.",
+    "loadFailed": "Impossibile caricare le impostazioni.",
+    "noAccess": "Non hai il permesso di visualizzare o modificare queste impostazioni."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Impossibile aggiornare l'impostazione"
+  },
+  "loadError": {
+    "title": "Impossibile caricare i casi",
+    "desc": "Questo non significa che non ci siano casi. Controlla la connessione e riprova.",
+    "noAccess": "Non hai il permesso di visualizzare i casi."
+  },
+  "deleteDialog": {
+    "title": "Eliminare il caso #{{id}}?",
+    "irreversible": "Questa azione non può essere annullata.",
+    "blockedTitle": "Il caso #{{id}} non può ancora essere eliminato",
+    "blockedDesc": "Questo tempban è ancora attivo. Eliminando il caso, la revoca automatica verrebbe annullata e il ban diventerebbe permanente. Potrai eliminarlo quando il ban sarà scaduto.",
+    "expires": "Scade"
   }
 }

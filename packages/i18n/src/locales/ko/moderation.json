@@ -44,18 +44,32 @@
   },
   "editReason": "사유 편집",
   "deleteCase": "케이스 삭제",
-  "deleteConfirm": "이 케이스를 삭제하시겠습니까?",
   "settings": {
     "title": "설정",
     "dmOnPunishment": "처벌 시 DM 전송",
     "dmOnPunishmentDesc": "처벌 (차단, 추방, 타임아웃) 시 사용자에게 DM을 보냅니다.",
     "modLogChannel": "관리 로그 채널",
-    "modLogChannelDesc": "관리 작업이 기록되는 채널."
+    "modLogChannelDesc": "관리 작업이 기록되는 채널.",
+    "loadFailed": "설정을 불러오지 못했습니다.",
+    "noAccess": "이 설정을 보거나 변경할 권한이 없습니다."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "설정 업데이트에 실패했습니다"
+  },
+  "loadError": {
+    "title": "케이스를 불러오지 못했습니다",
+    "desc": "케이스가 없다는 뜻은 아닙니다. 연결을 확인하고 다시 시도하세요.",
+    "noAccess": "케이스를 볼 권한이 없습니다."
+  },
+  "deleteDialog": {
+    "title": "케이스 #{{id}}을(를) 삭제하시겠습니까?",
+    "irreversible": "이 작업은 되돌릴 수 없습니다.",
+    "blockedTitle": "케이스 #{{id}}은(는) 아직 삭제할 수 없습니다",
+    "blockedDesc": "이 임시 차단은 아직 활성 상태입니다. 케이스를 삭제하면 자동 차단 해제가 취소되어 영구 차단이 됩니다. 차단이 만료된 후에 삭제할 수 있습니다.",
+    "expires": "만료"
   }
 }

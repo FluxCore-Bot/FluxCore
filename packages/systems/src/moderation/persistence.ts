@@ -1,5 +1,11 @@
 import { getPrisma } from "@fluxcore/database";
-import type { ModCase, ModGuildSettings, CreateModCaseInput } from "./types.js";
+import type {
+  ModCase,
+  ModCaseStats,
+  ModGuildSettings,
+  CreateModCaseInput,
+  DeleteModCaseResult,
+} from "./types.js";
 import { CASES_PER_PAGE } from "./constants.js";
 
 export async function createModCase(input: CreateModCaseInput): Promise<ModCase> {
@@ -66,9 +72,35 @@ export async function updateModCase(
   return row as ModCase;
 }
 
-export async function deleteModCase(id: number, guildId: string): Promise<void> {
+/** Guild-wide case totals, independent of any list filter or page. */
+export async function getModCaseStats(guildId: string): Promise<ModCaseStats> {
   const prisma = getPrisma();
-  await prisma.modCase.deleteMany({ where: { id, guildId } });
+  const now = Date.now();
+  const [total, activeTempbans, last24h] = await Promise.all([
+    prisma.modCase.count({ where: { guildId } }),
+    prisma.modCase.count({ where: { guildId, action: "tempban", active: true } }),
+    prisma.modCase.count({
+      where: { guildId, createdAt: { gte: new Date(now - 24 * 60 * 60 * 1000) } },
+    }),
+  ]);
+  return { total, activeTempbans, last24h };
+}
+
+/**
+ * Delete a case, refusing while it is an active tempban.
+ *
+ * The tempban scheduler finds bans to lift through this row, so deleting it
+ * early would silently turn a temporary ban into a permanent one. The guard is
+ * part of the DELETE itself rather than a prior read, so it cannot race.
+ */
+export async function deleteModCase(id: number, guildId: string): Promise<DeleteModCaseResult> {
+  const prisma = getPrisma();
+  const { count } = await prisma.modCase.deleteMany({
+    where: { id, guildId, NOT: { action: "tempban", active: true } },
+  });
+  if (count > 0) return "deleted";
+  const remaining = await prisma.modCase.findFirst({ where: { id, guildId } });
+  return remaining ? "active_tempban" : "not_found";
 }
 
 export async function getExpiredTempbans(): Promise<ModCase[]> {

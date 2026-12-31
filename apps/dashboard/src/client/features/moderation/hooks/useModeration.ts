@@ -1,10 +1,12 @@
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
-import { apiFetch } from "../../../shared/lib/client";
+import { ApiError, apiFetch } from "../../../shared/lib/client";
 import {
   ModCaseListSchema,
   ModCaseSchema,
+  ModCaseStatsSchema,
   ModSettingsSchema,
   type ModCase,
+  type ModCaseStats,
   type ModSettings,
 } from "../../../shared/lib/schemas";
 
@@ -13,6 +15,12 @@ interface ModCaseFilters {
   action?: string;
   page?: number;
   limit?: number;
+}
+
+/** A refusal will not change on a second try; anything else gets one retry. */
+function retryUnlessForbidden(failureCount: number, error: Error): boolean {
+  if (error instanceof ApiError && error.status === 403) return false;
+  return failureCount < 1;
 }
 
 export function useModCases(guildId: string, filters?: ModCaseFilters) {
@@ -30,6 +38,19 @@ export function useModCases(guildId: string, filters?: ModCaseFilters) {
       );
       return ModCaseListSchema.parse(data);
     },
+    retry: retryUnlessForbidden,
+  });
+}
+
+/** Guild-wide totals. Nested under "mod-cases" so case mutations refresh it. */
+export function useModCaseStats(guildId: string) {
+  return useQuery<ModCaseStats>({
+    queryKey: ["guilds", guildId, "mod-cases", "stats"],
+    queryFn: async () => {
+      const data = await apiFetch<unknown>(`/api/guilds/${guildId}/cases/stats`);
+      return ModCaseStatsSchema.parse(data);
+    },
+    retry: retryUnlessForbidden,
   });
 }
 
@@ -91,6 +112,7 @@ export function useModSettings(guildId: string) {
       );
       return ModSettingsSchema.parse(data);
     },
+    retry: retryUnlessForbidden,
   });
 }
 

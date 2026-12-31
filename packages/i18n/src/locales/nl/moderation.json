@@ -44,18 +44,32 @@
   },
   "editReason": "Reden bewerken",
   "deleteCase": "Zaak verwijderen",
-  "deleteConfirm": "Weet je zeker dat je deze zaak wilt verwijderen?",
   "settings": {
     "title": "Instellingen",
     "dmOnPunishment": "DM bij straf",
     "dmOnPunishmentDesc": "Stuur een DM naar gebruikers wanneer ze worden gestraft (verbanning, verwijdering, time-out).",
     "modLogChannel": "Moderatielogkanaal",
-    "modLogChannelDesc": "Kanaal waar moderatieacties worden geregistreerd."
+    "modLogChannelDesc": "Kanaal waar moderatieacties worden geregistreerd.",
+    "loadFailed": "Instellingen konden niet worden geladen.",
+    "noAccess": "Je hebt geen toestemming om deze instellingen te bekijken of te wijzigen."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Instelling bijwerken mislukt"
+  },
+  "loadError": {
+    "title": "Zaken konden niet worden geladen",
+    "desc": "Dit betekent niet dat er geen zaken zijn. Controleer je verbinding en probeer het opnieuw.",
+    "noAccess": "Je hebt geen toestemming om zaken te bekijken."
+  },
+  "deleteDialog": {
+    "title": "Zaak #{{id}} verwijderen?",
+    "irreversible": "Dit kan niet ongedaan worden gemaakt.",
+    "blockedTitle": "Zaak #{{id}} kan nog niet worden verwijderd",
+    "blockedDesc": "Deze tijdelijke verbanning is nog actief. Als je de zaak verwijdert, vervalt de automatische opheffing en wordt de verbanning permanent. Je kunt de zaak verwijderen zodra de verbanning is verlopen.",
+    "expires": "Verloopt"
   }
 }

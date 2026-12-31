@@ -44,18 +44,32 @@
   },
   "editReason": "Editar motivo",
   "deleteCase": "Eliminar caso",
-  "deleteConfirm": "Estás seguro de que queres eliminar este caso?",
   "settings": {
     "title": "Configuración",
     "dmOnPunishment": "DM ao Sancionar",
     "dmOnPunishmentDesc": "Enviar un DM aos usuarios cando sexan sancionados (ban, expulsión, silencio).",
     "modLogChannel": "Canal de Rexistro de Moderación",
-    "modLogChannelDesc": "Canal onde se rexistran as accións de moderación."
+    "modLogChannelDesc": "Canal onde se rexistran as accións de moderación.",
+    "loadFailed": "Non se puido cargar a configuración.",
+    "noAccess": "Non tes permiso para ver nin cambiar esta configuración."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Non se puido actualizar a configuración"
+  },
+  "loadError": {
+    "title": "Non se puideron cargar os casos",
+    "desc": "Isto non significa que non haxa casos. Comproba a túa conexión e téntao de novo.",
+    "noAccess": "Non tes permiso para ver os casos."
+  },
+  "deleteDialog": {
+    "title": "Eliminar o caso #{{id}}?",
+    "irreversible": "Esta acción non se pode desfacer.",
+    "blockedTitle": "O caso #{{id}} aínda non se pode eliminar",
+    "blockedDesc": "Este ban temporal segue activo. Se eliminas o seu caso, cancelarase a retirada automática e o ban será permanente. Poderás eliminalo cando o ban caduque.",
+    "expires": "Caduca"
   }
 }

@@ -44,18 +44,32 @@
   },
   "editReason": "Muokkaa syytä",
   "deleteCase": "Poista tapaus",
-  "deleteConfirm": "Haluatko varmasti poistaa tämän tapauksen?",
   "settings": {
     "title": "Asetukset",
     "dmOnPunishment": "DM rangaistuksesta",
     "dmOnPunishmentDesc": "Lähetä DM käyttäjille kun heitä rangaistaan (esto, potkut, aikakatkaisu).",
     "modLogChannel": "Moderointilokikanava",
-    "modLogChannelDesc": "Kanava, johon moderointitoiminnot kirjataan."
+    "modLogChannelDesc": "Kanava, johon moderointitoiminnot kirjataan.",
+    "loadFailed": "Asetuksia ei voitu ladata.",
+    "noAccess": "Sinulla ei ole oikeutta nähdä tai muuttaa näitä asetuksia."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Asetuksen päivittäminen epäonnistui"
+  },
+  "loadError": {
+    "title": "Tapauksia ei voitu ladata",
+    "desc": "Tämä ei tarkoita, ettei tapauksia ole. Tarkista yhteytesi ja yritä uudelleen.",
+    "noAccess": "Sinulla ei ole oikeutta nähdä tapauksia."
+  },
+  "deleteDialog": {
+    "title": "Poistetaanko tapaus #{{id}}?",
+    "irreversible": "Tätä ei voi kumota.",
+    "blockedTitle": "Tapausta #{{id}} ei voi vielä poistaa",
+    "blockedDesc": "Tämä väliaikainen esto on yhä voimassa. Tapauksen poistaminen peruisi eston automaattisen purkamisen ja tekisi estosta pysyvän. Voit poistaa tapauksen, kun esto on päättynyt.",
+    "expires": "Päättyy"
   }
 }

@@ -44,18 +44,32 @@
   },
   "editReason": "Sebebi düzenle",
   "deleteCase": "Vakayı sil",
-  "deleteConfirm": "Bu vakayı silmek istediğinizden emin misiniz?",
   "settings": {
     "title": "Ayarlar",
     "dmOnPunishment": "Cezada DM Gönder",
     "dmOnPunishmentDesc": "Kullanıcılar cezalandırıldığında (yasak, atma, zaman aşımı) DM gönderin.",
     "modLogChannel": "Moderasyon Günlük Kanalı",
-    "modLogChannelDesc": "Moderasyon eylemlerinin günlüğe kaydedildiği kanal."
+    "modLogChannelDesc": "Moderasyon eylemlerinin günlüğe kaydedildiği kanal.",
+    "loadFailed": "Ayarlar yüklenemedi.",
+    "noAccess": "Bu ayarları görüntüleme veya değiştirme izniniz yok."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Ayar güncellenemedi"
+  },
+  "loadError": {
+    "title": "Vakalar yüklenemedi",
+    "desc": "Bu, hiç vaka olmadığı anlamına gelmez. Bağlantınızı kontrol edip tekrar deneyin.",
+    "noAccess": "Vakaları görüntüleme izniniz yok."
+  },
+  "deleteDialog": {
+    "title": "#{{id}} numaralı vaka silinsin mi?",
+    "irreversible": "Bu işlem geri alınamaz.",
+    "blockedTitle": "#{{id}} numaralı vaka henüz silinemez",
+    "blockedDesc": "Bu geçici yasak hâlâ etkin. Vakayı silmek, yasağın otomatik kaldırılmasını iptal eder ve yasağı kalıcı hale getirir. Yasağın süresi dolduğunda silebilirsiniz.",
+    "expires": "Bitiş"
   }
 }

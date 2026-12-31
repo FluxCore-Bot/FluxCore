@@ -44,18 +44,32 @@
   },
   "editReason": "Modifier la raison",
   "deleteCase": "Supprimer le cas",
-  "deleteConfirm": "Etes-vous sur de vouloir supprimer ce cas ?",
   "settings": {
     "title": "Parametres",
     "dmOnPunishment": "MP lors d'une sanction",
     "dmOnPunishmentDesc": "Envoyer un MP aux utilisateurs lorsqu'ils sont sanctionnes (ban, expulsion, exclusion temporaire).",
     "modLogChannel": "Salon de journal de moderation",
-    "modLogChannelDesc": "Salon ou les actions de moderation sont enregistrees."
+    "modLogChannelDesc": "Salon ou les actions de moderation sont enregistrees.",
+    "loadFailed": "Impossible de charger les paramètres.",
+    "noAccess": "Vous n'avez pas l'autorisation de voir ou de modifier ces paramètres."
   },
   "toast": {
     "caseDeleted": "Dossier supprimé",
     "caseUpdated": "Dossier mis à jour",
     "deleteFailed": "Échec de la suppression du dossier",
-    "updateFailed": "Échec de la mise à jour du dossier"
+    "updateFailed": "Échec de la mise à jour du dossier",
+    "settingFailed": "Echec de la mise a jour du parametre"
+  },
+  "loadError": {
+    "title": "Impossible de charger les cas",
+    "desc": "Cela ne signifie pas qu'il n'y a aucun cas. Vérifiez votre connexion et réessayez.",
+    "noAccess": "Vous n'avez pas l'autorisation de voir les cas."
+  },
+  "deleteDialog": {
+    "title": "Supprimer le cas #{{id}} ?",
+    "irreversible": "Cette action est irréversible.",
+    "blockedTitle": "Le cas #{{id}} ne peut pas encore être supprimé",
+    "blockedDesc": "Ce bannissement temporaire est toujours actif. Supprimer son cas annulerait le débannissement automatique et rendrait le bannissement permanent. Vous pourrez le supprimer une fois le bannissement expiré.",
+    "expires": "Expire le"
   }
 }

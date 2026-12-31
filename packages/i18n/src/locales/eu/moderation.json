@@ -44,18 +44,32 @@
   },
   "editReason": "Arrazoia editatu",
   "deleteCase": "Kasua ezabatu",
-  "deleteConfirm": "Ziur zaude kasu hau ezabatu nahi duzula?",
   "settings": {
     "title": "Ezarpenak",
     "dmOnPunishment": "DM zigorrarengatik",
     "dmOnPunishmentDesc": "Bidali DM bat erabiltzaileei zigortuak direnean (debekatu, kanporatu, denbora-muga).",
     "modLogChannel": "Moderazio-erregistro kanala",
-    "modLogChannelDesc": "Moderazio-ekintzak erregistratzen diren kanala."
+    "modLogChannelDesc": "Moderazio-ekintzak erregistratzen diren kanala.",
+    "loadFailed": "Ezin izan dira ezarpenak kargatu.",
+    "noAccess": "Ez duzu ezarpen hauek ikusteko edo aldatzeko baimenik."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Ezin izan da ezarpena eguneratu"
+  },
+  "loadError": {
+    "title": "Ezin izan dira kasuak kargatu",
+    "desc": "Horrek ez du esan nahi kasurik ez dagoenik. Egiaztatu konexioa eta saiatu berriro.",
+    "noAccess": "Ez duzu kasuak ikusteko baimenik."
+  },
+  "deleteDialog": {
+    "title": "#{{id}} kasua ezabatu?",
+    "irreversible": "Hau ezin da desegin.",
+    "blockedTitle": "#{{id}} kasua ezin da oraindik ezabatu",
+    "blockedDesc": "Aldi baterako debeku hau aktibo dago oraindik. Kasua ezabatzeak debekua automatikoki kentzea bertan behera utziko luke, eta debekua betiko bihurtuko litzateke. Debekua iraungitzen denean ezabatu ahal izango duzu.",
+    "expires": "Iraungitzea"
   }
 }

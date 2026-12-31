@@ -44,18 +44,32 @@
   },
   "editReason": "Edit reason",
   "deleteCase": "Delete case",
-  "deleteConfirm": "Are you sure you want to delete this case?",
   "settings": {
     "title": "Settings",
     "dmOnPunishment": "DM on Punishment",
     "dmOnPunishmentDesc": "Send a DM to users when they are punished (ban, kick, timeout).",
     "modLogChannel": "Mod Log Channel",
-    "modLogChannelDesc": "Channel where moderation actions are logged."
+    "modLogChannelDesc": "Channel where moderation actions are logged.",
+    "loadFailed": "Settings couldn't be loaded.",
+    "noAccess": "You don't have permission to view or change these settings."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Failed to update setting"
+  },
+  "loadError": {
+    "title": "Cases couldn't be loaded",
+    "desc": "This doesn't mean there are no cases. Check your connection and try again.",
+    "noAccess": "You don't have permission to view cases."
+  },
+  "deleteDialog": {
+    "title": "Delete case #{{id}}?",
+    "irreversible": "This can't be undone.",
+    "blockedTitle": "Case #{{id}} can't be deleted yet",
+    "blockedDesc": "This tempban is still active. Deleting its case would cancel the automatic unban and make the ban permanent. You can delete it once the ban expires.",
+    "expires": "Expires"
   }
 }

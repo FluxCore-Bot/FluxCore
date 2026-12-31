@@ -44,18 +44,32 @@
   },
   "editReason": "Edit alasan",
   "deleteCase": "Hapus kasus",
-  "deleteConfirm": "Apakah Anda yakin ingin menghapus kasus ini?",
   "settings": {
     "title": "Pengaturan",
     "dmOnPunishment": "DM saat Hukuman",
     "dmOnPunishmentDesc": "Kirim DM ke pengguna ketika mereka dihukum (ban, kick, timeout).",
     "modLogChannel": "Saluran Log Moderasi",
-    "modLogChannelDesc": "Saluran tempat tindakan moderasi dicatat."
+    "modLogChannelDesc": "Saluran tempat tindakan moderasi dicatat.",
+    "loadFailed": "Pengaturan tidak dapat dimuat.",
+    "noAccess": "Anda tidak memiliki izin untuk melihat atau mengubah pengaturan ini."
   },
   "toast": {
     "caseDeleted": "Case deleted",
     "caseUpdated": "Case updated",
     "deleteFailed": "Failed to delete case",
-    "updateFailed": "Failed to update case"
+    "updateFailed": "Failed to update case",
+    "settingFailed": "Gagal memperbarui pengaturan"
+  },
+  "loadError": {
+    "title": "Kasus tidak dapat dimuat",
+    "desc": "Ini tidak berarti tidak ada kasus. Periksa koneksi Anda dan coba lagi.",
+    "noAccess": "Anda tidak memiliki izin untuk melihat kasus."
+  },
+  "deleteDialog": {
+    "title": "Hapus kasus #{{id}}?",
+    "irreversible": "Tindakan ini tidak dapat dibatalkan.",
+    "blockedTitle": "Kasus #{{id}} belum dapat dihapus",
+    "blockedDesc": "Tempban ini masih aktif. Menghapus kasusnya akan membatalkan unban otomatis dan membuat ban menjadi permanen. Anda dapat menghapusnya setelah ban berakhir.",
+    "expires": "Berakhir"
   }
 }
