@@ -28,7 +28,7 @@ interface VariableEditorProps {
 // Border, background, rounding and the focus ring live on the CONTAINER, so the
 // highlight backdrop and the text field can stack without a doubled border.
 const CONTAINER =
-  "relative w-full rounded-sm border border-transparent bg-surface-lowest text-text transition-colors focus-within:border-accent focus-within:shadow-[0_0_4px_rgba(163,166,255,0.10)]";
+  "relative w-full rounded-sm border border-field-border bg-surface-lowest text-text transition-colors focus-within:border-accent focus-within:shadow-[0_0_4px_rgba(163,166,255,0.10)]";
 // Padding + typography shared by BOTH layers so glyphs line up exactly.
 // font-family, letter-spacing and tab-size are pinned so the mirror can never
 // drift out of alignment with the field's caret.

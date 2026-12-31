@@ -97,3 +97,17 @@ describe("colour utilities", () => {
     expect(readTokens().get("primary")).toBeDefined();
   });
 });
+
+describe("field edges", () => {
+  // WCAG 1.4.11: the outline is what shows where a field is.
+  it.each(["bg", "surface-lowest", "surface-low", "surface-container", "surface-high"])(
+    "clear 3:1 against %s",
+    (surface) => {
+      const tokens = readTokens();
+      const edge = tokens.get("field-border");
+      const behind = tokens.get(surface);
+      if (!edge || !behind) throw new Error(`missing token for ${surface}`);
+      expect(contrast(edge, behind)).toBeGreaterThanOrEqual(3);
+    },
+  );
+});

@@ -127,7 +127,7 @@ export function DiscordMultiSelect({
         <button
           type="button"
           disabled
-          className="flex h-9 w-full items-center rounded-sm bg-surface-lowest px-3 py-2 text-sm text-danger/70 opacity-50"
+          className="flex h-9 w-full items-center rounded-sm border border-field-border bg-surface-lowest px-3 py-2 text-sm text-danger/70 opacity-50"
         >
           Failed to load
         </button>
@@ -138,7 +138,7 @@ export function DiscordMultiSelect({
               type="button"
               id={triggerId}
               className={cn(
-                "flex h-9 w-full items-center justify-between rounded-sm bg-surface-lowest px-3 py-2 text-sm focus:outline-none focus:ring-1 focus:ring-ring",
+                "flex h-9 w-full items-center justify-between rounded-sm border border-field-border bg-surface-lowest px-3 py-2 text-sm focus:outline-none focus:ring-1 focus:ring-ring",
                 chips.length > 0 ? "text-text" : "text-outline",
               )}
             >
@@ -176,7 +176,7 @@ export function DiscordMultiSelect({
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder={t("form.search")}
-                className="w-full rounded-sm bg-surface-lowest px-2.5 py-1.5 text-sm text-text placeholder:text-outline focus:outline-none"
+                className="w-full rounded-sm border border-field-border bg-surface-lowest px-2.5 py-1.5 text-sm text-text placeholder:text-outline focus:outline-none"
               />
             </div>
 

@@ -121,7 +121,7 @@ Elevation = surface shift, not shadow.
 - **Tertiary:** Text only, primary color
 
 ### Inputs
-- **Base:** `surface-lowest` bg, no border
+- **Base:** `surface-lowest` bg, 1px `field-border` (`#6a696c`, at least 3:1 on every surface)
 - **Focus:** 1px primary border + primary outer glow (4px blur, 10% opacity)
 - **Technical data:** Auto-switch to mono font
 

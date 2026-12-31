@@ -60,7 +60,7 @@ export function MemberMultiSelect({
           <button
             id={triggerId}
             type="button"
-            className="flex h-9 w-full items-center justify-between rounded-sm bg-surface-lowest px-3 py-2 text-sm text-outline focus:outline-none focus:ring-1 focus:ring-ring"
+            className="flex h-9 w-full items-center justify-between rounded-sm border border-field-border bg-surface-lowest px-3 py-2 text-sm text-outline focus:outline-none focus:ring-1 focus:ring-ring"
           >
             <span className="truncate">
               {chips.length > 0
@@ -77,7 +77,7 @@ export function MemberMultiSelect({
             onChange={(e) => setSearch(e.target.value)}
             placeholder={t("common:form.search")}
             aria-label={t("common:form.search")}
-            className="mb-2 w-full rounded-sm bg-surface-lowest px-2.5 py-1.5 text-sm text-text placeholder:text-outline focus:outline-none"
+            className="mb-2 w-full rounded-sm border border-field-border bg-surface-lowest px-2.5 py-1.5 text-sm text-text placeholder:text-outline focus:outline-none"
           />
           <div className="max-h-56 overflow-y-auto" role="listbox" aria-label={label}>
             {isLoading && (
