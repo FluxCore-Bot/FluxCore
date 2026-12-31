@@ -1,6 +1,6 @@
 {
-  "generatedFromCommit": "a28d79ab0dbeab7e8a5f71bd32e8e3738595fc23",
-  "generatedAt": "2026-12-31T12:11:03.952Z",
+  "generatedFromCommit": "b60a0506c39c585577a97313e57873e2e2358139",
+  "generatedAt": "2026-12-31T12:26:20.403Z",
   "features": [
     {
       "id": "antiraid",
@@ -2158,6 +2158,7 @@
     "WarnPunishment",
     "WarnGuildSettings",
     "ModCase",
+    "ModCaseEdit",
     "ModGuildSettings",
     "WelcomeConfig",
     "RolePanel",
