@@ -6,4 +6,4 @@ export {
   isAboveTarget,
 } from "./permissions.js";
 export { parseDuration, formatDuration } from "./time.js";
-export { getFiles } from "./files.js";
+export { getFiles, isModuleFile } from "./files.js";
