@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Filtrer etter bruker-ID...",
-    "allActions": "Alle handlinger"
+    "allActions": "Alle handlinger",
+    "anyMember": "Alle medlemmer",
+    "memberHint": "Søk etter navn, eller lim inn en bruker-ID for å finne noen som har forlatt serveren.",
+    "searchFailed": "Kunne ikke søke etter medlemmer. Prøv igjen.",
+    "useId": "Bruk ID {{id}}"
   },
   "pagination": {
     "previous": "Forrige",
@@ -71,5 +74,13 @@
     "blockedTitle": "Sak #{{id}} kan ikke slettes ennå",
     "blockedDesc": "Denne midlertidige utestengelsen er fortsatt aktiv. Hvis du sletter saken, avbrytes den automatiske opphevelsen, og utestengelsen blir permanent. Du kan slette den når utestengelsen har utløpt.",
     "expires": "Utløper"
-  }
+  },
+  "status": {
+    "running": "Utløper {{when}}",
+    "ended": "Avsluttet",
+    "overdue": "Utløpt, venter på opphevelse",
+    "unbanFailed": "Den automatiske opphevelsen mislyktes"
+  },
+  "details": "Detaljer for sak #{{id}}",
+  "memberWarnings": "Advarsler for dette medlemmet: {{total}}"
 }

@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Filter by User ID...",
-    "allActions": "All Actions"
+    "allActions": "All Actions",
+    "anyMember": "Minden tag",
+    "memberHint": "Keress név alapján, vagy illessz be egy felhasználói azonosítót, ha valaki már kilépett.",
+    "searchFailed": "A tagok keresése nem sikerült. Próbáld újra.",
+    "useId": "{{id}} azonosító használata"
   },
   "pagination": {
     "previous": "Previous",
@@ -71,5 +74,13 @@
     "blockedTitle": "A(z) #{{id}} ügy még nem törölhető",
     "blockedDesc": "Ez az ideiglenes kitiltás még aktív. Az ügy törlése megszakítaná az automatikus feloldást, és a kitiltás véglegessé válna. A kitiltás lejárta után törölheted.",
     "expires": "Lejár"
-  }
+  },
+  "status": {
+    "running": "Lejár {{when}}",
+    "ended": "Véget ért",
+    "overdue": "Lejárt, feloldásra vár",
+    "unbanFailed": "Az automatikus feloldás nem sikerült"
+  },
+  "details": "A(z) #{{id}} ügy részletei",
+  "memberWarnings": "A tag figyelmeztetései: {{total}}"
 }

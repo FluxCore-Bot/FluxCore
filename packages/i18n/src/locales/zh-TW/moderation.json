@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "依使用者 ID 篩選...",
-    "allActions": "所有操作"
+    "allActions": "所有操作",
+    "anyMember": "所有成員",
+    "memberHint": "依名稱搜尋，或貼上使用者 ID 以尋找已離開的人。",
+    "searchFailed": "無法搜尋成員，請重試。",
+    "useId": "使用 ID {{id}}"
   },
   "pagination": {
     "previous": "上一頁",
@@ -71,5 +74,13 @@
     "blockedTitle": "案例 #{{id}} 暫時無法刪除",
     "blockedDesc": "此臨時封鎖仍在生效。刪除該案例會取消自動解除封鎖，使封鎖變為永久。封鎖到期後即可刪除。",
     "expires": "到期時間"
-  }
+  },
+  "status": {
+    "running": "{{when}}到期",
+    "ended": "已結束",
+    "overdue": "已到期，等待解除",
+    "unbanFailed": "自動解除封鎖失敗"
+  },
+  "details": "案例 #{{id}} 的詳細資料",
+  "memberWarnings": "該成員的警告：{{total}}"
 }

@@ -186,24 +186,25 @@ be loaded.
 
 | Control | Effect |
 | --- | --- |
-| **Filter by User ID…** | Narrows the table to cases whose target is that Discord user ID, and returns you to page 1. It matches an ID, not a username. |
-| **All Actions** | Narrows the table to one action — Ban, Tempban, Kick, Timeout, Softban, Warn, or Note — and returns you to page 1. Choosing *All Actions* clears the filter. Picking **Warn** returns an empty table: warnings are stored separately and never become cases. |
-| Table columns | ID, Action, Target, Moderator, Reason, Date, Actions. Target and Moderator are Discord user IDs. A case with no reason reads *No reason*. |
+| **All members** | Narrows the table to cases about one person, and returns you to page 1. Search by name to find someone in your server, or paste their user ID to find someone who has left or been banned. While a member is picked, a link above the table shows how many warnings they have and opens them on the **Warnings** page. The link needs the **View Warnings** permission. |
+| **All Actions** | Narrows the table to one action — Ban, Tempban, Kick, Timeout, Softban, or Note — and returns you to page 1. Choosing *All Actions* clears the filter. |
+| Table columns | ID, Action, Target, Moderator, Reason, Date, Actions. Target and Moderator show the person's name and avatar, even after they leave; if Discord no longer knows the account, the user ID is shown instead. Under a tempban or timeout, the table says when it expires, that it has ended, or that the bot could not lift it. The Actions column appears only if you hold **Manage Cases**. |
+| Case number (arrow) | Opens the case in place, with the full reason, the exact date and time, and the duration and expiry if it has them. |
 | Edit reason (pencil) | Opens *Edit Case #N Reason*, where you rewrite the reason in up to 500 characters. Saving changes what `/case` and `/cases` report for that case; nothing else about the case changes, and the member is not messaged. |
 | Delete case (bin) | Shows which case you are about to delete, then removes it permanently once you confirm. A deleted case stops appearing in the table and in `/case` and `/cases`. An active tempban's case cannot be deleted: the case is what the bot watches to lift the ban, so the dialog explains this and shows when the ban expires. You can delete the case once the ban has ended. |
 | **Previous** / **Next** | Move through the cases 10 at a time. They appear only when there is more than one page. |
 
 Six commands write into this table: `/ban`, `/tempban`, `/softban`, `/kick`,
-`/timeout`, and `/note`. Warnings are kept in their own records and have
-their own dashboard page — they never appear here, even though the action
-filter offers *Warn*.
+`/timeout`, and `/note`. So do the timeouts, kicks, and bans that warnings
+trigger automatically, with the bot as the moderator. Warnings themselves are
+kept in their own records and have their own dashboard page.
 
 ### Settings
 
 | Control | Effect |
 | --- | --- |
 | **DM on Punishment** | *Send a DM to users when they are punished (ban, kick, timeout).* Switching it off stops `/ban`, `/tempban`, `/softban`, `/kick`, and `/timeout` from messaging the member; the punishment and its case are unaffected. A server that has never opened these settings behaves as though the switch is on. |
-| **Mod Log Channel** | Stores your choice of one text channel, or *None*. The choice is saved and shown again when the page reloads. The bot posts here only when it gives up on lifting a tempban. No moderation case is posted to the channel you pick. To have the bot post messages into a channel when something happens in your server, configure the **Logs** page instead. |
+| **Mod Log Channel** | Stores your choice of one text channel, or *None*. The choice is saved and shown again when the page reloads. The bot posts a message here for every `/ban`, `/tempban`, `/softban`, `/kick`, `/timeout`, and `/warn`, for every punishment that warnings trigger, and when it gives up on lifting a tempban. Notes are never posted, because `/note` is private to staff. The bot needs permission to view the channel and send messages with embeds in it; if it cannot, the action still goes through and nothing is posted. |
 
 Both settings save the moment you change them — there is no separate save
 button on this section.
@@ -215,12 +216,10 @@ this is where each of them picks up from moderation.
 
 - **Warnings** — issuing, reviewing, and clearing warnings, and the
   punishments that escalate from them. Warnings are stored separately from
-  cases, which is why picking *Warn* in the case filter above returns an
-  empty table.
-- **Logs** — the channels the bot posts server event messages into. This is
-  the page to configure if you want a channel to receive messages when
-  something happens in your server; the **Mod Log Channel** setting above
-  does not do that.
+  cases.
+- **Logs** — the channels the bot posts other server events into, such as
+  edited messages and role changes. The **Mod Log Channel** setting above
+  covers moderation actions only.
 - **Permissions** — creating dashboard roles and granting View Cases, Manage
   Cases, and Manage Settings, which is what the Prerequisites section above
   refers to.

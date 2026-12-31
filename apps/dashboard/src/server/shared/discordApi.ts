@@ -239,20 +239,52 @@ export async function searchGuildMembers(
   return members;
 }
 
+interface DiscordUser {
+  id: string;
+  username: string;
+  global_name?: string | null;
+  avatar: string | null;
+}
+
+/** Any Discord user, whether or not they share a guild with the bot. */
+async function getDiscordUser(userId: string): Promise<DiscordUser | null> {
+  const cacheKey = `user:${userId}`;
+  const cached = getCached<DiscordUser | null>(cacheKey);
+  if (cached !== undefined) return cached;
+
+  const user = await botFetch<DiscordUser>(`/users/${userId}`);
+  setCache(cacheKey, user);
+  return user;
+}
+
+const SNOWFLAKE = /^\d{17,20}$/;
+
 /**
- * Resolve specific member ids to names, so a saved filter can render as
- * "Ada" rather than "123456789012345678". Missing members (left the guild,
- * deleted account) are simply absent from the result.
+ * Resolve specific user ids to names, so a saved filter can render as "Ada"
+ * rather than "123456789012345678". People who are no longer in the guild
+ * (banned, kicked, left) resolve through their Discord account instead, since
+ * they are most of what a moderation history is about. Ids that match nobody
+ * are absent from the result.
  */
 export async function getGuildMembersByIds(
   guildId: string,
   ids: string[],
 ): Promise<DiscordGuildMemberSummary[]> {
-  const unique = Array.from(new Set(ids)).slice(0, 50);
+  // Ids go into a Discord URL, so only well-formed ones may pass.
+  const unique = Array.from(new Set(ids)).filter((id) => SNOWFLAKE.test(id)).slice(0, 50);
   const results = await Promise.all(
     unique.map(async (id) => {
       const member = await getGuildMember(guildId, id);
-      if (!member?.user) return null;
+      if (!member?.user) {
+        const user = await getDiscordUser(id);
+        if (!user) return null;
+        return {
+          id: user.id,
+          username: user.username,
+          displayName: user.global_name ?? user.username,
+          avatar: user.avatar,
+        } satisfies DiscordGuildMemberSummary;
+      }
       return {
         id: member.user.id,
         username: member.user.username,

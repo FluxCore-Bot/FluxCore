@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Filtriraj po ID-ju uporabnika...",
-    "allActions": "Vsa dejanja"
+    "allActions": "Vsa dejanja",
+    "anyMember": "Vsi člani",
+    "memberHint": "Iščite po imenu ali prilepite ID uporabnika, da najdete nekoga, ki je odšel.",
+    "searchFailed": "Iskanje članov ni uspelo. Poskusite znova.",
+    "useId": "Uporabi ID {{id}}"
   },
   "pagination": {
     "previous": "Prejšnja",
@@ -71,5 +74,13 @@
     "blockedTitle": "Primera #{{id}} še ni mogoče izbrisati",
     "blockedDesc": "Ta začasna prepoved je še aktivna. Z izbrisom primera bi preklicali samodejno odpravo in prepoved bi postala trajna. Izbrišete ga lahko, ko prepoved poteče.",
     "expires": "Poteče"
-  }
+  },
+  "status": {
+    "running": "Poteče {{when}}",
+    "ended": "Končano",
+    "overdue": "Poteklo, čaka na odpravo",
+    "unbanFailed": "Samodejna odprava ni uspela"
+  },
+  "details": "Podrobnosti primera #{{id}}",
+  "memberWarnings": "Opozorila za tega člana: {{total}}"
 }

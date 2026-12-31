@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Filtruoti pagal naudotojo ID...",
-    "allActions": "Visi veiksmai"
+    "allActions": "Visi veiksmai",
+    "anyMember": "Visi nariai",
+    "memberHint": "Ieškokite pagal vardą arba įklijuokite naudotojo ID, kad rastumėte išėjusį asmenį.",
+    "searchFailed": "Nepavyko ieškoti narių. Bandykite dar kartą.",
+    "useId": "Naudoti ID {{id}}"
   },
   "pagination": {
     "previous": "Ankstesnis",
@@ -71,5 +74,13 @@
     "blockedTitle": "Atvejo #{{id}} dar negalima ištrinti",
     "blockedDesc": "Šis laikinas draudimas vis dar aktyvus. Ištrynus atvejį būtų atšauktas automatinis draudimo panaikinimas ir draudimas taptų nuolatinis. Galėsite jį ištrinti, kai draudimas baigsis.",
     "expires": "Baigiasi"
-  }
+  },
+  "status": {
+    "running": "Baigiasi {{when}}",
+    "ended": "Pasibaigė",
+    "overdue": "Pasibaigė, laukiama panaikinimo",
+    "unbanFailed": "Automatinis panaikinimas nepavyko"
+  },
+  "details": "Atvejo #{{id}} informacija",
+  "memberWarnings": "Šio nario įspėjimai: {{total}}"
 }

@@ -29,8 +29,11 @@
     "noCasesDesc": "Nenhum caso de moderação corresponde aos seus filtros"
   },
   "filter": {
-    "userPlaceholder": "Filtrar por ID de utilizador...",
-    "allActions": "Todas as acoes"
+    "allActions": "Todas as acoes",
+    "anyMember": "Todos os membros",
+    "memberHint": "Pesquise pelo nome ou cole um ID de utilizador para encontrar alguém que saiu.",
+    "searchFailed": "Não foi possível pesquisar membros. Tente novamente.",
+    "useId": "Usar o ID {{id}}"
   },
   "pagination": {
     "previous": "Anterior",
@@ -71,5 +74,13 @@
     "blockedTitle": "O caso #{{id}} ainda não pode ser eliminado",
     "blockedDesc": "Este tempban ainda está ativo. Eliminar o caso cancelaria a remoção automática e tornaria o ban permanente. Pode eliminá-lo quando o ban expirar.",
     "expires": "Expira"
-  }
+  },
+  "status": {
+    "running": "Expira {{when}}",
+    "ended": "Terminado",
+    "overdue": "Expirado, a aguardar remoção",
+    "unbanFailed": "A remoção automática falhou"
+  },
+  "details": "Detalhes do caso #{{id}}",
+  "memberWarnings": "Avisos deste membro: {{total}}"
 }

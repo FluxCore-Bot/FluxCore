@@ -29,8 +29,11 @@
     "noCasesDesc": "Aucun dossier de modération ne correspond à vos filtres"
   },
   "filter": {
-    "userPlaceholder": "Filtrer par ID utilisateur...",
-    "allActions": "Toutes les actions"
+    "allActions": "Toutes les actions",
+    "anyMember": "Tous les membres",
+    "memberHint": "Recherchez par nom, ou collez un ID utilisateur pour retrouver quelqu'un qui est parti.",
+    "searchFailed": "Impossible de rechercher des membres. Réessayez.",
+    "useId": "Utiliser l'ID {{id}}"
   },
   "pagination": {
     "previous": "Precedent",
@@ -71,5 +74,13 @@
     "blockedTitle": "Le cas #{{id}} ne peut pas encore être supprimé",
     "blockedDesc": "Ce bannissement temporaire est toujours actif. Supprimer son cas annulerait le débannissement automatique et rendrait le bannissement permanent. Vous pourrez le supprimer une fois le bannissement expiré.",
     "expires": "Expire le"
-  }
+  },
+  "status": {
+    "running": "Expire {{when}}",
+    "ended": "Terminé",
+    "overdue": "Expiré, en attente de levée",
+    "unbanFailed": "Le débannissement automatique a échoué"
+  },
+  "details": "Détails du cas #{{id}}",
+  "memberWarnings": "Avertissements de ce membre : {{total}}"
 }

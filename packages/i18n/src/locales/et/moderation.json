@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Filtreeri kasutaja ID järgi...",
-    "allActions": "Kõik toimingud"
+    "allActions": "Kõik toimingud",
+    "anyMember": "Kõik liikmed",
+    "memberHint": "Otsi nime järgi või kleebi kasutaja ID, et leida keegi, kes on lahkunud.",
+    "searchFailed": "Liikmeid ei õnnestunud otsida. Proovi uuesti.",
+    "useId": "Kasuta ID-d {{id}}"
   },
   "pagination": {
     "previous": "Eelmine",
@@ -71,5 +74,13 @@
     "blockedTitle": "Juhtumit #{{id}} ei saa veel kustutada",
     "blockedDesc": "See ajutine bann on veel aktiivne. Juhtumi kustutamine tühistaks automaatse banni eemaldamise ja muudaks banni püsivaks. Saad selle kustutada pärast banni aegumist.",
     "expires": "Aegub"
-  }
+  },
+  "status": {
+    "running": "Aegub {{when}}",
+    "ended": "Lõppenud",
+    "overdue": "Aegunud, ootab eemaldamist",
+    "unbanFailed": "Automaatne eemaldamine ebaõnnestus"
+  },
+  "details": "Juhtumi #{{id}} üksikasjad",
+  "memberWarnings": "Selle liikme hoiatused: {{total}}"
 }

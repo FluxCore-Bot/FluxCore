@@ -29,8 +29,11 @@
     "noCasesDesc": "Ningún caso de moderación coincide con tus filtros"
   },
   "filter": {
-    "userPlaceholder": "Filtrar por ID de usuario...",
-    "allActions": "Todas las acciones"
+    "allActions": "Todas las acciones",
+    "anyMember": "Todos los miembros",
+    "memberHint": "Busca por nombre o pega un ID de usuario para encontrar a alguien que se ha ido.",
+    "searchFailed": "No se pudieron buscar miembros. Inténtalo de nuevo.",
+    "useId": "Usar el ID {{id}}"
   },
   "pagination": {
     "previous": "Anterior",
@@ -71,5 +74,13 @@
     "blockedTitle": "El caso #{{id}} aún no se puede eliminar",
     "blockedDesc": "Este tempban sigue activo. Si eliminas su caso, se cancelará el desbaneo automático y el baneo será permanente. Podrás eliminarlo cuando el baneo caduque.",
     "expires": "Caduca"
-  }
+  },
+  "status": {
+    "running": "Caduca {{when}}",
+    "ended": "Finalizado",
+    "overdue": "Caducado, pendiente de retirar",
+    "unbanFailed": "Falló el desbaneo automático"
+  },
+  "details": "Detalles del caso #{{id}}",
+  "memberWarnings": "Advertencias de este miembro: {{total}}"
 }

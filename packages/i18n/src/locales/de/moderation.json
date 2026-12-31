@@ -29,8 +29,11 @@
     "noCasesDesc": "Keine Moderationsfälle entsprechen deinen Filtern"
   },
   "filter": {
-    "userPlaceholder": "Nach Benutzer-ID filtern...",
-    "allActions": "Alle Aktionen"
+    "allActions": "Alle Aktionen",
+    "anyMember": "Alle Mitglieder",
+    "memberHint": "Suchen Sie nach dem Namen oder fügen Sie eine Benutzer-ID ein, um jemanden zu finden, der den Server verlassen hat.",
+    "searchFailed": "Mitglieder konnten nicht gesucht werden. Versuchen Sie es erneut.",
+    "useId": "ID {{id}} verwenden"
   },
   "pagination": {
     "previous": "Zurueck",
@@ -71,5 +74,13 @@
     "blockedTitle": "Fall #{{id}} kann noch nicht gelöscht werden",
     "blockedDesc": "Dieser Tempban ist noch aktiv. Wenn Sie den Fall löschen, entfällt die automatische Entbannung und der Bann wird dauerhaft. Sie können den Fall löschen, sobald der Bann abgelaufen ist.",
     "expires": "Läuft ab"
-  }
+  },
+  "status": {
+    "running": "Endet {{when}}",
+    "ended": "Beendet",
+    "overdue": "Abgelaufen, wartet auf Aufhebung",
+    "unbanFailed": "Automatische Entbannung fehlgeschlagen"
+  },
+  "details": "Details zu Fall #{{id}}",
+  "memberWarnings": "Verwarnungen für dieses Mitglied: {{total}}"
 }

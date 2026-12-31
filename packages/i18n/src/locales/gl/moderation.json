@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Filtrar por ID de Usuario...",
-    "allActions": "Todas as Accións"
+    "allActions": "Todas as Accións",
+    "anyMember": "Todos os membros",
+    "memberHint": "Busca por nome ou pega un ID de usuario para atopar a alguén que marchou.",
+    "searchFailed": "Non se puideron buscar membros. Téntao de novo.",
+    "useId": "Usar o ID {{id}}"
   },
   "pagination": {
     "previous": "Anterior",
@@ -71,5 +74,13 @@
     "blockedTitle": "O caso #{{id}} aínda non se pode eliminar",
     "blockedDesc": "Este ban temporal segue activo. Se eliminas o seu caso, cancelarase a retirada automática e o ban será permanente. Poderás eliminalo cando o ban caduque.",
     "expires": "Caduca"
-  }
+  },
+  "status": {
+    "running": "Caduca {{when}}",
+    "ended": "Rematado",
+    "overdue": "Caducado, pendente de retirar",
+    "unbanFailed": "Fallou a retirada automática"
+  },
+  "details": "Detalles do caso #{{id}}",
+  "memberWarnings": "Advertencias deste membro: {{total}}"
 }

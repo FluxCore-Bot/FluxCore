@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Filtriraj po ID-u korisnika...",
-    "allActions": "Sve radnje"
+    "allActions": "Sve radnje",
+    "anyMember": "Svi članovi",
+    "memberHint": "Pretražite po imenu ili zalijepite ID korisnika da pronađete nekoga tko je otišao.",
+    "searchFailed": "Pretraživanje članova nije uspjelo. Pokušajte ponovo.",
+    "useId": "Koristi ID {{id}}"
   },
   "pagination": {
     "previous": "Prethodna",
@@ -71,5 +74,13 @@
     "blockedTitle": "Slučaj #{{id}} još se ne može obrisati",
     "blockedDesc": "Ova privremena zabrana još je aktivna. Brisanjem slučaja otkazalo bi se automatsko ukidanje i zabrana bi postala trajna. Možete ga obrisati kada zabrana istekne.",
     "expires": "Istječe"
-  }
+  },
+  "status": {
+    "running": "Istječe {{when}}",
+    "ended": "Završeno",
+    "overdue": "Isteklo, čeka ukidanje",
+    "unbanFailed": "Automatsko ukidanje nije uspjelo"
+  },
+  "details": "Detalji slučaja #{{id}}",
+  "memberWarnings": "Upozorenja za ovog člana: {{total}}"
 }

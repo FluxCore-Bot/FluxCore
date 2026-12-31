@@ -9,11 +9,13 @@ import {
   DialogHeader,
   DialogTitle,
 } from "../../../shared/ui/dialog";
-import type { ModCase } from "../../../shared/lib/schemas";
+import { DiscordUser } from "../../../shared/components/DiscordUser";
+import type { GuildMember, ModCase } from "../../../shared/lib/schemas";
 
 interface DeleteCaseDialogProps {
   /** The case being deleted, or null when the dialog is closed. */
   modCase: ModCase | null;
+  people: ReadonlyMap<string, GuildMember>;
   onClose: () => void;
   onConfirm: (caseId: number) => void;
 }
@@ -23,7 +25,7 @@ interface DeleteCaseDialogProps {
  * the bot lifts the ban through the case row, so removing it would make the ban
  * permanent. The server enforces this too; here we explain it.
  */
-export function DeleteCaseDialog({ modCase, onClose, onConfirm }: DeleteCaseDialogProps) {
+export function DeleteCaseDialog({ modCase, people, onClose, onConfirm }: DeleteCaseDialogProps) {
   const { t, i18n } = useTranslation("moderation");
 
   // Keep the last case on screen while the dialog animates out, so its text
@@ -55,7 +57,9 @@ export function DeleteCaseDialog({ modCase, onClose, onConfirm }: DeleteCaseDial
                 {t(`actions.${shown.action}`, { defaultValue: shown.action })}
               </dd>
               <dt className="text-text-muted">{t("table.target")}</dt>
-              <dd className="font-mono text-xs leading-5">{shown.targetId}</dd>
+              <dd>
+                <DiscordUser id={shown.targetId} user={people.get(shown.targetId)} showId />
+              </dd>
               <dt className="text-text-muted">{t("table.reason")}</dt>
               <dd dir="auto" className="max-h-32 overflow-y-auto wrap-break-word">
                 {shown.reason ?? t("table.noReason")}

@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Filtrar per ID d'usuari...",
-    "allActions": "Totes les accions"
+    "allActions": "Totes les accions",
+    "anyMember": "Tots els membres",
+    "memberHint": "Cerca per nom o enganxa un ID d'usuari per trobar algú que ha marxat.",
+    "searchFailed": "No s'han pogut cercar els membres. Torna-ho a provar.",
+    "useId": "Utilitza l'ID {{id}}"
   },
   "pagination": {
     "previous": "Anterior",
@@ -71,5 +74,13 @@
     "blockedTitle": "El cas #{{id}} encara no es pot eliminar",
     "blockedDesc": "Aquest ban temporal encara és actiu. Si n'elimines el cas, es cancel·larà el desbaneig automàtic i el ban serà permanent. El podràs eliminar quan el ban caduqui.",
     "expires": "Caduca"
-  }
+  },
+  "status": {
+    "running": "Caduca {{when}}",
+    "ended": "Finalitzat",
+    "overdue": "Caducat, pendent de retirar",
+    "unbanFailed": "El desbaneig automàtic ha fallat"
+  },
+  "details": "Detalls del cas #{{id}}",
+  "memberWarnings": "Advertències d'aquest membre: {{total}}"
 }

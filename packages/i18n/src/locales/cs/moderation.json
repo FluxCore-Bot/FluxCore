@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Filtrovat podle ID uživatele...",
-    "allActions": "Všechny akce"
+    "allActions": "Všechny akce",
+    "anyMember": "Všichni členové",
+    "memberHint": "Hledejte podle jména, nebo vložte ID uživatele, který server opustil.",
+    "searchFailed": "Členy se nepodařilo vyhledat. Zkuste to znovu.",
+    "useId": "Použít ID {{id}}"
   },
   "pagination": {
     "previous": "Předchozí",
@@ -71,5 +74,13 @@
     "blockedTitle": "Případ #{{id}} zatím nelze smazat",
     "blockedDesc": "Tento dočasný ban je stále aktivní. Smazáním případu by se zrušilo automatické odbanování a ban by se stal trvalým. Případ můžete smazat, až ban vyprší.",
     "expires": "Vyprší"
-  }
+  },
+  "status": {
+    "running": "Vyprší {{when}}",
+    "ended": "Skončilo",
+    "overdue": "Vypršelo, čeká na zrušení",
+    "unbanFailed": "Automatické odbanování selhalo"
+  },
+  "details": "Podrobnosti případu #{{id}}",
+  "memberWarnings": "Varování tohoto člena: {{total}}"
 }

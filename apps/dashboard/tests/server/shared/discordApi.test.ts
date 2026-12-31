@@ -23,6 +23,7 @@ const {
   getGuildRoles,
   getGuildMember,
   channelExistsInGuild,
+  getGuildMembersByIds,
 } = await import("../../../src/server/shared/discordApi.js");
 
 // Use a unique counter per test to avoid cross-test cache hits
@@ -142,6 +143,41 @@ describe("discordApi module", () => {
 
       const result = await getGuildRoles(guildId);
       expect(result).toEqual([]);
+    });
+  });
+
+  describe("getGuildMembersByIds", () => {
+    const PRESENT = "284719203847561201";
+    const DEPARTED = "284719203847561202";
+    const UNKNOWN = "284719203847561203";
+
+    function stubDiscord(routes: Record<string, unknown>) {
+      return vi.spyOn(globalThis, "fetch").mockImplementation(async (input) => {
+        const path = String(input).replace("https://discord.com/api/v10", "");
+        return path in routes
+          ? new Response(JSON.stringify(routes[path]), { status: 200 })
+          : new Response("{}", { status: 404 });
+      });
+    }
+
+    it("names people who have left the guild through their Discord account", async () => {
+      stubDiscord({
+        [`/guilds/g-dep/members/${PRESENT}`]: {
+          nick: "Ada",
+          user: { id: PRESENT, username: "ada", avatar: null },
+        },
+        [`/users/${DEPARTED}`]: { id: DEPARTED, username: "bob", global_name: "Bob", avatar: "abc" },
+      });
+      expect(await getGuildMembersByIds("g-dep", [PRESENT, DEPARTED, UNKNOWN])).toEqual([
+        { id: PRESENT, username: "ada", displayName: "Ada", avatar: null },
+        { id: DEPARTED, username: "bob", displayName: "Bob", avatar: "abc" },
+      ]);
+    });
+
+    it("never puts a malformed id into a Discord URL", async () => {
+      const fetchSpy = stubDiscord({});
+      expect(await getGuildMembersByIds("g-bad", ["../../users/@me", "12", ""])).toEqual([]);
+      expect(fetchSpy).not.toHaveBeenCalled();
     });
   });
 

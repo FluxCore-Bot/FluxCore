@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Filtret pec lietotaja ID...",
-    "allActions": "Visas darbibas"
+    "allActions": "Visas darbibas",
+    "anyMember": "Visi dalībnieki",
+    "memberHint": "Meklējiet pēc vārda vai ielīmējiet lietotāja ID, lai atrastu kādu, kurš ir aizgājis.",
+    "searchFailed": "Neizdevās meklēt dalībniekus. Mēģiniet vēlreiz.",
+    "useId": "Izmantot ID {{id}}"
   },
   "pagination": {
     "previous": "Iepriekssejais",
@@ -71,5 +74,13 @@
     "blockedTitle": "Gadījumu #{{id}} vēl nevar dzēst",
     "blockedDesc": "Šis pagaidu aizliegums joprojām ir aktīvs. Dzēšot gadījumu, automātiskā aizlieguma atcelšana nenotiktu un aizliegums kļūtu pastāvīgs. Varēsiet to dzēst, kad aizliegums beigsies.",
     "expires": "Beidzas"
-  }
+  },
+  "status": {
+    "running": "Beidzas {{when}}",
+    "ended": "Beidzies",
+    "overdue": "Beidzies, gaida atcelšanu",
+    "unbanFailed": "Automātiskā atcelšana neizdevās"
+  },
+  "details": "Gadījuma #{{id}} informācija",
+  "memberWarnings": "Šī dalībnieka brīdinājumi: {{total}}"
 }

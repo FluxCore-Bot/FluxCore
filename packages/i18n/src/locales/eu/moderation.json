@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Iragazi Erabiltzaile IDaz...",
-    "allActions": "Ekintza guztiak"
+    "allActions": "Ekintza guztiak",
+    "anyMember": "Kide guztiak",
+    "memberHint": "Bilatu izenaren arabera, edo itsatsi erabiltzaile-ID bat zerbitzaritik joan den norbait aurkitzeko.",
+    "searchFailed": "Ezin izan dira kideak bilatu. Saiatu berriro.",
+    "useId": "Erabili {{id}} IDa"
   },
   "pagination": {
     "previous": "Aurrekoa",
@@ -71,5 +74,13 @@
     "blockedTitle": "#{{id}} kasua ezin da oraindik ezabatu",
     "blockedDesc": "Aldi baterako debeku hau aktibo dago oraindik. Kasua ezabatzeak debekua automatikoki kentzea bertan behera utziko luke, eta debekua betiko bihurtuko litzateke. Debekua iraungitzen denean ezabatu ahal izango duzu.",
     "expires": "Iraungitzea"
-  }
+  },
+  "status": {
+    "running": "Iraungitzea: {{when}}",
+    "ended": "Amaituta",
+    "overdue": "Iraungita, kentzeko zain",
+    "unbanFailed": "Debekua automatikoki kentzeak huts egin du"
+  },
+  "details": "#{{id}} kasuaren xehetasunak",
+  "memberWarnings": "Kide honen abisuak: {{total}}"
 }
