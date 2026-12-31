@@ -16,11 +16,11 @@ jobs:
     name: pnpm audit (high+)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
+      - uses: actions/checkout@v5
+      - uses: pnpm/action-setup@v5
         with:
           version: 10.34.5
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
           cache: pnpm
@@ -34,7 +34,7 @@ jobs:
     name: gitleaks
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       # Use the gitleaks CLI directly: gitleaks-action@v2 requires a paid
       # GITLEAKS_LICENSE for organization repos. Scan the working tree (`dir`)
       # so current files must be clean; historical secrets are rotated, not
@@ -52,7 +52,7 @@ jobs:
     name: trivy (bot image)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Build bot image
         run: docker build --target production-bot -t fluxcore-bot:ci .
       - name: Install Trivy
@@ -69,7 +69,7 @@ jobs:
     name: trivy (dashboard image)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Build dashboard image
         run: docker build --target production-dashboard -t fluxcore-dashboard:ci .
       - name: Install Trivy
@@ -86,7 +86,7 @@ jobs:
     name: trivy (filesystem & config)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Install Trivy
         run: curl -sSfL https://raw.githubusercontent.com/aquasecurity/trivy/main/contrib/install.sh | sh -s -- -b /usr/local/bin
       - name: Trivy filesystem scan (vuln, secret, config)
@@ -96,7 +96,7 @@ jobs:
     name: forbidden strings
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Block public postgres exposure
         run: |
           if grep -RIn --include='docker-compose*.yml' -E '"(0\.0\.0\.0:)?5432:5432"' .; then
@@ -108,7 +108,7 @@ jobs:
     name: no env files in repo
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Assert no .env files are tracked
         run: |
           tracked=$(git ls-files | grep -E '^\.env(\..+)?$' | grep -v '^\.env\.example$' || true)

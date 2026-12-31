@@ -48,6 +48,7 @@ import { getDeclaredPermissions } from "./shared/middleware.js";
 import { validatePermissionRegistry } from "./shared/permissionRegistry.js";
 import { handleError } from "./shared/errorHandler.js";
 import { problem } from "./shared/problem.js";
+import { serverOptions } from "./shared/trustProxy.js";
 
 /**
  * Build the fully-configured Fastify application (plugins, routes, OpenAPI
@@ -64,13 +65,7 @@ export async function createApp(): Promise<FastifyInstance> {
 
   await connectDatabase();
 
-  // Production terminates TLS at Caddy (docker/Caddyfile: reverse_proxy
-  // dashboard:3000), so request.ip is Caddy's container address unless we trust
-  // the forwarded header. Without this every client shares one rate limit
-  // bucket. A fixed hop count rather than `true`: `true` trusts the whole
-  // X-Forwarded-For chain, letting a client spoof its own address. Raise this
-  // if another proxy (a CDN, say) is ever put in front of Caddy.
-  const app = Fastify({ logger: false, trustProxy: 1 });
+  const app = Fastify(serverOptions);
   app.setErrorHandler(handleError);
 
   await app.register(fastifyCookie, {

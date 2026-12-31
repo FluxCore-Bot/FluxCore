@@ -34,7 +34,7 @@ describe("scanEnvVars", () => {
 
 describe("scanDashboardPages", () => {
   it("finds every guild page route", () => {
-    expect(scanDashboardPages(repoRoot).length).toBe(18);
+    expect(scanDashboardPages(repoRoot).length).toBe(19);
   });
 
   it("maps route filenames to feature ids where they differ", () => {
