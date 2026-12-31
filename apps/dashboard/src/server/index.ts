@@ -41,6 +41,7 @@ import { helmetOptions } from "./shared/security.js";
 import { registerOpenApi } from "./shared/openapi.js";
 import { withDocs } from "./shared/openapi-schemas.js";
 import { globalRateLimitOptions } from "./shared/rateLimit.js";
+import { setClientCacheHeaders } from "./shared/clientCache.js";
 
 /**
  * Build the fully-configured Fastify application (plugins, routes, OpenAPI
@@ -95,6 +96,7 @@ export async function createApp(): Promise<FastifyInstance> {
       root: join(__dirname, "../client"),
       prefix: "/",
       wildcard: false,
+      setHeaders: setClientCacheHeaders,
     });
   }
 

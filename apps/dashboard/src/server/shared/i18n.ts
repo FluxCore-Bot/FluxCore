@@ -10,6 +10,7 @@ import {
 import { supportedLanguageCodes } from "@fluxcore/i18n";
 import type { TFunction } from "i18next";
 import { withDocs } from "./openapi-schemas.js";
+import { rateLimits } from "./rateLimit.js";
 
 declare module "fastify" {
   interface FastifyRequest {
@@ -36,9 +37,11 @@ export async function registerI18n(app: FastifyInstance): Promise<void> {
   // Serve translation files for the client
   app.get<{
     Params: { lng: string; ns: string };
+    Querystring: { v?: string };
   }>(
     "/api/i18n/:lng/:ns",
     {
+      config: rateLimits.translations,
       schema: withDocs(
         {
           params: {
@@ -80,12 +83,18 @@ export async function registerI18n(app: FastifyInstance): Promise<void> {
     }
 
     const filePath = join(localesPath, lng, `${ns}.json`);
+    // A versioned URL changes whenever the wording does, so its copy can never
+    // go stale. An unversioned one could: a cached file that is missing new
+    // keys shows them raw, such as "filter.anyMember".
+    const cacheControl = request.query.v
+      ? "public, max-age=31536000, immutable"
+      : "no-cache";
 
     try {
       const content = await readFile(filePath, "utf-8");
       reply
         .header("Content-Type", "application/json")
-        .header("Cache-Control", "public, max-age=3600")
+        .header("Cache-Control", cacheControl)
         .send(content);
     } catch {
       // Fall back to English if the requested language file doesn't exist
@@ -96,7 +105,7 @@ export async function registerI18n(app: FastifyInstance): Promise<void> {
         );
         reply
           .header("Content-Type", "application/json")
-          .header("Cache-Control", "public, max-age=3600")
+          .header("Cache-Control", cacheControl)
           .send(fallback);
       } catch {
         reply.code(404).send({ error: "Translation not found" });

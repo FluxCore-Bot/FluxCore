@@ -111,7 +111,29 @@ export const rateLimits = {
    * enough that it cannot be used to hammer Discord on our bot token.
    */
   discordRead: { rateLimit: { max: 60, timeWindow: "1 minute" } },
+  /**
+   * Translation files. One page load can fetch 42 of them (every namespace, in
+   * the reader's language and in English), so they get a bucket of their own
+   * rather than using up the one the page's data needs.
+   */
+  translations: { rateLimit: { max: 600, timeWindow: "1 minute" } },
 } as const;
+
+/**
+ * Exempt the app's own files (scripts, styles, fonts, uploads) from limiting.
+ *
+ * A page load is about 25 of them. Counted, they were most of the budget, and
+ * opening eight tabs at once locked the reader out of the whole dashboard for
+ * the rest of the minute.
+ *
+ * Decides on the matched route, never on the raw URL: `/%61pi/guilds` reaches
+ * an API route while not looking like one, and would otherwise be a way around
+ * every limit.
+ */
+export function isUnlimitedRoute(request: FastifyRequest): boolean {
+  const route = request.routeOptions.url;
+  return route !== undefined && !route.startsWith("/api/") && !route.startsWith("/auth/");
+}
 
 /**
  * Options for the single global plugin registration. Setting the key generator
@@ -121,6 +143,7 @@ export const rateLimits = {
 export const globalRateLimitOptions = {
   max: 300,
   timeWindow: "1 minute",
+  allowList: isUnlimitedRoute,
   keyGenerator: rateLimitKey,
   errorResponseBuilder: rateLimitErrorResponse,
 };
