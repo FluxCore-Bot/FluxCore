@@ -2,6 +2,9 @@ import type { SuggestionGuildSettings } from "./types.js";
 
 export const SUGGESTIONS_PAGE_SIZE = 10;
 
+export const UPVOTE_EMOJI = "\u{1F44D}";
+export const DOWNVOTE_EMOJI = "\u{1F44E}";
+
 export const VALID_STATUSES = ["pending", "approved", "denied", "implemented"] as const;
 
 export const STATUS_COLORS: Record<string, number> = {

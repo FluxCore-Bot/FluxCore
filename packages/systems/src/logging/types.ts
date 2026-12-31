@@ -7,7 +7,7 @@ export type LogEventType =
   | "channelCreate" | "channelDelete" | "channelUpdate"
   | "roleCreate" | "roleDelete" | "roleUpdate"
   | "serverUpdate" | "emojiUpdate"
-  | "modWarn" | "modKick" | "modBan" | "modTempban" | "modTimeout" | "modSoftban" | "modNote" | "modPurge" | "modTempbanLiftFailed";
+  | "modWarn" | "modKick" | "modBan" | "modTempban" | "modTimeout" | "modSoftban" | "modTempbanLiftFailed";
 
 export interface LogGuildConfig {
   id: number;

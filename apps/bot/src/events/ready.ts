@@ -14,6 +14,7 @@ import { registerActionEventListeners } from "../features/automation/system/even
 import { startSyncServer } from "../features/automation/system/syncServer.js";
 import { startReminderPolling } from "../shared/systems/reminders.js";
 import { cleanOldLogEntries } from "@fluxcore/systems/logging/persistence";
+import { startTicketAutoClose } from "@fluxcore/systems/tickets/autoClose";
 import { logger } from "@fluxcore/utils";
 
 const ONE_DAY_MS = 24 * 60 * 60 * 1000;
@@ -45,7 +46,7 @@ const event: Event<"ready"> = {
       await Promise.all([loadActionGuildSettings(), loadAllRules()]);
       registerActionEventListeners(client);
       await startCacheSyncPolling();
-      startSyncServer();
+      startSyncServer(client);
     } catch (error) {
       logger.error(
         "Failed to initialize action system",
@@ -92,6 +93,9 @@ const event: Event<"ready"> = {
     } catch (error) {
       logger.error("Failed to start giveaway scheduler", error instanceof Error ? error : new Error(String(error)));
     }
+
+    // Tickets: close the ones nobody has used for the server's Auto-Close time
+    startTicketAutoClose(client);
 
     // Schedule daily ActionLog retention cleanup
     const cleanupTimer = setInterval(() => {

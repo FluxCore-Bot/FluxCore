@@ -16,16 +16,9 @@ vi.mock("@fluxcore/utils", async (importOriginal) => {
   };
 });
 
-const mockGetSuggestionSettings = vi.fn();
-vi.mock("@fluxcore/systems/suggestions/config", () => ({
-  getSuggestionSettings: (...args: unknown[]) => mockGetSuggestionSettings(...args),
-}));
-
-const mockGetSuggestion = vi.fn();
-const mockUpdateSuggestionStatus = vi.fn();
-vi.mock("@fluxcore/systems/suggestions/persistence", () => ({
-  getSuggestion: (...args: unknown[]) => mockGetSuggestion(...args),
-  updateSuggestionStatus: (...args: unknown[]) => mockUpdateSuggestionStatus(...args),
+const mockDecide = vi.fn();
+vi.mock("@fluxcore/systems/suggestions/decide", () => ({
+  decideSuggestion: (...args: unknown[]) => mockDecide(...args),
 }));
 
 vi.mock("@fluxcore/systems/suggestions/constants", () => ({
@@ -49,19 +42,6 @@ function createMockInteraction({
   suggestionId?: number;
   reason?: string | null;
 } = {}) {
-  const mockEdit = vi.fn();
-  const mockFetch = vi.fn().mockResolvedValue({
-    edit: mockEdit,
-  });
-
-  const mockChannel = {
-    id: "channel-789",
-    type: 0,
-    messages: { fetch: mockFetch },
-  };
-
-  const mockUserSend = vi.fn();
-
   return {
     options: {
       getSubcommand: vi.fn().mockReturnValue(subcommand),
@@ -73,21 +53,8 @@ function createMockInteraction({
       displayName: "ModUser",
     },
     guildId,
-    guild: {
-      name: "Test Guild",
-      channels: {
-        cache: {
-          get: vi.fn().mockReturnValue(mockChannel),
-        },
-      },
-    },
-    client: {
-      users: {
-        fetch: vi.fn().mockResolvedValue({
-          send: mockUserSend,
-        }),
-      },
-    },
+    guild: { name: "Test Guild" },
+    client: {},
     member: {
       permissions: {
         has: vi.fn().mockReturnValue(true),
@@ -96,37 +63,13 @@ function createMockInteraction({
     reply: vi.fn(),
     deferReply: vi.fn(),
     editReply: vi.fn(),
-    _mockEdit: mockEdit,
-    _mockUserSend: mockUserSend,
   };
 }
 
 describe("suggestion command", () => {
   beforeEach(() => {
     vi.clearAllMocks();
-    mockGetSuggestionSettings.mockResolvedValue({
-      guildId: "guild-123",
-      enabled: true,
-      channelId: "channel-789",
-      dmOnStatusChange: true,
-      anonymousMode: false,
-    });
-    mockGetSuggestion.mockResolvedValue({
-      id: 42,
-      guildId: "guild-123",
-      userId: "user-111",
-      messageId: "msg-456",
-      content: "Add a music channel",
-      status: "pending",
-      createdAt: new Date(),
-    });
-    mockUpdateSuggestionStatus.mockResolvedValue({
-      id: 42,
-      guildId: "guild-123",
-      userId: "user-111",
-      status: "approved",
-      statusBy: "mod-222",
-    });
+    mockDecide.mockResolvedValue({ suggestion: { id: 42 } });
   });
 
   it("has correct command metadata", () => {
@@ -149,14 +92,13 @@ describe("suggestion command", () => {
     await command.execute(interaction as never);
 
     expect(interaction.deferReply).toHaveBeenCalledWith({ ephemeral: true });
-    expect(mockGetSuggestion).toHaveBeenCalledWith(42, "guild-123");
-    expect(mockUpdateSuggestionStatus).toHaveBeenCalledWith(
-      42,
-      "guild-123",
-      "approved",
-      "mod-222",
-      "Great idea",
-    );
+    expect(mockDecide).toHaveBeenCalledWith(interaction.client, {
+      id: 42,
+      guildId: "guild-123",
+      status: "approved",
+      userId: "mod-222",
+      reason: "Great idea",
+    });
     expect(interaction.editReply).toHaveBeenCalled();
   });
 
@@ -164,40 +106,39 @@ describe("suggestion command", () => {
     const interaction = createMockInteraction({ subcommand: "deny", reason: "Not feasible" });
     await command.execute(interaction as never);
 
-    expect(mockUpdateSuggestionStatus).toHaveBeenCalledWith(
-      42,
-      "guild-123",
-      "denied",
-      "mod-222",
-      "Not feasible",
-    );
+    expect(mockDecide).toHaveBeenCalledWith(interaction.client, {
+      id: 42,
+      guildId: "guild-123",
+      status: "denied",
+      userId: "mod-222",
+      reason: "Not feasible",
+    });
   });
 
   it("marks a suggestion as implemented", async () => {
     const interaction = createMockInteraction({ subcommand: "implement" });
     await command.execute(interaction as never);
 
-    expect(mockUpdateSuggestionStatus).toHaveBeenCalledWith(
-      42,
-      "guild-123",
-      "implemented",
-      "mod-222",
-      undefined,
-    );
+    expect(mockDecide).toHaveBeenCalledWith(interaction.client, {
+      id: 42,
+      guildId: "guild-123",
+      status: "implemented",
+      userId: "mod-222",
+      reason: undefined,
+    });
   });
 
   it("returns not found for non-existent suggestion", async () => {
-    mockGetSuggestion.mockResolvedValueOnce(null);
+    mockDecide.mockResolvedValueOnce(null);
 
     const interaction = createMockInteraction();
     await command.execute(interaction as never);
 
-    expect(interaction.editReply).toHaveBeenCalled();
-    expect(mockUpdateSuggestionStatus).not.toHaveBeenCalled();
+    expect(interaction.editReply.mock.calls[0][0].embeds[0].data.title).toBe("Not Found");
   });
 
   it("handles errors gracefully", async () => {
-    mockGetSuggestion.mockRejectedValueOnce(new Error("DB error"));
+    mockDecide.mockRejectedValueOnce(new Error("DB error"));
 
     const interaction = createMockInteraction();
     await command.execute(interaction as never);

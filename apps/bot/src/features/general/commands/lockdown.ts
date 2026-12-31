@@ -13,7 +13,7 @@ import {
 } from "@fluxcore/utils";
 import { lockdownGuild, liftLockdown } from "@fluxcore/systems/antiraid/actions";
 import { isLockdownActive } from "@fluxcore/systems/antiraid/tracker";
-import { createRaidEvent } from "@fluxcore/systems/antiraid/persistence";
+import { recordRaidEvent } from "@fluxcore/systems/antiraid/alert";
 
 const command: Command = {
   data: new SlashCommandBuilder()
@@ -57,7 +57,7 @@ const command: Command = {
 
       const lockedCount = await lockdownGuild(interaction.guild!, reason);
 
-      await createRaidEvent(interaction.guildId!, "lockdown", {
+      await recordRaidEvent(interaction.guild!, "lockdown", {
         executorId: interaction.user.id,
         action: "activate",
         reason,
@@ -87,7 +87,7 @@ const command: Command = {
 
       const unlockedCount = await liftLockdown(interaction.guild!);
 
-      await createRaidEvent(interaction.guildId!, "lockdown", {
+      await recordRaidEvent(interaction.guild!, "lockdown", {
         executorId: interaction.user.id,
         action: "lift",
         count: unlockedCount,

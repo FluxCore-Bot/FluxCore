@@ -83,7 +83,7 @@ model ActionGuildSettings {
 model ActionCacheInvalidation {
   id        Int      @id @default(autoincrement())
   guildId   String
-  action    String // "reload" | "reloadSettings"
+  action    String // see CacheInvalidation in systems/actions/persistence.ts
   createdAt DateTime @default(now())
 
   @@index([createdAt])

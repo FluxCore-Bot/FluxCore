@@ -12,7 +12,7 @@ import {
 import { getLogConfig, isIgnored } from "@fluxcore/systems/logging/config";
 import { createLogEntry } from "@fluxcore/systems/logging/persistence";
 import { sendLogEmbed } from "@fluxcore/systems/logging/sender";
-import { formatVoiceEvent } from "@fluxcore/systems/logging/formatter";
+import { formatSimpleEvent, formatVoiceEvent } from "@fluxcore/systems/logging/formatter";
 import { getLevelSettings } from "@fluxcore/systems/leveling/config";
 import { addVoiceXp } from "@fluxcore/systems/leveling/persistence";
 import { checkAndGrantRewards } from "@fluxcore/systems/leveling/rewards";
@@ -191,6 +191,30 @@ const event: Event<"voiceStateUpdate"> = {
             eventType: "voiceLeave",
             targetId: newState.member?.id ?? oldState.member?.id,
             content: { channelId: oldState.channelId },
+          });
+        }
+
+        // Only what staff did to someone. People muting themselves is noise.
+        for (const [changed, on, eventType, title] of [
+          [oldState.serverMute !== newState.serverMute, newState.serverMute, "voiceMute", "Mute"],
+          [oldState.serverDeaf !== newState.serverDeaf, newState.serverDeaf, "voiceDeafen", "Deafen"],
+        ] as const) {
+          // Null until Discord has said either way, so there is no change to report.
+          if (!changed || joined || left) continue;
+          await sendLogEmbed(
+            guild,
+            voiceLogConfig.channelId,
+            formatSimpleEvent("voice", `Server ${title} ${on ? "On" : "Off"}`, {
+              Member: `<@${newState.id}>`,
+              Channel: newState.channelId && `<#${newState.channelId}>`,
+            }),
+          );
+          await createLogEntry({
+            guildId: guild.id,
+            category: "voice",
+            eventType,
+            targetId: newState.id,
+            content: { channelId: newState.channelId, on },
           });
         }
       }

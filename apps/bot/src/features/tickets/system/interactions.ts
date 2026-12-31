@@ -8,8 +8,6 @@ import {
   TextInputStyle,
   ActionRowBuilder,
   type TextInputBuilder as TextInputType,
-  AttachmentBuilder,
-  type TextChannel,
   type APIEmbed,
   type JSONEncodable,
 } from "discord.js";
@@ -19,7 +17,6 @@ import {
   getOpenTicketCount,
   createTicket,
   claimTicket,
-  closeTicket,
 } from "@fluxcore/systems/tickets/persistence";
 import { getTicketPanel } from "@fluxcore/systems/tickets/persistence";
 import { getTicketSettings, incrementTicketCounter } from "@fluxcore/systems/tickets/config";
@@ -27,12 +24,11 @@ import {
   buildTicketWelcomeEmbed,
   buildTicketActionRow,
 } from "@fluxcore/systems/tickets/builder";
-import { buildTranscriptHtml } from "@fluxcore/systems/tickets/transcript";
+import { closeTicketInDiscord } from "@fluxcore/systems/tickets/close";
 import {
   TICKET_BUTTON_PREFIX,
   TICKET_CLAIM_ID,
   TICKET_CLOSE_ID,
-  TRANSCRIPT_FETCH_LIMIT,
 } from "@fluxcore/systems/tickets/constants";
 import type { TicketCategory } from "@fluxcore/types";
 
@@ -181,80 +177,10 @@ async function handleCloseButton(interaction: ButtonInteraction): Promise<void> 
   await interaction.deferReply();
 
   try {
-    const settings = await getTicketSettings(interaction.guildId);
-    let transcriptUrl: string | undefined;
-
-    // Generate transcript
-    try {
-      const channel = interaction.channel as TextChannel;
-      const messages = await channel.messages.fetch({ limit: TRANSCRIPT_FETCH_LIMIT });
-      const transcriptMessages = messages.reverse().map((m) => ({
-        author: m.author.displayName ?? m.author.username,
-        authorId: m.author.id,
-        avatarUrl: m.author.displayAvatarURL({ size: 64 }),
-        content: m.content,
-        timestamp: m.createdAt,
-        attachments: m.attachments.map((a) => a.url),
-      }));
-
-      const html = buildTranscriptHtml(
-        ticket,
-        transcriptMessages,
-        interaction.guild?.name ?? "Unknown",
-      );
-
-      const attachment = new AttachmentBuilder(Buffer.from(html), {
-        name: `transcript-${ticket.id}.html`,
-      });
-
-      if (settings.transcriptChannelId) {
-        const transcriptChannel = interaction.guild?.channels.cache.get(
-          settings.transcriptChannelId,
-        );
-        if (transcriptChannel?.isTextBased() && "send" in transcriptChannel) {
-          const msg = await transcriptChannel.send({
-            embeds: [
-              infoEmbed(
-                "Ticket Transcript",
-                `Ticket #${ticket.id} by <@${ticket.userId}>\nClosed by <@${interaction.user.id}>`,
-              ),
-            ],
-            files: [attachment],
-          });
-          transcriptUrl = msg.url;
-        }
-      }
-    } catch (err) {
-      logger.error(
-        `Failed to generate transcript for ticket ${ticket.id}`,
-        err instanceof Error ? err : new Error(String(err)),
-      );
-    }
-
-    await closeTicket(ticket.id, undefined, transcriptUrl);
-
-    await interaction.editReply({
-      embeds: [
-        infoEmbed(
-          "Ticket Closed",
-          `This ticket has been closed by <@${interaction.user.id}>.${transcriptUrl ? `\n[View Transcript](${transcriptUrl})` : ""}`,
-        ),
-      ],
+    await closeTicketInDiscord(interaction.guild!, ticket, {
+      closedBy: `<@${interaction.user.id}>`,
+      announce: (embed) => interaction.editReply({ embeds: [embed] }),
     });
-
-    // Delete channel after delay
-    setTimeout(async () => {
-      try {
-        if (interaction.channel && "delete" in interaction.channel) {
-          await interaction.channel.delete();
-        }
-      } catch (err) {
-        logger.error(
-          `Failed to delete ticket channel ${ticket.channelId}`,
-          err instanceof Error ? err : new Error(String(err)),
-        );
-      }
-    }, 5000);
   } catch (error) {
     logger.error(
       `Failed to close ticket ${ticket.id}`,

@@ -8,7 +8,7 @@ import { formatRoleEvent } from "@fluxcore/systems/logging/formatter";
 import { getAntiRaidConfig } from "@fluxcore/systems/antiraid/config";
 import { recordNukeAction } from "@fluxcore/systems/antiraid/tracker";
 import { quarantineExecutor, lockdownGuild } from "@fluxcore/systems/antiraid/actions";
-import { createRaidEvent } from "@fluxcore/systems/antiraid/persistence";
+import { recordRaidEvent } from "@fluxcore/systems/antiraid/alert";
 
 const event: Event<"roleDelete"> = {
   name: "roleDelete",
@@ -32,7 +32,7 @@ const event: Event<"roleDelete"> = {
 
           if (isNuke) {
             await quarantineExecutor(role.guild, entry.executor.id, "Mass role deletion detected");
-            await createRaidEvent(role.guild.id, "nuke_attempt", {
+            await recordRaidEvent(role.guild, "nuke_attempt", {
               executorId: entry.executor.id,
               action: "quarantine",
               reason: "Mass role deletion",

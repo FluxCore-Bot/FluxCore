@@ -14,6 +14,7 @@ export class ExtendedClient extends Client {
         GatewayIntentBits.GuildMessages, // Required for message events
         GatewayIntentBits.MessageContent, // Privileged: required for message content access
         GatewayIntentBits.GuildMessageReactions, // Required for reaction events
+        GatewayIntentBits.GuildExpressions, // Required to log emoji changes
       ],
       // Without these, discord.js silently DROPS any event whose primary
       // structure is not already in cache. The bot only caches messages it has

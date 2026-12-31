@@ -8,8 +8,8 @@ import {
 } from "discord.js";
 import type { Command } from "@fluxcore/types";
 import { successEmbed, errorEmbed, checkPermissions, logger } from "@fluxcore/utils";
-import { getRolePanels, getRolePanelByName, updatePanelMessageId } from "@fluxcore/systems/rolePanel/persistence";
-import { buildButtonComponents, buildDropdownComponent, buildPanelEmbed } from "@fluxcore/systems/rolePanel/builder";
+import { getRolePanels, getRolePanelByName } from "@fluxcore/systems/rolePanel/persistence";
+import { publishRolePanel } from "@fluxcore/systems/rolePanel/publish";
 
 export async function handleRolePanelAutocomplete(
   interaction: AutocompleteInteraction,
@@ -122,36 +122,7 @@ async function handleSend(interaction: ChatInputCommandInteraction): Promise<voi
       return;
     }
 
-    const embed = buildPanelEmbed(panel);
-    const components: (ReturnType<typeof buildButtonComponents>[number] | ReturnType<typeof buildDropdownComponent>)[] = [];
-
-    if (panel.type === "button") {
-      components.push(...buildButtonComponents(panel));
-    } else if (panel.type === "dropdown") {
-      components.push(buildDropdownComponent(panel));
-    }
-
-    const sentMessage = await channel.send({
-      embeds: [embed],
-      components: panel.type !== "reaction" ? components : [],
-    });
-
-    await updatePanelMessageId(panel.id, sentMessage.id);
-
-    // For reaction panels, add emoji reactions to the message
-    if (panel.type === "reaction") {
-      for (const entry of panel.roles) {
-        if (entry.emoji) {
-          try {
-            await sentMessage.react(entry.emoji);
-          } catch {
-            logger.warn(
-              `Failed to add reaction ${entry.emoji} for panel ${panel.id}`,
-            );
-          }
-        }
-      }
-    }
+    await publishRolePanel(interaction.guild!, panel, targetChannelId);
 
     await interaction.editReply({
       embeds: [

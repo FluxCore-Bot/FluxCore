@@ -36,23 +36,21 @@ const mockCreateGiveaway = vi.fn().mockResolvedValue({
 });
 const mockGetGiveaway = vi.fn();
 const mockGetActiveGiveaways = vi.fn().mockResolvedValue([]);
-const mockEndGiveaway = vi.fn();
 const mockGetActiveGiveawayCount = vi.fn().mockResolvedValue(0);
 const mockSetGiveawayMessageId = vi.fn().mockResolvedValue(undefined);
 vi.mock("@fluxcore/systems/giveaways/persistence", () => ({
   createGiveaway: (...args: unknown[]) => mockCreateGiveaway(...args),
   getGiveaway: (...args: unknown[]) => mockGetGiveaway(...args),
   getActiveGiveaways: (...args: unknown[]) => mockGetActiveGiveaways(...args),
-  endGiveaway: (...args: unknown[]) => mockEndGiveaway(...args),
   getActiveGiveawayCount: (...args: unknown[]) => mockGetActiveGiveawayCount(...args),
   setGiveawayMessageId: (...args: unknown[]) => mockSetGiveawayMessageId(...args),
 }));
 
-const mockSelectWinners = vi.fn().mockReturnValue(["winner-1"]);
-const mockRerollWinners = vi.fn().mockReturnValue(["winner-2"]);
-vi.mock("@fluxcore/systems/giveaways/winner", () => ({
-  selectWinners: (...args: unknown[]) => mockSelectWinners(...args),
-  rerollWinners: (...args: unknown[]) => mockRerollWinners(...args),
+const mockFinish = vi.fn();
+const mockReroll = vi.fn();
+vi.mock("@fluxcore/systems/giveaways/finish", () => ({
+  finishGiveaway: (...args: unknown[]) => mockFinish(...args),
+  rerollGiveaway: (...args: unknown[]) => mockReroll(...args),
 }));
 
 vi.mock("@fluxcore/systems/giveaways/embed", () => ({
@@ -220,20 +218,21 @@ describe("giveaway command", () => {
         requiredRoleIds: [],
         winners: 1,
       });
-      mockEndGiveaway.mockResolvedValueOnce({
-        id: 1,
-        ended: true,
-        winnerIds: ["winner-1"],
-        entrantIds: ["user-1"],
-        prize: "Test",
-      });
+      mockFinish.mockResolvedValueOnce({ winners: ["winner-1"] });
 
       const interaction = createMockInteraction({ subcommand: "end", id: 1 });
       await command.execute(interaction as never);
 
-      expect(mockSelectWinners).toHaveBeenCalled();
-      expect(mockEndGiveaway).toHaveBeenCalled();
-      expect(interaction.editReply).toHaveBeenCalled();
+      expect(mockFinish).toHaveBeenCalledTimes(1);
+      expect(interaction.editReply.mock.calls[0][0].embeds[0].data.description).toContain("<@winner-1>");
+    });
+
+    it("says so when the timer ended it first", async () => {
+      mockGetGiveaway.mockResolvedValueOnce({ id: 1, ended: false });
+      mockFinish.mockResolvedValueOnce(null);
+      const interaction = createMockInteraction({ subcommand: "end", id: 1 });
+      await command.execute(interaction as never);
+      expect(interaction.editReply.mock.calls[0][0].embeds[0].data.title).toBe("Already Ended");
     });
 
     it("returns error for non-existent giveaway", async () => {
@@ -243,7 +242,7 @@ describe("giveaway command", () => {
       await command.execute(interaction as never);
 
       expect(interaction.editReply).toHaveBeenCalled();
-      expect(mockEndGiveaway).not.toHaveBeenCalled();
+      expect(mockFinish).not.toHaveBeenCalled();
     });
 
     it("returns warning for already ended giveaway", async () => {
@@ -256,7 +255,7 @@ describe("giveaway command", () => {
       await command.execute(interaction as never);
 
       expect(interaction.editReply).toHaveBeenCalled();
-      expect(mockEndGiveaway).not.toHaveBeenCalled();
+      expect(mockFinish).not.toHaveBeenCalled();
     });
   });
 
@@ -274,19 +273,13 @@ describe("giveaway command", () => {
         requiredRoleIds: [],
         winners: 1,
       });
-      mockEndGiveaway.mockResolvedValueOnce({
-        id: 1,
-        ended: true,
-        winnerIds: ["winner-2"],
-        entrantIds: ["user-1", "user-2"],
-        prize: "Test",
-      });
+      mockReroll.mockResolvedValueOnce({ winners: ["winner-2"] });
 
       const interaction = createMockInteraction({ subcommand: "reroll", id: 1 });
       await command.execute(interaction as never);
 
-      expect(mockRerollWinners).toHaveBeenCalled();
-      expect(interaction.editReply).toHaveBeenCalled();
+      expect(mockReroll).toHaveBeenCalledTimes(1);
+      expect(interaction.editReply.mock.calls[0][0].embeds[0].data.description).toContain("<@winner-2>");
     });
 
     it("returns error when giveaway not ended", async () => {
@@ -299,7 +292,7 @@ describe("giveaway command", () => {
       await command.execute(interaction as never);
 
       expect(interaction.editReply).toHaveBeenCalled();
-      expect(mockRerollWinners).not.toHaveBeenCalled();
+      expect(mockReroll).not.toHaveBeenCalled();
     });
   });
 

@@ -1,15 +1,15 @@
 import {
   SlashCommandBuilder,
-  EmbedBuilder,
   type ChatInputCommandInteraction,
   type TextChannel,
   ChannelType,
 } from "discord.js";
+import { buildSuggestionEmbed } from "@fluxcore/systems/suggestions/embed";
 import type { Command } from "@fluxcore/types";
 import { errorEmbed, successEmbed, logger } from "@fluxcore/utils";
 import { getSuggestionSettings } from "@fluxcore/systems/suggestions/config";
 import { createSuggestion, updateSuggestionMessageId } from "@fluxcore/systems/suggestions/persistence";
-import { STATUS_COLORS, MAX_SUGGESTION_LENGTH } from "@fluxcore/systems/suggestions/constants";
+import { DOWNVOTE_EMOJI, MAX_SUGGESTION_LENGTH, UPVOTE_EMOJI } from "@fluxcore/systems/suggestions/constants";
 
 const command: Command = {
   data: new SlashCommandBuilder()
@@ -66,26 +66,21 @@ const command: Command = {
         return;
       }
 
-      const displayName = settings.anonymousMode ? "Anonymous" : interaction.user.displayName;
-      const embed = new EmbedBuilder()
-        .setTitle(`Suggestion #${suggestion.id}`)
-        .setDescription(text)
-        .setColor(STATUS_COLORS.pending)
-        .setFooter({ text: `Status: Pending | By ${displayName}` })
-        .setTimestamp(suggestion.createdAt);
-
-      if (!settings.anonymousMode) {
-        embed.setAuthor({
-          name: interaction.user.displayName,
-          iconURL: interaction.user.displayAvatarURL({ size: 64 }),
-        });
-      }
+      const embed = buildSuggestionEmbed(
+        suggestion,
+        settings.anonymousMode
+          ? null
+          : {
+              name: interaction.user.displayName,
+              iconURL: interaction.user.displayAvatarURL({ size: 64 }),
+            },
+      );
 
       const message = await channel.send({ embeds: [embed] });
 
       // Add voting reactions
-      await message.react("\u{1F44D}");
-      await message.react("\u{1F44E}");
+      await message.react(UPVOTE_EMOJI);
+      await message.react(DOWNVOTE_EMOJI);
 
       // Create discussion thread if enabled
       if (settings.autoThread) {

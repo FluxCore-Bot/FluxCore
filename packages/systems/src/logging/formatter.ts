@@ -10,6 +10,7 @@ import type {
   GuildBan,
 } from "discord.js";
 import { LOG_COLORS } from "./constants.js";
+import type { LogCategory } from "./types.js";
 
 /** Format a message delete log embed. */
 export function formatMessageDelete(message: Message | PartialMessage): EmbedBuilder {
@@ -326,4 +327,17 @@ export function formatTempbanLiftFailed(
     )
     .setFooter({ text: `User ID: ${modCase.targetId}` })
     .setTimestamp();
+}
+
+/** A log entry that only needs a title and a few named values. */
+export function formatSimpleEvent(
+  category: LogCategory,
+  title: string,
+  fields: Record<string, string | null | undefined>,
+): EmbedBuilder {
+  const embed = new EmbedBuilder().setTitle(title).setColor(LOG_COLORS[category]).setTimestamp();
+  for (const [name, value] of Object.entries(fields)) {
+    if (value) embed.addFields({ name, value: value.slice(0, 1024), inline: true });
+  }
+  return embed;
 }

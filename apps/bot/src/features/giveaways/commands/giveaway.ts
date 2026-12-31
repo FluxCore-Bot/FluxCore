@@ -10,13 +10,11 @@ import {
   createGiveaway,
   getGiveaway,
   getActiveGiveaways,
-  endGiveaway,
   getActiveGiveawayCount,
 } from "@fluxcore/systems/giveaways/persistence";
-import { selectWinners, rerollWinners } from "@fluxcore/systems/giveaways/winner";
+import { finishGiveaway, rerollGiveaway } from "@fluxcore/systems/giveaways/finish";
 import {
   buildGiveawayEmbed,
-  buildEndedGiveawayEmbed,
   buildGiveawayButton,
 } from "@fluxcore/systems/giveaways/embed";
 import { setGiveawayMessageId } from "@fluxcore/systems/giveaways/persistence";
@@ -241,33 +239,14 @@ async function handleEnd(
       return;
     }
 
-    const winners = selectWinners(giveaway);
-    const ended = await endGiveaway(id, winners);
-
-    // Update the message
-    if (giveaway.messageId && interaction.guild) {
-      try {
-        const channel = interaction.guild.channels.cache.get(
-          giveaway.channelId,
-        ) as TextChannel | undefined;
-        if (channel) {
-          const message = await channel.messages.fetch(giveaway.messageId);
-          await message.edit({
-            embeds: [buildEndedGiveawayEmbed(ended)],
-            components: [],
-          });
-
-          if (winners.length > 0) {
-            const winnerMentions = winners.map((wid) => `<@${wid}>`).join(", ");
-            await channel.send({
-              content: `\uD83C\uDF89 Congratulations ${winnerMentions}! You won **${giveaway.prize}**!`,
-            });
-          }
-        }
-      } catch {
-        // Message may have been deleted
-      }
+    const outcome = await finishGiveaway(interaction.client, giveaway);
+    if (!outcome) {
+      await interaction.editReply({
+        embeds: [warnEmbed("Already Ended", `Giveaway #${id} has already ended.`)],
+      });
+      return;
     }
+    const { winners } = outcome;
 
     const winnerText =
       winners.length > 0
@@ -317,44 +296,15 @@ async function handleReroll(
       return;
     }
 
-    const newWinners = rerollWinners(giveaway);
-    if (newWinners.length === 0) {
+    const outcome = await rerollGiveaway(interaction.client, giveaway);
+    if (!outcome) {
       await interaction.editReply({
         embeds: [warnEmbed("No Entries", "There are no remaining eligible entrants to reroll.")],
       });
       return;
     }
 
-    const updated = await endGiveaway(id, newWinners);
-
-    // Update the message and announce
-    if (giveaway.messageId && interaction.guild) {
-      try {
-        const channel = interaction.guild.channels.cache.get(
-          giveaway.channelId,
-        ) as TextChannel | undefined;
-        if (channel) {
-          try {
-            const message = await channel.messages.fetch(giveaway.messageId);
-            await message.edit({
-              embeds: [buildEndedGiveawayEmbed(updated)],
-              components: [],
-            });
-          } catch {
-            // Message may have been deleted
-          }
-
-          const winnerMentions = newWinners.map((wid) => `<@${wid}>`).join(", ");
-          await channel.send({
-            content: `\uD83C\uDF89 Giveaway rerolled! New winner${newWinners.length > 1 ? "s" : ""}: ${winnerMentions} for **${giveaway.prize}**!`,
-          });
-        }
-      } catch {
-        // Channel may not be accessible
-      }
-    }
-
-    const winnerText = newWinners.map((wid) => `<@${wid}>`).join(", ");
+    const winnerText = outcome.winners.map((wid) => `<@${wid}>`).join(", ");
     await interaction.editReply({
       embeds: [
         successEmbed(

@@ -5,13 +5,19 @@ import {
   EmbedBuilder,
   type APIEmbed,
 } from "discord.js";
-import type { TicketPanel } from "./types.js";
+import type { TicketCategory, TicketPanel } from "./types.js";
 import { TICKET_BUTTON_PREFIX, TICKET_CLAIM_ID, TICKET_CLOSE_ID } from "./constants.js";
+
+const DEFAULT_CATEGORY: Pick<TicketCategory, "name" | "label" | "emoji"> = {
+  name: "",
+  label: "Open a Ticket",
+};
 
 export function buildPanelComponents(
   panel: TicketPanel,
 ): ActionRowBuilder<ButtonBuilder>[] {
-  const categories = panel.categories;
+  // A panel without categories still needs something to press.
+  const categories = panel.categories.length > 0 ? panel.categories : [DEFAULT_CATEGORY];
   const rows: ActionRowBuilder<ButtonBuilder>[] = [];
   let currentRow = new ActionRowBuilder<ButtonBuilder>();
 

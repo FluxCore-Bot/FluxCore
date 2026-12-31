@@ -242,9 +242,17 @@ export async function getRecentLogs(
   });
 }
 
+/** Which of the bot's in-memory copies is out of date. */
+export type CacheInvalidation =
+  | "reload"
+  | "reloadSettings"
+  | "reloadTempVoice"
+  | "reloadAntiRaid"
+  | "reloadLogging";
+
 export async function notifyCacheInvalidation(
   guildId: string,
-  action: "reload" | "reloadSettings" | "reloadTempVoice" = "reload",
+  action: CacheInvalidation = "reload",
 ): Promise<void> {
   try {
     const prisma = getPrisma();

@@ -1,10 +1,17 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import { ChannelType, type EmbedBuilder } from "discord.js";
 
-const mocks = vi.hoisted(() => ({ getModSettings: vi.fn(), error: vi.fn() }));
+const mocks = vi.hoisted(() => ({
+  getModSettings: vi.fn(),
+  getLogConfig: vi.fn(),
+  createLogEntry: vi.fn(),
+  error: vi.fn(),
+}));
 vi.mock("@fluxcore/utils", () => ({
   logger: { debug: vi.fn(), info: vi.fn(), warn: vi.fn(), error: mocks.error },
 }));
+vi.mock("../../../src/logging/config.js", () => ({ getLogConfig: mocks.getLogConfig }));
+vi.mock("../../../src/logging/persistence.js", () => ({ createLogEntry: mocks.createLogEntry }));
 vi.mock("../../../src/moderation/persistence.js", () => ({ getModSettings: mocks.getModSettings }));
 
 import { postToModLog, type ModLogEntry } from "../../../src/moderation/modLog.js";
@@ -27,6 +34,7 @@ const posted = () => JSON.stringify(send.mock.calls[0][0].embeds[0].toJSON());
 
 beforeEach(() => {
   vi.resetAllMocks();
+  mocks.getLogConfig.mockResolvedValue(null);
   mocks.getModSettings.mockResolvedValue({ guildId: "g1", dmOnPunishment: true, modLogChannelId: "log" });
 });
 
@@ -57,6 +65,23 @@ describe("postToModLog", () => {
     mocks.getModSettings.mockResolvedValue({ guildId: "g1", dmOnPunishment: true, modLogChannelId: null });
     await postToModLog(guild, entry);
     expect(send).not.toHaveBeenCalled();
+  });
+
+  it("records the action in the Moderation event log when that is on", async () => {
+    mocks.getLogConfig.mockResolvedValue({ enabled: true, channelId: "log" });
+    await postToModLog(guild, entry);
+    expect(mocks.createLogEntry).toHaveBeenCalledWith(
+      expect.objectContaining({ eventType: "modBan", targetId: "u1", executorId: "m1" }),
+    );
+    // Both features point at the same channel, which should not hear it twice.
+    expect(send).toHaveBeenCalledTimes(1);
+  });
+
+  it("posts nothing and records nothing when neither is set up", async () => {
+    mocks.getModSettings.mockResolvedValue({ guildId: "g1", dmOnPunishment: true, modLogChannelId: null });
+    await postToModLog(guild, entry);
+    expect(send).not.toHaveBeenCalled();
+    expect(mocks.createLogEntry).not.toHaveBeenCalled();
   });
 
   it("never fails the command, since the punishment has already happened", async () => {

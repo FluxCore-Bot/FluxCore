@@ -365,6 +365,62 @@
     "./scheduled-messages/scheduler": {
       "types": "./dist/scheduled-messages/scheduler.d.ts",
       "import": "./dist/scheduled-messages/scheduler.js"
+    },
+    "./bridge/types": {
+      "types": "./dist/bridge/types.d.ts",
+      "import": "./dist/bridge/types.js"
+    },
+    "./bridge/client": {
+      "types": "./dist/bridge/client.d.ts",
+      "import": "./dist/bridge/client.js"
+    },
+    "./bridge/run": {
+      "types": "./dist/bridge/run.d.ts",
+      "import": "./dist/bridge/run.js"
+    },
+    "./bridge/discord": {
+      "types": "./dist/bridge/discord.d.ts",
+      "import": "./dist/bridge/discord.js"
+    },
+    "./rolePanel/publish": {
+      "types": "./dist/rolePanel/publish.d.ts",
+      "import": "./dist/rolePanel/publish.js"
+    },
+    "./tickets/publish": {
+      "types": "./dist/tickets/publish.d.ts",
+      "import": "./dist/tickets/publish.js"
+    },
+    "./tickets/close": {
+      "types": "./dist/tickets/close.d.ts",
+      "import": "./dist/tickets/close.js"
+    },
+    "./tickets/autoClose": {
+      "types": "./dist/tickets/autoClose.d.ts",
+      "import": "./dist/tickets/autoClose.js"
+    },
+    "./giveaways/finish": {
+      "types": "./dist/giveaways/finish.d.ts",
+      "import": "./dist/giveaways/finish.js"
+    },
+    "./suggestions/embed": {
+      "types": "./dist/suggestions/embed.d.ts",
+      "import": "./dist/suggestions/embed.js"
+    },
+    "./suggestions/decide": {
+      "types": "./dist/suggestions/decide.d.ts",
+      "import": "./dist/suggestions/decide.js"
+    },
+    "./suggestions/votes": {
+      "types": "./dist/suggestions/votes.d.ts",
+      "import": "./dist/suggestions/votes.js"
+    },
+    "./scheduled-messages/send": {
+      "types": "./dist/scheduled-messages/send.d.ts",
+      "import": "./dist/scheduled-messages/send.js"
+    },
+    "./antiraid/alert": {
+      "types": "./dist/antiraid/alert.d.ts",
+      "import": "./dist/antiraid/alert.js"
     }
   },
   "scripts": {

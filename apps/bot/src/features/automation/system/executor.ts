@@ -3,6 +3,7 @@ import { logger } from "@fluxcore/utils";
 import { getRulesForEvent } from "@fluxcore/systems/actions/cache";
 import { getGuildSettingsOrDefault } from "@fluxcore/systems/actions/config";
 import { logExecution } from "@fluxcore/systems/actions/persistence";
+import { reportRuleFailure } from "./failureReport.js";
 import { getExecutor } from "./registry.js";
 import type {
   ActionConditions,
@@ -237,6 +238,7 @@ async function executeSteps(
           logger.error(
             `Action ${step.action.type} failed in rule "${rule.name}": ${err.message}`,
           );
+          void reportRuleFailure(client, rule, step.action.type, err.message);
           logExecution(rule, step.action.type, false, err.message).catch(
             () => {},
           );
@@ -337,6 +339,7 @@ export async function processEvent(
         logger.error(
           `Action ${actionConfig.type} failed in rule "${rule.name}": ${err.message}`,
         );
+        void reportRuleFailure(client, rule, actionConfig.type, err.message);
         logExecution(rule, actionConfig.type, false, err.message).catch(
           (logErr) => {
             logger.warn(`Failed to log action execution error for rule "${rule.name}": ${logErr instanceof Error ? logErr.message : String(logErr)}`);

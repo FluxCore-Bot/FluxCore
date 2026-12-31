@@ -3,6 +3,27 @@ import { logger } from "@fluxcore/utils";
 import { reloadGuild } from "./cache.js";
 import { loadActionGuildSettings } from "./config.js";
 import { reloadGuildTempVoiceConfig } from "../tempVoice/config.js";
+import { invalidateAntiRaidCache } from "../antiraid/config.js";
+import { invalidateLogConfigCache } from "../logging/config.js";
+
+/**
+ * Refresh one of the bot's in-memory copies. Both the HTTP notification and the
+ * polling fallback come through here, so neither can miss a kind of reload.
+ */
+export async function applyInvalidation(guildId: string, action: string): Promise<void> {
+  switch (action) {
+    case "reloadTempVoice":
+      return reloadGuildTempVoiceConfig(guildId);
+    case "reloadAntiRaid":
+      return invalidateAntiRaidCache(guildId);
+    case "reloadLogging":
+      return invalidateLogConfigCache(guildId);
+    case "reloadSettings":
+      return loadActionGuildSettings();
+    default:
+      await reloadGuild(guildId);
+  }
+}
 
 const POLL_INTERVAL_MS = 10_000;
 let pollTimer: ReturnType<typeof setInterval> | null = null;
@@ -18,37 +39,20 @@ async function pollInvalidations(): Promise<void> {
 
     if (records.length === 0) return;
 
-    const guildsToReload = new Set<string>();
-    const guildsToReloadTempVoice = new Set<string>();
-    let needSettingsReload = false;
-
-    for (const record of records) {
-      if (record.action === "reloadSettings") {
-        needSettingsReload = true;
-      }
-      if (record.action === "reloadTempVoice") {
-        guildsToReloadTempVoice.add(record.guildId);
-      } else {
-        guildsToReload.add(record.guildId);
-      }
-      lastCheckedId = record.id;
+    // Several saves in one interval only need one reload each.
+    const pending = new Map<string, { guildId: string; action: string }>();
+    for (const { id, guildId, action } of records) {
+      pending.set(`${guildId}:${action}`, { guildId, action });
+      lastCheckedId = id;
     }
 
-    if (needSettingsReload) {
-      await loadActionGuildSettings();
+    const results = await Promise.allSettled(
+      Array.from(pending.values(), ({ guildId, action }) => applyInvalidation(guildId, action)),
+    );
+    for (const result of results) {
+      if (result.status === "rejected") logger.error("Cache reload failed", result.reason);
     }
-
-    await Promise.allSettled([
-      ...Array.from(guildsToReload, (guildId) => reloadGuild(guildId)),
-      ...Array.from(guildsToReloadTempVoice, (guildId) => reloadGuildTempVoiceConfig(guildId)),
-    ]);
-
-    const totalReloads = guildsToReload.size + guildsToReloadTempVoice.size;
-    if (totalReloads > 0) {
-      logger.debug(
-        `Cache sync: reloaded ${guildsToReload.size} action guild(s) + ${guildsToReloadTempVoice.size} temp-voice guild(s) from ${records.length} invalidation(s)`,
-      );
-    }
+    logger.debug(`Cache sync: applied ${pending.size} reload(s) from ${records.length} invalidation(s)`);
 
     // Clean up old invalidation records (older than 1 hour)
     const cutoff = new Date(Date.now() - 60 * 60 * 1000);

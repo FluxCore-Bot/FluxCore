@@ -12,7 +12,7 @@ import { DiscordAPIError } from "discord.js";
 import { getAntiRaidConfig } from "@fluxcore/systems/antiraid/config";
 import { recordJoin } from "@fluxcore/systems/antiraid/tracker";
 import { executeRaidAction, lockdownGuild } from "@fluxcore/systems/antiraid/actions";
-import { createRaidEvent } from "@fluxcore/systems/antiraid/persistence";
+import { recordRaidEvent } from "@fluxcore/systems/antiraid/alert";
 
 async function handleAntiRaid(member: GuildMember): Promise<boolean> {
   const config = await getAntiRaidConfig(member.guild.id);
@@ -33,7 +33,7 @@ async function handleAntiRaid(member: GuildMember): Promise<boolean> {
         config.accountAgeAction,
         `Account too new (${Math.floor(accountAgeDays)} days < ${config.accountAgeMinDays} minimum)`,
       );
-      await createRaidEvent(member.guild.id, "account_age", {
+      await recordRaidEvent(member.guild, "account_age", {
         userIds: [member.id],
         action: config.accountAgeAction,
         ageDays: Math.floor(accountAgeDays),
@@ -51,7 +51,7 @@ async function handleAntiRaid(member: GuildMember): Promise<boolean> {
     // Execute action on this member
     await executeRaidAction(member, config.joinAction, "Join rate spike detected");
 
-    await createRaidEvent(member.guild.id, "join_spike", {
+    await recordRaidEvent(member.guild, "join_spike", {
       userIds: [member.id],
       action: config.joinAction,
       count: config.joinThreshold,
@@ -60,7 +60,7 @@ async function handleAntiRaid(member: GuildMember): Promise<boolean> {
     // Trigger lockdown if configured
     if (config.lockdownOnRaid) {
       const lockedCount = await lockdownGuild(member.guild, "Automatic raid lockdown");
-      await createRaidEvent(member.guild.id, "lockdown", {
+      await recordRaidEvent(member.guild, "lockdown", {
         action: "activate",
         reason: "Automatic raid lockdown triggered by join spike",
         count: lockedCount,
