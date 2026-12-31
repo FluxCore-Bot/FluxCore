@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "Nu i åben beta",
-    "tagline": "The Obsidian Engine",
     "titleLine1": "Det alt-i-en",
     "titleLine2": "Discord Bot-frameworket",
-    "subtitle": "Udrull en professionel Discord-tilstedeværelse på minutter. Modulært, selvhostet og bygget til fællesskaber, der kræver mere."
+    "subtitle": "Moderering, sager, niveauer, automatisering og mere. Én bot og ét kontrolpanel til hele din server."
   },
   "cta": {
     "addToServer": "Tilføj til server",
@@ -12,14 +10,10 @@
     "exploreFeatures": "Udforsk funktioner"
   },
   "stats": {
-    "servers": "Servere",
-    "latency": "Forsinkelse",
-    "uptime": "Oppetid",
     "modules": "Moduler",
-    "serversValue": "1.000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99,9%",
-    "modulesValue": "10+"
+    "languages": "Sprog",
+    "triggers": "Automatiseringsudløsere",
+    "actions": "Automatiseringshandlinger"
   },
   "features": {
     "label": "Funktioner",
@@ -27,32 +21,60 @@
     "subtitle": "Et modulært værktøjssæt designet til fællesskaber, der kræver pålidelighed, fleksibilitet og kontrol.",
     "automation": {
       "title": "Automatiseringsregler",
-      "description": "Opret komplekse hændelsesdrevne workflows uden kode. Hvis-dette-så-det-udløsere med 23 hændelsestyper og 10 handlingstyper."
+      "description": "Opret komplekse hændelsesdrevne workflows uden kode. Hvis-dette-så-det-udløsere med {{triggers}} hændelsestyper og {{actions}} handlingstyper."
     },
     "tempVoice": {
       "title": "TempVoice",
       "description": "Dynamisk talekanalhåndtering. Automatisk oprettelse med tilpassede navneskabeloner, tilladelser og oprydning."
     },
+    "moderation": {
+      "title": "Moderering",
+      "description": "Vis og administrer modereringssager, konfigurer strafindstillinger."
+    },
+    "warnings": {
+      "title": "Advarsler",
+      "description": "Spor og administrer medlemsadvarsler med automatisk eskalering."
+    },
+    "tickets": {
+      "title": "Sagssystem",
+      "description": "Opret supportsagspaneler og administrer åbne sager fra kontrolpanelet."
+    },
+    "security": {
+      "title": "Sikkerhed",
+      "description": "Konfigurer anti-raid-beskyttelse og serversikkerhedsindstillinger."
+    },
     "logs": {
-      "title": "Aktivitetslogfiler",
-      "description": "Komplet revisionslog for hver automatiseringskørsel. Søg, filtrer og fejlfind dine regler med detaljerede logfiler."
+      "title": "Logfiler",
+      "description": "Overvåg regelkørsler og hændelseslogning."
     },
-    "webhooks": {
-      "title": "Webhooks og API",
-      "description": "Send data til eksterne tjenester med HTTP-webhooks. Tilpassede headere, body-skabeloner og variabelinterpolering."
+    "welcome": {
+      "title": "Velkommen og farvel",
+      "description": "Konfigurer velkomst- og farvelbeskeder, billeder og autoroller."
     },
-    "dashboard": {
-      "title": "Realtidskontrolpanel",
-      "description": "Administrer alt fra et elegant webkontrolpanel. Analyse, konfiguration og overvågning ét sted."
+    "roles": {
+      "title": "Rollepaneler",
+      "description": "Opret selvtildelende rollepaneler med knapper, rullemenuer eller reaktioner."
+    },
+    "leveling": {
+      "title": "Niveausystem",
+      "description": "Konfigurer XP-optjening, niveau-op-beskeder, rollebelønninger og multiplikatorer."
+    },
+    "giveaways": {
+      "title": "Konkurrencer",
+      "description": "Kør konkurrencer med tilpasselig varighed, deltagerkrav og vindertrækning."
+    },
+    "permissions": {
+      "title": "Roller og tilladelser",
+      "description": "Kontroller, hvem der kan tilgå og administrere hvert kontrolpanelmodul."
     }
   },
   "ctaSection": {
     "title": "Klar til at opgradere dit fællesskab?",
-    "subtitle": "Kom i gang på minutter uden konfiguration. Selvhostet, open source og helt gratis."
+    "subtitle": "Tilføj botten, log ind med Discord, og vælg, hvad der skal slås til."
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "\u00a9 {{year}} FluxCore Technologies. Alle rettigheder forbeholdes.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "Dokumentation",
       "support": "Support",

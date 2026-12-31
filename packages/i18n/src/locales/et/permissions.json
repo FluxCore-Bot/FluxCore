@@ -9,7 +9,9 @@
     "active": "Aktiivne — administraatorid on piiratud oma määratud õigustega.",
     "inactive": "Mitteaktiivne — kõigil MANAGE_GUILD õigusega administraatoritel on täielik juurdepääs.",
     "enabledToast": "Õigussüsteem lubatud",
-    "disabledToast": "Õigussüsteem keelatud — kõigil administraatoritel on täielik juurdepääs"
+    "disabledToast": "Õigussüsteem keelatud — kõigil administraatoritel on täielik juurdepääs",
+    "enableTitle": "Kas lülitada õiguste süsteem sisse?",
+    "enableDesc": "Kõik peale serveri omaniku pääsevad ainult sinna, kuhu nende töölaua rollid lubavad. Rollita inimesed kaotavad ligipääsu, kuni nad rolli saavad."
   },
   "warning": {
     "disabled": "Õigussüsteem on keelatud. Kõigil armatuurlaua administraatoritel on praegu täielik juurdepääs. Luba see ülal, et jõustada täpsemad õigused."

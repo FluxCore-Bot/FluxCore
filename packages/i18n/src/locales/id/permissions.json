@@ -9,7 +9,9 @@
     "active": "Aktif — admin dibatasi pada izin yang ditetapkan.",
     "inactive": "Tidak Aktif — semua admin dengan MANAGE_GUILD memiliki akses penuh.",
     "enabledToast": "Sistem izin diaktifkan",
-    "disabledToast": "Sistem izin dinonaktifkan — semua admin memiliki akses penuh"
+    "disabledToast": "Sistem izin dinonaktifkan — semua admin memiliki akses penuh",
+    "enableTitle": "Aktifkan sistem izin?",
+    "enableDesc": "Semua orang kecuali pemilik server hanya dapat membuka yang diizinkan peran dasbor mereka. Orang tanpa peran kehilangan akses sampai mendapatkannya."
   },
   "warning": {
     "disabled": "Sistem izin dinonaktifkan. Semua admin dashboard saat ini memiliki akses penuh. Aktifkan di atas untuk memberlakukan izin granular."

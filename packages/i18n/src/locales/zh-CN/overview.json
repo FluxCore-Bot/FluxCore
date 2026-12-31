@@ -1,6 +1,6 @@
 {
   "title": "概览",
-  "subtitle": "一目了然地监控自动化性能和活动。",
+  "subtitle": "需要团队关注的事项，以及自动化的运行情况。",
   "stats": {
     "actionRules": "动作规则",
     "activeNow": "当前活跃",
@@ -29,5 +29,14 @@
     "title": "执行趋势",
     "success": "成功",
     "errors": "错误"
+  },
+  "attention": {
+    "title": "需要关注",
+    "openTickets": "未关闭的工单",
+    "pendingSuggestions": "待处理的建议",
+    "recentCases": "24 小时内的案例",
+    "recentWarnings": "24 小时内的警告",
+    "securityEvents": "24 小时内的安全事件",
+    "failedRules": "24 小时内失败的规则"
   }
 }

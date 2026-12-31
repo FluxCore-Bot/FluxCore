@@ -9,7 +9,9 @@
     "active": "Aktiven — skrbniki so omejeni na svoja dodeljena dovoljenja.",
     "inactive": "Neaktiven — vsi skrbniki z MANAGE_GUILD imajo poln dostop.",
     "enabledToast": "Sistem dovoljenj omogočen",
-    "disabledToast": "Sistem dovoljenj onemogočen — vsi skrbniki imajo poln dostop"
+    "disabledToast": "Sistem dovoljenj onemogočen — vsi skrbniki imajo poln dostop",
+    "enableTitle": "Vklopiti sistem dovoljenj?",
+    "enableDesc": "Vsi razen lastnika strežnika bodo dosegli le tisto, kar dovoljujejo njihove vloge na nadzorni plošči. Osebe brez vloge izgubijo dostop, dokler je ne dobijo."
   },
   "warning": {
     "disabled": "Sistem dovoljenj je onemogočen. Vsi skrbniki nadzorne plošče imajo trenutno poln dostop. Zgoraj ga omogočite, da uveljavite natančnejša dovoljenja."

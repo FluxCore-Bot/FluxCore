@@ -1,6 +1,6 @@
 {
   "title": "Pregled",
-  "subtitle": "Pratite performanse automatizacije i aktivnosti na prvi pogled.",
+  "subtitle": "Što treba pozornost vašeg tima i kako radi automatizacija.",
   "stats": {
     "actionRules": "Pravila radnji",
     "activeNow": "Trenutno aktivno",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Treba pozornost",
+    "openTickets": "Otvoreni tiketi",
+    "pendingSuggestions": "Prijedlozi na čekanju",
+    "recentCases": "Slučajevi u 24 h",
+    "recentWarnings": "Upozorenja u 24 h",
+    "securityEvents": "Sigurnosni događaji u 24 h",
+    "failedRules": "Neuspjela pravila u 24 h"
   }
 }

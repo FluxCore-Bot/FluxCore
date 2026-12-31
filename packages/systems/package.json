@@ -433,6 +433,10 @@
     "./messageBody": {
       "types": "./dist/messageBody.d.ts",
       "import": "./dist/messageBody.js"
+    },
+    "./overview": {
+      "types": "./dist/overview.d.ts",
+      "import": "./dist/overview.js"
     }
   },
   "scripts": {

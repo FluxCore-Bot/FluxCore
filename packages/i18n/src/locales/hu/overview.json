@@ -1,6 +1,6 @@
 {
   "title": "Overview",
-  "subtitle": "Monitor your automation performance and activity at a glance.",
+  "subtitle": "Mi igényli a csapatod figyelmét, és hogyan működik az automatizálás.",
   "stats": {
     "actionRules": "Action Rules",
     "activeNow": "Active Now",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Figyelmet igényel",
+    "openTickets": "Nyitott jegyek",
+    "pendingSuggestions": "Függő javaslatok",
+    "recentCases": "Esetek 24 órában",
+    "recentWarnings": "Figyelmeztetések 24 órában",
+    "securityEvents": "Biztonsági események 24 órában",
+    "failedRules": "Sikertelen szabályok 24 órában"
   }
 }

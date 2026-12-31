@@ -1,6 +1,6 @@
 {
   "title": "Vista general",
-  "subtitle": "Monitorea el rendimiento y la actividad de tu automatizacion de un vistazo.",
+  "subtitle": "Qué necesita la atención de tu equipo y cómo va la automatización.",
   "stats": {
     "actionRules": "Reglas de accion",
     "activeNow": "Activas ahora",
@@ -29,5 +29,14 @@
     "title": "Tendencia de ejecución",
     "success": "Éxito",
     "errors": "Errores"
+  },
+  "attention": {
+    "title": "Requiere atención",
+    "openTickets": "Tickets abiertos",
+    "pendingSuggestions": "Sugerencias pendientes",
+    "recentCases": "Casos en 24 h",
+    "recentWarnings": "Advertencias en 24 h",
+    "securityEvents": "Eventos de seguridad en 24 h",
+    "failedRules": "Reglas fallidas en 24 h"
   }
 }

@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "Sasa katika Beta ya Umma",
-    "tagline": "The Obsidian Engine",
     "titleLine1": "Mfumo Kamili",
     "titleLine2": "wa Bot ya Discord",
-    "subtitle": "Weka bot ya Discord ya kiwango cha kitaalamu kwa dakika chache. Moduli, inayojihifadhi, na iliyojengwa kwa jamii zinazotaka zaidi."
+    "subtitle": "Usimamizi, tiketi, viwango, otomatiki na zaidi. Boti moja na dashibodi moja kwa seva yako yote."
   },
   "cta": {
     "addToServer": "Ongeza kwenye Seva",
@@ -12,14 +10,10 @@
     "exploreFeatures": "Gundua Vipengele"
   },
   "stats": {
-    "servers": "Seva",
-    "latency": "Muda wa Kusubiri",
-    "uptime": "Muda wa Kufanya Kazi",
     "modules": "Moduli",
-    "serversValue": "1,000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99.9%",
-    "modulesValue": "10+"
+    "languages": "Lugha",
+    "triggers": "Vichochezi vya otomatiki",
+    "actions": "Vitendo vya otomatiki"
   },
   "features": {
     "label": "Uwezo",
@@ -27,32 +21,60 @@
     "subtitle": "Zana ya moduli iliyoundwa kwa jamii zinazotaka uaminifu, kubadilika, na udhibiti.",
     "automation": {
       "title": "Sheria za Otomatiki",
-      "description": "Unda mtiririko tata wa matukio bila msimbo. Vichocheo vya ikiwa-hii-basi-ile na aina 23 za matukio na aina 10 za vitendo."
+      "description": "Unda mtiririko tata wa matukio bila msimbo. Vichocheo vya ikiwa-hii-basi-ile na aina {{triggers}} za matukio na aina {{actions}} za vitendo."
     },
     "tempVoice": {
       "title": "TempVoice",
       "description": "Usimamizi wa chaneli za sauti zenye nguvu. Uundaji wa kiotomatiki na violezo vya majina maalum, ruhusa, na usafishaji."
     },
+    "moderation": {
+      "title": "Usimamizi",
+      "description": "Tazama na simamia kesi za usimamizi, sanidi mipangilio ya adhabu."
+    },
+    "warnings": {
+      "title": "Maonyo",
+      "description": "Fuatilia na simamia maonyo ya wanachama na kupanda kwa adhabu kiotomatiki."
+    },
+    "tickets": {
+      "title": "Mfumo wa Tiketi",
+      "description": "Unda paneli za tiketi za msaada na simamia tiketi wazi kutoka dashibodi."
+    },
+    "security": {
+      "title": "Usalama",
+      "description": "Sanidi ulinzi dhidi ya mashambulizi na mipangilio ya usalama wa seva."
+    },
     "logs": {
-      "title": "Kumbukumbu za Shughuli",
-      "description": "Rekodi kamili ya ukaguzi wa kila utekelezaji wa otomatiki. Tafuta, chuja, na tatua shida za sheria zako kwa kumbukumbu za kina."
+      "title": "Kumbukumbu",
+      "description": "Fuatilia utekelezaji wa sheria na uwekaji wa kumbukumbu za matukio."
     },
-    "webhooks": {
-      "title": "Webhook na API",
-      "description": "Tuma data kwa huduma za nje kwa webhook za HTTP. Vichwa maalum, violezo vya mwili, na uingizaji wa vigezo."
+    "welcome": {
+      "title": "Karibu na Kuaga",
+      "description": "Sanidi ujumbe wa karibu na kuaga, picha, na majukumu ya kiotomatiki."
     },
-    "dashboard": {
-      "title": "Dashibodi ya Wakati Halisi",
-      "description": "Simamia kila kitu kutoka dashibodi nzuri ya wavuti. Uchambuzi, usanidi, na ufuatiliaji katika sehemu moja."
+    "roles": {
+      "title": "Paneli za Majukumu",
+      "description": "Unda paneli za majukumu yanayoweza kujigawa kwa kutumia vitufe, menyu za kushuka, au mwitikio."
+    },
+    "leveling": {
+      "title": "Mfumo wa Viwango",
+      "description": "Sanidi kupata XP, tangazo la kupanda kiwango, tuzo za majukumu, na vizidishi."
+    },
+    "giveaways": {
+      "title": "Zawadi",
+      "description": "Endesha zawadi zenye muda, masharti ya kushiriki, na uchaguzi wa washindi unaoweza kubinafsishwa."
+    },
+    "permissions": {
+      "title": "Majukumu na Ruhusa",
+      "description": "Dhibiti nani anayeweza kufikia na kusimamia kila moduli ya dashibodi."
     }
   },
   "ctaSection": {
     "title": "Uko tayari kuboresha jamii yako?",
-    "subtitle": "Anza kwa dakika chache bila usanidi wowote. Inajihifadhi, chanzo wazi, na bure kabisa."
+    "subtitle": "Ongeza boti, ingia kwa Discord, na uchague unachotaka kuwasha."
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "\u00a9 {{year}} FluxCore Technologies. Haki zote zimehifadhiwa.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "Nyaraka",
       "support": "Msaada",

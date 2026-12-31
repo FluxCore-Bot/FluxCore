@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "Jetzt in der oeffentlichen Beta",
-    "tagline": "The Obsidian Engine",
     "titleLine1": "Das All-in-One",
     "titleLine2": "Discord-Bot-Framework",
-    "subtitle": "Stellen Sie in wenigen Minuten eine professionelle Discord-Praesenz bereit. Modular, selbstgehostet und fuer anspruchsvolle Communities entwickelt."
+    "subtitle": "Moderation, Tickets, Level, Automatisierung und mehr. Ein Bot und ein Dashboard für Ihren ganzen Server."
   },
   "cta": {
     "addToServer": "Zum Server hinzufuegen",
@@ -12,14 +10,10 @@
     "exploreFeatures": "Funktionen entdecken"
   },
   "stats": {
-    "servers": "Server",
-    "latency": "Latenz",
-    "uptime": "Verfuegbarkeit",
     "modules": "Module",
-    "serversValue": "1.000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99,9%",
-    "modulesValue": "10+"
+    "languages": "Sprachen",
+    "triggers": "Automatisierungsauslöser",
+    "actions": "Automatisierungsaktionen"
   },
   "features": {
     "label": "Funktionen",
@@ -27,32 +21,60 @@
     "subtitle": "Ein modulares Toolkit fuer Communities, die Zuverlaessigkeit, Flexibilitaet und Kontrolle verlangen.",
     "automation": {
       "title": "Automatisierungsregeln",
-      "description": "Erstellen Sie komplexe ereignisgesteuerte Workflows ohne Code. Wenn-dann-Ausloeser mit 23 Ereignistypen und 10 Aktionstypen."
+      "description": "Erstellen Sie komplexe ereignisgesteuerte Workflows ohne Code. Wenn-dann-Ausloeser mit {{triggers}} Ereignistypen und {{actions}} Aktionstypen."
     },
     "tempVoice": {
       "title": "TempVoice",
       "description": "Dynamische Sprachkanalverwaltung. Automatische Erstellung mit benutzerdefinierten Namensvorlagen, Berechtigungen und Bereinigung."
     },
+    "moderation": {
+      "title": "Moderation",
+      "description": "Moderationsfaelle anzeigen und verwalten, Bestrafungseinstellungen konfigurieren."
+    },
+    "warnings": {
+      "title": "Verwarnungen",
+      "description": "Verwarnungen von Mitgliedern verfolgen und verwalten mit automatischer Eskalation."
+    },
+    "tickets": {
+      "title": "Ticketsystem",
+      "description": "Erstellen Sie Support-Ticket-Panels und verwalten Sie offene Tickets ueber das Dashboard."
+    },
+    "security": {
+      "title": "Sicherheit",
+      "description": "Anti-Raid-Schutz und Serversicherheitseinstellungen konfigurieren."
+    },
     "logs": {
-      "title": "Aktivitaetsprotokolle",
-      "description": "Vollstaendiger Audit-Trail jeder Automatisierungsausfuehrung. Suchen, filtern und debuggen Sie Ihre Regeln mit detaillierten Protokollen."
+      "title": "Protokolle",
+      "description": "Überwachen Sie Regelausführungen und Ereignisprotokollierung."
     },
-    "webhooks": {
-      "title": "Webhooks & API",
-      "description": "Senden Sie Daten an externe Dienste mit HTTP-Webhooks. Benutzerdefinierte Header, Body-Vorlagen und Variableninterpolation."
+    "welcome": {
+      "title": "Willkommen & Abschied",
+      "description": "Konfigurieren Sie Willkommens- und Abschiedsnachrichten, Bilder und automatische Rollen."
     },
-    "dashboard": {
-      "title": "Echtzeit-Dashboard",
-      "description": "Verwalten Sie alles ueber ein elegantes Web-Dashboard. Analysen, Konfiguration und Ueberwachung an einem Ort."
+    "roles": {
+      "title": "Rollenpanels",
+      "description": "Erstellen Sie selbstzuweisbare Rollenpanels mit Buttons, Dropdowns oder Reaktionen."
+    },
+    "leveling": {
+      "title": "Levelsystem",
+      "description": "Konfigurieren Sie XP-Verdienst, Level-Up-Ankuendigungen, Rollenbelohnungen und Multiplikatoren."
+    },
+    "giveaways": {
+      "title": "Gewinnspiele",
+      "description": "Veranstalten Sie Gewinnspiele mit anpassbarer Dauer, Teilnahmebedingungen und Gewinnerauswahl."
+    },
+    "permissions": {
+      "title": "Rollen & Berechtigungen",
+      "description": "Steuern Sie, wer auf jedes Dashboard-Modul zugreifen und es verwalten kann."
     }
   },
   "ctaSection": {
     "title": "Bereit, Ihre Community aufzuwerten?",
-    "subtitle": "Starten Sie in wenigen Minuten ohne Konfiguration. Selbstgehostet, Open Source und voellig kostenlos."
+    "subtitle": "Fügen Sie den Bot hinzu, melden Sie sich mit Discord an und wählen Sie, was Sie einschalten möchten."
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "\u00a9 {{year}} FluxCore Technologies. Alle Rechte vorbehalten.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "Dokumentation",
       "support": "Support",

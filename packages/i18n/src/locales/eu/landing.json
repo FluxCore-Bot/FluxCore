@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "Orain Beta Publikoan",
-    "tagline": "The Obsidian Engine",
     "titleLine1": "Dena-batean",
     "titleLine2": "Discord Bot Esparrua",
-    "subtitle": "Zabaldu Discord presentzia profesional bat minututan. Modularra, auto-ostatatua eta gehiago eskatzen duten komunitateetarako eraikia."
+    "subtitle": "Moderazioa, tiketak, mailak, automatizazioa eta gehiago. Bot bat eta aginte-panel bat zure zerbitzari osorako."
   },
   "cta": {
     "addToServer": "Zerbitzarira gehitu",
@@ -12,14 +10,10 @@
     "exploreFeatures": "Ezaugarriak esploratu"
   },
   "stats": {
-    "servers": "Zerbitzariak",
-    "latency": "Latentzia",
-    "uptime": "Jardun-denbora",
     "modules": "Moduluak",
-    "serversValue": "1,000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99.9%",
-    "modulesValue": "10+"
+    "languages": "Hizkuntzak",
+    "triggers": "Automatizazio-abiarazleak",
+    "actions": "Automatizazio-ekintzak"
   },
   "features": {
     "label": "Gaitasunak",
@@ -27,32 +21,60 @@
     "subtitle": "Fidagarritasuna, malgutasuna eta kontrola eskatzen duten komunitateetarako diseinatutako tresna-multzo modularra.",
     "automation": {
       "title": "Automatizazio-arauak",
-      "description": "Sortu gertaeretan oinarritutako lan-fluxu konplexuak koderik gabe. Hau-bada-hura aktibatzaileak 23 gertaera mota eta 10 ekintza motarekin."
+      "description": "Sortu gertaeretan oinarritutako lan-fluxu konplexuak koderik gabe. Hau-bada-hura aktibatzaileak {{triggers}} gertaera mota eta {{actions}} ekintza motarekin."
     },
     "tempVoice": {
       "title": "TempVoice",
       "description": "Ahots-kanalen kudeaketa dinamikoa. Sorrera automatikoa izen-txantiloi pertsonalizatuekin, baimenak eta garbiketa."
     },
+    "moderation": {
+      "title": "Moderazioa",
+      "description": "Ikusi eta kudeatu moderazio-kasuak, konfiguratu zigorraren ezarpenak."
+    },
+    "warnings": {
+      "title": "Abisuak",
+      "description": "Jarraitu eta kudeatu kideen abisuak eskalada automatikoarekin."
+    },
+    "tickets": {
+      "title": "Txartel Sistema",
+      "description": "Sortu laguntza txartel panelak eta kudeatu irekitako txartelak agintari paneletik."
+    },
+    "security": {
+      "title": "Segurtasuna",
+      "description": "Konfiguratu eraso-aurkako babesa eta zerbitzariaren segurtasun ezarpenak."
+    },
     "logs": {
-      "title": "Jarduera-erregistroak",
-      "description": "Automatizazio-exekuzio bakoitzaren auditoretza-aztarna osoa. Bilatu, iragazi eta araztatu zure arauak erregistro zehatzekin."
+      "title": "Erregistroak",
+      "description": "Monitorizatu arauen exekuzioak eta gertaeren erregistroak."
     },
-    "webhooks": {
-      "title": "Webhook-ak eta API",
-      "description": "Bidali datuak kanpoko zerbitzuetara HTTP webhook-ekin. Goiburu pertsonalizatuak, gorputz-txantiloiak eta aldagaien interpolazioa."
+    "welcome": {
+      "title": "Ongi Etorria eta Agurra",
+      "description": "Konfiguratu ongi etorri eta agur mezuak, irudiak eta rol automatikoak."
     },
-    "dashboard": {
-      "title": "Denbora errealeko kontrol-panela",
-      "description": "Kudeatu guztia web kontrol-panel dotore batetik. Analitika, konfigurazioa eta monitorizazioa leku bakar batean."
+    "roles": {
+      "title": "Rol panelak",
+      "description": "Sortu auto-esleigarriak diren rol panelak botoiak, goitibehera-menuak edo erreakzioak erabiliz."
+    },
+    "leveling": {
+      "title": "Maila-sistema",
+      "description": "Konfiguratu XP irabazpena, maila-igoeraren iragarpenak, rol-sariak eta biderkatzaileak."
+    },
+    "giveaways": {
+      "title": "Zozketak",
+      "description": "Kudeatu zozketak iraupena, parte-hartze baldintzak eta irabazleen hautaketa pertsonalizagarriarekin."
+    },
+    "permissions": {
+      "title": "Rolak eta baimenak",
+      "description": "Kontrolatu nork atzitu eta kudeatu dezakeen kontrol-paneleko modulu bakoitza."
     }
   },
   "ctaSection": {
     "title": "Prest zure komunitatea hobetzeko?",
-    "subtitle": "Hasi minututan zero konfigurazioaz. Auto-ostatatua, kode irekikoa eta erabat doakoa."
+    "subtitle": "Gehitu bota, hasi saioa Discordekin eta aukeratu zer aktibatu."
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "\u00a9 {{year}} FluxCore Technologies. Eskubide guztiak erreserbatuak.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "Dokumentazioa",
       "support": "Laguntza",

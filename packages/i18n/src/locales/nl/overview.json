@@ -1,6 +1,6 @@
 {
   "title": "Overzicht",
-  "subtitle": "Bewaak je automatiseringsprestaties en -activiteit in één oogopslag.",
+  "subtitle": "Wat de aandacht van je team vraagt, en hoe je automatisering het doet.",
   "stats": {
     "actionRules": "Actieregels",
     "activeNow": "Nu actief",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Vraagt aandacht",
+    "openTickets": "Open tickets",
+    "pendingSuggestions": "Openstaande suggesties",
+    "recentCases": "Zaken in 24 uur",
+    "recentWarnings": "Waarschuwingen in 24 uur",
+    "securityEvents": "Beveiligingsgebeurtenissen in 24 uur",
+    "failedRules": "Mislukte regels in 24 uur"
   }
 }

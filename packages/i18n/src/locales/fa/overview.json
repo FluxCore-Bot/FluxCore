@@ -1,6 +1,6 @@
 {
   "title": "نمای کلی",
-  "subtitle": "عملکرد اتوماسیون و فعالیت را در یک نگاه بررسی کنید.",
+  "subtitle": "چه چیزی به توجه تیم شما نیاز دارد و خودکارسازی چطور پیش می‌رود.",
   "stats": {
     "actionRules": "قوانین عملیات",
     "activeNow": "فعال در حال حاضر",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "نیازمند توجه",
+    "openTickets": "تیکت‌های باز",
+    "pendingSuggestions": "پیشنهادهای در انتظار",
+    "recentCases": "پرونده‌ها در ۲۴ ساعت",
+    "recentWarnings": "هشدارها در ۲۴ ساعت",
+    "securityEvents": "رویدادهای امنیتی در ۲۴ ساعت",
+    "failedRules": "قوانین ناموفق در ۲۴ ساعت"
   }
 }

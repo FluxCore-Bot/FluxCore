@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "Artık Genel Beta'da",
-    "tagline": "Obsidian Motoru",
     "titleLine1": "Her Şeyi Kapsayan",
     "titleLine2": "Discord Bot Çerçevesi",
-    "subtitle": "Dakikalar içinde profesyonel düzeyde bir Discord varlığı oluşturun. Modüler, kendi sunucunuzda barındırılabilir ve daha fazlasını talep eden topluluklar için tasarlandı."
+    "subtitle": "Moderasyon, talepler, seviyeler, otomasyon ve daha fazlası. Tüm sunucunuz için tek bot ve tek panel."
   },
   "cta": {
     "addToServer": "Sunucuya Ekle",
@@ -12,14 +10,10 @@
     "exploreFeatures": "Özellikleri Keşfet"
   },
   "stats": {
-    "servers": "Sunucular",
-    "latency": "Gecikme",
-    "uptime": "Çalışma Süresi",
     "modules": "Modüller",
-    "serversValue": "1.000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "%99,9",
-    "modulesValue": "10+"
+    "languages": "Dil",
+    "triggers": "Otomasyon tetikleyicisi",
+    "actions": "Otomasyon eylemi"
   },
   "features": {
     "label": "Yetenekler",
@@ -27,32 +21,60 @@
     "subtitle": "Güvenilirlik, esneklik ve kontrol isteyen topluluklar için tasarlanmış modüler bir araç seti.",
     "automation": {
       "title": "Otomasyon Kuralları",
-      "description": "Kod yazmadan karmaşık olay güdümlü iş akışları oluşturun. 23 olay türü ve 10 eylem türüyle bunu-yap-sonra-şunu-yap tetikleyicileri."
+      "description": "Kod yazmadan karmaşık olay güdümlü iş akışları oluşturun. {{triggers}} olay türü ve {{actions}} eylem türüyle bunu-yap-sonra-şunu-yap tetikleyicileri."
     },
     "tempVoice": {
       "title": "Geçici Ses Kanalları",
       "description": "Dinamik ses kanalı yönetimi. Özel adlandırma şablonları, izinler ve otomatik temizlik ile otomatik oluşturma."
     },
+    "moderation": {
+      "title": "Moderasyon",
+      "description": "Moderasyon vakalarını görüntüleyin ve yönetin, ceza ayarlarını yapılandırın."
+    },
+    "warnings": {
+      "title": "Uyarılar",
+      "description": "Otomatik artışla üye uyarılarını takip edin ve yönetin."
+    },
+    "tickets": {
+      "title": "Destek Talebi Sistemi",
+      "description": "Destek talebi panelleri oluşturun ve açık talepleri kontrol panelinden yönetin."
+    },
+    "security": {
+      "title": "Güvenlik",
+      "description": "Saldırı karşıtı koruma ve sunucu güvenlik ayarlarını yapılandırın."
+    },
     "logs": {
-      "title": "Etkinlik Günlükleri",
-      "description": "Her otomasyon yürütmesinin tam denetim kaydı. Ayrıntılı günlüklerle kurallarınızı arayın, filtreleyin ve hata ayıklayın."
+      "title": "Günlükler",
+      "description": "Kural yürütmelerini ve olay günlüklerini izleyin."
     },
-    "webhooks": {
-      "title": "Webhook'lar ve API",
-      "description": "HTTP webhook'larıyla dış servislere veri gönderin. Özel başlıklar, gövde şablonları ve değişken interpolasyonu."
+    "welcome": {
+      "title": "Hoş Geldin ve Güle Güle",
+      "description": "Hoş geldin ve güle güle mesajlarını, görselleri ve otomatik rolleri yapılandırın."
     },
-    "dashboard": {
-      "title": "Gerçek Zamanlı Kontrol Paneli",
-      "description": "Her şeyi şık bir web kontrol panelinden yönetin. Tek bir yerde analitik, yapılandırma ve izleme."
+    "roles": {
+      "title": "Rol Panelleri",
+      "description": "Butonlar, açılır menüler veya tepkilerle kendinden atanabilir rol panelleri oluşturun."
+    },
+    "leveling": {
+      "title": "Seviye Sistemi",
+      "description": "XP kazanımını, seviye atlama duyurularını, rol ödüllerini ve çarpanları yapılandırın."
+    },
+    "giveaways": {
+      "title": "Çekilişler",
+      "description": "Özelleştirilebilir süre, katılım gereksinimleri ve kazanan seçimiyle çekilişler düzenleyin."
+    },
+    "permissions": {
+      "title": "Roller ve İzinler",
+      "description": "Her kontrol paneli modülüne kimin erişebileceğini ve yönetebileceğini kontrol edin."
     }
   },
   "ctaSection": {
     "title": "Topluluğunuzu yükseltmeye hazır mısınız?",
-    "subtitle": "Sıfır yapılandırmayla dakikalar içinde başlayın. Kendi sunucunuzda barındırılabilir, açık kaynaklı ve tamamen ücretsiz."
+    "subtitle": "Botu ekleyin, Discord ile giriş yapın ve neleri açacağınızı seçin."
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "© {{year}} FluxCore Technologies. Tüm hakları saklıdır.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "Belgeler",
       "support": "Destek",

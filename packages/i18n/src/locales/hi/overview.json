@@ -1,6 +1,6 @@
 {
   "title": "अवलोकन",
-  "subtitle": "अपने ऑटोमेशन प्रदर्शन और गतिविधि पर एक नज़र डालें।",
+  "subtitle": "आपके स्टाफ को किस पर ध्यान देना है, और आपका ऑटोमेशन कैसा चल रहा है।",
   "stats": {
     "actionRules": "एक्शन नियम",
     "activeNow": "अभी सक्रिय",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "ध्यान देने की ज़रूरत",
+    "openTickets": "खुले टिकट",
+    "pendingSuggestions": "लंबित सुझाव",
+    "recentCases": "24 घंटे में मामले",
+    "recentWarnings": "24 घंटे में चेतावनियां",
+    "securityEvents": "24 घंटे में सुरक्षा घटनाएं",
+    "failedRules": "24 घंटे में विफल नियम"
   }
 }

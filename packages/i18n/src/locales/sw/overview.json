@@ -1,6 +1,6 @@
 {
   "title": "Muhtasari",
-  "subtitle": "Fuatilia utendaji na shughuli zako za otomatiki kwa mtazamo mmoja.",
+  "subtitle": "Kinachohitaji kuangaliwa na timu yako, na jinsi otomatiki yako inavyofanya kazi.",
   "stats": {
     "actionRules": "Sheria za Vitendo",
     "activeNow": "Hai Sasa",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Inahitaji kuangaliwa",
+    "openTickets": "Tiketi zilizo wazi",
+    "pendingSuggestions": "Mapendekezo yanayosubiri",
+    "recentCases": "Kesi ndani ya saa 24",
+    "recentWarnings": "Maonyo ndani ya saa 24",
+    "securityEvents": "Matukio ya usalama ndani ya saa 24",
+    "failedRules": "Kanuni zilizoshindwa ndani ya saa 24"
   }
 }

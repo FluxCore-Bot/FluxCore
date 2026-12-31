@@ -1,6 +1,6 @@
 {
   "title": "Přehled",
-  "subtitle": "Sledujte výkon a aktivitu automatizace na první pohled.",
+  "subtitle": "Co potřebuje pozornost vašeho týmu a jak si vede automatizace.",
   "stats": {
     "actionRules": "Pravidla akcí",
     "activeNow": "Právě aktivní",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Vyžaduje pozornost",
+    "openTickets": "Otevřené tikety",
+    "pendingSuggestions": "Čekající návrhy",
+    "recentCases": "Případy za 24 h",
+    "recentWarnings": "Varování za 24 h",
+    "securityEvents": "Bezpečnostní události za 24 h",
+    "failedRules": "Neúspěšná pravidla za 24 h"
   }
 }

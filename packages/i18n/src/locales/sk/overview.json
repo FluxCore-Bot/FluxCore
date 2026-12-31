@@ -1,6 +1,6 @@
 {
   "title": "Overview",
-  "subtitle": "Monitor your automation performance and activity at a glance.",
+  "subtitle": "Čo potrebuje pozornosť vášho tímu a ako sa darí automatizácii.",
   "stats": {
     "actionRules": "Action Rules",
     "activeNow": "Active Now",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Vyžaduje pozornosť",
+    "openTickets": "Otvorené tikety",
+    "pendingSuggestions": "Čakajúce návrhy",
+    "recentCases": "Prípady za 24 h",
+    "recentWarnings": "Varovania za 24 h",
+    "securityEvents": "Bezpečnostné udalosti za 24 h",
+    "failedRules": "Zlyhané pravidlá za 24 h"
   }
 }

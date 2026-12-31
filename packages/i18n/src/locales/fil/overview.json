@@ -1,6 +1,6 @@
 {
   "title": "Pangkalahatang-tanaw",
-  "subtitle": "Subaybayan ang iyong performance ng automation at aktibidad sa isang tingin.",
+  "subtitle": "Kung ano ang kailangang pansinin ng iyong staff, at kung kumusta ang automation mo.",
   "stats": {
     "actionRules": "Mga Panuntunan ng Aksyon",
     "activeNow": "Aktibo Ngayon",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Kailangan ng pansin",
+    "openTickets": "Mga bukas na ticket",
+    "pendingSuggestions": "Mga naghihintay na mungkahi",
+    "recentCases": "Mga kaso sa 24h",
+    "recentWarnings": "Mga babala sa 24h",
+    "securityEvents": "Mga kaganapang pangseguridad sa 24h",
+    "failedRules": "Mga pumalyang panuntunan sa 24h"
   }
 }

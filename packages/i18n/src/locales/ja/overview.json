@@ -1,6 +1,6 @@
 {
   "title": "概要",
-  "subtitle": "自動化のパフォーマンスとアクティビティを一目で確認できます。",
+  "subtitle": "スタッフの対応が必要なことと、自動化の状況。",
   "stats": {
     "actionRules": "アクションルール",
     "activeNow": "現在アクティブ",
@@ -29,5 +29,14 @@
     "title": "実行トレンド",
     "success": "成功",
     "errors": "エラー"
+  },
+  "attention": {
+    "title": "対応が必要",
+    "openTickets": "未対応のチケット",
+    "pendingSuggestions": "保留中の提案",
+    "recentCases": "24時間のケース",
+    "recentWarnings": "24時間の警告",
+    "securityEvents": "24時間のセキュリティイベント",
+    "failedRules": "24時間に失敗したルール"
   }
 }

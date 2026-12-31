@@ -1,6 +1,6 @@
 {
   "title": "סקירה כללית",
-  "subtitle": "עקוב אחר ביצועי האוטומציה והפעילות במבט אחד.",
+  "subtitle": "מה דורש את תשומת לב הצוות, ואיך האוטומציה עובדת.",
   "stats": {
     "actionRules": "כללי פעולה",
     "activeNow": "פעילים כעת",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "דורש תשומת לב",
+    "openTickets": "פניות פתוחות",
+    "pendingSuggestions": "הצעות ממתינות",
+    "recentCases": "מקרים ב-24 שעות",
+    "recentWarnings": "אזהרות ב-24 שעות",
+    "securityEvents": "אירועי אבטחה ב-24 שעות",
+    "failedRules": "כללים שנכשלו ב-24 שעות"
   }
 }

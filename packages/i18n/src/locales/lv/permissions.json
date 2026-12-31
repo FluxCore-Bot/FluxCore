@@ -9,7 +9,9 @@
     "active": "Aktiva — administratori ir ierobezoti ar piesskiritajam atlaujam.",
     "inactive": "Neaktiva — visi administratori ar MANAGE_GUILD ir pilna piekluve.",
     "enabledToast": "Atlauju sistema iespejota",
-    "disabledToast": "Atlauju sistema atspejota — visiem administratoriem ir pilna piekluve"
+    "disabledToast": "Atlauju sistema atspejota — visiem administratoriem ir pilna piekluve",
+    "enableTitle": "Ieslēgt atļauju sistēmu?",
+    "enableDesc": "Visi, izņemot servera īpašnieku, varēs piekļūt tikai tam, ko atļauj viņu paneļa lomas. Cilvēki bez lomas zaudē piekļuvi, līdz to saņem."
   },
   "warning": {
     "disabled": "Atlauju sistema ir atspejota. Visi vadibas panela administratori paslaik var pieklut visam. Iespejojiet to augstaka, lai piemeerotu detalizetas atlaujas."

@@ -1,6 +1,6 @@
 {
   "title": "Ülevaade",
-  "subtitle": "Jälgi automatiseerimise jõudlust ja tegevust esmapilgul.",
+  "subtitle": "Mis vajab sinu meeskonna tähelepanu ja kuidas automaatikal läheb.",
   "stats": {
     "actionRules": "Toimingureeglid",
     "activeNow": "Praegu aktiivsed",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Vajab tähelepanu",
+    "openTickets": "Avatud piletid",
+    "pendingSuggestions": "Ootel ettepanekud",
+    "recentCases": "Juhtumid 24 h jooksul",
+    "recentWarnings": "Hoiatused 24 h jooksul",
+    "securityEvents": "Turvasündmused 24 h jooksul",
+    "failedRules": "Ebaõnnestunud reeglid 24 h jooksul"
   }
 }

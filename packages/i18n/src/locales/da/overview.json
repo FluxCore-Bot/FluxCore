@@ -1,6 +1,6 @@
 {
   "title": "Oversigt",
-  "subtitle": "Overvåg din automatiseringsydelse og aktivitet med et blik.",
+  "subtitle": "Hvad dit team skal se på, og hvordan din automatisering klarer sig.",
   "stats": {
     "actionRules": "Handlingsregler",
     "activeNow": "Aktive nu",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Kræver opmærksomhed",
+    "openTickets": "Åbne sager",
+    "pendingSuggestions": "Ventende forslag",
+    "recentCases": "Sager på 24 t",
+    "recentWarnings": "Advarsler på 24 t",
+    "securityEvents": "Sikkerhedshændelser på 24 t",
+    "failedRules": "Fejlede regler på 24 t"
   }
 }

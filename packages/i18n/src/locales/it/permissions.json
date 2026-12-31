@@ -9,7 +9,9 @@
     "active": "Attivo — gli amministratori sono limitati ai permessi assegnati.",
     "inactive": "Inattivo — tutti gli amministratori con MANAGE_GUILD hanno accesso completo.",
     "enabledToast": "Sistema di permessi attivato",
-    "disabledToast": "Sistema di permessi disattivato — tutti gli amministratori hanno accesso completo"
+    "disabledToast": "Sistema di permessi disattivato — tutti gli amministratori hanno accesso completo",
+    "enableTitle": "Attivare il sistema dei permessi?",
+    "enableDesc": "Tutti tranne il proprietario del server potranno raggiungere solo ciò che i loro ruoli della dashboard consentono. Chi non ha un ruolo perde l'accesso finché non ne riceve uno."
   },
   "warning": {
     "disabled": "Il sistema di permessi e disattivato. Tutti gli amministratori del pannello hanno attualmente accesso completo. Attivalo sopra per applicare permessi granulari."

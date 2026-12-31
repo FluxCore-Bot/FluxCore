@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "Agora em beta publica",
-    "tagline": "The Obsidian Engine",
     "titleLine1": "O framework",
     "titleLine2": "tudo-em-um para bots Discord",
-    "subtitle": "Implemente uma presenca profissional no Discord em minutos. Modular, auto-hospedado e criado para comunidades exigentes."
+    "subtitle": "Moderação, tickets, níveis, automatização e mais. Um só bot e um só painel para todo o seu servidor."
   },
   "cta": {
     "addToServer": "Adicionar ao servidor",
@@ -12,14 +10,10 @@
     "exploreFeatures": "Explorar funcionalidades"
   },
   "stats": {
-    "servers": "Servidores",
-    "latency": "Latencia",
-    "uptime": "Disponibilidade",
     "modules": "Modulos",
-    "serversValue": "1.000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99,9%",
-    "modulesValue": "10+"
+    "languages": "Idiomas",
+    "triggers": "Acionadores de automatização",
+    "actions": "Ações de automatização"
   },
   "features": {
     "label": "Funcionalidades",
@@ -27,32 +21,60 @@
     "subtitle": "Um kit de ferramentas modular concebido para comunidades que exigem fiabilidade, flexibilidade e controlo.",
     "automation": {
       "title": "Regras de automatizacao",
-      "description": "Crie workflows complexos baseados em eventos sem codigo. Gatilhos se-isto-entao-aquilo com 23 tipos de eventos e 10 tipos de acoes."
+      "description": "Crie workflows complexos baseados em eventos sem codigo. Gatilhos se-isto-entao-aquilo com {{triggers}} tipos de eventos e {{actions}} tipos de acoes."
     },
     "tempVoice": {
       "title": "TempVoice",
       "description": "Gestao dinamica de canais de voz. Criacao automatica com modelos de nomes personalizados, permissoes e limpeza."
     },
+    "moderation": {
+      "title": "Moderacao",
+      "description": "Consulte e gira os casos de moderacao, configure as definicoes de punicoes."
+    },
+    "warnings": {
+      "title": "Avisos",
+      "description": "Acompanhe e gira os avisos dos membros com escalamento automatico."
+    },
+    "tickets": {
+      "title": "Sistema de tickets",
+      "description": "Crie paineis de tickets de suporte e gira os tickets abertos a partir do painel."
+    },
+    "security": {
+      "title": "Seguranca",
+      "description": "Configure a protecao anti-raid e as definicoes de seguranca do servidor."
+    },
     "logs": {
-      "title": "Registos de atividade",
-      "description": "Registo de auditoria completo de cada execucao de automatizacao. Pesquise, filtre e depure as suas regras com registos detalhados."
+      "title": "Registos",
+      "description": "Monitorize as execuções de regras e o registo de eventos."
     },
-    "webhooks": {
-      "title": "Webhooks e API",
-      "description": "Envie dados para servicos externos com webhooks HTTP. Cabecalhos personalizados, modelos de corpo e interpolacao de variaveis."
+    "welcome": {
+      "title": "Boas-vindas e despedida",
+      "description": "Configure mensagens de boas-vindas e despedida, imagens e cargos automaticos."
     },
-    "dashboard": {
-      "title": "Painel em tempo real",
-      "description": "Gira tudo a partir de um painel web elegante. Analiticas, configuracao e monitorizacao num so lugar."
+    "roles": {
+      "title": "Paineis de cargos",
+      "description": "Crie paineis de cargos autoatribuiveis usando botoes, menus suspensos ou reacoes."
+    },
+    "leveling": {
+      "title": "Sistema de niveis",
+      "description": "Configure o ganho de XP, anuncios de subida de nivel, recompensas de cargos e multiplicadores."
+    },
+    "giveaways": {
+      "title": "Sorteios",
+      "description": "Realize sorteios com duracao, requisitos de participacao e selecao de vencedores personalizaveis."
+    },
+    "permissions": {
+      "title": "Cargos e permissoes",
+      "description": "Controle quem pode aceder e gerir cada modulo do painel."
     }
   },
   "ctaSection": {
     "title": "Pronto para melhorar a sua comunidade?",
-    "subtitle": "Comece em minutos sem qualquer configuracao. Auto-hospedado, codigo aberto e totalmente gratuito."
+    "subtitle": "Adicione o bot, inicie sessão com o Discord e escolha o que ativar."
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "\u00a9 {{year}} FluxCore Technologies. Todos os direitos reservados.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "Documentacao",
       "support": "Suporte",

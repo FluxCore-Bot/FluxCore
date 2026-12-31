@@ -1,6 +1,6 @@
 {
   "title": "Uebersicht",
-  "subtitle": "Ueberwachen Sie Ihre Automatisierungsleistung und Aktivitaet auf einen Blick.",
+  "subtitle": "Was Ihr Team beachten sollte und wie Ihre Automatisierung läuft.",
   "stats": {
     "actionRules": "Aktionsregeln",
     "activeNow": "Aktuell aktiv",
@@ -29,5 +29,14 @@
     "title": "Ausführungstrend",
     "success": "Erfolg",
     "errors": "Fehler"
+  },
+  "attention": {
+    "title": "Braucht Aufmerksamkeit",
+    "openTickets": "Offene Tickets",
+    "pendingSuggestions": "Offene Vorschläge",
+    "recentCases": "Fälle in 24 Std.",
+    "recentWarnings": "Verwarnungen in 24 Std.",
+    "securityEvents": "Sicherheitsereignisse in 24 Std.",
+    "failedRules": "Fehlgeschlagene Regeln in 24 Std."
   }
 }

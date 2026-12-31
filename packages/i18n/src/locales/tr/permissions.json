@@ -9,7 +9,9 @@
     "active": "Aktif — yöneticiler atanmış izinleriyle sınırlıdır.",
     "inactive": "Pasif — MANAGE_GUILD iznine sahip tüm yöneticilerin tam erişimi vardır.",
     "enabledToast": "İzin sistemi etkinleştirildi",
-    "disabledToast": "İzin sistemi devre dışı bırakıldı — tüm yöneticilerin tam erişimi var"
+    "disabledToast": "İzin sistemi devre dışı bırakıldı — tüm yöneticilerin tam erişimi var",
+    "enableTitle": "İzin sistemi açılsın mı?",
+    "enableDesc": "Sunucu sahibi dışında herkes yalnızca panel rollerinin izin verdiği yerlere ulaşabilir. Rolü olmayanlar bir rol alana kadar erişimini kaybeder."
   },
   "warning": {
     "disabled": "İzin sistemi devre dışı. Tüm kontrol paneli yöneticilerinin şu anda tam erişimi var. Ayrıntılı izinleri uygulamak için yukarıdan etkinleştirin."

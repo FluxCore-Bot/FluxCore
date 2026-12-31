@@ -9,7 +9,9 @@
     "active": "Aktif — pentadbir dihadkan kepada kebenaran yang ditetapkan.",
     "inactive": "Tidak Aktif — semua pentadbir dengan MANAGE_GUILD mempunyai akses penuh.",
     "enabledToast": "Sistem kebenaran diaktifkan",
-    "disabledToast": "Sistem kebenaran dinyahaktifkan — semua pentadbir mempunyai akses penuh"
+    "disabledToast": "Sistem kebenaran dinyahaktifkan — semua pentadbir mempunyai akses penuh",
+    "enableTitle": "Hidupkan sistem kebenaran?",
+    "enableDesc": "Semua orang kecuali pemilik pelayan hanya boleh mencapai apa yang dibenarkan oleh peranan papan pemuka mereka. Mereka tanpa peranan hilang akses sehingga mendapatnya."
   },
   "warning": {
     "disabled": "Sistem kebenaran dinyahaktifkan. Semua pentadbir dashboard kini mempunyai akses penuh. Aktifkan di atas untuk menguatkuasakan kebenaran granular."

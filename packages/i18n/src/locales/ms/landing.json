@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "Kini dalam Beta Awam",
-    "tagline": "The Obsidian Engine",
     "titleLine1": "Bot Discord",
     "titleLine2": "Framework Semua-dalam-Satu",
-    "subtitle": "Terapkan kehadiran Discord bertaraf profesional dalam beberapa minit. Modular, self-hosted, dan dibina untuk komuniti yang menuntut lebih."
+    "subtitle": "Moderasi, tiket, tahap, automasi dan banyak lagi. Satu bot dan satu papan pemuka untuk seluruh pelayan anda."
   },
   "cta": {
     "addToServer": "Tambah ke Pelayan",
@@ -12,14 +10,10 @@
     "exploreFeatures": "Terokai Ciri"
   },
   "stats": {
-    "servers": "Pelayan",
-    "latency": "Kependaman",
-    "uptime": "Uptime",
     "modules": "Modul",
-    "serversValue": "1,000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99.9%",
-    "modulesValue": "10+"
+    "languages": "Bahasa",
+    "triggers": "Pencetus automasi",
+    "actions": "Tindakan automasi"
   },
   "features": {
     "label": "Keupayaan",
@@ -27,32 +21,60 @@
     "subtitle": "Toolkit modular yang direka untuk komuniti yang menuntut kebolehpercayaan, fleksibiliti, dan kawalan.",
     "automation": {
       "title": "Peraturan Automasi",
-      "description": "Cipta aliran kerja berasaskan peristiwa yang kompleks tanpa kod. Pencetus jika-ini-maka-itu dengan 23 jenis peristiwa dan 10 jenis tindakan."
+      "description": "Cipta aliran kerja berasaskan peristiwa yang kompleks tanpa kod. Pencetus jika-ini-maka-itu dengan {{triggers}} jenis peristiwa dan {{actions}} jenis tindakan."
     },
     "tempVoice": {
       "title": "TempVoice",
       "description": "Pengurusan saluran suara dinamik. Penciptaan automatik dengan templat penamaan tersuai, kebenaran, dan pembersihan."
     },
+    "moderation": {
+      "title": "Moderasi",
+      "description": "Lihat dan urus kes moderasi, konfigurasikan tetapan hukuman."
+    },
+    "warnings": {
+      "title": "Amaran",
+      "description": "Jejak dan urus amaran ahli dengan eskalasi automatik."
+    },
+    "tickets": {
+      "title": "Sistem Tiket",
+      "description": "Cipta panel tiket sokongan dan urus tiket yang terbuka dari dashboard."
+    },
+    "security": {
+      "title": "Keselamatan",
+      "description": "Konfigurasikan perlindungan anti-raid dan tetapan keselamatan pelayan."
+    },
     "logs": {
-      "title": "Log Aktiviti",
-      "description": "Rekod audit penuh bagi setiap pelaksanaan automasi. Cari, tapis, dan nyahpepijat peraturan anda dengan log terperinci."
+      "title": "Log",
+      "description": "Pantau pelaksanaan peraturan dan log peristiwa."
     },
-    "webhooks": {
-      "title": "Webhook & API",
-      "description": "Hantar data ke perkhidmatan luaran dengan webhook HTTP. Pengepala tersuai, templat badan, dan interpolasi pemboleh ubah."
+    "welcome": {
+      "title": "Selamat Datang & Selamat Tinggal",
+      "description": "Konfigurasikan mesej selamat datang dan selamat tinggal, imej, dan peranan automatik."
     },
-    "dashboard": {
-      "title": "Dashboard Masa Nyata",
-      "description": "Urus semua daripada dashboard web yang elegan. Analitik, konfigurasi, dan pemantauan dalam satu tempat."
+    "roles": {
+      "title": "Panel Peranan",
+      "description": "Cipta panel peranan yang boleh dipilih sendiri menggunakan butang, dropdown, atau reaksi."
+    },
+    "leveling": {
+      "title": "Sistem Leveling",
+      "description": "Konfigurasikan perolehan XP, pengumuman naik tahap, ganjaran peranan, dan pengganda."
+    },
+    "giveaways": {
+      "title": "Giveaway",
+      "description": "Jalankan giveaway dengan tempoh, syarat penyertaan, dan pemilihan pemenang yang boleh dikustomisasi."
+    },
+    "permissions": {
+      "title": "Peranan & Kebenaran",
+      "description": "Kawal siapa yang boleh mengakses dan menguruskan setiap modul dashboard."
     }
   },
   "ctaSection": {
     "title": "Bersedia untuk meningkatkan komuniti anda?",
-    "subtitle": "Mulakan dalam beberapa minit tanpa konfigurasi. Self-hosted, sumber terbuka, dan percuma sepenuhnya."
+    "subtitle": "Tambah bot, log masuk dengan Discord dan pilih apa yang mahu dihidupkan."
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "© {{year}} FluxCore Technologies. Hak cipta terpelihara.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "Dokumentasi",
       "support": "Sokongan",

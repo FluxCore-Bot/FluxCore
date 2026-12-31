@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "Nyt avoimessa betassa",
-    "tagline": "The Obsidian Engine",
     "titleLine1": "Kaikki yhdessä",
     "titleLine2": "Discord Bot -kehys",
-    "subtitle": "Ota käyttöön ammattimainen Discord-läsnäolo minuuteissa. Modulaarinen, itse ylläpidetty ja rakennettu yhteisöille, jotka vaativat enemmän."
+    "subtitle": "Moderointi, tiketit, tasot, automaatio ja paljon muuta. Yksi botti ja yksi hallintapaneeli koko palvelimellesi."
   },
   "cta": {
     "addToServer": "Lisää palvelimelle",
@@ -12,14 +10,10 @@
     "exploreFeatures": "Tutustu ominaisuuksiin"
   },
   "stats": {
-    "servers": "Palvelimet",
-    "latency": "Viive",
-    "uptime": "Käyttöaika",
     "modules": "Moduulit",
-    "serversValue": "1 000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99,9%",
-    "modulesValue": "10+"
+    "languages": "Kielet",
+    "triggers": "Automaation laukaisimet",
+    "actions": "Automaation toiminnot"
   },
   "features": {
     "label": "Ominaisuudet",
@@ -27,32 +21,60 @@
     "subtitle": "Modulaarinen työkalupakki, joka on suunniteltu yhteisöille, jotka vaativat luotettavuutta, joustavuutta ja hallintaa.",
     "automation": {
       "title": "Automaatiosäännöt",
-      "description": "Luo monimutkaisia tapahtumapohjaisia työnkulkuja ilman koodia. Jos-tämä-niin-tuo-laukaisimet 23 tapahtumatyypillä ja 10 toimintotyypillä."
+      "description": "Luo monimutkaisia tapahtumapohjaisia työnkulkuja ilman koodia. Jos-tämä-niin-tuo-laukaisimet {{triggers}} tapahtumatyypillä ja {{actions}} toimintotyypillä."
     },
     "tempVoice": {
       "title": "TempVoice",
       "description": "Dynaaminen äänikanavien hallinta. Automaattinen luonti mukautetuilla nimimalleilla, oikeuksilla ja siivouksella."
     },
+    "moderation": {
+      "title": "Moderointi",
+      "description": "Tarkastele ja hallitse moderointitapauksia, määritä rangaistusasetukset."
+    },
+    "warnings": {
+      "title": "Varoitukset",
+      "description": "Seuraa ja hallitse jäsenten varoituksia automaattisella eskaloinnilla."
+    },
+    "tickets": {
+      "title": "Tikettijärjestelmä",
+      "description": "Luo tukitikettipaneeleita ja hallitse avoimia tikettejä hallintapaneelista."
+    },
+    "security": {
+      "title": "Turvallisuus",
+      "description": "Määritä hyökkäyksenestojärjestelmä ja palvelimen turvallisuusasetukset."
+    },
     "logs": {
-      "title": "Toimintalokit",
-      "description": "Täydellinen tarkastusloki jokaisesta automaatioajosta. Hae, suodata ja virheenjäljitä sääntöjäsi yksityiskohtaisilla lokeilla."
+      "title": "Lokit",
+      "description": "Seuraa sääntöjen suorituksia ja tapahtumakirjauksia."
     },
-    "webhooks": {
-      "title": "Webhookit ja API",
-      "description": "Lähetä tietoja ulkoisiin palveluihin HTTP-webhookeilla. Mukautetut otsikot, runkomallit ja muuttujainterpolointi."
+    "welcome": {
+      "title": "Tervetuloa ja hyvästit",
+      "description": "Määritä tervetulo- ja hyvästelyviestit, kuvat ja autoroolit."
     },
-    "dashboard": {
-      "title": "Reaaliaikainen hallintapaneeli",
-      "description": "Hallitse kaikkea tyylikkäästä verkkopaneelista. Analytiikka, konfigurointi ja valvonta yhdessä paikassa."
+    "roles": {
+      "title": "Roolipaneelit",
+      "description": "Luo itsemääritettäviä roolipaneeleita painikkeilla, pudotusvalikoilla tai reaktioilla."
+    },
+    "leveling": {
+      "title": "Tasojärjestelmä",
+      "description": "Määritä XP:n ansainta, tasonousuilmoitukset, roolipalkinnot ja kertoimet."
+    },
+    "giveaways": {
+      "title": "Arvonnat",
+      "description": "Järjestä arvontoja mukautettavalla kestolla, osallistumisvaatimuksilla ja voittajavalinnalla."
+    },
+    "permissions": {
+      "title": "Roolit ja oikeudet",
+      "description": "Hallitse kuka voi käyttää ja hallita kutakin hallintapaneelimoduulia."
     }
   },
   "ctaSection": {
     "title": "Valmis päivittämään yhteisösi?",
-    "subtitle": "Aloita minuuteissa ilman konfigurointia. Itse ylläpidetty, avoimen lähdekoodin ja täysin ilmainen."
+    "subtitle": "Lisää botti, kirjaudu Discordilla ja valitse, mitä otat käyttöön."
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "\u00a9 {{year}} FluxCore Technologies. Kaikki oikeudet pidätetään.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "Dokumentaatio",
       "support": "Tuki",

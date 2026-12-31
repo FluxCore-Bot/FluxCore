@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "Sada u javnoj beti",
-    "tagline": "The Obsidian Engine",
     "titleLine1": "Sve-u-jednom",
     "titleLine2": "Discord bot okvir",
-    "subtitle": "Pokrenite profesionalnu Discord prisutnost u nekoliko minuta. Modularno, samohostirano i stvoreno za zajednice koje zahtijevaju vise."
+    "subtitle": "Moderiranje, tiketi, razine, automatizacija i više. Jedan bot i jedna nadzorna ploča za cijeli vaš poslužitelj."
   },
   "cta": {
     "addToServer": "Dodaj na posluzitelj",
@@ -12,14 +10,10 @@
     "exploreFeatures": "Istrazite mogucnosti"
   },
   "stats": {
-    "servers": "Posluzitelji",
-    "latency": "Latencija",
-    "uptime": "Dostupnost",
     "modules": "Moduli",
-    "serversValue": "1.000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99,9%",
-    "modulesValue": "10+"
+    "languages": "Jezici",
+    "triggers": "Okidači automatizacije",
+    "actions": "Radnje automatizacije"
   },
   "features": {
     "label": "Mogucnosti",
@@ -27,32 +21,60 @@
     "subtitle": "Modularni alat dizajniran za zajednice koje zahtijevaju pouzdanost, fleksibilnost i kontrolu.",
     "automation": {
       "title": "Pravila automatizacije",
-      "description": "Stvorite slozene radne tokove temeljene na dogadajima bez koda. Okidaci tipa ako-ovo-onda-to s 23 vrste dogadaja i 10 vrsta radnji."
+      "description": "Stvorite slozene radne tokove temeljene na dogadajima bez koda. Okidaci tipa ako-ovo-onda-to s {{triggers}} vrste dogadaja i {{actions}} vrsta radnji."
     },
     "tempVoice": {
       "title": "TempVoice",
       "description": "Dinamicko upravljanje glasovnim kanalima. Automatsko stvaranje s prilagodenim predloscima naziva, dozvolama i ciscenjem."
     },
+    "moderation": {
+      "title": "Moderacija",
+      "description": "Pregledajte i upravljajte moderacijskim slucajevima, konfigurirajte postavke kazni."
+    },
+    "warnings": {
+      "title": "Upozorenja",
+      "description": "Pratite i upravljajte upozorenjima clanova s automatskom eskalacijom."
+    },
+    "tickets": {
+      "title": "Sustav tiketa",
+      "description": "Stvorite panele za tikete podrske i upravljajte otvorenim tiketima s nadzorne ploce."
+    },
+    "security": {
+      "title": "Sigurnost",
+      "description": "Konfigurirajte zastitu od napada i sigurnosne postavke posluzitelja."
+    },
     "logs": {
-      "title": "Zapisi aktivnosti",
-      "description": "Potpuna revizijska staza svakog izvrsenja automatizacije. Pretrazujte, filtrirajte i otklanjajte pogreske pravila s detaljnim zapisima."
+      "title": "Zapisi",
+      "description": "Pratite izvršenja pravila i zapisivanje događaja."
     },
-    "webhooks": {
-      "title": "Webhookovi i API",
-      "description": "Saljite podatke vanjskim uslugama putem HTTP webhookova. Prilagodena zaglavlja, predlosci tijela i interpolacija varijabli."
+    "welcome": {
+      "title": "Dobrodoslica i oprostaj",
+      "description": "Konfigurirajte poruke dobrodoslice i oprostaja, slike i automatske uloge."
     },
-    "dashboard": {
-      "title": "Nadzorna ploca u stvarnom vremenu",
-      "description": "Upravljajte svime s elegantne web nadzorne ploce. Analitika, konfiguracija i pracenje na jednom mjestu."
+    "roles": {
+      "title": "Paneli uloga",
+      "description": "Stvorite panele za samododjeljivanje uloga pomocu gumba, padajucih izbornika ili reakcija."
+    },
+    "leveling": {
+      "title": "Sustav napredovanja",
+      "description": "Konfigurirajte zaradu XP-a, obavijesti o napredovanju, nagrade uloga i mnozitelje."
+    },
+    "giveaways": {
+      "title": "Nagradne igre",
+      "description": "Pokrenite nagradne igre s prilagodljivim trajanjem, uvjetima za sudjelovanje i odabirom pobjednika."
+    },
+    "permissions": {
+      "title": "Uloge i dozvole",
+      "description": "Kontrolirajte tko moze pristupiti i upravljati svakim modulom nadzorne ploce."
     }
   },
   "ctaSection": {
     "title": "Spremni za nadogradnju vase zajednice?",
-    "subtitle": "Zapocnite u nekoliko minuta bez konfiguracije. Samohostirano, otvorenog koda i potpuno besplatno."
+    "subtitle": "Dodajte bota, prijavite se putem Discorda i odaberite što uključiti."
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "(c) {{year}} FluxCore Technologies. Sva prava pridrzana.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "Dokumentacija",
       "support": "Podrska",

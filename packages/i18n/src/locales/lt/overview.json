@@ -1,6 +1,6 @@
 {
   "title": "Apzvalga",
-  "subtitle": "Stebkite automatizavimo veikla ir rezultatus is pirmo zvalgsnio.",
+  "subtitle": "Kam reikia jūsų komandos dėmesio ir kaip sekasi automatizavimui.",
   "stats": {
     "actionRules": "Veiksmu taisykles",
     "activeNow": "Dabar aktyvios",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Reikia dėmesio",
+    "openTickets": "Atviros užklausos",
+    "pendingSuggestions": "Laukiantys pasiūlymai",
+    "recentCases": "Atvejai per 24 val.",
+    "recentWarnings": "Įspėjimai per 24 val.",
+    "securityEvents": "Saugumo įvykiai per 24 val.",
+    "failedRules": "Nepavykusios taisyklės per 24 val."
   }
 }

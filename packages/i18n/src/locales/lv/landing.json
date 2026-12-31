@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "Tagad publiskaja beta",
-    "tagline": "The Obsidian Engine",
     "titleLine1": "Viss vienaa",
     "titleLine2": "Discord botu ietvars",
-    "subtitle": "Izvietojiet profesionalu Discord klaatbuutni dazaas minutees. Modulars, pashostets un veidots kopienam, kas prasa vairak."
+    "subtitle": "Moderēšana, pieteikumi, līmeņi, automatizācija un vēl vairāk. Viens bots un viens panelis visam jūsu serverim."
   },
   "cta": {
     "addToServer": "Pievienot serverim",
@@ -12,14 +10,10 @@
     "exploreFeatures": "Izpetit iespejas"
   },
   "stats": {
-    "servers": "Serveri",
-    "latency": "Latence",
-    "uptime": "Darblaiks",
     "modules": "Moduli",
-    "serversValue": "1 000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99,9%",
-    "modulesValue": "10+"
+    "languages": "Valodas",
+    "triggers": "Automatizācijas trigeri",
+    "actions": "Automatizācijas darbības"
   },
   "features": {
     "label": "Iespejas",
@@ -27,32 +21,60 @@
     "subtitle": "Modulars riku komplekts, veidots kopienam, kas prasa uzticamibu, elastibu un kontroli.",
     "automation": {
       "title": "Automatizacijas noteikumi",
-      "description": "Izveidojiet sarezgitas notikumos balstitas darbu pllusmas bez koda. Ja-si-tad-ta trigeri ar 23 notikumu tipiem un 10 darbibu tipiem."
+      "description": "Izveidojiet sarezgitas notikumos balstitas darbu pllusmas bez koda. Ja-si-tad-ta trigeri ar {{triggers}} notikumu tipiem un {{actions}} darbibu tipiem."
     },
     "tempVoice": {
       "title": "TempVoice",
       "description": "Dinamiska balss kanalu parvaldiba. Automatiska izveide ar pielgotam nosaukumu veidnem, atlaujaam un tirisanu."
     },
+    "moderation": {
+      "title": "Moderacija",
+      "description": "Parskatiet un parvaldiet moderacijas gadijumus, konfigurejiet sodu iestatijumus."
+    },
+    "warnings": {
+      "title": "Bridinajumi",
+      "description": "Sekojiet un parvaldiet dalibnieku bridinajumus ar automatisku eskalaciju."
+    },
+    "tickets": {
+      "title": "Bilesu sistema",
+      "description": "Izveidojiet atbalsta bilesu panelus un parvaldiet atvertas biletes no vadibas panela."
+    },
+    "security": {
+      "title": "Drosiba",
+      "description": "Konfigurejiet aizsardzibu pret uzbrukumiem un servera drosibas iestatijumus."
+    },
     "logs": {
-      "title": "Aktivitates zurnals",
-      "description": "Pilna audita izsekosana katram automatizacijas izpildijumam. Mekllejiet, filtrejiet un atkludojiet noteikumus ar detalizeetiem zurnaliem."
+      "title": "Žurnāls",
+      "description": "Pārraugiet noteikumu izpildi un notikumu reģistrāciju."
     },
-    "webhooks": {
-      "title": "Webhuki un API",
-      "description": "Sutiet datus arejiem pakalpojumiem ar HTTP webhuciem. Pieelagotas galvenes, kermenya veidnes un mainigo interpolacija."
+    "welcome": {
+      "title": "Sveiciens un atvadas",
+      "description": "Konfigurejiet sveicinasanas un atvadu zinojumus, attealus un automatiskas lomas."
     },
-    "dashboard": {
-      "title": "Reaallaika vadibas panelis",
-      "description": "Parvaldiet visu no eleganta tiimekla vadibas panela. Analitika, konfiguracija un uzraudziba vienaa vietaa."
+    "roles": {
+      "title": "Lomu paneli",
+      "description": "Izveidojiet pasobligtas lomu panelus, izmantojot pogas, nolaizamos sarakstus vai reakcijas."
+    },
+    "leveling": {
+      "title": "Limenu sistema",
+      "description": "Konfigurejiet XP pelnesanu, limena paaugstinasanas pazinojumus, lomu atliidzibas un reizinataajus."
+    },
+    "giveaways": {
+      "title": "Izlozes",
+      "description": "Riekojiet izlozes ar pielgojiamu ilgumu, dalibas prasibam un uzvaretraja izveeli."
+    },
+    "permissions": {
+      "title": "Lomas un atlaujas",
+      "description": "Kontrolejiet, kas var piekluut un parvalddit katru vadibas panela moduli."
     }
   },
   "ctaSection": {
     "title": "Gatavi uzlabot savu kopienu?",
-    "subtitle": "Saaciet dazaas minutees bez konfiguracijas. Pashostets, atvertaa koda un pilnibi bez maksas."
+    "subtitle": "Pievienojiet botu, pierakstieties ar Discord un izvēlieties, ko ieslēgt."
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "(c) {{year}} FluxCore Technologies. Visas tiesibas aizsargatas.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "Dokumentacija",
       "support": "Atbalsts",

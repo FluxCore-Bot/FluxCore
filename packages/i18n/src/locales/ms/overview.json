@@ -1,6 +1,6 @@
 {
   "title": "Gambaran Keseluruhan",
-  "subtitle": "Pantau prestasi automasi dan aktiviti anda sepintas lalu.",
+  "subtitle": "Perkara yang memerlukan perhatian staf anda, dan prestasi automasi anda.",
   "stats": {
     "actionRules": "Peraturan Tindakan",
     "activeNow": "Aktif Sekarang",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Perlu perhatian",
+    "openTickets": "Tiket terbuka",
+    "pendingSuggestions": "Cadangan belum selesai",
+    "recentCases": "Kes dalam 24 jam",
+    "recentWarnings": "Amaran dalam 24 jam",
+    "securityEvents": "Peristiwa keselamatan dalam 24 jam",
+    "failedRules": "Peraturan gagal dalam 24 jam"
   }
 }

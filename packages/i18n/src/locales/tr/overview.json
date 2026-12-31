@@ -1,6 +1,6 @@
 {
   "title": "Genel Bakış",
-  "subtitle": "Otomasyon performansınızı ve etkinliğinizi bir bakışta izleyin.",
+  "subtitle": "Ekibinizin ilgilenmesi gerekenler ve otomasyonunuzun durumu.",
   "stats": {
     "actionRules": "Eylem Kuralları",
     "activeNow": "Şu An Aktif",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "İlgi bekliyor",
+    "openTickets": "Açık talepler",
+    "pendingSuggestions": "Bekleyen öneriler",
+    "recentCases": "24 saatteki vakalar",
+    "recentWarnings": "24 saatteki uyarılar",
+    "securityEvents": "24 saatteki güvenlik olayları",
+    "failedRules": "24 saatte başarısız kurallar"
   }
 }

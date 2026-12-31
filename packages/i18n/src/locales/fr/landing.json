@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "Maintenant en beta publique",
-    "tagline": "The Obsidian Engine",
     "titleLine1": "Le framework",
     "titleLine2": "Discord bot tout-en-un",
-    "subtitle": "Deployez une presence Discord professionnelle en quelques minutes. Modulaire, auto-heberge et concu pour les communautes exigeantes."
+    "subtitle": "Modération, tickets, niveaux, automatisation et plus encore. Un seul bot et un seul tableau de bord pour tout votre serveur."
   },
   "cta": {
     "addToServer": "Ajouter au serveur",
@@ -12,14 +10,10 @@
     "exploreFeatures": "Decouvrir les fonctionnalites"
   },
   "stats": {
-    "servers": "Serveurs",
-    "latency": "Latence",
-    "uptime": "Disponibilite",
     "modules": "Modules",
-    "serversValue": "1 000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99,9%",
-    "modulesValue": "10+"
+    "languages": "Langues",
+    "triggers": "Déclencheurs d'automatisation",
+    "actions": "Actions d'automatisation"
   },
   "features": {
     "label": "Fonctionnalites",
@@ -27,32 +21,60 @@
     "subtitle": "Une boite a outils modulaire concue pour les communautes qui exigent fiabilite, flexibilite et controle.",
     "automation": {
       "title": "Regles d'automatisation",
-      "description": "Creez des workflows complexes bases sur les evenements sans coder. Des declencheurs si-ceci-alors-cela avec 23 types d'evenements et 10 types d'actions."
+      "description": "Creez des workflows complexes bases sur les evenements sans coder. Des declencheurs si-ceci-alors-cela avec {{triggers}} types d'evenements et {{actions}} types d'actions."
     },
     "tempVoice": {
       "title": "TempVoice",
       "description": "Gestion dynamique des salons vocaux. Creation automatique avec modeles de noms personnalises, permissions et nettoyage."
     },
+    "moderation": {
+      "title": "Moderation",
+      "description": "Consultez et gerez les cas de moderation, configurez les parametres de sanctions."
+    },
+    "warnings": {
+      "title": "Avertissements",
+      "description": "Suivez et gerez les avertissements des membres avec escalade automatique."
+    },
+    "tickets": {
+      "title": "Systeme de tickets",
+      "description": "Creez des panneaux de tickets de support et gerez les tickets ouverts depuis le tableau de bord."
+    },
+    "security": {
+      "title": "Securite",
+      "description": "Configurez la protection anti-raid et les parametres de securite du serveur."
+    },
     "logs": {
-      "title": "Journaux d'activite",
-      "description": "Piste d'audit complete de chaque execution d'automatisation. Recherchez, filtrez et deboguez vos regles avec des journaux detailles."
+      "title": "Journaux",
+      "description": "Surveillez les exécutions de règles et la journalisation des événements."
     },
-    "webhooks": {
-      "title": "Webhooks et API",
-      "description": "Envoyez des donnees a des services externes via des webhooks HTTP. En-tetes personnalises, modeles de corps et interpolation de variables."
+    "welcome": {
+      "title": "Bienvenue et adieu",
+      "description": "Configurez les messages de bienvenue et d'adieu, les images et les roles automatiques."
     },
-    "dashboard": {
-      "title": "Tableau de bord en temps reel",
-      "description": "Gerez tout depuis un tableau de bord web elegant. Analytique, configuration et surveillance en un seul endroit."
+    "roles": {
+      "title": "Panneaux de roles",
+      "description": "Creez des panneaux de roles auto-assignables avec des boutons, des menus deroulants ou des reactions."
+    },
+    "leveling": {
+      "title": "Systeme de niveaux",
+      "description": "Configurez le gain d'XP, les annonces de montee de niveau, les recompenses de roles et les multiplicateurs."
+    },
+    "giveaways": {
+      "title": "Concours",
+      "description": "Organisez des concours avec une duree, des conditions de participation et une selection de gagnants personnalisables."
+    },
+    "permissions": {
+      "title": "Roles et permissions",
+      "description": "Controlez qui peut acceder et gerer chaque module du tableau de bord."
     }
   },
   "ctaSection": {
     "title": "Pret a ameliorer votre communaute ?",
-    "subtitle": "Commencez en quelques minutes sans aucune configuration. Auto-heberge, open source et entierement gratuit."
+    "subtitle": "Ajoutez le bot, connectez-vous avec Discord et choisissez ce que vous voulez activer."
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "\u00a9 {{year}} FluxCore Technologies. Tous droits reserves.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "Documentation",
       "support": "Support",

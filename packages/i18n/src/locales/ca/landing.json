@@ -1,10 +1,8 @@
 {
   "hero": {
-    "badge": "Ara en Beta Publica",
-    "tagline": "The Obsidian Engine",
     "titleLine1": "El marc de bot",
     "titleLine2": "de Discord tot en un",
-    "subtitle": "Desplega una presencia professional a Discord en minuts. Modular, autoallotjat i dissenyat per a comunitats que exigeixen mes."
+    "subtitle": "Moderació, tiquets, nivells, automatització i més. Un sol bot i un sol tauler per a tot el servidor."
   },
   "cta": {
     "addToServer": "Afegir al servidor",
@@ -12,14 +10,10 @@
     "exploreFeatures": "Explorar funcionalitats"
   },
   "stats": {
-    "servers": "Servidors",
-    "latency": "Latencia",
-    "uptime": "Temps actiu",
     "modules": "Moduls",
-    "serversValue": "1,000+",
-    "latencyValue": "<50ms",
-    "uptimeValue": "99.9%",
-    "modulesValue": "10+"
+    "languages": "Idiomes",
+    "triggers": "Activadors d'automatització",
+    "actions": "Accions d'automatització"
   },
   "features": {
     "label": "Capacitats",
@@ -27,32 +21,60 @@
     "subtitle": "Un conjunt d'eines modular dissenyat per a comunitats que exigeixen fiabilitat, flexibilitat i control.",
     "automation": {
       "title": "Regles d'automatització",
-      "description": "Crea fluxos de treball complexos basats en esdeveniments sense codi. Activadors si-aixo-llavors-allo amb 23 tipus d'esdeveniments i 10 tipus d'accions."
+      "description": "Crea fluxos de treball complexos basats en esdeveniments sense codi. Activadors si-aixo-llavors-allo amb {{triggers}} tipus d'esdeveniments i {{actions}} tipus d'accions."
     },
     "tempVoice": {
       "title": "TempVoice",
       "description": "Gestió dinamica de canals de veu. Creació automatica amb plantilles de noms personalitzats, permisos i neteja."
     },
+    "moderation": {
+      "title": "Moderació",
+      "description": "Visualitza i gestiona els casos de moderació, configura els ajustos de sancions."
+    },
+    "warnings": {
+      "title": "Advertencies",
+      "description": "Segueix i gestiona les advertencies dels membres amb escalat automatic."
+    },
+    "tickets": {
+      "title": "Sistema de tiquets",
+      "description": "Crea panells de tiquets de suport i gestiona els tiquets oberts des del panell de control."
+    },
+    "security": {
+      "title": "Seguretat",
+      "description": "Configura la protecció anti-raid i els ajustos de seguretat del servidor."
+    },
     "logs": {
-      "title": "Registres d'activitat",
-      "description": "Rastre d'auditoria complet de cada execució d'automatització. Cerca, filtra i depura les teves regles amb registres detallats."
+      "title": "Registres",
+      "description": "Monitora les execucions de regles i el registre d'esdeveniments."
     },
-    "webhooks": {
-      "title": "Webhooks i API",
-      "description": "Envia dades a serveis externs amb webhooks HTTP. Capcaleres personalitzades, plantilles de cos i interpolació de variables."
+    "welcome": {
+      "title": "Benvinguda i comiat",
+      "description": "Configura missatges de benvinguda i comiat, imatges i rols automatics."
     },
-    "dashboard": {
-      "title": "Panell de control en temps real",
-      "description": "Gestiona-ho tot des d'un elegant panell de control web. Analitiques, configuració i monitoratge en un sol lloc."
+    "roles": {
+      "title": "Panells de rols",
+      "description": "Crea panells de rols autoassignables amb botons, desplegables o reaccions."
+    },
+    "leveling": {
+      "title": "Sistema de nivells",
+      "description": "Configura l'obtenció d'XP, anuncis de pujada de nivell, recompenses de rols i multiplicadors."
+    },
+    "giveaways": {
+      "title": "Sortejos",
+      "description": "Organitza sortejos amb durada, requisits de participació i selecció de guanyadors personalitzables."
+    },
+    "permissions": {
+      "title": "Rols i permisos",
+      "description": "Controla qui pot accedir i gestionar cada modul del panell de control."
     }
   },
   "ctaSection": {
     "title": "Preparat per millorar la teva comunitat?",
-    "subtitle": "Comenca en minuts amb zero configuració. Autoallotjat, codi obert i completament gratuit."
+    "subtitle": "Afegeix el bot, inicia la sessió amb Discord i tria què vols activar."
   },
   "footer": {
     "brand": "FluxCore",
-    "copyright": "\u00a9 {{year}} FluxCore Technologies. Tots els drets reservats.",
+    "copyright": "© {{year}} FluxCore",
     "links": {
       "documentation": "Documentació",
       "support": "Suport",

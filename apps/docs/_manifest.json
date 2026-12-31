@@ -1,6 +1,6 @@
 {
-  "generatedFromCommit": "84ecdcb28499799ffe52fae5cf579d161a796953",
-  "generatedAt": "2026-12-31T13:56:47.301Z",
+  "generatedFromCommit": "d9d918c0b8dbe41f64c62b87680882d3837555fd",
+  "generatedAt": "2026-12-31T14:03:17.253Z",
   "features": [
     {
       "id": "antiraid",
@@ -218,7 +218,7 @@
       "evidence": {
         "system": null,
         "botFeature": null,
-        "serverFeature": null,
+        "serverFeature": "apps/dashboard/src/server/features/overview",
         "clientRoute": "/guild/$guildId/overview",
         "commands": [],
         "spec": null
@@ -1983,6 +1983,10 @@
     {
       "id": "moderation",
       "dir": "apps/dashboard/src/server/features/moderation"
+    },
+    {
+      "id": "overview",
+      "dir": "apps/dashboard/src/server/features/overview"
     },
     {
       "id": "permissions",

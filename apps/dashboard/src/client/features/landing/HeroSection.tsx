@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { facts } from "./facts";
 import { Icon } from "../../shared/components/Icon";
 import { useBotInfo } from "../../shared/hooks/useBotInfo";
 
@@ -14,17 +15,6 @@ export function HeroSection() {
       </div>
 
       <div className="relative z-10 mx-auto max-w-4xl text-center">
-        {/* Badge */}
-        <div className="mb-8 inline-flex items-center gap-2 rounded-full bg-surface-low px-4 py-2 glass-edge">
-          <span className="relative flex h-2 w-2">
-            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-75" />
-            <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
-          </span>
-          <span className="section-label text-accent">
-            {t("hero.badge")}
-          </span>
-        </div>
-
         {/* Headline */}
         <h1 className="mb-6 text-5xl font-extrabold leading-[1.1] tracking-tighter text-text md:text-7xl">
           {t("hero.titleLine1")}
@@ -70,13 +60,13 @@ export function HeroSection() {
           {t("cta.exploreFeatures")}
         </a>
 
-        {/* Stats strip */}
+        {/* What it does, in numbers anyone can check */}
         <div className="mt-12 grid grid-cols-2 gap-6 text-text-tertiary sm:mt-16 sm:flex sm:flex-wrap sm:items-center sm:justify-center sm:gap-8 md:gap-12">
           {[
-            { value: t("stats.serversValue"), label: t("stats.servers") },
-            { value: t("stats.latencyValue"), label: t("stats.latency") },
-            { value: t("stats.uptimeValue"), label: t("stats.uptime") },
-            { value: t("stats.modulesValue"), label: t("stats.modules") },
+            { value: facts.modules, label: t("stats.modules") },
+            { value: facts.languages, label: t("stats.languages") },
+            { value: facts.triggers, label: t("stats.triggers") },
+            { value: facts.actions, label: t("stats.actions") },
           ].map((stat) => (
             <div key={stat.label} className="text-center">
               <p className="font-mono text-xl font-bold text-text-secondary sm:text-2xl">{stat.value}</p>

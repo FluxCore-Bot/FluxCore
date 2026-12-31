@@ -1,6 +1,6 @@
 {
   "title": "Огляд",
-  "subtitle": "Відстежуйте продуктивність та активність автоматизації.",
+  "subtitle": "Що потребує уваги вашої команди і як працює автоматизація.",
   "stats": {
     "actionRules": "Правила дій",
     "activeNow": "Активних зараз",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Потребує уваги",
+    "openTickets": "Відкриті тікети",
+    "pendingSuggestions": "Пропозиції в очікуванні",
+    "recentCases": "Випадки за 24 год",
+    "recentWarnings": "Попередження за 24 год",
+    "securityEvents": "Події безпеки за 24 год",
+    "failedRules": "Збої правил за 24 год"
   }
 }

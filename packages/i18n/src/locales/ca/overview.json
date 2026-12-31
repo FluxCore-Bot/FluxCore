@@ -1,6 +1,6 @@
 {
   "title": "Resum",
-  "subtitle": "Monitoritza el rendiment i l'activitat de l'automatització d'un cop d'ull.",
+  "subtitle": "Què necessita l'atenció del teu equip i com va l'automatització.",
   "stats": {
     "actionRules": "Regles d'accions",
     "activeNow": "Actives ara",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Requereix atenció",
+    "openTickets": "Tiquets oberts",
+    "pendingSuggestions": "Suggeriments pendents",
+    "recentCases": "Casos en 24 h",
+    "recentWarnings": "Advertiments en 24 h",
+    "securityEvents": "Esdeveniments de seguretat en 24 h",
+    "failedRules": "Regles fallides en 24 h"
   }
 }

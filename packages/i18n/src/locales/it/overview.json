@@ -1,6 +1,6 @@
 {
   "title": "Panoramica",
-  "subtitle": "Monitora le prestazioni e l'attivita della tua automazione a colpo d'occhio.",
+  "subtitle": "Cosa richiede l'attenzione del tuo staff e come va l'automazione.",
   "stats": {
     "actionRules": "Regole di azione",
     "activeNow": "Attive adesso",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Richiede attenzione",
+    "openTickets": "Ticket aperti",
+    "pendingSuggestions": "Suggerimenti in attesa",
+    "recentCases": "Casi in 24 ore",
+    "recentWarnings": "Avvertimenti in 24 ore",
+    "securityEvents": "Eventi di sicurezza in 24 ore",
+    "failedRules": "Regole fallite in 24 ore"
   }
 }

@@ -9,7 +9,9 @@
     "active": "Aktivt — administratörer är begränsade till sina tilldelade behörigheter.",
     "inactive": "Inaktivt — alla administratörer med MANAGE_GUILD har full åtkomst.",
     "enabledToast": "Behörighetssystem aktiverat",
-    "disabledToast": "Behörighetssystem inaktiverat — alla administratörer har full åtkomst"
+    "disabledToast": "Behörighetssystem inaktiverat — alla administratörer har full åtkomst",
+    "enableTitle": "Slå på behörighetssystemet?",
+    "enableDesc": "Alla utom serverägaren når bara det som deras roller i panelen tillåter. Personer utan roll förlorar åtkomsten tills de får en."
   },
   "warning": {
     "disabled": "Behörighetssystemet är inaktiverat. Alla kontrollpanelsadministratörer har för närvarande full åtkomst. Aktivera det ovan för att tillämpa granulära behörigheter."

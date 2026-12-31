@@ -9,7 +9,9 @@
     "active": "Aktivt — administratorer er begrenset til sine tildelte tillatelser.",
     "inactive": "Inaktivt — alle administratorer med MANAGE_GUILD har full tilgang.",
     "enabledToast": "Tillatelsessystem aktivert",
-    "disabledToast": "Tillatelsessystem deaktivert — alle administratorer har full tilgang"
+    "disabledToast": "Tillatelsessystem deaktivert — alle administratorer har full tilgang",
+    "enableTitle": "Slå på tillatelsessystemet?",
+    "enableDesc": "Alle unntatt servereieren når bare det dashbordrollene deres tillater. Folk uten rolle mister tilgangen til de får en."
   },
   "warning": {
     "disabled": "Tillatelsessystemet er deaktivert. Alle kontrollpaneladministratorer har for tiden full tilgang. Aktiver det ovenfor for å håndheve detaljerte tillatelser."

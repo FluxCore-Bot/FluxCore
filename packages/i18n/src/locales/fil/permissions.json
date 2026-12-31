@@ -9,7 +9,9 @@
     "active": "Aktibo — ang mga admin ay limitado sa kanilang mga itinalagang pahintulot.",
     "inactive": "Hindi Aktibo — lahat ng admin na may MANAGE_GUILD ay may buong access.",
     "enabledToast": "Sistema ng pahintulot ay pinagana",
-    "disabledToast": "Sistema ng pahintulot ay na-disable — lahat ng admin ay may buong access"
+    "disabledToast": "Sistema ng pahintulot ay na-disable — lahat ng admin ay may buong access",
+    "enableTitle": "Buksan ang sistema ng pahintulot?",
+    "enableDesc": "Lahat maliban sa may-ari ng server ay makakarating lang sa pinapayagan ng kanilang mga role sa dashboard. Mawawalan ng access ang mga walang role hanggang mabigyan sila."
   },
   "warning": {
     "disabled": "Ang sistema ng pahintulot ay naka-disable. Lahat ng admin ng dashboard ay kasalukuyang may buong access. I-enable ito sa itaas upang ipatupad ang mga granular na pahintulot."

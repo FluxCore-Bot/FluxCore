@@ -9,7 +9,9 @@
     "active": "Ativo — os administradores estao limitados as permissoes atribuidas.",
     "inactive": "Inativo — todos os administradores com MANAGE_GUILD tem acesso total.",
     "enabledToast": "Sistema de permissoes ativado",
-    "disabledToast": "Sistema de permissoes desativado — todos os administradores tem acesso total"
+    "disabledToast": "Sistema de permissoes desativado — todos os administradores tem acesso total",
+    "enableTitle": "Ativar o sistema de permissões?",
+    "enableDesc": "Todos exceto o dono do servidor só poderão aceder ao que os seus cargos do painel permitirem. Quem não tiver um cargo perde o acesso até receber um."
   },
   "warning": {
     "disabled": "O sistema de permissoes esta desativado. Todos os administradores do painel tem atualmente acesso total. Ative-o acima para aplicar permissoes granulares."

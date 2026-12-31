@@ -1,6 +1,6 @@
 {
   "title": "Oorsig",
-  "subtitle": "Monitor jou outomatiseringsprestasie en aktiwiteit met een oogopslag.",
+  "subtitle": "Wat jou span se aandag nodig het, en hoe jou outomatisering vaar.",
   "stats": {
     "actionRules": "Aksiereels",
     "activeNow": "Nou Aktief",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Het aandag nodig",
+    "openTickets": "Oop kaartjies",
+    "pendingSuggestions": "Voorstelle wat wag",
+    "recentCases": "Sake in 24 uur",
+    "recentWarnings": "Waarskuwings in 24 uur",
+    "securityEvents": "Sekuriteitsgebeure in 24 uur",
+    "failedRules": "Mislukte reëls in 24 uur"
   }
 }

@@ -1,17 +1,16 @@
 ---
 title: Overview
-description: The first page you land on for a server — four headline figures, two charts, and a feed of the most recent automation activity.
+description: The first page you land on for a server — what needs your staff's attention, followed by how your automation rules have been running.
 ---
 
 import ScreenshotPlaceholder from "@/components/ScreenshotPlaceholder";
 
-The Overview page is the dashboard's landing page for a server. It reports on
-one thing: how your automation rules have been running. The page is headed
-*Overview* with the subtitle *Monitor your automation performance and activity
-at a glance.*
+The Overview page is the dashboard's landing page for a server. It starts with
+**Needs attention**, a set of counts that each lead to the page where you can
+act on them, and continues with **Automation**, which reports how your
+automation rules have been running.
 
-Nothing on this page changes your server. Every figure, chart and row here is a
-reading of what your automation rules have already done.
+Nothing on this page changes your server.
 
 ## Prerequisites
 
@@ -27,7 +26,7 @@ reading of what your automation rules have already done.
 - **You need the Actions permission called View Analytics if the permission
   system is on.** On the **Permissions** page in the guild sidebar, the
   **Permission System** switch reads *Active — admins are restricted to their
-  assigned permissions* when it is on. While it is on, the figures on this page
+  assigned permissions* when it is on. While it is on, the automation figures
   are served to anyone whose granted permissions cover **View Analytics** in the
   **Actions** permission group — either that permission ticked on its own, or a
   broader grant that already covers it, such as the **Full Admin** preset (which
@@ -39,11 +38,12 @@ reading of what your automation rules have already done.
   roles they are assigned individually), or through a grant made to that member
   individually. While the switch is off, every admin has full access and this
   permission does not apply.
-- **Without a grant covering View Analytics, the page can't be read.** The
-  **Overview** sidebar entry is not gated on any permission, so it is listed for
-  everyone who can open the server, but the page reads
+- **Each part shows only what you may see.** A count under Needs attention is
+  left out unless you may open the page it comes from, and the Automation part
+  is left out without View Analytics. If nothing is left, the page reads
   *You don't have permission to view this.*
-- **There must be automation rules for the page to have anything to report.**
+- **There must be automation rules for the Automation part to have anything to
+  report.**
   On a server with no rules and no execution history, the counts read 0,
   Success Rate reads 100%, the Top Events chart reads *No event data yet*, and
   the activity feed reads *No activity recorded yet*.
@@ -54,6 +54,19 @@ reading of what your automation rules have already done.
 Choosing a server from the server list also opens Overview directly, so it is
 where you arrive after picking a server.
 
+## Needs attention
+
+| Count | What it covers |
+| --- | --- |
+| **Open tickets** | Tickets nobody has claimed yet. |
+| **Pending suggestions** | Suggestions without a decision. |
+| **Cases in 24h**, **Warnings in 24h** | Moderation cases and warnings from the last 24 hours. |
+| **Security events in 24h** | Raid, account-age, mass-deletion and lockdown events from the last 24 hours. |
+| **Failed rules in 24h** | Automation actions that failed in the last 24 hours. |
+
+While the server is locked down, *Lockdown Active* appears above the counts and
+leads to the Security page.
+
 ## Choosing the time range
 
 Two buttons sit under the four cards: **7d** and **30d**. **7d** is selected
@@ -61,7 +74,7 @@ when the page opens. The choice sets the window used by the Executions figure,
 the Success Rate figure, the Execution Trend chart and the Top Events chart.
 The two rule counts and the activity feed ignore it.
 
-Switching to a range you have not loaded yet replaces the page with loading
+Switching to a range you have not loaded yet replaces this part with loading
 placeholders until the new figures arrive. A small spinner appears beside the
 buttons while figures are being refreshed.
 

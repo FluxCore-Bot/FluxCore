@@ -3,6 +3,7 @@ import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
 import { useDiscardPrompt } from "../../../shared/hooks/useDiscardPrompt";
+import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
 import { LoadError } from "../../../shared/components/LoadError";
 import { PageHeader } from "../../../shared/components/PageHeader";
 import { PageSkeleton } from "../../../shared/ui/skeletons";
@@ -45,8 +46,10 @@ import {
 } from "../../../features/permissions/hooks/usePermissions";
 import type { DashboardRole } from "../../../shared/lib/schemas";
 import {
+  matchPermission,
   PERMISSION_REGISTRY,
   ROLE_PRESETS,
+  type PermissionModule,
 } from "@fluxcore/types";
 
 // ─── Main Page ───
@@ -68,6 +71,19 @@ export function PermissionsPage() {
     [roles, selectedRoleId],
   );
 
+  const [confirmEnable, setConfirmEnable] = useState(false);
+
+  function setRequirePermissions(next: boolean) {
+    updateSettings.mutate(
+      { requirePermissions: next },
+      {
+        onSuccess: () =>
+          toast.success(t(next ? "permissionSystem.enabledToast" : "permissionSystem.disabledToast")),
+        onError: (err) => toast.error(err.message),
+      },
+    );
+  }
+
   // Auto-select first role
   useEffect(() => {
     if (!selectedRoleId && roles?.length) {
@@ -80,6 +96,13 @@ export function PermissionsPage() {
   return (
     <div className="space-y-8">
       {prompt}
+      <ConfirmDialog
+        open={confirmEnable}
+        onOpenChange={setConfirmEnable}
+        title={t("permissionSystem.enableTitle")}
+        description={t("permissionSystem.enableDesc")}
+        onConfirm={() => setRequirePermissions(true)}
+      />
       <PageHeader
         title={t("title")}
         subtitle={t("subtitle")}
@@ -109,18 +132,9 @@ export function PermissionsPage() {
             checked={requirePermissions ?? false}
             disabled={!isOwner || requirePermissions === undefined || updateSettings.isPending}
             onCheckedChange={(checked) => {
-              updateSettings.mutate(
-                { requirePermissions: checked },
-                {
-                  onSuccess: () =>
-                    toast.success(
-                      checked
-                        ? t("permissionSystem.enabledToast")
-                        : t("permissionSystem.disabledToast"),
-                    ),
-                  onError: (err) => toast.error(err.message),
-                },
-              );
+              // Turning it on can lock people out, so that way asks first.
+              if (checked) setConfirmEnable(true);
+              else setRequirePermissions(false);
             }}
           />
         </CardContent>
@@ -280,31 +294,28 @@ function RoleEditor({
     });
   }
 
-  function togglePermission(key: string) {
-    setPermissions((prev) => {
-      const next = new Set(prev);
-      if (next.has(key)) next.delete(key);
-      else next.add(key);
-      return next;
-    });
+  const granted = (key: string) => matchPermission(permissions, key);
+
+  /**
+   * Taking one permission out of a grant such as "*" or "moderation.*" leaves
+   * every other permission it stood for, each on its own.
+   */
+  function without(keys: string[]): Set<string> {
+    const rest = PERMISSION_REGISTRY.flatMap((m) => m.permissions.map((p) => p.key)).filter(granted);
+    return new Set(rest.filter((key) => !keys.includes(key)));
   }
 
-  function toggleModuleWildcard(moduleKey: string) {
-    const wildcard = `${moduleKey}.*`;
-    setPermissions((prev) => {
-      const next = new Set(prev);
-      if (next.has(wildcard)) {
-        next.delete(wildcard);
-      } else {
-        // Remove individual permissions for this module, add wildcard
-        const modulePerms = PERMISSION_REGISTRY.find((m) => m.key === moduleKey);
-        if (modulePerms) {
-          for (const p of modulePerms.permissions) next.delete(p.key);
-        }
-        next.add(wildcard);
-      }
-      return next;
-    });
+  function togglePermission(key: string) {
+    setPermissions(granted(key) ? without([key]) : new Set([...permissions, key]));
+  }
+
+  function toggleModule(module: PermissionModule, allGranted: boolean) {
+    const keys = module.permissions.map((p) => p.key);
+    setPermissions(
+      allGranted
+        ? without(keys)
+        : new Set([...[...permissions].filter((key) => !keys.includes(key)), `${module.key}.*`]),
+    );
   }
 
   return (
@@ -360,24 +371,20 @@ function RoleEditor({
         <ScrollArea className="h-[400px] rounded-md border border-outline-variant/20 bg-surface-low p-4">
           <div className="space-y-6">
             {PERMISSION_REGISTRY.map((mod) => {
-              const wildcard = `${mod.key}.*`;
-              const hasWildcard = permissions.has(wildcard);
-              const allGranted =
-                hasWildcard ||
-                mod.permissions.every((p) => permissions.has(p.key));
+              const allGranted = mod.permissions.every((p) => granted(p.key));
 
               return (
                 <div key={mod.key}>
                   <div className="flex items-center gap-2">
                     <Checkbox
                       checked={allGranted}
-                      onCheckedChange={() => toggleModuleWildcard(mod.key)}
+                      onCheckedChange={() => toggleModule(mod, allGranted)}
                       aria-label={`${mod.label} — ${t("roleEditor.allBadge")}`}
                     />
                     <span className="font-label text-sm font-semibold">
                       {mod.label}
                     </span>
-                    {hasWildcard && (
+                    {allGranted && (
                       <Badge variant="secondary" className="text-xs">
                         {t("roleEditor.allBadge")}
                       </Badge>
@@ -385,15 +392,13 @@ function RoleEditor({
                   </div>
                   <div className="ms-6 mt-2 grid grid-cols-1 gap-1.5 sm:grid-cols-2">
                     {mod.permissions.map((perm) => {
-                      const checked = hasWildcard || permissions.has(perm.key);
                       return (
                         <label
                           key={perm.key}
                           className="flex cursor-pointer items-start gap-2 rounded px-2 py-1.5 text-sm hover:bg-surface-high/50"
                         >
                           <Checkbox
-                            checked={checked}
-                            disabled={hasWildcard}
+                            checked={granted(perm.key)}
                             onCheckedChange={() => togglePermission(perm.key)}
                             className="mt-0.5"
                             aria-label={`${role.name} — ${perm.label}`}

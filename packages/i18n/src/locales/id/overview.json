@@ -1,6 +1,6 @@
 {
   "title": "Ikhtisar",
-  "subtitle": "Pantau performa otomasi dan aktivitas Anda sekilas.",
+  "subtitle": "Apa yang perlu diperhatikan staf Anda, dan bagaimana kinerja otomatisasi.",
   "stats": {
     "actionRules": "Aturan Aksi",
     "activeNow": "Aktif Sekarang",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Perlu perhatian",
+    "openTickets": "Tiket terbuka",
+    "pendingSuggestions": "Saran tertunda",
+    "recentCases": "Kasus dalam 24 jam",
+    "recentWarnings": "Peringatan dalam 24 jam",
+    "securityEvents": "Kejadian keamanan dalam 24 jam",
+    "failedRules": "Aturan gagal dalam 24 jam"
   }
 }

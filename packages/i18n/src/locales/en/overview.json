@@ -1,6 +1,6 @@
 {
   "title": "Overview",
-  "subtitle": "Monitor your automation performance and activity at a glance.",
+  "subtitle": "What needs your staff's attention, and how your automation is doing.",
   "stats": {
     "actionRules": "Action Rules",
     "activeNow": "Active Now",
@@ -29,5 +29,14 @@
     "title": "Execution Trend",
     "success": "Success",
     "errors": "Errors"
+  },
+  "attention": {
+    "title": "Needs attention",
+    "openTickets": "Open tickets",
+    "pendingSuggestions": "Pending suggestions",
+    "recentCases": "Cases in 24h",
+    "recentWarnings": "Warnings in 24h",
+    "securityEvents": "Security events in 24h",
+    "failedRules": "Failed rules in 24h"
   }
 }
