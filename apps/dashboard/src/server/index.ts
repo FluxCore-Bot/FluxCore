@@ -115,6 +115,7 @@ export async function createApp(): Promise<FastifyInstance> {
               clientId: { type: "string" },
               inviteUrl: { type: "string" },
               latency: { type: ["number", "null"] },
+              docsUrl: { type: ["string", "null"] },
             },
           },
         },
@@ -135,6 +136,7 @@ export async function createApp(): Promise<FastifyInstance> {
       clientId: config.clientId,
       inviteUrl: `https://discord.com/oauth2/authorize?client_id=${config.clientId}&permissions=8&scope=bot%20applications.commands`,
       latency,
+      docsUrl: config.docsUrl ?? null,
     });
   });
 

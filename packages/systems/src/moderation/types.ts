@@ -1,7 +1,10 @@
 export type ModAction = "ban" | "tempban" | "kick" | "timeout" | "softban" | "warn" | "note";
 
 export interface ModCase {
+  /** Database key. Never show this: it is shared by every server. */
   id: number;
+  /** The case number staff see, counted per server. */
+  number: number;
   guildId: string;
   targetId: string;
   moderatorId: string;

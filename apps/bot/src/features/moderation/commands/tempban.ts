@@ -186,7 +186,7 @@ const command: Command = {
       moderatorId: interaction.user.id,
       reason,
       expiresAt: modCase.expiresAt,
-      reference: `Case #${modCase.id}`,
+      reference: `Case #${modCase.number}`,
     });
 
     await interaction.editReply({

@@ -22,8 +22,10 @@ import {
   type CaseSearch,
 } from "../../../features/moderation/lib/caseSearch";
 import { usePermissions } from "../../../features/permissions/hooks/usePermissions";
+import { Icon } from "../../../shared/components/Icon";
 import { PageHeader } from "../../../shared/components/PageHeader";
 import { StatsCard } from "../../../shared/components/StatsCard";
+import { useBotInfo } from "../../../shared/hooks/useBotInfo";
 import { useMembersByIds } from "../../../shared/hooks/useMembers";
 import { ApiError } from "../../../shared/lib/client";
 import type { ModCase } from "../../../shared/lib/schemas";
@@ -39,6 +41,7 @@ export function ModerationPage() {
   const { tab } = useSearch({ from: ROUTE });
   const navigate = useNavigate({ from: ROUTE });
   const { can } = usePermissions(guildId);
+  const { data: botInfo } = useBotInfo();
   const { data: stats, isError: statsFailed } = useModCaseStats(guildId);
 
   // A total we could not load is unknown, never zero.
@@ -47,7 +50,24 @@ export function ModerationPage() {
 
   return (
     <div className="space-y-8">
-      <PageHeader title={t("title")} subtitle={t("subtitle")} />
+      <PageHeader
+        title={t("title")}
+        subtitle={t("subtitle")}
+        actions={
+          botInfo?.docsUrl && (
+            <Button asChild variant="outline" size="sm" className="pointer-coarse:h-11">
+              <a
+                href={`${botInfo.docsUrl}/guide/features/moderation`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <Icon name="help" size={16} />
+                {t("landing:footer.links.documentation")}
+              </a>
+            </Button>
+          )
+        }
+      />
 
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
         <StatsCard label={t("stats.totalCases")} value={statValue(stats?.total)} icon={Shield} accent="primary" />
@@ -61,7 +81,7 @@ export function ModerationPage() {
           label={t("stats.last24h")}
           value={statValue(stats?.last24h)}
           icon={Activity}
-          accent="success"
+          accent="neutral"
         />
       </div>
 
@@ -74,9 +94,9 @@ export function ModerationPage() {
         }
       >
         {showTabs && (
-          <TabsList>
-            <TabsTrigger value="cases">{t("cases")}</TabsTrigger>
-            <TabsTrigger value="settings">{t("settings.title")}</TabsTrigger>
+          <TabsList className="pointer-coarse:h-12">
+            <TabsTrigger className="pointer-coarse:h-10" value="cases">{t("cases")}</TabsTrigger>
+            <TabsTrigger className="pointer-coarse:h-10" value="settings">{t("settings.title")}</TabsTrigger>
           </TabsList>
         )}
         <TabsContent value="cases" className={showTabs ? undefined : "mt-0"}>
@@ -140,7 +160,7 @@ function Cases({ guildId }: { guildId: string }) {
     void navigate({ search: (prev) => ({ order: prev.order, tab: prev.tab }) });
 
   /** What went wrong with one case, in words staff can act on. */
-  const reportFailure = (title: string, caseId: number, err: Error) => {
+  const reportFailure = (title: string, modCase: ModCase, err: Error) => {
     const status = err instanceof ApiError ? err.status : undefined;
     const why =
       status === 404
@@ -148,20 +168,20 @@ function Cases({ guildId }: { guildId: string }) {
         : status === 403
           ? t("problem.forbidden")
           : t("problem.retry");
-    toast.error(title, { description: `#${caseId}: ${why}` });
+    toast.error(title, { description: `#${modCase.number}: ${why}` });
   };
 
-  const handleDelete = (caseId: number) => {
-    deleteMutation.mutate(caseId, {
+  const handleDelete = (modCase: ModCase) => {
+    deleteMutation.mutate(modCase.id, {
       onSuccess: () => toast.success(t("toast.caseDeleted")),
       onError: (err) => {
         if (err instanceof ApiError && err.status === 409) {
-          toast.error(t("deleteDialog.blockedTitle", { id: caseId }), {
+          toast.error(t("deleteDialog.blockedTitle", { id: modCase.number }), {
             description: t("deleteDialog.blockedDesc"),
           });
           return;
         }
-        reportFailure(t("toast.deleteFailed"), caseId, err);
+        reportFailure(t("toast.deleteFailed"), modCase, err);
       },
     });
   };
@@ -172,7 +192,7 @@ function Cases({ guildId }: { guildId: string }) {
     } catch (err) {
       reportFailure(
         t("toast.updateFailed"),
-        modCase.id,
+        modCase,
         err instanceof Error ? err : new Error(String(err)),
       );
       return false;
@@ -235,7 +255,7 @@ function Cases({ guildId }: { guildId: string }) {
           <Button
             variant="outline"
             size="sm"
-            className="max-lg:h-11"
+            className="pointer-coarse:h-11"
             onClick={() => goTo(page - 1)}
             disabled={page <= 1}
           >
@@ -247,7 +267,7 @@ function Cases({ guildId }: { guildId: string }) {
           <Button
             variant="outline"
             size="sm"
-            className="max-lg:h-11"
+            className="pointer-coarse:h-11"
             onClick={() => goTo(page + 1)}
             disabled={page >= totalPages}
           >

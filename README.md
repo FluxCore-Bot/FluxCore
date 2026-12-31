@@ -309,6 +309,7 @@ docker compose --profile bot --profile tools up --build
 | `DASHBOARD_PORT` | No | `3000` | Fastify server port |
 | `DASHBOARD_CLIENT_SECRET` | If dashboard | — | Discord OAuth2 client secret |
 | `DASHBOARD_CALLBACK_URL` | If dashboard | — | OAuth2 callback URL |
+| `DOCS_URL` | No | — | Public address of the documentation site. When set, the dashboard links to its guides |
 | `DASHBOARD_SESSION_SECRET` | If dashboard | — | Session encryption secret |
 
 ### Infrastructure (production only)

@@ -1,4 +1,4 @@
-import { StrictMode, Suspense, lazy, type ComponentType } from "react";
+import { StrictMode, Suspense, lazy, type ComponentType, type ReactNode } from "react";
 import { createRoot } from "react-dom/client";
 import {
   createRouter,
@@ -26,11 +26,14 @@ import "./styles.css";
  * while the route chunk loads — the sidebar and top bar stay mounted.
  * Each call becomes a separate Vite chunk, keeping the initial bundle small.
  */
-function lazyPage(loader: () => Promise<{ default: ComponentType }>) {
+function lazyPage(
+  loader: () => Promise<{ default: ComponentType }>,
+  fallback: ReactNode = <PageSkeleton />,
+) {
   const LazyComponent = lazy(loader);
   return function LazyPage() {
     return (
-      <Suspense fallback={<PageSkeleton />}>
+      <Suspense fallback={fallback}>
         <LazyComponent />
       </Suspense>
     );
@@ -55,8 +58,9 @@ const LogsPage = lazyPage(() =>
 const WarningsPage = lazyPage(() =>
   import("./routes/guild/$guildId/warnings").then((m) => ({ default: m.WarningsPage })),
 );
-const ModerationPage = lazyPage(() =>
-  import("./routes/guild/$guildId/moderation").then((m) => ({ default: m.ModerationPage })),
+const ModerationPage = lazyPage(
+  () => import("./routes/guild/$guildId/moderation").then((m) => ({ default: m.ModerationPage })),
+  <PageSkeleton stats={3} tabCount={2} />,
 );
 const WelcomePage = lazyPage(() =>
   import("./routes/guild/$guildId/welcome").then((m) => ({ default: m.WelcomePage })),

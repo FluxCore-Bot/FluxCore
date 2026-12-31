@@ -23,10 +23,10 @@
     "moderator": "Moderator",
     "reason": "Grund",
     "date": "Datum",
-    "actions": "Aktionen",
     "noCases": "Keine Faelle gefunden.",
     "noReason": "Kein Grund",
-    "noCasesDesc": "Keine Moderationsfälle entsprechen deinen Filtern"
+    "noCasesDesc": "Keine Moderationsfälle entsprechen deinen Filtern",
+    "controls": "Fallaktionen"
   },
   "filter": {
     "allActions": "Alle Aktionen",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Einstellungen",
     "dmOnPunishment": "DM bei Bestrafung",
-    "dmOnPunishmentDesc": "Benutzern eine DM senden, wenn sie bestraft werden (Ban, Kick, Timeout).",
+    "dmOnPunishmentDesc": "Benutzern eine DM senden, wenn sie einen Ban, Tempban, Softban, Kick oder Timeout erhalten.",
     "modLogChannel": "Moderationslog-Kanal",
     "modLogChannelDesc": "Kanal, in dem Moderationsaktionen protokolliert werden.",
     "loadFailed": "Einstellungen konnten nicht geladen werden.",

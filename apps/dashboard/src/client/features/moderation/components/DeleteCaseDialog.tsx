@@ -19,7 +19,7 @@ interface DeleteCaseDialogProps {
   onClose: () => void;
   /** Takes focus after a deletion, when the button that opened this is gone. */
   returnFocusTo: RefObject<HTMLElement | null>;
-  onConfirm: (caseId: number) => void;
+  onConfirm: (modCase: ModCase) => void;
 }
 
 /**
@@ -63,7 +63,7 @@ export function DeleteCaseDialog({
           <>
             <DialogHeader>
               <DialogTitle>
-                {t(blocked ? "deleteDialog.blockedTitle" : "deleteDialog.title", { id: shown.id })}
+                {t(blocked ? "deleteDialog.blockedTitle" : "deleteDialog.title", { id: shown.number })}
               </DialogTitle>
               <DialogDescription>
                 {t(blocked ? "deleteDialog.blockedDesc" : "deleteDialog.irreversible")}
@@ -107,7 +107,7 @@ export function DeleteCaseDialog({
                     variant="destructive"
                     onClick={() => {
                       confirmed.current = true;
-                      onConfirm(shown.id);
+                      onConfirm(shown);
                       onClose();
                     }}
                   >

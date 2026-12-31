@@ -14,7 +14,7 @@ const FUTURE = "2026-06-13T12:00:00.000Z";
 function status(overrides: Partial<ModCase>) {
   return caseStatus(
     {
-      id: 1, guildId: "g", targetId: "t", moderatorId: "m", action: "tempban", reason: null,
+      id: 1, number: 1, guildId: "g", targetId: "t", moderatorId: "m", action: "tempban", reason: null,
       duration: null, expiresAt: FUTURE, active: true, createdAt: PAST, unbanFailedAt: null,
       edits: [],
       ...overrides,

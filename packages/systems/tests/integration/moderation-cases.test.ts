@@ -12,6 +12,7 @@ import {
   deleteModCase,
   getExpiredTempbans,
   getModCaseById,
+  getModCaseByNumber,
   getModCases,
   getModCaseStats,
   recordUnbanFailure,
@@ -30,6 +31,7 @@ describe("moderation cases", () => {
   beforeAll(() => setupTestDatabase());
   beforeEach(async () => {
     await getPrisma().modCase.deleteMany();
+    await getPrisma().modCaseCounter.deleteMany();
   });
   afterAll(() => teardownTestDatabase());
 
@@ -158,5 +160,27 @@ describe("moderation cases", () => {
     const weekend = { from: new Date("2026-12-26T00:00:00Z"), to: new Date("2026-12-28T00:00:00Z") };
     expect(await ids(weekend)).toEqual([other, saturday]);
     expect(await ids({ order: "asc" })).toEqual([friday, saturday, other, monday]);
+  });
+
+  it("numbers each server's cases from 1", async () => {
+    const numbers = [];
+    for (const guild of ["g1", "g1", "g2", "g1"]) numbers.push((await addCase("kick", guild)).number);
+    expect(numbers).toEqual([1, 2, 1, 3]);
+    expect((await getModCaseByNumber(1, "g2"))?.guildId).toBe("g2");
+    expect(await getModCaseByNumber(3, "g2")).toBeNull();
+  });
+
+  it("never gives two cases the same number, even at once", async () => {
+    const made = await Promise.all(Array.from({ length: 12 }, () => addCase("kick", "busy")));
+    expect(made.map((c) => c.number).sort((a, b) => a - b)).toEqual(
+      Array.from({ length: 12 }, (_, i) => i + 1),
+    );
+  });
+
+  it("does not reuse a deleted case's number", async () => {
+    await addCase("kick");
+    const last = await addCase("kick");
+    await deleteModCase(last.id, "g1");
+    expect((await addCase("kick")).number).toBe(3);
   });
 });

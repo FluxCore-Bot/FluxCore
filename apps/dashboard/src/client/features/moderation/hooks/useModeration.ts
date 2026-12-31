@@ -125,6 +125,7 @@ export function useModSettings(guildId: string) {
 
 export function useUpdateModSettings(guildId: string) {
   const queryClient = useQueryClient();
+  const queryKey = ["guilds", guildId, "mod-settings"];
   return useMutation({
     mutationFn: async (data: Partial<Omit<ModSettings, "guildId">>) => {
       return apiFetch<ModSettings>(
@@ -135,10 +136,16 @@ export function useUpdateModSettings(guildId: string) {
         },
       );
     },
-    onSuccess: () => {
-      queryClient.invalidateQueries({
-        queryKey: ["guilds", guildId, "mod-settings"],
-      });
+    // Show the change at once, and put it back if the server refuses.
+    onMutate: async (data) => {
+      await queryClient.cancelQueries({ queryKey });
+      const previous = queryClient.getQueryData<ModSettings>(queryKey);
+      if (previous) queryClient.setQueryData<ModSettings>(queryKey, { ...previous, ...data });
+      return { previous };
     },
+    onError: (_error, _data, context) => {
+      if (context?.previous) queryClient.setQueryData(queryKey, context.previous);
+    },
+    onSettled: () => queryClient.invalidateQueries({ queryKey }),
   });
 }

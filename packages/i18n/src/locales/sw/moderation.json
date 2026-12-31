@@ -23,10 +23,10 @@
     "moderator": "Msimamizi",
     "reason": "Sababu",
     "date": "Tarehe",
-    "actions": "Vitendo",
     "noCases": "Hakuna kesi zilizopatikana.",
     "noReason": "Hakuna sababu",
-    "noCasesDesc": "Hakuna kesi zinazolingana na vichujio vyako"
+    "noCasesDesc": "Hakuna kesi zinazolingana na vichujio vyako",
+    "controls": "Vidhibiti vya kesi"
   },
   "filter": {
     "allActions": "Vitendo Vyote",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Mipangilio",
     "dmOnPunishment": "DM kwa Adhabu",
-    "dmOnPunishmentDesc": "Tuma DM kwa watumiaji wanapoadhibiwa (kuzuia, kufukuza, kusimamishwa kwa muda).",
+    "dmOnPunishmentDesc": "Tuma DM kwa watumiaji wanapozuiwa, kuzuiwa kwa muda, kupewa softban, kufukuzwa au kuwekewa timeout.",
     "modLogChannel": "Chaneli ya Kumbukumbu za Usimamizi",
     "modLogChannelDesc": "Chaneli ambapo vitendo vya usimamizi vinarekodiwa.",
     "loadFailed": "Mipangilio haikuweza kupakiwa.",

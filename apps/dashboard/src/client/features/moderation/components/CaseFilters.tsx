@@ -43,7 +43,7 @@ export function CaseFilters({ guildId, search, onChange, onClear }: CaseFiltersP
         value={search.action ?? "all"}
         onValueChange={(value) => onChange({ action: ACTION_KEYS.find((key) => key === value) })}
       >
-        <SelectTrigger className="w-full sm:w-36" aria-label={`${t("table.action")}: ${actionLabel}`}>
+        <SelectTrigger className="w-full pointer-coarse:h-11 sm:w-36" aria-label={`${t("table.action")}: ${actionLabel}`}>
           <SelectValue />
         </SelectTrigger>
         <SelectContent>
@@ -68,7 +68,7 @@ export function CaseFilters({ guildId, search, onChange, onClear }: CaseFiltersP
         onChange={(to) => onChange({ to })}
       />
       {hasFilters(search) && (
-        <Button variant="ghost" onClick={onClear}>
+        <Button variant="ghost" className="pointer-coarse:h-11" onClick={onClear}>
           {t("filter.clear")}
         </Button>
       )}
@@ -98,7 +98,7 @@ function DateField({ label, value, min, max, onChange }: DateFieldProps) {
         min={min}
         max={max}
         onChange={(e) => onChange(e.target.value || undefined)}
-        className="w-auto min-w-0 flex-1 scheme-dark"
+        className="w-auto min-w-0 flex-1 scheme-dark pointer-coarse:h-11"
       />
     </div>
   );

@@ -23,10 +23,10 @@
     "moderator": "モデレーター",
     "reason": "理由",
     "date": "日付",
-    "actions": "操作",
     "noCases": "ケースが見つかりません。",
     "noReason": "理由なし",
-    "noCasesDesc": "フィルターに一致するモデレーションケースはありません"
+    "noCasesDesc": "フィルターに一致するモデレーションケースはありません",
+    "controls": "ケースの操作"
   },
   "filter": {
     "allActions": "すべてのアクション",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "設定",
     "dmOnPunishment": "処罰時にDM送信",
-    "dmOnPunishmentDesc": "処罰 (BAN、キック、タイムアウト) 時にユーザーにDMを送信します。",
+    "dmOnPunishmentDesc": "BAN、一時BAN、ソフトBAN、キック、タイムアウトの際にユーザーにDMを送信します。",
     "modLogChannel": "モデレーションログチャンネル",
     "modLogChannelDesc": "モデレーションアクションが記録されるチャンネル。",
     "loadFailed": "設定を読み込めませんでした。",

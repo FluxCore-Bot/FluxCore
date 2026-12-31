@@ -23,10 +23,10 @@
     "moderator": "Moderador",
     "reason": "Motivo",
     "date": "Data",
-    "actions": "Accións",
     "noCases": "Non se atoparon casos.",
     "noReason": "Sen motivo",
-    "noCasesDesc": "Ningún caso coincide cos teus filtros"
+    "noCasesDesc": "Ningún caso coincide cos teus filtros",
+    "controls": "Accións do caso"
   },
   "filter": {
     "allActions": "Todas as Accións",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Configuración",
     "dmOnPunishment": "DM ao Sancionar",
-    "dmOnPunishmentDesc": "Enviar un DM aos usuarios cando sexan sancionados (ban, expulsión, silencio).",
+    "dmOnPunishmentDesc": "Enviar unha MD aos usuarios cando reciben un ban, ban temporal, softban, expulsión ou timeout.",
     "modLogChannel": "Canal de Rexistro de Moderación",
     "modLogChannelDesc": "Canal onde se rexistran as accións de moderación.",
     "loadFailed": "Non se puido cargar a configuración.",

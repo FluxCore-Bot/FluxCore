@@ -23,10 +23,10 @@
     "moderator": "Moderator",
     "reason": "Årsag",
     "date": "Dato",
-    "actions": "Handlinger",
     "noCases": "Ingen sager fundet.",
     "noReason": "Ingen årsag",
-    "noCasesDesc": "Ingen sager matcher dine filtre"
+    "noCasesDesc": "Ingen sager matcher dine filtre",
+    "controls": "Sagshandlinger"
   },
   "filter": {
     "allActions": "Alle handlinger",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Indstillinger",
     "dmOnPunishment": "DM ved straf",
-    "dmOnPunishmentDesc": "Send en DM til brugere, når de straffes (udelukkelse, udsmidning, timeout).",
+    "dmOnPunishmentDesc": "Send en DM til brugere, når de bliver udelukket, midlertidigt udelukket, softbannet, smidt ud eller får timeout.",
     "modLogChannel": "Modereringslogkanal",
     "modLogChannelDesc": "Kanal, hvor modereringshandlinger logges.",
     "loadFailed": "Indstillingerne kunne ikke indlæses.",

@@ -81,12 +81,12 @@ export function CaseList({
       <Table>
         <TableHeader>
           <TableRow>
-            <TableHead className="px-5">{t("table.id")}</TableHead>
-            <TableHead className="px-3">{t("table.action")}</TableHead>
-            <TableHead className="px-3">{t("table.target")}</TableHead>
-            <TableHead className="px-3">{t("table.moderator")}</TableHead>
-            <TableHead className="px-3">{t("table.reason")}</TableHead>
-            <TableHead className="px-3" aria-sort={order === "asc" ? "ascending" : "descending"}>
+            <TableHead className="px-5 py-2.5">{t("table.id")}</TableHead>
+            <TableHead className="px-3 py-2.5">{t("table.action")}</TableHead>
+            <TableHead className="px-3 py-2.5">{t("table.target")}</TableHead>
+            <TableHead className="px-3 py-2.5">{t("table.moderator")}</TableHead>
+            <TableHead className="px-3 py-2.5">{t("table.reason")}</TableHead>
+            <TableHead className="px-3 py-2.5" aria-sort={order === "asc" ? "ascending" : "descending"}>
               <button
                 type="button"
                 onClick={() => onOrderChange(order === "asc" ? "desc" : "asc")}
@@ -100,7 +100,9 @@ export function CaseList({
                 />
               </button>
             </TableHead>
-            {row.canManage && <TableHead className="px-3">{t("table.actions")}</TableHead>}
+            {row.canManage && <TableHead className="px-3 py-2.5">
+                <span className="sr-only">{t("table.controls")}</span>
+              </TableHead>}
           </TableRow>
         </TableHeader>
         <TableBody>

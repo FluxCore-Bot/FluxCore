@@ -23,10 +23,10 @@
     "moderator": "Moderaattori",
     "reason": "Syy",
     "date": "Päivämäärä",
-    "actions": "Toiminnot",
     "noCases": "Tapauksia ei löytynyt.",
     "noReason": "Ei syytä",
-    "noCasesDesc": "Mikään tapaus ei vastaa suodattimia"
+    "noCasesDesc": "Mikään tapaus ei vastaa suodattimia",
+    "controls": "Tapauksen toiminnot"
   },
   "filter": {
     "allActions": "Kaikki toiminnot",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Asetukset",
     "dmOnPunishment": "DM rangaistuksesta",
-    "dmOnPunishmentDesc": "Lähetä DM käyttäjille kun heitä rangaistaan (esto, potkut, aikakatkaisu).",
+    "dmOnPunishmentDesc": "Lähetä käyttäjille yksityisviesti, kun he saavat eston, väliaikaisen eston, softbanin, potkut tai jäähyn.",
     "modLogChannel": "Moderointilokikanava",
     "modLogChannelDesc": "Kanava, johon moderointitoiminnot kirjataan.",
     "loadFailed": "Asetuksia ei voitu ladata.",

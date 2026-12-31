@@ -23,10 +23,10 @@
     "moderator": "Moderator",
     "reason": "Reason",
     "date": "Date",
-    "actions": "Actions",
     "noCases": "No cases found.",
     "noReason": "No reason",
-    "noCasesDesc": "Egyetlen ügy sem felel meg a szűrőknek"
+    "noCasesDesc": "Egyetlen ügy sem felel meg a szűrőknek",
+    "controls": "Ügyműveletek"
   },
   "filter": {
     "allActions": "All Actions",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Settings",
     "dmOnPunishment": "DM on Punishment",
-    "dmOnPunishmentDesc": "Send a DM to users when they are punished (ban, kick, timeout).",
+    "dmOnPunishmentDesc": "Privát üzenet küldése a felhasználóknak, ha kitiltást, ideiglenes kitiltást, softbant, kirúgást vagy időkorlátozást kapnak.",
     "modLogChannel": "Mod Log Channel",
     "modLogChannelDesc": "Channel where moderation actions are logged.",
     "loadFailed": "A beállításokat nem sikerült betölteni.",

@@ -105,7 +105,7 @@ FluxCore is a modular Discord bot framework with an integrated admin dashboard. 
 | Category | Variables | Example |
 |----------|-----------|---------|
 | Discord | `DISCORD_TOKEN`, `DISCORD_CLIENT_ID`, `DISCORD_GUILD_ID` | Auth + deployment |
-| Dashboard | `DASHBOARD_PORT`, `DASHBOARD_CLIENT_SECRET`, `DASHBOARD_SESSION_SECRET`, `DASHBOARD_CALLBACK_URL`, `DASHBOARD_PUBLIC_URL` | OAuth, sessions, CSRF |
+| Dashboard | `DASHBOARD_PORT`, `DASHBOARD_CLIENT_SECRET`, `DASHBOARD_SESSION_SECRET`, `DASHBOARD_CALLBACK_URL`, `DASHBOARD_PUBLIC_URL`, `DOCS_URL` | OAuth, sessions, CSRF |
 | Bot Sync | `BOT_SYNC_PORT`, `BOT_SYNC_SECRET`, `BOT_SYNC_URL` | Dashboard→bot cache invalidation |
 | Database | `DATABASE_USER`, `DATABASE_PASSWORD`, `DATABASE_HOST`, `DATABASE_PORT`, `DATABASE_NAME` | PostgreSQL connection |
 | General | `LOG_LEVEL`, `NODE_ENV` | Runtime behavior |

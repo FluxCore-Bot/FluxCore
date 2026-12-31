@@ -26,7 +26,7 @@ vi.mock("@fluxcore/utils", async (importOriginal) => {
 
 // Mock moderation persistence + DM so the command doesn't hit the real PrismaClient
 const mockGetModSettings = vi.fn().mockResolvedValue({ dmOnPunishment: false });
-const mockCreateModCase = vi.fn().mockResolvedValue({ id: 1, caseNumber: 1 });
+const mockCreateModCase = vi.fn().mockResolvedValue({ id: 900, number: 1 });
 const mockDmOnPunishment = vi.fn().mockResolvedValue(undefined);
 vi.mock("@fluxcore/systems/moderation/persistence", () => ({
   getModSettings: (...args: unknown[]) => mockGetModSettings(...args),
@@ -95,7 +95,7 @@ describe("kick command", () => {
     expect(interaction.editReply).toHaveBeenCalled();
     expect(mockPostToModLog).toHaveBeenCalledWith(
       interaction.guild,
-      expect.objectContaining({ action: "kick", targetId: target.id, reference: expect.stringContaining("Case #") }),
+      expect.objectContaining({ action: "kick", targetId: target.id, reference: "Case #1" }),
     );
   });
 

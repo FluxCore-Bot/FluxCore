@@ -1,16 +1,20 @@
 import { describe, it, expect, vi } from "vitest";
 import type { ModCase } from "@fluxcore/systems/moderation/types";
 
-vi.mock("@fluxcore/utils", () => ({ errorEmbed: vi.fn(), checkPermissions: vi.fn() }));
-vi.mock("@fluxcore/systems/moderation/persistence", () => ({ getModCaseById: vi.fn() }));
+vi.mock("@fluxcore/utils", () => ({ errorEmbed: vi.fn(), checkPermissions: () => mocks.checkPermissions() }));
+const mocks = vi.hoisted(() => ({ getModCaseByNumber: vi.fn(), checkPermissions: vi.fn() }));
+vi.mock("@fluxcore/systems/moderation/persistence", () => ({
+  getModCaseByNumber: mocks.getModCaseByNumber,
+}));
 
-import { buildCaseEmbed } from "../../../../src/features/moderation/commands/case.js";
+import command, { buildCaseEmbed } from "../../../../src/features/moderation/commands/case.js";
 
 const RETRY_AT = new Date("2026-06-01T12:05:00.000Z");
 
 function makeCase(overrides: Partial<ModCase> = {}): ModCase {
   return {
-    id: 7,
+    id: 9001,
+    number: 7,
     guildId: "g1",
     targetId: "u1",
     moderatorId: "m1",
@@ -57,5 +61,19 @@ describe("/case embed", () => {
 
   it("drops the warning once a later attempt lifted the ban", () => {
     expect(unbanField(makeCase({ active: false, unbanAttempts: 2, unbanError: "down" }))).toBeUndefined();
+  });
+});
+
+describe("/case lookup", () => {
+  it("finds a case by the server's own number, and never shows the database id", async () => {
+    mocks.checkPermissions.mockResolvedValue(true);
+    mocks.getModCaseByNumber.mockResolvedValue(makeCase());
+    const reply = vi.fn();
+    const interaction = { guildId: "g1", options: { getInteger: () => 7 }, reply };
+    await command.execute(interaction as never);
+    expect(mocks.getModCaseByNumber).toHaveBeenCalledWith(7, "g1");
+    const shown = JSON.stringify(reply.mock.calls[0]);
+    expect(shown).toContain("Case #7");
+    expect(shown).not.toContain("9001");
   });
 });

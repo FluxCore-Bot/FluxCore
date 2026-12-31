@@ -17,7 +17,7 @@ import { getModCases } from "@fluxcore/systems/moderation/persistence";
 import { CASES_PER_PAGE } from "@fluxcore/systems/moderation/constants";
 
 function buildCasesEmbed(
-  cases: { id: number; action: string; reason: string | null; createdAt: Date }[],
+  cases: { number: number; action: string; reason: string | null; createdAt: Date }[],
   total: number,
   page: number,
   targetId: string,
@@ -25,7 +25,7 @@ function buildCasesEmbed(
   const totalPages = Math.ceil(total / CASES_PER_PAGE);
   const lines = cases.map(
     (c) =>
-      `**#${c.id}** \`${c.action}\` — ${c.reason ?? "No reason"} (<t:${Math.floor(c.createdAt.getTime() / 1000)}:R>)`,
+      `**#${c.number}** \`${c.action}\` — ${c.reason ?? "No reason"} (<t:${Math.floor(c.createdAt.getTime() / 1000)}:R>)`,
   );
 
   return new EmbedBuilder()

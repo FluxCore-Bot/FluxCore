@@ -23,10 +23,10 @@
     "moderator": "管理員",
     "reason": "原因",
     "date": "日期",
-    "actions": "操作",
     "noCases": "找不到案例。",
     "noReason": "無原因",
-    "noCasesDesc": "沒有符合篩選條件的案例"
+    "noCasesDesc": "沒有符合篩選條件的案例",
+    "controls": "案例操作"
   },
   "filter": {
     "allActions": "所有操作",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "設定",
     "dmOnPunishment": "處罰時傳送私訊",
-    "dmOnPunishmentDesc": "處罰（封鎖、踢出、禁言）時向使用者傳送私訊。",
+    "dmOnPunishmentDesc": "當使用者被封鎖、臨時封鎖、軟封鎖、踢出或禁言時，傳送私訊給他們。",
     "modLogChannel": "管理日誌頻道",
     "modLogChannelDesc": "記錄管理操作的頻道。",
     "loadFailed": "無法載入設定。",

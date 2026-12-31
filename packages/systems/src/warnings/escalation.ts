@@ -88,7 +88,7 @@ async function recordEscalation(
       moderatorId,
       reason,
       expiresAt: modCase.expiresAt,
-      reference: `Case #${modCase.id}`,
+      reference: `Case #${modCase.number}`,
     });
   } catch (error) {
     logger.error(

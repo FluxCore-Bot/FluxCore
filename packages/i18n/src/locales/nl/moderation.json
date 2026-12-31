@@ -23,10 +23,10 @@
     "moderator": "Moderator",
     "reason": "Reden",
     "date": "Datum",
-    "actions": "Acties",
     "noCases": "Geen zaken gevonden.",
     "noReason": "Geen reden",
-    "noCasesDesc": "Geen zaken komen overeen met je filters"
+    "noCasesDesc": "Geen zaken komen overeen met je filters",
+    "controls": "Zaakacties"
   },
   "filter": {
     "allActions": "Alle acties",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Instellingen",
     "dmOnPunishment": "DM bij straf",
-    "dmOnPunishmentDesc": "Stuur een DM naar gebruikers wanneer ze worden gestraft (verbanning, verwijdering, time-out).",
+    "dmOnPunishmentDesc": "Stuur gebruikers een DM wanneer ze een ban, tijdelijke ban, softban, kick of timeout krijgen.",
     "modLogChannel": "Moderatielogkanaal",
     "modLogChannelDesc": "Kanaal waar moderatieacties worden geregistreerd.",
     "loadFailed": "Instellingen konden niet worden geladen.",

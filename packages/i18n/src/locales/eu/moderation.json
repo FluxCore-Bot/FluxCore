@@ -23,10 +23,10 @@
     "moderator": "Moderatzailea",
     "reason": "Arrazoia",
     "date": "Data",
-    "actions": "Ekintzak",
     "noCases": "Ez da kasurik aurkitu.",
     "noReason": "Arrazoirik ez",
-    "noCasesDesc": "Ez dago zure iragazkiekin bat datorren kasurik"
+    "noCasesDesc": "Ez dago zure iragazkiekin bat datorren kasurik",
+    "controls": "Kasuaren kontrolak"
   },
   "filter": {
     "allActions": "Ekintza guztiak",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Ezarpenak",
     "dmOnPunishment": "DM zigorrarengatik",
-    "dmOnPunishmentDesc": "Bidali DM bat erabiltzaileei zigortuak direnean (debekatu, kanporatu, denbora-muga).",
+    "dmOnPunishmentDesc": "Bidali mezu pribatu bat erabiltzaileei debekatzen, aldi baterako debekatzen, softban egiten, kanporatzen edo denbora-muga ezartzen zaienean.",
     "modLogChannel": "Moderazio-erregistro kanala",
     "modLogChannelDesc": "Moderazio-ekintzak erregistratzen diren kanala.",
     "loadFailed": "Ezin izan dira ezarpenak kargatu.",

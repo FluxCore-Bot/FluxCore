@@ -23,10 +23,10 @@
     "moderator": "Moderátor",
     "reason": "Důvod",
     "date": "Datum",
-    "actions": "Akce",
     "noCases": "Žádné případy nenalezeny.",
     "noReason": "Bez důvodu",
-    "noCasesDesc": "Filtrům neodpovídají žádné případy"
+    "noCasesDesc": "Filtrům neodpovídají žádné případy",
+    "controls": "Ovládání případu"
   },
   "filter": {
     "allActions": "Všechny akce",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Nastavení",
     "dmOnPunishment": "SZ při trestu",
-    "dmOnPunishmentDesc": "Odeslat soukromou zprávu uživatelům při potrestání (ban, kick, timeout).",
+    "dmOnPunishmentDesc": "Odeslat uživatelům soukromou zprávu při banu, dočasném banu, softbanu, vyhození nebo timeoutu.",
     "modLogChannel": "Kanál logů moderace",
     "modLogChannelDesc": "Kanál, kam se zaznamenávají akce moderace.",
     "loadFailed": "Nastavení se nepodařilo načíst.",

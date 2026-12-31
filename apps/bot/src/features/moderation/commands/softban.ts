@@ -143,7 +143,7 @@ const command: Command = {
       targetId: target.id,
       moderatorId: interaction.user.id,
       reason,
-      reference: `Case #${modCase.id}`,
+      reference: `Case #${modCase.number}`,
     });
 
     await interaction.editReply({

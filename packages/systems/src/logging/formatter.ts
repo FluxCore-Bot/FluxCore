@@ -308,7 +308,7 @@ export function formatGuildUpdate(oldGuild: Guild, newGuild: Guild): EmbedBuilde
 
 /** Format a notice that the bot gave up lifting an expired tempban. */
 export function formatTempbanLiftFailed(
-  modCase: { id: number; targetId: string },
+  modCase: { number: number; targetId: string },
   attempts: number,
   error: string,
 ): EmbedBuilder {
@@ -320,7 +320,7 @@ export function formatTempbanLiftFailed(
         "They are **still banned** and I will not try again. Unban them by hand in Server Settings.",
     )
     .addFields(
-      { name: "Case", value: `#${modCase.id}`, inline: true },
+      { name: "Case", value: `#${modCase.number}`, inline: true },
       { name: "Attempts", value: String(attempts), inline: true },
       { name: "Last Error", value: error.slice(0, 1024) || "Unknown error" },
     )

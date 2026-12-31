@@ -23,10 +23,10 @@
     "moderator": "Moderator",
     "reason": "Reason",
     "date": "Date",
-    "actions": "Actions",
     "noCases": "No cases found.",
     "noReason": "No reason",
-    "noCasesDesc": "Filtrom nezodpovedajú žiadne prípady"
+    "noCasesDesc": "Filtrom nezodpovedajú žiadne prípady",
+    "controls": "Akcie prípadu"
   },
   "filter": {
     "allActions": "All Actions",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Settings",
     "dmOnPunishment": "DM on Punishment",
-    "dmOnPunishmentDesc": "Send a DM to users when they are punished (ban, kick, timeout).",
+    "dmOnPunishmentDesc": "Poslať používateľom súkromnú správu pri bane, dočasnom bane, softbane, vyhodení alebo timeoute.",
     "modLogChannel": "Mod Log Channel",
     "modLogChannelDesc": "Channel where moderation actions are logged.",
     "loadFailed": "Nastavenia sa nepodarilo načítať.",

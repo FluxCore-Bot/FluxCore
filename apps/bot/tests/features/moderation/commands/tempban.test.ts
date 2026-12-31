@@ -11,7 +11,7 @@ vi.mock("@fluxcore/config", () => ({
 }));
 
 // Mock moderation persistence
-const mockCreateModCase = vi.fn().mockResolvedValue({ id: 1 });
+const mockCreateModCase = vi.fn().mockResolvedValue({ id: 900, number: 1 });
 const mockGetModSettings = vi.fn().mockResolvedValue({ dmOnPunishment: false, modLogChannelId: null });
 vi.mock("@fluxcore/systems/moderation/persistence", () => ({
   createModCase: (...args: unknown[]) => mockCreateModCase(...args),
@@ -132,7 +132,7 @@ describe("tempban command", () => {
     expect(interaction.editReply).toHaveBeenCalled();
     expect(mockPostToModLog).toHaveBeenCalledWith(
       interaction.guild,
-      expect.objectContaining({ action: "tempban", targetId: target.id, reference: expect.stringContaining("Case #") }),
+      expect.objectContaining({ action: "tempban", targetId: target.id, reference: "Case #1" }),
     );
   });
 

@@ -90,3 +90,30 @@ describe("loadConfig — DASHBOARD_PUBLIC_URL", () => {
     expect(mod.config.dashboardPublicUrl).toBe("http://localhost:3000");
   });
 });
+
+describe("config docsUrl", () => {
+  const originalEnv = process.env;
+
+  beforeEach(() => {
+    vi.resetModules();
+    process.env = { ...originalEnv, NODE_ENV: "development", DISCORD_TOKEN: "t", CLIENT_ID: "c" };
+    delete process.env.DOCS_URL;
+  });
+  afterEach(() => {
+    process.env = originalEnv;
+  });
+
+  it("is undefined unless set, so no help link points nowhere", async () => {
+    expect((await import("../src/index.js")).config.docsUrl).toBeUndefined();
+  });
+
+  it("drops a trailing slash", async () => {
+    process.env.DOCS_URL = "https://docs.example.com/";
+    expect((await import("../src/index.js")).config.docsUrl).toBe("https://docs.example.com");
+  });
+
+  it.each(["docs", "javascript:alert(1)"])("rejects %s", async (url) => {
+    process.env.DOCS_URL = url;
+    await expect(import("../src/index.js")).rejects.toThrow(/DOCS_URL/);
+  });
+});

@@ -3,18 +3,19 @@ import { useTranslation } from "react-i18next";
 import { DiscordUser } from "../../../shared/components/DiscordUser";
 import { Icon } from "../../../shared/components/Icon";
 import type { GuildMember, ModCase } from "../../../shared/lib/schemas";
+import { Badge, type BadgeProps } from "../../../shared/ui/badge";
 import { Button } from "../../../shared/ui/button";
 import { TableCell, TableRow } from "../../../shared/ui/table";
 import { caseStatus, formatDuration, formatTimeUntil } from "../lib/caseStatus";
 
-const ACTION_COLORS: Record<string, string> = {
-  ban: "text-danger",
-  tempban: "text-warning",
-  kick: "text-warning",
-  timeout: "text-warning",
-  softban: "text-warning",
-  warn: "text-warning",
-  note: "text-text-muted",
+/** By how much the member lost: their place, their access for a while, or nothing. */
+const ACTION_BADGES: Record<string, BadgeProps["variant"]> = {
+  ban: "destructive",
+  tempban: "warning",
+  softban: "warning",
+  kick: "warning",
+  timeout: "default",
+  note: "secondary",
 };
 
 interface CaseProps {
@@ -39,22 +40,22 @@ export function CaseRow({ columns, ...props }: CaseProps & { columns: number }) 
   return (
     <>
       <TableRow>
-        <TableCell className="px-3">
+        <TableCell className="px-3 py-1.5">
           <DetailsToggle modCase={modCase} open={open} controls={detailsId} onToggle={setOpen} />
         </TableCell>
-        <TableCell className="px-3">
+        <TableCell className="px-3 py-1.5">
           <Action modCase={modCase} />
         </TableCell>
-        <TableCell className="px-3">
+        <TableCell className="px-3 py-1.5">
           <Target {...props} />
         </TableCell>
-        <TableCell className="px-3">
+        <TableCell className="px-3 py-1.5">
           <DiscordUser id={modCase.moderatorId} user={people.get(modCase.moderatorId)} />
         </TableCell>
-        <TableCell className="w-full min-w-40 px-3 text-text-muted">
+        <TableCell className="w-full min-w-40 px-3 py-1.5 text-text-muted">
           <Reason modCase={modCase} />
         </TableCell>
-        <TableCell className="px-3 whitespace-nowrap text-text-muted">
+        <TableCell className="px-3 py-1.5 whitespace-nowrap text-text-muted">
           <time dateTime={modCase.createdAt}>
             <span className="block">{created.toLocaleDateString(i18n.language)}</span>
             <span className="block text-xs">
@@ -63,7 +64,7 @@ export function CaseRow({ columns, ...props }: CaseProps & { columns: number }) 
           </time>
         </TableCell>
         {canManage && (
-          <TableCell className="px-3">
+          <TableCell className="px-3 py-1.5">
             <CaseActions {...props} />
           </TableCell>
         )}
@@ -143,9 +144,9 @@ function Action({ modCase }: { modCase: ModCase }) {
   const { t } = useTranslation("moderation");
   return (
     <div>
-      <span className={`font-medium ${ACTION_COLORS[modCase.action] ?? "text-text"}`}>
+      <Badge variant={ACTION_BADGES[modCase.action] ?? "secondary"}>
         {t(`actions.${modCase.action}`, { defaultValue: modCase.action })}
-      </span>
+      </Badge>
       <StatusLine modCase={modCase} />
     </div>
   );
@@ -177,7 +178,7 @@ function DetailsToggle({ modCase, open, controls, onToggle, large }: DetailsTogg
       className={`gap-1 px-2 font-mono text-text-muted ${large ? "h-11" : ""}`}
       aria-expanded={open}
       aria-controls={open ? controls : undefined}
-      aria-label={t("details", { id: modCase.id })}
+      aria-label={t("details", { id: modCase.number })}
       onClick={() => onToggle(!open)}
     >
       <Icon
@@ -185,7 +186,7 @@ function DetailsToggle({ modCase, open, controls, onToggle, large }: DetailsTogg
         size={16}
         className={open ? "" : "rtl:rotate-180"}
       />
-      #{modCase.id}
+      #{modCase.number}
     </Button>
   );
 }
@@ -201,7 +202,7 @@ function CaseActions({ modCase, onEdit, onDelete, large }: CaseProps & { large?:
         className={size}
         onClick={() => onEdit(modCase)}
         title={t("editReason")}
-        aria-label={`${t("editReason")} #${modCase.id}`}
+        aria-label={`${t("editReason")} #${modCase.number}`}
       >
         <Icon name="edit" size={16} />
       </Button>
@@ -211,7 +212,7 @@ function CaseActions({ modCase, onEdit, onDelete, large }: CaseProps & { large?:
         className={`hover:text-danger ${size}`}
         onClick={() => onDelete(modCase)}
         title={t("deleteCase")}
-        aria-label={`${t("deleteCase")} #${modCase.id}`}
+        aria-label={`${t("deleteCase")} #${modCase.number}`}
       >
         <Icon name="delete" size={16} />
       </Button>

@@ -9,7 +9,7 @@ import {
   errorEmbed,
   checkPermissions,
 } from "@fluxcore/utils";
-import { getModCaseById } from "@fluxcore/systems/moderation/persistence";
+import { getModCaseByNumber } from "@fluxcore/systems/moderation/persistence";
 import type { ModCase } from "@fluxcore/systems/moderation/types";
 
 const unixSeconds = (date: Date) => Math.floor(date.getTime() / 1000);
@@ -28,7 +28,7 @@ function describeUnbanProblem(modCase: ModCase): string | null {
 
 export function buildCaseEmbed(modCase: ModCase): EmbedBuilder {
   const embed = new EmbedBuilder()
-    .setTitle(`Case #${modCase.id}`)
+    .setTitle(`Case #${modCase.number}`)
     .setColor(0xa3a6ff)
     .addFields(
       { name: "Action", value: modCase.action, inline: true },
@@ -54,11 +54,11 @@ export function buildCaseEmbed(modCase: ModCase): EmbedBuilder {
 const command: Command = {
   data: new SlashCommandBuilder()
     .setName("case")
-    .setDescription("View a moderation case by ID")
+    .setDescription("View a moderation case by its number")
     .addIntegerOption((option) =>
       option
         .setName("id")
-        .setDescription("The case ID to look up")
+        .setDescription("The case number to look up")
         .setRequired(true)
         .setMinValue(1),
     )
@@ -74,12 +74,12 @@ const command: Command = {
       return;
     }
 
-    const caseId = interaction.options.getInteger("id", true);
-    const modCase = await getModCaseById(caseId, interaction.guildId!);
+    const caseNumber = interaction.options.getInteger("id", true);
+    const modCase = await getModCaseByNumber(caseNumber, interaction.guildId!);
 
     if (!modCase) {
       await interaction.reply({
-        embeds: [errorEmbed("Not Found", `Case **#${caseId}** was not found.`)],
+        embeds: [errorEmbed("Not Found", `Case **#${caseNumber}** was not found.`)],
         ephemeral: true,
       });
       return;

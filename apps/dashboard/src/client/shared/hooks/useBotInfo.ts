@@ -4,6 +4,8 @@ interface BotInfo {
   clientId: string;
   inviteUrl: string;
   latency: number | null;
+  /** Address of the documentation site, or null if none is hosted. */
+  docsUrl: string | null;
 }
 
 export function useBotInfo() {

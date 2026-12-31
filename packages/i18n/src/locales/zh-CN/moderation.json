@@ -23,10 +23,10 @@
     "moderator": "管理员",
     "reason": "原因",
     "date": "日期",
-    "actions": "操作",
     "noCases": "未找到案例。",
     "noReason": "无原因",
-    "noCasesDesc": "没有符合筛选条件的管理案件"
+    "noCasesDesc": "没有符合筛选条件的管理案件",
+    "controls": "案例操作"
   },
   "filter": {
     "allActions": "所有操作",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "设置",
     "dmOnPunishment": "处罚时发送私信",
-    "dmOnPunishmentDesc": "在处罚（封禁、踢出、超时）时向用户发送私信。",
+    "dmOnPunishmentDesc": "当用户被封禁、临时封禁、软封禁、踢出或禁言时，向其发送私信。",
     "modLogChannel": "管理日志频道",
     "modLogChannelDesc": "记录管理操作的频道。",
     "loadFailed": "无法加载设置。",

@@ -21,6 +21,8 @@ export interface Config {
   botSyncPort: number;
   botSyncSecret: string;
   botSyncUrl: string | undefined;
+  /** Public address of the documentation site, if it is hosted anywhere. */
+  docsUrl: string | undefined;
 }
 
 function loadConfig(): Config {
@@ -129,6 +131,12 @@ function loadConfig(): Config {
     rawBotSyncSecret || randomBytes(32).toString("hex");
   const botSyncUrl = process.env.BOT_SYNC_URL || undefined;
 
+  const rawDocsUrl = process.env.DOCS_URL;
+  if (rawDocsUrl && !/^https?:$/.test(URL.canParse(rawDocsUrl) ? new URL(rawDocsUrl).protocol : "")) {
+    throw new Error(`Invalid DOCS_URL: "${rawDocsUrl}" is not an http(s) URL`);
+  }
+  const docsUrl = rawDocsUrl ? rawDocsUrl.replace(/\/$/, "") : undefined;
+
   return {
     token,
     clientId,
@@ -142,6 +150,7 @@ function loadConfig(): Config {
     botSyncPort,
     botSyncSecret,
     botSyncUrl,
+    docsUrl,
   };
 }
 

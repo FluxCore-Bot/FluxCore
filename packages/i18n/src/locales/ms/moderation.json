@@ -23,10 +23,10 @@
     "moderator": "Moderator",
     "reason": "Sebab",
     "date": "Tarikh",
-    "actions": "Tindakan",
     "noCases": "Tiada kes ditemui.",
     "noReason": "Tiada sebab",
-    "noCasesDesc": "Tiada kes yang sepadan dengan penapis anda"
+    "noCasesDesc": "Tiada kes yang sepadan dengan penapis anda",
+    "controls": "Kawalan kes"
   },
   "filter": {
     "allActions": "Semua Tindakan",
@@ -57,7 +57,7 @@
   "settings": {
     "title": "Tetapan",
     "dmOnPunishment": "DM semasa Hukuman",
-    "dmOnPunishmentDesc": "Hantar DM kepada pengguna apabila mereka dihukum (ban, kick, timeout).",
+    "dmOnPunishmentDesc": "Hantar DM kepada pengguna apabila mereka diban, ditempban, disoftban, ditendang atau dikenakan timeout.",
     "modLogChannel": "Saluran Log Moderasi",
     "modLogChannelDesc": "Saluran di mana tindakan moderasi direkodkan.",
     "loadFailed": "Tetapan tidak dapat dimuatkan.",
