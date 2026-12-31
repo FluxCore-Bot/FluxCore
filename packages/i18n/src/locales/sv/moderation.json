@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Filtrera efter användar-ID...",
-    "allActions": "Alla åtgärder"
+    "allActions": "Alla åtgärder",
+    "anyMember": "Alla medlemmar",
+    "memberHint": "Sök efter namn, eller klistra in ett användar-ID för att hitta någon som har lämnat.",
+    "searchFailed": "Det gick inte att söka efter medlemmar. Försök igen.",
+    "useId": "Använd ID {{id}}"
   },
   "pagination": {
     "previous": "Föregående",
@@ -71,5 +74,13 @@
     "blockedTitle": "Ärende #{{id}} kan inte tas bort än",
     "blockedDesc": "Den här tillfälliga banningen är fortfarande aktiv. Om du tar bort ärendet avbryts den automatiska avbanningen och banningen blir permanent. Du kan ta bort det när banningen har löpt ut.",
     "expires": "Löper ut"
-  }
+  },
+  "status": {
+    "running": "Löper ut {{when}}",
+    "ended": "Avslutad",
+    "overdue": "Har löpt ut, väntar på att hävas",
+    "unbanFailed": "Den automatiska avbanningen misslyckades"
+  },
+  "details": "Detaljer för ärende #{{id}}",
+  "memberWarnings": "Varningar för den här medlemmen: {{total}}"
 }

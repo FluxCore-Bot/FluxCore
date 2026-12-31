@@ -414,6 +414,8 @@ export const ModCaseSchema = z.object({
   expiresAt: z.string().nullable(),
   active: z.boolean(),
   createdAt: z.string(),
+  /** When the bot gave up lifting a tempban. Staff may have unbanned them since. */
+  unbanFailedAt: z.string().nullable(),
 });
 export type ModCase = z.infer<typeof ModCaseSchema>;
 export const ModCaseListSchema = z.object({

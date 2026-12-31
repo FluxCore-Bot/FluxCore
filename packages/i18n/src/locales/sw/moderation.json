@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Chuja kwa Kitambulisho cha Mtumiaji...",
-    "allActions": "Vitendo Vyote"
+    "allActions": "Vitendo Vyote",
+    "anyMember": "Wanachama wote",
+    "memberHint": "Tafuta kwa jina, au bandika kitambulisho cha mtumiaji ili kumpata mtu aliyeondoka.",
+    "searchFailed": "Imeshindwa kutafuta wanachama. Jaribu tena.",
+    "useId": "Tumia kitambulisho {{id}}"
   },
   "pagination": {
     "previous": "Iliyotangulia",
@@ -71,5 +74,13 @@
     "blockedTitle": "Kesi #{{id}} haiwezi kufutwa bado",
     "blockedDesc": "Zuio hili la muda bado linatumika. Kufuta kesi yake kutaghairi uondoaji wa zuio wa kiotomatiki na kufanya zuio liwe la kudumu. Unaweza kuifuta baada ya zuio kuisha.",
     "expires": "Inaisha"
-  }
+  },
+  "status": {
+    "running": "Inaisha {{when}}",
+    "ended": "Imeisha",
+    "overdue": "Muda umeisha, inasubiri kuondolewa",
+    "unbanFailed": "Uondoaji wa kiotomatiki umeshindwa"
+  },
+  "details": "Maelezo ya kesi #{{id}}",
+  "memberWarnings": "Maonyo ya mwanachama huyu: {{total}}"
 }

@@ -29,8 +29,11 @@
     "noCasesDesc": "フィルターに一致するモデレーションケースはありません"
   },
   "filter": {
-    "userPlaceholder": "ユーザーIDでフィルター...",
-    "allActions": "すべてのアクション"
+    "allActions": "すべてのアクション",
+    "anyMember": "すべてのメンバー",
+    "memberHint": "名前で検索するか、退出した人を探す場合はユーザーIDを貼り付けてください。",
+    "searchFailed": "メンバーを検索できませんでした。もう一度お試しください。",
+    "useId": "ID {{id}} を使用"
   },
   "pagination": {
     "previous": "前へ",
@@ -71,5 +74,13 @@
     "blockedTitle": "ケース #{{id}} はまだ削除できません",
     "blockedDesc": "この一時BANはまだ有効です。ケースを削除すると自動解除が取り消され、BANが永久になります。BANの期限が切れた後に削除できます。",
     "expires": "期限"
-  }
+  },
+  "status": {
+    "running": "{{when}}に終了",
+    "ended": "終了",
+    "overdue": "期限切れ、解除待ち",
+    "unbanFailed": "自動解除に失敗しました"
+  },
+  "details": "ケース #{{id}} の詳細",
+  "memberWarnings": "このメンバーの警告：{{total}}"
 }

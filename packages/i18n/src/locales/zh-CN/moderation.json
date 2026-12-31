@@ -29,8 +29,11 @@
     "noCasesDesc": "没有符合筛选条件的管理案件"
   },
   "filter": {
-    "userPlaceholder": "按用户 ID 筛选...",
-    "allActions": "所有操作"
+    "allActions": "所有操作",
+    "anyMember": "所有成员",
+    "memberHint": "按名称搜索，或粘贴用户 ID 查找已离开的人。",
+    "searchFailed": "无法搜索成员，请重试。",
+    "useId": "使用 ID {{id}}"
   },
   "pagination": {
     "previous": "上一页",
@@ -71,5 +74,13 @@
     "blockedTitle": "案例 #{{id}} 暂时无法删除",
     "blockedDesc": "此临时封禁仍在生效。删除该案例会取消自动解封，使封禁变为永久。封禁到期后即可删除。",
     "expires": "到期时间"
-  }
+  },
+  "status": {
+    "running": "{{when}}到期",
+    "ended": "已结束",
+    "overdue": "已到期，等待解除",
+    "unbanFailed": "自动解封失败"
+  },
+  "details": "案例 #{{id}} 的详情",
+  "memberWarnings": "该成员的警告：{{total}}"
 }

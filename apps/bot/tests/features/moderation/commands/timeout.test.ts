@@ -32,6 +32,8 @@ vi.mock("@fluxcore/systems/moderation/persistence", () => ({
   getModSettings: (...args: unknown[]) => mockGetModSettings(...args),
   createModCase: (...args: unknown[]) => mockCreateModCase(...args),
 }));
+const mockPostToModLog = vi.hoisted(() => vi.fn());
+vi.mock("@fluxcore/systems/moderation/modLog", () => ({ postToModLog: mockPostToModLog }));
 vi.mock("@fluxcore/systems/moderation/dm", () => ({
   dmOnPunishment: (...args: unknown[]) => mockDmOnPunishment(...args),
 }));
@@ -96,6 +98,10 @@ describe("timeout command", () => {
     expect(interaction.deferReply).toHaveBeenCalled();
     expect(target.timeout).toHaveBeenCalledWith(600_000, "No reason provided");
     expect(interaction.editReply).toHaveBeenCalled();
+    expect(mockPostToModLog).toHaveBeenCalledWith(
+      interaction.guild,
+      expect.objectContaining({ action: "timeout", targetId: target.id, reference: expect.stringContaining("Case #") }),
+    );
   });
 
   it("rejects self-timeout", async () => {

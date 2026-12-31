@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Filteren op gebruikers-ID...",
-    "allActions": "Alle acties"
+    "allActions": "Alle acties",
+    "anyMember": "Alle leden",
+    "memberHint": "Zoek op naam, of plak een gebruikers-ID om iemand te vinden die is vertrokken.",
+    "searchFailed": "Leden zoeken is mislukt. Probeer het opnieuw.",
+    "useId": "ID {{id}} gebruiken"
   },
   "pagination": {
     "previous": "Vorige",
@@ -71,5 +74,13 @@
     "blockedTitle": "Zaak #{{id}} kan nog niet worden verwijderd",
     "blockedDesc": "Deze tijdelijke verbanning is nog actief. Als je de zaak verwijdert, vervalt de automatische opheffing en wordt de verbanning permanent. Je kunt de zaak verwijderen zodra de verbanning is verlopen.",
     "expires": "Verloopt"
-  }
+  },
+  "status": {
+    "running": "Verloopt {{when}}",
+    "ended": "Afgelopen",
+    "overdue": "Verlopen, wacht op opheffing",
+    "unbanFailed": "Automatische opheffing is mislukt"
+  },
+  "details": "Details van zaak #{{id}}",
+  "memberWarnings": "Waarschuwingen voor dit lid: {{total}}"
 }

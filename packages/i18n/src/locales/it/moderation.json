@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Filtra per ID utente...",
-    "allActions": "Tutte le azioni"
+    "allActions": "Tutte le azioni",
+    "anyMember": "Tutti i membri",
+    "memberHint": "Cerca per nome o incolla un ID utente per trovare qualcuno che è uscito.",
+    "searchFailed": "Impossibile cercare i membri. Riprova.",
+    "useId": "Usa l'ID {{id}}"
   },
   "pagination": {
     "previous": "Precedente",
@@ -71,5 +74,13 @@
     "blockedTitle": "Il caso #{{id}} non può ancora essere eliminato",
     "blockedDesc": "Questo tempban è ancora attivo. Eliminando il caso, la revoca automatica verrebbe annullata e il ban diventerebbe permanente. Potrai eliminarlo quando il ban sarà scaduto.",
     "expires": "Scade"
-  }
+  },
+  "status": {
+    "running": "Scade {{when}}",
+    "ended": "Terminato",
+    "overdue": "Scaduto, in attesa di revoca",
+    "unbanFailed": "La revoca automatica non è riuscita"
+  },
+  "details": "Dettagli del caso #{{id}}",
+  "memberWarnings": "Avvertimenti di questo membro: {{total}}"
 }

@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Filtrează după ID utilizator...",
-    "allActions": "Toate Acțiunile"
+    "allActions": "Toate Acțiunile",
+    "anyMember": "Toți membrii",
+    "memberHint": "Caută după nume sau lipește un ID de utilizator pentru a găsi pe cineva care a plecat.",
+    "searchFailed": "Nu s-au putut căuta membri. Încearcă din nou.",
+    "useId": "Folosește ID-ul {{id}}"
   },
   "pagination": {
     "previous": "Anterior",
@@ -71,5 +74,13 @@
     "blockedTitle": "Cazul #{{id}} nu poate fi șters încă",
     "blockedDesc": "Acest ban temporar este încă activ. Ștergerea cazului ar anula ridicarea automată și ar face banul permanent. Îl poți șterge după ce banul expiră.",
     "expires": "Expiră"
-  }
+  },
+  "status": {
+    "running": "Expiră {{when}}",
+    "ended": "Încheiat",
+    "overdue": "Expirat, așteaptă ridicarea",
+    "unbanFailed": "Ridicarea automată a eșuat"
+  },
+  "details": "Detaliile cazului #{{id}}",
+  "memberWarnings": "Avertismente pentru acest membru: {{total}}"
 }

@@ -8,11 +8,19 @@ import type { ModCase } from "../../../../src/client/shared/lib/schemas";
 
 vi.mock("react-i18next", () => ({
   useTranslation: () => ({
-    t: (k: string, o?: { id?: number }) => (o?.id === undefined ? k : `${k}#${o.id}`),
+    t: (k: string, o?: { id?: number | string; total?: number | string }) => {
+      const value = o?.id ?? o?.total;
+      return value === undefined ? k : `${k}#${value}`;
+    },
     i18n: { language: "en" },
   }),
 }));
-vi.mock("@tanstack/react-router", () => ({ useParams: () => ({ guildId: "g1" }) }));
+vi.mock("@tanstack/react-router", () => ({
+  useParams: () => ({ guildId: "g1" }),
+  Link: ({ to, search, children }: { to: string; search: { user: string }; children: React.ReactNode }) => (
+    <a href={`${to}?user=${search.user}`}>{children}</a>
+  ),
+}));
 
 const toast = vi.hoisted(() => ({ success: vi.fn(), error: vi.fn() }));
 vi.mock("sonner", () => ({ toast }));
@@ -31,6 +39,7 @@ function makeCase(overrides: Partial<ModCase> = {}): ModCase {
     expiresAt: null,
     active: true,
     createdAt: "2026-12-30T10:00:00.000Z",
+    unbanFailedAt: null,
     ...overrides,
   };
 }
@@ -38,6 +47,9 @@ function makeCase(overrides: Partial<ModCase> = {}): ModCase {
 type Reply = { status: number; body: unknown };
 const ok = (body: unknown): Reply => ({ status: 200, body });
 const fail = (status: number): Reply => ({ status, body: { error: "raw server text" } });
+
+const permissions = (granted: string[]) =>
+  ok({ permissions: granted, effectivePermissions: granted, roles: [], isOwner: false });
 
 /** Replies keyed by "METHOD path", each overridable per test. */
 let replies: Record<string, Reply>;
@@ -64,6 +76,9 @@ beforeEach(() => {
     "GET /cases/stats": ok({ total: 47, activeTempbans: 7, last24h: 5 }),
     "GET /mod-settings": ok({ guildId: "g1", dmOnPunishment: true, modLogChannelId: null }),
     "GET /channels": ok([]),
+    "GET /members": ok([]),
+    "GET /my-permissions": permissions(["*"]),
+    "GET /warnings": ok({ warnings: [], total: 3 }),
   };
   vi.stubGlobal("fetch", async (url: string, init?: RequestInit) => {
     const [path] = url.replace("/api/guilds/g1", "").split("?");
@@ -130,7 +145,7 @@ describe("ModerationPage cases", () => {
 
 describe("ModerationPage deletion", () => {
   async function openDelete() {
-    await userEvent.click(await screen.findByRole("button", { name: "deleteCase" }));
+    await userEvent.click(await screen.findByRole("button", { name: "deleteCase #1281" }));
     return screen.findByRole("dialog");
   }
 
@@ -210,5 +225,111 @@ describe("ModerationPage settings", () => {
     await userEvent.click(toggle);
     await waitFor(() => expect(toast.error).toHaveBeenCalledWith("toast.settingFailed"));
     expect(toggle).toBeChecked();
+  });
+});
+
+const TARGET = "284719203847561200";
+const MODERATOR = "193847562019384700";
+const ada = { id: TARGET, username: "ada", displayName: "Ada", avatar: null };
+const mod = { id: MODERATOR, username: "mo", displayName: "Mo", avatar: null };
+
+describe("ModerationPage case rows", () => {
+  it("shows people by name, keeping the target's id", async () => {
+    replies["GET /members"] = ok([ada, mod]);
+    renderPage();
+    expect(await screen.findByText("Ada")).toBeInTheDocument();
+    expect(screen.getByText("Mo")).toBeInTheDocument();
+    expect(screen.getByText(TARGET)).toBeInTheDocument();
+  });
+
+  it("falls back to ids for people nobody can name", async () => {
+    renderPage();
+    expect(await screen.findByText(TARGET)).toBeInTheDocument();
+    expect(screen.getByText(MODERATOR)).toBeInTheDocument();
+  });
+
+  it("opens a case to its full reason", async () => {
+    const reason = "Spamming invite links after two verbal warnings";
+    replies["GET /cases"] = ok({ cases: [makeCase({ reason })], total: 1 });
+    renderPage();
+    const toggle = await screen.findByRole("button", { name: "details#1281" });
+    expect(toggle).toHaveAttribute("aria-expanded", "false");
+    expect(screen.getAllByText(reason)).toHaveLength(1);
+    await userEvent.click(toggle);
+    expect(toggle).toHaveAttribute("aria-expanded", "true");
+    expect(screen.getAllByText(reason)).toHaveLength(2);
+  });
+
+  it("says when a tempban could not be lifted", async () => {
+    replies["GET /cases"] = ok({
+      cases: [
+        makeCase({
+          action: "tempban",
+          active: false,
+          expiresAt: "2026-01-01T00:00:00.000Z",
+          unbanFailedAt: "2026-01-02T00:00:00.000Z",
+        }),
+      ],
+      total: 1,
+    });
+    renderPage();
+    expect(await screen.findByText("status.unbanFailed")).toBeInTheDocument();
+  });
+
+  it("offers view-only staff the details but no edit or delete", async () => {
+    replies["GET /my-permissions"] = permissions(["moderation.cases.view"]);
+    renderPage();
+    expect(await screen.findByRole("button", { name: "details#1281" })).toBeInTheDocument();
+    await waitFor(() => expect(requests.some((r) => r.includes("/my-permissions"))).toBe(true));
+    expect(screen.queryByRole("button", { name: /editReason|deleteCase/ })).not.toBeInTheDocument();
+    expect(screen.queryByText("table.actions")).not.toBeInTheDocument();
+  });
+});
+
+describe("ModerationPage member filter", () => {
+  const caseRequests = () => requests.filter((r) => r.includes("/cases?"));
+  async function openFilter() {
+    await screen.findByText("#1281");
+    await userEvent.click(screen.getByRole("button", { name: /^common:labels.member/ }));
+    return screen.findByRole("textbox", { name: "common:form.search" });
+  }
+
+  it("finds a member by name and links to their warnings", async () => {
+    replies["GET /members"] = ok([ada]);
+    renderPage();
+    const input = await openFilter();
+    const before = caseRequests().length;
+    await userEvent.type(input, "ada");
+    expect(input).toHaveValue("ada");
+    expect(input).toHaveFocus();
+    expect(caseRequests()).toHaveLength(before);
+
+    await userEvent.click(await screen.findByRole("button", { name: /Ada\s*@ada/ }));
+    await waitFor(() => expect(caseRequests().at(-1)).toContain(`userId=${TARGET}`));
+    const link = await screen.findByRole("link", { name: "memberWarnings#3" });
+    expect(link).toHaveAttribute("href", expect.stringContaining(`user=${TARGET}`));
+  });
+
+  it("accepts a pasted id or mention for someone who has left", async () => {
+    renderPage();
+    const input = await openFilter();
+    await userEvent.type(input, `  <@${TARGET}> {Enter}`);
+    await waitFor(() => expect(caseRequests().at(-1)).toContain(`userId=${TARGET}`));
+  });
+
+  it("clears back to everyone", async () => {
+    renderPage();
+    await userEvent.type(await openFilter(), `${TARGET}{Enter}`);
+    await userEvent.click(await screen.findByRole("button", { name: "common:form.removeItem" }));
+    expect(screen.getByRole("button", { name: /filter.anyMember/ })).toBeInTheDocument();
+    expect(screen.queryByRole("link")).not.toBeInTheDocument();
+  });
+
+  it("hides the warnings link from staff who cannot view warnings", async () => {
+    replies["GET /my-permissions"] = permissions(["moderation.cases.*"]);
+    renderPage();
+    await userEvent.type(await openFilter(), `${TARGET}{Enter}`);
+    await waitFor(() => expect(caseRequests().at(-1)).toContain(`userId=${TARGET}`));
+    expect(screen.queryByRole("link")).not.toBeInTheDocument();
   });
 });

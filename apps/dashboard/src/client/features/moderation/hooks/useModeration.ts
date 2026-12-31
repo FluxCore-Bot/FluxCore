@@ -1,4 +1,4 @@
-import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
+import { keepPreviousData, useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { ApiError, apiFetch } from "../../../shared/lib/client";
 import {
   ModCaseListSchema,
@@ -39,6 +39,8 @@ export function useModCases(guildId: string, filters?: ModCaseFilters) {
       return ModCaseListSchema.parse(data);
     },
     retry: retryUnlessForbidden,
+    // Keep the rows on screen while the next page or filter loads.
+    placeholderData: keepPreviousData,
   });
 }
 

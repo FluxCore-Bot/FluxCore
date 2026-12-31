@@ -20,6 +20,8 @@ vi.mock("@fluxcore/systems/moderation/persistence", () => ({
 
 // Mock DM helper
 const mockDmOnPunishment = vi.fn().mockResolvedValue(true);
+const mockPostToModLog = vi.hoisted(() => vi.fn());
+vi.mock("@fluxcore/systems/moderation/modLog", () => ({ postToModLog: mockPostToModLog }));
 vi.mock("@fluxcore/systems/moderation/dm", () => ({
   dmOnPunishment: (...args: unknown[]) => mockDmOnPunishment(...args),
 }));
@@ -127,6 +129,10 @@ describe("tempban command", () => {
       }),
     );
     expect(interaction.editReply).toHaveBeenCalled();
+    expect(mockPostToModLog).toHaveBeenCalledWith(
+      interaction.guild,
+      expect.objectContaining({ action: "tempban", targetId: target.id, reference: expect.stringContaining("Case #") }),
+    );
   });
 
   it("returns early when user lacks permissions", async () => {

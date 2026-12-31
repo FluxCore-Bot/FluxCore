@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Filtreer op Gebruiker-ID...",
-    "allActions": "Alle Aksies"
+    "allActions": "Alle Aksies",
+    "anyMember": "Alle lede",
+    "memberHint": "Soek op naam, of plak 'n gebruiker-ID om iemand te vind wat die bediener verlaat het.",
+    "searchFailed": "Kon nie lede soek nie. Probeer weer.",
+    "useId": "Gebruik ID {{id}}"
   },
   "pagination": {
     "previous": "Vorige",
@@ -71,5 +74,13 @@
     "blockedTitle": "Saak #{{id}} kan nog nie verwyder word nie",
     "blockedDesc": "Hierdie tydelike verban is nog aktief. As jy die saak verwyder, word die outomatiese ontban gekanselleer en die verban permanent. Jy kan dit verwyder sodra die verban verval.",
     "expires": "Verval"
-  }
+  },
+  "status": {
+    "running": "Verval {{when}}",
+    "ended": "Verby",
+    "overdue": "Verval, wag om opgehef te word",
+    "unbanFailed": "Die outomatiese ontban het misluk"
+  },
+  "details": "Besonderhede van saak #{{id}}",
+  "memberWarnings": "Waarskuwings vir hierdie lid: {{total}}"
 }

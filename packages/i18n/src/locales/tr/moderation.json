@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Kullanıcı Kimliğine göre filtrele...",
-    "allActions": "Tüm İşlemler"
+    "allActions": "Tüm İşlemler",
+    "anyMember": "Tüm üyeler",
+    "memberHint": "Ada göre arayın veya ayrılmış birini bulmak için kullanıcı kimliğini yapıştırın.",
+    "searchFailed": "Üyeler aranamadı. Tekrar deneyin.",
+    "useId": "{{id}} kimliğini kullan"
   },
   "pagination": {
     "previous": "Önceki",
@@ -71,5 +74,13 @@
     "blockedTitle": "#{{id}} numaralı vaka henüz silinemez",
     "blockedDesc": "Bu geçici yasak hâlâ etkin. Vakayı silmek, yasağın otomatik kaldırılmasını iptal eder ve yasağı kalıcı hale getirir. Yasağın süresi dolduğunda silebilirsiniz.",
     "expires": "Bitiş"
-  }
+  },
+  "status": {
+    "running": "{{when}} sona erer",
+    "ended": "Sona erdi",
+    "overdue": "Süresi doldu, kaldırılmayı bekliyor",
+    "unbanFailed": "Otomatik kaldırma başarısız oldu"
+  },
+  "details": "#{{id}} numaralı vakanın ayrıntıları",
+  "memberWarnings": "Bu üyenin uyarıları: {{total}}"
 }

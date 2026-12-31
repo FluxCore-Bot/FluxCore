@@ -6,7 +6,7 @@ import { z } from "zod";
 const LOCALES_DIR = join(__dirname, "../../../../../../packages/i18n/src/locales");
 const langs = readdirSync(LOCALES_DIR);
 
-// Every string added for the page's failure, refusal and deletion states. The
+// Every string added for the page's failure, refusal, deletion and status states. The
 // English fallback hides a missed locale at runtime, so check them here.
 const text = z.string().trim().min(1);
 const Strings = z.object({
@@ -20,13 +20,29 @@ const Strings = z.object({
   }),
   settings: z.object({ loadFailed: text, noAccess: text }),
   toast: z.object({ settingFailed: text }),
+  filter: z.object({
+    anyMember: text,
+    memberHint: text,
+    searchFailed: text,
+    useId: text.includes("{{id}}"),
+  }),
+  status: z.object({
+    running: text.includes("{{when}}"),
+    ended: text,
+    overdue: text,
+    unbanFailed: text,
+  }),
+  details: text.includes("{{id}}"),
+  memberWarnings: text.includes("{{total}}"),
 });
 
 function strings(lang: string): string[] {
   const raw: unknown = JSON.parse(
     readFileSync(join(LOCALES_DIR, lang, "moderation.json"), "utf8"),
   );
-  return Object.values(Strings.parse(raw)).flatMap((group) => Object.values(group));
+  return Object.values(Strings.parse(raw)).flatMap((group) =>
+    typeof group === "string" ? [group] : Object.values(group),
+  );
 }
 
 describe("moderation i18n", () => {

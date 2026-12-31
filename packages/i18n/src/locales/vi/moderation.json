@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Lọc theo ID Người Dùng...",
-    "allActions": "Tất Cả Hành Động"
+    "allActions": "Tất Cả Hành Động",
+    "anyMember": "Tất cả thành viên",
+    "memberHint": "Tìm theo tên, hoặc dán ID người dùng để tìm người đã rời đi.",
+    "searchFailed": "Không thể tìm thành viên. Hãy thử lại.",
+    "useId": "Dùng ID {{id}}"
   },
   "pagination": {
     "previous": "Trước",
@@ -71,5 +74,13 @@
     "blockedTitle": "Chưa thể xóa trường hợp #{{id}}",
     "blockedDesc": "Lệnh cấm tạm thời này vẫn còn hiệu lực. Xóa trường hợp sẽ hủy việc tự động bỏ cấm và khiến lệnh cấm trở thành vĩnh viễn. Bạn có thể xóa sau khi lệnh cấm hết hạn.",
     "expires": "Hết hạn"
-  }
+  },
+  "status": {
+    "running": "Hết hạn {{when}}",
+    "ended": "Đã kết thúc",
+    "overdue": "Đã hết hạn, đang chờ gỡ",
+    "unbanFailed": "Tự động bỏ cấm thất bại"
+  },
+  "details": "Chi tiết trường hợp #{{id}}",
+  "memberWarnings": "Cảnh báo của thành viên này: {{total}}"
 }

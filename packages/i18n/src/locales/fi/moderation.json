@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Suodata käyttäjä-ID:llä...",
-    "allActions": "Kaikki toiminnot"
+    "allActions": "Kaikki toiminnot",
+    "anyMember": "Kaikki jäsenet",
+    "memberHint": "Hae nimellä tai liitä käyttäjätunnus löytääksesi palvelimelta poistuneen henkilön.",
+    "searchFailed": "Jäsenten haku epäonnistui. Yritä uudelleen.",
+    "useId": "Käytä tunnusta {{id}}"
   },
   "pagination": {
     "previous": "Edellinen",
@@ -71,5 +74,13 @@
     "blockedTitle": "Tapausta #{{id}} ei voi vielä poistaa",
     "blockedDesc": "Tämä väliaikainen esto on yhä voimassa. Tapauksen poistaminen peruisi eston automaattisen purkamisen ja tekisi estosta pysyvän. Voit poistaa tapauksen, kun esto on päättynyt.",
     "expires": "Päättyy"
-  }
+  },
+  "status": {
+    "running": "Päättyy {{when}}",
+    "ended": "Päättynyt",
+    "overdue": "Vanhentunut, odottaa purkamista",
+    "unbanFailed": "Automaattinen eston purku epäonnistui"
+  },
+  "details": "Tapauksen #{{id}} tiedot",
+  "memberWarnings": "Tämän jäsenen varoitukset: {{total}}"
 }

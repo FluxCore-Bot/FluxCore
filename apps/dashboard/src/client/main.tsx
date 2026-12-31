@@ -155,6 +155,9 @@ const logsRoute = createRoute({
 const warningsRoute = createRoute({
   getParentRoute: () => guildRoute,
   path: "/warnings",
+  // Lets a member's moderation history link to their warnings.
+  validateSearch: (search: Record<string, unknown>): { user?: string } =>
+    typeof search.user === "string" ? { user: search.user } : {},
   component: WarningsPage,
 });
 

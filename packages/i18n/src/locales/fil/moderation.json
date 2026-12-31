@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "I-filter ayon sa User ID...",
-    "allActions": "Lahat ng Aksyon"
+    "allActions": "Lahat ng Aksyon",
+    "anyMember": "Lahat ng miyembro",
+    "memberHint": "Maghanap ayon sa pangalan, o mag-paste ng user ID para mahanap ang taong umalis na.",
+    "searchFailed": "Hindi makapaghanap ng mga miyembro. Subukan muli.",
+    "useId": "Gamitin ang ID {{id}}"
   },
   "pagination": {
     "previous": "Nakaraan",
@@ -71,5 +74,13 @@
     "blockedTitle": "Hindi pa mabubura ang kaso #{{id}}",
     "blockedDesc": "Aktibo pa ang tempban na ito. Kapag binura ang kaso, makakansela ang awtomatikong pag-unban at magiging permanente ang ban. Mabubura mo ito kapag nag-expire na ang ban.",
     "expires": "Mag-e-expire"
-  }
+  },
+  "status": {
+    "running": "Mag-e-expire {{when}}",
+    "ended": "Tapos na",
+    "overdue": "Nag-expire na, hinihintay na maalis",
+    "unbanFailed": "Nabigo ang awtomatikong pag-unban"
+  },
+  "details": "Mga detalye ng kaso #{{id}}",
+  "memberWarnings": "Mga babala para sa miyembrong ito: {{total}}"
 }

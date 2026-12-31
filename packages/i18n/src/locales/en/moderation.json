@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Filter by User ID...",
-    "allActions": "All Actions"
+    "allActions": "All Actions",
+    "anyMember": "All members",
+    "memberHint": "Search by name, or paste a user ID to find someone who has left.",
+    "searchFailed": "Couldn't search members. Try again.",
+    "useId": "Use ID {{id}}"
   },
   "pagination": {
     "previous": "Previous",
@@ -71,5 +74,13 @@
     "blockedTitle": "Case #{{id}} can't be deleted yet",
     "blockedDesc": "This tempban is still active. Deleting its case would cancel the automatic unban and make the ban permanent. You can delete it once the ban expires.",
     "expires": "Expires"
-  }
+  },
+  "status": {
+    "running": "Expires {{when}}",
+    "ended": "Ended",
+    "overdue": "Expired, waiting to be lifted",
+    "unbanFailed": "The automatic unban failed"
+  },
+  "details": "Details for case #{{id}}",
+  "memberWarnings": "Warnings for this member: {{total}}"
 }

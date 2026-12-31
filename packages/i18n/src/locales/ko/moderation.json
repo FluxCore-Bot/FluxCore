@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "사용자 ID로 필터...",
-    "allActions": "모든 액션"
+    "allActions": "모든 액션",
+    "anyMember": "모든 멤버",
+    "memberHint": "이름으로 검색하거나, 서버를 나간 사람을 찾으려면 사용자 ID를 붙여넣으세요.",
+    "searchFailed": "멤버를 검색하지 못했습니다. 다시 시도하세요.",
+    "useId": "ID {{id}} 사용"
   },
   "pagination": {
     "previous": "이전",
@@ -71,5 +74,13 @@
     "blockedTitle": "케이스 #{{id}}은(는) 아직 삭제할 수 없습니다",
     "blockedDesc": "이 임시 차단은 아직 활성 상태입니다. 케이스를 삭제하면 자동 차단 해제가 취소되어 영구 차단이 됩니다. 차단이 만료된 후에 삭제할 수 있습니다.",
     "expires": "만료"
-  }
+  },
+  "status": {
+    "running": "{{when}} 만료",
+    "ended": "종료됨",
+    "overdue": "만료됨, 해제 대기 중",
+    "unbanFailed": "자동 차단 해제에 실패했습니다"
+  },
+  "details": "케이스 #{{id}} 세부 정보",
+  "memberWarnings": "이 멤버의 경고: {{total}}"
 }

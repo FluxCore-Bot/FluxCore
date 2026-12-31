@@ -15,6 +15,7 @@ import {
   logger,
 } from "@fluxcore/utils";
 import { createWarning, getWarningCount } from "@fluxcore/systems/warnings/persistence";
+import { postToModLog } from "@fluxcore/systems/moderation/modLog";
 import { checkAndExecutePunishment } from "@fluxcore/systems/warnings/escalation";
 import { getWarnSettings } from "@fluxcore/systems/warnings/config";
 import { MAX_REASON_LENGTH } from "@fluxcore/systems/warnings/constants";
@@ -109,6 +110,14 @@ const command: Command = {
         userId: target.id,
         moderatorId: interaction.user.id,
         reason,
+      });
+
+      await postToModLog(interaction.guild!, {
+        action: "warn",
+        targetId: target.id,
+        moderatorId: interaction.user.id,
+        reason,
+        reference: `Warning #${warning.id}`,
       });
 
       const warnCount = await getWarningCount(interaction.guildId!, target.id);

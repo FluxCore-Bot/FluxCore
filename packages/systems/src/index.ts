@@ -16,6 +16,7 @@ export { getWarnSettings, upsertWarnSettings, getPunishments, addPunishment, rem
 export { createModCase, getModCases, getModCaseById, getModCaseStats, updateModCase, deleteModCase, getModSettings, upsertModSettings } from "./moderation/persistence.js";
 export { startTempbanScheduler, stopTempbanScheduler, checkExpiredTempbans } from "./moderation/scheduler.js";
 export { dmOnPunishment } from "./moderation/dm.js";
+export { postToModLog } from "./moderation/modLog.js";
 
 // Role Panels
 export { getRolePanels, getRolePanel, getRolePanelByName, getRolePanelByMessageId, createRolePanel, updateRolePanel, deleteRolePanel, updatePanelMessageId } from "./rolePanel/persistence.js";

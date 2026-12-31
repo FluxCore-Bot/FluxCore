@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useParams } from "@tanstack/react-router";
+import { useParams, useSearch } from "@tanstack/react-router";
 import { toast } from "sonner";
 import { useTranslation } from "react-i18next";
 import { ApiError } from "../../../shared/lib/client";
@@ -46,7 +46,8 @@ import { PageSkeleton, TableSkeleton, FormSkeleton } from "../../../shared/ui/sk
 export function WarningsPage() {
   const { t } = useTranslation("warnings");
   const { guildId } = useParams({ from: "/guild/$guildId" });
-  const [userFilter, setUserFilter] = useState("");
+  const { user } = useSearch({ from: "/guild/$guildId/warnings" });
+  const [userFilter, setUserFilter] = useState(user ?? "");
   const [page, setPage] = useState(1);
 
   // Warnings data

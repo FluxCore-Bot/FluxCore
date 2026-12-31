@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Tapis mengikut ID Pengguna...",
-    "allActions": "Semua Tindakan"
+    "allActions": "Semua Tindakan",
+    "anyMember": "Semua ahli",
+    "memberHint": "Cari mengikut nama, atau tampal ID pengguna untuk mencari seseorang yang telah keluar.",
+    "searchFailed": "Tidak dapat mencari ahli. Cuba semula.",
+    "useId": "Gunakan ID {{id}}"
   },
   "pagination": {
     "previous": "Sebelumnya",
@@ -71,5 +74,13 @@
     "blockedTitle": "Kes #{{id}} belum boleh dipadam",
     "blockedDesc": "Tempban ini masih aktif. Memadam kesnya akan membatalkan nyahsekat automatik dan menjadikan sekatan itu kekal. Anda boleh memadamnya selepas sekatan tamat.",
     "expires": "Tamat"
-  }
+  },
+  "status": {
+    "running": "Tamat {{when}}",
+    "ended": "Selesai",
+    "overdue": "Telah tamat, menunggu ditarik balik",
+    "unbanFailed": "Nyahsekat automatik gagal"
+  },
+  "details": "Butiran kes #{{id}}",
+  "memberWarnings": "Amaran untuk ahli ini: {{total}}"
 }

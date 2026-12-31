@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Filtruj po ID użytkownika...",
-    "allActions": "Wszystkie akcje"
+    "allActions": "Wszystkie akcje",
+    "anyMember": "Wszyscy członkowie",
+    "memberHint": "Szukaj po nazwie lub wklej ID użytkownika, aby znaleźć kogoś, kto opuścił serwer.",
+    "searchFailed": "Nie udało się wyszukać członków. Spróbuj ponownie.",
+    "useId": "Użyj ID {{id}}"
   },
   "pagination": {
     "previous": "Poprzednia",
@@ -71,5 +74,13 @@
     "blockedTitle": "Sprawy #{{id}} nie można jeszcze usunąć",
     "blockedDesc": "Ten ban tymczasowy jest nadal aktywny. Usunięcie sprawy anulowałoby automatyczne zdjęcie bana i uczyniło go stałym. Możesz ją usunąć po wygaśnięciu bana.",
     "expires": "Wygasa"
-  }
+  },
+  "status": {
+    "running": "Wygasa {{when}}",
+    "ended": "Zakończone",
+    "overdue": "Wygasło, czeka na zdjęcie",
+    "unbanFailed": "Automatyczne odbanowanie nie powiodło się"
+  },
+  "details": "Szczegóły sprawy #{{id}}",
+  "memberWarnings": "Ostrzeżenia tego członka: {{total}}"
 }

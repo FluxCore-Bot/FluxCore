@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "Filter berdasarkan ID Pengguna...",
-    "allActions": "Semua Aksi"
+    "allActions": "Semua Aksi",
+    "anyMember": "Semua anggota",
+    "memberHint": "Cari berdasarkan nama, atau tempel ID pengguna untuk menemukan orang yang sudah keluar.",
+    "searchFailed": "Tidak dapat mencari anggota. Coba lagi.",
+    "useId": "Gunakan ID {{id}}"
   },
   "pagination": {
     "previous": "Sebelumnya",
@@ -71,5 +74,13 @@
     "blockedTitle": "Kasus #{{id}} belum dapat dihapus",
     "blockedDesc": "Tempban ini masih aktif. Menghapus kasusnya akan membatalkan unban otomatis dan membuat ban menjadi permanen. Anda dapat menghapusnya setelah ban berakhir.",
     "expires": "Berakhir"
-  }
+  },
+  "status": {
+    "running": "Berakhir {{when}}",
+    "ended": "Selesai",
+    "overdue": "Kedaluwarsa, menunggu dicabut",
+    "unbanFailed": "Unban otomatis gagal"
+  },
+  "details": "Detail kasus #{{id}}",
+  "memberWarnings": "Peringatan untuk anggota ini: {{total}}"
 }

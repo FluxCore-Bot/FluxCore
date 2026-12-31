@@ -29,8 +29,11 @@
     "noCasesDesc": "No moderation cases match your filters"
   },
   "filter": {
-    "userPlaceholder": "סנן לפי מזהה משתמש...",
-    "allActions": "כל הפעולות"
+    "allActions": "כל הפעולות",
+    "anyMember": "כל החברים",
+    "memberHint": "אפשר לחפש לפי שם, או להדביק מזהה משתמש כדי למצוא מישהו שעזב.",
+    "searchFailed": "לא ניתן לחפש חברים. יש לנסות שוב.",
+    "useId": "שימוש במזהה {{id}}"
   },
   "pagination": {
     "previous": "הקודם",
@@ -71,5 +74,13 @@
     "blockedTitle": "עדיין לא ניתן למחוק את תיק #{{id}}",
     "blockedDesc": "החסימה הזמנית הזו עדיין פעילה. מחיקת התיק תבטל את הסרת החסימה האוטומטית ותהפוך את החסימה לקבועה. ניתן יהיה למחוק אותו לאחר שהחסימה תפוג.",
     "expires": "תפוגה"
-  }
+  },
+  "status": {
+    "running": "תפוגה {{when}}",
+    "ended": "הסתיים",
+    "overdue": "פג תוקף, ממתין להסרה",
+    "unbanFailed": "הסרת החסימה האוטומטית נכשלה"
+  },
+  "details": "פרטי תיק #{{id}}",
+  "memberWarnings": "אזהרות לחבר זה: {{total}}"
 }

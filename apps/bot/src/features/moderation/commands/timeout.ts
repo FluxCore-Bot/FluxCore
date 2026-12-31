@@ -15,6 +15,7 @@ import {
   formatDuration,
   logger,
 } from "@fluxcore/utils";
+import { postToModLog } from "@fluxcore/systems/moderation/modLog";
 import { createModCase } from "@fluxcore/systems/moderation/persistence";
 import { getModSettings } from "@fluxcore/systems/moderation/persistence";
 import { dmOnPunishment } from "@fluxcore/systems/moderation/dm";
@@ -148,7 +149,7 @@ const command: Command = {
     }
 
     const durationSecs = Math.floor(durationMs / 1000);
-    await createModCase({
+    const modCase = await createModCase({
       guildId: interaction.guildId!,
       targetId: target.id,
       moderatorId: interaction.user.id,
@@ -156,6 +157,14 @@ const command: Command = {
       reason,
       duration: durationSecs,
       expiresAt: new Date(Date.now() + durationMs),
+    });
+    await postToModLog(interaction.guild!, {
+      action: "timeout",
+      targetId: target.id,
+      moderatorId: interaction.user.id,
+      reason,
+      expiresAt: modCase.expiresAt,
+      reference: `Case #${modCase.id}`,
     });
 
     await interaction.editReply({

@@ -2,7 +2,6 @@ import { useState } from "react";
 import { useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
-import { Search } from "lucide-react";
 import { CASES_PER_PAGE } from "@fluxcore/systems/moderation/constants";
 import { PageHeader } from "../../../shared/components/PageHeader";
 import { StatsCard } from "../../../shared/components/StatsCard";
@@ -10,7 +9,6 @@ import { TableSkeleton } from "../../../shared/ui/skeletons";
 import { Icon } from "../../../shared/components/Icon";
 import { Alert } from "../../../shared/ui/alert";
 import { Button } from "../../../shared/ui/button";
-import { Input } from "../../../shared/ui/input";
 import { Textarea } from "../../../shared/ui/textarea";
 import {
   Select,
@@ -40,23 +38,19 @@ import {
   useDeleteModCase,
   useUpdateModCase,
 } from "../../../features/moderation/hooks/useModeration";
+import { CaseRow } from "../../../features/moderation/components/CaseRow";
+import { MemberFilter } from "../../../features/moderation/components/MemberFilter";
+import { MemberWarningsLink } from "../../../features/moderation/components/MemberWarningsLink";
+import { usePermissions } from "../../../features/permissions/hooks/usePermissions";
+import { useMembersByIds } from "../../../shared/hooks/useMembers";
 import { DeleteCaseDialog } from "../../../features/moderation/components/DeleteCaseDialog";
 import { ModerationSettings } from "../../../features/moderation/components/ModerationSettings";
 import { ApiError } from "../../../shared/lib/client";
 import type { ModCase } from "../../../shared/lib/schemas";
 import { Shield, Clock, Activity } from "lucide-react";
 
-const ACTION_KEYS = ["ban", "tempban", "kick", "timeout", "softban", "warn", "note"] as const;
-
-const ACTION_COLORS: Record<string, string> = {
-  ban: "text-danger",
-  tempban: "text-warning",
-  kick: "text-warning",
-  timeout: "text-warning",
-  softban: "text-warning",
-  warn: "text-warning",
-  note: "text-text-muted",
-};
+// No "warn": warnings are kept separately and never become cases.
+const ACTION_KEYS = ["ban", "tempban", "kick", "timeout", "softban", "note"] as const;
 
 export function ModerationPage() {
   const { t } = useTranslation("moderation");
@@ -72,6 +66,7 @@ export function ModerationPage() {
     data: casesData,
     error: casesError,
     isFetching: casesFetching,
+    isPlaceholderData: casesStale,
     refetch: refetchCases,
   } = useModCases(guildId, {
     page,
@@ -83,7 +78,16 @@ export function ModerationPage() {
   const deleteMutation = useDeleteModCase(guildId);
   const updateMutation = useUpdateModCase(guildId);
 
+  const { can } = usePermissions(guildId);
+  const canManage = can("moderation.cases.manage");
+  const columns = canManage ? 7 : 6;
+
   const cases = casesData?.cases ?? [];
+  const { data: people = [] } = useMembersByIds(
+    guildId,
+    cases.flatMap((c) => [c.targetId, c.moderatorId]),
+  );
+  const peopleById = new Map(people.map((person) => [person.id, person]));
   const totalPages = Math.max(1, Math.ceil((casesData?.total ?? 0) / CASES_PER_PAGE));
   const casesForbidden = casesError instanceof ApiError && casesError.status === 403;
 
@@ -159,19 +163,14 @@ export function ModerationPage() {
 
         {/* Filters */}
         <div className="flex flex-wrap gap-3">
-          <div className="relative">
-            <Search className="pointer-events-none absolute start-3 top-1/2 h-4 w-4 -translate-y-1/2 text-text-muted" strokeWidth={1.5} />
-            <Input
-              type="text"
-              placeholder={t("filter.userPlaceholder")}
-              value={userFilter}
-              onChange={(e) => {
-                setUserFilter(e.target.value);
-                setPage(1);
-              }}
-              className="w-auto ps-9 sm:w-64"
-            />
-          </div>
+          <MemberFilter
+            guildId={guildId}
+            value={userFilter}
+            onChange={(userId) => {
+              setUserFilter(userId);
+              setPage(1);
+            }}
+          />
           <Select
             value={actionFilter}
             onValueChange={(value) => {
@@ -192,6 +191,8 @@ export function ModerationPage() {
             </SelectContent>
           </Select>
         </div>
+
+        {userFilter && <MemberWarningsLink guildId={guildId} userId={userFilter} />}
 
         {casesError && (
           <Alert variant="destructive" className="flex flex-wrap items-center justify-between gap-3 p-4">
@@ -216,27 +217,30 @@ export function ModerationPage() {
           </Alert>
         )}
 
-        {!casesData && !casesError && <TableSkeleton rows={CASES_PER_PAGE} columns={7} />}
+        {!casesData && !casesError && <TableSkeleton rows={CASES_PER_PAGE} columns={columns} />}
 
         {/* Table */}
         {casesData && (
-          <div className="overflow-x-auto rounded-lg border border-border glass-edge">
+          <div
+            aria-busy={casesStale}
+            className={`overflow-x-auto rounded-lg border border-border glass-edge transition-opacity ${casesStale ? "opacity-60" : ""}`}
+          >
             <Table>
               <TableHeader>
                 <TableRow>
-                  <TableHead>{t("table.id")}</TableHead>
-                  <TableHead>{t("table.action")}</TableHead>
-                  <TableHead>{t("table.target")}</TableHead>
-                  <TableHead>{t("table.moderator")}</TableHead>
-                  <TableHead>{t("table.reason")}</TableHead>
-                  <TableHead>{t("table.date")}</TableHead>
-                  <TableHead>{t("table.actions")}</TableHead>
+                  <TableHead className="px-5">{t("table.id")}</TableHead>
+                  <TableHead className="px-3">{t("table.action")}</TableHead>
+                  <TableHead className="px-3">{t("table.target")}</TableHead>
+                  <TableHead className="px-3">{t("table.moderator")}</TableHead>
+                  <TableHead className="px-3">{t("table.reason")}</TableHead>
+                  <TableHead className="px-3">{t("table.date")}</TableHead>
+                  {canManage && <TableHead className="px-3">{t("table.actions")}</TableHead>}
                 </TableRow>
               </TableHeader>
               <TableBody>
                 {cases.length === 0 ? (
                   <TableRow>
-                    <TableCell colSpan={7}>
+                    <TableCell colSpan={columns}>
                       <div className="flex flex-col items-center gap-4 py-12 text-center">
                         <Icon name="gavel" size={48} className="text-text-muted" />
                         <div>
@@ -248,45 +252,15 @@ export function ModerationPage() {
                   </TableRow>
                 ) : (
                   cases.map((modCase) => (
-                    <TableRow key={modCase.id}>
-                      <TableCell className="font-mono text-text-muted">#{modCase.id}</TableCell>
-                      <TableCell>
-                        <span className={`font-medium ${ACTION_COLORS[modCase.action] ?? "text-text"}`}>
-                          {t(`actions.${modCase.action}`, { defaultValue: modCase.action })}
-                        </span>
-                      </TableCell>
-                      <TableCell className="font-mono text-xs">{modCase.targetId}</TableCell>
-                      <TableCell className="font-mono text-xs">{modCase.moderatorId}</TableCell>
-                      <TableCell className="max-w-48 truncate text-text-muted">
-                        {modCase.reason ?? t("table.noReason")}
-                      </TableCell>
-                      <TableCell className="text-text-muted">
-                        {new Date(modCase.createdAt).toLocaleDateString()}
-                      </TableCell>
-                      <TableCell>
-                        <div className="flex gap-2">
-                          <Button
-                            variant="ghost"
-                            size="icon"
-                            onClick={() => handleEditStart(modCase)}
-                            title={t("editReason")}
-                            aria-label={t("editReason")}
-                          >
-                            <Icon name="edit" size={16} />
-                          </Button>
-                          <Button
-                            variant="ghost"
-                            size="icon"
-                            onClick={() => setDeletingCase(modCase)}
-                            className="hover:text-danger"
-                            title={t("deleteCase")}
-                            aria-label={t("deleteCase")}
-                          >
-                            <Icon name="delete" size={16} />
-                          </Button>
-                        </div>
-                      </TableCell>
-                    </TableRow>
+                    <CaseRow
+                      key={modCase.id}
+                      modCase={modCase}
+                      people={peopleById}
+                      canManage={canManage}
+                      columns={columns}
+                      onEdit={handleEditStart}
+                      onDelete={setDeletingCase}
+                    />
                   ))
                 )}
               </TableBody>
@@ -354,6 +328,7 @@ export function ModerationPage() {
 
       <DeleteCaseDialog
         modCase={deletingCase}
+        people={peopleById}
         onClose={() => setDeletingCase(null)}
         onConfirm={handleDelete}
       />
