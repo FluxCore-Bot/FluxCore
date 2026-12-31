@@ -43,8 +43,8 @@ category on independently.
   without it loses the entry from the guild sidebar and from the search box
   you open with ⌘K or Ctrl+K (⌘P and Ctrl+P open the same box), though
   reaching the page by its address from a bookmark or a shared link still
-  works. **Manage Config** governs the category cards, to read them as well
-  as to change them: without it that part of the Event Logs tab reads
+  works. **Manage Config** governs the category settings, to read them as well
+  as to change them: without it the Settings tab reads
   *You don't have permission to view this.* and the event table below it loads as
   usual, provided you hold View Logs. The third permission is **View
   Analytics**, which the Permissions page lists under **Actions**, not under
@@ -60,36 +60,31 @@ category on independently.
 
 ## Setting up logging
 
-Open **Logs** in the guild sidebar — it sits between **Starboard** and
-**Permissions** — and switch to the **Event Logs** tab. The page opens on
-**Activity Logs**, which is about automation rules rather than server
-events; the logging described on this page lives entirely under **Event
-Logs**.
-
-The Event Logs tab has two halves, both headed *Event Log Browser*: a grid
-of one card per category on top, and the table of recorded events beneath
-it.
+Open **Logs** in the guild sidebar, in the **Moderation** group. The page has
+three tabs. **Activity Logs** is about automation rules rather than server
+events. **Event Logs** holds the table of recorded events, and **Settings** has
+one row per category that decides what is recorded and where it is posted.
 
 To turn a category on:
 
-1. On that category's card, open the dropdown reading **Select log channel**
+1. On the **Settings** tab, find that category's row and open the dropdown reading **Select log channel**
    and pick the channel that will receive this category's embeds. Choosing a
    channel saves at once — there is no save button anywhere on this page.
-2. Switch the toggle in the card's top-right corner on. This also saves at
+2. Switch the toggle at the end of the row on. This also saves at
    once, because a channel is now selected.
 
-A card with no channel selected yet saves nothing when you move its toggle —
+A row with no channel selected yet saves nothing when you move its toggle —
 but the toggle keeps the position you left it in, and the next channel you
-pick on that card is saved together with that position. So the reverse order
+pick on that row is saved together with that position. So the reverse order
 works as well: switching the toggle on first and then picking a channel
-leaves the category on. What does not work is leaving a card with no channel
+leaves the category on. What does not work is leaving a row with no channel
 at all, since the toggle alone never reaches the server. Do not flip the
 toggle back to correct for a missing channel — that only stores the category
 as off once you pick one.
 
-There are seven cards — **Message Events**, **Member Events**, **Voice
+There are seven categories — **Message Events**, **Member Events**, **Voice
 Events**, **Channel Events**, **Role Events**, **Server Events**, and
-**Moderation Events** — and each is separate. A card you never touch
+**Moderation Events** — and each is separate. A row you never touch
 stays off, and the seven categories can point at seven different channels or
 all at the same one.
 
@@ -97,18 +92,17 @@ all at the same one.
 
 <ScreenshotPlaceholder
   src="/screenshots/logging.png"
-  alt="The dashboard Logs page, Event Logs tab: the category cards above the event table"
+  alt="The dashboard Logs page, Event Logs tab: the filters above the event table"
   route="/guild/$guildId/logs"
 />
 
-### A category card
+### A category on the Settings tab
 
 | Control | Effect |
 | --- | --- |
-| Toggle (top-right) | Turns this category's logging on or off. Off stops both the Discord embeds and the dashboard entries for every event in the category; entries already recorded are kept. It saves on the spot only when the card already has a channel selected; with no channel it holds the position you left it in until you pick one. |
-| **Select log channel** | The channel that receives this category's embeds. Standard text channels only. Selecting one saves the card immediately, together with the toggle at its current position — so picking a channel on a card whose toggle is off leaves it off, and picking one on a card whose toggle you already switched on turns it on. |
-| Event-name badges | A read-only list of the event names belonging to the category. At most four names are shown; if the category has more than four, a *+N more* badge follows the fourth and N is the number left unshown. Channel Events, Role Events, and Server Events have four or fewer, so those three cards list every name and carry no *+N more*. The badges describe the category, not a set of switches: there is no per-event control anywhere on the page, and enabling a category enables every event in it that the bot records. |
-| Footer line | Appears once the card has been saved. Reads *Active* or *Disabled* to match the stored toggle, followed by a count of ignored channels when the category has any. The dashboard has no control for setting ignored channels or ignored roles. |
+| Toggle | Turns this category's logging on or off. Off stops both the Discord embeds and the dashboard entries for every event in the category; entries already recorded are kept. It saves on the spot only when the row already has a channel selected; with no channel it holds the position you left it in until you pick one. |
+| **Select log channel** | The channel that receives this category's embeds. Standard text channels only. Selecting one saves the row immediately, together with the toggle at its current position — so picking a channel on a row whose toggle is off leaves it off, and picking one on a row whose toggle you already switched on turns it on. |
+| Event names under the category | A read-only list of every event belonging to it. There is no per-event control anywhere on the page: enabling a category enables every event in it that the bot records. If the category ignores any channels, their number follows. The dashboard has no control for setting ignored channels or ignored roles. |
 
 ### The event table
 
@@ -116,8 +110,9 @@ all at the same one.
 | --- | --- |
 | Category dropdown | Narrows the table to one category. **All Categories** clears it. Changing it returns you to page 1. |
 | **All members** | Narrows the table to events about one person. Search by name, or paste a user ID to find someone who has left. Changing it returns you to page 1. |
-| Entries badge | The number of entries matching the current filters, not the number stored. |
-| Table columns | Timestamp, Category, Event, Target, Details, Executor. Target is the member, channel or role the event is about, by name; a member's name opens their [history](/guide/features/moderation#member-history). Details shows what happened: the message that was deleted, the text before and after an edit, the roles added or removed, or the reason. Executor is who did it, where Discord says so, and an em dash otherwise. Event shows the internal name (`messageDelete`). |
+| Entries | The number of entries matching the current filters, not the number stored. |
+| Table columns | Event, Category, Target, Details, Executor, Timestamp. Target is the member, channel or role the event is about, by name; a member's name opens their [history](/guide/features/moderation#member-history). Details shows what happened: the message that was deleted, the text before and after an edit, the roles added or removed, or the reason. Executor is who did it, where Discord says so, and an em dash otherwise. Event shows the internal name (`messageDelete`). |
+| Clicking a row | Opens the event in a panel at the side, with everything it recorded instead of the first lines. The table stays usable, so you can click the next one or use the arrows at the top of the panel. **Esc** closes it. On narrower screens the panel covers the page. |
 | **Previous** / **Next** | Move through the results 25 rows at a time. |
 
 Entries older than 90 days are deleted. The bot performs that cleanup once
@@ -126,7 +121,7 @@ every 24 hours while it is running.
 ## What gets logged
 
 Turning a category on covers these events. The names are the ones shown in
-the Event column and on the card badges.
+the Event column and on the Settings tab.
 
 | Category | Recorded |
 | --- | --- |
@@ -149,8 +144,8 @@ A few of these need explaining:
   not members doing it to themselves.
 - **Moderation Events** covers actions taken with the bot's commands, and the
   bot giving up on lifting an expired tempban, which is recorded even when the
-  card is off. Moderator notes are private to staff and are never logged. If
-  this card and the **Mod Log Channel** on the Moderation page point at the
+  row is off. Moderator notes are private to staff and are never logged. If
+  this row and the **Mod Log Channel** on the Moderation page point at the
   same channel, each action is posted there once.
 
 Two exclusions apply without any setting of yours:

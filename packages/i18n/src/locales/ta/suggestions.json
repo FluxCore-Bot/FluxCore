@@ -66,5 +66,6 @@
     "next": "அடுத்து",
     "page": "பக்கம் {{page}} / {{total}}"
   },
-  "confirmDelete": "Are you sure you want to delete this suggestion? This action cannot be undone."
+  "confirmDelete": "Are you sure you want to delete this suggestion? This action cannot be undone.",
+  "details": "பரிந்துரை #{{id}}"
 }

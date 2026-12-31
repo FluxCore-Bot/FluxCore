@@ -69,5 +69,6 @@
   "deleteTitle": "경고 #{{id}}을(를) 삭제할까요?",
   "deleteAll": "경고 {{total}}개 모두 삭제",
   "deleteAllTitle": "{{name}}의 경고 {{total}}개를 모두 삭제할까요?",
-  "removeRuleTitle": "경고 {{threshold}}회 규칙을 제거할까요?"
+  "removeRuleTitle": "경고 {{threshold}}회 규칙을 제거할까요?",
+  "details": "경고 #{{id}}"
 }

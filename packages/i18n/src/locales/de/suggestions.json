@@ -66,5 +66,6 @@
     "next": "Weiter",
     "page": "Seite {{page}} von {{total}}"
   },
-  "confirmDelete": "Möchtest du diesen Vorschlag wirklich löschen? Diese Aktion kann nicht rückgängig gemacht werden."
+  "confirmDelete": "Möchtest du diesen Vorschlag wirklich löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
+  "details": "Vorschlag #{{id}}"
 }

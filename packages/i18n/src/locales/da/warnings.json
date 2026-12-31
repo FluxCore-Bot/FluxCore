@@ -69,5 +69,6 @@
   "deleteTitle": "Slet advarsel #{{id}}?",
   "deleteAll": "Slet alle {{total}} advarsler",
   "deleteAllTitle": "Slet alle {{total}} advarsler for {{name}}?",
-  "removeRuleTitle": "Fjern reglen ved {{threshold}} advarsler?"
+  "removeRuleTitle": "Fjern reglen ved {{threshold}} advarsler?",
+  "details": "Advarsel #{{id}}"
 }

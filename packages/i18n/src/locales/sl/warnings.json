@@ -69,5 +69,6 @@
   "deleteTitle": "Izbrisati opozorilo #{{id}}?",
   "deleteAll": "Izbriši vsa opozorila ({{total}})",
   "deleteAllTitle": "Izbrisati vsa opozorila člana {{name}} ({{total}})?",
-  "removeRuleTitle": "Odstraniti pravilo pri {{threshold}} opozorilih?"
+  "removeRuleTitle": "Odstraniti pravilo pri {{threshold}} opozorilih?",
+  "details": "Opozorilo #{{id}}"
 }

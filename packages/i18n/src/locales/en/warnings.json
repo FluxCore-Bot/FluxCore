@@ -69,5 +69,6 @@
   "deleteTitle": "Delete warning #{{id}}?",
   "deleteAll": "Delete all {{total}} warnings",
   "deleteAllTitle": "Delete all {{total}} warnings for {{name}}?",
-  "removeRuleTitle": "Remove the rule at {{threshold}} warnings?"
+  "removeRuleTitle": "Remove the rule at {{threshold}} warnings?",
+  "details": "Warning #{{id}}"
 }

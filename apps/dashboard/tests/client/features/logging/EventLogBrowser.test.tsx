@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { describe, it, expect, vi, beforeAll } from "vitest";
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import type { LogFilters } from "../../../../src/client/features/logging/hooks/useLogging";
 
@@ -103,6 +103,13 @@ describe("EventLogBrowser", () => {
     for (const text of ["#general", "helo", "hello", "Helper, gone"]) {
       expect(screen.getByText(text)).toBeInTheDocument();
     }
+  });
+
+  it("opens an event beside the list", async () => {
+    render(<EventLogBrowser />);
+    await userEvent.click(screen.getByRole("button", { name: "messageUpdate" }));
+    const panel = screen.getByRole("dialog", { name: "messageUpdate" });
+    for (const text of ["#general", "helo", "hello"]) expect(within(panel).getByText(text)).toBeInTheDocument();
   });
 
   it("sends no category param while the all-categories option is selected", async () => {

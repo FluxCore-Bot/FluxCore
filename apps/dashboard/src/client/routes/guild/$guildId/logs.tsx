@@ -7,11 +7,11 @@ import { EventLogConfig } from "../../../features/logging/components/EventLogCon
 import { EventLogBrowser } from "../../../features/logging/components/EventLogBrowser";
 
 export function LogsPage() {
-  const { t } = useTranslation("logs");
+  const { t } = useTranslation(["logs", "common"]);
   const [activeTab, setActiveTab] = useState("activity");
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-6">
       <PageHeader
         title={t("title")}
         subtitle={t("subtitle")}
@@ -21,17 +21,17 @@ export function LogsPage() {
         <TabsList>
           <TabsTrigger value="activity">{t("tabs.activity")}</TabsTrigger>
           <TabsTrigger value="events">{t("tabs.events")}</TabsTrigger>
+          <TabsTrigger value="settings">{t("common:nav.settings")}</TabsTrigger>
         </TabsList>
 
-        <TabsContent value="activity">
+        <TabsContent value="activity" className="mt-4">
           <LogsTable />
         </TabsContent>
-
-        <TabsContent value="events">
-          <div className="space-y-8">
-            <EventLogConfig />
-            <EventLogBrowser />
-          </div>
+        <TabsContent value="events" className="mt-4">
+          <EventLogBrowser />
+        </TabsContent>
+        <TabsContent value="settings" className="mt-4">
+          <EventLogConfig />
         </TabsContent>
       </Tabs>
     </div>

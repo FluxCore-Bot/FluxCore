@@ -66,5 +66,6 @@
     "next": "Siguiente",
     "page": "Pagina {{page}} de {{total}}"
   },
-  "confirmDelete": "¿Seguro que quieres eliminar esta sugerencia? Esta acción no se puede deshacer."
+  "confirmDelete": "¿Seguro que quieres eliminar esta sugerencia? Esta acción no se puede deshacer.",
+  "details": "Sugerencia #{{id}}"
 }

@@ -173,9 +173,9 @@ it, and anyone added to it — can close it, or pull other members in and out.
 
 Open **Tickets** from the guild sidebar. The page is headed *Ticket System*,
 subtitled *Create support ticket panels and manage open tickets from the
-dashboard.*, with four cards across the top — **Total Tickets**, **Open**,
-**Claimed**, and **Panels** — over three tabs: **Active Tickets**, **Panel
-Builder**, and **Settings**.
+dashboard.*, with three tabs — **Active Tickets**, **Panel
+Builder**, and **Settings** — and four numbers beside them: **Total Tickets**,
+**Open**, **Claimed**, and **Panels**.
 
 ## What each dashboard control does
 
@@ -185,7 +185,7 @@ Builder**, and **Settings**.
   route="/guild/$guildId/tickets"
 />
 
-### The four cards
+### The four numbers
 
 **Total Tickets**, **Open** and **Claimed** count every ticket in the server and
 do not change when you filter the list. **Panels** counts the stored ticket panels.
@@ -194,19 +194,18 @@ do not change when you filter the list. **Panels** counts the stored ticket pane
 
 | Control | Effect |
 | --- | --- |
-| **Filter**: **All**, **Open**, **Claimed**, **Closed** | Limits the table to one status, and returns to page 1. The counters at the top always cover every ticket. |
-| Table columns | #, User, Subject, Status, Assignee, Created. People are shown by name, and a name opens that member's [history](/guide/features/moderation#member-history). Subject shows the category the ticket was opened under, or `--` when it has none. Rows are newest first. |
-| Ticket number | Opens the ticket: who opened and claimed it, the answers they gave in the form, the close reason, and **Open in Discord**, which goes to the ticket's channel, or to its transcript once it is closed. |
-| Close (X) button on a row | Shown on any row that is not already closed. Asks *Close* / *This action cannot be undone.* first. Confirming closes the ticket the same way the button in Discord does: the transcript is saved, the channel says who closed it, and the channel is deleted. If Discord refuses, or the bot does not answer, an error says why and nothing is reported as done. |
-| Document icon on a row | Appears only for a ticket whose transcript was saved to your transcript channel. It opens that transcript's message in Discord in a new tab. |
-| **Back** / **Next** | Move through the list twenty rows at a time. They appear only when there is more than one page. |
+| Status dropdown: **All**, **Open**, **Claimed**, **Closed** | Limits the table to one status, and returns to page 1. The numbers at the top always cover every ticket. |
+| Table columns | ID, User, Subject, Status, Assignee, Created. People are shown by name, and a name opens that member's [history](/guide/features/moderation#member-history). Subject shows the category the ticket was opened under, or a dash when it has none. Rows are newest first. |
+| Ticket number, or anywhere on the row | Opens the ticket in a panel at the side: who opened and claimed it, the answers they gave in the form, the close reason, and **Open in Discord**, which goes to the ticket's channel, or to its transcript once it is closed. The table stays usable, so you can click the next ticket or use the arrows at the top of the panel. **Esc** closes it. On narrower screens the panel covers the page. |
+| Close (X) button on a row, or **Close** in the panel | Shown for any ticket that is not already closed, if you hold **Manage Tickets**. Asks *Close* / *This action cannot be undone.* first. Confirming closes the ticket the same way the button in Discord does: the transcript is saved, the channel says who closed it, and the channel is deleted. If Discord refuses, or the bot does not answer, an error says why and nothing is reported as done. |
+| **Previous** / **Next** | Move through the list twenty rows at a time. They appear only when there is more than one page. |
 
 ### Panel Builder tab
 
 | Control | Effect |
 | --- | --- |
-| Table columns | Name, Channel, Ticket Category, Status. Channel is shown as a raw channel ID. Ticket Category lists the panel's buttons as badges. |
-| Status badge | Reads *Default* until the panel has been posted in Discord and *Deploy Panel* after. |
+| Table columns | Name, Channel, Ticket Category, Status. Ticket Category lists the panel's buttons as badges. |
+| Status badge | Reads *Draft* until the panel has been posted in Discord and *Deployed* after. |
 | **Panel Title** | The panel's name, 1 to 50 characters. |
 | **Channel** | Picks the standard text channel the panel is posted in. Stored with the panel. |
 | **Create Panel** | Stores the panel. Both fields are required — leaving either empty replies *Failed to create ticket panel* without creating anything. The panel is created with exactly one category, labelled **Open Ticket**; the tab offers no way to add a second category, an emoji, a description, per-category staff roles, or form fields. |
@@ -216,13 +215,13 @@ do not change when you filter the list. **Panels** counts the stored ticket pane
 ### Settings tab
 
 Nothing here is saved until you press **Save**, which saves every field at
-once and reports *Ticket settings saved*. The button stays greyed out until
-you change something.
+once and reports *Ticket settings saved*. Once you change something, a bar with
+**Save** and **Discard changes** appears at the bottom.
 
 | Control | Effect |
 | --- | --- |
 | **Staff roles** | *Can see and claim tickets.* The roles you pick are granted access to a new ticket channel — view, send, read history, attach files, manage messages — and are the ones allowed to claim. The channel access applies only when the panel category the ticket was opened under carries no staff roles of its own; a category that does carry its own gets those roles on the channel instead, and this list is not applied to that channel at all. Claiming is decided by this list in every case, never by the category's. Leaving this list empty means a ticket opened under a category with no staff roles of its own is visible to its creator and the bot alone, and claiming is open to anyone in the channel. Changing it affects new tickets only; channels already created keep the permissions they were made with. |
-| **Transcript Channel** | *Channel where ticket transcripts are saved on close.* Pick a standard text channel, or the none option to store transcripts nowhere. When it is set, closing a ticket posts the HTML transcript there and the ticket's row on the Active Tickets tab gains a link to it. When it is not, the transcript is discarded along with the channel. |
+| **Transcript Channel** | *Channel where ticket transcripts are saved on close.* Pick a standard text channel, or the none option to store transcripts nowhere. When it is set, closing a ticket posts the HTML transcript there and the ticket's panel gains a link to it. When it is not, the transcript is discarded along with the channel. |
 | **Max Tickets per User** | *Maximum number of open tickets a single user can have.* 1 to 25. A member at the limit is refused when they press a panel button. The count includes claimed tickets, not only unclaimed ones. |
 | **Auto-Close After (hours)** | 0 to 720. The bot closes a ticket nobody has written in for this long, transcript included, and checks every five minutes. 0, the default, turns this off. |
 | **Channel name format** | The name of each new ticket's channel, 1 to 50 characters, `ticket-{number}` unless you change it. `{number}` becomes the server's running ticket count padded to four digits, so the first ticket is `ticket-0001`; `{username}` becomes the opener's Discord username lowercased with everything but letters and digits stripped out. Only the first occurrence of each is replaced. A format with neither variable gives every ticket the same channel name. |

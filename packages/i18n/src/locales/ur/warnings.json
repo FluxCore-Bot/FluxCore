@@ -69,5 +69,6 @@
   "deleteTitle": "انتباہ #{{id}} حذف کریں؟",
   "deleteAll": "تمام {{total}} انتباہات حذف کریں",
   "deleteAllTitle": "{{name}} کے تمام {{total}} انتباہات حذف کریں؟",
-  "removeRuleTitle": "{{threshold}} انتباہات والا اصول ہٹائیں؟"
+  "removeRuleTitle": "{{threshold}} انتباہات والا اصول ہٹائیں؟",
+  "details": "انتباہ #{{id}}"
 }

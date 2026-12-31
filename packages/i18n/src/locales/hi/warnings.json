@@ -69,5 +69,6 @@
   "deleteTitle": "चेतावनी #{{id}} हटाएं?",
   "deleteAll": "सभी {{total}} चेतावनियां हटाएं",
   "deleteAllTitle": "{{name}} की सभी {{total}} चेतावनियां हटाएं?",
-  "removeRuleTitle": "{{threshold}} चेतावनियों वाला नियम हटाएं?"
+  "removeRuleTitle": "{{threshold}} चेतावनियों वाला नियम हटाएं?",
+  "details": "चेतावनी #{{id}}"
 }

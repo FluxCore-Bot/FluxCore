@@ -69,5 +69,6 @@
   "deleteTitle": "Waarschuwing #{{id}} verwijderen?",
   "deleteAll": "Alle {{total}} waarschuwingen verwijderen",
   "deleteAllTitle": "Alle {{total}} waarschuwingen van {{name}} verwijderen?",
-  "removeRuleTitle": "De regel bij {{threshold}} waarschuwingen verwijderen?"
+  "removeRuleTitle": "De regel bij {{threshold}} waarschuwingen verwijderen?",
+  "details": "Waarschuwing #{{id}}"
 }

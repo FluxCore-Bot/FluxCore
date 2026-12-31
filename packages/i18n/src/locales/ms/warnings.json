@@ -69,5 +69,6 @@
   "deleteTitle": "Padam amaran #{{id}}?",
   "deleteAll": "Padam semua {{total}} amaran",
   "deleteAllTitle": "Padam semua {{total}} amaran {{name}}?",
-  "removeRuleTitle": "Buang peraturan pada {{threshold}} amaran?"
+  "removeRuleTitle": "Buang peraturan pada {{threshold}} amaran?",
+  "details": "Amaran #{{id}}"
 }

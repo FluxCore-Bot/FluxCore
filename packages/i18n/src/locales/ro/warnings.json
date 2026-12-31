@@ -69,5 +69,6 @@
   "deleteTitle": "Ștergi avertismentul #{{id}}?",
   "deleteAll": "Șterge toate avertismentele ({{total}})",
   "deleteAllTitle": "Ștergi toate avertismentele lui {{name}} ({{total}})?",
-  "removeRuleTitle": "Elimini regula de la {{threshold}} avertismente?"
+  "removeRuleTitle": "Elimini regula de la {{threshold}} avertismente?",
+  "details": "Avertisment #{{id}}"
 }

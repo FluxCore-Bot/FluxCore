@@ -69,5 +69,6 @@
   "deleteTitle": "هشدار #{{id}} حذف شود؟",
   "deleteAll": "حذف هر {{total}} هشدار",
   "deleteAllTitle": "هر {{total}} هشدار {{name}} حذف شود؟",
-  "removeRuleTitle": "قانون {{threshold}} هشدار حذف شود؟"
+  "removeRuleTitle": "قانون {{threshold}} هشدار حذف شود؟",
+  "details": "هشدار #{{id}}"
 }

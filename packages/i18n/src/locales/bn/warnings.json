@@ -69,5 +69,6 @@
   "deleteTitle": "সতর্কতা #{{id}} মুছবেন?",
   "deleteAll": "সব {{total}}টি সতর্কতা মুছুন",
   "deleteAllTitle": "{{name}}-এর সব {{total}}টি সতর্কতা মুছবেন?",
-  "removeRuleTitle": "{{threshold}}টি সতর্কতার নিয়মটি সরাবেন?"
+  "removeRuleTitle": "{{threshold}}টি সতর্কতার নিয়মটি সরাবেন?",
+  "details": "সতর্কতা #{{id}}"
 }

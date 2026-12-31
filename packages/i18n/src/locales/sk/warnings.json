@@ -69,5 +69,6 @@
   "deleteTitle": "Odstrániť varovanie #{{id}}?",
   "deleteAll": "Odstrániť všetky varovania ({{total}})",
   "deleteAllTitle": "Odstrániť všetky varovania člena {{name}} ({{total}})?",
-  "removeRuleTitle": "Odstrániť pravidlo pri {{threshold}} varovaniach?"
+  "removeRuleTitle": "Odstrániť pravidlo pri {{threshold}} varovaniach?",
+  "details": "Varovanie #{{id}}"
 }
