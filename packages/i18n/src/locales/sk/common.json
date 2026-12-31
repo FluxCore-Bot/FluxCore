@@ -214,5 +214,12 @@
     "noBot": "FluxCore na tomto serveri nie je",
     "noAccess": "Tento server nemôžete otvoriť",
     "permissionsFailed": "Vaše oprávnenia sa nepodarilo overiť, niektoré stránky sa preto nemusia otvoriť."
+  },
+  "history": {
+    "title": "História člena",
+    "showFor": "Zobraziť históriu: {{name}}",
+    "nothing": "O tomto členovi zatiaľ nie sú žiadne záznamy.",
+    "hidden": "Niektoré záznamy tohto člena nemôžete vidieť.",
+    "latest": "Zobrazuje sa {{max}} najnovších z každého druhu."
   }
 }

@@ -57,7 +57,8 @@
     "enableButton": "Bật Khóa Máy Chủ",
     "disableButton": "Tắt Khóa Máy Chủ",
     "active": "Đang Khóa",
-    "inactive": "Không Khóa"
+    "inactive": "Không Khóa",
+    "liftDesc": "Thành viên có thể viết lại. Thao tác này đặt lại quyền Gửi tin nhắn của @everyone trong mọi kênh văn bản, kể cả kênh bạn tự khóa."
   },
   "events": {
     "title": "Sự Kiện Raid Gần Đây",
@@ -71,7 +72,8 @@
       "description": "Mô Tả",
       "time": "Thời Gian",
       "action": "Hành Động Đã Thực Hiện"
-    }
+    },
+    "failed": "Bot không thể thực hiện việc này. Hãy kiểm tra vai trò và quyền của bot."
   },
   "raidEventTypes": {
     "join_spike": "Đột Biến Tham Gia",

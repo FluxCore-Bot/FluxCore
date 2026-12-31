@@ -394,7 +394,7 @@ export function LevelingPage() {
                       {t("settings.enabledDesc")}
                     </p>
                   </div>
-                  <Switch
+                  <Switch aria-label={t("settings.enabled")}
                     checked={settings.enabled}
                     onCheckedChange={(checked) => handleToggleSetting("enabled", checked)}
                   />
@@ -410,6 +410,7 @@ export function LevelingPage() {
                     </p>
                   </div>
                   <Input
+                    aria-label={t("settings.xpPerMessage")}
                     type="number"
                     min={1}
                     max={1000}
@@ -430,6 +431,7 @@ export function LevelingPage() {
                     </p>
                   </div>
                   <Input
+                    aria-label={t("settings.xpCooldown")}
                     type="number"
                     min={0}
                     max={3600}
@@ -449,7 +451,7 @@ export function LevelingPage() {
                       {t("settings.voiceXpEnabledDesc")}
                     </p>
                   </div>
-                  <Switch
+                  <Switch aria-label={t("settings.voiceXpEnabled")}
                     checked={settings.voiceXpEnabled}
                     onCheckedChange={(checked) => handleToggleSetting("voiceXpEnabled", checked)}
                   />
@@ -466,6 +468,7 @@ export function LevelingPage() {
                         </p>
                       </div>
                       <Input
+                        aria-label={t("settings.voiceXpPerMinute")}
                         type="number"
                         min={0}
                         max={100}
@@ -487,7 +490,7 @@ export function LevelingPage() {
                       {t("settings.levelUpAnnouncementsDesc")}
                     </p>
                   </div>
-                  <Switch
+                  <Switch aria-label={t("settings.levelUpAnnouncements")}
                     checked={settings.announceEnabled}
                     onCheckedChange={(checked) => handleToggleSetting("announceEnabled", checked)}
                   />
@@ -498,12 +501,12 @@ export function LevelingPage() {
                     <Separator />
                     <div className="space-y-3">
                       <div>
-                        <Label>{t("settings.announceDest")}</Label>
+                        <Label htmlFor="leveling-field-1">{t("settings.announceDest")}</Label>
                         <Select
                           value={settings.announceChannel === null ? "same" : settings.announceChannel === "dm" ? "dm" : "channel"}
                           onValueChange={handleAnnounceChannelChange}
                         >
-                          <SelectTrigger className="w-64">
+                          <SelectTrigger id="leveling-field-1" className="w-64">
                             <SelectValue />
                           </SelectTrigger>
                           <SelectContent>
@@ -617,7 +620,7 @@ export function LevelingPage() {
                   </div>
                   <div>
                     <Label htmlFor="reward-role">{t("roleRewards.roleId")}</Label>
-                    <DiscordSelect
+                    <DiscordSelect id="reward-role"
                       guildId={guildId}
                       type="role"
                       value={newRewardRole}
@@ -652,8 +655,8 @@ export function LevelingPage() {
 
               <div className="space-y-4">
                 <div>
-                  <Label>{t("exclusions.noXpChannels")}</Label>
-                  <DiscordMultiSelect
+                  <Label htmlFor="leveling-field-2">{t("exclusions.noXpChannels")}</Label>
+                  <DiscordMultiSelect id="leveling-field-2"
                     guildId={guildId}
                     type="text"
                     selectedIds={noXpChannels}
@@ -662,8 +665,8 @@ export function LevelingPage() {
                   />
                 </div>
                 <div>
-                  <Label>{t("exclusions.noXpRoles")}</Label>
-                  <DiscordMultiSelect
+                  <Label htmlFor="leveling-field-3">{t("exclusions.noXpRoles")}</Label>
+                  <DiscordMultiSelect id="leveling-field-3"
                     guildId={guildId}
                     type="role"
                     selectedIds={noXpRoles}
@@ -784,9 +787,9 @@ export function LevelingPage() {
               <h4 className="mb-3 font-label text-sm font-semibold">{t("multipliers.addTitle")}</h4>
               <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
                 <div>
-                  <Label>{t("multipliers.type")}</Label>
+                  <Label htmlFor="leveling-field-4">{t("multipliers.type")}</Label>
                   <Select value={multiplierType} onValueChange={(v) => setMultiplierType(v as "channels" | "roles")}>
-                    <SelectTrigger className="w-32">
+                    <SelectTrigger id="leveling-field-4" className="w-32">
                       <SelectValue />
                     </SelectTrigger>
                     <SelectContent>
@@ -796,8 +799,8 @@ export function LevelingPage() {
                   </Select>
                 </div>
                 <div>
-                  <Label>{t("multipliers.id")}</Label>
-                  <DiscordSelect
+                  <Label htmlFor="leveling-field-5">{t("multipliers.id")}</Label>
+                  <DiscordSelect id="leveling-field-5"
                     guildId={guildId}
                     type={multiplierType === "channels" ? "text" : "role"}
                     value={multiplierId || null}

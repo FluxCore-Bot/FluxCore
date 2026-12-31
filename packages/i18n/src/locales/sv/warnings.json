@@ -18,10 +18,7 @@
     "reason": "Orsak",
     "date": "Datum"
   },
-  "filter": {
-    "userPlaceholder": "Filtrera efter användar-ID...",
-    "clearAll": "Rensa alla"
-  },
+  "filter": {},
   "pagination": {
     "previous": "Föregående",
     "next": "Nästa",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "Varning borttagen",
     "warningsFailed": "Misslyckades med att ta bort varning",
-    "enterUserId": "Ange ett användar-ID för att rensa alla varningar för den användaren",
     "allCleared": "Alla varningar rensade för användare",
     "clearFailed": "Misslyckades med att rensa varningar",
     "thresholdAdded": "Bestraffningsgräns tillagd",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone."
+  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "deleteTitle": "Ta bort varning #{{id}}?",
+  "deleteAll": "Ta bort alla {{total}} varningar",
+  "deleteAllTitle": "Ta bort alla {{total}} varningar för {{name}}?",
+  "removeRuleTitle": "Ta bort regeln vid {{threshold}} varningar?"
 }

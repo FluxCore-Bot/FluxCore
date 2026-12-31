@@ -693,7 +693,7 @@ export function CommandsPage() {
                               {t("options.enabledDesc")}
                             </p>
                           </div>
-                          <Switch
+                          <Switch aria-label={t("options.enabled")}
                             checked={formEnabled}
                             onCheckedChange={(v) => {
                               setFormEnabled(v);
@@ -712,6 +712,7 @@ export function CommandsPage() {
                             </p>
                           </div>
                           <Switch
+                            aria-label={t("options.deleteTrigger")}
                             checked={formDeletesTrigger}
                             onCheckedChange={(v) => {
                               setFormDeletesTrigger(v);
@@ -730,6 +731,7 @@ export function CommandsPage() {
                             </p>
                           </div>
                           <Switch
+                            aria-label={t("options.dmResponse")}
                             checked={formDmResponse}
                             onCheckedChange={(v) => {
                               setFormDmResponse(v);

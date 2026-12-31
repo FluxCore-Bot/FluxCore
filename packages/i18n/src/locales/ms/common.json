@@ -214,5 +214,12 @@
     "noBot": "FluxCore tiada dalam pelayan ini",
     "noAccess": "Anda tidak boleh membuka pelayan ini",
     "permissionsFailed": "Kebenaran anda tidak dapat disemak, jadi sesetengah halaman mungkin tidak dibuka."
+  },
+  "history": {
+    "title": "Sejarah ahli",
+    "showFor": "Tunjukkan sejarah {{name}}",
+    "nothing": "Belum ada apa-apa direkodkan untuk ahli ini.",
+    "hidden": "Anda tidak dapat melihat sebahagian rekod ahli ini.",
+    "latest": "Menunjukkan {{max}} terkini bagi setiap jenis."
   }
 }

@@ -67,7 +67,8 @@
       "category": "Kategoria",
       "event": "Tapahtuma",
       "target": "Kohde",
-      "executor": "Suorittaja"
+      "executor": "Suorittaja",
+      "details": "Tiedot"
     },
     "pagination": {
       "page": "Sivu {{page}} / {{total}} ({{count}} yhteensä)",
@@ -82,6 +83,12 @@
       "selectChannel": "Valitse lokikanava",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "Ennen",
+      "after": "Jälkeen",
+      "rolesAdded": "Lisätyt roolit",
+      "rolesRemoved": "Poistetut roolit"
     }
   }
 }

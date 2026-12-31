@@ -247,7 +247,13 @@ export const ActionLogSchema = z.object({
 });
 export type ActionLog = z.infer<typeof ActionLogSchema>;
 
-export const ActionLogListSchema = z.array(ActionLogSchema);
+export const ActionLogPageSchema = z.object({
+  logs: z.array(ActionLogSchema),
+  /** Everything that matches, not just this page. */
+  total: z.number(),
+  failed: z.number(),
+});
+export type ActionLogPage = z.infer<typeof ActionLogPageSchema>;
 
 // --- Analytics ---
 export const AnalyticsSummarySchema = z.object({
@@ -381,7 +387,10 @@ export const WarningSchema = z.object({
 export type Warning = z.infer<typeof WarningSchema>;
 export const WarningListSchema = z.object({
   warnings: z.array(WarningSchema),
+  /** Warnings matching the filter. */
   total: z.number(),
+  /** All of the server's warnings. */
+  serverTotal: z.number(),
 });
 
 export const WarnPunishmentSchema = z.object({

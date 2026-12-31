@@ -214,5 +214,12 @@
     "noBot": "FluxCore ez dago zerbitzari honetan",
     "noAccess": "Ezin duzu zerbitzari hau ireki",
     "permissionsFailed": "Ezin izan dira zure baimenak egiaztatu; beraz, baliteke orri batzuk ez irekitzea."
+  },
+  "history": {
+    "title": "Kidearen historia",
+    "showFor": "Erakutsi {{name}} kidearen historia",
+    "nothing": "Oraindik ez dago ezer erregistratuta kide honi buruz.",
+    "hidden": "Ezin dituzu kide honen erregistro batzuk ikusi.",
+    "latest": "Mota bakoitzeko azken {{max}}ak erakusten dira."
   }
 }

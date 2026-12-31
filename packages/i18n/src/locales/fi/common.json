@@ -214,5 +214,12 @@
     "noBot": "FluxCore ei ole tällä palvelimella",
     "noAccess": "Et voi avata tätä palvelinta",
     "permissionsFailed": "Oikeuksiasi ei voitu tarkistaa, joten kaikki sivut eivät ehkä avaudu."
+  },
+  "history": {
+    "title": "Jäsenen historia",
+    "showFor": "Näytä käyttäjän {{name}} historia",
+    "nothing": "Tästä jäsenestä ei ole vielä merkintöjä.",
+    "hidden": "Et näe kaikkia tämän jäsenen merkintöjä.",
+    "latest": "Näytetään uusimmat {{max}} kutakin lajia."
   }
 }

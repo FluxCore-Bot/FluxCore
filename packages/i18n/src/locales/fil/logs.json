@@ -67,7 +67,8 @@
       "category": "Kategorya",
       "event": "Event",
       "target": "Target",
-      "executor": "Tagapatupad"
+      "executor": "Tagapatupad",
+      "details": "Mga detalye"
     },
     "pagination": {
       "page": "Pahina {{page}} ng {{total}} ({{count}} kabuuan)",
@@ -82,6 +83,12 @@
       "selectChannel": "Pumili ng log channel",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "Bago",
+      "after": "Pagkatapos",
+      "rolesAdded": "Mga idinagdag na role",
+      "rolesRemoved": "Mga inalis na role"
     }
   }
 }

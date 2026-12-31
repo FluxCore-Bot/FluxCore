@@ -57,7 +57,8 @@
     "enableButton": "Activar Peche",
     "disableButton": "Desactivar Peche",
     "active": "Peche Activo",
-    "inactive": "Peche Inactivo"
+    "inactive": "Peche Inactivo",
+    "liftDesc": "Os membros poderán volver escribir. Isto restablece Enviar mensaxes para @everyone en todas as canles de texto, incluídas as que bloqueaches ti."
   },
   "events": {
     "title": "Eventos de Raid Recentes",
@@ -71,7 +72,8 @@
       "description": "Descrición",
       "time": "Hora",
       "action": "Acción Tomada"
-    }
+    },
+    "failed": "O bot non puido facelo. Comproba o seu rol e os seus permisos."
   },
   "raidEventTypes": {
     "join_spike": "Pico de Unións",

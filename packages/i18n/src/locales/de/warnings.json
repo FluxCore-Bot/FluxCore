@@ -18,10 +18,7 @@
     "reason": "Grund",
     "date": "Datum"
   },
-  "filter": {
-    "userPlaceholder": "Nach Benutzer-ID filtern...",
-    "clearAll": "Alle loeschen"
-  },
+  "filter": {},
   "pagination": {
     "previous": "Zurueck",
     "next": "Weiter",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "Verwarnung entfernt",
     "warningsFailed": "Verwarnung konnte nicht geloescht werden",
-    "enterUserId": "Geben Sie eine Benutzer-ID ein, um alle Verwarnungen fuer diesen Benutzer zu loeschen",
     "allCleared": "Alle Verwarnungen fuer den Benutzer geloescht",
     "clearFailed": "Verwarnungen konnten nicht geloescht werden",
     "thresholdAdded": "Bestrafungsschwelle hinzugefuegt",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "Es wurden noch keine Verwarnungen ausgesprochen",
   "confirmDelete": "Möchtest du dieses Element wirklich löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
-  "confirmRemoveEscalation": "Möchtest du diese Eskalationsregel wirklich entfernen? Diese Aktion kann nicht rückgängig gemacht werden."
+  "confirmRemoveEscalation": "Möchtest du diese Eskalationsregel wirklich entfernen? Diese Aktion kann nicht rückgängig gemacht werden.",
+  "deleteTitle": "Verwarnung #{{id}} löschen?",
+  "deleteAll": "Alle {{total}} Verwarnungen löschen",
+  "deleteAllTitle": "Alle {{total}} Verwarnungen von {{name}} löschen?",
+  "removeRuleTitle": "Regel bei {{threshold}} Verwarnungen entfernen?"
 }

@@ -67,7 +67,8 @@
       "category": "دسته",
       "event": "رویداد",
       "target": "هدف",
-      "executor": "اجراکننده"
+      "executor": "اجراکننده",
+      "details": "جزئیات"
     },
     "pagination": {
       "page": "صفحه {{page}} از {{total}} ({{count}} کل)",
@@ -82,6 +83,12 @@
       "selectChannel": "کانال گزارش را انتخاب کنید",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "قبل",
+      "after": "بعد",
+      "rolesAdded": "نقش‌های افزوده",
+      "rolesRemoved": "نقش‌های حذف‌شده"
     }
   }
 }

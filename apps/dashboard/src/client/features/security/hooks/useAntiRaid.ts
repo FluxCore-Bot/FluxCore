@@ -2,6 +2,8 @@ import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { apiFetch } from "../../../shared/lib/client";
 
 export interface AntiRaidConfigData {
+  /** A lockdown was started and has not been lifted. */
+  lockdownActive: boolean;
   guildId: string;
   enabled: boolean;
   joinThreshold: number;
@@ -27,6 +29,7 @@ export interface RaidEventData {
     reason?: string;
     count?: number;
     ageDays?: number;
+    failed?: boolean;
   };
   triggeredAt: string;
 }
@@ -41,6 +44,17 @@ export function useAntiRaidConfig(guildId: string) {
     queryKey: ["guilds", guildId, "antiraid-config"],
     queryFn: async () => {
       return apiFetch<AntiRaidConfigData>(`/api/guilds/${guildId}/antiraid-config`);
+    },
+  });
+}
+
+export function useLiftLockdown(guildId: string) {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: () => apiFetch(`/api/guilds/${guildId}/lockdown/lift`, { method: "POST" }),
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: ["guilds", guildId, "antiraid-config"] });
+      queryClient.invalidateQueries({ queryKey: ["guilds", guildId, "raid-events"] });
     },
   });
 }

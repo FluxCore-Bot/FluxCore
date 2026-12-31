@@ -81,7 +81,7 @@ beforeEach(() => {
     "GET /channels": ok([]),
     "GET /members": ok([]),
     "GET /my-permissions": permissions(["*"]),
-    "GET /warnings": ok({ warnings: [], total: 3 }),
+    "GET /warnings": ok({ warnings: [], total: 3, serverTotal: 34 }),
   };
   vi.stubGlobal("fetch", async (url: string, init?: RequestInit) => {
     const [path] = url.replace("/api/guilds/g1", "").split("?");
@@ -110,6 +110,7 @@ function renderPage(query = "") {
           component: ModerationPage,
         }),
         createRoute({ getParentRoute: () => guildRoute, path: "/warnings" }),
+        createRoute({ getParentRoute: () => guildRoute, path: "/members/$userId" }),
       ]),
     ]),
     history: createMemoryHistory({ initialEntries: [`/guild/g1/moderation${query}`] }),
@@ -348,6 +349,10 @@ describe("ModerationPage member filter", () => {
     await waitFor(() => expect(caseRequests().at(-1)).toContain(`userId=${TARGET}`));
     const link = await screen.findByRole("link", { name: "memberWarnings#3" });
     expect(link).toHaveAttribute("href", expect.stringContaining(TARGET));
+    expect(screen.getByRole("link", { name: "common:history.title" })).toHaveAttribute(
+      "href",
+      `/guild/g1/members/${TARGET}`,
+    );
   });
 
   it("accepts a pasted id or mention for someone who has left", async () => {
@@ -370,7 +375,7 @@ describe("ModerationPage member filter", () => {
     renderPage();
     await userEvent.type(await openFilter(), `${TARGET}{Enter}`);
     await waitFor(() => expect(caseRequests().at(-1)).toContain(`userId=${TARGET}`));
-    expect(screen.queryByRole("link")).not.toBeInTheDocument();
+    expect(screen.queryByRole("link", { name: /memberWarnings/ })).not.toBeInTheDocument();
   });
 });
 

@@ -31,15 +31,17 @@ const event: Event<"roleDelete"> = {
           );
 
           if (isNuke) {
-            await quarantineExecutor(role.guild, entry.executor.id, "Mass role deletion detected");
+            const quarantined = await quarantineExecutor(role.guild, entry.executor.id, "Mass role deletion detected");
             await recordRaidEvent(role.guild, "nuke_attempt", {
               executorId: entry.executor.id,
               action: "quarantine",
               reason: "Mass role deletion",
+              ...(!quarantined && { failed: true }),
             });
 
             if (antiRaidConfig.lockdownOnRaid) {
-              await lockdownGuild(role.guild, "Anti-nuke: mass role deletion detected");
+              const count = await lockdownGuild(role.guild, "Anti-nuke: mass role deletion detected");
+              await recordRaidEvent(role.guild, "lockdown", { action: "activate", reason: "Anti-nuke: mass role deletion detected", count });
             }
 
             logger.warn(`Anti-nuke: Mass role deletion detected by ${entry.executor.id} in guild ${role.guild.id}`);

@@ -18,10 +18,7 @@
     "reason": "Lý Do",
     "date": "Ngày"
   },
-  "filter": {
-    "userPlaceholder": "Lọc theo ID Người Dùng...",
-    "clearAll": "Xóa Tất Cả"
-  },
+  "filter": {},
   "pagination": {
     "previous": "Trước",
     "next": "Tiếp",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "Đã xóa cảnh báo",
     "warningsFailed": "Xóa cảnh báo thất bại",
-    "enterUserId": "Nhập ID người dùng để xóa tất cả cảnh báo của người dùng đó",
     "allCleared": "Đã xóa tất cả cảnh báo của người dùng",
     "clearFailed": "Xóa cảnh báo thất bại",
     "thresholdAdded": "Đã thêm ngưỡng hình phạt",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone."
+  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "deleteTitle": "Xóa cảnh cáo #{{id}}?",
+  "deleteAll": "Xóa tất cả {{total}} cảnh cáo",
+  "deleteAllTitle": "Xóa tất cả {{total}} cảnh cáo của {{name}}?",
+  "removeRuleTitle": "Xóa quy tắc ở mức {{threshold}} cảnh cáo?"
 }

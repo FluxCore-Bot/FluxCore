@@ -70,8 +70,14 @@ vi.mock("@fluxcore/systems/antiraid/config", () => ({
 }));
 
 const mockGetRaidEvents = vi.fn().mockResolvedValue({ events: [], total: 0 });
+const mockLockdown = vi.fn().mockResolvedValue(false);
 vi.mock("@fluxcore/systems/antiraid/persistence", () => ({
   getRaidEvents: (...args: unknown[]) => mockGetRaidEvents(...args),
+  isLockdownInForce: (...args: unknown[]) => mockLockdown(...args),
+}));
+const mockAskBot = vi.fn();
+vi.mock("@fluxcore/systems/bridge/client", () => ({
+  askBot: (...args: unknown[]) => mockAskBot(...args),
 }));
 
 vi.mock("@fluxcore/systems/antiraid/constants", () => ({
@@ -89,6 +95,7 @@ import { registerAntiRaidRoutes } from "../../../../src/server/features/security
 
 async function buildApp() {
   const app = Fastify();
+  app.decorateRequest("t", (key: string) => key);
   await app.register(fastifyCookie, { secret: "test-secret" });
   registerAntiRaidRoutes(app);
   await app.ready();
@@ -128,6 +135,23 @@ describe("anti-raid routes", () => {
       expect(body.guildId).toBe("guild-1");
       expect(body.enabled).toBe(false);
       expect(body.joinThreshold).toBe(10);
+      expect(body.lockdownActive).toBe(false);
+    });
+
+    it("has the bot lift a lockdown, and says when it could not", async () => {
+      const lift = () =>
+        app.inject({
+          method: "POST",
+          url: "/api/guilds/guild-1/lockdown/lift",
+          cookies: { session: app.signCookie("valid") },
+        });
+      mockAskBot.mockResolvedValueOnce({ ok: true });
+      expect((await lift()).json()).toEqual({ success: true });
+      expect(mockAskBot).toHaveBeenCalledWith(
+        expect.objectContaining({ type: "lockdown.lift", guildId: "guild-1" }),
+      );
+      mockAskBot.mockResolvedValueOnce({ ok: false, reason: "cannotPost" });
+      expect((await lift()).statusCode).toBe(409);
     });
 
     it("returns 403 when user lacks guild permissions", async () => {

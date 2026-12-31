@@ -18,10 +18,7 @@
     "reason": "Arrazoia",
     "date": "Data"
   },
-  "filter": {
-    "userPlaceholder": "Erabiltzaile IDaren arabera iragazi...",
-    "clearAll": "Dena Garbitu"
-  },
+  "filter": {},
   "pagination": {
     "previous": "Aurrekoa",
     "next": "Hurrengoa",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "Abisua kenduta",
     "warningsFailed": "Ezin izan da abisua ezabatu",
-    "enterUserId": "Sartu erabiltzaile ID bat erabiltzaile horren abisu guztiak garbitzeko",
     "allCleared": "Erabiltzailearen abisu guztiak garbitu dira",
     "clearFailed": "Ezin izan dira abisuak garbitu",
     "thresholdAdded": "Zigor atalasea gehitua",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone."
+  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "deleteTitle": "#{{id}} abisua ezabatu?",
+  "deleteAll": "Ezabatu {{total}} abisuak",
+  "deleteAllTitle": "{{name}} kidearen {{total}} abisuak ezabatu?",
+  "removeRuleTitle": "{{threshold}} abisuko araua kendu?"
 }

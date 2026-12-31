@@ -18,10 +18,7 @@
     "reason": "Årsag",
     "date": "Dato"
   },
-  "filter": {
-    "userPlaceholder": "Filtrer efter bruger-ID...",
-    "clearAll": "Ryd alle"
-  },
+  "filter": {},
   "pagination": {
     "previous": "Forrige",
     "next": "Næste",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "Advarsel fjernet",
     "warningsFailed": "Kunne ikke slette advarsel",
-    "enterUserId": "Indtast et bruger-ID for at rydde alle advarsler for den bruger",
     "allCleared": "Alle advarsler ryddet for bruger",
     "clearFailed": "Kunne ikke rydde advarsler",
     "thresholdAdded": "Strafgrænse tilføjet",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone."
+  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "deleteTitle": "Slet advarsel #{{id}}?",
+  "deleteAll": "Slet alle {{total}} advarsler",
+  "deleteAllTitle": "Slet alle {{total}} advarsler for {{name}}?",
+  "removeRuleTitle": "Fjern reglen ved {{threshold}} advarsler?"
 }

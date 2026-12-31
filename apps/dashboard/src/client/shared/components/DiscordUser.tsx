@@ -9,12 +9,16 @@ interface DiscordUserProps {
   showId?: boolean;
   /** Turns the name into a button. The label must say what it does, and to whom. */
   action?: { label: string; onClick: () => void };
+  /** Wraps the name, e.g. in a link. Used instead of `action`. */
+  wrapName?: (name: ReactNode) => ReactNode;
 }
 
 /** A person as Discord shows them, falling back to the raw id. */
-export function DiscordUser({ id, user, showId = false, action }: DiscordUserProps) {
+export function DiscordUser({ id, user, showId = false, action, wrapName }: DiscordUserProps) {
   const clickable = (name: ReactNode) =>
-    action ? (
+    wrapName ? (
+      wrapName(name)
+    ) : action ? (
       <button
         type="button"
         onClick={action.onClick}

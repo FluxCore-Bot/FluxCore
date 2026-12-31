@@ -18,10 +18,7 @@
     "reason": "Motiu",
     "date": "Data"
   },
-  "filter": {
-    "userPlaceholder": "Filtrar per ID d'usuari...",
-    "clearAll": "Netejar tot"
-  },
+  "filter": {},
   "pagination": {
     "previous": "Anterior",
     "next": "Seguent",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "Advertencia eliminada",
     "warningsFailed": "No s'ha pogut eliminar l'advertencia",
-    "enterUserId": "Introdueix un ID d'usuari per netejar totes les advertencies d'aquell usuari",
     "allCleared": "Totes les advertencies netejades per a l'usuari",
     "clearFailed": "No s'han pogut netejar les advertencies",
     "thresholdAdded": "Llindar de sanció afegit",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone."
+  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "deleteTitle": "Vols suprimir l'advertiment #{{id}}?",
+  "deleteAll": "Suprimeix els {{total}} advertiments",
+  "deleteAllTitle": "Vols suprimir els {{total}} advertiments de {{name}}?",
+  "removeRuleTitle": "Vols eliminar la regla dels {{threshold}} advertiments?"
 }

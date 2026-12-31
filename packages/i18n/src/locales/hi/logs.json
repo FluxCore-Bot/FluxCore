@@ -67,7 +67,8 @@
       "category": "श्रेणी",
       "event": "इवेंट",
       "target": "लक्ष्य",
-      "executor": "निष्पादक"
+      "executor": "निष्पादक",
+      "details": "विवरण"
     },
     "pagination": {
       "page": "पृष्ठ {{page}} / {{total}} ({{count}} कुल)",
@@ -82,6 +83,12 @@
       "selectChannel": "लॉग चैनल चुनें",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "पहले",
+      "after": "बाद में",
+      "rolesAdded": "जोड़ी गई भूमिकाएं",
+      "rolesRemoved": "हटाई गई भूमिकाएं"
     }
   }
 }

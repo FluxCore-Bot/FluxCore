@@ -57,7 +57,8 @@
     "enableButton": "Omoguci zakljucavanje",
     "disableButton": "Onemogudi zakljucavanje",
     "active": "Zakljucavanje aktivno",
-    "inactive": "Zakljucavanje neaktivno"
+    "inactive": "Zakljucavanje neaktivno",
+    "liftDesc": "Članovi će opet moći pisati. Time se vraća slanje poruka za @everyone u svim tekstualnim kanalima, i u onima koje ste sami zaključali."
   },
   "events": {
     "title": "Nedavni dogadaji napada",
@@ -71,7 +72,8 @@
       "description": "Opis",
       "time": "Vrijeme",
       "action": "Poduzeta radnja"
-    }
+    },
+    "failed": "Bot to nije mogao učiniti. Provjerite njegovu ulogu i dopuštenja."
   },
   "raidEventTypes": {
     "join_spike": "Skok pridruzivanja",

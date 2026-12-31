@@ -18,10 +18,7 @@
     "reason": "Alasan",
     "date": "Tanggal"
   },
-  "filter": {
-    "userPlaceholder": "Filter berdasarkan ID Pengguna...",
-    "clearAll": "Hapus Semua"
-  },
+  "filter": {},
   "pagination": {
     "previous": "Sebelumnya",
     "next": "Berikutnya",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "Peringatan dihapus",
     "warningsFailed": "Gagal menghapus peringatan",
-    "enterUserId": "Masukkan ID pengguna untuk menghapus semua peringatan pengguna tersebut",
     "allCleared": "Semua peringatan dihapus untuk pengguna",
     "clearFailed": "Gagal menghapus peringatan",
     "thresholdAdded": "Ambang hukuman ditambahkan",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone."
+  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "deleteTitle": "Hapus peringatan #{{id}}?",
+  "deleteAll": "Hapus semua {{total}} peringatan",
+  "deleteAllTitle": "Hapus semua {{total}} peringatan {{name}}?",
+  "removeRuleTitle": "Hapus aturan pada {{threshold}} peringatan?"
 }

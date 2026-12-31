@@ -376,6 +376,7 @@ export function ScheduledMessagesPage() {
                       <TableCell>
                         <div className="flex items-center gap-2">
                           <Switch
+                            aria-label={`${t("form.enabled")}: ${msg.name}`}
                             checked={msg.enabled}
                             onCheckedChange={(checked) =>
                               handleToggleEnabled(msg.id, checked)
@@ -488,9 +489,9 @@ export function ScheduledMessagesPage() {
 
             {/* Channel */}
             <div>
-              <Label>{t("form.channel")}</Label>
+              <Label htmlFor="scheduled-field-1">{t("form.channel")}</Label>
               <Select value={form.channelId} onValueChange={(v) => updateForm({ channelId: v })}>
-                <SelectTrigger>
+                <SelectTrigger id="scheduled-field-1">
                   <SelectValue placeholder={t("form.channel")} />
                 </SelectTrigger>
                 <SelectContent>
@@ -506,7 +507,7 @@ export function ScheduledMessagesPage() {
             {/* Schedule */}
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
               <div>
-                <Label>{t("form.schedulePreset")}</Label>
+                <Label htmlFor="scheduled-field-2">{t("form.schedulePreset")}</Label>
                 <Select
                   value={
                     Object.entries(CRON_PRESETS).find(
@@ -519,7 +520,7 @@ export function ScheduledMessagesPage() {
                     }
                   }}
                 >
-                  <SelectTrigger>
+                  <SelectTrigger id="scheduled-field-2">
                     <SelectValue />
                   </SelectTrigger>
                   <SelectContent>
@@ -555,9 +556,9 @@ export function ScheduledMessagesPage() {
 
             {/* Timezone */}
             <div>
-              <Label>{t("form.timezone")}</Label>
+              <Label htmlFor="scheduled-field-3">{t("form.timezone")}</Label>
               <Select value={form.timezone} onValueChange={(v) => updateForm({ timezone: v })}>
-                <SelectTrigger>
+                <SelectTrigger id="scheduled-field-3">
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent>
@@ -719,7 +720,7 @@ export function ScheduledMessagesPage() {
                   {t("form.enabledDesc")}
                 </p>
               </div>
-              <Switch
+              <Switch aria-label={t("form.enabled")}
                 checked={form.enabled}
                 onCheckedChange={(checked) => updateForm({ enabled: checked })}
               />

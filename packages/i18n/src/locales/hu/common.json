@@ -214,5 +214,12 @@
     "noBot": "A FluxCore nincs ezen a szerveren",
     "noAccess": "Ezt a szervert nem nyithatod meg",
     "permissionsFailed": "A jogosultságaidat nem sikerült ellenőrizni, ezért előfordulhat, hogy néhány oldal nem nyílik meg."
+  },
+  "history": {
+    "title": "Tag előzményei",
+    "showFor": "{{name}} előzményeinek megjelenítése",
+    "nothing": "Erről a tagról még nincs feljegyzés.",
+    "hidden": "A tag néhány bejegyzését nem láthatod.",
+    "latest": "Fajtánként a legutóbbi {{max}} látható."
   }
 }

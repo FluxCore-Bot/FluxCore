@@ -214,5 +214,12 @@
     "noBot": "FluxCore ist nicht auf diesem Server",
     "noAccess": "Sie können diesen Server nicht öffnen",
     "permissionsFailed": "Ihre Berechtigungen konnten nicht geprüft werden. Manche Seiten lassen sich daher eventuell nicht öffnen."
+  },
+  "history": {
+    "title": "Mitgliederverlauf",
+    "showFor": "Verlauf von {{name}} anzeigen",
+    "nothing": "Zu diesem Mitglied ist noch nichts erfasst.",
+    "hidden": "Einige Einträge dieses Mitglieds können Sie nicht sehen.",
+    "latest": "Es werden die neuesten {{max}} jeder Art angezeigt."
   }
 }

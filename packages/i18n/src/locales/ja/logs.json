@@ -67,7 +67,8 @@
       "category": "カテゴリ",
       "event": "イベント",
       "target": "ターゲット",
-      "executor": "実行者"
+      "executor": "実行者",
+      "details": "詳細"
     },
     "pagination": {
       "page": "{{total}}ページ中{{page}}ページ目（合計{{count}}件）",
@@ -82,6 +83,12 @@
       "selectChannel": "ログチャンネルを選択",
       "moreEvents_one": "他{{count}}件",
       "moreEvents_other": "他{{count}}件"
+    },
+    "details": {
+      "before": "変更前",
+      "after": "変更後",
+      "rolesAdded": "追加されたロール",
+      "rolesRemoved": "削除されたロール"
     }
   }
 }

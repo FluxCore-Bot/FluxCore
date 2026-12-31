@@ -214,5 +214,12 @@
     "noBot": "FluxCore er ikke på denne server",
     "noAccess": "Du kan ikke åbne denne server",
     "permissionsFailed": "Dine tilladelser kunne ikke kontrolleres, så nogle sider åbner måske ikke."
+  },
+  "history": {
+    "title": "Medlemshistorik",
+    "showFor": "Vis historik for {{name}}",
+    "nothing": "Der er endnu ikke registreret noget om dette medlem.",
+    "hidden": "Du kan ikke se alle dette medlems poster.",
+    "latest": "Viser de seneste {{max}} af hver slags."
   }
 }

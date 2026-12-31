@@ -214,5 +214,12 @@
     "noBot": "FluxCore ei ole selles serveris",
     "noAccess": "Sa ei saa seda serverit avada",
     "permissionsFailed": "Sinu õigusi ei õnnestunud kontrollida, seega ei pruugi mõned lehed avaneda."
+  },
+  "history": {
+    "title": "Liikme ajalugu",
+    "showFor": "Näita liikme {{name}} ajalugu",
+    "nothing": "Selle liikme kohta pole veel midagi kirjas.",
+    "hidden": "Sa ei näe kõiki selle liikme kirjeid.",
+    "latest": "Näidatakse iga liigi viimast {{max}} kirjet."
   }
 }

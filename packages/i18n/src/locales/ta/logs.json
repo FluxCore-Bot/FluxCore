@@ -67,7 +67,8 @@
       "category": "வகை",
       "event": "நிகழ்வு",
       "target": "இலக்கு",
-      "executor": "செயல்படுத்துபவர்"
+      "executor": "செயல்படுத்துபவர்",
+      "details": "விவரங்கள்"
     },
     "pagination": {
       "page": "பக்கம் {{page}} / {{total}} ({{count}} மொத்தம்)",
@@ -82,6 +83,12 @@
       "selectChannel": "பதிவு சேனலை தேர்ந்தெடு",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "முன்",
+      "after": "பின்",
+      "rolesAdded": "சேர்க்கப்பட்ட பங்குகள்",
+      "rolesRemoved": "அகற்றப்பட்ட பங்குகள்"
     }
   }
 }

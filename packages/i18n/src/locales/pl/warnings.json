@@ -18,10 +18,7 @@
     "reason": "Powód",
     "date": "Data"
   },
-  "filter": {
-    "userPlaceholder": "Filtruj po ID użytkownika...",
-    "clearAll": "Wyczyść wszystkie"
-  },
+  "filter": {},
   "pagination": {
     "previous": "Poprzednia",
     "next": "Następna",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "Ostrzeżenie usunięte",
     "warningsFailed": "Nie udało się usunąć ostrzeżenia",
-    "enterUserId": "Wpisz ID użytkownika, aby wyczyścić wszystkie jego ostrzeżenia",
     "allCleared": "Wszystkie ostrzeżenia użytkownika wyczyszczone",
     "clearFailed": "Nie udało się wyczyścić ostrzeżeń",
     "thresholdAdded": "Próg kary dodany",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone."
+  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "deleteTitle": "Usunąć ostrzeżenie #{{id}}?",
+  "deleteAll": "Usuń wszystkie ostrzeżenia ({{total}})",
+  "deleteAllTitle": "Usunąć wszystkie ostrzeżenia użytkownika {{name}} ({{total}})?",
+  "removeRuleTitle": "Usunąć regułę przy {{threshold}} ostrzeżeniach?"
 }

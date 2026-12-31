@@ -214,5 +214,12 @@
     "noBot": "FluxCore tidak ada di server ini",
     "noAccess": "Anda tidak dapat membuka server ini",
     "permissionsFailed": "Izin Anda tidak dapat diperiksa, jadi beberapa halaman mungkin tidak terbuka."
+  },
+  "history": {
+    "title": "Riwayat anggota",
+    "showFor": "Tampilkan riwayat {{name}}",
+    "nothing": "Belum ada catatan untuk anggota ini.",
+    "hidden": "Anda tidak dapat melihat sebagian catatan anggota ini.",
+    "latest": "Menampilkan {{max}} terbaru dari tiap jenis."
   }
 }

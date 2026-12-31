@@ -26,7 +26,10 @@ export async function postRaidAlert(
   const mention = (ids: string[]) => ids.map((id) => `<@${id}>`).join(", ").slice(0, 1024);
   if (details.userIds?.length) embed.addFields({ name: "Member", value: mention(details.userIds) });
   if (details.executorId) embed.addFields({ name: "Done by", value: mention([details.executorId]) });
-  if (details.action) embed.addFields({ name: "Action", value: details.action, inline: true });
+  if (details.action) {
+    const value = details.failed ? `${details.action} (failed: check the bot's role and permissions)` : details.action;
+    embed.addFields({ name: "Action", value, inline: true });
+  }
   if (details.reason) embed.addFields({ name: "Reason", value: details.reason.slice(0, 1024) });
   await sendLogEmbed(guild, logChannelId, embed);
 }

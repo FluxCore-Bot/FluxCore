@@ -67,7 +67,8 @@
       "category": "الفئة",
       "event": "الحدث",
       "target": "الهدف",
-      "executor": "المنفذ"
+      "executor": "المنفذ",
+      "details": "التفاصيل"
     },
     "pagination": {
       "page": "الصفحة {{page}} من {{total}} ({{count}} إجمالي)",
@@ -82,6 +83,12 @@
       "selectChannel": "اختر قناة السجل",
       "moreEvents_one": "+{{count}} آخر",
       "moreEvents_other": "+{{count}} أخرى"
+    },
+    "details": {
+      "before": "قبل",
+      "after": "بعد",
+      "rolesAdded": "الأدوار المضافة",
+      "rolesRemoved": "الأدوار المزالة"
     }
   }
 }

@@ -18,10 +18,7 @@
     "reason": "Syy",
     "date": "Päivämäärä"
   },
-  "filter": {
-    "userPlaceholder": "Suodata käyttäjä-ID:llä...",
-    "clearAll": "Tyhjennä kaikki"
-  },
+  "filter": {},
   "pagination": {
     "previous": "Edellinen",
     "next": "Seuraava",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "Varoitus poistettu",
     "warningsFailed": "Varoituksen poistaminen epäonnistui",
-    "enterUserId": "Syötä käyttäjä-ID tyhjentääksesi kaikki varoitukset kyseiseltä käyttäjältä",
     "allCleared": "Kaikki varoitukset tyhjennetty käyttäjältä",
     "clearFailed": "Varoitusten tyhjentäminen epäonnistui",
     "thresholdAdded": "Rangaistusraja lisätty",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone."
+  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "deleteTitle": "Poistetaanko varoitus #{{id}}?",
+  "deleteAll": "Poista kaikki {{total}} varoitusta",
+  "deleteAllTitle": "Poistetaanko käyttäjän {{name}} kaikki {{total}} varoitusta?",
+  "removeRuleTitle": "Poistetaanko {{threshold}} varoituksen sääntö?"
 }

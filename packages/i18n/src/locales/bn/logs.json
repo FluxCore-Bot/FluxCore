@@ -67,7 +67,8 @@
       "category": "ক্যাটাগরি",
       "event": "ইভেন্ট",
       "target": "লক্ষ্য",
-      "executor": "এক্সিকিউটর"
+      "executor": "এক্সিকিউটর",
+      "details": "বিস্তারিত"
     },
     "pagination": {
       "page": "পৃষ্ঠা {{page}} / {{total}} ({{count}} মোট)",
@@ -82,6 +83,12 @@
       "selectChannel": "লগ চ্যানেল বেছে নিন",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "আগে",
+      "after": "পরে",
+      "rolesAdded": "যোগ করা রোল",
+      "rolesRemoved": "সরানো রোল"
     }
   }
 }

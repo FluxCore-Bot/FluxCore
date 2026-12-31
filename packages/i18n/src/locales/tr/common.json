@@ -214,5 +214,12 @@
     "noBot": "FluxCore bu sunucuda değil",
     "noAccess": "Bu sunucuyu açamazsınız",
     "permissionsFailed": "İzinleriniz denetlenemedi, bu yüzden bazı sayfalar açılmayabilir."
+  },
+  "history": {
+    "title": "Üye geçmişi",
+    "showFor": "{{name}} geçmişini göster",
+    "nothing": "Bu üye hakkında henüz kayıt yok.",
+    "hidden": "Bu üyenin bazı kayıtlarını göremezsiniz.",
+    "latest": "Her türden en yeni {{max}} kayıt gösteriliyor."
   }
 }

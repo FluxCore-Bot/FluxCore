@@ -34,9 +34,13 @@ vi.mock("@fluxcore/systems/antiraid/actions", () => ({
   liftLockdown: (...args: unknown[]) => mockLiftLockdown(...args),
 }));
 
-const mockCreateRaidEvent = vi.fn().mockResolvedValue({});
+const mockRecordRaidEvent = vi.fn().mockResolvedValue({});
+const mockInForce = vi.fn().mockResolvedValue(false);
+vi.mock("@fluxcore/systems/antiraid/alert", () => ({
+  recordRaidEvent: (...args: unknown[]) => mockRecordRaidEvent(...args),
+}));
 vi.mock("@fluxcore/systems/antiraid/persistence", () => ({
-  createRaidEvent: (...args: unknown[]) => mockCreateRaidEvent(...args),
+  isLockdownInForce: (...args: unknown[]) => mockInForce(...args),
 }));
 
 const lockdownModule = await import("../../../../src/features/general/commands/lockdown.js");
@@ -97,8 +101,8 @@ describe("lockdown command", () => {
 
     expect(interaction.deferReply).toHaveBeenCalled();
     expect(mockLockdownGuild).toHaveBeenCalledWith(interaction.guild, "Test raid");
-    expect(mockCreateRaidEvent).toHaveBeenCalledWith(
-      "guild-789",
+    expect(mockRecordRaidEvent).toHaveBeenCalledWith(
+      interaction.guild,
       "lockdown",
       expect.objectContaining({ action: "activate" }),
     );
@@ -125,11 +129,19 @@ describe("lockdown command", () => {
 
     expect(interaction.deferReply).toHaveBeenCalled();
     expect(mockLiftLockdown).toHaveBeenCalledWith(interaction.guild);
-    expect(mockCreateRaidEvent).toHaveBeenCalledWith(
-      "guild-789",
+    expect(mockRecordRaidEvent).toHaveBeenCalledWith(
+      interaction.guild,
       "lockdown",
       expect.objectContaining({ action: "lift" }),
     );
+  });
+
+  it("lifts a lockdown the bot forgot when it restarted", async () => {
+    mockIsLockdownActive.mockReturnValueOnce(false);
+    mockInForce.mockResolvedValueOnce(true);
+    const interaction = createMockInteraction({ subcommand: "lift" });
+    await command.execute(interaction as never);
+    expect(mockLiftLockdown).toHaveBeenCalledTimes(1);
   });
 
   it("rejects lift when not locked down", async () => {

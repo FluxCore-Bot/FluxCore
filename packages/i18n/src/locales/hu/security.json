@@ -57,7 +57,8 @@
     "enableButton": "Enable Lockdown",
     "disableButton": "Disable Lockdown",
     "active": "Lockdown Active",
-    "inactive": "Lockdown Inactive"
+    "inactive": "Lockdown Inactive",
+    "liftDesc": "A tagok újra írhatnak. Ez minden szöveges csatornában visszaállítja az @everyone üzenetküldési jogát, azokban is, amelyeket te zártál le."
   },
   "events": {
     "title": "Recent Raid Events",
@@ -71,7 +72,8 @@
       "description": "Description",
       "time": "Time",
       "action": "Action Taken"
-    }
+    },
+    "failed": "A bot ezt nem tudta végrehajtani. Ellenőrizd a rangját és a jogosultságait."
   },
   "raidEventTypes": {
     "join_spike": "Join Spike",

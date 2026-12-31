@@ -12,7 +12,19 @@ vi.mock("react-i18next", () => ({
 }));
 
 vi.mock("@tanstack/react-router", () => ({
+  Link: ({ children }: { children: React.ReactNode }) => <a href="/">{children}</a>,
   useParams: () => ({ guildId: "g1" }),
+}));
+
+vi.mock("../../../../src/client/shared/hooks/useMembers", () => ({
+  useMembersByIds: () => ({ data: [{ id: "u1", username: "ada", displayName: "Ada", avatar: null }] }),
+  useMemberSearch: () => ({ data: [], isError: false, isFetching: false }),
+}));
+vi.mock("../../../../src/client/shared/hooks/useChannels", () => ({
+  useChannels: () => ({ data: [{ id: "c1", name: "general", type: 0 }] }),
+}));
+vi.mock("../../../../src/client/shared/hooks/useRoles", () => ({
+  useRoles: () => ({ data: [{ id: "r1", name: "Helper" }] }),
 }));
 
 const capturedFilters: LogFilters[] = [];
@@ -28,10 +40,29 @@ vi.mock("../../../../src/client/features/logging/hooks/useLogging", () => ({
             eventType: "memberJoin",
             targetId: "u1",
             executorId: null,
+            content: {},
+            createdAt: new Date(0).toISOString(),
+          },
+          {
+            id: "e2",
+            category: "message",
+            eventType: "messageUpdate",
+            targetId: "u1",
+            executorId: null,
+            content: { channelId: "c1", before: "helo", after: "hello" },
+            createdAt: new Date(0).toISOString(),
+          },
+          {
+            id: "e3",
+            category: "member",
+            eventType: "memberRoleChange",
+            targetId: "u1",
+            executorId: null,
+            content: { addedRoles: ["r1", "gone"], removedRoles: [] },
             createdAt: new Date(0).toISOString(),
           },
         ],
-        total: 1,
+        total: 3,
         page: 1,
         limit: 25,
       },
@@ -64,6 +95,14 @@ describe("EventLogBrowser", () => {
     render(<EventLogBrowser />);
     expect(screen.getByText("events.title")).toBeInTheDocument();
     expect(screen.getByText("memberJoin")).toBeInTheDocument();
+  });
+
+  it("shows who it happened to and what was said or changed", () => {
+    render(<EventLogBrowser />);
+    expect(screen.getAllByText("Ada")).toHaveLength(3);
+    for (const text of ["#general", "helo", "hello", "Helper, gone"]) {
+      expect(screen.getByText(text)).toBeInTheDocument();
+    }
   });
 
   it("sends no category param while the all-categories option is selected", async () => {

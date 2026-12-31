@@ -9,6 +9,7 @@ export type BotTask = { guildId: string } & (
   | { type: "welcome.test"; userId: string }
   | { type: "giveaway.end"; id: number }
   | { type: "giveaway.reroll"; id: number }
+  | { type: "lockdown.lift"; userId: string }
   | { type: "suggestion.setStatus"; id: number; status: string; userId: string; reason?: string }
 );
 

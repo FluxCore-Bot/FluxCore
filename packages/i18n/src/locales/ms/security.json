@@ -57,7 +57,8 @@
     "enableButton": "Aktifkan Lockdown",
     "disableButton": "Nyahaktifkan Lockdown",
     "active": "Lockdown Aktif",
-    "inactive": "Lockdown Tidak Aktif"
+    "inactive": "Lockdown Tidak Aktif",
+    "liftDesc": "Ahli boleh menulis semula. Ini menetapkan semula Hantar Mesej untuk @everyone dalam setiap saluran teks, termasuk yang anda kunci sendiri."
   },
   "events": {
     "title": "Peristiwa Raid Terbaru",
@@ -71,7 +72,8 @@
       "description": "Penerangan",
       "time": "Masa",
       "action": "Tindakan Diambil"
-    }
+    },
+    "failed": "Bot tidak dapat melakukannya. Semak peranan dan kebenarannya."
   },
   "raidEventTypes": {
     "join_spike": "Lonjakan Penyertaan",

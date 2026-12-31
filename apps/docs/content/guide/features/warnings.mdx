@@ -117,10 +117,8 @@ with three counters — **Total Warnings**, **Escalation Rules** (how many
 thresholds you have configured), and **DM on Warn** (Enabled or Disabled) —
 above three tabs.
 
-**Total Warnings** follows the Warning Log tab's user filter rather than
-staying fixed on the server: with the filter box empty it counts every
-warning in the server, and with a user ID in the box it counts only that
-member's warnings.
+**Total Warnings** counts every warning in the server and does not change when
+you filter the table.
 
 <ScreenshotPlaceholder
   src="/screenshots/warnings.png"
@@ -130,20 +128,21 @@ member's warnings.
 
 ### Warning Log tab
 
-- **Filter by User ID...** — pasting a Discord user ID here narrows the table
-  to that member's warnings. It matches the ID exactly; a username does not
-  work.
-- **Clear All** — this button exists only while the filter box has something
-  in it; with the box empty there is no button next to it at all. Pressing it
-  deletes every warning belonging to the user ID in the box, then empties the
-  box.
-- **The table** lists each warning's ID, the warned user's ID, the
-  moderator's ID, the reason, and the date, newest first, ten rows to a
-  page, with **Previous** and **Next** below when there is more than one
-  page.
-- **The trash icon** on a row deletes that one warning. It asks *Are you
-  sure you want to delete this item? This action cannot be undone.* first,
-  and there is no undo afterwards.
+- **All members** narrows the table to one person. Search by name, or paste a
+  user ID to find someone who has left.
+- **Delete all N warnings** appears while the table is filtered to a member who
+  has warnings. It asks first, naming the member and the number of warnings,
+  and there is no undo.
+- **The table** lists each warning's ID, the member, the moderator, the full
+  reason, and the date, newest first, ten rows to a page, with **Previous** and
+  **Next** below when there is more than one page. A member's name opens their
+  [history](/guide/features/moderation#member-history).
+- **The trash icon** on a row deletes that one warning, after showing you whose
+  it is and why it was given.
+
+Deleting needs **Manage Warnings**; without it the buttons are not shown. Every
+deletion is kept in the **Audit Log** on the Permissions page, with who did it.
+The warning's member, moderator and reason are stored with the entry.
 
 ### Escalation tab
 
@@ -168,8 +167,7 @@ The **Add Escalation Rule** form below it creates one:
 - **Add Rule** — saves the rule. It takes effect on the next `/warn`; the
   bot does not go back and apply a new rule to members who are already past
   its threshold.
-- **The trash icon** on a rule removes it, after asking *Are you sure you
-  want to remove this escalation rule? This action cannot be undone.*
+- **The trash icon** on a rule removes it, after asking you to confirm.
   Members already timed out, kicked, or banned by that rule are not
   affected.
 

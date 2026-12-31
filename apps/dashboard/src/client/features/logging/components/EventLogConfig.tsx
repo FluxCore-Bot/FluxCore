@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useParams } from "@tanstack/react-router";
+import { toast } from "sonner";
+import { ApiError } from "../../../shared/lib/client";
 import { useLogConfig, useUpdateLogConfig } from "../hooks/useLogging";
 import { useChannels } from "../../../shared/hooks/useChannels";
 import { LoadError } from "../../../shared/components/LoadError";
@@ -28,7 +30,7 @@ export const CATEGORY_ICONS: Record<string, string> = {
 };
 
 export function EventLogConfig() {
-  const { t } = useTranslation("logs");
+  const { t } = useTranslation(["logs", "settings", "warnings"]);
   const { guildId } = useParams({ from: "/guild/$guildId" });
   const { data: logConfigData, isLoading, error, refetch, isFetching } = useLogConfig(guildId);
   const { data: channels } = useChannels(guildId);
@@ -61,8 +63,19 @@ export function EventLogConfig() {
               config={config ?? null}
               channels={textChannels}
               events={eventTypes[category] ?? []}
-              onUpdate={(data) => {
-                updateConfig.mutate({ category, data });
+              onUpdate={(data, revert) => {
+                updateConfig.mutate(
+                  { category, data },
+                  {
+                    onSuccess: () => toast.success(t("settings:actionSystem.saved")),
+                    onError: (err) => {
+                      revert();
+                      toast.error(t("warnings:toast.settingFailed"), {
+                        description: err instanceof ApiError ? err.message : undefined,
+                      });
+                    },
+                  },
+                );
               }}
               isSaving={updateConfig.isPending}
             />
@@ -92,7 +105,7 @@ interface CategoryCardProps {
     ignoredChannels?: string[];
     ignoredRoles?: string[];
     enabledEvents?: string[];
-  }) => void;
+  }, revert: () => void) => void;
   isSaving: boolean;
 }
 
@@ -104,19 +117,21 @@ function CategoryCard({
   onUpdate,
 }: CategoryCardProps) {
   const { t } = useTranslation("logs");
+  const name = t(`events.categoryEvents.${category}`, { defaultValue: category });
   const [selectedChannel, setSelectedChannel] = useState(config?.channelId ?? "");
   const [enabled, setEnabled] = useState(config?.enabled ?? false);
 
   const handleToggle = (checked: boolean) => {
     setEnabled(checked);
     if (selectedChannel) {
-      onUpdate({ channelId: selectedChannel, enabled: checked });
+      onUpdate({ channelId: selectedChannel, enabled: checked }, () => setEnabled(!checked));
     }
   };
 
   const handleChannelChange = (channelId: string) => {
+    const previous = selectedChannel;
     setSelectedChannel(channelId);
-    onUpdate({ channelId, enabled });
+    onUpdate({ channelId, enabled }, () => setSelectedChannel(previous));
   };
 
   return (
@@ -129,14 +144,14 @@ function CategoryCard({
             className="text-text-muted"
           />
           <span className="text-sm font-semibold font-display">
-            {t(`events.categoryEvents.${category}`, { defaultValue: category })}
+            {name}
           </span>
         </div>
-        <Switch checked={enabled} onCheckedChange={handleToggle} />
+        <Switch checked={enabled} onCheckedChange={handleToggle} aria-label={name} />
       </div>
 
       <Select value={selectedChannel} onValueChange={handleChannelChange}>
-        <SelectTrigger className="w-full text-sm">
+        <SelectTrigger className="w-full text-sm" aria-label={`${name}: ${t("events.config.selectChannel")}`}>
           <SelectValue placeholder={t("events.config.selectChannel")} />
         </SelectTrigger>
         <SelectContent>

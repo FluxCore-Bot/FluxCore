@@ -67,7 +67,8 @@
       "category": "Kategorie",
       "event": "Ereignis",
       "target": "Ziel",
-      "executor": "Ausführer"
+      "executor": "Ausführer",
+      "details": "Details"
     },
     "pagination": {
       "page": "Seite {{page}} von {{total}} ({{count}} gesamt)",
@@ -82,6 +83,12 @@
       "selectChannel": "Protokollkanal auswählen",
       "moreEvents_one": "+{{count}} weiterer",
       "moreEvents_other": "+{{count}} weitere"
+    },
+    "details": {
+      "before": "Vorher",
+      "after": "Nachher",
+      "rolesAdded": "Hinzugefügte Rollen",
+      "rolesRemoved": "Entfernte Rollen"
     }
   }
 }

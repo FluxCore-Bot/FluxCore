@@ -18,10 +18,7 @@
     "reason": "原因",
     "date": "日期"
   },
-  "filter": {
-    "userPlaceholder": "按用户 ID 筛选...",
-    "clearAll": "全部清除"
-  },
+  "filter": {},
   "pagination": {
     "previous": "上一页",
     "next": "下一页",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "警告已移除",
     "warningsFailed": "删除警告失败",
-    "enterUserId": "输入用户 ID 以清除该用户的所有警告",
     "allCleared": "已清除用户的所有警告",
     "clearFailed": "清除警告失败",
     "thresholdAdded": "处罚阈值已添加",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "尚未发出任何警告",
   "confirmDelete": "确定要删除此项吗？此操作无法撤销。",
-  "confirmRemoveEscalation": "确定要移除此升级规则吗？此操作无法撤销。"
+  "confirmRemoveEscalation": "确定要移除此升级规则吗？此操作无法撤销。",
+  "deleteTitle": "删除警告 #{{id}}？",
+  "deleteAll": "删除全部 {{total}} 条警告",
+  "deleteAllTitle": "删除 {{name}} 的全部 {{total}} 条警告？",
+  "removeRuleTitle": "移除 {{threshold}} 次警告的规则？"
 }

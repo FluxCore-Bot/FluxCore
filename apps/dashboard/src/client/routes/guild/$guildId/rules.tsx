@@ -434,6 +434,7 @@ export function RulesPage() {
               />
               <Input
                 type="text"
+                aria-label={t("filter.searchPlaceholder")}
                 placeholder={t("filter.searchPlaceholder")}
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
@@ -442,7 +443,7 @@ export function RulesPage() {
             </div>
 
             <Select value={eventFilter} onValueChange={setEventFilter}>
-              <SelectTrigger className="w-full sm:w-44">
+              <SelectTrigger aria-label={t("filter.eventType")} className="w-full sm:w-44">
                 <SelectValue placeholder={t("filter.eventType")} />
               </SelectTrigger>
               <SelectContent>
@@ -456,7 +457,7 @@ export function RulesPage() {
             </Select>
 
             <Select value={statusFilter} onValueChange={setStatusFilter}>
-              <SelectTrigger className="w-[calc(50%-6px)] sm:w-36">
+              <SelectTrigger aria-label={t("filter.status")} className="w-[calc(50%-6px)] sm:w-36">
                 <SelectValue placeholder={t("filter.status")} />
               </SelectTrigger>
               <SelectContent>
@@ -467,7 +468,7 @@ export function RulesPage() {
             </Select>
 
             <Select value={sortBy} onValueChange={(v) => setSortBy(v as SortOption)}>
-              <SelectTrigger className="w-[calc(50%-6px)] sm:w-40">
+              <SelectTrigger aria-label={t("filter.sortBy")} className="w-[calc(50%-6px)] sm:w-40">
                 <SelectValue placeholder={t("filter.sortBy")} />
               </SelectTrigger>
               <SelectContent>

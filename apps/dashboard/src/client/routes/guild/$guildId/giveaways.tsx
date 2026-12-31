@@ -413,7 +413,7 @@ export function GiveawaysPage() {
 
               <div>
                 <Label htmlFor="gw-channel">{t("form.channel")}</Label>
-                <DiscordSelect
+                <DiscordSelect id="gw-channel"
                   guildId={guildId}
                   type="text"
                   value={channelId}
@@ -436,9 +436,9 @@ export function GiveawaysPage() {
                   />
                 </div>
                 <div>
-                  <Label>{t("common:labels.type")}</Label>
+                  <Label htmlFor="giveaways-field-1">{t("common:labels.type")}</Label>
                   <Select value={durationUnit} onValueChange={setDurationUnit}>
-                    <SelectTrigger className="w-32">
+                    <SelectTrigger id="giveaways-field-1" className="w-32">
                       <SelectValue />
                     </SelectTrigger>
                     <SelectContent>
@@ -466,7 +466,7 @@ export function GiveawaysPage() {
 
               <div>
                 <Label htmlFor="gw-role">{t("form.requiredRole")} ({t("common:labels.optional")})</Label>
-                <DiscordSelect
+                <DiscordSelect id="gw-role"
                   guildId={guildId}
                   type="role"
                   value={requiredRoleId}

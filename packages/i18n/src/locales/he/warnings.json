@@ -18,10 +18,7 @@
     "reason": "סיבה",
     "date": "תאריך"
   },
-  "filter": {
-    "userPlaceholder": "סנן לפי מזהה משתמש...",
-    "clearAll": "נקה הכל"
-  },
+  "filter": {},
   "pagination": {
     "previous": "הקודם",
     "next": "הבא",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "האזהרה הוסרה",
     "warningsFailed": "מחיקת האזהרה נכשלה",
-    "enterUserId": "הזן מזהה משתמש כדי לנקות את כל האזהרות שלו",
     "allCleared": "כל האזהרות נוקו עבור המשתמש",
     "clearFailed": "ניקוי האזהרות נכשל",
     "thresholdAdded": "סף עונש נוסף",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone."
+  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "deleteTitle": "למחוק את אזהרה #{{id}}?",
+  "deleteAll": "מחיקת כל {{total}} האזהרות",
+  "deleteAllTitle": "למחוק את כל {{total}} האזהרות של {{name}}?",
+  "removeRuleTitle": "להסיר את הכלל של {{threshold}} אזהרות?"
 }

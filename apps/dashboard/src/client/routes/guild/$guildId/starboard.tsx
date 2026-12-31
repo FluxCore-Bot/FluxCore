@@ -118,7 +118,7 @@ export function StarboardPage() {
                       {t("settings.description")}
                     </p>
                   </div>
-                  <Switch checked={enabled} onCheckedChange={setEnabled} />
+                  <Switch aria-label={t("settings.title")} checked={enabled} onCheckedChange={setEnabled} />
                 </div>
 
                 <Separator className="mb-6" />
@@ -127,7 +127,7 @@ export function StarboardPage() {
                   {/* Channel */}
                   <div>
                     <Label htmlFor="starboard-channel">{t("settings.channelId")}</Label>
-                    <DiscordSelect
+                    <DiscordSelect id="starboard-channel"
                       guildId={guildId}
                       type="text"
                       value={channelId}
@@ -183,13 +183,13 @@ export function StarboardPage() {
                         {t("settings.selfStarDesc")}
                       </p>
                     </div>
-                    <Switch checked={selfStar} onCheckedChange={setSelfStar} />
+                    <Switch aria-label={t("settings.selfStar")} checked={selfStar} onCheckedChange={setSelfStar} />
                   </div>
 
                   {/* Ignored Channels */}
                   <div>
                     <Label htmlFor="starboard-ignored">{t("settings.ignoredChannels")}</Label>
-                    <DiscordMultiSelect
+                    <DiscordMultiSelect id="starboard-ignored"
                       guildId={guildId}
                       type="text"
                       selectedIds={ignoredChannels}
@@ -203,9 +203,9 @@ export function StarboardPage() {
 
                   {/* NSFW Handling */}
                   <div>
-                    <Label>{t("settings.nsfwAllowed")}</Label>
+                    <Label htmlFor="starboard-field-1">{t("settings.nsfwAllowed")}</Label>
                     <Select value={nsfwHandling} onValueChange={(v) => setNsfwHandling(v as "ignore" | "separate")}>
-                      <SelectTrigger className="mt-1 w-48">
+                      <SelectTrigger id="starboard-field-1" className="mt-1 w-48">
                         <SelectValue />
                       </SelectTrigger>
                       <SelectContent>

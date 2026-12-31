@@ -1,12 +1,14 @@
 import type { FastifyInstance } from "fastify";
 import { notifyCacheInvalidation } from "@fluxcore/systems/actions/persistence";
+import { performBotTask } from "../../shared/botTasks.js";
+import { createDashboardAuditLog } from "../../shared/permissions.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
 import { requireAuth, requireGuildAdmin, requirePermission } from "../../shared/middleware.js";
 import {
   getAntiRaidConfig,
   upsertAntiRaidConfig,
 } from "@fluxcore/systems/antiraid/config";
-import { getRaidEvents } from "@fluxcore/systems/antiraid/persistence";
+import { getRaidEvents, isLockdownInForce } from "@fluxcore/systems/antiraid/persistence";
 import { VALID_RAID_ACTIONS, RAID_EVENT_PAGE_SIZE } from "@fluxcore/systems/antiraid/constants";
 import type { RaidAction } from "@fluxcore/systems/antiraid/types";
 
@@ -20,8 +22,11 @@ export function registerAntiRaidRoutes(app: FastifyInstance): void {
     },
     async (request, reply) => {
       const { guildId } = request.params as { guildId: string };
-      const config = await getAntiRaidConfig(guildId);
-      reply.send(config);
+      const [config, lockdownActive] = await Promise.all([
+        getAntiRaidConfig(guildId),
+        isLockdownInForce(guildId),
+      ]);
+      reply.send({ ...config, lockdownActive });
     },
   );
 
@@ -70,6 +75,32 @@ export function registerAntiRaidRoutes(app: FastifyInstance): void {
       const config = await upsertAntiRaidConfig(guildId, body);
       await notifyCacheInvalidation(guildId, "reloadAntiRaid");
       reply.send(config);
+    },
+  );
+
+  // POST lift a lockdown
+  app.post(
+    "/api/guilds/:guildId/lockdown/lift",
+    {
+      preHandler: [requireAuth, requireGuildAdmin, requirePermission("security.config.manage")],
+      schema: withDocs(
+        { params: { type: "object", properties: { guildId: { type: "string" } }, required: ["guildId"] } },
+        { tag: "AntiRaid", response: { 200: { type: "object", properties: { success: { type: "boolean" } } } } },
+      ),
+    },
+    async (request, reply) => {
+      const { guildId } = request.params as { guildId: string };
+      const { userId, username } = request.session!;
+      const done = await performBotTask(request, reply, { type: "lockdown.lift", guildId, userId });
+      if (!done) return;
+      await createDashboardAuditLog({
+        guildId,
+        userId,
+        username,
+        action: "security.lockdown.lift",
+        targetType: "server",
+      });
+      reply.send({ success: true });
     },
   );
 

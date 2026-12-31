@@ -313,7 +313,7 @@ export function RolesPage() {
                       <div>
                         <Label htmlFor="panel-channel">{t("form.channel")}</Label>
                         <Select value={formChannelId} onValueChange={setFormChannelId}>
-                          <SelectTrigger>
+                          <SelectTrigger id="panel-channel">
                             <SelectValue placeholder={t("form.channelPlaceholder")} />
                           </SelectTrigger>
                           <SelectContent>
@@ -331,7 +331,7 @@ export function RolesPage() {
                       <div>
                         <Label htmlFor="panel-type">{t("form.type")}</Label>
                         <Select value={formType} onValueChange={(v) => setFormType(v as typeof formType)}>
-                          <SelectTrigger>
+                          <SelectTrigger id="panel-type">
                             <SelectValue />
                           </SelectTrigger>
                           <SelectContent>
@@ -344,7 +344,7 @@ export function RolesPage() {
                       <div>
                         <Label htmlFor="panel-mode">{t("form.mode")}</Label>
                         <Select value={formMode} onValueChange={(v) => setFormMode(v as typeof formMode)}>
-                          <SelectTrigger>
+                          <SelectTrigger id="panel-mode">
                             <SelectValue />
                           </SelectTrigger>
                           <SelectContent>
@@ -441,7 +441,7 @@ export function RolesPage() {
                                 value={entry.roleId}
                                 onValueChange={(v) => handleRoleEntryChange(idx, "roleId", v)}
                               >
-                                <SelectTrigger>
+                                <SelectTrigger aria-label={t("entry.role")}>
                                   <SelectValue placeholder={t("entry.rolePlaceholder")} />
                                 </SelectTrigger>
                                 <SelectContent>
@@ -455,7 +455,7 @@ export function RolesPage() {
                             </div>
                             <div className="flex-1">
                               <Label>{t("entry.label")}</Label>
-                              <Input
+                              <Input aria-label={t("entry.label")}
                                 value={entry.label}
                                 onChange={(e) => handleRoleEntryChange(idx, "label", e.target.value)}
                                 placeholder={t("entry.labelPlaceholder")}
@@ -463,7 +463,7 @@ export function RolesPage() {
                             </div>
                             <div className="w-24">
                               <Label>{t("entry.emoji")}</Label>
-                              <Input
+                              <Input aria-label={t("entry.emoji")}
                                 value={entry.emoji ?? ""}
                                 onChange={(e) => handleRoleEntryChange(idx, "emoji", e.target.value)}
                                 placeholder={t("entry.emojiPlaceholder")}
@@ -472,7 +472,7 @@ export function RolesPage() {
                             {formType === "dropdown" && (
                               <div className="flex-1">
                                 <Label>{t("entry.description")}</Label>
-                                <Input
+                                <Input aria-label={t("entry.description")}
                                   value={entry.description ?? ""}
                                   onChange={(e) =>
                                     handleRoleEntryChange(idx, "description", e.target.value)
@@ -490,7 +490,7 @@ export function RolesPage() {
                                     handleRoleEntryChange(idx, "style", parseInt(v, 10))
                                   }
                                 >
-                                  <SelectTrigger>
+                                  <SelectTrigger aria-label={t("entry.style")}>
                                     <SelectValue />
                                   </SelectTrigger>
                                   <SelectContent>

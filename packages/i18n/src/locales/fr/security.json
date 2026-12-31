@@ -57,7 +57,8 @@
     "enableButton": "Activer le verrouillage",
     "disableButton": "Desactiver le verrouillage",
     "active": "Verrouillage actif",
-    "inactive": "Verrouillage inactif"
+    "inactive": "Verrouillage inactif",
+    "liftDesc": "Les membres pourront de nouveau écrire. Cela réinitialise l'envoi de messages pour @everyone dans tous les salons textuels, y compris ceux que vous avez verrouillés vous-même."
   },
   "events": {
     "title": "Evenements de raid recents",
@@ -71,7 +72,8 @@
       "description": "Description",
       "time": "Heure",
       "action": "Action effectuee"
-    }
+    },
+    "failed": "Le bot n'a pas pu le faire. Vérifiez son rôle et ses permissions."
   },
   "raidEventTypes": {
     "join_spike": "Pic d'arrivees",

@@ -18,10 +18,7 @@
     "reason": "사유",
     "date": "날짜"
   },
-  "filter": {
-    "userPlaceholder": "사용자 ID로 필터...",
-    "clearAll": "모두 초기화"
-  },
+  "filter": {},
   "pagination": {
     "previous": "이전",
     "next": "다음",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "경고가 삭제되었습니다",
     "warningsFailed": "경고 삭제에 실패했습니다",
-    "enterUserId": "사용자의 모든 경고를 초기화하려면 사용자 ID를 입력하세요",
     "allCleared": "사용자의 모든 경고가 초기화되었습니다",
     "clearFailed": "경고 초기화에 실패했습니다",
     "thresholdAdded": "처벌 임계값이 추가되었습니다",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone."
+  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "deleteTitle": "경고 #{{id}}을(를) 삭제할까요?",
+  "deleteAll": "경고 {{total}}개 모두 삭제",
+  "deleteAllTitle": "{{name}}의 경고 {{total}}개를 모두 삭제할까요?",
+  "removeRuleTitle": "경고 {{threshold}}회 규칙을 제거할까요?"
 }

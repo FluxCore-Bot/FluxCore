@@ -443,6 +443,9 @@ export function registerDashboardPermissionRoutes(app: FastifyInstance): void {
 // ─── Helpers ───
 
 const ALLOWED_AUDIT_ACTIONS = new Set([
+  "moderation.warning.delete",
+  "moderation.warning.delete_all",
+  "security.lockdown.lift",
   "dashboard.permissions.update",
   "dashboard.permissions.clear",
   "dashboard.settings.update",

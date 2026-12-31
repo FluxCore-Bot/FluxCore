@@ -214,5 +214,12 @@
     "noBot": "FluxCore 不在此伺服器中",
     "noAccess": "您無法開啟此伺服器",
     "permissionsFailed": "無法檢查您的權限，因此某些頁面可能打不開。"
+  },
+  "history": {
+    "title": "成員紀錄",
+    "showFor": "查看 {{name}} 的紀錄",
+    "nothing": "此成員尚無任何紀錄。",
+    "hidden": "您無法檢視此成員的部分紀錄。",
+    "latest": "顯示每種類型最近的 {{max}} 筆。"
   }
 }

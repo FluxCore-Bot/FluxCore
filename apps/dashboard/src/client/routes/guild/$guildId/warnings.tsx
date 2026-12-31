@@ -1,8 +1,14 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useParams, useSearch } from "@tanstack/react-router";
 import { toast } from "sonner";
 import { useTranslation } from "react-i18next";
 import { ApiError } from "../../../shared/lib/client";
+import { MemberFilter } from "../../../features/moderation/components/MemberFilter";
+import { usePermissions } from "../../../features/permissions/hooks/usePermissions";
+import { DiscordUser } from "../../../shared/components/DiscordUser";
+import { MemberName } from "../../../shared/components/MemberName";
+import { usePeople } from "../../../shared/hooks/usePeople";
+import type { Warning, WarnPunishment } from "../../../shared/lib/schemas";
 import { ConfirmDialog } from "../../../shared/components/ConfirmDialog";
 import { LoadError } from "../../../shared/components/LoadError";
 import { PageHeader } from "../../../shared/components/PageHeader";
@@ -39,17 +45,18 @@ import {
 } from "../../../shared/ui/table";
 import { Separator } from "../../../shared/ui/separator";
 import { Icon } from "../../../shared/components/Icon";
-import { Search } from "lucide-react";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "../../../shared/ui/tabs";
 import { AlertTriangle, TrendingUp, MessageSquare } from "lucide-react";
 import { PageSkeleton, TableSkeleton, FormSkeleton } from "../../../shared/ui/skeletons";
 
 export function WarningsPage() {
-  const { t } = useTranslation("warnings");
+  const { t, i18n } = useTranslation(["warnings", "moderation", "common"]);
   const { guildId } = useParams({ from: "/guild/$guildId" });
   const { user } = useSearch({ from: "/guild/$guildId/warnings" });
   const [userFilter, setUserFilter] = useState(user ?? "");
   const [page, setPage] = useState(1);
+
+  const canManage = usePermissions(guildId).can("moderation.warnings.manage");
 
   // Warnings data
   const { data: warningsData, isLoading: warningsLoading } = useWarnings(guildId, {
@@ -69,8 +76,15 @@ export function WarningsPage() {
   const { data: settings, isLoading: settingsLoading, error: settingsError, refetch: refetchSettings } = useWarnSettings(guildId);
   const updateSettings = useUpdateWarnSettings(guildId);
 
-  const [deleteConfirmId, setDeleteConfirmId] = useState<number | null>(null);
-  const [removePunishmentConfirmId, setRemovePunishmentConfirmId] = useState<number | null>(null);
+  const [deleting, setDeleting] = useState<Warning | null>(null);
+  const [deletingAll, setDeletingAll] = useState(false);
+  const [removingRule, setRemovingRule] = useState<WarnPunishment | null>(null);
+
+  const people = usePeople(guildId, [
+    userFilter,
+    ...(warningsData?.warnings ?? []).flatMap((w) => [w.userId, w.moderatorId]),
+  ]);
+  const nameOf = (id: string) => people.get(id)?.displayName ?? id;
 
   // Punishment form state
   const [newThreshold, setNewThreshold] = useState("");
@@ -80,30 +94,24 @@ export function WarningsPage() {
 
   const totalPages = warningsData ? Math.max(1, Math.ceil(warningsData.total / 10)) : 1;
 
-  function handleDeleteWarning(id: number) {
-    setDeleteConfirmId(id);
-  }
+  // Deleting the last warning on the last page would leave us past the end,
+  // which looks as if there were none at all.
+  useEffect(() => {
+    if (warningsData && page > totalPages) setPage(totalPages);
+  }, [warningsData, page, totalPages]);
 
   function confirmDeleteWarning() {
-    if (deleteConfirmId === null) return;
-    deleteWarning.mutate(deleteConfirmId, {
+    if (!deleting) return;
+    deleteWarning.mutate(deleting.id, {
       onSuccess: () => toast.success(t("toast.warningRemoved")),
       onError: (err) =>
         toast.error(err instanceof ApiError ? err.message : t("toast.warningsFailed")),
     });
-    setDeleteConfirmId(null);
   }
 
-  function handleClearUserWarnings() {
-    if (!userFilter) {
-      toast.error(t("toast.enterUserId"));
-      return;
-    }
+  function confirmDeleteAll() {
     clearUserWarnings.mutate(userFilter, {
-      onSuccess: () => {
-        toast.success(t("toast.allCleared"));
-        setUserFilter("");
-      },
+      onSuccess: () => toast.success(t("toast.allCleared")),
       onError: (err) =>
         toast.error(err instanceof ApiError ? err.message : t("toast.clearFailed")),
     });
@@ -135,18 +143,13 @@ export function WarningsPage() {
     );
   }
 
-  function handleRemovePunishment(id: number) {
-    setRemovePunishmentConfirmId(id);
-  }
-
   function confirmRemovePunishment() {
-    if (removePunishmentConfirmId === null) return;
-    removePunishment.mutate(removePunishmentConfirmId, {
+    if (!removingRule) return;
+    removePunishment.mutate(removingRule.id, {
       onSuccess: () => toast.success(t("toast.thresholdRemoved")),
       onError: (err) =>
         toast.error(err instanceof ApiError ? err.message : t("toast.removeFailed")),
     });
-    setRemovePunishmentConfirmId(null);
   }
 
   function handleToggleSetting(key: "dmOnWarn" | "reasonRequired", value: boolean) {
@@ -172,7 +175,7 @@ export function WarningsPage() {
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
         <StatsCard
           label={t("stats.totalWarnings")}
-          value={warningsLoading ? "..." : warningsData?.total ?? "\u2014"}
+          value={warningsLoading ? "..." : warningsData?.serverTotal ?? "\u2014"}
           icon={AlertTriangle}
           accent="primary"
         />
@@ -201,30 +204,28 @@ export function WarningsPage() {
         <TabsContent value="warnings">
           <Card className="bg-surface-container p-6 glass-edge">
             <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-              <div className="flex items-center gap-2">
-                <div className="relative">
-                  <Search className="pointer-events-none absolute inset-s-3 top-1/2 h-4 w-4 -translate-y-1/2 text-text-muted" strokeWidth={1.5} />
-                  <Input
-                    placeholder={t("filter.userPlaceholder")}
-                    value={userFilter}
-                    onChange={(e) => {
-                      setUserFilter(e.target.value);
-                      setPage(1);
-                    }}
-                    className="w-64 ps-9"
-                  />
-                </div>
-                {userFilter && (
-                  <Button
-                    variant="destructive"
-                    size="sm"
-                    onClick={handleClearUserWarnings}
-                    disabled={clearUserWarnings.isPending}
-                  >
-                    {t("filter.clearAll")}
-                  </Button>
-                )}
-              </div>
+              <MemberFilter
+                guildId={guildId}
+                label={t("table.user")}
+                anyLabel={t("moderation:filter.anyMember")}
+                value={userFilter}
+                onChange={(id) => {
+                  setUserFilter(id);
+                  setPage(1);
+                }}
+              />
+              {/* Away from the filter: this deletes, it does not reset the view. */}
+              {userFilter && canManage && (warningsData?.total ?? 0) > 0 && (
+                <Button
+                  variant="outline"
+                  size="sm"
+                  className="text-danger"
+                  onClick={() => setDeletingAll(true)}
+                  disabled={clearUserWarnings.isPending}
+                >
+                  {t("deleteAll", { total: warningsData?.total })}
+                </Button>
+              )}
             </div>
 
             {warningsLoading ? (
@@ -247,22 +248,24 @@ export function WarningsPage() {
                       {warningsData.warnings.map((w) => (
                         <TableRow key={w.id}>
                           <TableCell className="font-mono text-xs">#{w.id}</TableCell>
-                          <TableCell className="font-mono text-xs">{w.userId}</TableCell>
-                          <TableCell className="font-mono text-xs">{w.moderatorId}</TableCell>
-                          <TableCell className="max-w-xs truncate">{w.reason}</TableCell>
+                          <TableCell><MemberName guildId={guildId} id={w.userId} people={people} showId /></TableCell>
+                          <TableCell><DiscordUser id={w.moderatorId} user={people.get(w.moderatorId)} /></TableCell>
+                          <TableCell className="min-w-48 max-w-md"><p dir="auto" className="whitespace-pre-wrap wrap-break-word">{w.reason}</p></TableCell>
                           <TableCell className="text-xs text-text-muted">
-                            {new Date(w.createdAt).toLocaleDateString()}
+                            {new Date(w.createdAt).toLocaleDateString(i18n.language)}
                           </TableCell>
                           <TableCell>
-                            <Button
-                              variant="ghost"
-                              size="sm"
-                              onClick={() => handleDeleteWarning(w.id)}
-                              disabled={deleteWarning.isPending}
-                              aria-label={t("common:actions.delete")}
-                            >
-                              <Icon name="delete" size={16} className="text-danger" />
-                            </Button>
+                            {canManage && (
+                              <Button
+                                variant="ghost"
+                                size="sm"
+                                onClick={() => setDeleting(w)}
+                                disabled={deleteWarning.isPending}
+                                aria-label={`${t("common:actions.delete")} #${w.id}`}
+                              >
+                                <Icon name="delete" size={16} className="text-danger" />
+                              </Button>
+                            )}
                           </TableCell>
                         </TableRow>
                       ))}
@@ -301,8 +304,8 @@ export function WarningsPage() {
               <div className="flex flex-col items-center gap-4 py-12 text-center">
                 <Icon name="warning" size={48} className="text-text-muted" />
                 <div>
-                  <p className="font-medium text-text">{t("noWarnings")}</p>
-                  <p className="mt-1 text-sm text-text-muted">{t("noWarningsDesc", { defaultValue: "No warnings have been issued yet" })}</p>
+                  <p className="font-medium text-text">{userFilter ? t("common:empty.noResults") : t("noWarnings")}</p>
+                  {!userFilter && <p className="mt-1 text-sm text-text-muted">{t("noWarningsDesc")}</p>}
                 </div>
               </div>
             )}
@@ -346,7 +349,7 @@ export function WarningsPage() {
                           <Button
                             variant="ghost"
                             size="sm"
-                            onClick={() => handleRemovePunishment(p.id)}
+                            onClick={() => setRemovingRule(p)}
                             disabled={removePunishment.isPending}
                             aria-label={t("common:actions.delete")}
                           >
@@ -393,7 +396,7 @@ export function WarningsPage() {
                   <div>
                     <Label htmlFor="action">{t("escalation.action")}</Label>
                     <Select value={newAction} onValueChange={setNewAction}>
-                      <SelectTrigger className="w-32">
+                      <SelectTrigger id="action" className="w-32">
                         <SelectValue />
                       </SelectTrigger>
                       <SelectContent>
@@ -446,6 +449,7 @@ export function WarningsPage() {
                     </p>
                   </div>
                   <Switch
+                    aria-label={t("settings.dmOnWarn")}
                     checked={settings.dmOnWarn}
                     onCheckedChange={(checked) => handleToggleSetting("dmOnWarn", checked)}
                   />
@@ -461,6 +465,7 @@ export function WarningsPage() {
                     </p>
                   </div>
                   <Switch
+                    aria-label={t("settings.requireReason")}
                     checked={settings.reasonRequired}
                     onCheckedChange={(checked) => handleToggleSetting("reasonRequired", checked)}
                   />
@@ -472,24 +477,34 @@ export function WarningsPage() {
           </Card>
         </TabsContent>
       </Tabs>
-      {/* Delete Warning Confirmation */}
       <ConfirmDialog
-        open={deleteConfirmId !== null}
-        onOpenChange={(open) => { if (!open) setDeleteConfirmId(null); }}
-        title={t("toast.warningRemoved")}
-        description={t("confirmDelete")}
-        confirmLabel={t("common:actions.delete", { defaultValue: "Delete" })}
+        open={deleting !== null}
+        onOpenChange={(open) => { if (!open) setDeleting(null); }}
+        title={t("deleteTitle", { id: deleting?.id })}
+        description={
+          deleting
+            ? `${nameOf(deleting.userId)}: ${deleting.reason}\n\n${t("moderation:deleteDialog.irreversible")}`
+            : ""
+        }
+        confirmLabel={t("common:actions.delete")}
         destructive
         onConfirm={confirmDeleteWarning}
       />
-
-      {/* Remove Punishment Confirmation */}
       <ConfirmDialog
-        open={removePunishmentConfirmId !== null}
-        onOpenChange={(open) => { if (!open) setRemovePunishmentConfirmId(null); }}
-        title={t("toast.thresholdRemoved")}
-        description={t("confirmRemoveEscalation")}
-        confirmLabel={t("common:actions.delete", { defaultValue: "Remove" })}
+        open={deletingAll}
+        onOpenChange={setDeletingAll}
+        title={t("deleteAllTitle", { total: warningsData?.total, name: nameOf(userFilter) })}
+        description={t("moderation:deleteDialog.irreversible")}
+        confirmLabel={t("deleteAll", { total: warningsData?.total })}
+        destructive
+        onConfirm={confirmDeleteAll}
+      />
+      <ConfirmDialog
+        open={removingRule !== null}
+        onOpenChange={(open) => { if (!open) setRemovingRule(null); }}
+        title={t("removeRuleTitle", { threshold: removingRule?.threshold })}
+        description={t("moderation:deleteDialog.irreversible")}
+        confirmLabel={t("common:actions.remove")}
         destructive
         onConfirm={confirmRemovePunishment}
       />

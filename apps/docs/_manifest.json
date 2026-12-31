@@ -1,6 +1,6 @@
 {
-  "generatedFromCommit": "b664bea66cc43885e5f2219ebe33089d64f62527",
-  "generatedAt": "2026-12-31T13:32:35.818Z",
+  "generatedFromCommit": "1d18bb4acaa0993984a8e0b11968daed0f806d43",
+  "generatedAt": "2026-12-31T13:43:40.722Z",
   "features": [
     {
       "id": "antiraid",
@@ -170,6 +170,19 @@
         "clientRoute": "/guild/$guildId/logs",
         "commands": [],
         "spec": "docs/features/logging.md"
+      }
+    },
+    {
+      "id": "member",
+      "status": "shipped",
+      "audience": "user",
+      "evidence": {
+        "system": null,
+        "botFeature": null,
+        "serverFeature": null,
+        "clientRoute": "/guild/$guildId/member",
+        "commands": [],
+        "spec": null
       }
     },
     {
@@ -1719,6 +1732,11 @@
       "file": "apps/dashboard/src/client/routes/guild/$guildId/logs.tsx"
     },
     {
+      "route": "/guild/$guildId/member",
+      "featureId": "member",
+      "file": "apps/dashboard/src/client/routes/guild/$guildId/member.tsx"
+    },
+    {
       "route": "/guild/$guildId/moderation",
       "featureId": "moderation",
       "file": "apps/dashboard/src/client/routes/guild/$guildId/moderation.tsx"
@@ -2027,6 +2045,10 @@
     {
       "id": "logging",
       "dir": "apps/dashboard/src/client/features/logging"
+    },
+    {
+      "id": "members",
+      "dir": "apps/dashboard/src/client/features/members"
     },
     {
       "id": "moderation",

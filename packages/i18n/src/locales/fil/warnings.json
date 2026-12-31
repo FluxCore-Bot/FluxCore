@@ -18,10 +18,7 @@
     "reason": "Dahilan",
     "date": "Petsa"
   },
-  "filter": {
-    "userPlaceholder": "I-filter ayon sa User ID...",
-    "clearAll": "I-clear Lahat"
-  },
+  "filter": {},
   "pagination": {
     "previous": "Nakaraan",
     "next": "Susunod",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "Babala na naalis",
     "warningsFailed": "Hindi nabura ang babala",
-    "enterUserId": "Mag-enter ng user ID upang i-clear ang lahat ng babala para sa user na iyon",
     "allCleared": "Lahat ng babala ay na-clear para sa user",
     "clearFailed": "Hindi na-clear ang mga babala",
     "thresholdAdded": "Threshold ng parusa na naidagdag",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone."
+  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "deleteTitle": "Burahin ang babala #{{id}}?",
+  "deleteAll": "Burahin ang lahat ng {{total}} babala",
+  "deleteAllTitle": "Burahin ang lahat ng {{total}} babala ni {{name}}?",
+  "removeRuleTitle": "Alisin ang panuntunan sa {{threshold}} babala?"
 }

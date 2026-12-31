@@ -7,7 +7,7 @@ import {
   deleteRule,
   getRulesByGuild,
   countRules,
-  getRecentLogs,
+  getLogPage,
   getAnalytics,
   getLastFiredByGuild,
   bulkUpdateRules,
@@ -688,25 +688,29 @@ export function registerActionRoutes(app: FastifyInstance): void {
           querystring: {
             type: "object",
             properties: {
-              ruleName: { type: "string" },
-              limit: { type: "string" },
+              ruleName: { type: "string", maxLength: 100 },
+              since: { type: "string", format: "date-time" },
+              page: { type: "integer", minimum: 1, default: 1 },
+              limit: { type: "integer", minimum: 1, maximum: 50, default: 20 },
             },
           },
         },
         {
           tag: "Actions",
-          response: { 200: { type: "array", items: { type: "object", additionalProperties: true } } },
+          response: { 200: { type: "object", additionalProperties: true } },
         },
       ),
     },
     async (request, reply) => {
       const { guildId } = request.params as { guildId: string };
-      const query = request.query as { ruleName?: string; limit?: string };
-      const logs = await getRecentLogs(guildId, {
-        ruleName: query.ruleName,
-        limit: query.limit ? Math.min(Number(query.limit), 50) : 20,
+      const query = request.query as { ruleName?: string; since?: string; page?: number; limit?: number };
+      const result = await getLogPage(guildId, {
+        rule: query.ruleName?.trim() || undefined,
+        since: query.since ? new Date(query.since) : undefined,
+        page: query.page,
+        limit: query.limit,
       });
-      reply.send(logs);
+      reply.send(result);
     },
   );
 }

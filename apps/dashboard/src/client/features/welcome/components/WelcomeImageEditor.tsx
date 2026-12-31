@@ -550,8 +550,8 @@ export function WelcomeImageEditor({
       {/* Overlay */}
       <div>
         <div className="mb-3 flex items-center justify-between">
-          <Label className="text-sm font-semibold">{t("imageEditor.overlay.title")}</Label>
-          <Switch
+          <Label htmlFor="welcomeimageeditor-field-1" className="text-sm font-semibold">{t("imageEditor.overlay.title")}</Label>
+          <Switch id="welcomeimageeditor-field-1"
             checked={settings.overlay.enabled}
             onCheckedChange={(v) => updateNested("overlay", "enabled", v)}
           />
@@ -636,8 +636,8 @@ export function WelcomeImageEditor({
           </div>
           <div>
             <div className="flex items-center gap-2">
-              <Label className="text-xs">{t("imageEditor.avatar.glowEffect")}</Label>
-              <Switch
+              <Label htmlFor="welcomeimageeditor-field-2" className="text-xs">{t("imageEditor.avatar.glowEffect")}</Label>
+              <Switch id="welcomeimageeditor-field-2"
                 checked={settings.avatar.glowEnabled}
                 onCheckedChange={(v) =>
                   updateNested("avatar", "glowEnabled", v)

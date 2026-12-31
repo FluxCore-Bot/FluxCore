@@ -42,7 +42,7 @@ vi.mock("@fluxcore/systems/actions/persistence", () => ({
   upsertGuildSettings: vi.fn(),
   getRulesByGuild: vi.fn().mockResolvedValue([]),
   countRules: vi.fn().mockResolvedValue(0),
-  getRecentLogs: vi.fn().mockResolvedValue([]),
+  getLogPage: vi.fn().mockResolvedValue({ logs: [], total: 0, failed: 0 }),
   getAnalytics: vi.fn().mockResolvedValue({}),
   getLastFiredByGuild: vi.fn().mockResolvedValue(new Map()),
 }));

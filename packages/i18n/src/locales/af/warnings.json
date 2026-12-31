@@ -18,10 +18,7 @@
     "reason": "Rede",
     "date": "Datum"
   },
-  "filter": {
-    "userPlaceholder": "Filtreer op Gebruiker-ID...",
-    "clearAll": "Maak Alles Skoon"
-  },
+  "filter": {},
   "pagination": {
     "previous": "Vorige",
     "next": "Volgende",
@@ -32,7 +29,6 @@
   "toast": {
     "warningRemoved": "Waarskuwing verwyder",
     "warningsFailed": "Kon nie waarskuwing verwyder nie",
-    "enterUserId": "Voer 'n gebruiker-ID in om alle waarskuwings vir daardie gebruiker te verwyder",
     "allCleared": "Alle waarskuwings vir gebruiker verwyder",
     "clearFailed": "Kon nie waarskuwings verwyder nie",
     "thresholdAdded": "Strafdrempel bygevoeg",
@@ -69,5 +65,9 @@
   },
   "noWarningsDesc": "No warnings have been issued yet",
   "confirmDelete": "Are you sure you want to delete this item? This action cannot be undone.",
-  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone."
+  "confirmRemoveEscalation": "Are you sure you want to remove this escalation rule? This action cannot be undone.",
+  "deleteTitle": "Skrap waarskuwing #{{id}}?",
+  "deleteAll": "Skrap al {{total}} waarskuwings",
+  "deleteAllTitle": "Skrap al {{total}} waarskuwings van {{name}}?",
+  "removeRuleTitle": "Verwyder die reël by {{threshold}} waarskuwings?"
 }

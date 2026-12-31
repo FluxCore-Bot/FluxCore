@@ -321,8 +321,8 @@ function RoleEditor({
       {/* Name & Color */}
       <div className="flex gap-4">
         <div className="flex-1 space-y-2">
-          <Label>{t("roleEditor.name")}</Label>
-          <Input
+          <Label htmlFor="permissions-field-1">{t("roleEditor.name")}</Label>
+          <Input id="permissions-field-1"
             value={name}
             onChange={(e) => setName(e.target.value)}
             maxLength={32}
@@ -333,8 +333,8 @@ function RoleEditor({
           <ColorPicker value={color} onChange={setColor} />
         </div>
         <div className="flex items-end gap-2 pb-0.5">
-          <Switch checked={isDefault} onCheckedChange={setIsDefault} />
-          <Label className="text-sm text-text-muted">{t("roleEditor.defaultRole")}</Label>
+          <Switch id="permissions-field-2" checked={isDefault} onCheckedChange={setIsDefault} />
+          <Label htmlFor="permissions-field-2" className="text-sm text-text-muted">{t("roleEditor.defaultRole")}</Label>
         </div>
       </div>
 
@@ -507,8 +507,8 @@ function CreateRoleDialog({
         </DialogHeader>
         <div className="space-y-4">
           <div className="space-y-2">
-            <Label>{t("createDialog.name")}</Label>
-            <Input
+            <Label htmlFor="permissions-field-3">{t("createDialog.name")}</Label>
+            <Input id="permissions-field-3"
               value={name}
               onChange={(e) => setName(e.target.value)}
               placeholder={t("createDialog.namePlaceholder")}

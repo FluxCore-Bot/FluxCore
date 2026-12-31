@@ -67,7 +67,8 @@
       "category": "Κατηγορία",
       "event": "Γεγονός",
       "target": "Στόχος",
-      "executor": "Εκτελεστής"
+      "executor": "Εκτελεστής",
+      "details": "Λεπτομέρειες"
     },
     "pagination": {
       "page": "Σελίδα {{page}} από {{total}} ({{count}} συνολικά)",
@@ -82,6 +83,12 @@
       "selectChannel": "Επιλογή καναλιού καταγραφής",
       "moreEvents_one": "+{{count}} more",
       "moreEvents_other": "+{{count}} more"
+    },
+    "details": {
+      "before": "Πριν",
+      "after": "Μετά",
+      "rolesAdded": "Ρόλοι που προστέθηκαν",
+      "rolesRemoved": "Ρόλοι που αφαιρέθηκαν"
     }
   }
 }

@@ -204,9 +204,9 @@ export function SuggestionsPage() {
           <Card className="bg-surface-container p-6 glass-edge">
             {/* Filter */}
             <div className="mb-4 flex items-center gap-3">
-              <Label>{t("filter.filterByStatus")}:</Label>
+              <Label htmlFor="suggestions-field-1">{t("filter.filterByStatus")}:</Label>
               <Select value={statusFilter} onValueChange={(v) => { setStatusFilter(v); setPage(1); }}>
-                <SelectTrigger className="w-40">
+                <SelectTrigger id="suggestions-field-1" className="w-40">
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent>
@@ -363,7 +363,7 @@ export function SuggestionsPage() {
                       {t("settings.channelDesc")}
                     </p>
                   </div>
-                  <Switch
+                  <Switch aria-label={t("common:actions.enable")}
                     checked={settings.enabled}
                     onCheckedChange={(checked) => handleToggleSetting("enabled", checked)}
                   />
@@ -372,8 +372,8 @@ export function SuggestionsPage() {
                 <Separator />
 
                 <div className="space-y-2">
-                  <Label>{t("settings.channel")}</Label>
-                  <DiscordSelect
+                  <Label htmlFor="suggestions-field-2">{t("settings.channel")}</Label>
+                  <DiscordSelect id="suggestions-field-2"
                     guildId={guildId}
                     type="text"
                     value={settings.channelId ?? null}
@@ -395,7 +395,7 @@ export function SuggestionsPage() {
                       {t("settings.dmOnStatusChangeDesc")}
                     </p>
                   </div>
-                  <Switch
+                  <Switch aria-label={t("settings.dmOnStatusChange")}
                     checked={settings.dmOnStatusChange}
                     onCheckedChange={(checked) => handleToggleSetting("dmOnStatusChange", checked)}
                   />
@@ -410,7 +410,7 @@ export function SuggestionsPage() {
                       {t("settings.autoThreadDesc")}
                     </p>
                   </div>
-                  <Switch
+                  <Switch aria-label={t("settings.autoThread")}
                     checked={settings.autoThread}
                     onCheckedChange={(checked) => handleToggleSetting("autoThread", checked)}
                   />
@@ -425,7 +425,7 @@ export function SuggestionsPage() {
                       {t("settings.anonymousModeDesc")}
                     </p>
                   </div>
-                  <Switch
+                  <Switch aria-label={t("settings.anonymousMode")}
                     checked={settings.anonymousMode}
                     onCheckedChange={(checked) => handleToggleSetting("anonymousMode", checked)}
                   />

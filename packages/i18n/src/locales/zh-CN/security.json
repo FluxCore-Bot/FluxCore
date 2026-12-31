@@ -57,7 +57,8 @@
     "enableButton": "启用锁定",
     "disableButton": "禁用锁定",
     "active": "锁定已激活",
-    "inactive": "锁定未激活"
+    "inactive": "锁定未激活",
+    "liftDesc": "成员可以再次发言。这会重置所有文字频道中 @everyone 的发送消息权限，包括您自己锁定的频道。"
   },
   "events": {
     "title": "最近突袭事件",
@@ -71,7 +72,8 @@
       "description": "描述",
       "time": "时间",
       "action": "已执行操作"
-    }
+    },
+    "failed": "机器人无法执行此操作。请检查其身份组和权限。"
   },
   "raidEventTypes": {
     "join_spike": "加入激增",

@@ -9,7 +9,7 @@ import { TableCell, TableRow } from "../../../shared/ui/table";
 import { caseStatus, formatDuration, formatTimeUntil } from "../lib/caseStatus";
 
 /** By how much the member lost: their place, their access for a while, or nothing. */
-const ACTION_BADGES: Record<string, BadgeProps["variant"]> = {
+export const ACTION_BADGES: Record<string, BadgeProps["variant"]> = {
   ban: "destructive",
   tempban: "warning",
   softban: "warning",

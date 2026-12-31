@@ -214,5 +214,12 @@
     "noBot": "FluxCore zit niet in deze server",
     "noAccess": "Je kunt deze server niet openen",
     "permissionsFailed": "Je rechten konden niet worden gecontroleerd, dus sommige pagina's gaan misschien niet open."
+  },
+  "history": {
+    "title": "Ledengeschiedenis",
+    "showFor": "Geschiedenis van {{name}} tonen",
+    "nothing": "Er is nog niets vastgelegd over dit lid.",
+    "hidden": "Je kunt sommige gegevens van dit lid niet zien.",
+    "latest": "De nieuwste {{max}} van elke soort worden getoond."
   }
 }

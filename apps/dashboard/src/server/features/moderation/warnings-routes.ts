@@ -3,6 +3,8 @@ import { requireAuth, requireGuildAdmin, requirePermission } from "../../shared/
 import {
   createWarning,
   getWarnings,
+  getWarningById,
+  countGuildWarnings,
   deleteWarning,
   deleteAllWarnings,
 } from "@fluxcore/systems/warnings/persistence";
@@ -14,6 +16,8 @@ import {
   removePunishment,
 } from "@fluxcore/systems/warnings/config";
 import { MAX_REASON_LENGTH, VALID_ESCALATION_ACTIONS } from "@fluxcore/systems/warnings/constants";
+import { botFailureMessage } from "../../shared/botTasks.js";
+import { createDashboardAuditLog } from "../../shared/permissions.js";
 import { withDocs } from "../../shared/openapi-schemas.js";
 
 function parseIntParam(value: string): number | null {
@@ -44,7 +48,9 @@ export function registerWarningRoutes(app: FastifyInstance): void {
         Number.isFinite(page) && page > 0 ? page : 1,
         Number.isFinite(limit) && limit > 0 ? limit : 10,
       );
-      reply.send(result);
+      // The page's total must not change when the list is filtered.
+      const serverTotal = query.userId ? await countGuildWarnings(guildId) : result.total;
+      reply.send({ ...result, serverTotal });
     },
   );
 
@@ -104,7 +110,28 @@ export function registerWarningRoutes(app: FastifyInstance): void {
         reply.code(400).send({ error: "Invalid warning ID" });
         return;
       }
+      const warning = await getWarningById(id, guildId);
+      if (!warning) {
+        reply.code(404).send(botFailureMessage(request, "notFound"));
+        return;
+      }
       await deleteWarning(id, guildId);
+
+      // The warning is gone now, so this is the only record of it.
+      await createDashboardAuditLog({
+        guildId,
+        userId: request.session!.userId,
+        username: request.session!.username,
+        action: "moderation.warning.delete",
+        targetType: "warning",
+        targetId: `#${id}`,
+        details: {
+          targetId: warning.userId,
+          moderatorId: warning.moderatorId,
+          reason: warning.reason,
+          createdAt: warning.createdAt,
+        },
+      });
       reply.send({ success: true });
     },
   );
@@ -129,7 +156,22 @@ export function registerWarningRoutes(app: FastifyInstance): void {
     },
     async (request, reply) => {
       const { guildId, userId } = request.params as { guildId: string; userId: string };
-      const count = await deleteAllWarnings(guildId, userId);
+      const deleted = await deleteAllWarnings(guildId, userId);
+      const count = deleted.length;
+      if (count > 0) {
+        await createDashboardAuditLog({
+          guildId,
+          userId: request.session!.userId,
+          username: request.session!.username,
+          action: "moderation.warning.delete_all",
+          targetType: "member",
+          targetId: userId,
+          details: {
+            count,
+            warnings: deleted.map(({ id, moderatorId, reason, createdAt }) => ({ id, moderatorId, reason, createdAt })),
+          },
+        });
+      }
       reply.send({ success: true, count });
     },
   );

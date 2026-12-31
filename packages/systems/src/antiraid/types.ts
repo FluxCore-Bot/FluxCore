@@ -32,4 +32,6 @@ export interface RaidEventDetails {
   reason?: string;
   count?: number;
   ageDays?: number;
+  /** Discord refused the action, so it did not happen. */
+  failed?: boolean;
 }

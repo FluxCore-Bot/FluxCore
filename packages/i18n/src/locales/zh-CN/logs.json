@@ -67,7 +67,8 @@
       "category": "分类",
       "event": "事件",
       "target": "目标",
-      "executor": "执行者"
+      "executor": "执行者",
+      "details": "详情"
     },
     "pagination": {
       "page": "第 {{page}} 页，共 {{total}} 页（共 {{count}} 条）",
@@ -82,6 +83,12 @@
       "selectChannel": "选择日志频道",
       "moreEvents_one": "还有 +{{count}} 项",
       "moreEvents_other": "还有 +{{count}} 项"
+    },
+    "details": {
+      "before": "之前",
+      "after": "之后",
+      "rolesAdded": "添加的身份组",
+      "rolesRemoved": "移除的身份组"
     }
   }
 }
