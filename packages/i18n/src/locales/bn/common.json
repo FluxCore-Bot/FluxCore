@@ -97,7 +97,8 @@
     "previous": "পূর্ববর্তী",
     "next": "পরবর্তী",
     "invalidJson": "বৈধ JSON নয় — টেক্সট মানের একটি অবজেক্ট প্রত্যাশিত",
-    "fieldRequired": "{{field}} আবশ্যক"
+    "fieldRequired": "{{field}} আবশ্যক",
+    "numberRange": "{{min}} থেকে {{max}} পর্যন্ত একটি সংখ্যা লিখুন।"
   },
   "pagination": {
     "previous": "পূর্ববর্তী",

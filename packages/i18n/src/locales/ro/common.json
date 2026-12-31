@@ -97,7 +97,8 @@
     "previous": "Anterior",
     "next": "Următor",
     "invalidJson": "JSON invalid — se așteaptă un obiect cu valori text",
-    "fieldRequired": "{{field}} este obligatoriu"
+    "fieldRequired": "{{field}} este obligatoriu",
+    "numberRange": "Introdu un număr de la {{min}} la {{max}}."
   },
   "pagination": {
     "previous": "Anterior",

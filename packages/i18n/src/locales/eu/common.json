@@ -97,7 +97,8 @@
     "previous": "Aurrekoa",
     "next": "Hurrengoa",
     "invalidJson": "JSON baliogabea — testu-balioen objektu bat espero da",
-    "fieldRequired": "{{field}} beharrezkoa da"
+    "fieldRequired": "{{field}} beharrezkoa da",
+    "numberRange": "Idatzi {{min}} eta {{max}} arteko zenbaki bat."
   },
   "pagination": {
     "previous": "Aurrekoa",

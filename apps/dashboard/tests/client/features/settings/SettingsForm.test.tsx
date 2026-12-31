@@ -51,7 +51,8 @@ describe("SettingsForm", () => {
       </QueryClientProvider>,
     );
     expect(await screen.findByText(/server-log/)).toBeInTheDocument();
-    fireEvent.click(screen.getByRole("button", { name: "actionSystem.save" }));
-    await waitFor(() => expect(puts).toEqual([saved]));
+    fireEvent.click(screen.getByRole("switch"));
+    fireEvent.click(screen.getByRole("button", { name: "common:actions.save" }));
+    await waitFor(() => expect(puts).toEqual([{ ...saved, globalEnabled: true }]));
   });
 });

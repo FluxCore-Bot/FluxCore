@@ -62,7 +62,8 @@ export function TicketsPage() {
         <TabsContent value="panels" className="mt-4">
           <TicketPanels guildId={guildId} />
         </TabsContent>
-        <TabsContent value="settings" className="mt-4">
+        {/* Stays mounted, so looking at another tab does not drop unsaved edits. */}
+        <TabsContent value="settings" forceMount className="mt-4 data-[state=inactive]:hidden">
           <Settings guildId={guildId} />
         </TabsContent>
       </Tabs>

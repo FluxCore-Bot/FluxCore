@@ -97,7 +97,8 @@
     "previous": "Sebelumnya",
     "next": "Berikutnya",
     "invalidJson": "JSON tidak valid — diharapkan objek berisi nilai teks",
-    "fieldRequired": "{{field}} wajib diisi"
+    "fieldRequired": "{{field}} wajib diisi",
+    "numberRange": "Masukkan angka dari {{min}} hingga {{max}}."
   },
   "pagination": {
     "previous": "Sebelumnya",

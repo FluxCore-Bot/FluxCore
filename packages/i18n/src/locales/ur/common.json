@@ -97,7 +97,8 @@
     "previous": "پچھلا",
     "next": "اگلا",
     "invalidJson": "درست JSON نہیں — متنی اقدار پر مشتمل آبجیکٹ متوقع ہے",
-    "fieldRequired": "{{field}} درکار ہے"
+    "fieldRequired": "{{field}} درکار ہے",
+    "numberRange": "{{min}} سے {{max}} تک کوئی عدد درج کریں۔"
   },
   "pagination": {
     "previous": "پچھلا",

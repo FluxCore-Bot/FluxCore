@@ -97,7 +97,8 @@
     "previous": "Iepriekšējā",
     "next": "Nākamā",
     "invalidJson": "Nederīgs JSON — gaidīts teksta vērtību objekts",
-    "fieldRequired": "{{field}} ir obligāts"
+    "fieldRequired": "{{field}} ir obligāts",
+    "numberRange": "Ievadiet skaitli no {{min}} līdz {{max}}."
   },
   "pagination": {
     "previous": "Iepriekšējā",

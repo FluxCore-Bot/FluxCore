@@ -97,7 +97,8 @@
     "previous": "Forrige",
     "next": "Næste",
     "invalidJson": "Ikke gyldig JSON — der forventes et objekt med tekstværdier",
-    "fieldRequired": "{{field}} er påkrævet"
+    "fieldRequired": "{{field}} er påkrævet",
+    "numberRange": "Indtast et tal fra {{min}} til {{max}}."
   },
   "pagination": {
     "previous": "Forrige",

@@ -97,7 +97,8 @@
     "previous": "Назад",
     "next": "Далі",
     "invalidJson": "Некоректний JSON — очікується об'єкт текстових значень",
-    "fieldRequired": "Поле «{{field}}» обов'язкове"
+    "fieldRequired": "Поле «{{field}}» обов'язкове",
+    "numberRange": "Введіть число від {{min}} до {{max}}."
   },
   "pagination": {
     "previous": "Назад",

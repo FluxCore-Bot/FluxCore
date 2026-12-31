@@ -97,7 +97,8 @@
     "previous": "Előző",
     "next": "Következő",
     "invalidJson": "Érvénytelen JSON — szöveges értékekből álló objektum szükséges",
-    "fieldRequired": "A(z) {{field}} megadása kötelező"
+    "fieldRequired": "A(z) {{field}} megadása kötelező",
+    "numberRange": "Adj meg egy számot {{min}} és {{max}} között."
   },
   "pagination": {
     "previous": "Előző",

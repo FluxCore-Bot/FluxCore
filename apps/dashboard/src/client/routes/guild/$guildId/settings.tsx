@@ -6,7 +6,7 @@ export function SettingsPage() {
   const { t } = useTranslation("settings");
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-6">
       <PageHeader
         title={t("title")}
         subtitle={t("subtitle")}

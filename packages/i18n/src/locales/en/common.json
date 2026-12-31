@@ -103,7 +103,8 @@
     "removeItem": "Remove {{label}}",
     "selectedCount_one": "{{count}} selected",
     "selectedCount_other": "{{count}} selected",
-    "loading": "Loading..."
+    "loading": "Loading...",
+    "numberRange": "Enter a number from {{min}} to {{max}}."
   },
   "pagination": {
     "previous": "Previous",

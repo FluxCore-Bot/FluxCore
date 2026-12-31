@@ -97,7 +97,8 @@
     "previous": "Nakaraan",
     "next": "Susunod",
     "invalidJson": "Hindi wastong JSON — inaasahan ang isang object ng mga text value",
-    "fieldRequired": "Kailangan ang {{field}}"
+    "fieldRequired": "Kailangan ang {{field}}",
+    "numberRange": "Maglagay ng numero mula {{min}} hanggang {{max}}."
   },
   "pagination": {
     "previous": "Nakaraan",

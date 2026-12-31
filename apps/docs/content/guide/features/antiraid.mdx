@@ -46,32 +46,29 @@ server-wide lockdown, and a history of everything it caught.
   sidebar is shown only to admins holding View Config. An admin without View
   Config who follows a bookmark or a shared link sees
   *You don't have permission to view this.* The Events tab says the same to an admin
-  without View Events. Saving without Manage Config fails with an *Insufficient
-  permissions* message. While the permission system is inactive, the server
+  without View Events. Without Manage Config the settings are shown but greyed
+  out. While the permission system is inactive, the server
   owner and every admin holding **Administrator** or **Manage Server** have
-  full access to all five tabs; anyone else has what their dashboard role
+  full access to both tabs; anyone else has what their dashboard role
   grants.
 - **A saved change reaches the bot within about ten seconds.** No restart is
   needed.
 
 ## Turning it on
 
-Open **Security** from the guild sidebar. The page is headed *Security* and
-opens with a card reading *Anti-Raid Protection*, whose switch is the master
-control: with it off, none of the three detectors run, whatever the tabs
-below say. Under that card are five tabs — **Join Rate**, **Account Age**,
-**Anti-Nuke**, **Lockdown**, and **Events** — and at the bottom of the page
-a single **Save Changes** button.
+Open **Security** from the guild sidebar. The page has two tabs: **Settings**
+and **Events**. The first switch on the Settings tab, **Anti-Raid Protection**,
+is the master control: with it off, none of the three detectors run, whatever
+the settings below it say. A yellow *Anti-Raid Protection: Disabled* beside the
+tabs reminds you while it is off.
 
-That one button saves every tab at once. Nothing you change on any tab is
-stored until you press it, and leaving the page with unsaved changes asks first. A
-successful save shows *Anti-raid configuration saved*.
+Nothing you change takes effect until you save it. As soon as something
+differs from what is saved, a bar with **Save** and **Discard changes** appears
+at the bottom of the page, and leaving the page asks first. A number outside
+its range is explained under its box, and **Save** stays greyed out until it is
+corrected.
 
-A value outside the range listed for its box rejects the whole save —
-including the changes you made on other tabs — and shows an error message
-instead. Three of the boxes also treat an empty value, or a `0`, as a
-request for the default: Join Threshold and Time Window each save as 10, and
-Deletion Threshold saves as 3.
+One save covers the whole tab, and shows *Anti-raid configuration saved*.
 
 ## What each detector does
 
@@ -79,7 +76,7 @@ Deletion Threshold saves as 3.
 
 Most joins are counted, but not all of them. Three kinds of join never reach
 the count at all: a bot account joining the server, a member who already holds
-one of the **Whitelisted Role IDs** at the instant they join, and a member the
+one of the exempt **Roles** at the instant they join, and a member the
 account-age filter acted on — that filter runs first and stops there. Every
 other join is counted. When the number of counted joins inside the last
 **Time Window (seconds)** reaches **Join Threshold**, the member who tipped
@@ -131,17 +128,19 @@ quarantine.
 
 <ScreenshotPlaceholder
   src="/screenshots/security.png"
-  alt="The dashboard Security page: the anti-raid master switch and its five tabs"
+  alt="The dashboard Security page: the anti-raid settings and the Events tab"
   route="/guild/$guildId/security"
 />
 
-### The master card
+### At the top of the Settings tab
 
 | Control | Effect |
 | --- | --- |
-| **Anti-Raid Protection** switch | *Enable automatic detection and response to coordinated raids, suspicious accounts, and destructive actions.* Off stops all three detectors, including anti-nuke, no matter how the tabs are set. Saved settings and recorded events are untouched. |
+| **Anti-Raid Protection** switch | *Enable automatic detection and response to coordinated raids, suspicious accounts, and destructive actions.* Off stops all three detectors, including anti-nuke, no matter how they are set. Saved settings and recorded events are untouched. |
+| **Roles** | Roles exempt from raid detection. A member who already holds one of these roles at the instant they join is exempt from both the account-age filter and the join-rate count. It does not exempt anyone from anti-nuke: an exempt role does not stop a quarantine. |
+| **Log Channel (optional)** | A picker over your server's text channels, with a *None* option. The bot posts each security event here as it happens: who was affected, what the bot tried to do and why. The Events tab keeps the same list. |
 
-### Join Rate tab
+### Join Rate Detection
 
 *Detect mass joins by monitoring the rate of new members joining.*
 
@@ -150,8 +149,9 @@ quarantine.
 | **Join Threshold** | 2 to 100. How many joins inside the time window trigger detection. Lowering it makes the detector fire on smaller bursts, including ordinary ones. |
 | **Time Window (seconds)** | 1 to 120. How far back joins are counted. Raising it makes a slower trickle of joins add up to a raid. |
 | **Action on Detection** | Kick, Ban, or Timeout — what happens to each member caught by a join spike. |
+| **Auto-Lockdown on Raid** switch | *Automatically lock all channels when a raid is detected.* On, a join spike or a quarantined nuke attempt also denies Send Messages to `@everyone` across the server's message-carrying channels, skipping any whose permissions the bot cannot change. Nothing lifts it automatically — see below. |
 
-### Account Age tab
+### Account Age Filter
 
 *Automatically action accounts that are younger than a minimum age. Set to 0
 to disable.*
@@ -161,20 +161,14 @@ to disable.*
 | **Minimum Account Age (days)** | 0 to 365. Accounts younger than this are actioned on join. 0 turns the filter off. |
 | **Action** | Kick, Ban, or Timeout — what happens to a member whose account is too new. This is a separate choice from the join-rate action. |
 
-### Anti-Nuke tab
+### Anti-Nuke
 
 | Control | Effect |
 | --- | --- |
 | **Anti-Nuke Protection** switch | *Detect mass channel/role deletions and quarantine the responsible user by removing all their roles.* Off leaves channel and role deletions unwatched even while the master switch is on. |
 | **Deletion Threshold** | 1 to 20. How many channel or role deletions by the same person within 10 seconds trigger a quarantine. Setting it to 1 quarantines someone on their first deletion. |
 
-### Lockdown tab
-
-| Control | Effect |
-| --- | --- |
-| **Auto-Lockdown on Raid** switch | *Automatically lock all channels when a raid is detected.* On, a join spike or a quarantined nuke attempt also denies Send Messages to `@everyone` across the server's message-carrying channels, skipping any whose permissions the bot cannot change. Nothing lifts it automatically — see below. |
-| **Whitelisted Role IDs (comma-separated)** | Despite the label, this is a picker over your server's roles, not a text field. A member who already holds one of these roles at the instant they join is exempt from both the account-age filter and the join-rate count. It does not exempt anyone from anti-nuke: a whitelisted role does not stop a quarantine. |
-| **Log Channel ID** | A picker over your server's text channels, with a *None* option. The bot posts each security event here as it happens: who was affected, what the bot tried to do and why. The Events tab keeps the same list. |
+### While a lockdown is active
 
 While a lockdown is in force, a red *Lockdown Active* notice at the top of the
 page offers **Disable Lockdown** to anyone with Manage Config. `/lockdown lift`

@@ -97,7 +97,8 @@
     "previous": "Önceki",
     "next": "İleri",
     "invalidJson": "Geçerli JSON değil — metin değerlerinden oluşan bir nesne bekleniyor",
-    "fieldRequired": "{{field}} gerekli"
+    "fieldRequired": "{{field}} gerekli",
+    "numberRange": "{{min}} ile {{max}} arasında bir sayı girin."
   },
   "pagination": {
     "previous": "Önceki",

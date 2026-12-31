@@ -115,10 +115,10 @@ export function DiscordMultiSelect({
     }
   }, [open]);
 
-  const defaultPlaceholder = isRole ? "Add roles..." : "Add channels...";
+  const defaultPlaceholder = t(isRole ? "form.selectRole" : "form.selectChannel");
 
   return (
-    <div className="space-y-2">
+    <div className="w-full space-y-2">
       {label && (
         <Label htmlFor={triggerId} className="text-xs">
           {label}
@@ -133,7 +133,7 @@ export function DiscordMultiSelect({
           disabled
           className="flex h-9 w-full items-center rounded-sm border border-field-border bg-surface-lowest px-3 py-2 text-sm text-danger/70 opacity-50"
         >
-          Failed to load
+          {t("accessibility.error")}
         </button>
       ) : (
         <Popover open={open} onOpenChange={setOpen}>

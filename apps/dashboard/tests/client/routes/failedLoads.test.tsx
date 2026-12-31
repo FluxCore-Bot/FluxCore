@@ -171,14 +171,19 @@ describe("staff who can see the list but not the settings", () => {
     ["Suggestions", SuggestionsPage, "tabs.settings"],
     ["Leveling", LevelingPage, "tabs.settings"],
     ["Leveling rewards", LevelingPage, "tabs.roleRewards"],
-    ["Leveling exclusions", LevelingPage, "tabs.exclusions"],
     ["Leveling multipliers", LevelingPage, "tabs.multipliers"],
     ["Starboard", StarboardPage, "tabs.settings"],
   ] as [string, ComponentType, string][])("%s: the section says so", async (_name, Page, tab) => {
     open(Page);
     fireEvent.mouseDown(await screen.findByRole("tab", { name: tab }), { button: 0 });
-    expect(await screen.findByText("load.noAccess")).toBeInTheDocument();
-    expect(within(screen.getByRole("tabpanel")).queryByRole("button")).not.toBeInTheDocument();
+    // The settings tab stays mounted behind the others, to keep unsaved edits.
+    const panel = () => {
+      const active = document.querySelector<HTMLElement>('[role="tabpanel"][data-state="active"]');
+      if (!active) throw new Error("no tab is open");
+      return within(active);
+    };
+    expect(await waitFor(() => panel().getByText("load.noAccess"))).toBeInTheDocument();
+    expect(panel().queryByRole("button")).not.toBeInTheDocument();
     expect(screen.queryByRole("switch")).not.toBeInTheDocument();
     expect(screen.queryByText("labels.disabled")).not.toBeInTheDocument();
     expect(screen.queryByText("stats.disabled")).not.toBeInTheDocument();

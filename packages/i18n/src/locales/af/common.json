@@ -97,7 +97,8 @@
     "previous": "Vorige",
     "next": "Volgende",
     "invalidJson": "Nie geldige JSON nie — 'n objek van tekswaardes word verwag",
-    "fieldRequired": "{{field}} is verpligtend"
+    "fieldRequired": "{{field}} is verpligtend",
+    "numberRange": "Voer 'n getal van {{min}} tot {{max}} in."
   },
   "pagination": {
     "previous": "Vorige",

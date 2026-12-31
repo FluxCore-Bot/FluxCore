@@ -97,7 +97,8 @@
     "previous": "Prethodna",
     "next": "Sljedeća",
     "invalidJson": "Nevažeći JSON — očekuje se objekt tekstualnih vrijednosti",
-    "fieldRequired": "{{field}} je obavezno"
+    "fieldRequired": "{{field}} je obavezno",
+    "numberRange": "Unesite broj od {{min}} do {{max}}."
   },
   "pagination": {
     "previous": "Prethodna",

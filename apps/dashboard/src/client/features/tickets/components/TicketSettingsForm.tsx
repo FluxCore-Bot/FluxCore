@@ -1,9 +1,9 @@
-import { useEffect, useState, type FormEvent } from "react";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
-import { SaveBar } from "../../../shared/components/SaveBar";
+import { inRange, NumberRow } from "../../../shared/components/NumberRow";
 import { SettingRow, SettingsGroup } from "../../../shared/components/SettingRow";
-import { useDiscardPrompt } from "../../../shared/hooks/useDiscardPrompt";
+import { SettingsForm } from "../../../shared/components/SettingsForm";
+import { useDraft } from "../../../shared/hooks/useDraft";
 import { ApiError } from "../../../shared/lib/client";
 import type { TicketSettingsItem } from "../../../shared/lib/schemas";
 import { DiscordMultiSelect } from "../../../shared/ui/discord-multi-select";
@@ -15,8 +15,8 @@ function toForm(settings: TicketSettingsItem) {
   return {
     staffRoleIds: settings.staffRoleIds,
     transcriptChannelId: settings.transcriptChannelId,
-    maxOpenPerUser: String(settings.maxOpenPerUser),
-    autoCloseHours: String(settings.autoCloseHours),
+    maxOpenPerUser: settings.maxOpenPerUser,
+    autoCloseHours: settings.autoCloseHours,
     namingFormat: settings.namingFormat,
   };
 }
@@ -30,34 +30,26 @@ export function TicketSettingsForm({
   settings: TicketSettingsItem;
 }) {
   const { t } = useTranslation(["tickets", "common"]);
-  const [form, setForm] = useState(() => toForm(settings));
+  const { draft: form, set, reset, dirty } = useDraft(toForm(settings));
   const update = useUpdateTicketSettings(guildId);
-  useEffect(() => setForm(toForm(settings)), [settings]);
+  if (!form) return null;
 
-  const set = (change: Partial<typeof form>) => setForm((now) => ({ ...now, ...change }));
-  const dirty = JSON.stringify(form) !== JSON.stringify(toForm(settings));
-
-  const { prompt } = useDiscardPrompt(dirty);
-
-  const save = (event: FormEvent) => {
-    event.preventDefault();
-    update.mutate(
-      {
-        ...form,
-        maxOpenPerUser: Number(form.maxOpenPerUser),
-        autoCloseHours: Number(form.autoCloseHours),
-      },
-      {
-        onSuccess: () => toast.success(t("toast.settingsSaved")),
-        onError: (err) =>
-          toast.error(err instanceof ApiError ? err.message : t("toast.settingsFailed")),
-      },
-    );
-  };
+  const save = () =>
+    update.mutate(form, {
+      onSuccess: () => toast.success(t("toast.settingsSaved")),
+      onError: (err) => toast.error(err instanceof ApiError ? err.message : t("toast.settingsFailed")),
+    });
 
   return (
-    <form onSubmit={save}>
-      {prompt}
+    <SettingsForm
+      dirty={dirty}
+      saving={update.isPending}
+      invalid={
+        !inRange(form.maxOpenPerUser, 1, 25) || !inRange(form.autoCloseHours, 0, 720) || form.namingFormat.trim() === ""
+      }
+      onSave={save}
+      onDiscard={reset}
+    >
       <SettingsGroup>
         <SettingRow
           id="staff-roles"
@@ -90,52 +82,38 @@ export function TicketSettingsForm({
             allowNone
           />
         </SettingRow>
-        <SettingRow
+        <NumberRow
           id="max-tickets"
-          htmlFor="max-tickets"
           label={t("settings.maxTicketsPerUser")}
           description={t("settings.maxTicketsPerUserDesc")}
-        >
-          <Input
-            id="max-tickets"
-            aria-describedby="max-tickets-desc"
-            type="number"
-            required
-            min={1}
-            max={25}
-            value={form.maxOpenPerUser}
-            onChange={(e) => set({ maxOpenPerUser: e.target.value })}
-            className="w-24"
-          />
-        </SettingRow>
-        <SettingRow
+          min={1}
+          max={25}
+          value={form.maxOpenPerUser}
+          onChange={(maxOpenPerUser) => set({ maxOpenPerUser })}
+        />
+        <NumberRow
           id="auto-close"
-          htmlFor="auto-close"
           label={t("settings.autoClose")}
           description={t("settings.autoCloseDesc")}
-        >
-          <Input
-            id="auto-close"
-            aria-describedby="auto-close-desc"
-            type="number"
-            required
-            min={0}
-            max={720}
-            value={form.autoCloseHours}
-            onChange={(e) => set({ autoCloseHours: e.target.value })}
-            className="w-24"
-          />
-        </SettingRow>
+          min={0}
+          max={720}
+          value={form.autoCloseHours}
+          onChange={(autoCloseHours) => set({ autoCloseHours })}
+        />
         <SettingRow
           id="naming-format"
           htmlFor="naming-format"
           label={t("settings.namingFormat")}
           description={t("settings.namingFormatHint")}
+          error={
+            form.namingFormat.trim() === ""
+              ? t("common:form.fieldRequired", { field: t("settings.namingFormat") })
+              : undefined
+          }
         >
           <Input
             id="naming-format"
             aria-describedby="naming-format-desc"
-            required
             maxLength={50}
             value={form.namingFormat}
             onChange={(e) => set({ namingFormat: e.target.value })}
@@ -143,7 +121,6 @@ export function TicketSettingsForm({
           />
         </SettingRow>
       </SettingsGroup>
-      <SaveBar dirty={dirty} saving={update.isPending} onDiscard={() => setForm(toForm(settings))} />
-    </form>
+    </SettingsForm>
   );
 }

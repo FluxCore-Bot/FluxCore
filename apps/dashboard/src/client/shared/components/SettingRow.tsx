@@ -14,13 +14,24 @@ interface SettingRowProps {
   description?: string;
   /** What is wrong with the current value, under the control. */
   error?: string;
+  /**
+   * "wide" puts the control below, at full width, such as a message editor.
+   * "inline" keeps it beside the name on phones too, such as a switch.
+   */
+  layout?: "wide" | "inline";
   children: ReactNode;
 }
 
+const LAYOUTS = {
+  beside: "sm:grid-cols-[minmax(0,1fr)_16rem]",
+  inline: "grid-cols-[minmax(0,1fr)_auto]",
+  wide: "",
+};
+
 /** What a setting is on one side, its control on the other. Stacked on phones. */
-export function SettingRow({ id, htmlFor, label, description, error, children }: SettingRowProps) {
+export function SettingRow({ id, htmlFor, label, description, error, layout, children }: SettingRowProps) {
   return (
-    <div className="grid items-center gap-x-8 gap-y-3 py-4 sm:grid-cols-[minmax(0,1fr)_16rem]">
+    <div className={`grid items-center gap-x-8 gap-y-3 py-4 ${LAYOUTS[layout ?? "beside"]}`}>
       <div>
         {htmlFor ? (
           <label id={`${id}-label`} htmlFor={htmlFor} className="block text-sm font-medium">
@@ -37,10 +48,10 @@ export function SettingRow({ id, htmlFor, label, description, error, children }:
           </p>
         )}
       </div>
-      <div className="flex flex-col items-start sm:items-end">
+      <div className={layout === "wide" ? "min-w-0" : "flex min-w-0 flex-col items-start sm:items-end"}>
         {children}
         {error && (
-          <p id={`${id}-error`} className="mt-2 w-full text-sm text-danger">
+          <p id={`${id}-error`} className={`mt-2 w-full text-sm text-danger ${layout === "wide" ? "" : "sm:text-end"}`}>
             {error}
           </p>
         )}

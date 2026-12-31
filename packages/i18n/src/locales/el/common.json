@@ -97,7 +97,8 @@
     "previous": "Προηγούμενο",
     "next": "Επόμενο",
     "invalidJson": "Μη έγκυρο JSON — αναμένεται αντικείμενο με τιμές κειμένου",
-    "fieldRequired": "Το πεδίο {{field}} είναι υποχρεωτικό"
+    "fieldRequired": "Το πεδίο {{field}} είναι υποχρεωτικό",
+    "numberRange": "Εισαγάγετε έναν αριθμό από {{min}} έως {{max}}."
   },
   "pagination": {
     "previous": "Προηγούμενο",

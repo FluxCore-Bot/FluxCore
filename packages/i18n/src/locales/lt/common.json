@@ -97,7 +97,8 @@
     "previous": "Ankstesnis",
     "next": "Kitas",
     "invalidJson": "Netinkamas JSON — tikimasi teksto reikšmių objekto",
-    "fieldRequired": "{{field}} yra privalomas"
+    "fieldRequired": "{{field}} yra privalomas",
+    "numberRange": "Įveskite skaičių nuo {{min}} iki {{max}}."
   },
   "pagination": {
     "previous": "Ankstesnis",

@@ -97,7 +97,8 @@
     "previous": "Föregående",
     "next": "Nästa",
     "invalidJson": "Ogiltig JSON — ett objekt med textvärden förväntas",
-    "fieldRequired": "{{field}} är obligatoriskt"
+    "fieldRequired": "{{field}} är obligatoriskt",
+    "numberRange": "Ange ett tal från {{min}} till {{max}}."
   },
   "pagination": {
     "previous": "Föregående",

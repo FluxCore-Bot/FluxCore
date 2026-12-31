@@ -42,7 +42,7 @@ arrive.
   **Test Messages** (*Send test welcome/farewell messages*). View Config is
   what loads the page's settings, generates the server-side image preview,
   and decides whether the **Welcome** entry appears in the guild sidebar at
-  all; Manage Config is what lets **Save Changes** succeed and what lets you
+  all; Manage Config is what lets you change and save the settings and
   upload or remove a custom background; Test Messages is what lets **Send
   Test Message** succeed.
 
@@ -50,20 +50,23 @@ arrive.
 
 Open **Welcome** from the guild sidebar. The page is headed *Welcome &
 Farewell* — *Configure welcome and farewell messages, images, and
-auto-roles.* — and has six tabs: **Welcome**, **Welcome Image**,
-**Farewell**, **Farewell Image**, **Welcome DM**, and **Auto-Role**.
+auto-roles.* — and has four tabs: **Welcome**, **Farewell**,
+**Welcome DM**, and **Auto-Role**.
 
-Two buttons sit under the tabs and apply to the whole page:
+Nothing you change takes effect until you save it. As soon as something
+differs from what is saved, a bar with **Save** and **Discard changes** appears
+at the bottom of the page, and leaving the page asks first. A number outside
+its range is explained under its box, and **Save** stays greyed out until it is
+corrected.
 
-- **Save Changes** writes every tab at once, not only the one you are
-  looking at, and confirms with *Welcome configuration saved*. Nothing on
-  any tab takes effect until you press it — leaving the page with
-  unsaved changes asks first.
-- **Send Test Message** is greyed out until the Welcome Message toggle is
-  on. It posts your saved welcome message in the welcome channel, written
-  for you as if you had just joined, so save your changes first. If Discord refuses, or the bot does not answer, an error says
-  why and the test is not reported as
-  sent.
+One save covers all four tabs, and confirms with *Welcome configuration saved*.
+
+**Send Test Message**, at the top right, posts your saved welcome message in the
+welcome channel, written for you as if you had just joined. It is greyed out
+while the Welcome Message switch is off and while you have unsaved changes,
+because it sends what is saved. If Discord refuses, or the bot does not answer,
+an error says why and the test is not reported as sent. The button is shown only
+to those with the **Test Messages** permission.
 
 ### What members see
 
@@ -109,20 +112,18 @@ valid channel.
 
 <ScreenshotPlaceholder
   src="/screenshots/welcome.png"
-  alt="The dashboard Welcome & Farewell page: the six configuration tabs with the image editor open"
+  alt="The dashboard Welcome & Farewell page: the four tabs with the image editor open"
   route="/guild/$guildId/welcome"
 />
 
 ### Welcome tab and Farewell tab
 
-These two tabs carry the same controls. The Welcome tab is headed *Welcome
-Message* — *Send a custom embed when a new member joins.* — and the Farewell
-tab *Farewell Message* — *Send a message when a member leaves the server.*
+These two tabs carry the same controls: the message first, and its image below.
 
 | Control | Effect |
 | --- | --- |
-| The toggle beside the heading | Turns that message on or off. Off means joins (or leaves) produce no channel message at all, whatever else is configured on the tab. |
-| **Welcome Channel ID** / **Farewell Channel ID** | Despite the label, this is a picker, not a text field, and it lists standard text channels only — announcement, forum, stage, and voice channels are not offered. It also offers a "none" choice; with no channel chosen, nothing is posted even while the toggle is on. |
+| **Welcome Message** / **Farewell Message** | Turns that message on or off. Off means joins (or leaves) produce no channel message at all, whatever else is configured on the tab. |
+| **Channel** | Where the message is posted. The picker lists standard text channels only — announcement, forum, stage, and voice channels are not offered. It also offers a "none" choice; with no channel chosen, nothing is posted even while the toggle is on. |
 | **Message style** | **Plain message** — *The image is posted at full width with optional text above it.* — or **Embed** — *The image is shown inside an embed box.* The choice decides which editor appears below and which one the bot uses on a real join. |
 | **Message text** (Plain style only) | Up to 2000 characters, the text posted on its own line. Supports the variables listed below. Whatever you write, the posted message can only ever ping the member who joined or left: an `@everyone`, `@here`, or role mention still appears in the message text, but notifies nobody. Leave it empty and Plain style posts the image alone. |
 
@@ -137,7 +138,7 @@ Choosing **Embed** replaces the text box with the **Embed Builder**:
 | **Thumbnail URL** | Up to 2048 characters, an image shown small in the top-right corner. `{user.avatar}` here puts the member's own avatar there. |
 | **Image URL** | A full `https://` address for a large image inside the embed. Unlike Title, Description, Footer, and Thumbnail URL, this is a plain text box with no variable-aware editing — variables you type into it by hand are still substituted when the message is sent. |
 
-A live Discord-style preview under the fields shows how the embed will read.
+A live Discord-style preview beside the fields shows how the message will read.
 The embed always carries a timestamp, whether or not you fill anything in.
 
 **The variables**, usable in the plain message text and in every embed
@@ -157,14 +158,11 @@ field:
 
 Every occurrence of a variable is replaced, not only the first.
 
-### Welcome Image tab and Farewell Image tab
+### Welcome Image and Farewell Image
 
 *Generate a custom image card with the member's avatar when they join.* /
-*Generate a custom farewell card when a member leaves.* The toggle beside
-the heading turns the card on; while it is off the tab shows no controls,
-only *Enable the toggle above to configure welcome images.* on the Welcome
-Image tab and *Enable the toggle above to configure farewell images.* on the
-Farewell Image tab.
+*Generate a custom farewell card when a member leaves.* **Enable** turns
+the card on; while it is off, its controls are hidden.
 
 The card's large text is the member's display name in your server. The
 smaller line under it is whatever you type as the subtitle, with `{user}` and
@@ -191,11 +189,11 @@ variables are drawn as literal text here.
 | **Accent Color** | *Used for decorations, borders, and template accents.* — what it changes depends on the template you picked. |
 | **Delivery Mode** | **With embed message** puts the card inside the embed, **Before embed message** posts the card as its own message first and the embed after it, and **Image only (no embed)** posts the card and no embed at all. This setting applies only when Message style is **Embed** — in Plain style the card is always posted at full width alongside your message text. |
 
-Every colour box on these two tabs takes a six-digit hex value such as
+Every colour box here takes a six-digit hex value such as
 `#1a1a2e`. A shorthand like `#abc` or a colour name is rejected when you
-press Save Changes: a bad value on the Welcome Image tab is refused with
-*Invalid welcome image config*, and one on the Farewell Image tab with
-*Invalid farewell image config*. Because Save Changes writes the whole page
+press **Save**: a bad value for the welcome image is refused with
+*Invalid welcome image config*, and one for the farewell image with
+*Invalid farewell image config*. Because **Save** writes the whole page
 at once, either refusal blocks the other tabs' changes too.
 
 ### Welcome DM tab

@@ -97,7 +97,8 @@
     "previous": "முந்தைய",
     "next": "அடுத்து",
     "invalidJson": "சரியான JSON அல்ல — உரை மதிப்புகளின் ஒரு பொருள் எதிர்பார்க்கப்படுகிறது",
-    "fieldRequired": "{{field}} தேவை"
+    "fieldRequired": "{{field}} தேவை",
+    "numberRange": "{{min}} முதல் {{max}} வரையிலான எண்ணை உள்ளிடவும்."
   },
   "pagination": {
     "previous": "முந்தைய",
