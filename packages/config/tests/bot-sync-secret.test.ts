@@ -1,11 +1,20 @@
-import { describe, it, expect, beforeEach, vi } from "vitest";
+import { describe, it, expect, beforeEach, afterEach, vi } from "vitest";
+import { PRODUCTION_ENV } from "./env";
+
+// Without this the tests would read the developer's own .env.
+vi.mock("dotenv", () => ({ default: { config: () => ({}) } }));
 
 describe("BOT_SYNC_SECRET", () => {
+  const originalEnv = process.env;
+
   beforeEach(() => {
     vi.resetModules();
-    process.env.DISCORD_TOKEN = "x";
-    process.env.CLIENT_ID = "y";
+    process.env = { ...PRODUCTION_ENV };
     delete process.env.BOT_SYNC_SECRET;
+  });
+
+  afterEach(() => {
+    process.env = originalEnv;
   });
 
   it("derives one in development", async () => {
@@ -26,20 +35,17 @@ describe("BOT_SYNC_SECRET", () => {
   });
 
   it("throws in production when unset", async () => {
-    process.env.NODE_ENV = "production";
-    await expect(import("../src/index")).rejects.toThrow(/BOT_SYNC_SECRET/);
+    await expect(import("../src/index")).rejects.toThrow(/BOT_SYNC_SECRET is required/);
   });
 
   it("uses provided value in production", async () => {
-    process.env.NODE_ENV = "production";
     process.env.BOT_SYNC_SECRET = "a".repeat(64);
     const { config } = await import("../src/index");
     expect(config.botSyncSecret).toBe("a".repeat(64));
   });
 
   it("rejects too-short values in production", async () => {
-    process.env.NODE_ENV = "production";
     process.env.BOT_SYNC_SECRET = "tooshort";
-    await expect(import("../src/index")).rejects.toThrow(/at least 32/);
+    await expect(import("../src/index")).rejects.toThrow(/BOT_SYNC_SECRET must be at least 32/);
   });
 });

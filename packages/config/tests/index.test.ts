@@ -1,32 +1,30 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from "vitest";
+import { PRODUCTION_ENV } from "./env";
+
+// Without this the tests would read the developer's own .env.
+vi.mock("dotenv", () => ({ default: { config: () => ({}) } }));
 
 describe("loadConfig — DASHBOARD_SESSION_SECRET", () => {
-  const ORIGINAL_ENV = { ...process.env };
+  const originalEnv = process.env;
 
   beforeEach(() => {
     vi.resetModules();
-    process.env = { ...ORIGINAL_ENV };
-    process.env.DISCORD_TOKEN = "test-token";
-    process.env.CLIENT_ID = "test-client-id";
+    process.env = { ...PRODUCTION_ENV };
   });
 
   afterEach(() => {
-    process.env = ORIGINAL_ENV;
+    process.env = originalEnv;
     vi.resetModules();
   });
 
   it("throws in production when DASHBOARD_SESSION_SECRET is missing", async () => {
-    process.env.NODE_ENV = "production";
-    process.env.DASHBOARD_PUBLIC_URL = "https://dash.example.com";
     delete process.env.DASHBOARD_SESSION_SECRET;
     await expect(import("../src/index.js")).rejects.toThrow(
-      /DASHBOARD_SESSION_SECRET/,
+      /DASHBOARD_SESSION_SECRET is required/,
     );
   });
 
   it("uses provided DASHBOARD_SESSION_SECRET in production", async () => {
-    process.env.NODE_ENV = "production";
-    process.env.DASHBOARD_PUBLIC_URL = "https://dash.example.com";
     process.env.DASHBOARD_SESSION_SECRET = "a".repeat(64);
     const mod = await import("../src/index.js");
     expect(mod.config.dashboardSessionSecret).toBe("a".repeat(64));
@@ -46,38 +44,31 @@ describe("loadConfig — DASHBOARD_SESSION_SECRET", () => {
 });
 
 describe("loadConfig — DASHBOARD_PUBLIC_URL", () => {
-  const ORIGINAL_ENV = { ...process.env };
+  const originalEnv = process.env;
 
   beforeEach(() => {
     vi.resetModules();
-    process.env = { ...ORIGINAL_ENV };
-    process.env.DISCORD_TOKEN = "t";
-    process.env.CLIENT_ID = "c";
-    process.env.DASHBOARD_SESSION_SECRET = "x".repeat(64);
+    process.env = { ...PRODUCTION_ENV };
   });
 
   afterEach(() => {
-    process.env = ORIGINAL_ENV;
+    process.env = originalEnv;
     vi.resetModules();
   });
 
   it("throws in production when DASHBOARD_PUBLIC_URL is missing", async () => {
-    process.env.NODE_ENV = "production";
     delete process.env.DASHBOARD_PUBLIC_URL;
     await expect(import("../src/index.js")).rejects.toThrow(
-      /DASHBOARD_PUBLIC_URL/,
+      /DASHBOARD_PUBLIC_URL is required/,
     );
   });
 
   it("rejects DASHBOARD_PUBLIC_URL without https in production", async () => {
-    process.env.NODE_ENV = "production";
     process.env.DASHBOARD_PUBLIC_URL = "http://example.com";
-    await expect(import("../src/index.js")).rejects.toThrow(/https/);
+    await expect(import("../src/index.js")).rejects.toThrow(/DASHBOARD_PUBLIC_URL must use https/);
   });
 
   it("accepts a valid https URL", async () => {
-    process.env.NODE_ENV = "production";
-    process.env.DASHBOARD_PUBLIC_URL = "https://dash.example.com";
     const mod = await import("../src/index.js");
     expect(mod.config.dashboardPublicUrl).toBe("https://dash.example.com");
   });
@@ -96,7 +87,7 @@ describe("config docsUrl", () => {
 
   beforeEach(() => {
     vi.resetModules();
-    process.env = { ...originalEnv, NODE_ENV: "development", DISCORD_TOKEN: "t", CLIENT_ID: "c" };
+    process.env = { NODE_ENV: "development", DISCORD_TOKEN: "t", CLIENT_ID: "c" };
     delete process.env.DOCS_URL;
   });
   afterEach(() => {
